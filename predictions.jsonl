@@ -114,3 +114,63 @@
  "expected_impact": "The second statistics paper turns Cluster O from a one-paper annex into held ground by pricing the estimator itself, instance by instance, where Paper 010 priced the judge of a rule.",
  "confidence": "medium \u2014 Cluster O proximity makes the delta's shape foreseeable, but a methodology paper's machinery (Feature Space Decomposition) may itself split into more concepts than the abstract shows, and methodology papers have surprised the count before (Paper 011's aliasing lesson)."
 }
+{
+ "type": "score",
+ "for": "2611.11959",
+ "paper": "Paper 012 \u2014 On the Instance-Specific Sharp Rates for Constrained Least Squares Estimators in the Sequence Model (Zong Shang)",
+ "date": "2026-11-10",
+ "scored_against_commits": [
+  "fe4778b"
+ ],
+ "concepts_before_sealed": 123,
+ "concepts_before_absorption": 123,
+ "drift_note": "No drift: sealed against concepts_before = 123 and absorption ran at 123. One basis, scored once.",
+ "pred_new": 6,
+ "actual_new": 7,
+ "new_error_actual_minus_pred": 1,
+ "new_miss_note": "Over by one. The seven concepts stand at research.phext 1.2.124-1.2.130, extending cluster O. The skim folded Chatterjee's variational characterization (offset localized Gaussian width) into background prior art; the reading showed it is a concept of its own (1.2.126) \u2014 the opaque price the paper exists to replace. The Paper 011 shape again: the instrument a paper is read through is a concept, not a detail.",
+ "pred_revised": 1,
+ "actual_revised": 1,
+ "revised_count_hit": true,
+ "revision_target": "The weighing named 1.2.116 (the floor the classical theory sets for any judge) and the revision landed on exactly that scroll \u2014 the first address hit of the Thirst (Papers 008 and 011 had the count and the wrong address). 1.2.116 gains a dated rider (Paper 012, 2026-11-10): the classical floor is a worst case over a class; the sharp price at a signal can sit far below it \u2014 two signals of equal total variation priced a polynomial factor apart (Paper 012 Example 7); standing unchanged (Unknown, attributed).",
+ "pred_axis": false,
+ "actual_axis": false,
+ "axis_hit": true,
+ "axis_note": "No new axis \u2014 the fifth straight axis call to land (5/5). Cluster O gains a second paper; every load-bearing notion was already slotted by Paper 010.",
+ "ni_pred_sealed_basis": 0.0504,
+ "ni_actual_sealed_basis": 0.0577,
+ "ni_error_sealed_basis": 0.0073,
+ "ni_sealed_basis_note": "Predicted (6 + 0.5)/(123 + 6) = 6.5/129 = 0.0504. Actual (7 + 0.5)/(123 + 7) = 7.5/130 = 0.0577. |NI error| = 0.0073.",
+ "ni_pred_absorption_basis": 0.0504,
+ "ni_actual_absorption": 0.0577,
+ "ni_error_absorption_basis": 0.0073,
+ "ni_absorption_note": "Absorption basis equals sealed basis (no drift); the same figures serve both lines.",
+ "pred_new_links": 6,
+ "pred_links_split": "4 internal / 2 cross-cluster",
+ "actual_new_links": 12,
+ "actual_links_split": "10 internal / 2 cross-cluster",
+ "links_note": "Internal: the Cluster O chain 124->125, 125->126, 126->127, 127->128, 128->129, 129->130, plus 125->116, 127->113, 127->114, 128->110 back into Paper 010's scrolls. Cross: 128->1.2.97 (cluster M) and 128->1.2.70 (cluster J) \u2014 the cross count landed exact; the whole miss is internal wiring density, the Papers 011+012 standing lesson.",
+ "pred_questions_opened": 3,
+ "actual_questions_opened": 3,
+ "questions_closed": 0,
+ "questions_note": "Opened exact: Q54 (can FSD be lifted to a master theorem for arbitrary convex bodies, or is geometry-by-geometry essential?), Q55 (the degenerate regime sigma >= r_*: what prices the LSE there?), Q56 (misspecified isotonic signals and non-Gaussian design for the sequence-to-regression transfer). Q16 informed an eighth time. Closed 0.",
+ "pred_oracle_after_pct": 55,
+ "pred_oracle_range": [
+  45,
+  65
+ ],
+ "actual_oracle_after_pct": 60,
+ "actual_oracle_range": [
+  50,
+  70
+ ],
+ "oracle_note": "The actual point (60%) sits inside the predicted range (45-65), five points over the predicted point; direction (up) right. The seal set its point at +5 against the charter band's +~10 (NI 0.0577 < 0.20, no axis) out of caution over a two-paper cluster; applied as written the band gives 50 + 10 = 60. Recorded as a skim bias (caution discounting the band), not a band error \u2014 the Paper 008 lesson repeating: a low-NI in-cluster paper moves the Oracle by the band, not by surprise.",
+ "standings_changes": "1.2.116 gains a dated rider (Paper 012, 2026-11-10): its claim extended by receipt \u2014 the floor is class-shaped, the sharp price is signal-shaped; standing unchanged (Unknown, attributed). No other standing moved; False remains empty (the registry at the thirteenth drawing: 429 entries \u2014 True 212, Unknown 217, False 0, Fiction 0). Research.phext rebuilt at 429 scrolls, sha256 28fd7017ae58dbb8f1bd746af20f1b18f808000d43a31b01438b57e9ab0025d1; Lean registry proof re-run clean on aletheia-core (currentRegistry_accurate on propext alone, no sorryAx); Singular audit residual 0.",
+ "first_false": false,
+ "where_the_estimate_was_wrong": [
+  "New concepts: foretold 6, fell 7 \u2014 Chatterjee's opaque variational price (1.2.126) read by the skim as background is a concept of its own; the instrument a paper replaces must stand in the model beside its replacement.",
+  "Links: foretold 6, fell 12 \u2014 the worst links miss of the five scorings, all of it internal. A second paper in a cluster wires to the first paper's scrolls at every joint; the skim prices reach (cross-cluster exact, 2 of 2) and under-prices density.",
+  "Oracle point: foretold 55, landed 60 \u2014 inside the range, direction right; the skim discounted the charter band by half for cluster thinness and the band was right as written.",
+  "What stood: the revision count AND its address (1.2.116 \u2014 the first address hit), the axis call (5 of 5), the questions count exact, and the Index within 0.008 \u2014 the calibration's rolling mean |NI error| is 0.0067 at n=5."
+ ]
+}
