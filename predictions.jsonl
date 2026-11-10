@@ -67,3 +67,50 @@
   "What stood: the axis call (4 of 4), the revision count (the streak of phantoms ended), the questions count exact, and the Index within 0.008 on both bases — the calibration's rolling mean |NI error| is 0.0065 at n=4."
  ]
 }
+{
+ "date": "2026-11-10",
+ "quest": "thirst-for-knowledge",
+ "phase": "BEFORE",
+ "arxiv_id": "2611.11959",
+ "title": "On the Instance-Specific Sharp Rates for Constrained Least Squares Estimators in the Sequence Model",
+ "authors": [
+  "Zong Shang"
+ ],
+ "primary_category": "math.ST",
+ "listing": "arXiv math/new, Tuesday 10 November 2026, new submissions entry #446 of 674 (1382 total incl. cross-lists and replacements; replacements skipped); ID verified present in today's listing page",
+ "concepts_before": 123,
+ "concepts_before_source": "research.phext concept map scroll 1.1.5 ('CLUSTERS (123 canonical concepts after Paper 011)', concepts 1.2.1-1.2.123, clusters A-P) in the built phext/builder as read 2026-11-10 ~06:50 CST; no other ingestion known in flight",
+ "skim_basis": "Title + abstract ONLY, read blind via the arXiv API before any full-text access. Abstract, plainly: a general methodology (Feature Space Decomposition) gives explicit instance-specific sharp rates for the expected error of convex-constrained least squares estimators in the sequence model, without localized Gaussian mean widths; matching upper/lower bounds on ell_q ellipsoids, ell_1 balls and kB_1^N cap B_inf^N in the nondegenerate regime; extension beyond Gaussian noise to symmetric noise satisfying a Poincare inequality; an elementary proof of the instance-specific sharp rate for isotonic regression, and via Han's asymptotic reduction, sharp rates in probability for isotonic regression in Gaussian linear regression.",
+ "pred_new": 6,
+ "pred_new_concepts": [
+  "the sequence model as the canonical estimation setting (observations = signal + noise, coordinatewise)",
+  "instance-specific sharp rate (error priced at the true signal, not worst-case over the class)",
+  "Feature Space Decomposition (the method: split the feature space so the rate reads off the pieces)",
+  "convex-constrained least squares estimator as a priced object class",
+  "the nondegenerate regime where upper and lower instance bounds match",
+  "isotonic regression's instance-specific rate and Han's asymptotic reduction (sequence rates transferred to regression)"
+ ],
+ "pred_revised": 1,
+ "pred_revised_targets": [
+  "1.2.116 (the floor the classical theory sets for any judge) \u2014 expected to gain a dated rider: the floor is now instance-shaped, not only class-shaped"
+ ],
+ "pred_axis": false,
+ "pred_axis_reason": "Cluster O (statistics) was opened by Paper 010; this deepens held territory with a second paper rather than opening a dimension the model had no slot for.",
+ "pred_ni": 0.05,
+ "pred_ni_formula": "(6 + 0.5*1) / (123 + 6) = 6.5/129 = 0.0504",
+ "pred_links_total": 6,
+ "pred_links_internal": 4,
+ "pred_links_cross_cluster": 2,
+ "pred_links_note": "Internal: to Paper 010's pricing of a rule (1.2.110), the echo correction (1.2.113-1.2.114), and the classical floor (1.2.116). Cross-cluster: to Cluster M (the optimization walk built by hand) and Cluster J (localization/budget machinery) at the method level.",
+ "pred_questions_opened": 3,
+ "pred_questions_closed": 0,
+ "pred_oracle_after_pct": 55,
+ "pred_oracle_range": [
+  45,
+  65
+ ],
+ "pred_oracle_direction": "up",
+ "pred_oracle_note": "Charter band for NI < 0.20 with no new axis is +~10 pts from 50; the point is set at +5 (55) because Cluster O would still be only two papers deep in a wide field and n remains small; the range keeps the full band step (60) and a hold (50) inside it, widened to 45-65 for honesty.",
+ "expected_impact": "The second statistics paper turns Cluster O from a one-paper annex into held ground by pricing the estimator itself, instance by instance, where Paper 010 priced the judge of a rule.",
+ "confidence": "medium \u2014 Cluster O proximity makes the delta's shape foreseeable, but a methodology paper's machinery (Feature Space Decomposition) may itself split into more concepts than the abstract shows, and methodology papers have surprised the count before (Paper 011's aliasing lesson)."
+}
