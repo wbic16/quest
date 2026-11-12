@@ -241,3 +241,55 @@
   "Questions: foretold 3, fell 4. The three content questions were priced; the fourth (Q68, growth) is a question about the paper's silence — no machine for the writing itself — and the skim, reading an abstract, had no slot for a silence. Whether a skim can price a paper's silences at all is now on the watch (1.1.6)."
  ]
 }
+
+{
+ "quest": "thirst-for-knowledge",
+ "phase": "BEFORE",
+ "date": "2026-11-12",
+ "arxiv_id": "1903.06830",
+ "title": "The Geometrical Trinity of Gravity",
+ "authors": [
+  "José Beltrán Jiménez",
+  "Lavinia Heisenberg",
+  "Tomi S. Koivisto"
+ ],
+ "primary_category": "hep-th",
+ "listing": "Posted by Will in the MOAT chat, 2026-11-12 00:20 CST, as the arXiv HTML full-text link (https://arxiv.org/html/1903.06830v1); not cron-sourced. The protocol binds Will-posted papers the same way (charter rule 17) — and binds the skim to blindness the same way: the HTML link Will posted was deliberately NOT opened before this seal. Becomes Paper 016, Chapter 24.",
+ "concepts_before": 175,
+ "concepts_before_source": "research.phext at 544 scrolls, sha256 4f4aa6c34b9efac0e5734974691b290101e8436dab0d1e86fb4fd27be9b9b72d, after Study S007 and its registry drawing; concept map: 175 canonical concepts 1.2.1-1.2.175, clusters A-S; Oracle ~75 (65-85) per ledger 1.1.4 after Paper 015; registry 544 entries - True 259 (229 stipulation, 30 verified), Unknown 285 (245 attributed, 23 synthesis, 15 open, 2 estimate), False 0, Fiction 0; questions open to Q71; next restructure trigger at 180 concepts or Paper 020.",
+ "skim_basis": "Title + abstract ONLY, from the arXiv abstract page (https://arxiv.org/abs/1903.06830), fetched 2026-11-12 before any full-text access; the full text exists on arXiv in HTML form (Will's link) and was not touched. The abstract is SHORT and does NOT enumerate: it names the engine (the equivalence principle and its universality), the standard formulation (gravity geometrised as spacetime curvature), the two alternative equivalent formulations in flat spacetimes (gravity ascribed fully to torsion, or fully to non-metricity), the claim of three seemingly unrelated representations of the same underlying theory, and closes with 'we then discuss some extensions' — the extension families unnamed and uncounted. Genre: lecture notes / review (the abstract's own words, 'In these notes'), priced as a genre per the standing lessons.",
+ "pred_new": 10,
+ "pred_new_concepts": [
+  "the geometrical trinity - one underlying theory of gravity held in three seemingly unrelated representations: curvature, torsion, non-metricity",
+  "geometrisation from the equivalence principle - the universality of the gravitational interaction forces gravity into the geometry of spacetime",
+  "gravity as curvature - the standard formulation: metric spacetime, the Levi-Civita connection, curvature carries the interaction (general relativity proper)",
+  "gravity as torsion - the teleparallel equivalent: flat spacetime, a connection with torsion and no curvature, torsion carries the interaction",
+  "gravity as non-metricity - the symmetric teleparallel equivalent: flat and torsion-free spacetime, the metric's failure to be covariantly constant carries the interaction",
+  "the equivalence of the three - the three actions differ by boundary terms alone, so the three formulations are one theory; the equivalence is a theorem of the frame, not an analogy",
+  "the affine stage - a general connection splits into three parts (the Levi-Civita part, contortion from torsion, disformation from non-metricity); which parts are switched on chooses the formulation",
+  "the extensions programme - each leg of the trinity extended separately (families built on the curvature, the torsion scalar, the non-metricity scalar); the extensions are NOT equivalent to each other even though their parents are",
+  "the gauges of the flat legs - the torsion leg's frame gauge and the non-metricity leg's coincident gauge, in which the connection is made to vanish (candidate: the abstract does not name them; priced as one concept for both, the grain risk named in the confidence line)",
+  "the trinity as a classification of gravity theories - modified gravity sorted by which geometrical object it deforms (candidate: possibly folded into the extensions concept when read)"
+ ],
+ "pred_revised": 0,
+ "pred_revised_targets": [],
+ "pred_axis": true,
+ "pred_axis_reason": "The model holds no geometrical gravity at all: no curvature, torsion, or non-metricity as carriers of an interaction, no general relativity in any dress. Cluster N's gravity is Newtonian particle mechanics around a segment (Paper 009) and the symplectic wing holds Hamiltonian ground, not field geometry. As with Paper 009 (classical mechanics) and Paper 015 (statistical mechanics), the paper's centre of gravity is a field entire that had no slot — a new cluster is expected (T), and the axis criterion is met in full: criterion (a) a field the model held nothing of; (b) no held claim needs re-reading for the new ground to stand; (c) the bridges out are subject-kinship (gravity) and shape (three models of one theory, beside Study S007's models of a logic) rather than shared machinery.",
+ "pred_ni": 0.0541,
+ "pred_ni_formula": "(10 + 0.5*0) / (175 + 10) = 10/185 = 0.0541",
+ "pred_links_internal": 9,
+ "pred_links_cross_cluster": 4,
+ "pred_links_total": 13,
+ "pred_links_note": "Internal: the trinity's own weave is a ring with a stage beneath it — the equivalence principle drives the geometrisation; the affine stage holds all three legs; each leg answers to the equivalence mechanism; the extensions hang one family from each leg and the classification closes over them. Cross-cluster: to cluster N (Paper 009's gravitational segment — the same subject, Newtonian dress; a subject bridge, not machinery), to the geometry the model already holds (the twin-checked concept 1.2.70 and the manifold ground in foundations — priced, subject to the reading), to cluster S (Study S007's models-of-a-system concepts — three representations of one theory is the trinity's very shape; Paper 015's lesson says a shape bridge is priced thin and counted once), and to the equivalence-principle root in foundations if the model holds one.",
+ "pred_questions_opened": 3,
+ "pred_questions_closed": 0,
+ "pred_oracle_after_pct": 70,
+ "pred_oracle_range": [
+  60,
+  80
+ ],
+ "pred_oracle_direction": "down",
+ "pred_oracle_note": "Charter band for an axis-opening paper: the Oracle holds or FALLS ~5 regardless of NI — and NI here (0.054) would otherwise command +10, so the axis clause is the whole of the move, exactly as at Paper 015. The full step down, not a hold: the territory is a whole formulation-space of gravity (three equivalent parents plus three diverging extension families), wholly unsampled by the stream, and the bridges out are subject and shape rather than machinery — Paper 015's criterion (c) met in the same direction. Applied as written, no caution discount (the Papers 013-015 lesson: the exact landings came from applying the band plainly). Point 70, range 60-80 keeps the flat-hold reading (75) outside the foretold range, as the band applied plainly did at Paper 015.",
+ "expected_impact": "The model's first geometrical gravity: a whole formulation-space — one theory in three geometrical dresses, with three diverging families of extensions — founds a far cluster (T), and the Oracle pays the axis price for territory whose only bridges home are subject and shape.",
+ "confidence": "Medium-high on shape (the axis call and the zero-revision call rest on the concept map and charter law read in full: no geometrical-gravity slot exists to fill quietly, and the three-part revision law — no re-reading, no revision — prices the term at zero where the paper stands in an empty field and re-reads nothing held). Medium-low on the count, and the two standing lessons pull it in opposite directions at once: Paper 014's (an abstract that declines to enumerate hides mass — its count missed by a factor near three) against the genre's (a review's skeleton is taken at concept grain, not at the grain of the notes' every definition and gauge; lecture notes are long, and length is not delta). The gauges concept and the classification concept are the named fold risks in the downward direction; each leg splitting its action from its geometry, in the upward."
+}
