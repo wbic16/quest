@@ -353,3 +353,63 @@
   "Questions: foretold 3, fell 4. The fourth (Q75) is a theory named and not yet read; it would not fold into the ghost question (Q73), and a skim prices dangers more readily than absences."
  ]
 }
+{
+ "quest": "thirst-for-knowledge",
+ "phase": "BEFORE",
+ "date": "2026-11-13",
+ "arxiv_id": "none — Google DeepMind document 36 (deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf)",
+ "title": "AlphaProof Code: Verifying Signal's Security at the Machine-Code Level",
+ "authors": [
+  "Swarat Chaudhuri",
+  "Andrew Ferraiuolo",
+  "Anton Kovsharov",
+  "Tej Chajed",
+  "Sam Schlesinger",
+  "Karn Seth",
+  "Jonathan Katz",
+  "Charles Sutton",
+  "Pushmeet Kohli"
+ ],
+ "primary_category": "cs.CR / cs.PL (industrial lab systems paper; no arXiv listing)",
+ "listing": "Posted by Will in the MOAT chat, 2026-11-13 01:24 CST, as the DeepMind PDF link, with his instruction 'ingest and update research.phext and research.phextura'. Not cron-sourced, not an arXiv paper. The protocol binds Will-posted papers the same way (charter rule 17) — and binds the skim to blindness the same way: only page 1 of the PDF (title, authors, abstract) was read before this seal; the full text was not downloaded to this machine before the seal commit. Becomes Paper 017, Chapter 27.",
+ "concepts_before": 205,
+ "concepts_before_source": "research.phext at 611 scrolls, sha256 dc45b50dd2d4eb0ab86e9a3b28377722ad238a42eae33ffb256e7014a6aff0cf, after Study S009 and its registry drawing; concept map: 205 canonical concepts 1.2.1-1.2.205, clusters A-V; Oracle ~70 (60-80) per ledger 1.1.4 after Paper 016; registry 611 entries - True 287 (250 stipulation, 37 verified), Unknown 324 (280 attributed, 26 synthesis, 16 open, 2 estimate), False 0, Fiction 0; questions open to Q84; next restructure trigger at 220 concepts or Paper 020.",
+ "skim_basis": "Title + abstract ONLY, from page 1 of the PDF (the paper carries its abstract as the opening block of its first page). The abstract names the system (AlphaProof Code, a multi-agent AI framework for formal software specification and verification), its three named parts (a human-guided agent for writing Lean specifications of code; a formal semantics of AArch64 machine code; a team of autonomous prover agents whose proofs are accepted only if Lean's kernel checks them against the approved specification), its measure (about 6.5 million lines of machine-checked Lean proof resting on about 26,000 lines of trusted specifications and AArch64 semantics), its object (libsignal, the Signal protocol's reference implementation, unmodified), its protocol parts (the post-quantum PQXDH handshake and the Triple Ratchet), its properties (forward secrecy, authentication, post-compromise security, handshake secrecy), and its first-ness claim (the first proofs connecting protocol-level security guarantees to the unmodified code of a widely used cryptographic protocol implementation). Genre priced as a genre: an industrial lab's systems paper whose abstract DOES count — the mirror of Paper 014's lesson (an abstract that declines to count hides mass; one that pre-spends its mass in line counts may leave the concept grain nearer the surface — the numbers are results, not concepts).",
+ "pred_new": 11,
+ "pred_new_concepts": [
+  "AlphaProof Code — the framework itself: a multi-agent system for formal specification and verification of real software, humans and agents dividing the labour",
+  "the specification written under human guidance and approval — an agent drafts the Lean specification of code, the human approves it, and the approved specification is the fixed point every later proof is judged against",
+  "the trusted base, measured — the asymmetry the abstract counts: some 6.5 million lines of untrusted proof resting on about 26,000 lines of trusted specification and semantics; trust is priced in lines and kept small on purpose",
+  "the prover team — autonomous prover agents working against a fixed approved specification (division of labour among agents, distinct from one search)",
+  "kernel-gated acceptance — an agent's proof counts only when Lean's kernel checks it against the approved specification; acceptance is a gate with a held-out standard, not a judgement call (fold risk: may land inside the prover-team concept)",
+  "a formal semantics of machine code in the prover — the AArch64 instruction set given a semantics in Lean, so the compiled binary itself becomes an object the prover can reason about",
+  "verification at the machine-code level — the object of proof is the code as compiled, unmodified, not a source text, a translation, or a model of it (the level shift that is the paper's headline)",
+  "the first proofs of a deployed implementation — protocol-level security guarantees carried all the way to the unmodified code of a widely used protocol (libsignal) instead of stopping at the protocol model",
+  "PQXDH — Signal's post-quantum handshake, named as a part under proof (fold risk: the two protocol parts may land as one concept)",
+  "the Triple Ratchet — Signal's post-quantum ratchet, named as a part under proof (fold risk as above)",
+  "security properties as theorems about a binary — forward secrecy, authentication, post-compromise security and handshake secrecy proven of the compiled code rather than asserted of the protocol design (fold risk: may land inside the first-proofs concept)"
+ ],
+ "pred_revised": 1,
+ "pred_revised_targets": [
+  "1.2.48 (Verification by translation — prove the model, and the translator is trusted): the held scroll's claim is that verifying real code proceeds by translating the code into a model and trusting the translator. This paper verifies the artifact itself — the unmodified compiled binary, read against a formal semantics of its instruction set — so the translator leaves the trusted path and the semantics and specification carry the trust instead. The paper's headline (machine-code level, unmodified code) is a re-reading of the held concept's central sentence, priced as one revision under the P008/P011 shape: the paper measures the held concept's own variable — where the trust sits — on new ground."
+ ],
+ "pred_axis": false,
+ "pred_axis_reason": "No new axis. The dimension the paper works — machine-checked proof produced by AI agents with the kernel as arbiter — is cluster Q's whole ground (Paper 014), and formal verification of real code is held since Study S002 (1.2.48). The paper's centre of gravity is the union of those two held territories at industrial scale, with a level shift (source to machine code) inside the verification dimension. A level shift inside a held dimension is cluster growth, not a dimension the model had no slot for. The flip risk is named: if the reading finds that an executable semantics of a real instruction set, with the binary as a first-class object of proof, is a layer nothing in the model sat on (the Paper 007 sense of axis), the call could go the other way; on the abstract, the framework describes itself in the held vocabulary (Lean, kernel, proof), and the call is priced no.",
+ "pred_ni": 0.0532,
+ "pred_ni_formula": "(11 + 0.5*1) / (205 + 11) = 11.5/216 = 0.0532",
+ "pred_links_internal": 11,
+ "pred_links_cross_cluster": 6,
+ "pred_links_total": 17,
+ "pred_links_note": "Inside priced by the pairwise-debts law the detection list named at Paper 016 (an abstract shows the concepts, not the debts they owe each other): eleven new concepts landing in and around the densest held cluster (Q, twenty concepts) weave to each other and to the cluster's standing members — the kernel (1.2.41), the standard of solved (1.2.157), the engine room (1.2.156) — at roughly one debt each. Across: to 1.2.48's home ground (the verification-by-translation wing), to cluster V (proof as craft — the same Lean from the learner's seat), to the kernel's home cluster, to the harness/agent ground the framework's division of labour stands on, to the foundations. Inside has been under-read three papers running; the price leans into the law rather than repeating the miss.",
+ "pred_questions_opened": 3,
+ "pred_questions_closed": 0,
+ "pred_oracle_after_pct": 80,
+ "pred_oracle_range": [
+  70,
+  90
+ ],
+ "pred_oracle_direction": "up",
+ "pred_oracle_note": "Charter band applied as written: NI 0.0532 < 0.20 with no axis opening commands +~10, from about 70 to about 80, range 70-90. No caution discount and no streak-chasing (the Papers 013-016 lesson cuts both ways: the exact landings came from applying the band plainly, and the band is the whole of the reasoning here — the paper lands deep inside the sampled stream's centre, Lean and proving and agents, so coverage of the sampled territory genuinely grows by the band's standard step).",
+ "expected_impact": "Cluster Q grows an industrial wing: the proving vein leaves the competition hall for the production binary, the trust question moves from the translator to the specification, and the model gains its first verified deployed system — coverage up by the standard step, no new dimension.",
+ "confidence": "Medium. The shape calls rest on the map read in full (cluster Q's twenty concepts, 1.2.41, 1.2.48, 1.2.156, 1.2.157): the no-axis call and the Oracle band are the firmest lines. The count carries the systems-paper grain risk in both directions — split risk (the prover team resolving into named roles; the four properties standing separately) against the named fold risks (the two protocol parts landing as one; kernel-gated acceptance folding into the prover team; the trusted base folding into the specification concept). The revision line is the riskiest on the page: five of the quest's first seven foretold revisions were phantoms, and this one is priced anyway because the paper's headline is a claim about where trust sits, which is 1.2.48's own variable — the P008/P011 shape, named as such at the seal."
+}
