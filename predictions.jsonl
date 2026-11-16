@@ -689,3 +689,66 @@
  "author_check": "Twenty-third check of the register, clean: no evidence found (record at 32.1.6). One adjacency recorded as adjacency, not a tie: the paper spends Aristotle (Paper 014) as a method tool, and its author co-authored the interpolation proof the paper bounds."
 }
 
+{
+ "quest": "thirst-for-knowledge",
+ "phase": "BEFORE",
+ "paper": "023",
+ "date": "2026-11-16",
+ "protocol": "evaluation-preregistration.md (RATIFIED 2026-11-14) — sample paper 3 of 12, stratum: cron (2 of 5)",
+ "arxiv_id": "2611.17884",
+ "arxiv_version": "v1",
+ "title": "HOL in HOL: mechanized soundness, completeness and consistency, with and without infinity",
+ "authors": [
+  "Christoph Benzmüller",
+  "Daniel Kirchner"
+ ],
+ "primary_category": "math.LO",
+ "listing": "arXiv math/new, listings for Monday 16 November 2026 — new submission #117 of 265 (554 total entries); submitted to arXiv 13 Nov 2026. Scan record: scans/2026-11-16.md.",
+ "concepts_before": 302,
+ "concepts_before_source": "Post-Study-S014 state: concepts 1.2.1-1.2.302 (clusters A-Z, AA-AF), registry 860 entries (True 392 / Unknown 461 / False 0 / Fiction 7); Restructure Pass #15 fired at S014, next at Paper 025 or 320 concepts.",
+ "skim_basis": "Title + abstract ONLY, read blind via the arXiv API before any full-text access. Abstract, plainly: Church's simple theory of types (HOL), formalized as a deep embedding in Isabelle/HOL with Henkin semantics and a natural-deduction calculus, certifies things about a copy of itself in two tiers. Tier one: plain Isabelle/HOL certifies the logic without an axiom of infinity, by a standard model with one individual. Tier two: the logic with a Dedekind-style axiom of infinity is certified only in Isabelle/HOL extended by a large enough set-theoretic universe. The formalization adds Henkin completeness over Harrison's self-verification of HOL Light, giving compactness and model existence on tier one. Two ways of adding infinity are compared: the first-order sentences 'at least n individuals' (each with a finite model) versus the single Dedekind axiom (no finite model); in the calculus the axiom is strictly stronger — it derives each sentence, they do not derive it — witnessed by a countable Henkin model where every sentence holds and the axiom fails, its function domain too sparse for an injective non-surjective self-map. On tier two the universe serves one purpose only: proving the Dedekind axiom consistent; everything after, even the countable Henkin model of the axiom, is in plain Isabelle/HOL. The universe is Harrison-style, realized in Paulson's ZFC_in_HOL with every type's domain in V_{omega+omega}; with it, full classical HOL with infinity and relational choice is consistent relative to set theory. 23 pages; AFP entries HOL_in_HOL_Deep and HOL_in_HOL_Deep_Infinity_ZFC (Isabelle2026).",
+ "pred_new": 8,
+ "pred_new_interval_80": [
+  5,
+  11
+ ],
+ "pred_new_concepts": [
+  "HOL in HOL — a logic deep-embedded in a copy of itself: Church's simple theory of types as an object inside Isabelle/HOL, with Henkin semantics and a natural-deduction calculus (the title object)",
+  "the two tiers of self-certification — what plain Isabelle/HOL can certify about the embedded logic versus what needs the universe-extended system; the boundary between the tiers as a priced line (the paper's centre)",
+  "Henkin completeness of the embedded logic — the semantics matches the calculus exactly, with compactness and model existence on tier one (the stated addition over Harrison's self-verification)",
+  "the one-individual standard model — the trivial model that certifies the no-infinity tier in plain Isabelle/HOL",
+  "two infinities — the sentence scheme ('at least n individuals', each finitely satisfiable) versus the single Dedekind axiom (no finite model), and the axiom's strict strength over the scheme in the calculus (split rule candidate: the paper uses the two apart throughout, as rival ways to add infinity)",
+  "the sparse Henkin model — the countable Henkin model witnessing the separation: every infinity sentence holds, the Dedekind axiom fails, the function domain too sparse for an injective non-surjective self-map",
+  "the universe as a single-purpose tool — the Harrison-style universe (Paulson's ZFC_in_HOL, domains in V_{omega+omega}) spent on exactly one job, the consistency of the Dedekind axiom; everything downstream returns to plain Isabelle/HOL",
+  "consistency relative to set theory — full classical HOL with infinity and relational choice, certified consistent relative to set theory on tier two (the paper's outer claim)"
+ ],
+ "pred_revised": 1,
+ "pred_revised_targets": [
+  "1.2.47 — Consistency: the empty claim stays empty (cluster F)"
+ ],
+ "pred_revised_note": "One revision priced under the protocol's revision rule: the held consistency concept (1.2.47) states consistency as the empty claim staying empty, priced on kernel ground. This paper prices a consistency that is relative and tiered — a logic's consistency certified inside another system, one tier unaided and one only with a universe — which changes the words a reader must put on what the held scroll's claim covers. Risk noted: the filing may instead stand the tiered consistency beside the held scroll as a new concept (a parallel price, per the P018 lesson), in which case revised lands at 0 and new at 9; the interval carries both.",
+ "pred_axis_prob": 0.12,
+ "pred_axis_reason": "Against the protocol's axis rule: (a) self-certification of a logic is arguably a kind of quantity the model holds no slot for — that argues up; (b) but the paper is received on held ground without re-reading any held concept merely to receive it: proof kernels (F), logics held as objects with priced properties (S), kernel-checked proving (Q, W) are its home kinds, and its new concepts are built from held kinds (embedding, semantics, calculus, model, consistency); (c) its bridges are shared machinery (a proof assistant formalizing a logic, Henkin models, set-theoretic universes), not analogies of shape. A cluster extension on the proving continent, not an axis. Residual 0.12 for the filing judging a logic certifying itself a new kind of quantity in the model's terms.",
+ "pred_ni": 0.0274,
+ "pred_ni_interval_80": [
+  0.016,
+  0.037
+ ],
+ "pred_ni_formula": "point: (8 + 0.5*1) / (302 + 8) = 8.5/310 = 0.0274; interval from the count interval: 5/307 = 0.0163 to (11 + 0.5)/313 = 0.0367",
+ "pred_links_total": 14,
+ "pred_links_internal": 9,
+ "pred_links_cross_cluster": 5,
+ "pred_links_note": "Internal: the new concepts wire among themselves (the embedding to its tiers, the tiers to the models that certify them, the two infinities to the model that separates them, the universe to the one job it is spent on). Cross: toward cluster F (the proof kernel, 1.2.41, and the consistency scroll, 1.2.47), toward cluster S (a logic held as an object, its properties priced), toward cluster Q (theorem proving formalized), toward cluster W (the verified artifact), and one toward the foundations (Henkin semantics / type theory ground). Internal density has been under-read in most scored papers; the risk is again to the high side.",
+ "pred_questions_opened": 2,
+ "pred_questions_closed": 0,
+ "pred_questions_note": "Likely shapes: where exactly the tier boundary sits for other additions to the object logic (choice is already priced in on tier two — what else crosses?); and whether a self-certification priced in tiers changes what the tracker's own kernel cluster may claim — can the proving continent certify its own consistency story the same way, and at which tier?",
+ "pred_oracle_after_pct": 62,
+ "pred_oracle_range": [
+  55,
+  70
+ ],
+ "pred_oracle_direction": "hold",
+ "pred_oracle_note": "LEDGER BOOKKEEPING ONLY — under the ratified protocol the Oracle is not evidence and enters no criterion. Recorded because the charter requires the statement: on the revised binning-reliability measure (Will, 2026-11-14) the value stands at ~62% (55-70) since Paper 022; no gate is expected to move on this paper (it exercises True/Unknown binning on held ground; False stays unexercised, Fiction untouched), so the ledger holds at ~62% (55-70). The pre-revision band rule is retained as history only and sets nothing here.",
+ "expected_impact": "A certification boundary lands on the proving continent: the tracker gains a priced line between what a logic can certify about a copy of itself unaided and what needs a universe bought from set theory — and a worked separation, two infinities priced apart by one sparse model.",
+ "confidence": "medium — the abstract is unusually enumerative about its tiers and its witness, which prices the spine; the spread risk is the filing grain on the tier boundary (a concept, or the frame of the chapter) and on the revision call at 1.2.47, both priced into the interval."
+}
