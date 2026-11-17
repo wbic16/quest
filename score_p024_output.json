@@ -1,0 +1,100 @@
+{
+ "paper": "024",
+ "sample": "5 of 12",
+ "stratum": "cron (3 of 5)",
+ "cluster_filed": "O extended",
+ "concepts_before": 327,
+ "sealed": {
+  "ni": 0.0239,
+  "ni_interval_80": [
+   0.015,
+   0.035
+  ],
+  "ni_derivation": "NI point and interval computed from the sealed counts by the Index's definition: 8/335; [5/332, 12/339] recorded rounded as [0.015, 0.035]",
+  "new": 8,
+  "new_interval_80": [
+   5,
+   12
+  ],
+  "revised": 0,
+  "axis_prob": 0.05,
+  "links_internal": 7,
+  "links_cross": 4
+ },
+ "headline": {
+  "actual_ni": 0.0466,
+  "ni_abs_error": 0.0228,
+  "ni_interval_covered": false,
+  "new_signed_error": 8,
+  "new_abs_error": 8,
+  "new_interval_covered": false,
+  "revised_hit": true,
+  "axis_brier": 0.0025,
+  "links_in_error": 7,
+  "links_cross_error": 2
+ },
+ "sensitivity_fold": {
+  "actual_ni": 0.0354,
+  "ni_abs_error": 0.0115,
+  "ni_interval_covered": false,
+  "new_signed_error": 4,
+  "new_abs_error": 4,
+  "new_interval_covered": true,
+  "revised_hit": true,
+  "axis_brier": 0.0025,
+  "links_in_error": 4,
+  "links_cross_error": 2
+ },
+ "nulls": {
+  "N1": {
+   "ni": 0.05,
+   "ni_abs_error": 0.0034,
+   "new": 17.21,
+   "new_abs_error": 1.2105,
+   "axis_p": 0.05,
+   "axis_brier": 0.0025
+  },
+  "N2": {
+   "ni": 0.0598,
+   "ni_abs_error": 0.0131,
+   "new": 10.27,
+   "new_abs_error": 5.7333,
+   "axis_p": 0.2667,
+   "axis_brier": 0.0711,
+   "basis": "expanding mean of past actuals (Papers 008-021, 023) computed from the log"
+  },
+  "N3": {
+   "ni": 0.0514,
+   "new": 7.25,
+   "ni_abs_error": 0.0048,
+   "new_abs_error": 8.75,
+   "axis_p": 0.25,
+   "axis_brier": 0.0625,
+   "src": "cluster O past mean over the scored Papers 010, 012, 013, 018 (this paper extends cluster O)",
+   "basis": "same-cluster mean of past actuals computed from the log"
+  }
+ },
+ "seed_check": {
+  "expanding_mean_ni_p008_p023": 0.0598,
+  "expanding_mean_count_p008_p023": 10.2667,
+  "cluster_O_mean_ni": 0.0514,
+  "cluster_O_mean_count": 7.25,
+  "cluster_O_papers": [
+   "010",
+   "012",
+   "013",
+   "018"
+  ],
+  "past_axis_openings": "4 of 15"
+ },
+ "rolling10_abs_ni_error_after_p024": 0.0202,
+ "ledger_bookkeeping": {
+  "prior": 62,
+  "range": [
+   55,
+   70
+  ],
+  "after": 62,
+  "note": "LEDGER BOOKKEEPING ONLY under the ratified protocol: on the revised binning-reliability measure the value stands at ~62% (55-70) since 2026-11-14; no gate moved on this paper (the refuted guarantee was never held by the tracker, so the False gate is unexercised; one claim carried True by house verification), so the ledger holds. The Oracle enters no score and no criterion."
+ }
+}

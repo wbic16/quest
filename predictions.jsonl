@@ -892,3 +892,128 @@
  "author_check": "Thirtieth check of the register, clean: no evidence found (record at 39.1.6). Two adjacencies recorded as adjacencies, not ties: the LogiKEy methodology the first author leads is certified by this paper's first tier; the paper's disclosure names Anthropic's Claude as a drafting tool under author direction — a shared substrate, not a connection."
 }
 {"quest": "thirst-for-knowledge", "phase": "BEFORE", "paper": "024", "date": "2026-11-17", "protocol": "evaluation-preregistration.md (RATIFIED 2026-11-14) — sample paper 5 of 12, stratum: cron (3 of 5). Slot note: slot 3 (Paper 022, fiction, Will-posted) carries no seal or score; scored papers so far: 020, 021, 023.", "arxiv_id": "2611.21509", "arxiv_version": "v1", "title": "Almost Controlled: The FDR of Benjamini-Hochberg on Weighted Conformal p-Values", "authors": ["Ryan Lim"], "primary_category": "stat.ME (cross-listed to math.ST)", "listing": "arXiv math/new, listings for Tuesday 17 November 2026 — cross-list entry [836] of 1387 total entries (713 new submissions); submitted to arXiv 16 Nov 2026. Scan record: scans/2026-11-17.md.", "concepts_before": 327, "concepts_before_source": "Post-Study-S015 state: concepts 1.2.1-1.2.327 (clusters A-AH), registry 913 entries (True 411 / Unknown 495 / False 0 / Fiction 7); Restructure Pass #16 fired at S015, next at Paper 025 or 340 concepts; questions open to Q126; foundations to 1.3.281.", "skim_basis": "Title + abstract ONLY, read blind via the arXiv API before any full-text access. Abstract, plainly: weighted conformal p-values generalize conformal inference to covariate shift; one use passes them to the Benjamini-Hochberg (BH) procedure, to select test units or detect outliers. Weighted conformal p-values may not be positively dependent, so whether BH still controls the false discovery rate (FDR) in finite samples is open. Based on experiments it appears to, but the paper proves it doesn't: two counterexamples, certified in exact rational arithmetic, where FDR exceeds its target level q. The size of the failure is priced: with n calibration points, m test units and weight ratio B, the relative excess FDR/q - 1 is bounded by a function of n, m, B and q of order sqrt(Bm/(nq)) when Bm/(nq) is small, for every configuration with B <= n and every n. The order can be reached when multiple non-null test units share a common threshold: in a Poisson-limit model that configuration's excess is c(q) sqrt(Bm/(nq)) to first order, and for some fixed distributions the excess decays only like n^{-1/2}. If every test unit is null, the excess is O(B/n) at fixed m, and in certain configurations grows linearly with m. The bound is then turned into practice two ways: a lowered BH level with proved finite-sample control, and a much less conservative rule of thumb that covers every worst case found but provides no guarantee. 55 pages, 3 figures, 1 table; main text 10 pages, full proofs in appendices.", "pred_new": 8, "pred_new_interval_80": [5, 12], "pred_new_concepts": ["the weighted conformal p-value — a conformal p-value reweighted for covariate shift by the likelihood-ratio weight (the paper's object)", "the BH procedure as priced here — Benjamini-Hochberg applied to conformal p-values for selection / outlier detection, its FDR guarantee the claim under test (the procedure as an object with a priced guarantee)", "the failure itself — FDR is not controlled: two counterexamples, certified in exact rational arithmetic, where FDR exceeds the target q (the paper's centre; the counterexamples as one concept — a pair used together as one witness, split rule watched at filing)", "the shared threshold — the configuration that makes the excess reachable: multiple non-null test units sharing a common threshold (the mechanism, named and used at several points: bound sharpness, the Poisson limit, the fixed-distribution decay)", "the excess bound — the relative excess FDR/q - 1 priced by a function of n, m, B, q of order sqrt(Bm/(nq)) when Bm/(nq) is small (the paper's main quantitative result)", "the Poisson-limit sharpness — the bound's order attained: excess c(q) sqrt(Bm/(nq)) to first order in the Poisson-limit model, with fixed distributions whose excess decays only like n^{-1/2} (the bound is the right price, not a loose one)", "the all-null regime — every test unit null: excess O(B/n) at fixed m, growing linearly with m in certain configurations (a separately stated regime of the same failure)", "the lowered BH level — the bound turned back into a procedure: run BH at a lowered level and finite-sample FDR control is proved again (the repair)", "the rule of thumb — the less conservative practical level: covers every worst case the author could find, carries no guarantee (used apart from the lowered level everywhere — one proved, one not — so split under the split rule)"], "pred_new_note": "Nine named candidates for eight predicted concepts: the count prices one fold among them — most likely the Poisson-limit sharpness folding into the excess bound (its sharpness leg), or the all-null regime folding into the bound as a case. The interval [5, 12] covers the folds running the other way (the counterexample pair splitting in two under the split rule if the reading uses them apart; the weight ratio B or the dependence failure — positive dependence failing — standing as its own concept) and the appendices' machinery surfacing load-bearing objects the abstract does not enumerate (the grain rule's standing risk).", "pred_revised": 0, "pred_revised_targets": [], "pred_revised_note": "No held scroll's claim is expected to change its words or standing: the tracker holds no conformal, BH, or FDR claim to revise (grep: no trace), and cluster O's held judges (off-policy evaluation, the own-observation effect, the specification judge) stand beside this paper's claims, not under them. A parallel new price beside a held one is a new concept, never a revision (the protocol's revision rule). Watch item, named in advance: cluster O's criterion concept (1.2.114, the ADR criterion) — if the reading reframes what a judging procedure must guarantee, that is the scroll a revision would land on; the skim prices that at unlikely.", "pred_axis_prob": 0.05, "pred_axis_note": "Axis probability 0.05. The centre of gravity is a priced guarantee inside a field the model already holds a slot for — statistics, judging from data (cluster O, founded Paper 010 and worked by Papers 012, 013, 018): (a) no field or kind of quantity appears for which the model holds no slot — a false-discovery proportion is a judging quantity of the kind O already prices; (b) the new concepts are built from held kinds (p-value, procedure, bound, counterexample); (c) its bridges are shared machinery (calibration, thresholds, dependence), not analogies of shape. Not an axis; not even a cluster founding — an extension of O onto conformal ground O had not touched.", "pred_links_internal": 7, "pred_links_cross_cluster": 4, "pred_links_note": "Internal: the new concepts wire among themselves (the p-value to the procedure that consumes it, the procedure to its failure, the failure to its mechanism and its bound, the bound to its sharpness and its repair). Cross: toward cluster O's held ground (the judging criterion and the logged-data judges the conformal judge joins), and one toward cluster G (certification in exact rational arithmetic is verification by exact computation, G's ground). Internal density has been under-read in every scored paper; the seal prices it at 7 and names it the standing high-side risk.", "pred_questions_opened": 3, "pred_questions_note": "Expected shape: whether the excess bound's constants / the lowered level can be tightened to the rule of thumb's level with a guarantee; whether the failure extends past BH to other procedures that assume positive dependence; what dependence the weighted p-values do carry that a procedure could use instead.", "pred_oracle_after_pct": 62, "pred_oracle_range": [55, 70], "pred_oracle_direction": "holds — no gate expected to move", "pred_oracle_note": "LEDGER BOOKKEEPING ONLY — under the ratified protocol the Oracle is not evidence and enters no criterion. Recorded because the charter requires the statement: on the revised binning-reliability measure (Will, 2026-11-14) the value stands at ~62% (55-70) since 2026-11-14. This paper exercises True/Unknown binning on held ground (its counterexamples file as verified True claims; the claim they refute was never held by the tracker, so no False filing arises from it and the False gate is not exercised); Fiction untouched. The ledger is expected to hold at ~62% (55-70).", "expected_impact": "Cluster O gains its first conformal ground and its first priced failure of a guarantee in daily use: a judge whose certificate does not hold, the size of the gap priced exactly, and the repair stated — the tracker's judging cluster stops being a catalogue of guarantees that work."}
+{
+ "paper": "024",
+ "phase": "after",
+ "for": "2611.21509",
+ "title": "Almost Controlled: The FDR of Benjamini-Hochberg on Weighted Conformal p-Values (Ryan Lim)",
+ "scored_at": "2026-11-17T07:26:00-06:00",
+ "scored_against_commits": [
+  "fbbc617"
+ ],
+ "closeout_note": "This AFTER record was written in the same pass as the absorption. Paper 024 is the fourth paper scored under the ratified protocol (evaluation-preregistration.md, ratified 2026-11-14), the third of the cron stratum: sharpened seal committed blind before any full-text access (fbbc617), five filing rules governing every granularity decision, the axis actual judged against criteria (a)-(c) in writing at filing (41.1.5) BEFORE the score was computed, and all scoring by script (score_p024.py; output score_p024_output.json) including the nulls N1/N2/N3 on the same paper. The canonical pass updated the tracker (narrative v37, Oracle ledger weighing labelled ledger bookkeeping under the protocol, detection list protocol entry with the running tally at four scored, concept map with the cluster O extension and the Restructure Pass #17 log, Chapter 41, Areas 1.5.1-1.5.6, Section 4 redrawn from the 947-entry registry), proved the registry in Lean, and ran the dual maintenance on the phextura shadow. One house verification stands inside the filing: the paper's global-null counterexample (Appendix F, instance (i)) was recomputed by the house in exact rational arithmetic and matched to the fraction, and its concept (1.2.330) is filed True by verification \u2014 the first verified concept carried by a scored paper of the sample. One process incident is recorded plainly in the mastery journal: the integration leg was first delegated to a subagent, which declined the brief unread on a security flag; the coordinator executed the integration directly, and no filing decision was delegated.",
+ "scan_note": "Scan of arXiv math/new for Tuesday 17 November 2026: 1,387 entries (713 new submissions); titles and abstracts read through the arXiv API for math.LO, math.ST, math.PR, math.OC, math.CT, math.DS. The shortlist of eleven with held-cluster touch counts stands in scans/2026-11-17.md; the mechanical far candidate of this scan (fewest touches, first in scan order) was 2611.20517 and no far pick was taken today. This paper was picked on cluster proximity (cluster O, the tracker's judging ground), crispness (a stated theorem and certified counterexamples in the abstract), and not being in the tracker (grep: no trace of the paper, the author, conformal, Benjamini-Hochberg, or false discovery).",
+ "concepts_before_sealed": 327,
+ "concepts_before_absorption": 327,
+ "drift_note": "No drift: sealed against concepts_before = 327 and absorption ran at 327. Base note for the shadow only: the pre-ingestion canonical is the saved prebuild copy (~/workspace/thirst-quest/prebuild/research-pre024.phext, sha256 7f88a851f7d72fa5...), converted at this pass (work/research-pre024.phextura); its Body diff against the Study S015 replay state is empty \u2014 the shadow stood exact at the S015 close, so no carried replace rides in this pass's transaction.",
+ "pred_new": 8,
+ "actual_new": 16,
+ "new_error_actual_minus_pred": 8,
+ "new_miss_note": "Under by eight \u2014 the grain miss, in the direction the seal itself flagged and still underpriced. The seal named nine candidate concepts for eight foretold, pricing one fold among them (most likely the Poisson-limit sharpness into the excess bound). The reading ran the other way on every seam: the counterexample pair is used apart in the paper (the global-null instance carries the exact-arithmetic certificate and the house's verification; the strict-selection instance carries the decoy switch's saturation) and split under the split rule; the machinery the abstract does not enumerate stood load-bearing at the reading \u2014 the covariance identity (Lemma 2, the exact form of the failure every bound then prices), the calibration-conditional reduction (Proposition 3, the paper's workhorse), the two mechanisms standing apart (Simes curvature second-order, the decoy switch first-order), the fixed-distribution excess standing apart from the Poisson-limit sharpness (a different mode of attainment, with its own certified constant), and the envelope standing apart from the deflated level it feeds. Under the recorded sensitivity folds (pair as one; Poisson model and fixed-distribution excess into the sharpness; envelope into the deflated level: 12 new), the count lands at its interval's top and the NI (0.0354) still above its top (0.035) by 0.0004: the folds close most of the miss but not the interval \u2014 the skim under-prices the grain of a theorem-dense paper whose abstract enumerates results, not machinery.",
+ "pred_revised": 0,
+ "actual_revised": 0,
+ "revised_count_hit": true,
+ "revision_target": "None foretold; the watch item named in the seal (1.2.114, the ADR criterion) was read against the paper and stands unrevised \u2014 the paper prices a judging procedure's guarantee from outside; it does not reframe what the held criterion scroll claims. No held scroll's words or standing moved.",
+ "pred_axis": false,
+ "actual_axis": false,
+ "axis_hit": true,
+ "axis_note": "Under the protocol the axis was sealed as a probability: 0.05. The judgment, written at filing (41.1.5) before any score: NO axis \u2014 (a) no field or kind of quantity appears for which the model holds no slot: a false-discovery proportion is a judging quantity of the kind cluster O already prices, and conformal calibration is a judging mechanism of held kinds; (b) the sixteen new concepts are built from held kinds (p-value, procedure, bound, counterexample, limit model) and no held concept is merely re-read \u2014 every held scroll keeps its words and standing (revisions 0); (c) the bridges are shared machinery (calibration, thresholds, dependence, exact-arithmetic certification), not analogies of shape. Extending a cluster onto untouched ground is not by itself an axis. Brier score of the sealed 0.05 against the filed actual 0: 0.0025 (script) \u2014 the best axis line of the four predictors on this paper.",
+ "pred_axis_prob": 0.05,
+ "axis_brier": 0.0025,
+ "pred_ni": 0.0239,
+ "actual_ni": 0.0466,
+ "ni_abs_error": 0.0228,
+ "ni_interval": [
+  0.015,
+  0.035
+ ],
+ "ni_interval_covered": false,
+ "new_interval": [
+  5,
+  12
+ ],
+ "new_interval_covered": false,
+ "rolling_mean_abs_ni_error": 0.0202,
+ "rolling_n": 10,
+ "pred_links_in": 7,
+ "pred_links_cross": 4,
+ "actual_links_in": 14,
+ "actual_links_cross": 6,
+ "links_note": "Inside links under by seven (7 foretold, 14 counted): the new concepts wire among themselves at twice the foretold density \u2014 the p-value to the procedure, the procedure to both counterexamples, the counterexamples to the identity and the mechanisms, the bound to its sharpness in two modes, the envelope to the deflation it feeds. The seal's own note named internal density the standing high-side risk; fourth scored paper running, the risk is the record. Cross links over by two (4 foretold, 6 counted): the p-value to O's off-policy judge (1.2.110) and to the ADR criterion (1.2.114), both counterexamples to the exact-verification ground (1.2.48), the covariance identity to the specification judge (1.2.57), and the decoy switch to the own-observation effect (1.2.121) \u2014 the last two kinships the skim did not name.",
+ "pred_questions_opened": 3,
+ "actual_questions_opened": 3,
+ "actual_questions_closed": 0,
+ "questions_note": "Q127 (the constants gap: a reduction-free upper bound, or the envelope's constants brought to the rule of thumb's level with a guarantee), Q128 (the finite-n leg: an explicit n_0 for the fixed-distribution excess, and Poisson convergence for non-null structures), Q129 (a positive-curvature condition under which BH on weighted conformal p-values does control FDR, the exact constant of Conjecture 20, and an m-free bound on the switch probability). The count landed exact (3 foretold, 3 opened) \u2014 the first exact questions line of the sample \u2014 though the shapes shifted: the seal's second shape (the failure extending past BH to other procedures assuming positive dependence) stands inside Q129's curvature question rather than apart, and its third (what dependence the weighted p-values do carry) is Q129's other half.",
+ "pred_oracle": 62,
+ "pred_oracle_range": [
+  55,
+  70
+ ],
+ "actual_oracle": 62,
+ "actual_oracle_range": [
+  55,
+  70
+ ],
+ "oracle_outcome": "LEDGER BOOKKEEPING under the ratified protocol \u2014 not a landing, not evidence: no gate moved on this paper (the guarantee this paper refutes was never held by the tracker, so the False gate is unexercised; one claim carried True by house verification; Fiction untouched), so the ledger holds at ~62% (55-70) on the revised binning-reliability measure; the Oracle enters no score and no criterion of the test.",
+ "protocol": {
+  "sample": "5 of 12 (slot 3, Paper 022, carries no seal or score)",
+  "stratum": "cron (3 of 5)",
+  "scorer": "score_p024.py (output score_p024_output.json), same pass; nulls scored by the same script on the same paper",
+  "headline": {
+   "actual_new": 16,
+   "actual_ni": 0.0466,
+   "ni_abs_error": 0.0228,
+   "count_signed_error": 8,
+   "count_abs_error": 8,
+   "ni_interval_covered": false,
+   "count_interval_covered": false,
+   "axis_brier": 0.0025,
+   "links_in_error": 7,
+   "links_cross_error": 2
+  },
+  "sensitivity": {
+   "actual_new": 12,
+   "actual_ni": 0.0354,
+   "ni_abs_error": 0.0115,
+   "count_signed_error": 4,
+   "ni_interval_covered": false,
+   "count_interval_covered": true,
+   "note": "counterexample pair as one concept; Poisson-limit model and fixed-distribution excess folded into the sharpness; envelope folded into the deflated level; links 11 internal / 6 cross"
+  },
+  "nulls": {
+   "N1_flat": {
+    "ni": 0.05,
+    "ni_abs_error": 0.0034,
+    "new_implied": 17.21,
+    "new_abs_error": 1.2105,
+    "axis_brier": 0.0025
+   },
+   "N2_expanding_mean": {
+    "ni": 0.0598,
+    "ni_abs_error": 0.0131,
+    "new": 10.27,
+    "new_abs_error": 5.7333,
+    "axis_brier": 0.0711
+   },
+   "N3_cluster_mean": {
+    "ni": 0.0514,
+    "ni_abs_error": 0.0048,
+    "new": 7.25,
+    "new_abs_error": 8.75,
+    "axis_brier": 0.0625,
+    "basis": "cluster O mean over scored Papers 010, 012, 013, 018"
+   }
+  },
+  "running_tally": "Four papers scored of the twelve slots (020, 021, 023, 024). Index misses: skim 0.0187, 0.0109, 0.0169, 0.0228 against the flat rule's 0.0037, 0.0128, 0.0057, 0.0034 \u2014 the skim stands behind the flat rule on the Index on three of four. Index interval coverage 0 of 4; count interval coverage 1 of 4 (sensitivity filing would cover this paper's count). Axis: no axis-positive paper yet in the sample; the axis part stands untested, as the protocol provides."
+ },
+ "hits": "Axis: judged no in writing at filing on the rule's three grounds; the filed actual agrees; Brier 0.0025 on the sealed 0.05, the best axis line of the four predictors. Revisions exact (0 foretold, 0 taken; the named watch item read and left standing). Questions count exact (3 and 3), the first of the sample. Cluster-proximity call right in kind: an extension of O, no founding, no axis \u2014 the seal's structural read of the paper was correct on every line except the grain.",
+ "misses": "Concept count under by eight (8 foretold, 16 filed) with both intervals missed (NI 0.0466 above 0.035; count 16 above 12) \u2014 and the miss only partly closes under the recorded folds (12 new, NI 0.0354, still above its top by 0.0004). Inside links under by seven, cross over by two. The flat rule N1 beat the skim on the Index (0.0034 against 0.0228) and the count (1.21 against 8) of this paper, tying the axis; the cluster-mean rule N3 also beat the skim on the Index (0.0048). Where the estimate was wrong: the skim priced the abstract's enumerated results; the filing is priced by the paper's machinery, which the abstract does not enumerate \u2014 one fold was priced where the reading found none, and four seams the seal did not name (identity, reduction, mechanisms apart, attainment in two modes) each took a scroll.",
+ "standings_changes": "343 canonical concepts (1.2.328-1.2.343, cluster O extended onto conformal ground); foundations 182 (1.3.282-1.3.287 added); coined words 115 (1.3.288-1.3.290 added); questions open to Q129; state machines 135 (114 stated, 21 inferred); standoff companions 40; narrative at v37",
+ "cluster": "O extended (1.2.328-1.2.343) \u2014 the judging cluster's first conformal ground and its first priced failure of a guarantee in daily use; neighbours: O's own held judges (1.2.110, 1.2.114, 1.2.57, 1.2.121) and the exact-verification ground (1.2.48) under both counterexamples",
+ "restructure": "Restructure Pass #17 FIRED in this taking-in (the 340-concept trigger crossed, 327 to 343): all 343 concepts reviewed; merges none (1.2.337 into 1.2.338, 1.2.341 into 1.2.342, and 1.2.330 into 1.2.334 weighed and declined, each pair used apart in the paper; twin-check 1.2.335 against 1.2.121 run \u2014 a mechanism of this failure against a priced effect of logged data, no twin); splits and endings none; no standing moved. Next pass due at Paper 025 or 360 concepts. Logged at 1.1.5.",
+ "state_machines": "5 drawn in Chapter 41, all stated: the BH step-up procedure (41.1.2), the calibration-conditional machine (41.1.2), the decoy switch (41.1.3), the exact-certificate engine (41.1.3), the deflation solver (41.1.3); tracker total 135 (114 stated, 21 inferred)",
+ "registry": "947 entries over research.phext sha256 8826c8388fc392a362a4b6b7d04981744ddf70ad56719d8d47609b106f955a4a (final build; the registry was drawn from the Phase-A build 796d935bf0825b47276facee42e64018d7b15d2b9f356f0f9d5ca23da98352e0, 947 scrolls, before the Section 4 redraw and the detection entry \u2014 same scrolls, same standings) \u2014 True 422 (344 by stipulation, 78 verified), Unknown 518 (450 by attribution, 41 by synthesis, 25 open, 2 by estimate), False 0, Fiction 7; totality exact (scrolls == entries); Singular residual 0 (11 eponyms and 69 coined words declared this pass)",
+ "lean_proof": "Mvo registry re-proved over all 947 entries at aletheia-core: fresh project ~/research-tracker-epistemic-p024 (splice verified 780 -> 947 entry lines inside the currentRegistry def before building; BUILD_EXIT=0, AXIOM_EXIT=0) and standing ~/mvo-epistemic refreshed and rebuilt the same way (splice 913 -> 947; STANDING_BUILD_EXIT=0, STANDING_AXIOM_EXIT=0); currentRegistry_accurate holds, depending on propext only; no sorry anywhere",
+ "phextura_shadow": "native transaction over an exact base (base-sync at this pass: pre-ingestion canonical saved before ingestion, work/research-pre024.phextura; its Body delta vs the S015 replay state is empty): 34 inserts, 14 replaces, 0 removes; 994/994 compared scrolls identical to the direct conversion of the post-024 tracker; NI from the transaction log 0.04664723032069971 == canonical 16/343; validate.py GREEN (char accounting ok, L2 failures 0, checksum ok, no bad warrant targets)",
+ "author_check": "Thirty-second check of the register, clean: no evidence found (record at 41.1.6). The reference list was read entire \u2014 statistics and conformal inference throughout, no phext, CYOA, SBOR, or Mirrorborn source; the full text searched for the phext terms with zero hits; Will's Twitter archive searched for the author's name with zero hits; a web search for the author found no phext connection. No adjacency recorded."
+}
