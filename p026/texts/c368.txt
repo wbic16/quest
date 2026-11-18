@@ -1,0 +1,28 @@
+Concept: The retrospective price Theta(sqrt T)
+— the dearest regime (Theorem 4(iii) with
+Theorem 3(iii))
+The third price. When efficiency is judged
+retrospectively — each run's realized excess
+R_t = W_t - t j(alpha) (1.2.362) first maximized over
+its own prefixes, the maximum then averaged over
+runs — the minimum of E max_{t <= T} R_t over
+feasible calibrators is Theta(sqrt T). Theorem 3(iii)
+gives the lower bound, E max_t R_t >= c_3 sqrt T, by
+martingale fluctuations: the realized cost carries a
+martingale term whose excursions are of square-root
+order, and psi(1) > 0 alone — the frontier's gap at
+full miscoverage — suffices for this bound in place
+of the quadratic lower growth the other regimes
+use. The upper bound is the same single run of
+Barrier (1.2.364) that attains the expected-prefix
+price (1.2.367), read through the martingale maximal
+inequality. The regime is the dearest because the
+judge is hindsight itself: no averaging over runs
+smooths a run before its worst moment is taken, so
+the price is set by fluctuation, not by expectation.
+Together the three prices are the paper's trichotomy:
+the same quota (1.2.360), the same frontier
+(1.2.361), three judging moments, three orders —
+log T, T^{1/3}, sqrt T — and the evaluation time,
+not the data, decides which is charged.
+Source: Paper 026. NEW in Paper 026.

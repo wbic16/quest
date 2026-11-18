@@ -1,0 +1,72 @@
+# Paper 026 — the results map
+
+Each claim of the paper, in its standing here.
+Attributed to Paper 026 unless a check is named. No
+claim of this paper was recomputed or re-proved by
+the house; the paper's numbers are its own
+simulations and numerical optimizations, filed
+attributed (43.1.5).
+
+- Hard cumulative coverage is feasible only at a
+  price: the minimum cumulative excess set size is
+  Theta(log T) terminal, Theta(T^{1/3})
+  expected-prefix and adaptive stopping,
+  Theta(sqrt T) retrospective, under Assumptions 1-2
+  and quadratic lower growth of psi (Theorem 4;
+  Table 1). [Unknown — attributed]
+- The decomposition R_T = lambda E G_T + E sum
+  psi(p_t) + E sum eps_t holds for every policy under
+  Assumption 1, all three terms nonnegative for
+  feasible policies (Theorem 1). [Unknown —
+  attributed]
+- Counting attains the terminal order, ends at
+  M_T = b_T exactly, and carries the entropy account
+  K_T = log [1 / P_alpha(A_T)] = O(log T)
+  (section 4.2). [Unknown — attributed]
+- Barrier attains the expected-prefix and
+  retrospective orders in one horizon-free run, its
+  width L_t = 4 + ceil(t^{1/3}) balancing the slack
+  bound against the sum of L_t^{-2} (sections 4.2,
+  4.3). [Unknown — attributed]
+- Empirical ranks implement any requested q_t from
+  past scores alone with the exact requested law and
+  conditional variance at most 1 / (4t); estimation
+  adds at most c_+ h_T / 4 = O(log T) (Theorem 2).
+  [Unknown — attributed]
+- The lower bounds of Theorem 3: c_1 log T - c_0
+  terminal; c_2 T^{1/3} - 1 expected-prefix;
+  c_3 sqrt T retrospective, the last under
+  psi(1) > 0 alone. [Unknown — attributed]
+- Fixed-step ACI satisfies the quota only with the
+  allowance k_gamma = ceil(alpha / gamma + 1 - alpha)
+  and pays Omega(T^{1/3}) expected-prefix cost;
+  allowances o(T^{1/3}) cannot improve the order
+  (section 4.6, Appendices H and I). [Unknown —
+  attributed]
+- The quota guard ensures feasibility under drift
+  with immediate labels; fixed label delay preserves
+  all rates; N stationary periods cost
+  O(N^{2/3} T^{1/3}) (sections 4.6, 5; Appendix I).
+  [Unknown — attributed]
+- Experiments, continuous model: Counting near the
+  numerical terminal optimum with high concealed
+  prefix costs; at T = 16,380 the numerical
+  expected-prefix optimum in [5.6547, 5.6598], the
+  default Barrier at 18.926 (slack contribution
+  18.043), a width variant at 11.484; estimation
+  adding 0.141 / 0.144 against the 0.643 bound
+  (section 5). [Unknown — attributed]
+- Experiments, learned scores: Assumption 2 not
+  verifiable on California Housing; target gaps and
+  their 95% upper bounds as at 43.1.3; unguarded ACI
+  over quota in every run by up to 12 errors, the
+  guard exact at +2.9% / +4.1% mean length, Barrier
+  ahead of guarded ACI by 1.33% / 1.83% (1.68% /
+  2.21% matched ranks). [Unknown — attributed]
+- NOT established, filed as the paper files them:
+  the three rates under drifting distributions or a
+  nonstationary frontier; sharp constants inside the
+  three Theta orders; certification of Assumption 2
+  for learned scores. These stand open at 43.2.2 as
+  Q134-Q136, with the paper's section 6 limitations
+  as their ground.

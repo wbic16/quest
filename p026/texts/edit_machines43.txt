@@ -1,0 +1,31 @@
+CHAPTER 43 (Paper 026 — a budget enforced on every
+stream; four stated in the paper)
+M1 — the Counting controller. States: the pairs
+(t, M_{t-1}) with the completion counts H_t(m).
+Moves: read H_t(M_{t-1}) and H_t(M_{t-1} + 1) and
+request their ratio as q_t; a zero count forces the
+full set or the empty set. Rest state: the horizon,
+reached with M_T = b_T exactly. Home: 43.1.2.
+[stated]
+
+M2 — the Barrier controller. States: the slack
+G_{t-1} inside (0, L_t), L_t = 4 + ceil(t^{1/3}).
+Moves: the barrier-weighted request of Algorithm 2,
+which keeps the state inside the interval on every
+stream. No rest state: the machine runs past any
+horizon. Home: 43.1.2. [stated]
+
+M3 — the empirical-rank implementer. States: the
+sorted past scores with the round's request q_t.
+Moves: draw the rounding seed, fix J_t by randomized
+rounding of t (1 - q_t), issue the set at the J_t-th
+order statistic — empty at 0, full at t. Its
+guarantee is the issued set's miscoverage law, the
+request exactly. Home: 43.1.3. [stated]
+
+M4 — the quota guard. States: the wrapped method's
+proposal with the current count M_{t-1}. Moves: pass
+the proposal through unless one more miscoverage
+could break the budget; then issue the full set,
+the wrapped method's update still reading the
+proposal's indicator. Home: 43.1.3. [stated]

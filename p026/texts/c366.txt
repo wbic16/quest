@@ -1,0 +1,28 @@
+Concept: The terminal price Theta(log T) —
+the cheapest regime (Theorem 4(i) with Theorem 3(i))
+The first of the paper's three prices. When
+efficiency is judged at one fixed horizon T known
+in advance, the minimum constraint price (1.2.362)
+over feasible calibrators is Theta(log T). The lower
+bound is Theorem 3(i): under the quadratic lower
+growth psi(q) >= c_- (q - alpha)^2, every feasible
+policy pays R_T >= c_1 log T - c_0. Its argument is
+the feasible-path probability: independent
+Bernoulli(alpha) miscoverage indicators satisfy all
+quotas with probability only O(T^{-1/2}), while a
+feasible policy gives that event probability one;
+changing the miscoverage law that far costs
+logarithmic relative entropy, and the quadratic
+growth of psi converts the entropy into excess set
+size. The upper bound is Counting (1.2.363), whose
+own entropy account K_T is exactly that logarithm.
+The regime is the cheapest because the judge's
+question is known before the run begins: the
+controller may spend the whole budget (1.2.360) by
+the final round, ending at M_T = b_T exactly, and
+need answer for no earlier prefix. Even here the
+price is not zero and not bounded: sequential
+reliability at a known horizon still charges a
+logarithm, under i.i.d. data with the distribution
+and the population-optimal set known exactly.
+Source: Paper 026. NEW in Paper 026.

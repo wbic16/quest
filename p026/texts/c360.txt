@@ -1,0 +1,30 @@
+Concept: Hard cumulative coverage — the pathwise
+budget on miscoverages (Definition 1)
+The paper's object. An online calibrator issues one
+prediction set per round t = 1, 2, ..., choosing its
+rule from the past and from fresh independent
+randomization, and is feasible when the cumulative
+miscoverage count M_t = E_1 + ... + E_t satisfies
+M_t <= b_t = floor(alpha t) at EVERY round t, on
+every data stream and every realization of its own
+randomization — a pathwise budget, not a rate, a
+level, or a long-run average. The requirement is
+independent of the i.i.d. assumption the paper prices
+efficiency under: feasibility needs no distribution
+at all. At alpha = 0.1 the budget is zero for the
+first nine rounds, so the first nine outputs must be
+full sets on every stream; a finite size bound B on
+the outcome space is therefore essential to finite
+cost. The constraint's state variable is the
+miscoverage slack G_t = alpha t - M_t, folded in
+here as part of the concept: the slack is what the
+controllers of this filing spend and guard (1.2.363,
+1.2.364), and its expectation is the first term of
+the price's decomposition (1.2.362). The budget does
+not imply M_t / t tends to alpha, conditional
+coverage, or rolling-window coverage; it is strictly
+a running ceiling. Filed beside cluster O's held
+coverage ground (1.2.328): the p-value's coverage is
+a probability over a draw; this is a ceiling over a
+path.
+Source: Paper 026. NEW in Paper 026.

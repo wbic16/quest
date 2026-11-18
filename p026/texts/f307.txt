@@ -1,0 +1,12 @@
+Foundation: supporting line of a convex curve
+A line that touches a convex curve at one point and
+lies nowhere above it: the curve rides on or above
+the line everywhere. At a point where the curve has
+a slope, the supporting line is the tangent there;
+at a corner, a range of slopes supports it. The gap
+between the curve and its supporting line at another
+point prices the curve's bending away from straight —
+the gap function psi of the frontier (1.2.361) is
+exactly such a gap.
+Builds on: convex; line; tangent.
+Source: Paper 026.

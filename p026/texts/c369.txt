@@ -1,0 +1,31 @@
+Concept: The quota guard and guarded ACI —
+feasibility bought around an existing method
+The paper's bridge to practice. Adaptive conformal
+inference (ACI; Gibbs and Candes) with fixed step
+gamma updates a working level by gamma (alpha - E_t)
+each round; the paper prices it exactly (its
+Proposition 3, Appendix I): on every stream ACI
+satisfies M_t <= b_t + k_gamma, with the allowance
+k_gamma = ceil(alpha / gamma + 1 - alpha) — it meets
+a quota only with that allowance, never the hard
+budget (1.2.360) itself, and under the lower-bound
+assumptions its expected-prefix cost is
+Omega(T^{1/3}); allowances of order o(T^{1/3}) cannot
+improve that order (Appendix H), and with population
+thresholds its excess cost is asymptotically linear
+in T. The quota guard is the repair: a wrapper that
+returns the full set whenever one more miscoverage
+could violate the quota, whatever the wrapped method
+proposes. The guard makes any method feasible —
+under drift included, with immediate labels — at a
+measured price: in the paper's learned-score
+experiments unguarded ACI exceeds the quota in every
+run, by up to 12 errors, and the guard removes every
+violation at +2.9% (Ridge) and +4.1% (Extra Trees)
+mean length, against which Barrier (1.2.364) still
+wins by 1.33% and 1.83% of mean length (1.68% and
+2.21% with matched empirical ranks, 1.2.365).
+Delayed labels by a fixed d rounds preserve all
+three prices; restarting over N stationary periods
+costs O(N^{2/3} T^{1/3}) of expected-prefix price.
+Source: Paper 026. NEW in Paper 026.

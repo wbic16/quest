@@ -1,0 +1,13 @@
+Foundation: insertion rank
+The place a new number takes among numbers already
+held: the insertion rank of S_t among the first t
+scores is 1 plus the count of earlier scores strictly
+below it. When the scores are independent draws from
+one continuous distribution, symmetry makes the new
+score's insertion rank uniform on {1, ..., t} — each
+place equally likely, whatever the distribution is.
+That uniformity, needing no knowledge of the
+distribution, is the engine of the empirical-rank
+implementation (1.2.365).
+Builds on: rank; uniform distribution.
+Source: Paper 026.

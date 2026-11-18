@@ -1,0 +1,13 @@
+Foundation: prediction set (a set-valued rule)
+A rule C that assigns to each feature x a set C(x)
+of outcomes — the set issued as the prediction at x.
+A round miscovers when the true outcome falls
+outside the issued set. The family C of available
+rules is fixed before deployment; a calibrator's
+round-by-round work is choosing which member of the
+family to issue. Set size is measured by a fixed
+measure mu on the outcome space, and the full set —
+the whole outcome space — is the member that can
+never miscover.
+Builds on: set; function.
+Source: Paper 026.

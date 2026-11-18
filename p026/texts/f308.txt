@@ -1,0 +1,12 @@
+Foundation: stopping time
+A rule for ending a run whose decision at each round
+uses only what has been observed up to that round:
+whether to stop now may depend on the past, never on
+the future. 'Stop when the miscoverage count first
+reaches a prescribed level, or at T' is a stopping
+time; 'stop at the round where the realized cost was
+largest' is not — that choice reads the whole run.
+The paper's adaptive-stopping criterion prices cost
+at stopping times (1.2.367).
+Builds on: sequence; observation.
+Source: Paper 026.

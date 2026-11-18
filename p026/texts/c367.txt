@@ -1,0 +1,28 @@
+Concept: The expected-prefix price
+Theta(T^{1/3}) — the middle regime (Theorem 4(ii))
+The second price. When efficiency is judged at
+every fixed prefix in expectation — the criterion
+max over t <= T of R_t, each R_t first averaged over
+runs — the minimum constraint price is
+Theta(T^{1/3}). Theorem 3(ii) gives the lower bound,
+max_t R_t >= c_2 T^{1/3} - 1, by a disjoint-windows
+argument that covers arbitrary history-dependent
+policies: inside each window, fluctuations demand
+either banked slack or reduced miscoverage
+probabilities, and summing the demand over disjoint
+windows forces the cube-root order. The upper bound
+is one horizon-free run of Barrier (1.2.364), whose
+width schedule is the balance of exactly those two
+costs. Folded into this concept, as the paper folds
+it: adaptive stopping pays the same order — the
+supremum over stopping times (1.3.308) of E R_tau is
+also Theta(T^{1/3}), because at a bounded stopping
+time the martingale term of the realized
+decomposition has expectation zero, leaving the
+slack and the accumulated nonnegative terms to price
+the stopped run as a prefix. The regime is dearer
+than the terminal one (1.2.366) by the price of
+ignorance of the judging moment: slack must be kept
+against every prefix at once, and kept slack is the
+decomposition's first term (1.2.362).
+Source: Paper 026. NEW in Paper 026.

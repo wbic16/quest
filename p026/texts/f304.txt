@@ -1,0 +1,12 @@
+Foundation: nonconformity score
+A fixed function s(x, y) that prices how badly a
+candidate outcome y conforms to what a model expects
+at a feature x: small where y sits well with x, large
+where it does not. A threshold tau turns the score
+into a prediction set (1.3.305), the outcomes with
+s(x, y) <= tau. The score is chosen from training
+data and then held fixed while it is used; the
+paper's online protocol prices everything downstream
+of that fixing.
+Builds on: function; threshold.
+Source: Paper 026.

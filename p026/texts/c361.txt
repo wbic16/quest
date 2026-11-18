@@ -1,0 +1,34 @@
+Concept: The coverage-efficiency frontier j(q) —
+the population benchmark the constraint is priced
+against
+For a fixed family C of prediction-set rules and a
+distribution D, let m_D(C) be a rule's population
+miscoverage probability and V_D(C) its expected set
+size under a size measure mu. Allowing randomized
+rules — mixtures pi over C — the frontier is
+j(q) = min over mixtures at miscoverage exactly q of
+the expected size: the cheapest expected size at
+which miscoverage q can be bought inside the family.
+Randomization makes j convex and nonincreasing.
+Choose lambda >= 0 with j(q) >= j(alpha) - lambda
+(q - alpha) for all q — a supporting line of the
+convex curve at the target alpha (1.3.307); when j
+is differentiable at alpha, lambda = -j'(alpha). The
+gap function psi(q) = j(q) - j(alpha) + lambda
+(q - alpha) >= 0 measures how far the frontier rides
+above that line, with psi(alpha) = 0; psi is the
+curvature the whole pricing turns on, folded in here
+with the line it is measured from. The frontier is
+the benchmark of the constraint price (1.2.362):
+T j(alpha) is what T rounds would cost with no
+pathwise constraint at all. A foundation-level
+condition rides on this concept and on 1.2.362: the
+paper's Assumption 2, filed in the formal core
+(43.1.2) — the threshold family's size above the
+supporting line is at most c_+ (m_D(C_tau) - alpha)^2,
+which requires target efficiency, h(alpha) = j(alpha)
+for the family's own size curve h; a uniform additive
+gap Delta in that bound adds T Delta to the price,
+and a gap measured at alpha alone, without the
+uniform bound, is insufficient.
+Source: Paper 026. NEW in Paper 026.

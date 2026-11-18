@@ -1,0 +1,92 @@
+# Paper 026 — the formal core: implementation,
+lower bounds, optimal rates, and the experiments
+
+IMPLEMENTATION (section 4.3; concept 1.2.365).
+Theorem 2 stands at 1.2.365: exact requested law,
+conditional variance at most 1 / (4t), estimation
+adding at most c_+ h_T / 4 to the price. Combined
+with the controllers' own accounts it gives
+R_T = O(log T) for Counting and max_t R_t =
+O(T^{1/3}) for one infinite run of Barrier, and the
+martingale maximal inequality on the realized
+decomposition gives E max_t R_t = O(sqrt T) for the
+same run; none of the upper bounds needs the
+quadratic lower growth or knowledge of D, F, j,
+lambda or c_+.
+
+LOWER BOUNDS (section 4.4; concepts 1.2.366-
+1.2.368). Theorem 3, under Assumption 1 and
+psi(q) >= c_- (q - alpha)^2 with c_- > 0: (i)
+R_T >= c_1 log T - c_0, by relative entropy against
+the feasible-path event, whose Bernoulli(alpha)
+probability is O(T^{-1/2}); (ii) max_t R_t >=
+c_2 T^{1/3} - 1, by summing fluctuation demands over
+disjoint windows; (iii) E max_t R_t >= c_3 sqrt T,
+by martingale fluctuations, for which psi(1) > 0
+suffices. The bounds hold even with knowledge of D
+and T, without score continuity and without
+Assumption 2.
+
+OPTIMAL RATES (section 4.5). Theorem 4 assembles
+the trichotomy of Table 1 of the paper: terminal
+Theta(log T), attained by Counting; expected-prefix
+Theta(T^{1/3}), attained by Barrier; retrospective
+Theta(sqrt T), attained by the same Barrier run;
+adaptive stopping Theta(T^{1/3}) folded into the
+prefix regime (1.2.367), by the vanishing
+expectation of the decomposition's martingale term
+at a bounded stopping time (1.3.308). Appendix H
+extends the prefix result to a fixed initial
+allowance, and allowances o(T^{1/3}) leave the order
+standing.
+
+BEYOND THE ORACLE (section 4.6; concept 1.2.369).
+Fixed-step ACI meets the quota only with the
+allowance k_gamma and pays Omega(T^{1/3}) of
+expected-prefix cost; the quota guard restores
+feasibility under drift with immediate labels.
+Fixed delay d in the labels preserves all rates;
+restarting over N stationary periods costs
+O(N^{2/3} T^{1/3}).
+
+THE EXPERIMENTS (section 5). In the continuous
+model, Counting tracks the numerical terminal
+optimum while concealing high prefix costs — its
+terminal efficiency does not persist through the run
+(the paper's Corollary 1). At T = 16,380 the
+numerical expected-prefix optimum lies in
+[5.6547, 5.6598]; the default Barrier costs 18.926,
+about 3.34 times the optimum's upper bound, of
+which Theorem 1 attributes 18.043 to slack; a width
+variant costs 11.484. Threshold estimation at the
+same horizon adds 0.141 (Counting) and 0.144
+(Barrier) against a 0.643 bound. On California
+Housing with learned scores (Ridge, Extra Trees)
+Assumption 2 cannot be verified: empirical target
+gaps run 0 to 0.00293 (Ridge) and 0.000033 to
+0.00183 (Extra Trees), while simultaneous 95% upper
+bounds on the target gap of 0.158-0.175 cannot
+certify the T^{-2/3} gap a T^{1/3} contribution
+would need. Unguarded ACI exceeds the quota in
+every run, by up to 12 errors; the guard removes
+all violations at +2.9% / +4.1% mean length; Barrier
+beats guarded ACI by 1.33% / 1.83% of mean length,
+1.68% / 2.21% with matched empirical ranks.
+
+STATE MACHINES IN THIS PART. The empirical-rank
+implementer: states are the sorted past scores with
+the round's request q_t; the move draws the rounding
+seed, fixes J_t by randomized rounding of
+t (1 - q_t), and issues the set at the J_t-th order
+statistic (empty at 0, full at t); the machine's
+guarantee is distributional — the issued set's
+miscoverage law is the request exactly. Stated in
+the paper (its section 4.2, Algorithm 3, and
+Theorem 2). The quota guard: states are the wrapped
+method's proposal with the current count M_{t-1};
+the move passes the proposal through unless one
+more miscoverage could break the budget, in which
+case the machine issues the full set and the wrapped
+method's own update still reads the proposal's
+indicator. Stated in the paper (its sections 4.6
+and 5).

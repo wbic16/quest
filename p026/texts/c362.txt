@@ -1,0 +1,33 @@
+Concept: The constraint price and its
+decomposition (Theorem 1)
+The paper's currency. Over a horizon of T rounds the
+constraint price of a calibrator A is
+R_T = E W_T - T j(alpha), the expected cumulative
+set size minus the unconstrained population
+benchmark of the frontier (1.2.361); the price of
+the constraint itself is the infimum over feasible
+calibrators (1.2.360). Theorem 1 decomposes the
+price of EVERY policy exactly, under the paper's
+Assumption 1: R_T = lambda E G_T + E sum_t psi(p_t)
++ E sum_t eps_t, where p_t is the round's conditional
+miscoverage probability given the past, eps_t is the
+round's expected size above the frontier at its own
+miscoverage, j(p_t), G_T is the terminal slack
+(1.2.360), and psi is the frontier's gap above its
+supporting line (1.2.361). The three terms read:
+slack kept unused at the horizon; curvature paid for
+letting p_t wander from alpha; size paid above the
+frontier itself. All three are nonnegative for a
+feasible policy, so small slack alone does not make
+a small price — the decomposition is the instrument
+by which every later claim of the paper is audited:
+the lower bounds (1.2.366-1.2.368) lower-bound its
+terms, the controllers (1.2.363, 1.2.364) are priced
+through it, and the experiments read their costs off
+it (at T = 16,380 the default Barrier's expected-
+prefix cost of 18.926 carries a slack contribution
+of 18.043 by this identity). The realized form
+R_t = W_t - t j(alpha), priced path by path, is the
+quantity the retrospective regime (1.2.368) takes
+its maximum of.
+Source: Paper 026. NEW in Paper 026.

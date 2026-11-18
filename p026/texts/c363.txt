@@ -1,0 +1,32 @@
+Concept: Counting — feasible-path conditioning
+(Algorithm 1)
+The terminal regime's controller. Counting knows
+the horizon T and prices the budget (1.2.360) by
+conditioning on feasibility itself: let A_T be the
+set of binary miscoverage paths that satisfy every
+quota and end with M_T = b_T exactly, and let
+H_t(m) count the feasible completions of the
+remaining rounds after t rounds with m miscoverages,
+computed once by backward recursion from
+H_T(b_T) = 1. At round t the controller requests
+the miscoverage probability q_t = the fraction of
+feasible completions, counted by H_t, in which
+E_t = 1; when only one indicator admits a completion,
+a full-set or empty-set map forces it. Under
+continuous i.i.d. scores every path of A_T is
+equally likely, so Counting is exactly the law of T
+independent Bernoulli(alpha) indicators conditioned
+on A_T. Its price accounting runs through relative
+entropy: K_T = sum_t E kl(q_t || alpha)
+= log [1 / P_alpha(A_T)] = O(log T), and since
+kl(q || alpha) >= 2 (q - alpha)^2, the squared
+deviations of its requests from alpha sum to at
+most K_T / 2 — the input the decomposition
+(1.2.362) prices at the terminal order (1.2.366).
+The count table costs O(T + alpha T^2) operations.
+Counting is rerun for each announced horizon, and
+its low terminal cost conceals high costs at earlier
+prefixes — the paper's Corollary 1 point, priced at
+43.1.3. It enforces the budget on every stream and
+ends with the budget exactly spent.
+Source: Paper 026. NEW in Paper 026.

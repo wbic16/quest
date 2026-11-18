@@ -1,0 +1,30 @@
+Concept: Barrier — the t^{1/3} barrier
+controller (Algorithm 2)
+The horizon-free controller. Barrier knows no T;
+its whole state is the miscoverage slack G_{t-1}
+(1.2.360). At round t it sets the width
+L_t = 4 + ceil(t^{1/3}) and the barrier
+Phi_t(z) = z (L_t - z) on 0 < z < L_t, zero outside,
+and requests q_t as the Phi_t-weighted share of the
+two possible next slacks, G_{t-1} + alpha (no
+miscoverage) against G_{t-1} + alpha - 1
+(miscoverage), weighted by (1 - alpha) and alpha
+respectively. Near zero slack the barrier favours
+larger sets, guarding the quota; near L_t it favours
+smaller sets, refusing to bank slack it does not
+need; a zero weight forces a full-set or empty-set
+map. The construction keeps 0 < G_t < L_t on every
+stream, so lambda L_t bounds the slack term of the
+decomposition (1.2.362) at every prefix, while the
+potential comparison prices the squared deviations
+of its requests at O(1 + log L_T + sum_t L_t^{-2}).
+The width L_t of order t^{1/3} is the balance point
+of those two costs — the slack bound L_T and the
+sum of L_t^{-2} are both of order T^{1/3} — and one
+infinite run of Barrier attains both the expected-
+prefix price (1.2.367) and the retrospective price
+(1.2.368). Barrier stores only G_t and t. Its
+finite-horizon constants are another matter: at
+T = 16,380 the default width costs about 3.34 times
+the numerical expected-prefix optimum (Q135).
+Source: Paper 026. NEW in Paper 026.
