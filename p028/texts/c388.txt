@@ -1,0 +1,26 @@
+
+
+Concept: the dimension split — where quadratic
+convexity supplies its own quadratic bound, and
+where one must be assumed beside it Both
+convergence theorems divide at n = 8. For n >=
+8, quadratic convexity with kappa = 14/5 itself
+gives |A|^2 < (4/3n) |H|^2 (Section 2 of the
+paper), the quadratic control the curvature
+estimates spend, and no second hypothesis is
+needed. Below the split the bound does not
+follow, and each theorem assumes its own: the
+closed theorem, for 5 <= n <= 7, assumes |A|^2 <
+c_n |H|^2 with c_n = 3(n+1)/(2n(n+2)); the free
+boundary theorem, for 4 <= n <= 7, assumes |A|^2
+< (4/3n) |H|^2. Below the theorems' floors the
+picture changes again: for 2 <= n <= 4 the
+additional pinching of the closed theorem
+coincides with strict Andrews-Baker pinching, so
+no new statement is made there. Filed as its own
+concept under the grain rule: the split is a
+load-bearing clause of both stated theorems, not
+a remark — each side of it carries a different
+hypothesis, and the low dimensions it leaves out
+stand as Q141. Source: Paper 028. NEW in Paper
+028.

@@ -1,0 +1,28 @@
+
+
+Concept: free-boundary convergence — quadratic
+convexity rounds a free boundary submanifold to
+a hemisphere in one determined plane Theorem 1.3
+of the paper. Let the flow be the maximal smooth
+spherical free boundary flow (1.2.389) of a
+compact connected manifold, n >= 4, m >= 2, with
+F_eps > 0 initially and, for 4 <= n <= 7, |A|^2
+< (4/3n)|H|^2 initially (the split at 1.2.388).
+Then F_eps > 0 is preserved (1.2.386), T is
+finite, the flow contracts to a point q on the
+supporting sphere, and (F - q)/sqrt(2n(T-t))
+converges in C^infinity up to the free boundary
+to the unit round hemisphere {x in V: |x| = 1,
+<x, q> <= 0} in a fixed (n+1)-dimensional linear
+subspace V containing q/R — one plane,
+determined by the flow, not by the blowup
+sequence: Section 8 classifies the ancient
+limits as shrinking round hemispheres (Lynch-
+Nguyen rigidity, by reflection) and the
+quantitative planarity estimate (1.2.392)
+controls the plane's drift near extinction. The
+authors state it as the first such convergence
+theorem for spherical free boundary flow in
+arbitrary codimension; the one-dimensional
+analogue is their own [20]. Source: Paper 028.
+NEW in Paper 028.

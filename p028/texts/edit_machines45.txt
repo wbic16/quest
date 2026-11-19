@@ -1,0 +1,49 @@
+
+
+CHAPTER 45 (Paper 028 — a sign the flow keeps;
+three stated in the paper, one inferred) M1 —
+the first-zero preservation machine. States: the
+values of F_eps along a mean curvature flow,
+interior points first. Moves: suppose a first
+zero arrives; at it, the reaction terms and the
+gradient terms of the evolution are estimated
+apart, and at kappa = 14/5 their sum has the
+sign the tensor maximum principle forbids at a
+first zero — so no first zero arrives, and the
+state F_eps > 0 is invariant. Rest states: none
+reached in finite time; the machine's output is
+the invariance itself. Home: 45.1.3. [stated]
+
+M2 — the boundary exclusion machine. States: an
+upper support for F_eps at a boundary point of a
+spherical free boundary flow. Moves: compute the
+support's conormal derivative from the spherical
+conormal identities; the sign excludes a first
+zero on the boundary, so the preservation
+machine's state survives contact with the wall.
+Fixed data: the sphere's radius and the identity
+mu = F/R. Home: 45.1.3. [stated]
+
+M3 — the rescaling-to-ancient-limit machine.
+States: a flow near its finite extinction time,
+rescaled at the running maximum of |H|. Moves:
+rescale, take smooth limits (up to the boundary
+in the free theatre), classify the ancient limit
+— shrinking round spheres closed, shrinking
+round hemispheres at the boundary — then return:
+global convergence, a late-time restart under
+critical pinching, and the planarity control
+that makes the limiting plane one plane. Rest
+states: the round point and the round
+hemisphere. Home: 45.1.3. [stated]
+
+M4 — the corrected-derivative machine. States:
+the curvature derivatives nabla A and nabla^2 A
+along a free boundary flow. Moves: correct each
+derivative by an auxiliary quantity whose
+boundary behaviour the conormal identities
+control, until the corrected quantity satisfies
+a maximum principle up to the boundary; read the
+bound back off the correction. Rest state: the
+estimates themselves, consumed by the blowup
+machine. Home: 45.1.3. [inferred]

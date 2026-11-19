@@ -1,0 +1,21 @@
+
+
+Foundation: mean curvature flow A smooth one-
+parameter family of immersions F(., t): M^n ->
+R^{n+m} moving by its mean curvature vector: d_t
+F = Delta_{g(t)} F = H, where g(t) is the
+induced metric and H the trace of the second
+fundamental form. It is the gradient flow of the
+area functional: along a closed flow, d/dt Area
+= - integral |H|^2, so area is spent at the rate
+the curvature prescribes. The flow exists
+smoothly on a maximal interval [0, T); the
+questions the tracker prices are what curvature
+information survives the flow, and what shape
+stands at T. Special trajectories: hypersurfaces
+standing still (H = 0, the minimal ones), and
+the self-similar ones — shrinkers, expanders
+(1.2.372) — that solve the flow by scaling.
+Builds on: mean curvature and the second
+fundamental form (1.3.309); smooth submanifold
+(1.3.310). Source: Paper 028.

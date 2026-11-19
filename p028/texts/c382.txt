@@ -1,0 +1,25 @@
+
+
+Concept: quadratic convexity — the paper's
+curvature condition, priced by the quantity
+F_eps For kappa > 0 and eps >= 0, with nu =
+H/|H| the principal normal where |H| > 0, h =
+<A, nu> the second fundamental form in that
+direction, lambda_1 the smallest eigenvalue of
+h, and A^- the part of A orthogonal to nu: F_eps
+= |H| lambda_1 - (n-1)/2 (lambda_1^2 + |A^-|^2)
++ kappa [ (1/(n-1) - eps) |H|^2 - |A|^2 ].
+Quadratic convexity is F_eps > 0, read as
+positivity of |H|^2 F_eps, extended continuously
+by zero where H = 0. The condition combines
+quantitative convexity in the mean curvature
+direction (the lambda_1 terms) with control of
+the full second fundamental form (the pinching
+bracket). Both theorems of the paper run at
+kappa = 14/5, a value the preservation estimates
+force. The founding concept of this paper's
+filing: cluster AJ's held conditions price
+entropy, a global quantity; this one is
+pointwise and algebraic, a condition on the
+curvature tensor at a point. Source: Paper 028.
+NEW in Paper 028.

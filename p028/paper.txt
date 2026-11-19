@@ -1,0 +1,2529 @@
+ 
+
+ Quadratic Convexity for Closed and Free Boundary High Codimension Mean Curvature Flow 
+
+ Skip to main content 
+
+ Report GitHub Issue 
+ × 
+
+ Title: 
+
+ Content selection saved. Describe the issue below: 
+
+ Description: 
+
+ Submit without GitHub 
+ Submit in GitHub 
+
+ Why HTML? 
+
+ Report Issue 
+
+ Back to Abstract 
+
+ Download PDF 
+
+ Contents 
+
+ Reading mode 
+
+ Colour theme 
+
+ Abstract. 
+ 1 Introduction 
+ 2 Notation and Algebraic Pinching Estimates 
+
+ 2.1 Algebraic consequences of the pinching 
+
+ 3 Curvature Preservation 
+
+ 3.1 Interior preservation 
+ 3.2 Estimates at a zero of F ε F_{\varepsilon} and choice of κ \kappa 
+ 3.3 Reaction terms 
+ 3.4 Gradient terms 
+ 3.5 Completion of proof of Lemma 
+ 3.6 Preservation and convergence for closed flows 
+
+ 4 Quadratic Pinching 
+ 5 Planarity 
+ 6 Gradient Estimates 
+
+ 6.1 The first derivative correction 
+ 6.2 The first derivative estimate 
+ 6.3 The second derivative correction 
+ 6.4 The second derivative estimate 
+
+ 7 Boundary Proof 
+
+ 7.1 Boundary derivative lemma 
+ 7.2 Preservation of quadratic convexity 
+
+ 8 Free Boundary Convergence 
+
+ 8.1 Classification of ancient limits 
+ 8.2 Convergence to a round hemisphere 
+
+ A Compactness and continuation for spherical free boundary flow 
+ References 
+
+ License: arXiv.org perpetual non-exclusive license
+
+arXiv:2611.24246v1 [math.DG] 18 Nov 2026 
+
+ Quadratic Convexity for Closed and Free Boundary High Codimension Mean Curvature Flow 
+
+ Huy The Nguyen
+
+ Address:  School of Mathematical Sciences
+ Queen Mary University of London
+ Mile End Road
+ London E1 4NS
+
+ Email address: h.nguyen@qmul.ac.uk 
+
+ and 
+ Artemis A. Vogiatzi
+
+ Address:  Copenhagen Centre for Geometry and Topology
+ University of Copenhagen
+ Universitetsparken 5, 2100 København, Danmark
+
+ Email address: aav@math.ku.dk 
+
+ Abstract. 
+
+ We introduce quadratic convexity for mean curvature flow in high codimension. It combines quantitative convexity in the mean curvature direction with control of the full second fundamental form. Strict Andrews–Baker quadratic pinching implies quadratic convexity, while the new inequality also admits curvature tensors beyond the critical quadratic ratio. 
+
+ For compact connected closed submanifolds of dimension n ≥ 5 n\geq 5 , we prove preservation of quadratic convexity and convergence in finite time to a round point. For compact connected submanifolds of dimension n ≥ 4 n\geq 4 with spherical free boundary, we prove preservation and convergence to a round hemisphere in a uniquely determined ( n + 1 ) (n+1) -plane. To our knowledge, this is the first such convergence theorem for spherical free boundary MCF in arbitrary codimension. The closed theorem requires additional quadratic pinching for 5 ≤ n ≤ 7 5\leq n\leq 7 , and the free boundary theorem for 4 ≤ n ≤ 7 4\leq n\leq 7 . For n ≥ 8 n\geq 8 , the necessary quadratic bound follows from quadratic convexity. 
+
+ We also establish preservation of ordinary quadratic pinching | A | 2 ≤ c ​ | H | 2 |A|^{2}\leq c|H|^{2} under spherical free boundary flow for n ≥ 2 n\geq 2 and 9 8 ​ n ≤ c ≤ 4 3 ​ n \frac{9}{8n}\leq c\leq\frac{4}{3n} , including both endpoints. 
+
+ Contents 
+
+ 1 Introduction 
+ 2 Notation and Algebraic Pinching Estimates 
+ 3 Curvature Preservation 
+ 4 Quadratic Pinching 
+ 5 Planarity 
+ 6 Gradient Estimates 
+ 7 Boundary Proof 
+ 8 Free Boundary Convergence 
+ A Compactness and continuation for spherical free boundary flow 
+ References 
+
+ 1. Introduction 
+
+ Mean curvature flow (MCF) is the gradient descent flow of area functional. Given a smooth immersion F 0 : M n → ℝ n + m F_{0}\colon M^{n}\to\mathbb{R}^{n+m} , a one parameter family of immersions F ⁡ ( ⋅ , t ) F(\cdot,t) satisfies 
+
+ ∂ t F = Δ g ⁡ ( t ) ​ F = H , F ⁡ ( ⋅ , 0 ) = F 0 , \displaystyle\partial_{t}F=\Delta_{g(t)}F=H,\quad F(\cdot,0)=F_{0}, 
+
+ where g ⁡ ( t ) g(t) is the induced metric and H = tr g ⁡ ( t ) ⁡ A H=\tr_{g(t)}A is the mean curvature vector. For a closed immersion the first variation gives 
+
+ d d ​ t ​ Area ⁡ ( M t ) \displaystyle\frac{d}{dt}\operatorname{Area}(M_{t}) 
+ = − ∫ M t | H | 2 d μ t . \displaystyle=-\int_{M_{t}}|H|^{2}\,d\mu_{t}. 
+
+ which shows that the area decreases along the flow. The eventual shape of the submanifold near a singularity depends on what curvature information can be preserved during the flow. 
+
+ In his seminal work, Huisken [ 11 ] showed that convexity is preserved by the flow. In fact he showed that a smooth, compact, uniformly convex hypersurface without boundary remains convex under MCF and contracts to a point in finite time. After rescaling, the hypersurfaces converge smoothly to a round sphere. 
+
+ In higher codimension the second fundamental form takes values in a vector valued normal bundle. Its components in different normal directions interact in the curvature evolution, making preservation more difficult to establish. Andrews–Baker [ 1 , Theorem 1] discovered a quadratic condition on the norm of the second fundamental form that is preserved. In dimensions n ≥ 4 n\geq 4 , they showed that 
+
+ | A | 2 \displaystyle|A|^{2} 
+ ≤ 1 n − 1 ​ | H | 2 \displaystyle\leq\frac{1}{n-1}|H|^{2} 
+
+ is preserved by MCF of a compact connected submanifold without boundary whose mean curvature vector is initially nowhere zero. The flow contracts to a point in finite time, and the rescaled immersions converge to a round sphere in an ( n + 1 ) (n+1) -plane. 
+
+ More recently, Chow [ 4 ] obtained convergence to a round point for closed flows in dimensions n ≥ 10 n\geq 10 under tensorial curvature conditions extending classical scalar pinching. 
+
+ The free boundary problem provides a natural setting in which to seek an analogue of these convergence results. Here the boundary of the evolving submanifold lies on a fixed supporting hypersurface, which it meets orthogonally. This condition eliminates the boundary term in the first variation of area, so the evolution remains its gradient flow. In codimension one, Stahl established existence and regularity for this problem [ 22 ] and proved that compact convex hypersurfaces with spherical free boundary contract to a point in finite time, with hemispherical singularity models [ 23 ] . His result provides the free boundary counterpart of Huisken’s theorem. 
+
+ The subsequent development of the hypersurface theory has given a detailed understanding of curvature estimates and boundary singularities. Buckland [ 3 ] established a boundary monotonicity formula and studied singularity formation. Edelen [ 5 ] extended the Huisken–Sinestrari convexity estimates to free boundary flow and gave another proof of asymptotic umbilicity for convex flows with spherical boundary. More recently, Edelen–Haslhofer–Ivaki–Zhu [ 7 ] developed the regularity and structure theory for free boundary flow of mean convex hypersurfaces. In higher codimension, Evans–Lambert–Wood [ 8 ] proved convergence for equivariant Lagrangian discs under mixed Dirichlet and Neumann boundary conditions. 
+
+ Our purpose is twofold: to introduce quadratic convexity as an extension of the Andrews–Baker condition for closed submanifolds, and to establish a corresponding convergence theorem with spherical free boundary in arbitrary codimension. The latter is a principal contribution of this paper. To our knowledge, this is the first theorem to establish convergence to a round hemisphere for submanifolds of arbitrary codimension satisfying a curvature pinching condition and meeting a fixed sphere orthogonally along their boundary. Under the initial curvature assumptions of Theorem  1.3 , in dimensions n ≥ 4 n\geq 4 , the flow contracts in finite time to a point on the supporting sphere. The rescaled immersions converge smoothly, including at the boundary, to a round hemisphere in a uniquely determined ( n + 1 ) (n+1) -dimensional linear subspace. 
+
+ Passing from hypersurfaces to higher codimension requires a curvature condition that controls the interaction between different normal components and is compatible with the free boundary geometry. Quadratic convexity combines quantitative convexity in the mean curvature direction with control of the remaining components of the second fundamental form. Its preservation uses both the interior evolution and the spherical conormal identities. Ordinary quadratic pinching illustrates why this boundary compatibility matters: although it is preserved in a substantial range, the boundary calculation imposes a lower bound on the pinching coefficient which excludes the critical Andrews–Baker coefficient in sufficiently high dimensions. 
+
+ This additional requirement can be seen in the quadratic pinching calculation. For free boundary on a sphere of radius R R , let P = | A | 2 − c ​ | H | 2 P=|A|^{2}-c|H|^{2} and denote the outward unit conormal by μ \mu . The boundary identity ( 4.3 ) gives 
+
+ R 2 ​ ∂ μ P \displaystyle\frac{R}{2}\,\partial_{\mu}P 
+ = − P − n ​ | A μ ​ μ − 3 2 ​ n ​ H | 2 + ( 9 4 ​ n − 2 ​ c ) ​ | H | 2 . \displaystyle=-P-n\left|A_{\mu\mu}-\frac{3}{2n}H\right|^{2}+\left(\frac{9}{4n}-2c\right)|H|^{2}. 
+
+ Together with the interior evolution, this identity gives preservation of P ≤ 0 P\leq 0 for n ≥ 2 n\geq 2 and 9 8 ​ n ≤ c ≤ 4 3 ​ n \frac{9}{8n}\leq c\leq\frac{4}{3n} , including both endpoints. The critical Andrews–Baker coefficient 1 n − 1 \frac{1}{n-1} lies in this interval for 4 ≤ n ≤ 9 4\leq n\leq 9 . In dimensions n ≥ 10 n\geq 10 it falls below the lower endpoint, and the boundary identity no longer gives the sign required at P = 0 P=0 . The coarser bound with c = 4 3 ​ n c=\frac{4}{3n} remains available, but it permits the round cylinder 𝕊 n − 1 × ℝ \mathbb{S}^{n-1}\times\mathbb{R} . 
+
+ For a hypersurface, weak convexity is equivalent to nonnegativity of the smallest principal curvature, with the normal chosen in the mean curvature direction wherever | H | > 0 |H|>0 . In high codimension, the mean curvature vector also selects a normal direction. Set ν = H / | H | \nu=H/|H| and decompose A = h ​ ν + A − A=h\nu+A^{-} , where h = ⟨ A , ν ⟩ h=\langle A,\nu\rangle . If λ 1 \lambda_{1} is the smallest eigenvalue of h h , then λ 1 ≥ 0 \lambda_{1}\geq 0 expresses convexity in the mean curvature direction. 
+
+ Convexity in the principal normal direction alone does not force convergence to a round point. For n ≥ 4 n\geq 4 and 0 < r < 1 0<r<1 , the compact products M r = 𝕊 n − 1 ​ ( r ) × 𝕊 1 ​ ( 1 ) ⊂ ℝ n + 2 M_{r}=\mathbb{S}^{n-1}(r)\times\mathbb{S}^{1}(1)\subset\mathbb{R}^{n+2} satisfy 
+
+ | H | 2 \displaystyle|H|^{2} 
+ = ( n − 1 ) 2 r 2 + 1 , | A | 2 = n − 1 r 2 + 1 , \displaystyle=\frac{(n-1)^{2}}{r^{2}}+1,\qquad|A|^{2}=\frac{n-1}{r^{2}}+1, 
+
+ λ 1 \displaystyle\lambda_{1} 
+ = 1 | H | , λ 2 = ⋯ = λ n = n − 1 r 2 ​ | H | . \displaystyle=\frac{1}{|H|},\qquad\lambda_{2}=\cdots=\lambda_{n}=\frac{n-1}{r^{2}|H|}. 
+
+ Thus h h is positive definite, but their MCF is 
+
+ M r ​ ( t ) \displaystyle M_{r}(t) 
+ = 𝕊 n − 1 ​ ( r 2 − 2 ​ ( n − 1 ) ​ t ) × 𝕊 1 ​ ( 1 − 2 ​ t ) , 0 ≤ t < r 2 2 ​ ( n − 1 ) . \displaystyle=\mathbb{S}^{n-1}\!\left(\sqrt{r^{2}-2(n-1)t}\right)\times\mathbb{S}^{1}\!\left(\sqrt{1-2t}\right),\qquad 0\leq t<\frac{r^{2}}{2(n-1)}. 
+
+ At the first singular time it collapses onto a circle of positive radius, rather than to a round point. 
+
+ The spherical boundary identities give a reason to use λ 1 \lambda_{1} directly. At a boundary point where | H | > 0 |H|>0 , h ≥ 0 h\geq 0 and λ 1 = 0 \lambda_{1}=0 , the vanishing of h a ​ μ h_{a\mu} allows us to choose a unit null eigenvector e e tangent to ∂ M \partial M or equal to μ \mu . Since ∇ μ ⟂ ν = 0 \nabla_{\mu}^{\perp}\nu=0 , the identities of Section 4 give 
+
+ R ⁡ ( ∇ μ h ) ​ ( e , e ) = { h μ ​ μ ≥ 0 , e ∈ T ​ ∂ M , 2 ​ | H | > 0 , e = μ . \displaystyle R(\nabla_{\mu}h)(e,e)=\begin{cases}h_{\mu\mu}\geq 0,&e\in T\partial M,\\
+2|H|>0,&e=\mu.\end{cases} 
+
+ These are the conormal signs compatible with preservation of convexity. The interior evolution of h h also couples to the other normal components of A A , so we combine the least eigenvalue with additional curvature control. For κ > 0 \kappa>0 and ε ≥ 0 \varepsilon\geq 0 , define the quadratic convexity quantity 
+
+ (1.1) 
+
+ F ε \displaystyle F_{\varepsilon} 
+ = | H | ​ λ 1 − n − 1 2 ​ ( λ 1 2 + | A − | 2 ) + κ ⁡ [ ( 1 n − 1 − ε ) ​ | H | 2 − | A | 2 ] . \displaystyle=|H|\lambda_{1}-\frac{n-1}{2}\bigl(\lambda_{1}^{2}+|A^{-}|^{2}\bigr)+\kappa\left[\left(\frac{1}{n-1}-\varepsilon\right)|H|^{2}-|A|^{2}\right]. 
+
+ We refer to F ε > 0 F_{\varepsilon}>0 as quadratic convexity. We interpret this inequality as positivity of | H | 2 ​ F ε |H|^{2}F_{\varepsilon} , extended continuously by zero where H = 0 H=0 . 
+
+ The algebraic estimates in Section 2 relate quadratic convexity to critical quadratic pinching and convexity in the mean curvature direction. At points where | H | > 0 |H|>0 , 
+
+ | A | 2 \displaystyle|A|^{2} 
+ ≤ | H | 2 n − 1 ⟹ F 0 ≥ 0 ⟹ h ≥ 0 . \displaystyle\leq\frac{|H|^{2}}{n-1}\quad\Longrightarrow\quad F_{0}\geq 0\quad\Longrightarrow\quad h\geq 0. 
+
+ The condition F 0 > 0 F_{0}>0 can hold beyond the critical quadratic ratio. The new preservation result therefore enlarges the class of curvature tensors permitted by the Andrews–Baker inequality while retaining quantitative convexity in the mean curvature direction. It still imposes more than convexity, even when A − = 0 A^{-}=0 . For example, positive definite hypersurface tensors of trace one approaching diag ⁡ ( 1 , 0 , … , 0 ) \operatorname{diag}(1,0,\ldots,0) have F 0 < 0 F_{0}<0 for n ≥ 4 n\geq 4 once they are sufficiently close to that tensor. 
+
+ The same products give a precise sharpness statement for closed flows. Since λ 2 = ⋯ = λ n \lambda_{2}=\cdots=\lambda_{n} , the sum of squares involving the remaining eigenvalues in the trace decomposition in Section 2 vanishes. Consequently, on M r M_{r} , 
+
+ F 0 \displaystyle F_{0} 
+ = − ( n − 2 ) ​ ( κ n − 1 + 1 2 ) + r 2 2 ​ ( ( n − 1 ) 2 + r 2 ) < 0 , \displaystyle=-(n-2)\left(\frac{\kappa}{n-1}+\frac{1}{2}\right)+\frac{r^{2}}{2\bigl((n-1)^{2}+r^{2}\bigr)}<0, 
+
+ F 0 | H | 2 \displaystyle\frac{F_{0}}{|H|^{2}} 
+ ⟶ 0  from below as  ​ r → 0 . \displaystyle\longrightarrow 0\quad\text{ from below as }r\to 0. 
+
+ Thus, for every δ > 0 \delta>0 , there are compact initial submanifolds that are strictly convex in the principal normal direction and satisfy F 0 > − δ ​ | H | 2 F_{0}>-\delta|H|^{2} whose flows do not converge to round points. The sign condition is therefore sharp with respect to these perturbations. Moreover, 
+
+ | A | 2 | H | 2 \displaystyle\frac{|A|^{2}}{|H|^{2}} 
+ = n − 1 + r 2 ( n − 1 ) 2 + r 2 ⟶ 1 n − 1 . \displaystyle=\frac{n-1+r^{2}}{(n-1)^{2}+r^{2}}\longrightarrow\frac{1}{n-1}. 
+
+ For 5 ≤ n ≤ 7 5\leq n\leq 7 , these examples also satisfy the additional quadratic hypothesis of Theorem 1.1 when r r is sufficiently small; in dimension four they lie outside that hypothesis. Since F ε = F 0 − κ ​ ε ​ | H | 2 F_{\varepsilon}=F_{0}-\kappa\varepsilon|H|^{2} , the inequality F ε > 0 F_{\varepsilon}>0 gives a quantitative lower bound for F 0 / | H | 2 F_{0}/|H|^{2} when ε > 0 \varepsilon>0 is fixed. This example establishes sharpness of the sign condition for closed flows, without asserting optimality of κ \kappa or a fixed ε \varepsilon , or sharpness for flows with spherical free boundary. 
+
+ On a compact initial submanifold, strict Andrews–Baker pinching implies F ε > 0 F_{\varepsilon}>0 for sufficiently small ε > 0 \varepsilon>0 (Lemma 2.1 ). For fixed ε > 0 \varepsilon>0 , quadratic convexity gives the quantitative bound 
+
+ F ε \displaystyle F_{\varepsilon} 
+ ≥ 0 ⟹ h ≥ κ ​ ε 1 + 2 ​ κ / ( n − 1 ) | H | g ( | H | > 0 ) . \displaystyle\geq 0\quad\Longrightarrow\quad h\geq\frac{\kappa\varepsilon}{1+2\kappa/(n-1)}\,|H|g\qquad(|H|>0). 
+
+ This bound excludes the round cylinder, which has λ 1 = 0 \lambda_{1}=0 . In dimensions n ≥ 8 n\geq 8 , the same condition also gives | A | 2 < 4 3 ​ n ​ | H | 2 |A|^{2}<\frac{4}{3n}|H|^{2} for κ = 14 / 5 \kappa=14/5 , providing the quadratic control used in the convergence proofs. For 4 ≤ n ≤ 7 4\leq n\leq 7 , we assume this quadratic bound separately in the theorem for flows with free boundary. 
+
+ In both theorems we work with codimension m ≥ 2 m\geq 2 and κ = 14 / 5 \kappa=14/5 in the definition of F ε F_{\varepsilon} . 
+
+ Theorem 1.1 (Convergence to a round point for closed flows) . 
+
+ Let F : M n × [ 0 , T ) → ℝ n + m F:M^{n}\times[0,T)\to\mathbb{R}^{n+m} be the maximal smooth MCF of a compact connected manifold without boundary, with n ≥ 5 n\geq 5 . 
+
+ (1) 
+
+ For n ≥ 8 n\geq 8 assume F ε > 0 F_{\varepsilon}>0 initially for a fixed ε > 0 \varepsilon>0 , sufficiently small. 
+
+ (2) 
+
+ For 5 ≤ n ≤ 7 5\leq n\leq 7 assume F ε > 0 F_{\varepsilon}>0 initially for a fixed ε > 0 \varepsilon>0 , sufficiently small and in addition that | A | 2 < c n ​ | H | 2 |A|^{2}<c_{n}|H|^{2} initially, where 
+
+ c n \displaystyle c_{n} 
+ = 3 ​ ( n + 1 ) 2 ​ n ​ ( n + 2 ) ,  for  ​ 5 ≤ n ≤ 7 . \displaystyle=\frac{3(n+1)}{2n(n+2)},\quad\text{ for }5\leq n\leq 7. 
+
+ Then F ε > 0 F_{\varepsilon}>0 is preserved, T < ∞ T<\infty , and the flow contracts to a point q ∈ ℝ n + m q\in\mathbb{R}^{n+m} . After reparametrisation, 
+
+ F ⁡ ( ⋅ , t ) − q 2 ​ n ​ ( T − t ) \displaystyle\frac{F(\cdot,t)-q}{\sqrt{2n(T-t)}} 
+
+ converges in C ∞ C^{\infty} to a parametrisation of the unit round n n -sphere in a fixed ( n + 1 ) (n+1) -dimensional linear subspace. 
+
+ Remark 1.2 . 
+
+ (1) 
+
+ In dimensions 2 ≤ n ≤ 4 2\leq n\leq 4 , the additional quadratic pinching coincides with the strict Andrews–Baker condition. Hence, convergence to a round point already follows from [ 1 , Theorem 1] and we do not include this dimension as a separate improvement. 
+
+ (2) 
+
+ The theorem also applies in codimension one. However, in this case F ε > 0 F_{\varepsilon}>0 implies strict convexity, so convergence to a round point already follows from Huisken’s theorem [ 11 ] . The novelty of our result therefore lies in higher codimension. 
+
+ Theorem 1.3 (Convergence to a round hemisphere) . 
+
+ Let F : M n × [ 0 , T ) → B ¯ R n + m F:M^{n}\times[0,T)\to\overline{B}_{R}^{n+m} , m ≥ 2 m\geq 2 , be the maximal smooth MCF of a compact connected manifold with nonempty orthogonal free boundary on 𝕊 R n + m − 1 \mathbb{S}_{R}^{n+m-1} , with n ≥ 4 n\geq 4 . Assume F ε > 0 F_{\varepsilon}>0 initially for some sufficiently small ε > 0 \varepsilon>0 . Assume in addition that | A | 2 < 4 3 ​ n ​ | H | 2 |A|^{2}<\frac{4}{3n}|H|^{2} holds initially, for 4 ≤ n ≤ 7 4\leq n\leq 7 . Then F ε > 0 F_{\varepsilon}>0 is preserved, T < ∞ T<\infty , and the flow contracts to a point q ∈ 𝕊 R n + m − 1 q\in\mathbb{S}_{R}^{n+m-1} . After reparametrisation, 
+
+ F ⁡ ( ⋅ , t ) − q 2 ​ n ​ ( T − t ) \displaystyle\frac{F(\cdot,t)-q}{\sqrt{2n(T-t)}} 
+
+ converges in C ∞ C^{\infty} up to the free boundary to a parametrisation of the unit round hemisphere 
+
+ { x ∈ V : | x | \displaystyle\{x\in V:|x| 
+ = 1 , ⟨ x , q ⟩ ≤ 0 } , \displaystyle=1,\ \langle x,q\rangle\leq 0\}, 
+
+ where V ⊂ ℝ n + m V\subset\mathbb{R}^{n+m} is a fixed ( n + 1 ) (n+1) -dimensional linear subspace containing q / R q/R . 
+
+ Remark 1.4 . 
+
+ The one-dimensional analogue of Theorem 1.3 was established in [ 20 ] for high-codimension curve shortening flow with free boundary. Under a reflected entropy bound below 2 2 , finite-time singularities have shrinking round semicircles as blow-up models. 
+
+ In Section 2 we fix the notation and establish the algebraic properties of F ε F_{\varepsilon} . We show how strict Andrews–Baker pinching implies quadratic convexity and how quadratic convexity controls the least principal curvature in the mean curvature direction. In dimensions n ≥ 8 n\geq 8 it also supplies the quadratic bound needed for the curvature estimates. In Section 3 we estimate the reaction and gradient terms at a possible first zero of F ε F_{\varepsilon} . The resulting interior differential inequality is used in both preservation arguments. For closed flows, we combine it with existing curvature estimates to prove convergence to a round point. 
+
+ In Section 4 we derive the conormal curvature identities for a spherical free boundary. These give preservation of ordinary quadratic pinching in the stated range and an additive gap under strict initial pinching, which keeps | H | |H| bounded away from zero. In Section 5 we use the sign of the conormal derivative of the planarity quotient to extend the interior planarity estimate up to the free boundary. This ensures that the component of A A orthogonal to H H disappears in curvature blowups. In Section 6 we construct corrections to the curvature derivatives that allow the maximum principle to give bounds for ∇ A \nabla A and ∇ 2 A \nabla^{2}A up to the boundary. 
+
+ In Section 7 we compute the conormal derivative of an upper support for F ε F_{\varepsilon} at a possible first zero. Its sign excludes boundary contact and completes the preservation proof. In Section 8 we use the derivative estimates to obtain smooth blowup limits up to the free boundary and prove that every limit at the extinction scale is a round hemisphere. Finally, the quantitative planarity estimate controls the change of the ambient ( n + 1 ) (n+1) -plane near extinction. This makes the limiting plane independent of the blowup sequence and gives smooth convergence of the whole rescaled flow. 
+
+ Appendix A establishes the compactness and continuation result used in the convergence proof, including the adaptations of graphical compactness and parabolic regularity to the free boundary. 
+
+ Declarations 
+
+ Funding 
+
+ The first author was financially supported by the EPSRC through the grant “Geometric Flows and the Dynamics of Phase Transitions” (EP/Y017862/1). The second author is financially supported by the Danish National Research Foundation through the Copenhagen Centre for Geometry and Topology (DNRF151). 
+
+ AI disclosure 
+
+ The authors used LLMs to assist with checking mathematical arguments and calculations, identifying relevant literature and revising the exposition. The authors take full responsibility for the mathematical content, references and final manuscript. 
+
+ 2. Notation and Algebraic Pinching Estimates 
+
+ Let F : M n × [ 0 , T ) → ℝ n + m F:M^{n}\times[0,T)\to\mathbb{R}^{n+m} be a smooth MCF, and let F t = F ⁡ ( ⋅ , t ) F_{t}=F(\cdot,t) and M t = F t ​ ( M ) M_{t}=F_{t}(M) . We write g g for the induced metric, D D for the Euclidean connection, and ∇ \nabla and ∇ ⟂ \nabla^{\perp} for the induced tangent and normal connections. Thus D X ​ Y = ∇ X Y + A ⁡ ( X , Y ) D_{X}Y=\nabla_{X}Y+A(X,Y) , H = tr g ⁡ A H=\tr_{g}A , and ∂ t g i ​ j = − 2 ​ ⟨ H , A i ​ j ⟩ \partial_{t}g_{ij}=-2\langle H,A_{ij}\rangle . We use ∇ \nabla also for the connection on covariant tensors with values in the normal bundle. In orthonormal frames, tangent indices range from 1 1 to n n and normal indices from 1 1 to m m . The symmetric matrix A α A_{\alpha} has entries A i ​ j ​ α = ⟨ A ⁡ ( e i , e j ) , ν α ⟩ A_{ij\alpha}=\langle A(e_{i},e_{j}),\nu_{\alpha}\rangle . Matrix products and inner products contract the tangent indices. 
+
+ In the operator ℒ = ∇ ∂ t − Δ \mathcal{L}=\nabla_{\partial_{t}}-\Delta , the time connection is induced by ambient orthogonal projection and preserves the metric. Here the Laplacian is the rough Laplacian. On functions, ℒ = ∂ t − Δ \mathcal{L}=\partial_{t}-\Delta . We use the evolution conventions of [ 16 , Section 2] . By Euclidean Codazzi, ( ∇ k A ) i ​ j (\nabla_{k}A)_{ij} is symmetric in the three tangent indices. 
+
+ In the decomposition along the principal normal, tr g ⁡ h = | H | \tr_{g}h=|H| , tr g ⁡ A − = 0 \tr_{g}A^{-}=0 , and | A | 2 = | h | 2 + | A − | 2 |A|^{2}=|h|^{2}+|A^{-}|^{2} . Set h ̊ = h − | H | ​ g / n \mathring{h}=h-|H|g/n and order the eigenvalues λ 1 ≤ ⋯ ≤ λ n \lambda_{1}\leq\cdots\leq\lambda_{n} of h h . In a normal frame with ν 1 = ν \nu_{1}=\nu , we have A 1 = h A_{1}=h and A α = A α − A_{\alpha}=A_{\alpha}^{-} for α > 1 \alpha>1 . For a local smooth unit tangent field e e , write F ε , e F_{\varepsilon,e} for ( 1.1 ) with λ 1 \lambda_{1} replaced by h ⁡ ( e , e ) h(e,e) . 
+
+ For spherical free boundary flow, F ⁡ ( int ⁡ M , t ) ⊂ B R n + m F(\operatorname{int}M,t)\subset B_{R}^{n+m} and F ⁡ ( ∂ M , t ) ⊂ 𝕊 R n + m − 1 F(\partial M,t)\subset\mathbb{S}_{R}^{n+m-1} . The orthogonality condition is μ = F / R \mu=F/R along ∂ M t \partial M_{t} , where μ \mu is the outward unit conormal, see [ 3 , 22 ] . In a boundary frame e n = μ e_{n}=\mu and the indices a , b , c a,b,c range from 1 1 to n − 1 n-1 . Since D e a ​ μ = e a / R D_{e_{a}}\mu=e_{a}/R , we have ∇ e a μ = e a / R \nabla_{e_{a}}\mu=e_{a}/R and A a ​ μ = 0 A_{a\mu}=0 . Under the parabolic rescaling F ~ ​ ( p , τ ) = R − 1 ​ F ​ ( p , R 2 ​ τ ) \widetilde{F}(p,\tau)=R^{-1}F(p,R^{2}\tau) , the norms of the covariant derivatives of A A scale by | ∇ k A ~ | = R k + 1 ​ | ∇ k A | |\widetilde{\nabla^{k}A}|=R^{k+1}|\nabla^{k}A| . 
+
+ 2.1. Algebraic consequences of the pinching 
+
+ Since ∑ i = 2 n λ i = | H | − λ 1 \sum_{i=2}^{n}\lambda_{i}=|H|-\lambda_{1} and | A | 2 = | A − | 2 + ∑ i = 1 n λ i 2 |A|^{2}=|A^{-}|^{2}+\sum_{i=1}^{n}\lambda_{i}^{2} , expanding the squares gives 
+
+ ∑ i = 2 n ( λ i − | H | − λ 1 n − 1 ) 2 \displaystyle\sum_{i=2}^{n}\left(\lambda_{i}-\frac{|H|-\lambda_{1}}{n-1}\right)^{2} 
+ = | A | 2 − | A − | 2 − λ 1 2 − ( | H | − λ 1 ) 2 n − 1 . \displaystyle=|A|^{2}-|A^{-}|^{2}-\lambda_{1}^{2}-\frac{(|H|-\lambda_{1})^{2}}{n-1}. 
+
+ Solving for | A − | 2 |A^{-}|^{2} and substituting into the term − ( n − 1 ) | A − | 2 / 2 -(n-1)|A^{-}|^{2}/2 in ( 1.1 ), we use 
+
+ | H | ​ λ 1 + 1 2 ​ ( | H | − λ 1 ) 2 \displaystyle|H|\lambda_{1}+\frac{1}{2}(|H|-\lambda_{1})^{2} 
+ = 1 2 ​ | H | 2 + 1 2 ​ λ 1 2 \displaystyle=\frac{1}{2}|H|^{2}+\frac{1}{2}\lambda_{1}^{2} 
+
+ to obtain 
+
+ F ε = \displaystyle F_{\varepsilon}={} 
+ ( κ + n − 1 2 ) ​ ( | H | 2 n − 1 − | A | 2 ) + 1 2 ​ λ 1 2 − κ ​ ε ​ | H | 2 \displaystyle\left(\kappa+\frac{n-1}{2}\right)\left(\frac{|H|^{2}}{n-1}-|A|^{2}\right)+\frac{1}{2}\lambda_{1}^{2}-\kappa\varepsilon|H|^{2} 
+
+ + n − 1 2 ∑ i = 2 n ( λ i − | H | − λ 1 n − 1 ) 2 . \displaystyle+\frac{n-1}{2}\sum_{i=2}^{n}\left(\lambda_{i}-\frac{|H|-\lambda_{1}}{n-1}\right)^{2}. 
+
+ Setting ε = 0 \varepsilon=0 gives the decomposition of F 0 F_{0} . The following lemma makes precise how strict Andrews–Baker pinching on a compact initial submanifold implies F ε > 0 F_{\varepsilon}>0 for sufficiently small ε > 0 \varepsilon>0 . 
+
+ Lemma 2.1 (Quadratic pinching implies quadratic convexity) . 
+
+ Let M 0 n M_{0}^{n} , n ≥ 2 n\geq 2 , be a compact immersed submanifold, and fix κ > 0 \kappa>0 . Suppose 
+
+ | A | 2 \displaystyle|A|^{2} 
+ < | H | 2 n − 1 ,  on  ​ M 0 . \displaystyle<\frac{|H|^{2}}{n-1},\qquad\text{ on }M_{0}. 
+
+ Then, there exists ε 0 > 0 \varepsilon_{0}>0 , such that F ε > 0 F_{\varepsilon}>0 , on M 0 M_{0} , for every 0 < ε ≤ ε 0 0<\varepsilon\leq\varepsilon_{0} . More generally, if only 
+
+ | A | 2 \displaystyle|A|^{2} 
+ ≤ | H | 2 n − 1 \displaystyle\leq\frac{|H|^{2}}{n-1} 
+
+ is assumed, such an ε 0 \varepsilon_{0} exists if and only if the principal second fundamental form h h is defined and positive definite everywhere on M 0 M_{0} . 
+
+ Proof. 
+
+ Under strict quadratic pinching, compactness gives 
+
+ b \displaystyle b 
+ = min M 0 ⁡ ( | H | 2 n − 1 − | A | 2 ) > 0 . \displaystyle=\min_{M_{0}}\left(\frac{|H|^{2}}{n-1}-|A|^{2}\right)>0. 
+
+ Since | A | 2 ≥ 0 |A|^{2}\geq 0 , we have | H | 2 ≥ ( n − 1 ) ​ b |H|^{2}\geq(n-1)b , so the principal normal is defined everywhere. The preceding decomposition gives F 0 ≥ ( κ + ( n − 1 ) / 2 ) ​ b > 0 F_{0}\geq(\kappa+(n-1)/2)b>0 . By compactness, 
+
+ min M 0 ⁡ F 0 | H | 2 \displaystyle\min_{M_{0}}\frac{F_{0}}{|H|^{2}} 
+ > 0 . \displaystyle>0. 
+
+ The identity 
+
+ F ε | H | 2 \displaystyle\frac{F_{\varepsilon}}{|H|^{2}} 
+ = F 0 | H | 2 − κ ​ ε \displaystyle=\frac{F_{0}}{|H|^{2}}-\kappa\varepsilon 
+
+ therefore proves the assertion for sufficiently small ε 0 > 0 \varepsilon_{0}>0 . 
+
+ Now assume the nonstrict quadratic pinching. If H = 0 H=0 at any point, the strict inequality F ε > 0 F_{\varepsilon}>0 fails there by definition. We may therefore restrict to the case where H H is nowhere zero. Since tr ⁡ h = | H | \operatorname{tr}h=|H| , Cauchy-Schwarz gives 
+
+ 0 \displaystyle 0 
+ ≤ | H | 2 n − 1 − | A | 2 ≤ | H | 2 n − 1 − λ 1 2 − ( | H | − λ 1 ) 2 n − 1 − | A − | 2 = λ 1 ​ ( 2 ​ | H | − n ​ λ 1 ) n − 1 − | A − | 2 . \displaystyle\leq\frac{|H|^{2}}{n-1}-|A|^{2}\leq\frac{|H|^{2}}{n-1}-\lambda_{1}^{2}-\frac{(|H|-\lambda_{1})^{2}}{n-1}-|A^{-}|^{2}=\frac{\lambda_{1}(2|H|-n\lambda_{1})}{n-1}-|A^{-}|^{2}. 
+
+ Because λ 1 ≤ | H | / n \lambda_{1}\leq|H|/n , the factor 2 ​ | H | − n ​ λ 1 2|H|-n\lambda_{1} is positive. Hence λ 1 ≥ 0 \lambda_{1}\geq 0 . 
+
+ If λ 1 = 0 \lambda_{1}=0 at a point, equality is forced throughout the preceding estimate. Consequently, 
+
+ A − \displaystyle A^{-} 
+ = 0 , λ 2 = ⋯ = λ n = | H | n − 1 , | A | 2 = | H | 2 n − 1 . \displaystyle=0,\qquad\lambda_{2}=\cdots=\lambda_{n}=\frac{|H|}{n-1},\qquad|A|^{2}=\frac{|H|^{2}}{n-1}. 
+
+ At that point, 
+
+ F 0 \displaystyle F_{0} 
+ = 0 , F ε = − κ ​ ε ​ | H | 2 < 0 \displaystyle=0,\qquad F_{\varepsilon}=-\kappa\varepsilon|H|^{2}<0 
+
+ for every ε > 0 \varepsilon>0 . Thus positive definiteness of h h is necessary. 
+
+ Conversely, if h h is positive definite everywhere, the preceding decomposition and the nonstrict quadratic pinching give 
+
+ F 0 \displaystyle F_{0} 
+ ≥ 1 2 ​ λ 1 2 > 0 . \displaystyle\geq\frac{1}{2}\lambda_{1}^{2}>0. 
+
+ The same compactness argument then provides a uniform ε 0 > 0 \varepsilon_{0}>0 , for which F ε > 0 F_{\varepsilon}>0 .
+∎ 
+
+ Lemma 2.2 (Principal convexity from quadratic convexity) . 
+
+ At a point where | H | > 0 |H|>0 , suppose n ≥ 2 n\geq 2 , κ > 0 \kappa>0 , ε > 0 \varepsilon>0 and F ε ≥ 0 F_{\varepsilon}\geq 0 . Then 
+
+ (2.1) 
+
+ 0 \displaystyle 0 
+ < κ ​ ε 1 + 2 ​ κ / ( n − 1 ) ​ | H | ≤ λ 1 ≤ | H | n . \displaystyle<\frac{\kappa\varepsilon}{1+2\kappa/(n-1)}|H|\leq\lambda_{1}\leq\frac{|H|}{n}. 
+
+ If e e is a local smooth unit vector field agreeing at the point with a minimum eigenvector of h h , then F ε , e F_{\varepsilon,e} is a smooth upper support for F ε F_{\varepsilon} at that point. 
+
+ Proof. 
+
+ Since the other n − 1 n-1 eigenvalues sum to | H | − λ 1 |H|-\lambda_{1} , Cauchy-Schwarz gives 
+
+ | A | 2 \displaystyle|A|^{2} 
+ = | h | 2 + | A − | 2 ≥ λ 1 2 + ( | H | − λ 1 ) 2 n − 1 + | A − | 2 . \displaystyle=|h|^{2}+|A^{-}|^{2}\geq\lambda_{1}^{2}+\frac{(|H|-\lambda_{1})^{2}}{n-1}+|A^{-}|^{2}. 
+
+ Substituting this into ( 1.1 ), we obtain 
+
+ F ε ≤ \displaystyle F_{\varepsilon}\leq{} 
+ ( 1 + 2 ​ κ n − 1 ) ​ | H | ​ λ 1 − ( n − 1 2 + n ​ κ n − 1 ) ​ λ 1 2 − ( κ + n − 1 2 ) ​ | A − | 2 − κ ​ ε ​ | H | 2 . \displaystyle\left(1+\frac{2\kappa}{n-1}\right)|H|\lambda_{1}-\left(\frac{n-1}{2}+\frac{n\kappa}{n-1}\right)\lambda_{1}^{2}-\left(\kappa+\frac{n-1}{2}\right)|A^{-}|^{2}-\kappa\varepsilon|H|^{2}. 
+
+ Using F ε ≥ 0 F_{\varepsilon}\geq 0 and discarding the nonpositive square terms proves the lower bound in ( 2.1 ). The upper bound follows from λ 1 ≤ ( tr ⁡ h ) / n = | H | / n \lambda_{1}\leq(\operatorname{tr}h)/n=|H|/n . 
+
+ In particular, 
+
+ | H | − ( n − 1 ) ​ λ 1 \displaystyle|H|-(n-1)\lambda_{1} 
+ ≥ | H | n > 0 . \displaystyle\geq\frac{|H|}{n}>0. 
+
+ Thus s ↦ | H | ​ s − ( n − 1 ) ​ s 2 / 2 s\mapsto|H|s-(n-1)s^{2}/2 is increasing near s = λ 1 s=\lambda_{1} . Since h ⁡ ( e , e ) ≥ λ 1 h(e,e)\geq\lambda_{1} nearby and equality holds at the point, continuity gives F ε , e ≥ F ε F_{\varepsilon,e}\geq F_{\varepsilon} in a neighbourhood, with equality at the point. This proves the upper support assertion.
+∎ 
+
+ Lemma 2.3 (Quadratic pinching from quadratic convexity) . 
+
+ At a point where | H | > 0 |H|>0 , let κ > 0 \kappa>0 and ε > 0 \varepsilon>0 . If the quantity in ( 1.1 ) satisfies F ε ≥ 0 F_{\varepsilon}\geq 0 , then 
+
+ (2.2) 
+
+ | A | 2 \displaystyle|A|^{2} 
+ ≤ ( 1 n − 1 + n + 1 2 ​ κ ​ n 2 − ε ) ​ | H | 2 . \displaystyle\leq\left(\frac{1}{n-1}+\frac{n+1}{2\kappa n^{2}}-\varepsilon\right)|H|^{2}. 
+
+ In particular, if n ≥ 8 n\geq 8 and κ = 14 / 5 \kappa=14/5 , then 
+
+ (2.3) 
+
+ | A | 2 \displaystyle|A|^{2} 
+ < 4 3 ​ n ​ | H | 2 . \displaystyle<\frac{4}{3n}|H|^{2}. 
+
+ Proof. 
+
+ Since λ 1 \lambda_{1} is the least eigenvalue and tr ⁡ h = | H | \operatorname{tr}h=|H| , we have λ 1 ≤ | H | / n \lambda_{1}\leq|H|/n . The function s ↦ | H | ​ s − ( n − 1 ) ​ s 2 / 2 s\mapsto|H|s-(n-1)s^{2}/2 is increasing for s ≤ | H | / n s\leq|H|/n . Consequently 
+
+ | H | ​ λ 1 − n − 1 2 ​ λ 1 2 \displaystyle|H|\lambda_{1}-\frac{n-1}{2}\lambda_{1}^{2} 
+ ≤ n + 1 2 ​ n 2 ​ | H | 2 . \displaystyle\leq\frac{n+1}{2n^{2}}|H|^{2}. 
+
+ Rearranging F ε ≥ 0 F_{\varepsilon}\geq 0 and using this inequality gives 
+
+ κ ​ | A | 2 \displaystyle\kappa|A|^{2} 
+ ≤ κ ⁡ ( 1 n − 1 − ε ) ​ | H | 2 + | H | ​ λ 1 − n − 1 2 ​ λ 1 2 − n − 1 2 ​ | A − | 2 \displaystyle\leq\kappa\left(\frac{1}{n-1}-\varepsilon\right)|H|^{2}+|H|\lambda_{1}-\frac{n-1}{2}\lambda_{1}^{2}-\frac{n-1}{2}|A^{-}|^{2} 
+
+ ≤ [ κ ⁡ ( 1 n − 1 − ε ) + n + 1 2 ​ n 2 ] ​ | H | 2 . \displaystyle\leq\left[\kappa\left(\frac{1}{n-1}-\varepsilon\right)+\frac{n+1}{2n^{2}}\right]|H|^{2}. 
+
+ Dividing by κ \kappa proves ( 2.2 ). For κ = 14 / 5 \kappa=14/5 , 
+
+ 4 3 ​ n − 1 n − 1 − 5 ​ ( n + 1 ) 28 ​ n 2 \displaystyle\frac{4}{3n}-\frac{1}{n-1}-\frac{5(n+1)}{28n^{2}} 
+ = 13 ​ n 2 − 112 ​ n + 15 84 ​ n 2 ​ ( n − 1 ) . \displaystyle=\frac{13n^{2}-112n+15}{84n^{2}(n-1)}. 
+
+ The numerator is positive and increasing for n ≥ 9 n\geq 9 , which proves ( 2.3 ) in those dimensions. 
+
+ For n = 8 n=8 , normalise | H | = 1 |H|=1 and set s = λ 1 s=\lambda_{1} . The positive semidefinite tensor h − s ​ g h-sg has trace 1 − 8 ​ s 1-8s , so | h | 2 ≤ Φ ⁡ ( s ) := 1 / 8 + 56 ​ ( 1 / 8 − s ) 2 |h|^{2}\leq\Phi(s):=1/8+56(1/8-s)^{2} . If | A | 2 ≥ 1 / 6 |A|^{2}\geq 1/6 , then | A − | 2 ≥ ( 1 / 6 − Φ ⁡ ( s ) ) + |A^{-}|^{2}\geq(1/6-\Phi(s))_{+} , where r + = max ⁡ { r , 0 } r_{+}=\max\{r,0\} . Hence 
+
+ F ε \displaystyle F_{\varepsilon} 
+ ≤ s − 7 2 ​ s 2 − 7 2 ​ ( 1 / 6 − Φ ⁡ ( s ) ) + − 1 15 − κ ​ ε . \displaystyle\leq s-\frac{7}{2}s^{2}-\frac{7}{2}(1/6-\Phi(s))_{+}-\frac{1}{15}-\kappa\varepsilon. 
+
+ The first three terms are increasing for s ≤ s ∗ = ( 1 − 1 / 21 ) / 8 s\leq s_{*}=(1-1/\sqrt{21})/8 , and form a convex quadratic on [ s ∗ , 1 / 8 ] [s_{*},1/8] . Their values at s ∗ s_{*} and 1 / 8 1/8 are, respectively, ( 13 / 3 − 1 / 21 ) / 64 (13/3-1/\sqrt{21})/64 and − 29 / 384 -29/384 , both less than 1 / 15 1/15 . Thus F ε < 0 F_{\varepsilon}<0 , a contradiction.
+∎ 
+
+ 3. Curvature Preservation 
+
+ 3.1. Interior preservation 
+
+ The following interior inequality is the main curvature calculation in preserving quadratic convexity. At a first zero, the combined reaction and gradient terms control both A − A^{-} and the variation of the principal normal ν \nu . We denote these contributions by ℛ ⁡ ( F ε ) \mathcal{R}(F_{\varepsilon}) and 𝒢 ⁡ ( F ε ) \mathcal{G}(F_{\varepsilon}) . The estimate applies independently of the boundary condition. 
+
+ Lemma 3.1 (Interior differential inequality) . 
+
+ Let n ≥ 4 n\geq 4 and fix κ = 14 / 5 \kappa=14/5 . At an interior zero of ( 1.1 ), suppose | H | > 0 |H|>0 and | A | 2 ≤ 4 3 ​ n ​ | H | 2 |A|^{2}\leq\frac{4}{3n}|H|^{2} . Choose a unit minimum eigenvector e e of h h and extend it with ∇ e = 0 \nabla e=0 and ∇ ∂ t e = 0 \nabla_{\partial_{t}}e=0 at the point, using the time connection that preserves the metric. For sufficiently small ε > 0 \varepsilon>0 we have 
+
+ (3.1) 
+
+ ( ∂ t − Δ ) F ε , e \displaystyle(\partial_{t}-\Delta)F_{\varepsilon,e} 
+ ≥ c 1 ​ | H | 2 ​ | A − | 2 + c 2 ​ | H | 2 ​ | ∇ ⟂ ν | 2 ≥ 0 , \displaystyle\geq c_{1}|H|^{2}|A^{-}|^{2}+c_{2}|H|^{2}|\nabla^{\perp}\nu|^{2}\geq 0, 
+
+ for constants c 1 , c 2 > 0 c_{1},c_{2}>0 depending only on n n . The smallness restriction on ε \varepsilon is needed only for n = 4 n=4 . For n ≥ 8 n\geq 8 , the quadratic pinching at the zero follows from ( 2.3 ). 
+
+ 3.2. Estimates at a zero of F ε F_{\varepsilon} and choice of κ \kappa 
+
+ Let κ > 0 \kappa>0 . At F ε = 0 F_{\varepsilon}=0 , ( 1.1 ) becomes 
+
+ (3.2) 
+
+ κ ⁡ ( | H | 2 n − 1 − | A | 2 ) − n − 1 2 ​ | A − | 2 \displaystyle\kappa\left(\frac{|H|^{2}}{n-1}-|A|^{2}\right)-\frac{n-1}{2}|A^{-}|^{2} 
+ = κ ​ ε ​ | H | 2 − | H | ​ λ 1 + n − 1 2 ​ λ 1 2 . \displaystyle=\kappa\varepsilon|H|^{2}-|H|\lambda_{1}+\frac{n-1}{2}\lambda_{1}^{2}. 
+
+ Recall ( 2.1 ). Since s − ( n − 1 ) ​ s 2 / 2 s-(n-1)s^{2}/2 is increasing on [ 0 , 1 / n ] [0,1/n] , substitution into ( 3.2 ) gives 
+
+ (3.3) 
+
+ | A − | 2 | H | 2 \displaystyle\frac{|A^{-}|^{2}}{|H|^{2}} 
+ ≤ U n − β n ​ | h ̊ | 2 | H | 2 , U n = 1 n ⁡ ( n − 1 ) + 1 2 ​ n 2 ​ ( ( n − 1 ) / 2 + κ ) , \displaystyle\leq U_{n}-\beta_{n}\frac{|\mathring{h}|^{2}}{|H|^{2}},\quad U_{n}=\frac{1}{n(n-1)}+\frac{1}{2n^{2}((n-1)/2+\kappa)}, 
+
+ (3.4) 
+
+ β n \displaystyle\beta_{n} 
+ = κ ( n − 1 ) / 2 + κ . \displaystyle=\frac{\kappa}{(n-1)/2+\kappa}. 
+
+ Set x = | h ̊ | 2 | H | 2 x=\frac{|\mathring{h}|^{2}}{|H|^{2}} . Multiplying ( 3.3 ) by x x gives 
+
+ | h ̊ | 2 ​ | A − | 2 | H | 4 \displaystyle\frac{|\mathring{h}|^{2}|A^{-}|^{2}}{|H|^{4}} 
+ ≤ U n ​ x − β n ​ x 2 . \displaystyle\leq U_{n}x-\beta_{n}x^{2}. 
+
+ The quadratic on the right hand side attains the maximum at x = U n / ( 2 ​ β n ) x=U_{n}/(2\beta_{n}) . Hence 
+
+ (3.5) 
+
+ | h ̊ | 2 ​ | A − | 2 | H | 4 \displaystyle\frac{|\mathring{h}|^{2}|A^{-}|^{2}}{|H|^{4}} 
+ ≤ U n ​ U n 2 ​ β n − β n ​ ( U n 2 ​ β n ) 2 = U n 2 4 ​ β n . \displaystyle\leq U_{n}\frac{U_{n}}{2\beta_{n}}-\beta_{n}\left(\frac{U_{n}}{2\beta_{n}}\right)^{2}=\frac{U_{n}^{2}}{4\beta_{n}}. 
+
+ For the gradient estimate below it is convenient to require 
+
+ A n ​ ( κ ) : \displaystyle A_{n}(\kappa): 
+ = 2 ​ κ n + 2 − κ + 1 / 2 n − 1 ≥ 1 n . \displaystyle=\frac{2\kappa}{n+2}-\frac{\kappa+1/2}{n-1}\geq\frac{1}{n}. 
+
+ Let 
+
+ (3.6) 
+
+ κ \displaystyle\kappa 
+ = 14 5 . \displaystyle=\frac{14}{5}. 
+
+ For n ≥ 10 n\geq 10 , this choice satisfies the coefficient inequality required below. The remaining dimensions 4 ≤ n ≤ 9 4\leq n\leq 9 are treated separately in the completion of the proof. We next derive the required bounds directly from F ε ≥ 0 F_{\varepsilon}\geq 0 . Since 
+
+ | A | 2 \displaystyle|A|^{2} 
+ = | H | 2 n + | h ̊ | 2 + | A − | 2 , \displaystyle=\frac{|H|^{2}}{n}+|\mathring{h}|^{2}+|A^{-}|^{2}, 
+
+ rearranging ( 1.1 ) gives 
+
+ κ ​ | h ̊ | 2 + ( κ + n − 1 2 ) ​ | A − | 2 \displaystyle\kappa|\mathring{h}|^{2}+\left(\kappa+\frac{n-1}{2}\right)|A^{-}|^{2} 
+ ≤ | H | ​ λ 1 − n − 1 2 ​ λ 1 2 + κ ⁡ ( 1 n ⁡ ( n − 1 ) − ε ) ​ | H | 2 \displaystyle\leq|H|\lambda_{1}-\frac{n-1}{2}\lambda_{1}^{2}+\kappa\left(\frac{1}{n(n-1)}-\varepsilon\right)|H|^{2} 
+
+ ≤ [ n + 1 2 ​ n 2 + κ n ⁡ ( n − 1 ) − κ ​ ε ] ​ | H | 2 . \displaystyle\leq\left[\frac{n+1}{2n^{2}}+\frac{\kappa}{n(n-1)}-\kappa\varepsilon\right]|H|^{2}. 
+
+ Here the last inequality follows from λ 1 ≤ | H | / n \lambda_{1}\leq|H|/n . Therefore 
+
+ (3.7) 
+
+ | h ̊ | 2 + ( 1 + n − 1 2 ​ κ ) ​ | A − | 2 \displaystyle|\mathring{h}|^{2}+\left(1+\frac{n-1}{2\kappa}\right)|A^{-}|^{2} 
+ ≤ ( 1 n ⁡ ( n − 1 ) + n + 1 2 ​ κ ​ n 2 − ε ) ​ | H | 2 . \displaystyle\leq\left(\frac{1}{n(n-1)}+\frac{n+1}{2\kappa n^{2}}-\varepsilon\right)|H|^{2}. 
+
+ For κ = 14 / 5 \kappa=14/5 and n ≥ 10 n\geq 10 , 
+
+ 1 3 ​ n − 1 n ⁡ ( n − 1 ) − 5 ​ ( n + 1 ) 28 ​ n 2 \displaystyle\frac{1}{3n}-\frac{1}{n(n-1)}-\frac{5(n+1)}{28n^{2}} 
+ = 13 ​ n 2 − 112 ​ n + 15 84 ​ n 2 ​ ( n − 1 ) > 0 , \displaystyle=\frac{13n^{2}-112n+15}{84n^{2}(n-1)}>0, 
+
+ because the numerator equals 195 + 148 ​ ( n − 10 ) + 13 ​ ( n − 10 ) 2 195+148(n-10)+13(n-10)^{2} . In particular, ( 3.7 ) implies 
+
+ | h ̊ | 2 \displaystyle|\mathring{h}|^{2} 
+ ≤ | H | 2 3 ​ n . \displaystyle\leq\frac{|H|^{2}}{3n}. 
+
+ For this choice of κ \kappa , the constants in ( 3.3 ) become 
+
+ U n \displaystyle U_{n} 
+ = 1 n ⁡ ( n − 1 ) + 5 n 2 ​ ( 5 ​ n + 23 ) , β n = 28 5 ​ n + 23 . \displaystyle=\frac{1}{n(n-1)}+\frac{5}{n^{2}(5n+23)},\qquad\beta_{n}=\frac{28}{5n+23}. 
+
+ For n ≥ 10 n\geq 10 , 
+
+ (3.8) 
+
+ U n \displaystyle U_{n} 
+ ≤ 17 16 ​ n ​ ( n − 1 ) , 1 4 ​ β n = 5 ​ n + 23 112 . \displaystyle\leq\frac{17}{16n(n-1)},\qquad\frac{1}{4\beta_{n}}=\frac{5n+23}{112}. 
+
+ The first inequality is equivalent to 5 ​ n 2 − 57 ​ n + 80 ≥ 0 5n^{2}-57n+80\geq 0 . 
+
+ 3.3. Reaction terms 
+
+ Lemma 3.2 (Estimate for the reaction terms) . 
+
+ Let n ≥ 10 n\geq 10 , κ = 14 / 5 \kappa=14/5 and ε > 0 \varepsilon>0 . At an interior zero of F ε F_{\varepsilon} with | H | > 0 |H|>0 , we have 
+
+ (3.9) 
+
+ ℛ ⁡ ( F ε ) \displaystyle\mathcal{R}(F_{\varepsilon}) 
+ ≥ c 1 ​ | H | 2 ​ | A − | 2 , \displaystyle\geq c_{1}|H|^{2}|A^{-}|^{2}, 
+
+ for some c 1 > 0 c_{1}>0 . 
+
+ Proof. 
+
+ The evolution equations for A A and H H in [ 16 , Section 2] give the following reaction terms, where ν 1 = ν \nu_{1}=\nu , A 1 = h A_{1}=h , and A α = A α − A_{\alpha}=A^{-}_{\alpha} for α > 1 \alpha>1 : 
+
+ ℛ ​ ( A ) α \displaystyle\mathcal{R}(A)_{\alpha} 
+ = ∑ β [ ⟨ A α , A β ⟩ ​ A β + A β 2 ​ A α + A α ​ A β 2 − 2 ​ A β ​ A α ​ A β ] . \displaystyle=\sum_{\beta}\left[\langle A_{\alpha},A_{\beta}\rangle A_{\beta}+A_{\beta}^{2}A_{\alpha}+A_{\alpha}A_{\beta}^{2}-2A_{\beta}A_{\alpha}A_{\beta}\right]. 
+
+ In particular, 
+
+ (3.10) 
+
+ ℛ ⁡ ( | H | ) \displaystyle\mathcal{R}(|H|) 
+ = | h | 2 ​ | H | , \displaystyle=|h|^{2}|H|, 
+
+ ℛ ⁡ ( ν ) \displaystyle\mathcal{R}(\nu) 
+ = ∑ α > 1 ⟨ h , A α − ⟩ ​ ν α \displaystyle=\sum_{\alpha>1}\left\langle h,A_{\alpha}^{-}\right\rangle\nu_{\alpha} 
+
+ ℛ ⁡ ( | A − | 2 ) \displaystyle\mathcal{R}(|A^{-}|^{2}) 
+ = 2 ​ ∑ α > 1 | [ h , A α − ] | 2 + 2 ​ ∑ α , β > 1 ( ⟨ A α − , A β − ⟩ 2 + | [ A α − , A β − ] | 2 ) . \displaystyle=2\sum_{\alpha>1}\left|\left[h,A_{\alpha}^{-}\right]\right|^{2}+2\sum_{\alpha,\beta>1}\left(\left\langle A_{\alpha}^{-},A_{\beta}^{-}\right\rangle^{2}+\left|\left[A_{\alpha}^{-},A_{\beta}^{-}\right]\right|^{2}\right). 
+
+ Also setting α = 1 \alpha=1 we have 
+
+ ℛ ⁡ ( h ) \displaystyle\mathcal{R}(h) 
+ = | h | 2 ​ h + 𝒯 , \displaystyle=|h|^{2}h+\mathcal{T}, 
+
+ where 
+
+ 𝒯 \displaystyle\mathcal{T} 
+ = 2 ​ ∑ α > 1 ⟨ h , A α − ⟩ ​ A α − + ∑ α > 1 ( ( A α − ) 2 ​ h + h ​ ( A α − ) 2 − 2 ​ A α − ​ h ​ A α − ) . \displaystyle=2\sum_{\alpha>1}\langle h,A^{-}_{\alpha}\rangle A^{-}_{\alpha}+\sum_{\alpha>1}\bigl((A^{-}_{\alpha})^{2}h+h(A^{-}_{\alpha})^{2}-2A^{-}_{\alpha}hA^{-}_{\alpha}\bigr). 
+
+ Here differentiation of H / | H | H/|H| is included in ℛ ⁡ ( h ) \mathcal{R}(h) . Diagonalise h h and let e = e 1 e=e_{1} be a minimum eigenvector. Then 
+
+ 𝒯 11 \displaystyle\mathcal{T}_{11} 
+ = 2 ​ ∑ α > 1 ⟨ h , A α − ⟩ ​ ( A α − ) 11 + 2 ​ ∑ α > 1 , j ( λ 1 − λ j ) ​ ( A α − ) 1 ​ j 2 . \displaystyle=2\sum_{\alpha>1}\langle h,A^{-}_{\alpha}\rangle(A^{-}_{\alpha})_{11}+2\sum_{\alpha>1,j}(\lambda_{1}-\lambda_{j})(A^{-}_{\alpha})_{1j}^{2}. 
+
+ Claim . 
+
+ (3.11) 
+
+ 𝒯 11 \displaystyle\mathcal{T}_{11} 
+ ≥ | A − | 2 ​ ( λ 1 − | H | n − n − 1 n ​ | h ̊ | ) . \displaystyle\geq|A^{-}|^{2}\left(\lambda_{1}-\frac{|H|}{n}-\sqrt{\frac{n-1}{n}}|\mathring{h}|\right). 
+
+ Proof. 
+
+ For the diagonal part, let x i = ( A α − ) i ​ i x_{i}=(A^{-}_{\alpha})_{ii} and write 
+
+ μ i \displaystyle\mu_{i} 
+ = λ i − | H | n , ∑ i x i = ∑ i μ i = 0 . \displaystyle=\lambda_{i}-\frac{|H|}{n},\qquad\sum_{i}x_{i}=\sum_{i}\mu_{i}=0. 
+
+ Then 
+
+ 2 ​ ⟨ h , A α − ⟩ ​ ( A α − ) 11 \displaystyle 2\langle h,A^{-}_{\alpha}\rangle(A^{-}_{\alpha})_{11} 
+ = 2 ​ x 1 ​ ∑ i μ i ​ x i . \displaystyle=2x_{1}\sum_{i}\mu_{i}x_{i}. 
+
+ Writing u = e 1 − 1 n ​ ( 1 , … , 1 ) u=e_{1}-\frac{1}{n}(1,\ldots,1) , we have x 1 = ⟨ u , x ⟩ x_{1}=\langle u,x\rangle , μ 1 = ⟨ u , h ̊ ⟩ \mu_{1}=\langle u,\mathring{h}\rangle , | u | = n − 1 n |u|=\sqrt{\frac{n-1}{n}} . Hence 
+
+ 2 ​ x 1 ​ ∑ i μ i ​ x i \displaystyle 2x_{1}\sum_{i}\mu_{i}x_{i} 
+ = 2 ​ ⟨ u , x ⟩ ​ ⟨ h ̊ , x ⟩ ≥ ( ⟨ u , h ̊ ⟩ − | u | ​ | h ̊ | ) ​ | x | 2 = ( λ 1 − | H | n − n − 1 n ​ | h ̊ | ) ​ | x | 2 . \displaystyle=2\langle u,x\rangle\langle\mathring{h},x\rangle\geq\bigl(\langle u,\mathring{h}\rangle-|u||\mathring{h}|\bigr)|x|^{2}=\left(\lambda_{1}-\frac{|H|}{n}-\sqrt{\frac{n-1}{n}}|\mathring{h}|\right)|x|^{2}. 
+
+ For the terms from entries off the diagonal, 
+
+ λ 1 − λ j \displaystyle\lambda_{1}-\lambda_{j} 
+ ≥ λ 1 − λ n ≥ λ 1 − | H | n − n − 1 n ​ | h ̊ | , \displaystyle\geq\lambda_{1}-\lambda_{n}\geq\lambda_{1}-\frac{|H|}{n}-\sqrt{\frac{n-1}{n}}|\mathring{h}|, 
+
+ since 
+
+ λ n − | H | n \displaystyle\lambda_{n}-\frac{|H|}{n} 
+ ≤ n − 1 n ​ | h ̊ | . \displaystyle\leq\sqrt{\frac{n-1}{n}}|\mathring{h}|. 
+
+ Therefore, summing over α > 1 \alpha>1 , 
+
+ (3.12) 
+
+ 𝒯 11 \displaystyle\mathcal{T}_{11} 
+ ≥ | A − | 2 ​ ( λ 1 − | H | n − n − 1 n ​ | h ̊ | ) . \displaystyle\geq|A^{-}|^{2}\left(\lambda_{1}-\frac{|H|}{n}-\sqrt{\frac{n-1}{n}}|\mathring{h}|\right). 
+
+ which is ( 3.11 ).
+∎ 
+
+ Furthermore, diagonalisation and Cauchy-Schwarz give 
+
+ ∑ α > 1 ( ⟨ h , A α − ⟩ 2 + | [ h , A α − ] | 2 ) \displaystyle\sum_{\alpha>1}\left(\langle h,A^{-}_{\alpha}\rangle^{2}+|[h,A^{-}_{\alpha}]|^{2}\right) 
+ ≤ 2 ​ | h ̊ | 2 ​ | A − | 2 , \displaystyle\leq 2|\mathring{h}|^{2}|A^{-}|^{2}, 
+
+ ∑ α , β > 1 ⟨ A α − , A β − ⟩ 2 \displaystyle\sum_{\alpha,\beta>1}\langle A^{-}_{\alpha},A^{-}_{\beta}\rangle^{2} 
+ ≤ | A − | 4 , \displaystyle\leq|A^{-}|^{4}, 
+
+ ∑ α , β > 1 | [ A α − , A β − ] | 2 \displaystyle\sum_{\alpha,\beta>1}|[A^{-}_{\alpha},A^{-}_{\beta}]|^{2} 
+ ≤ 2 ​ | A − | 4 . \displaystyle\leq 2|A^{-}|^{4}. 
+
+ Substituting in ( 3.10 ) yields 
+
+ (3.13) 
+
+ ℛ ⁡ ( | A − | 2 ) \displaystyle\mathcal{R}(|A^{-}|^{2}) 
+ ≤ 6 ​ | A − | 4 + 4 ​ | h ̊ | 2 ​ | A − | 2 , \displaystyle\leq 6|A^{-}|^{4}+4|\mathring{h}|^{2}|A^{-}|^{2}, 
+
+ Claim . 
+
+ (3.14) 
+
+ ℛ ⁡ ( | H | 2 n − 1 − | A | 2 ) \displaystyle\mathcal{R}\left(\frac{|H|^{2}}{n-1}-|A|^{2}\right) 
+ ≥ 2 ​ ( | h | 2 + 3 ​ | A − | 2 ) ​ ( | H | 2 n − 1 − | A | 2 ) \displaystyle\geq 2\bigl(|h|^{2}+3|A^{-}|^{2}\bigr)\left(\frac{|H|^{2}}{n-1}-|A|^{2}\right) 
+
+ (3.15) 
+
+ + 2 ​ ( 4 n − 3 n − 1 ) ​ | H | 2 ​ | A − | 2 . \displaystyle+2\left(\frac{4}{n}-\frac{3}{n-1}\right)|H|^{2}|A^{-}|^{2}. 
+
+ Inequality ( 3.14 ) holds regardless of the sign of | H | 2 / ( n − 1 ) − | A | 2 |H|^{2}/(n-1)-|A|^{2} . 
+
+ Proof. 
+
+ To see this explicitly, we calculate 
+
+ ℛ ⁡ ( | H | 2 n − 1 − | A | 2 ) \displaystyle\mathcal{R}\left(\frac{|H|^{2}}{n-1}-|A|^{2}\right) 
+ − 2 ​ ( | h | 2 + 3 ​ | A − | 2 ) ​ ( | H | 2 n − 1 − | A | 2 ) − 2 ​ ( 4 n − 3 n − 1 ) ​ | H | 2 ​ | A − | 2 \displaystyle-2\bigl(|h|^{2}+3|A^{-}|^{2}\bigr)\left(\frac{|H|^{2}}{n-1}-|A|^{2}\right)-2\left(\frac{4}{n}-\frac{3}{n-1}\right)|H|^{2}|A^{-}|^{2} 
+
+ = 4 ​ [ 2 ​ | h ̊ | 2 ​ | A − | 2 − ∑ α > 1 ( ⟨ h , A α − ⟩ 2 + | [ h , A α − ] | 2 ) ] \displaystyle=4\Bigg[2|\mathring{h}|^{2}|A^{-}|^{2}-\sum_{\alpha>1}\left(\langle h,A^{-}_{\alpha}\rangle^{2}+|[h,A^{-}_{\alpha}]|^{2}\right)\Bigg] 
+
+ + 2 ​ [ 3 ​ | A − | 4 − ∑ α , β > 1 ( ⟨ A α − , A β − ⟩ 2 + | [ A α − , A β − ] | 2 ) ] ≥ 0 . \displaystyle+2\Bigg[3|A^{-}|^{4}-\sum_{\alpha,\beta>1}\left(\langle A^{-}_{\alpha},A^{-}_{\beta}\rangle^{2}+|[A^{-}_{\alpha},A^{-}_{\beta}]|^{2}\right)\Bigg]\geq 0. 
+
+ Each bracket is nonnegative by the matrix inequalities above, with no assumption on | H | 2 / ( n − 1 ) − | A | 2 |H|^{2}/(n-1)-|A|^{2} .
+∎ 
+
+ In the reaction of F ε F_{\varepsilon} , the term proportional to ( | H | 2 / ( n − 1 ) − | A | 2 ) ​ | A − | 2 (|H|^{2}/(n-1)-|A|^{2})|A^{-}|^{2} is retained. At F ε = 0 F_{\varepsilon}=0 it combines with the quartic term by the exact identity 
+
+ 6 ​ | A − | 2 ​ [ κ ⁡ ( | H | 2 n − 1 − | A | 2 ) − n − 1 2 ​ | A − | 2 ] \displaystyle 6|A^{-}|^{2}\left[\kappa\left(\frac{|H|^{2}}{n-1}-|A|^{2}\right)-\frac{n-1}{2}|A^{-}|^{2}\right] 
+ = 6 ​ | A − | 2 ​ [ κ ​ ε ​ | H | 2 − | H | ​ λ 1 + n − 1 2 ​ λ 1 2 ] . \displaystyle=6|A^{-}|^{2}\left[\kappa\varepsilon|H|^{2}-|H|\lambda_{1}+\frac{n-1}{2}\lambda_{1}^{2}\right]. 
+
+ Normalise | H | = 1 |H|=1 . At F ε = 0 F_{\varepsilon}=0 , use ( 3.2 ) in the reaction of ( 1.1 ). Equations ( 2.1 ), ( 3.11 ) and ( 3.13 ) give 
+
+ (3.16) 
+
+ ℛ ⁡ ( F ε ) \displaystyle\mathcal{R}(F_{\varepsilon}) 
+ ≥ | A − | 2 [ n − 2 n − ( n − 1 ) | h ̊ | 2 + 2 κ ( 4 n − 3 n − 1 ) \displaystyle\geq|A^{-}|^{2}\Bigg[\frac{n-2}{n}-(n-1)|\mathring{h}|^{2}+2\kappa\left(\frac{4}{n}-\frac{3}{n-1}\right) 
+
+ − ( 4 + 1 n ) λ 1 + 2 ( n − 1 ) λ 1 2 − ( 1 − ( n − 1 ) λ 1 ) n − 1 n | h ̊ | + 6 κ ε ] . \displaystyle-\left(4+\frac{1}{n}\right)\lambda_{1}+2(n-1)\lambda_{1}^{2}-\bigl(1-(n-1)\lambda_{1}\bigr)\sqrt{\frac{n-1}{n}}\,|\mathring{h}|+6\kappa\varepsilon\Bigg]. 
+
+ At F ε = 0 F_{\varepsilon}=0 , normalise | H | = 1 |H|=1 . By ( 2.1 ) and ( 3.7 ), we have 
+
+ 0 \displaystyle 0 
+ < λ 1 ≤ 1 n , | h ̊ | 2 ≤ 1 3 ​ n . \displaystyle<\lambda_{1}\leq\frac{1}{n},\qquad|\mathring{h}|^{2}\leq\frac{1}{3n}. 
+
+ Hence 
+
+ n − 2 n − ( n − 1 ) ​ | h ̊ | 2 \displaystyle\frac{n-2}{n}-(n-1)|\mathring{h}|^{2} 
+ ≥ n − 2 n − n − 1 3 ​ n = 2 3 − 5 3 ​ n . \displaystyle\geq\frac{n-2}{n}-\frac{n-1}{3n}=\frac{2}{3}-\frac{5}{3n}. 
+
+ For the chosen value κ = 14 / 5 \kappa=14/5 , 
+
+ 2 ​ κ ​ ( 4 n − 3 n − 1 ) \displaystyle 2\kappa\left(\frac{4}{n}-\frac{3}{n-1}\right) 
+ = 28 ​ ( n − 4 ) 5 ​ n ​ ( n − 1 ) . \displaystyle=\frac{28(n-4)}{5n(n-1)}. 
+
+ Next, since 0 < λ 1 ≤ 1 / n 0<\lambda_{1}\leq 1/n , 
+
+ − ( 4 + 1 n ) ​ λ 1 + 2 ​ ( n − 1 ) ​ λ 1 2 \displaystyle-\left(4+\frac{1}{n}\right)\lambda_{1}+2(n-1)\lambda_{1}^{2} 
+ ≥ − 5 ​ λ 1 ≥ − 5 n . \displaystyle\geq-5\lambda_{1}\geq-\frac{5}{n}. 
+
+ Also, 0 < 1 − ( n − 1 ) ​ λ 1 ≤ 1 0<1-(n-1)\lambda_{1}\leq 1 , so 
+
+ − ( 1 − ( n − 1 ) ​ λ 1 ) ​ n − 1 n ​ | h ̊ | \displaystyle-\bigl(1-(n-1)\lambda_{1}\bigr)\sqrt{\frac{n-1}{n}}\,|\mathring{h}| 
+ ≥ − n − 1 n ​ | h ̊ | ≥ − n − 1 3 ​ n . \displaystyle\geq-\sqrt{\frac{n-1}{n}}\,|\mathring{h}|\geq-\frac{\sqrt{n-1}}{\sqrt{3}\,n}. 
+
+ Therefore, 
+
+ ℛ ⁡ ( F ε ) \displaystyle\mathcal{R}(F_{\varepsilon}) 
+ ≥ ( 2 3 − 16 15 ​ n − 84 5 ​ n ​ ( n − 1 ) − n − 1 3 ​ n + 6 ​ κ ​ ε ) ​ | A − | 2 , \displaystyle\geq\left(\frac{2}{3}-\frac{16}{15n}-\frac{84}{5n(n-1)}-\frac{\sqrt{n-1}}{\sqrt{3}\,n}+6\kappa\varepsilon\right)|A^{-}|^{2}, 
+
+ with 
+
+ 0 \displaystyle 0 
+ < c 1 ≤ 2 3 − 16 15 ​ n − 84 5 ​ n ​ ( n − 1 ) − n − 1 3 ​ n , n ≥ 10 . \displaystyle<c_{1}\leq\frac{2}{3}-\frac{16}{15n}-\frac{84}{5n(n-1)}-\frac{\sqrt{n-1}}{\sqrt{3}\,n},\quad n\geq 10. 
+
+ Restoring scale gives ( 3.9 ).
+∎ 
+
+ 3.4. Gradient terms 
+
+ For the following algebraic estimates, we normalise | H | = 1 |H|=1 , so that tr ⁡ h = 1 \operatorname{tr}h=1 . Let T T be a fully symmetric tensor of rank three on ℝ n \mathbb{R}^{n} with trace w k = ∑ i T k ​ i ​ i w_{k}=\sum_{i}T_{kii} . Write T = E ⁡ ( w ) + T 0 T=E(w)+T^{0} , where the tensor T 0 T^{0} is symmetric and trace free. The symmetric tensor of smallest norm with trace w w is 
+
+ (3.17) 
+
+ E ​ ( w ) k ​ i ​ j \displaystyle E(w)_{kij} 
+ = δ i ​ j ​ w k + δ k ​ i ​ w j + δ k ​ j ​ w i n + 2 . \displaystyle=\frac{\delta_{ij}w_{k}+\delta_{ki}w_{j}+\delta_{kj}w_{i}}{n+2}. 
+
+ Then 
+
+ (3.18) 
+
+ | T | 2 \displaystyle|T|^{2} 
+ = | E ⁡ ( w ) | 2 + | T 0 | 2 ≥ 3 n + 2 ​ | w | 2 , \displaystyle=|E(w)|^{2}+|T^{0}|^{2}\geq\frac{3}{n+2}|w|^{2}, 
+
+ (3.19) 
+
+ | T − h ⊗ w | 2 \displaystyle|T-h\otimes w|^{2} 
+ ≥ 2 3 ​ ∑ j ( | h | 2 − λ j 2 + 2 ​ ( 1 − λ j ) 2 n + 2 ) ​ w j 2 , \displaystyle\geq\frac{2}{3}\sum_{j}\left(|h|^{2}-\lambda_{j}^{2}+\frac{2(1-\lambda_{j})^{2}}{n+2}\right)w_{j}^{2}, 
+
+ where ( h ⊗ w ) k ​ i ​ j = h i ​ j ​ w k (h\otimes w)_{kij}=h_{ij}w_{k} .
+First split h ⊗ w h\otimes w into its symmetric part Sym ⁡ ( h ⊗ w ) \operatorname{Sym}(h\otimes w) and its nonsymmetric part h ⊗ w − Sym ⁡ ( h ⊗ w ) h\otimes w-\operatorname{Sym}(h\otimes w) . Since T T is symmetric, these two pieces are orthogonal, so 
+
+ | T − h ⊗ w | 2 \displaystyle|T-h\otimes w|^{2} 
+ = | T − Sym ⁡ ( h ⊗ w ) | 2 + | h ⊗ w − Sym ⁡ ( h ⊗ w ) | 2 . \displaystyle=|T-\operatorname{Sym}(h\otimes w)|^{2}+|h\otimes w-\operatorname{Sym}(h\otimes w)|^{2}. 
+
+ For the nonsymmetric part, a direct calculation gives 
+
+ (3.20) 
+
+ | h ⊗ w − Sym ⁡ ( h ⊗ w ) | 2 \displaystyle|h\otimes w-\operatorname{Sym}(h\otimes w)|^{2} 
+ = 2 3 ​ ( | h | 2 ​ | w | 2 − | h ​ w | 2 ) = 2 3 ​ ∑ j ( | h | 2 − λ j 2 ) ​ w j 2 , \displaystyle=\frac{2}{3}\left(|h|^{2}|w|^{2}-|hw|^{2}\right)=\frac{2}{3}\sum_{j}\left(|h|^{2}-\lambda_{j}^{2}\right)w_{j}^{2}, 
+
+ where the last equality is assuming h h is diagonal with eigenvalues λ j \lambda_{j} . For the symmetric part, 
+
+ tr ⁡ Sym ⁡ ( h ⊗ w ) k ​ i ​ i \displaystyle\operatorname{tr}\operatorname{Sym}(h\otimes w)_{kii} 
+ = 1 3 ​ ( h i ​ i ​ w k + h k ​ i ​ w i + h k ​ i ​ w i ) = w k + 2 ​ h k ​ i ​ w i 3 , \displaystyle=\frac{1}{3}\left(h_{ii}w_{k}+h_{ki}w_{i}+h_{ki}w_{i}\right)=\frac{w_{k}+2h_{ki}w_{i}}{3}, 
+
+ because tr ⁡ h = 1 \operatorname{tr}h=1 . Therefore its trace free part is 
+
+ S 0 \displaystyle S^{0} 
+ = Sym ⁡ ( h ⊗ w ) − E ⁡ ( w + 2 ​ h ​ w 3 ) . \displaystyle=\operatorname{Sym}(h\otimes w)-E\left(\frac{w+2hw}{3}\right). 
+
+ Since T 0 T^{0} is arbitrary, to minimise the distance we choose T 0 T^{0} equal to exactly this trace free part. What remains is only the difference of the trace parts 
+
+ E ⁡ ( w ) − E ⁡ ( w + 2 ​ h ​ w 3 ) \displaystyle E(w)-E\left(\frac{w+2hw}{3}\right) 
+ = E ⁡ ( 2 ​ ( w − h ​ w ) 3 ) . \displaystyle=E\left(\frac{2(w-hw)}{3}\right). 
+
+ Since the trace and trace free parts are orthogonal, 
+
+ | T − Sym ⁡ ( h ⊗ w ) | 2 \displaystyle|T-\operatorname{Sym}(h\otimes w)|^{2} 
+ = | E ⁡ ( 2 ​ ( w − h ​ w ) 3 ) | 2 + | T 0 − S 0 | 2 ≥ | E ⁡ ( 2 ​ ( w − h ​ w ) 3 ) | 2 . \displaystyle=\left|E\left(\frac{2(w-hw)}{3}\right)\right|^{2}+\left|T^{0}-S^{0}\right|^{2}\geq\left|E\left(\frac{2(w-hw)}{3}\right)\right|^{2}. 
+
+ But 
+
+ (3.21) 
+
+ | E ⁡ ( 2 ​ ( w − h ​ w ) 3 ) | 2 \displaystyle\left|E\left(\frac{2(w-hw)}{3}\right)\right|^{2} 
+ = 4 3 ​ ( n + 2 ) ​ | w − h ​ w | 2 = 4 3 ​ ( n + 2 ) ​ ∑ j ( 1 − λ j ) 2 ​ w j 2 , \displaystyle=\frac{4}{3(n+2)}|w-hw|^{2}=\frac{4}{3(n+2)}\sum_{j}\left(1-\lambda_{j}\right)^{2}w_{j}^{2}, 
+
+ Adding ( 3.20 ) and ( 3.21 ) gives ( 3.19 ). 
+
+ At an interior zero of F ε F_{\varepsilon} , with κ = 14 / 5 \kappa=14/5 , the estimate ( 3.7 ) and the normalisation | H | = 1 |H|=1 give 
+
+ | h ̊ | 2 \displaystyle|\mathring{h}|^{2} 
+ ≤ 1 3 ​ n . \displaystyle\leq\frac{1}{3n}. 
+
+ Consequently, 
+
+ λ n − 1 n \displaystyle\lambda_{n}-\frac{1}{n} 
+ ≤ n − 1 n ​ | h ̊ | ≤ ( n − 1 ) / 3 n . \displaystyle\leq\sqrt{\frac{n-1}{n}}\,|\mathring{h}|\leq\frac{\sqrt{(n-1)/3}}{n}. 
+
+ For n ≥ 10 n\geq 10 , it follows that 
+
+ 1 − λ n \displaystyle 1-\lambda_{n} 
+ ≥ n − 1 − ( n − 1 ) / 3 n ≥ 4 ​ ( n − 1 ) 5 ​ n . \displaystyle\geq\frac{n-1-\sqrt{(n-1)/3}}{n}\geq\frac{4(n-1)}{5n}. 
+
+ Using 
+
+ | h | 2 − λ j 2 \displaystyle|h|^{2}-\lambda_{j}^{2} 
+ = ∑ i ≠ j λ i 2 ≥ ( 1 − λ j ) 2 n − 1 \displaystyle=\sum_{i\neq j}\lambda_{i}^{2}\geq\frac{(1-\lambda_{j})^{2}}{n-1} 
+
+ in ( 3.19 ), we obtain 
+
+ (3.22) 
+
+ | T − h ⊗ w | 2 \displaystyle|T-h\otimes w|^{2} 
+ ≥ 2 ​ n ( n − 1 ) ​ ( n + 2 ) ​ ∑ j ( 1 − λ j ) 2 ​ w j 2 ≥ 2 ​ n ​ ( 1 − λ n ) 2 ( n − 1 ) ​ ( n + 2 ) ​ | w | 2 \displaystyle\geq\frac{2n}{(n-1)(n+2)}\sum_{j}(1-\lambda_{j})^{2}w_{j}^{2}\geq\frac{2n(1-\lambda_{n})^{2}}{(n-1)(n+2)}|w|^{2} 
+
+ ≥ 32 ​ ( n − 1 ) 25 ​ n ​ ( n + 2 ) ​ | w | 2 . \displaystyle\geq\frac{32(n-1)}{25n(n+2)}|w|^{2}. 
+
+ Lemma 3.3 (Estimate for the gradient terms) . 
+
+ Let n ≥ 10 n\geq 10 , κ = 14 / 5 \kappa=14/5 and ε > 0 \varepsilon>0 . At an interior zero of F ε F_{\varepsilon} with | H | > 0 |H|>0 , we have 
+
+ (3.23) 
+
+ 𝒢 ⁡ ( F ε ) \displaystyle\mathcal{G}(F_{\varepsilon}) 
+ ≥ c 2 ​ | H | 2 ​ | ∇ ⟂ ν | 2 , \displaystyle\geq c_{2}|H|^{2}|\nabla^{\perp}\nu|^{2}, 
+
+ for some c 2 > 0 c_{2}>0 . 
+
+ Proof. 
+
+ Let F ε = 0 F_{\varepsilon}=0 . We normalise | H | = 1 |H|=1 , diagonalise h h and choose e = e 1 e=e_{1} . Also, denote a = ( n − 1 ) / 2 a=(n-1)/2 and 
+
+ ( T α ) k ​ i ​ j \displaystyle(T_{\alpha})_{kij} 
+ = ⟨ ∇ k A i ​ j , ν α ⟩ , p k = ∑ i ( T 1 ) k ​ i ​ i = ∇ k | H | , \displaystyle=\langle\nabla_{k}A_{ij},\nu_{\alpha}\rangle,\qquad p_{k}=\sum_{i}(T_{1})_{kii}=\nabla_{k}|H|, 
+
+ ( w α ) k \displaystyle(w_{\alpha})_{k} 
+ = ∑ i ( T α ) k ​ i ​ i = ⟨ ∇ k ⟂ H , ν α ⟩ , α > 1 . \displaystyle=\sum_{i}(T_{\alpha})_{kii}=\langle\nabla_{k}^{\perp}H,\nu_{\alpha}\rangle,\qquad\alpha>1. 
+
+ Each T α T_{\alpha} is fully symmetric by Codazzi. Define 
+
+ W k ​ i ​ j \displaystyle W_{kij} 
+ = ∑ α > 1 ( A α − ) i ​ j ​ ( w α ) k , | w | 2 = ∑ α > 1 | w α | 2 . \displaystyle=\sum_{\alpha>1}(A^{-}_{\alpha})_{ij}(w_{\alpha})_{k},\qquad|w|^{2}=\sum_{\alpha>1}|w_{\alpha}|^{2}. 
+
+ Then ( ∇ k h ) i ​ j = ( T 1 ) k ​ i ​ j + W k ​ i ​ j (\nabla_{k}h)_{ij}=(T_{1})_{kij}+W_{kij} at the point. 
+
+ Claim . 
+
+ The gradient terms are given by 
+
+ (3.24) 
+
+ 1 2 ​ 𝒢 ​ ( F ε ) \displaystyle\frac{1}{2}\mathcal{G}(F_{\varepsilon}) 
+ = κ ​ | T 1 | 2 − 2 ​ a ​ ⟨ T 1 , W ⟩ − a ​ | W | 2 + a ​ | ∇ h 11 | 2 − p ⋅ ∇ h 11 \displaystyle=\kappa|T_{1}|^{2}-2a\langle T_{1},W\rangle-a|W|^{2}+a|\nabla h_{11}|^{2}-p\cdot\nabla h_{11} 
+
+ + p ⋅ ( 2 a ⟨ h , W ⟩ + ( 1 − 2 a λ 1 ) W 11 ) − κ ( 1 n − 1 − ε ) | p | 2 \displaystyle+p\cdot\left(2a\langle h,W\rangle+(1-2a\lambda_{1})W_{11}\right)-\kappa\left(\frac{1}{n-1}-\varepsilon\right)|p|^{2} 
+
+ + ∑ α > 1 { κ | T α | 2 + a | T α − h ⊗ w α | 2 − ( 1 − 2 a λ 1 ) ∑ k ( T α ) k ​ 11 ( w α ) k \displaystyle+\sum_{\alpha>1}\Bigg\{\kappa|T_{\alpha}|^{2}+a|T_{\alpha}-h\otimes w_{\alpha}|^{2}-(1-2a\lambda_{1})\sum_{k}(T_{\alpha})_{k11}(w_{\alpha})_{k} 
+
+ − ( a λ 1 2 + κ ( 1 n − 1 − ε ) ) | w α | 2 } . \displaystyle-\left(a\lambda_{1}^{2}+\kappa\left(\frac{1}{n-1}-\varepsilon\right)\right)|w_{\alpha}|^{2}\Bigg\}. 
+
+ Proof. 
+
+ For a fixed spatial direction, consider the linear variation A α ​ ( s ) = A α + s ​ T α A_{\alpha}(s)=A_{\alpha}+sT_{\alpha} , regarding T α T_{\alpha} as a matrix with its spatial derivative index fixed. Therefore, H ⁡ ( s ) = H + s ​ tr ⁡ T H(s)=H+s\operatorname{tr}T . Decompose the normal vector tr ⁡ T \operatorname{tr}T in the normal frame { ν α } \left\{\nu_{\alpha}\right\} , 
+
+ tr ⁡ T \displaystyle\operatorname{tr}T 
+ = p ​ ν 1 + ∑ α > 1 w α ​ ν α . \displaystyle=p\nu_{1}+\sum_{\alpha>1}w_{\alpha}\nu_{\alpha}. 
+
+ Therefore 
+
+ H ⁡ ( s ) \displaystyle H(s) 
+ = ν 1 + s ⁡ ( p ​ ν 1 + ∑ α > 1 w α ​ ν α ) = ( 1 + s ​ p ) ​ ν 1 + s ​ ∑ α > 1 w α ​ ν α . \displaystyle=\nu_{1}+s\left(p\nu_{1}+\sum_{\alpha>1}w_{\alpha}\nu_{\alpha}\right)=(1+sp)\nu_{1}+s\sum_{\alpha>1}w_{\alpha}\nu_{\alpha}. 
+
+ At s = 0 s=0 we have 
+
+ d d ​ s ​ | H | \displaystyle\frac{d}{ds}|H| 
+ = p , \displaystyle=p, 
+
+ d 2 d ​ s 2 ​ | H | \displaystyle\frac{d^{2}}{ds^{2}}|H| 
+ = ∑ α > 1 w α 2 , \displaystyle=\sum_{\alpha>1}w_{\alpha}^{2}, 
+
+ d d ​ s ​ h \displaystyle\frac{d}{ds}h 
+ = d d ​ s ​ ⟨ A ⁡ ( s ) , ν ⁡ ( s ) ⟩ = T 1 + ∑ α > 1 w α ​ A α − , \displaystyle=\frac{d}{ds}\langle A(s),\nu(s)\rangle=T_{1}+\sum_{\alpha>1}w_{\alpha}A^{-}_{\alpha}, 
+
+ d 2 d ​ s 2 ​ h \displaystyle\frac{d^{2}}{ds^{2}}h 
+ = 2 ​ ∑ α > 1 w α ​ T α − 2 ​ p ​ ∑ α > 1 w α ​ A α − − h ​ ∑ α > 1 w α 2 . \displaystyle=2\sum_{\alpha>1}w_{\alpha}T_{\alpha}-2p\sum_{\alpha>1}w_{\alpha}A^{-}_{\alpha}-h\sum_{\alpha>1}w_{\alpha}^{2}. 
+
+ Therefore, by applying − 1 2 d 2 / d s 2 -\tfrac{1}{2}d^{2}/ds^{2} to 
+
+ | H | ​ h 11 − a ​ h 11 2 + κ ⁡ ( 1 n − 1 − ε ) ​ | H | 2 − ( a + κ ) ​ | A | 2 + a ​ | h | 2 \displaystyle|H|h_{11}-ah_{11}^{2}+\kappa\left(\frac{1}{n-1}-\varepsilon\right)|H|^{2}-(a+\kappa)|A|^{2}+a|h|^{2} 
+
+ which is ( 1.1 ) rearranged and sum over spatial directions, this yields ( 3.24 ), including all derivatives of H / | H | H/|H| .
+∎ 
+
+ We begin by estimating the terms in ( 3.24 ). Note that 
+
+ (3.25) 
+
+ a ​ | ∇ h 11 | 2 − p ⋅ ∇ h 11 \displaystyle a|\nabla h_{11}|^{2}-p\cdot\nabla h_{11} 
+ = a ​ | ∇ h 11 − p 2 ​ a | 2 − | p | 2 4 ​ a ≥ − | p | 2 4 ​ a . \displaystyle=a\left|\nabla h_{11}-\frac{p}{2a}\right|^{2}-\frac{|p|^{2}}{4a}\geq-\frac{|p|^{2}}{4a}. 
+
+ Every symmetric trace free matrix B B satisfies ‖ B ‖ op ≤ ( n − 1 ) / n ​ | B | \|B\|_{\mathrm{op}}\leq\sqrt{(n-1)/n}\,|B| . Consequently, 
+
+ (3.26) 
+
+ | ∑ α > 1 A α − ​ w α | \displaystyle\left|\sum_{\alpha>1}A^{-}_{\alpha}w_{\alpha}\right| 
+ ≤ ( ∑ α ‖ A α − ‖  op  2 ) 1 / 2 ​ ( ∑ α | w α | 2 ) 1 / 2 ≤ n − 1 n ​ | A − | ​ | w | \displaystyle\leq\left(\sum_{\alpha}\left\|A_{\alpha}^{-}\right\|_{\text{ op }}^{2}\right)^{1/2}\left(\sum_{\alpha}\left|w_{\alpha}\right|^{2}\right)^{1/2}\leq\sqrt{\frac{n-1}{n}}\left|A^{-}\right||w| 
+
+ ≤ n − 1 n ​ | A − | ​ | w | . \displaystyle\leq\sqrt{\frac{n-1}{n}}|A^{-}|\,|w|. 
+
+ Similarly, using | ( A α − ) 11 | ≤ ( n − 1 ) / n ​ | A α − | \left|\left(A_{\alpha}^{-}\right)_{11}\right|\leq\sqrt{(n-1)/n}\left|A_{\alpha}^{-}\right| and Cauchy-Schwarz, we obtain 
+
+ | W 11 | \displaystyle\left|W_{11}\right| 
+ = | ∑ α > 1 ( A α − ) 11 ​ w α | ≤ ( ∑ α > 1 | ( A α − ) 11 | 2 ) 1 / 2 ​ ( ∑ α > 1 | w α | 2 ) 1 / 2 ≤ n − 1 n ​ | A − | ​ | w | . \displaystyle=\left|\sum_{\alpha>1}\left(A_{\alpha}^{-}\right)_{11}w_{\alpha}\right|\leq\left(\sum_{\alpha>1}\left|\left(A_{\alpha}^{-}\right)_{11}\right|^{2}\right)^{1/2}\left(\sum_{\alpha>1}\left|w_{\alpha}\right|^{2}\right)^{1/2}\leq\sqrt{\frac{n-1}{n}}\left|A^{-}\right||w|. 
+
+ Lastly, since A α − A_{\alpha}^{-} is trace free, we have ⟨ h , A α − ⟩ = ⟨ h ̊ , A α − ⟩ \left\langle h,A_{\alpha}^{-}\right\rangle=\left\langle\mathring{h},A_{\alpha}^{-}\right\rangle . Hence | ⟨ h , W ⟩ | ≤ | h ̊ ​ ‖ A − ‖ ​ w | |\langle h,W\rangle|\leq|\mathring{h}||A^{-}||w| and therefore 
+
+ (3.27) 
+
+ 2 ​ a ​ p ​ ⟨ h , W ⟩ \displaystyle 2ap\langle h,W\rangle 
+ ≥ − ( n − 1 ) ​ | h ̊ | ​ | A − ​ ‖ p ‖ ​ w | . \displaystyle\geq-(n-1)|\mathring{h}||A^{-}||p||w|. 
+
+ For each α > 1 \alpha>1 , set V = T α − h ⊗ w α V=T_{\alpha}-h\otimes w_{\alpha} . The term inside the sum in ( 3.24 ) is 
+
+ κ ​ | T α | 2 + a ​ | V | 2 − ( 1 − 2 ​ a ​ λ 1 ) ​ ⟨ V 11 , w α ⟩ − ( κ ⁡ ( 1 n − 1 − ε ) + λ 1 − a ​ λ 1 2 ) ​ | w α | 2 . \displaystyle\kappa|T_{\alpha}|^{2}+a|V|^{2}-(1-2a\lambda_{1})\langle V_{11},w_{\alpha}\rangle-\left(\kappa\left(\frac{1}{n-1}-\varepsilon\right)+\lambda_{1}-a\lambda_{1}^{2}\right)|w_{\alpha}|^{2}. 
+
+ Since 0 < λ 1 ≤ 1 / n 0<\lambda_{1}\leq 1/n , we have 0 < 1 − 2 ​ a ​ λ 1 ≤ 1 0<1-2a\lambda_{1}\leq 1 and λ 1 − a ​ λ 1 2 ≤ 1 / n \lambda_{1}-a\lambda_{1}^{2}\leq 1/n . Young’s inequality gives 
+
+ − ( 1 − 2 ​ a ​ λ 1 ) ​ ⟨ V 11 , w α ⟩ \displaystyle-(1-2a\lambda_{1})\langle V_{11},w_{\alpha}\rangle 
+ ≥ − 3 2 ​ | V | 2 − 1 6 ​ | w α | 2 . \displaystyle\geq-\frac{3}{2}|V|^{2}-\frac{1}{6}|w_{\alpha}|^{2}. 
+
+ Applying ( 3.18 ) to T α T_{\alpha} and ( 3.22 ) to V V , the above is bounded below by 
+
+ [ 14 5 ​ ( 3 n + 2 − 1 n − 1 ) + 16 ​ ( n − 4 ) ​ ( n − 1 ) 25 ​ n ​ ( n + 2 ) − 1 n − 1 6 ] ​ | w α | 2 \displaystyle\left[\frac{14}{5}\left(\frac{3}{n+2}-\frac{1}{n-1}\right)+\frac{16(n-4)(n-1)}{25n(n+2)}-\frac{1}{n}-\frac{1}{6}\right]|w_{\alpha}|^{2} 
+ ≥ 2 5 ​ | w α | 2 . \displaystyle\geq\frac{2}{5}|w_{\alpha}|^{2}. 
+
+ Subtracting 2 5 ​ | w α | 2 \frac{2}{5}|w_{\alpha}|^{2} from both sides, we get 
+
+ 11 ​ n 3 + 29 ​ n 2 − 1216 ​ n − 84 150 ​ n ​ ( n − 1 ) ​ ( n + 2 ) ​ | w α | 2 \displaystyle\frac{11n^{3}+29n^{2}-1216n-84}{150n(n-1)(n+2)}|w_{\alpha}|^{2} 
+ ≥ 0 . \displaystyle\geq 0. 
+
+ The numerator is increasing for n ≥ 10 n\geq 10 and is positive at n = 10 n=10 . For the remaining terms in ( 3.24 ), we use ( 3.25 ), ( 3.26 ), and ( 3.27 ), together with | W | 2 ≤ | A − | 2 ​ | w | 2 |W|^{2}\leq\left|A^{-}\right|^{2}|w|^{2} . We also use the slightly coarser estimate 
+
+ κ ​ | T 1 | 2 − 2 ​ a ​ ⟨ T 1 , W ⟩ \displaystyle\kappa\left|T_{1}\right|^{2}-2a\left\langle T_{1},W\right\rangle 
+ ≥ 2 ​ κ 3 ​ | T 1 | 2 − 3 ​ a 2 κ ​ | W | 2 , \displaystyle\geq\frac{2\kappa}{3}\left|T_{1}\right|^{2}-\frac{3a^{2}}{\kappa}|W|^{2}, 
+
+ which follows directly from Young’s inequality. Applying ( 3.18 ) to T 1 T_{1} , and using 2 ​ a = n − 1 2a=n-1 and κ = 14 / 5 \kappa=14/5 , we obtain 
+
+ (3.28) 
+
+ 1 2 ​ 𝒢 ​ ( F ε ) \displaystyle\frac{1}{2}\mathcal{G}(F_{\varepsilon}) 
+ ≥ ( 28 5 ​ ( n + 2 ) − 33 10 ​ ( n − 1 ) ) ​ | p | 2 + ( 2 5 − ( n − 1 ) ​ ( 15 ​ n + 13 ) 56 ​ | A − | 2 ) ​ | w | 2 \displaystyle\geq\left(\frac{28}{5(n+2)}-\frac{33}{10(n-1)}\right)|p|^{2}+\left(\frac{2}{5}-\frac{(n-1)(15n+13)}{56}|A^{-}|^{2}\right)|w|^{2} 
+
+ − ( ( n − 1 ) ​ | h ̊ | + n − 1 n ) ​ | A − ​ ‖ p ‖ ​ w | . \displaystyle-\left((n-1)|\mathring{h}|+\sqrt{\frac{n-1}{n}}\right)|A^{-}|\,|p|\,|w|. 
+
+ For n ≥ 10 n\geq 10 , 
+
+ 28 5 ​ ( n + 2 ) − 33 10 ​ ( n − 1 ) − 1 n \displaystyle\frac{28}{5(n+2)}-\frac{33}{10(n-1)}-\frac{1}{n} 
+ = ( n − 10 ) ​ ( 13 ​ n − 2 ) 10 ​ n ​ ( n − 1 ) ​ ( n + 2 ) ≥ 0 . \displaystyle=\frac{(n-10)(13n-2)}{10n(n-1)(n+2)}\geq 0. 
+
+ Equations ( 3.3 ), ( 3.5 ) and ( 3.8 ) give 
+
+ ( n − 1 ) ​ ( 15 ​ n + 13 ) 56 ​ | A − | 2 \displaystyle\frac{(n-1)(15n+13)}{56}|A^{-}|^{2} 
+ ≤ 17 ​ ( 15 ​ n + 13 ) 896 ​ n := C 1 , \displaystyle\leq\frac{17(15n+13)}{896n}:=C_{1}, 
+
+ n 4 ​ ( ( n − 1 ) ​ | h ̊ | + n − 1 n ) 2 ​ | A − | 2 \displaystyle\frac{n}{4}\left((n-1)|\mathring{h}|+\sqrt{\frac{n-1}{n}}\right)^{2}|A^{-}|^{2} 
+ ≤ 17 32 ​ n + 289 ​ ( 5 ​ n + 23 ) 57344 ​ n := C 2 , \displaystyle\leq\frac{17}{32n}+\frac{289(5n+23)}{57344n}:=C_{2}, 
+
+ with C 1 + C 2 < 2 5 C_{1}+C_{2}<\frac{2}{5} . Both C 1 C_{1} and C 2 C_{2} are decreasing functions of n n , so it suffices to check the inequality at n = 10 n=10 . For the second estimate use ( u + v ) 2 ≤ 2 ​ u 2 + 2 ​ v 2 (u+v)^{2}\leq 2u^{2}+2v^{2} and the product bound in ( 3.5 ). Completing the square in | p | |p| in ( 3.28 ) we have 
+
+ 𝒢 ⁡ ( F ε ) \displaystyle\mathcal{G}(F_{\varepsilon}) 
+ ≥ 2 ​ ( 2 5 − C 1 − C 2 ) ​ | w | 2 = c 2 ​ | w | 2 . \displaystyle\geq 2\left(\frac{2}{5}-C_{1}-C_{2}\right)|w|^{2}=c_{2}|w|^{2}. 
+
+ The scalar F ε , e F_{\varepsilon,e} is homogeneous of degree two in A A , so its Hessian in A A is homogeneous of degree zero.
+Restoring the original scale and using | w | 2 = | H | 2 ​ | ∇ ⟂ ν | 2 |w|^{2}=|H|^{2}|\nabla^{\perp}\nu|^{2} gives ( 3.23 ).
+∎ 
+
+ 3.5. Completion of proof of Lemma 3.1 
+
+ Proof. 
+
+ For n ≥ 10 n\geq 10 , ( 3.9 ) and ( 3.23 ) give the required reaction and gradient bounds. For 4 ≤ n ≤ 9 4\leq n\leq 9 , we retain more of the gradient contribution in ( 3.24 ). Normalise | H | = 1 |H|=1 and put a = ( n − 1 ) / 2 a=(n-1)/2 . Split T 1 = E ⁡ ( p ) + T 1 0 T_{1}=E(p)+T_{1}^{0} using ( 3.17 ), so that 
+
+ ⟨ E ⁡ ( p ) , W ⟩ \displaystyle\langle E(p),W\rangle 
+ = 2 n + 2 ​ p ⋅ ∑ α > 1 A α − ​ w α . \displaystyle=\frac{2}{n+2}p\cdot\sum_{\alpha>1}A^{-}_{\alpha}w_{\alpha}. 
+
+ Complete the squares in T 1 0 T_{1}^{0} , ∇ h 11 \nabla h_{11} and ( T α − h ⊗ w α ) 11 (T_{\alpha}-h\otimes w_{\alpha})_{11} , using λ 1 − a ​ λ 1 2 + ( 1 − 2 ​ a ​ λ 1 ) 2 / ( 4 ​ a ) = 1 / ( 4 ​ a ) \lambda_{1}-a\lambda_{1}^{2}+(1-2a\lambda_{1})^{2}/(4a)=1/(4a) in the last square. With P n = ( 51 ​ n − 150 ) / ( 10 ​ ( n − 1 ) ​ ( n + 2 ) ) P_{n}=(51n-150)/(10(n-1)(n+2)) , completing the square in | p | |p| and using ( 3.26 ) and ( 3.27 ) gives 
+
+ 1 2 ​ 𝒢 ​ ( F ε ) \displaystyle\frac{1}{2}\mathcal{G}(F_{\varepsilon}) 
+ ≥ [ P n − ( a + a 2 κ + ( ( n − 1 ) ​ | h ̊ | + 3 ​ n ⁡ ( n − 1 ) / ( n + 2 ) ) 2 4 ​ P n ) ​ | A − | 2 ] ​ | w | 2 . \displaystyle\geq\left[P_{n}-\left(a+\frac{a^{2}}{\kappa}+\frac{\bigl((n-1)|\mathring{h}|+3\sqrt{n(n-1)}/(n+2)\bigr)^{2}}{4P_{n}}\right)|A^{-}|^{2}\right]|w|^{2}. 
+
+ For 5 ≤ n ≤ 9 5\leq n\leq 9 , apply ( s + t ) 2 ≤ 5 ​ s 2 + 5 ​ t 2 / 4 (s+t)^{2}\leq 5s^{2}+5t^{2}/4 and ( 3.3 ). The quantity subtracted from P n P_{n} is at most ( b n + d n ​ x ) ​ ( U n − β n ​ x ) (b_{n}+d_{n}x)(U_{n}-\beta_{n}x) , where 
+
+ x \displaystyle x 
+ = | h ̊ | 2 , b n = a + a 2 κ + 45 ​ n ​ ( n − 1 ) 16 ​ P n ​ ( n + 2 ) 2 , d n = 5 ​ ( n − 1 ) 2 4 ​ P n . \displaystyle=|\mathring{h}|^{2},\qquad b_{n}=a+\frac{a^{2}}{\kappa}+\frac{45n(n-1)}{16P_{n}(n+2)^{2}},\qquad d_{n}=\frac{5(n-1)^{2}}{4P_{n}}. 
+
+ For each of these five dimensions d n ​ U n ≤ b n ​ β n d_{n}U_{n}\leq b_{n}\beta_{n} and P n − b n ​ U n ≥ 23 / 980 P_{n}-b_{n}U_{n}\geq 23/980 , so the product is decreasing for x ≥ 0 x\geq 0 and 𝒢 ⁡ ( F ε ) ≥ ( 23 / 490 ) ​ | w | 2 \mathcal{G}(F_{\varepsilon})\geq(23/490)|w|^{2} . For the reaction terms, use | h ̊ | 2 ≤ 1 / ( 3 ​ n ) |\mathring{h}|^{2}\leq 1/(3n) and ( n − 1 ) / n ​ | h ̊ | ≤ 1 / 4 \sqrt{(n-1)/n}\,|\mathring{h}|\leq 1/4 in ( 3.16 ). Completing the square in λ 1 \lambda_{1} gives 
+
+ ℛ ⁡ ( F ε ) \displaystyle\mathcal{R}(F_{\varepsilon}) 
+ ≥ | A − | 2 ​ [ 2 ​ n − 5 3 ​ n + 28 ​ ( n − 4 ) 5 ​ n ​ ( n − 1 ) − 1 4 − ( 4 + 1 / n − ( n − 1 ) / 4 ) 2 8 ​ ( n − 1 ) ] ≥ 13 300 ​ | A − | 2 . \displaystyle\geq|A^{-}|^{2}\left[\frac{2n-5}{3n}+\frac{28(n-4)}{5n(n-1)}-\frac{1}{4}-\frac{\bigl(4+1/n-(n-1)/4\bigr)^{2}}{8(n-1)}\right]\geq\frac{13}{300}|A^{-}|^{2}. 
+
+ For n = 4 n=4 , the trace decomposition of F 0 F_{0} gives λ 1 2 ≤ 2 ​ κ ​ ε \lambda_{1}^{2}\leq 2\kappa\varepsilon at the zero. In an eigenframe, | A | 2 ≤ 1 / 3 |A|^{2}\leq 1/3 gives 
+
+ | h − diag ⁡ ( 0 , 1 / 3 , 1 / 3 , 1 / 3 ) | 2 + | A − | 2 \displaystyle\left|h-\operatorname{diag}(0,1/3,1/3,1/3)\right|^{2}+|A^{-}|^{2} 
+ ≤ 2 ​ λ 1 3 . \displaystyle\leq\frac{2\lambda_{1}}{3}. 
+
+ Thus the gradient bound above gives 𝒢 ⁡ ( F ε ) ≥ ( 1 / 2 ) ​ | w | 2 \mathcal{G}(F_{\varepsilon})\geq(1/2)|w|^{2} for sufficiently small ε \varepsilon , since P 4 = 3 / 10 P_{4}=3/10 . For the reaction terms, substitute ( 3.2 ) into the reaction of ( 1.1 ) using ( 3.10 ). The mixed Gram and commutator terms have coefficients − 4 ​ κ -4\kappa and − ( 2 ​ a + 4 ​ κ ) -(2a+4\kappa) and depend, respectively, on the diagonal entries of A α − A^{-}_{\alpha} and on the entries off its diagonal. Using ( 3.11 ) for ( 1 − 3 ​ λ 1 ) ​ 𝒯 11 (1-3\lambda_{1})\mathcal{T}_{11} and bounding the purely normal quartic terms as in ( 3.13 ), we obtain 
+
+ ℛ ( F ε ) ≥ | A − | 2 [ \displaystyle\mathcal{R}(F_{\varepsilon})\geq|A^{-}|^{2}\Big[ 
+ − 1 2 + 2 ​ ( a + κ ) ​ | h | 2 − 6 ​ ( a + κ ) ​ | A − | 2 \displaystyle-\frac{1}{2}+2(a+\kappa)|h|^{2}-6(a+\kappa)|A^{-}|^{2} 
+
+ − max { 4 κ | h ̊ | 2 , ( 2 a + 4 κ ) ( λ 4 − λ 1 ) 2 } ] . \displaystyle-\max\!\left\{4\kappa|\mathring{h}|^{2},(2a+4\kappa)(\lambda_{4}-\lambda_{1})^{2}\right\}\Big]. 
+
+ The preceding closeness estimate shows that the bracket tends uniformly to 71 / 90 71/90 as ε → 0 \varepsilon\to 0 . This proves the reaction bound for sufficiently small ε \varepsilon . 
+
+ Restoring scale in the bounds in lower dimensions gives the terms on the right of ( 3.1 ). The local extension of e e contributes no additional terms. At the point, ∇ e = 0 \nabla e=0 , h ⁡ ( e , ⋅ ) = λ 1 ​ g ​ ( e , ⋅ ) h(e,\cdot)=\lambda_{1}g(e,\cdot) and ⟨ Δ ​ e , e ⟩ = − | ∇ e | 2 = 0 \langle\Delta e,e\rangle=-|\nabla e|^{2}=0 .
+∎ 
+
+ The interior maximum principle argument applies on any time interval where | H | > 0 |H|>0 and the hypotheses of Lemma 3.1 hold at a possible zero. Starting with F ε > 0 F_{\varepsilon}>0 , replace ε \varepsilon by ε − σ ​ t \varepsilon-\sigma t , with σ > 0 \sigma>0 small enough that this coefficient stays positive on the interval under consideration. At a first interior zero of the perturbed quantity, Lemma 2.2 gives a smooth upper support with a local minimum equal to zero. Lemma 3.1 , applied with the instantaneous value of the coefficient, gives the additional time derivative κ ​ σ ​ | H | 2 > 0 \kappa\sigma|H|^{2}>0 , contradicting the parabolic minimum principle. Letting σ → 0 \sigma\to 0 gives the interior maximum principle argument for F ε ≥ 0 F_{\varepsilon}\geq 0 . 
+
+ 3.6. Preservation and convergence for closed flows 
+
+ The new preservation result supplies the convexity estimate needed to apply the existing derivative estimates and blowup classification of Lynch–Nguyen. Throughout this subsection, n ≥ 4 n\geq 4 and κ = 14 / 5 \kappa=14/5 as in ( 3.6 ). 
+
+ Proposition 3.4 (Preservation and derivative estimates for closed flows) . 
+
+ Let F : M n × [ 0 , T ) → ℝ n + m F:M^{n}\times[0,T)\to\mathbb{R}^{n+m} be a smooth MCF of a compact connected manifold without boundary. Fix ε > 0 \varepsilon>0 , sufficiently small if n = 4 n=4 . Suppose F ε > 0 F_{\varepsilon}>0 initially. If 4 ≤ n ≤ 7 4\leq n\leq 7 , assume in addition that | A | 2 < 4 3 ​ n ​ | H | 2 |A|^{2}<\frac{4}{3n}|H|^{2} on M 0 M_{0} . Then F ε > 0 F_{\varepsilon}>0 throughout the smooth flow. Moreover, there are constants a > 0 a>0 , 1 n < c < 4 3 ​ n \frac{1}{n}<c<\frac{4}{3n} , η > 0 \eta>0 and C < ∞ C<\infty such that 
+
+ (3.29) 
+
+ h \displaystyle h 
+ ≥ η ​ | H | ​ g , | A | 2 + a ≤ c ​ | H | 2 , \displaystyle\geq\eta|H|g,\qquad|A|^{2}+a\leq c|H|^{2}, 
+
+ and 
+
+ (3.30) 
+
+ | ∇ A | 2 \displaystyle|\nabla A|^{2} 
+ ≤ C ​ | H | 4 , | ∇ 2 A | 2 ≤ C ​ | H | 6 . \displaystyle\leq C|H|^{4},\qquad|\nabla^{2}A|^{2}\leq C|H|^{6}. 
+
+ Proof. 
+
+ By the convention following ( 1.1 ), F ε > 0 F_{\varepsilon}>0 implies that H H is nowhere zero on M 0 M_{0} . The strict bound | A | 2 < 4 3 ​ n ​ | H | 2 |A|^{2}<\frac{4}{3n}|H|^{2} holds by hypothesis for 4 ≤ n ≤ 7 4\leq n\leq 7 and by ( 2.3 ) for n ≥ 8 n\geq 8 . Choose c c strictly between max M 0 ⁡ | A | 2 / | H | 2 \max_{M_{0}}|A|^{2}/|H|^{2} and 4 3 ​ n \frac{4}{3n} . The continuous function c ​ | H | 2 − | A | 2 c|H|^{2}-|A|^{2} is strictly positive on M 0 M_{0} , so compactness gives 
+
+ a \displaystyle a 
+ = min M 0 ⁡ ( c ​ | H | 2 − | A | 2 ) > 0 . \displaystyle=\min_{M_{0}}\bigl(c|H|^{2}-|A|^{2}\bigr)>0. 
+
+ Lynch–Nguyen [ 17 , Lemma 2.2] show that the flow preserves | A | 2 + a ≤ c ​ | H | 2 |A|^{2}+a\leq c|H|^{2} . Since | A | 2 ≥ 0 |A|^{2}\geq 0 , it follows that 
+
+ | H | 2 \displaystyle|H|^{2} 
+ ≥ a c > 0 \displaystyle\geq\frac{a}{c}>0 
+
+ throughout the smooth flow. This supplies the nonvanishing of H H and the quadratic pinching needed in Lemma 3.1 . 
+
+ By compactness, min M 0 ⁡ F ε / | H | 2 > 0 \min_{M_{0}}F_{\varepsilon}/|H|^{2}>0 . Choose ε ′ > ε \varepsilon^{\prime}>\varepsilon sufficiently close to ε \varepsilon that F ε ′ = F ε − κ ⁡ ( ε ′ − ε ) ​ | H | 2 > 0 F_{\varepsilon^{\prime}}=F_{\varepsilon}-\kappa(\varepsilon^{\prime}-\varepsilon)|H|^{2}>0 initially and, in dimension four, ε ′ \varepsilon^{\prime} is still within the range of Lemma 3.1 . Since M M has no boundary, the maximum principle argument above gives F ε ′ ≥ 0 F_{\varepsilon^{\prime}}\geq 0 throughout the flow. Thus F ε ≥ κ ⁡ ( ε ′ − ε ) ​ | H | 2 > 0 F_{\varepsilon}\geq\kappa(\varepsilon^{\prime}-\varepsilon)|H|^{2}>0 . By Lemma 2.2 , we also have 
+
+ h \displaystyle h 
+ ≥ η ​ | H | ​ g , η = κ ​ ε 1 + 2 ​ κ / ( n − 1 ) > 0 . \displaystyle\geq\eta|H|g,\qquad\eta=\frac{\kappa\varepsilon}{1+2\kappa/(n-1)}>0. 
+
+ This proves ( 3.29 ). 
+
+ Lynch–Nguyen’s gradient estimate and smooth flow second derivative argument [ 17 , Theorem 4.1 and proof of Theorem 4.3] apply under the preserved quadratic pinching with c < 4 3 ​ n c<\frac{4}{3n} . The latter argument uses only the quadratic gap and the gradient estimate, so it also applies in dimension four. Smoothness on a compact initial time interval extends the estimates to the initial time after enlarging the constant. Thus 
+
+ | ∇ A | 2 \displaystyle|\nabla A|^{2} 
+ ≤ C ⁡ ( | A | 4 + 1 ) , | ∇ 2 A | 2 ≤ C ⁡ ( | A | 6 + 1 ) . \displaystyle\leq C(|A|^{4}+1),\qquad|\nabla^{2}A|^{2}\leq C(|A|^{6}+1). 
+
+ Using | A | 2 ≤ c ​ | H | 2 |A|^{2}\leq c|H|^{2} and the positive lower bound for | H | |H| , we absorb the constant terms and obtain ( 3.30 ).
+∎ 
+
+ Proof of Theorem 1.1 . 
+
+ Proposition 3.4 gives preservation of F ε > 0 F_{\varepsilon}>0 and the curvature and derivative estimates. For n = 4 n=4 , the convergence follows directly from [ 1 , Theorem 1] . For n ≥ 5 n\geq 5 , let c n c_{n} be the pinching coefficient in [ 16 , Theorem 1.2] , equal to 4 3 ​ n \frac{4}{3n} for n ≥ 8 n\geq 8 and to the stated coefficient for 5 ≤ n ≤ 7 5\leq n\leq 7 . In the proof of Proposition 3.4 , we can therefore choose c < c n c<c_{n} . 
+
+ Singularity formation in finite time and rescaling. The identity 
+
+ ( ∂ t − Δ ) | F | 2 \displaystyle(\partial_{t}-\Delta)|F|^{2} 
+ = − 2 ​ n \displaystyle=-2n 
+
+ and the maximum principle imply 
+
+ max M ⁡ | F ⁡ ( ⋅ , t ) | 2 \displaystyle\max_{M}|F(\cdot,t)|^{2} 
+ ≤ max M ⁡ | F ⁡ ( ⋅ , 0 ) | 2 − 2 ​ n ​ t . \displaystyle\leq\max_{M}|F(\cdot,0)|^{2}-2nt. 
+
+ Thus T < ∞ T<\infty , and the extension criterion gives unbounded curvature as t → T t\to T , see the continuation argument in [ 1 , Section 4] . By ( 3.29 ), | H | |H| is also unbounded. 
+
+ We follow the rescaling and compactness argument in the proof of [ 16 , Corollary 5.1] . Choose t j → T t_{j}\to T and p j ∈ M p_{j}\in M such that 
+
+ | H | ​ ( p j , t j ) \displaystyle|H|(p_{j},t_{j}) 
+ = max M × [ 0 , t j ] ⁡ | H | ⟶ ∞ . \displaystyle=\max_{M\times[0,t_{j}]}|H|\longrightarrow\infty. 
+
+ Set r j = | H | ​ ( p j , t j ) − 1 r_{j}=|H|(p_{j},t_{j})^{-1} and define 
+
+ F j ​ ( p , τ ) \displaystyle F_{j}(p,\tau) 
+ = r j − 1 ( F ( p , t j + r j 2 τ ) − F ( p j , t j ) ) , − t j / r j 2 ≤ τ ≤ 0 . \displaystyle=r_{j}^{-1}\bigl(F(p,t_{j}+r_{j}^{2}\tau)-F(p_{j},t_{j})\bigr),\qquad-t_{j}/r_{j}^{2}\leq\tau\leq 0. 
+
+ The rescaled flows satisfy 
+
+ | H j | \displaystyle|H_{j}| 
+ ≤ 1 , | A j | 2 ≤ c , | H j | ​ ( p j , 0 ) = 1 . \displaystyle\leq 1,\qquad|A_{j}|^{2}\leq c,\qquad|H_{j}|(p_{j},0)=1. 
+
+ The estimates ( 3.30 ), the neighbourhood estimates at the curvature scale in [ 17 , Corollary 4.4 and Lemma 4.5] , and standard interior estimates give bounds for all derivatives on compact parabolic neighbourhoods. Smooth pointed compactness, as used in [ 16 , Section 5] , therefore gives a subsequence converging to a complete connected ancient flow 
+
+ F ∞ : M ∞ × ( − ∞ , 0 ] \displaystyle F_{\infty}:M_{\infty}\times(-\infty,0] 
+ ⟶ ℝ n + m , \displaystyle\longrightarrow\mathbb{R}^{n+m}, 
+
+ with | H ∞ | ​ ( p ∞ , 0 ) = 1 |H_{\infty}|(p_{\infty},0)=1 . In particular, the limit is nonflat. Rescaling at times when the running maximum is attained requires no Type I assumption; we use only the rescaling and compactness argument from the proof of [ 16 , Corollary 5.1] . 
+
+ Compactness and roundness of the ancient limit. Since c < c n c<c_{n} , the bound ( 3.29 ) satisfies the quadratic pinching hypothesis of [ 16 , Theorem 1.2] . That theorem, incorporating Naff’s planarity estimate [ 19 ] , shows that the limiting flow consists of convex hypersurfaces bounding convex sets in a fixed ( n + 1 ) (n+1) -dimensional affine subspace. 
+
+ The preserved principal convexity estimate passes to the limit: 
+
+ h ∞ \displaystyle h_{\infty} 
+ ≥ η ​ | H ∞ | ​ g ∞ . \displaystyle\geq\eta|H_{\infty}|g_{\infty}. 
+
+ Nonflatness and the strong maximum principle imply strict convexity. Completeness and strict convexity identify the limiting immersion at each fixed time with the boundary of a convex set. Hamilton’s compactness theorem [ 9 , Theorem 1.1] then implies that the submanifold is compact at every time. Extend the limit smoothly forward from τ = 0 \tau=0 by Huisken’s convex hypersurface flow [ 11 ] . The tensor maximum principle preserves the same convexity bound up to the finite extinction time T ∞ > 0 T_{\infty}>0 . With the shifted time s = τ − T ∞ s=\tau-T_{\infty} , the singular time is s = 0 s=0 , so Huisken-Sinestrari [ 12 , Theorem 3.2] imply that the limiting flow is a family of shrinking round spheres. In particular, 
+
+ | A ∞ | 2 | H ∞ | 2 \displaystyle\frac{|A_{\infty}|^{2}}{|H_{\infty}|^{2}} 
+ = 1 n . \displaystyle=\frac{1}{n}. 
+
+ Global convergence and critical quadratic pinching at a late time. It remains to pass from the compact pointed limit to the whole original submanifold. At τ = 0 \tau=0 , the convergence maps from the pointed compactness construction are defined on an exhaustion of M ∞ M_{\infty} . Since M ∞ M_{\infty} is compact, they are defined on all of M ∞ M_{\infty} for sufficiently large j j . Each is a diffeomorphism onto an open subset of M M ; its image is also closed, by compactness. Connectedness of M M implies that the image is all of M M . Thus the convergence at τ = 0 \tau=0 is global after reparametrisation. 
+
+ Since the limiting sphere has positive mean curvature, global smooth convergence gives 
+
+ sup M | A | 2 | H | 2 ​ ( ⋅ , t j ) \displaystyle\sup_{M}\frac{|A|^{2}}{|H|^{2}}(\cdot,t_{j}) 
+ ⟶ 1 n . \displaystyle\longrightarrow\frac{1}{n}. 
+
+ Choose c ∗ c_{*} with 1 n < c ∗ < 1 n − 1 \frac{1}{n}<c_{*}<\frac{1}{n-1} . For sufficiently large j j , the entire submanifold M t j M_{t_{j}} satisfies 
+
+ | A | 2 \displaystyle|A|^{2} 
+ ≤ c ∗ ​ | H | 2 . \displaystyle\leq c_{*}|H|^{2}. 
+
+ Restarting the flow at t j t_{j} , the Andrews–Baker convergence theorem [ 1 , Theorem 1] gives convergence of the original flow to a round point, with smooth convergence under the normalisation in the statement. This completes the proof.
+∎ 
+
+ Corollary 3.5 . 
+
+ A compact connected submanifold without boundary satisfying | A | 2 < 1 n − 1 ​ | H | 2 |A|^{2}<\frac{1}{n-1}|H|^{2} initially evolves to a round point under MCF when n ≥ 4 n\geq 4 . The same conclusion holds under nonstrict critical quadratic pinching if h h is initially defined and positive definite everywhere. 
+
+ Proof. 
+
+ Lemma 2.1 gives F ε > 0 F_{\varepsilon}>0 for sufficiently small ε > 0 \varepsilon>0 with the fixed choice of κ \kappa . For 5 ≤ n ≤ 7 5\leq n\leq 7 , we have 1 n − 1 < c n \frac{1}{n-1}<c_{n} , so Theorem 1.1 applies in every dimension n ≥ 5 n\geq 5 . In dimension four the convergence follows from [ 1 , Theorem 1] , which allows the nonstrict quadratic inequality when H H is nowhere zero.
+∎ 
+
+ 4. Quadratic Pinching 
+
+ The spherical boundary imposes a lower bound on the coefficient for which the maximum principle preserves ordinary quadratic pinching. The conormal identity below gives the range in Proposition 4.2 and explains the boundary restriction that motivates quadratic convexity. Throughout this section, M t M_{t} is a smooth compact MCF of dimension n ≥ 2 n\geq 2 in B ¯ R n + m \overline{B}_{R}^{n+m} , with orthogonal free boundary on 𝕊 R n + m − 1 \mathbb{S}_{R}^{n+m-1} . We use the boundary frame of Section 2 , with e n = μ = F / R e_{n}=\mu=F/R . 
+
+ Lemma 4.1 (Spherical boundary identities) . 
+
+ Along the free boundary, 
+
+ A a ​ μ \displaystyle A_{a\mu} 
+ = 0 , R ​ ∇ e a μ = e a , R ​ ∇ μ ⟂ H = H , \displaystyle=0,\qquad R\nabla_{e_{a}}\mu=e_{a},\qquad R\nabla^{\perp}_{\mu}H=H, 
+
+ (4.1) 
+
+ R ​ ( ∇ μ A ) a ​ b \displaystyle R(\nabla_{\mu}A)_{ab} 
+ = δ a ​ b ​ A μ ​ μ − A a ​ b , \displaystyle=\delta_{ab}A_{\mu\mu}-A_{ab}, 
+
+ (4.2) 
+
+ R ​ ( ∇ μ A ) μ ​ μ \displaystyle R(\nabla_{\mu}A)_{\mu\mu} 
+ = 2 ​ H − n ​ A μ ​ μ . \displaystyle=2H-nA_{\mu\mu}. 
+
+ Proof. 
+
+ Differentiating μ = F / R \mu=F/R along e a e_{a} gives D e a ​ μ = e a / R D_{e_{a}}\mu=e_{a}/R , whose tangent and normal components give the first two identities. Differentiating ⟨ e b , μ ⟩ = 0 \langle e_{b},\mu\rangle=0 then gives ⟨ ∇ e a e b , μ ⟩ = − δ a ​ b / R \langle\nabla_{e_{a}}e_{b},\mu\rangle=-\delta_{ab}/R . 
+
+ For the time derivative, write μ = d ​ F ​ ( u ) \mu=dF(u) with u u a tangent field that varies with time along the boundary of M M . Since ∂ t F = H \partial_{t}F=H , the normal component of D t ​ ( d ​ F ​ ( u ) ) D_{t}(dF(u)) is ∇ μ ⟂ ​ H \nabla^{\perp}_{\mu}H . On the other hand, μ = F / R \mu=F/R gives D t ​ μ = H / R D_{t}\mu=H/R . 
+
+ By Codazzi and the vanishing of A μ ​ b A_{\mu b} along the boundary, 
+
+ ( ∇ μ A ) a ​ b \displaystyle(\nabla_{\mu}A)_{ab} 
+ = ( ∇ a A ) μ ​ b = − A ⁡ ( ∇ e a μ , e b ) − A ⁡ ( μ , ∇ e a e b ) = 1 R ​ ( δ a ​ b ​ A μ ​ μ − A a ​ b ) . \displaystyle=(\nabla_{a}A)_{\mu b}=-A(\nabla_{e_{a}}\mu,e_{b})-A(\mu,\nabla_{e_{a}}e_{b})=\frac{1}{R}\bigl(\delta_{ab}A_{\mu\mu}-A_{ab}\bigr). 
+
+ Taking the tangential trace gives R ​ ∑ a ( ∇ μ A ) a ​ a = n ​ A μ ​ μ − H R\sum_{a}(\nabla_{\mu}A)_{aa}=nA_{\mu\mu}-H . Subtracting this from R ​ ∇ μ ⟂ H = H R\nabla^{\perp}_{\mu}H=H gives the last identity.
+∎ 
+
+ Set P = | A | 2 − c ​ | H | 2 P=|A|^{2}-c|H|^{2} . Contracting the boundary identities gives 
+
+ R 2 ​ ∂ μ | A | 2 \displaystyle\frac{R}{2}\,\partial_{\mu}|A|^{2} 
+ = 3 ​ ⟨ H , A μ ​ μ ⟩ − n ​ | A μ ​ μ | 2 − | A | 2 , \displaystyle=3\langle H,A_{\mu\mu}\rangle-n|A_{\mu\mu}|^{2}-|A|^{2}, 
+
+ R 2 ​ ∂ μ | H | 2 \displaystyle\frac{R}{2}\,\partial_{\mu}|H|^{2} 
+ = | H | 2 . \displaystyle=|H|^{2}. 
+
+ Subtracting c c times the second identity and completing the square yields 
+
+ (4.3) 
+
+ R 2 ​ ∂ μ P \displaystyle\frac{R}{2}\,\partial_{\mu}P 
+ = − P − n ​ | A μ ​ μ − 3 2 ​ n ​ H | 2 + ( 9 4 ​ n − 2 ​ c ) ​ | H | 2 . \displaystyle=-P-n\left|A_{\mu\mu}-\frac{3}{2n}H\right|^{2}+\left(\frac{9}{4n}-2c\right)|H|^{2}. 
+
+ For 0 < c ≤ 4 3 ​ n 0<c\leq\frac{4}{3n} , the reaction estimate ( 3.14 ), written with coefficient c c , and the Kato inequality give, wherever | H | > 0 |H|>0 , 
+
+ (4.4) 
+
+ ( ∂ t − Δ ) P \displaystyle(\partial_{t}-\Delta)P 
+ ≤ 2 ​ ( | h | 2 + 3 ​ | A − | 2 ) ​ P + 2 ​ ( 3 ​ c − 4 n ) ​ | H | 2 ​ | A − | 2 . \displaystyle\leq 2\bigl(|h|^{2}+3|A^{-}|^{2}\bigr)P+2\left(3c-\frac{4}{n}\right)|H|^{2}|A^{-}|^{2}. 
+
+ Here the gradient contribution is nonpositive because c ≤ 4 3 ​ n < 3 n + 2 c\leq\frac{4}{3n}<\frac{3}{n+2} . 
+
+ Proposition 4.2 (Preservation of quadratic pinching) . 
+
+ If P ≤ 0 P\leq 0 initially and 9 8 ​ n ≤ c ≤ 4 3 ​ n \frac{9}{8n}\leq c\leq\frac{4}{3n} , then P ≤ 0 P\leq 0 throughout the flow. 
+
+ Proof. 
+
+ Where P > 0 P>0 , ( 4.4 ) gives ( ∂ t − Δ ) P ≤ 6 | A | 2 P (\partial_{t}-\Delta)P\leq 6|A|^{2}P . This bound extends across H = 0 H=0 by continuity of the reaction terms and the same Kato inequality. The boundary identity ( 4.3 ) gives ∂ μ P ≤ − 2 P / R \partial_{\mu}P\leq-2P/R . 
+
+ Fix S < T S<T and C > 6 ​ sup M × [ 0 , S ] | A | 2 C>6\sup_{M\times[0,S]}|A|^{2} . For η > 0 \eta>0 , the function P − η ​ e C ​ t P-\eta e^{Ct} is initially negative. At a first zero, P = η ​ e C ​ t > 0 P=\eta e^{Ct}>0 . At an interior contact the evolution inequality makes ( ∂ t − Δ ) ( P − η e C ​ t ) < 0 (\partial_{t}-\Delta)(P-\eta e^{Ct})<0 . At a boundary contact the outward derivative is strictly negative. Both contradict the differential inequalities at a first maximum. Letting η → 0 \eta\to 0 proves preservation on [ 0 , S ] [0,S] , and S < T S<T was arbitrary. The argument includes both endpoints. In particular, c = 1 n − 1 c=\frac{1}{n-1} lies in this range for 4 ≤ n ≤ 9 4\leq n\leq 9 .
+∎ 
+
+ Lemma 4.3 (Additive quadratic gap) . 
+
+ If | A | 2 < 4 3 ​ n ​ | H | 2 |A|^{2}<\frac{4}{3n}|H|^{2} initially, there are constants 5 4 ​ n < c 0 < 4 3 ​ n \frac{5}{4n}<c_{0}<\frac{4}{3n} and a > 0 a>0 , such that 
+
+ (4.5) 
+
+ | A | 2 + a \displaystyle|A|^{2}+a 
+ ≤ c 0 ​ | H | 2 , | H | 2 ≥ a c 0 − 1 n > 0 \displaystyle\leq c_{0}|H|^{2},\qquad|H|^{2}\geq\frac{a}{c_{0}-\frac{1}{n}}>0 
+
+ throughout the flow. 
+
+ Proof. 
+
+ The strict initial inequality gives | H | > 0 |H|>0 on M 0 M_{0} . By compactness we can choose 
+
+ max ⁡ { 5 4 ​ n , max M 0 ⁡ | A | 2 | H | 2 } \displaystyle\max\left\{\frac{5}{4n},\ \max_{M_{0}}\frac{|A|^{2}}{|H|^{2}}\right\} 
+ < c 0 < 4 3 ​ n . \displaystyle<c_{0}<\frac{4}{3n}. 
+
+ Set P = | A | 2 − c 0 ​ | H | 2 P=|A|^{2}-c_{0}|H|^{2} and choose 0 < a < min M 0 ⁡ ( − P ) 0<a<\min_{M_{0}}(-P) . At a possible first zero of P + a P+a , the trace inequality gives a ≤ ( c 0 − 1 n ) ​ | H | 2 a\leq\left(c_{0}-\frac{1}{n}\right)|H|^{2} , so | H | > 0 |H|>0 there. 
+
+ At an interior contact, ( 4.4 ) with P = − a P=-a gives 
+
+ ( ∂ t − Δ ) ( P + a ) \displaystyle(\partial_{t}-\Delta)(P+a) 
+ ≤ − 2 ​ a ​ | h | 2 < 0 . \displaystyle\leq-2a|h|^{2}<0. 
+
+ At a boundary contact, ( 4.3 ) and the trace inequality give 
+
+ R 2 ​ ∂ μ ( P + a ) \displaystyle\frac{R}{2}\,\partial_{\mu}(P+a) 
+ ≤ a + ( 9 4 ​ n − 2 ​ c 0 ) ​ | H | 2 ≤ ( 5 4 ​ n − c 0 ) ​ | H | 2 < 0 . \displaystyle\leq a+\left(\frac{9}{4n}-2c_{0}\right)|H|^{2}\leq\left(\frac{5}{4n}-c_{0}\right)|H|^{2}<0. 
+
+ The two signs rule out first contact. Thus | A | 2 + a ≤ c 0 ​ | H | 2 |A|^{2}+a\leq c_{0}|H|^{2} throughout the flow. Applying | A | 2 ≥ 1 n ​ | H | 2 |A|^{2}\geq\frac{1}{n}|H|^{2} once more gives the lower bound for | H | 2 |H|^{2} .
+∎ 
+
+ 5. Planarity 
+
+ We extend the interior planarity estimate to spherical free boundary flow by controlling the conormal derivative of the planarity quotient. This boundary calculation gives the decay in the other normal directions used to identify singularity models and prove uniqueness of the limiting plane in Section 8 .
+Let F : M n × [ 0 , T ) → B ¯ R n + m F:M^{n}\times[0,T)\to\overline{B}_{R}^{n+m} , with n ≥ 5 n\geq 5 and m ≥ 2 m\geq 2 , be a smooth compact MCF with spherical free boundary, satisfying 
+
+ | A | 2 \displaystyle|A|^{2} 
+ < 4 3 ​ n ​ | H | 2 \displaystyle<\frac{4}{3n}|H|^{2} 
+
+ initially. We prove that, for every fixed 0 < σ ≤ 1 / 30 0<\sigma\leq 1/30 , 
+
+ | A − | 2 \displaystyle|A^{-}|^{2} 
+ ≤ C ​ | H | 2 − 2 ​ σ \displaystyle\leq C|H|^{2-2\sigma} 
+
+ throughout the flow, where C C depends on the initial submanifold, R R and σ \sigma . 
+
+ By Lemma 4.3 , there exist 5 4 ​ n < c 0 < 4 3 ​ n \frac{5}{4n}<c_{0}<\frac{4}{3n} and a > 0 a>0 such that 
+
+ | A | 2 + a \displaystyle|A|^{2}+a 
+ ≤ c 0 ​ | H | 2 . \displaystyle\leq c_{0}|H|^{2}. 
+
+ In particular, | H | > 0 |H|>0 . Choose c 0 < c 1 < 4 3 ​ n c_{0}<c_{1}<\frac{4}{3n} and set 
+
+ (5.1) 
+
+ Q \displaystyle Q 
+ = c 1 ​ | H | 2 − | A | 2 ≥ a + ( c 1 − c 0 ) ​ | H | 2 > 0 , P σ = | A − | 2 Q 1 − σ . \displaystyle=c_{1}|H|^{2}-|A|^{2}\geq a+(c_{1}-c_{0})|H|^{2}>0,\qquad P_{\sigma}=\frac{|A^{-}|^{2}}{Q^{1-\sigma}}. 
+
+ The local estimates in Lynch’s proof of Theorem 1.1, specifically [ 14 , Propositions 5.1-5.2] , give 
+
+ ( ∂ t − Δ ) P σ \displaystyle(\partial_{t}-\Delta)P_{\sigma} 
+ ≤ 2 ​ ( 1 − σ ) Q ​ ⟨ ∇ Q , ∇ P σ ⟩ \displaystyle\leq\frac{2(1-\sigma)}{Q}\langle\nabla Q,\nabla P_{\sigma}\rangle 
+
+ in the interior. It remains to exclude a positive boundary maximum. 
+
+ The quadratic boundary identity ( 4.3 ) gives 
+
+ (5.2) 
+
+ R 2 ​ ∂ μ Q \displaystyle\frac{R}{2}\partial_{\mu}Q 
+ = − Q + n ​ | A μ ​ μ − 3 2 ​ n ​ H | 2 + ( 2 ​ c 1 − 9 4 ​ n ) ​ | H | 2 \displaystyle=-Q+n\left|A_{\mu\mu}-\frac{3}{2n}H\right|^{2}+\left(2c_{1}-\frac{9}{4n}\right)|H|^{2} 
+
+ (5.3) 
+
+ R 2 ​ ∂ μ Q \displaystyle\frac{R}{2}\partial_{\mu}Q 
+ ≥ − Q , \displaystyle\geq-Q, 
+
+ since c 1 > 9 8 ​ n c_{1}>\frac{9}{8n} . Moreover, ∇ μ ⟂ H = H / R \nabla_{\mu}^{\perp}H=H/R from Lemma 4.1 implies 
+
+ (5.4) 
+
+ ∇ μ ⟂ ​ ν \displaystyle\nabla_{\mu}^{\perp}\nu 
+ = 0 . \displaystyle=0. 
+
+ Projecting the spherical boundary identities orthogonally to ν \nu , we obtain 
+
+ (5.5) 
+
+ A a ​ μ − \displaystyle A^{-}_{a\mu} 
+ = 0 , \displaystyle=0, 
+
+ (5.6) 
+
+ R ​ ( ∇ μ A − ) a ​ b \displaystyle R(\nabla_{\mu}A^{-})_{ab} 
+ = δ a ​ b ​ A μ ​ μ − − A a ​ b − , \displaystyle=\delta_{ab}A^{-}_{\mu\mu}-A^{-}_{ab}, 
+
+ (5.7) 
+
+ R ​ ( ∇ μ A − ) μ ​ μ \displaystyle R(\nabla_{\mu}A^{-})_{\mu\mu} 
+ = − n ​ A μ ​ μ − . \displaystyle=-nA^{-}_{\mu\mu}. 
+
+ Since A − A^{-} is trace free, ∑ a A a ​ a − = − A μ ​ μ − \sum_{a}A^{-}_{aa}=-A^{-}_{\mu\mu} , and hence 
+
+ (5.8) 
+
+ R 2 ​ ∂ μ | A − | 2 \displaystyle\frac{R}{2}\partial_{\mu}|A^{-}|^{2} 
+ = ∑ a , b ⟨ A a ​ b − , δ a ​ b ​ A μ ​ μ − − A a ​ b − ⟩ − n ​ | A μ ​ μ − | 2 \displaystyle=\sum_{a,b}\left\langle A^{-}_{ab},\delta_{ab}A^{-}_{\mu\mu}-A^{-}_{ab}\right\rangle-n|A^{-}_{\mu\mu}|^{2} 
+
+ = − | A − | 2 − n ​ | A μ ​ μ − | 2 . \displaystyle=-|A^{-}|^{2}-n|A^{-}_{\mu\mu}|^{2}. 
+
+ Combining these estimates gives 
+
+ (5.9) 
+
+ R 2 ​ ∂ μ P σ \displaystyle\frac{R}{2}\partial_{\mu}P_{\sigma} 
+ = R ​ ∂ μ | A − | 2 2 ​ Q 1 − σ − ( 1 − σ ) ​ P σ Q ​ R 2 ​ ∂ μ Q \displaystyle=\frac{R\,\partial_{\mu}|A^{-}|^{2}}{2Q^{1-\sigma}}-(1-\sigma)\frac{P_{\sigma}}{Q}\frac{R}{2}\partial_{\mu}Q 
+
+ ≤ − σ ​ P σ − n ​ | A μ ​ μ − | 2 Q 1 − σ . \displaystyle\leq-\sigma P_{\sigma}-\frac{n|A^{-}_{\mu\mu}|^{2}}{Q^{1-\sigma}}. 
+
+ Thus ∂ μ P σ < 0 \partial_{\mu}P_{\sigma}<0 wherever P σ > 0 P_{\sigma}>0 , excluding a positive boundary maximum. The maximum principle therefore yields 
+
+ max M t ⁡ P σ \displaystyle\max_{M_{t}}P_{\sigma} 
+ ≤ max M 0 ⁡ P σ , \displaystyle\leq\max_{M_{0}}P_{\sigma}, 
+
+ and 
+
+ (5.10) 
+
+ | A − | 2 \displaystyle|A^{-}|^{2} 
+ ≤ C ​ Q 1 − σ ≤ C ​ | H | 2 − 2 ​ σ . \displaystyle\leq CQ^{1-\sigma}\leq C|H|^{2-2\sigma}. 
+
+ Under a curvature rescaling with factors λ j → ∞ \lambda_{j}\to\infty , this becomes 
+
+ | A j − | 2 \displaystyle|A_{j}^{-}|^{2} 
+ ≤ C ​ λ j − 2 ​ σ ​ | H j | 2 − 2 ​ σ . \displaystyle\leq C\lambda_{j}^{-2\sigma}|H_{j}|^{2-2\sigma}. 
+
+ Therefore, A ∞ − = 0 A^{-}_{\infty}=0 wherever | H ∞ | > 0 |H_{\infty}|>0 in a smooth blowup limit. The strong maximum principle argument in [ 19 , proof of Corollary 2.6] , applied to the limiting Q Q , shows that each connected limit is either flat or has | H ∞ | > 0 |H_{\infty}|>0 everywhere. For boundary limits, apply this argument after reflection across the limiting support hyperplane, as described in Section 8 . 
+
+ In the nonflat case, the inherited pinching gives 
+
+ h ∞ \displaystyle h_{\infty} 
+ ≤ c 0 ​ | H ∞ | ​ g ∞ < | H ∞ | ​ g ∞ . \displaystyle\leq\sqrt{c_{0}}\,|H_{\infty}|g_{\infty}<|H_{\infty}|g_{\infty}. 
+
+ Naff’s Proposition 2.5 [ 19 ] therefore places the limit in an affine ( n + 1 ) (n+1) -plane. Thus every connected smooth curvature blowup is codimension one. 
+
+ 6. Gradient Estimates 
+
+ We construct explicit correction tensors B B and B ~ \widetilde{B} that give the conormal inequalities needed for the first two derivative estimates in arbitrary codimension. This construction extends the curvature estimates up to the spherical free boundary. Both corrections are defined algebraically on the whole evolving submanifold. We first work with R = 1 R=1 and use the time connection, which preserves the metric. On tensors, we write ℒ = ∇ ∂ t − Δ \mathcal{L}=\nabla_{\partial_{t}}-\Delta . On scalar functions this is ∂ t − Δ \partial_{t}-\Delta . Constants denoted by C C may change between lines. 
+
+ 6.1. The first derivative correction 
+
+ Set v = F ⊤ v=F^{\top} , w = F ⟂ w=F^{\perp} and in an orthonormal tangent frame, define 
+
+ v i \displaystyle v_{i} 
+ = ⟨ F , e i ⟩ , π i ​ j = δ i ​ j − v i ​ v j , A v ​ v = ∑ p , q v p ​ v q ​ A p ​ q . \displaystyle=\langle F,e_{i}\rangle,\qquad\pi_{ij}=\delta_{ij}-v_{i}v_{j},\qquad A_{vv}=\sum_{p,q}v_{p}v_{q}A_{pq}. 
+
+ The tensor π \pi is the orthogonal projection onto T ​ ∂ M t T\partial M_{t} at the boundary. In the interior it is simply the coefficient defined by this formula. The Gauss and Weingarten formulae give 
+
+ (6.1) 
+
+ ∇ k v i \displaystyle\nabla_{k}v_{i} 
+ = δ k ​ i + ⟨ w , A k ​ i ⟩ , \displaystyle=\delta_{ki}+\langle w,A_{ki}\rangle, 
+
+ ∇ k ⟂ ​ w \displaystyle\nabla_{k}^{\perp}w 
+ = − ∑ p v p A k ​ p , \displaystyle=-\sum_{p}v_{p}A_{kp}, 
+
+ ( ℒ ​ v ) i \displaystyle(\mathcal{L}v)_{i} 
+ = ∑ k , p ⟨ A k ​ i , A k ​ p ⟩ ​ v p . \displaystyle=\sum_{k,p}\langle A_{ki},A_{kp}\rangle v_{p}. 
+
+ For the last identity, both ∇ ∂ t v i \nabla_{\partial_{t}}v_{i} and Δ ​ v i \Delta v_{i} contain ⟨ w , ∇ i ⟂ H ⟩ \langle w,\nabla_{i}^{\perp}H\rangle , and these terms cancel. Since | F | ≤ 1 |F|\leq 1 , it follows that 
+
+ | v | + | w | \displaystyle|v|+|w| 
+ ≤ 2 , | ∇ v | ≤ C ⁡ ( 1 + | A | ) , | ℒ ​ v | ≤ C ​ | A | 2 . \displaystyle\leq 2,\qquad|\nabla v|\leq C(1+|A|),\qquad|\mathcal{L}v|\leq C|A|^{2}. 
+
+ Define the symmetric tensor of rank three with values in the normal bundle 
+
+ (6.2) 
+
+ B i ​ j ​ k = \displaystyle B_{ijk}={} 
+ v i ​ ( π j ​ k ​ A v ​ v − ∑ p , q π j ​ π k p ​ A p ​ q q ) + v j ​ ( π i ​ k ​ A v ​ v − ∑ p , q π i ​ π k p ​ A p ​ q q ) \displaystyle v_{i}\left(\pi_{jk}A_{vv}-\sum_{p,q}\pi_{j}{}^{p}\pi_{k}{}^{q}A_{pq}\right)+v_{j}\left(\pi_{ik}A_{vv}-\sum_{p,q}\pi_{i}{}^{p}\pi_{k}{}^{q}A_{pq}\right) 
+
+ + v k ​ ( π i ​ j ​ A v ​ v − ∑ p , q π i ​ π j p ​ A p ​ q q ) + ( 2 ​ H − n ​ A v ​ v ) ​ v i ​ v j ​ v k , \displaystyle+v_{k}\left(\pi_{ij}A_{vv}-\sum_{p,q}\pi_{i}{}^{p}\pi_{j}{}^{q}A_{pq}\right)+(2H-nA_{vv})v_{i}v_{j}v_{k}, 
+
+ and set Z = ∇ A − B Z=\nabla A-B . Euclidean Codazzi implies that Z Z is symmetric in all tangent indices. 
+
+ Lemma 6.1 . 
+
+ The tensor defined by ( 6.2 ) satisfies 
+
+ (6.3) 
+
+ | B | ≤ C ​ | A | , | ∇ B | ≤ C ​ | ∇ A | + C ⁡ ( 1 + | A | ) ​ | A | , | ℒ ​ B | ≤ C ⁡ ( 1 + | A | ) ​ | ∇ A | + C ​ ( 1 + | A | ) 3 . \displaystyle\begin{split}|B|&\leq C|A|,\\
+|\nabla B|&\leq C|\nabla A|+C(1+|A|)|A|,\\
+|\mathcal{L}B|&\leq C(1+|A|)|\nabla A|+C(1+|A|)^{3}.\end{split} 
+
+ At the boundary its components are 
+
+ (6.4) 
+
+ B μ ​ a ​ b = δ a ​ b A μ ​ μ − A a ​ b , B μ ​ μ ​ μ = 2 H − n A μ ​ μ , B a ​ b ​ c = B a ​ μ ​ μ = 0 . \displaystyle\begin{split}B_{\mu ab}&=\delta_{ab}A_{\mu\mu}-A_{ab},\qquad B_{\mu\mu\mu}=2H-nA_{\mu\mu},\qquad B_{abc}=B_{a\mu\mu}=0.\end{split} 
+
+ Moreover, at a boundary point in a frame parallel in the conormal direction, 
+
+ (6.5) 
+
+ ( ∇ μ B ) a ​ b ​ c = ( ∇ μ B ) a ​ μ ​ μ = 0 , | ∇ μ B | ≤ C ​ | A | . \displaystyle(\nabla_{\mu}B)_{abc}=(\nabla_{\mu}B)_{a\mu\mu}=0,\qquad|\nabla_{\mu}B|\leq C|A|. 
+
+ Proof. 
+
+ Write B = 𝒫 ⁡ ( v ) ​ A B=\mathcal{P}(v)A , where ( 6.2 ) defines the polynomial coefficient 𝒫 \mathcal{P} . The coefficients and their derivatives with respect to v v are bounded for | v | ≤ 1 |v|\leq 1 . The first two estimates in ( 6.3 ) follow from ( 6.1 ). The product rule gives 
+
+ ℒ ​ B \displaystyle\mathcal{L}B 
+ = 𝒫 ⁡ ( v ) ​ ℒ ​ A + D ​ 𝒫 ​ ( v ) ​ [ ℒ ​ v ] ​ A − ∑ k D 2 ​ 𝒫 ​ ( v ) ​ [ ∇ k v , ∇ k v ] ​ A − 2 ​ ∑ k D ​ 𝒫 ​ ( v ) ​ [ ∇ k v ] ​ ∇ k A . \displaystyle=\mathcal{P}(v)\mathcal{L}A+D\mathcal{P}(v)[\mathcal{L}v]A-\sum_{k}D^{2}\mathcal{P}(v)[\nabla_{k}v,\nabla_{k}v]A-2\sum_{k}D\mathcal{P}(v)[\nabla_{k}v]\nabla_{k}A. 
+
+ The Euclidean evolution equation for A A gives | ℒ ​ A | ≤ C ​ | A | 3 |\mathcal{L}A|\leq C|A|^{3} , see [ 16 , Section 2] . This proves the last estimate in ( 6.3 ). 
+
+ At the boundary, v = μ v=\mu , w = 0 w=0 , and A a ​ μ = 0 A_{a\mu}=0 . Thus ( 6.4 ) follows by substitution. Also ∇ μ v = μ \nabla_{\mu}v=\mu and ∇ μ π = − 2 μ ⊗ μ \nabla_{\mu}\pi=-2\mu\otimes\mu there. Differentiating ( 6.2 ), every contribution to the components with indices a ​ b ​ c abc or a ​ μ ​ μ a\mu\mu vanishes: the possible remaining factors are v a v_{a} , ∇ μ v a \nabla_{\mu}v_{a} , or A a ​ μ A_{a\mu} . For the other components only ( ∇ μ A ) a ​ b (\nabla_{\mu}A)_{ab} , ( ∇ μ A ) μ ​ μ (\nabla_{\mu}A)_{\mu\mu} and ∇ μ ⟂ ​ H \nabla_{\mu}^{\perp}H occur. Their bounds follow from ( 4.1 ), ( 4.2 ) and Lemma 4.1 . This proves ( 6.5 ).
+∎ 
+
+ Lemma 6.2 . 
+
+ The tensor Z = ∇ A − B Z=\nabla A-B satisfies the boundary conditions 
+
+ (6.6) 
+
+ Z μ ​ a ​ b \displaystyle Z_{\mu ab} 
+ = Z μ ​ μ ​ μ = 0 , \displaystyle=Z_{\mu\mu\mu}=0, 
+
+ (6.7) 
+
+ ( ∇ μ Z ) a ​ b ​ c \displaystyle(\nabla_{\mu}Z)_{abc} 
+ = δ b ​ c ​ Z a ​ μ ​ μ + δ a ​ b ​ Z c ​ μ ​ μ + δ a ​ c ​ Z b ​ μ ​ μ − 2 ​ Z a ​ b ​ c , \displaystyle=\delta_{bc}Z_{a\mu\mu}+\delta_{ab}Z_{c\mu\mu}+\delta_{ac}Z_{b\mu\mu}-2Z_{abc}, 
+
+ (6.8) 
+
+ ( ∇ μ Z ) a ​ μ ​ μ \displaystyle(\nabla_{\mu}Z)_{a\mu\mu} 
+ = 2 ​ ∑ b Z a ​ b ​ b − ( n + 1 ) ​ Z a ​ μ ​ μ . \displaystyle=2\sum_{b}Z_{abb}-(n+1)Z_{a\mu\mu}. 
+
+ Consequently, 
+
+ (6.9) 
+
+ ∂ μ | Z | 2 \displaystyle\partial_{\mu}|Z|^{2} 
+ ≤ C ​ | Z | 2 . \displaystyle\leq C|Z|^{2}. 
+
+ In the interior, 
+
+ (6.10) 
+
+ | ℒ ​ Z | \displaystyle|\mathcal{L}Z| 
+ ≤ C ​ ( 1 + | A | ) 2 ​ | Z | + C ​ ( 1 + | A | ) 3 , \displaystyle\leq C(1+|A|)^{2}|Z|+C(1+|A|)^{3}, 
+
+ and hence 
+
+ (6.11) 
+
+ ( ∂ t − Δ ) | Z | 2 \displaystyle(\partial_{t}-\Delta)|Z|^{2} 
+ ≤ − 2 ​ | ∇ Z | 2 + C ​ ( 1 + | A | ) 2 ​ | Z | 2 + C ​ ( 1 + | A | ) 6 . \displaystyle\leq-2|\nabla Z|^{2}+C(1+|A|)^{2}|Z|^{2}+C(1+|A|)^{6}. 
+
+ Proof. 
+
+ The identities ( 6.6 ) follow from ( 6.4 ) and the spherical boundary identities. Fix a boundary frame with ∇ e a ∂ M e b = 0 \nabla^{\partial M}_{e_{a}}e_{b}=0 and ∇ μ e i = 0 \nabla_{\mu}e_{i}=0 at the point. Then ∇ a μ = e a \nabla_{a}\mu=e_{a} and ∇ a e b = − δ a ​ b ​ μ \nabla_{a}e_{b}=-\delta_{ab}\mu . Differentiating ( 4.1 ) tangentially gives 
+
+ ( ∇ 2 A ) a ​ μ ​ b ​ c \displaystyle(\nabla^{2}A)_{a\mu bc} 
+ = δ b ​ c ​ Z a ​ μ ​ μ + δ a ​ b ​ Z c ​ μ ​ μ + δ a ​ c ​ Z b ​ μ ​ μ − 2 ​ Z a ​ b ​ c . \displaystyle=\delta_{bc}Z_{a\mu\mu}+\delta_{ab}Z_{c\mu\mu}+\delta_{ac}Z_{b\mu\mu}-2Z_{abc}. 
+
+ Similarly, differentiation of ( 4.2 ) gives 
+
+ ( ∇ 2 A ) a ​ μ ​ μ ​ μ \displaystyle(\nabla^{2}A)_{a\mu\mu\mu} 
+ = 2 ​ ∑ b Z a ​ b ​ b − ( n + 1 ) ​ Z a ​ μ ​ μ . \displaystyle=2\sum_{b}Z_{abb}-(n+1)Z_{a\mu\mu}. 
+
+ The Ricci equation gives R ⟂ ​ ( μ , e a ) = 0 R^{\perp}(\mu,e_{a})=0 . The Gauss commutator terms acting on A b ​ c A_{bc} or A μ ​ μ A_{\mu\mu} contain a mixed component A a ​ μ A_{a\mu} and vanish. We may therefore interchange the derivative indices a , μ a,\mu in these two formulae. Now use ( 6.5 ) to obtain ( 6.7 ) and ( 6.8 ). Only the components with zero or two conormal indices contribute to ∂ μ | Z | 2 \partial_{\mu}|Z|^{2} , so ( 6.9 ) follows. 
+
+ Commuting the Euclidean evolution equation for A A gives ℒ ∇ A = A ∗ A ∗ ∇ A \mathcal{L}\nabla A=A*A*\nabla A , where ∗ * denotes contractions with the metrics. Combining this with Lemma 6.1 and ∇ A = Z + B \nabla A=Z+B proves ( 6.10 ). Taking the inner product with 2 ​ Z 2Z and using Young’s inequality proves ( 6.11 ). No derivative of Z Z is present in the error term, so the full Bochner term is retained.
+∎ 
+
+ 6.2. The first derivative estimate 
+
+ Theorem 6.3 . 
+
+ Let F : M n × [ 0 , T ) → B ¯ R n + m F:M^{n}\times[0,T)\to\overline{B}_{R}^{n+m} , n ≥ 4 n\geq 4 , m ≥ 2 m\geq 2 , be a smooth compact MCF with free boundary on 𝕊 R n + m − 1 \mathbb{S}_{R}^{n+m-1} and outward conormal μ = F / R \mu=F/R . Suppose initially 
+
+ (6.12) 
+
+ | A | 2 \displaystyle|A|^{2} 
+ < 4 3 ​ n ​ | H | 2 . \displaystyle<\frac{4}{3n}|H|^{2}. 
+
+ Then, for a constant C = C ⁡ ( n , m , M 0 , R ) C=C(n,m,M_{0},R) , 
+
+ (6.13) 
+
+ | ∇ A | 2 \displaystyle|\nabla A|^{2} 
+ ≤ C ​ ( | A | 2 + R − 2 ) 2 ,  on  ​ M × [ 0 , T ) . \displaystyle\leq C\left(|A|^{2}+R^{-2}\right)^{2},\quad\text{ on }M\times[0,T). 
+
+ Proof. 
+
+ Rescale to R = 1 R=1 . Lemma 4.3 gives 5 4 ​ n < c 0 < 4 3 ​ n \frac{5}{4n}<c_{0}<\frac{4}{3n} and a > 0 a>0 such that ( 4.5 ) holds. In particular | H | > 0 |H|>0 throughout the smooth flow, so the principal normal decomposition used in the reaction estimate is defined everywhere. Choose c 0 < c 1 < 4 3 ​ n c_{0}<c_{1}<\frac{4}{3n} and set g = c 1 ​ | H | 2 − | A | 2 + 1 g=c_{1}|H|^{2}-|A|^{2}+1 . The preserved gap gives 
+
+ (6.14) 
+
+ 1 \displaystyle 1 
+ ≤ g , C − 1 ​ ( | A | 2 + 1 ) ≤ g ≤ C ⁡ ( | A | 2 + 1 ) . \displaystyle\leq g,\qquad C^{-1}(|A|^{2}+1)\leq g\leq C(|A|^{2}+1). 
+
+ The Andrews–Baker reaction estimate [ 1 ] and the Kato inequality give 
+
+ 1 2 ( ∂ t − Δ ) ( g − 1 ) \displaystyle\frac{1}{2}(\partial_{t}-\Delta)(g-1) 
+ ≥ ( | h | 2 + 3 ​ | A − | 2 ) ​ ( g − 1 ) + 5 ​ n − 8 9 ​ n ​ | ∇ A | 2 . \displaystyle\geq(|h|^{2}+3|A^{-}|^{2})(g-1)+\frac{5n-8}{9n}|\nabla A|^{2}. 
+
+ In particular, for a constant η > 0 \eta>0 , 
+
+ (6.15) 
+
+ ( ∂ t − Δ ) g \displaystyle(\partial_{t}-\Delta)g 
+ ≥ η ​ | ∇ A | 2 ≥ 0 . \displaystyle\geq\eta|\nabla A|^{2}\geq 0. 
+
+ Use the explicit B , Z B,Z constructed above, and write u = | Z | 2 u=|Z|^{2} . Lemmas 6.1 and 6.2 imply 
+
+ ( ∂ t − Δ ) u \displaystyle(\partial_{t}-\Delta)u 
+ ≤ − 2 ​ | ∇ Z | 2 + C ​ g ​ u + C ​ g 3 , \displaystyle\leq-2|\nabla Z|^{2}+Cgu+Cg^{3}, 
+
+ ( ∂ t − Δ ) g \displaystyle(\partial_{t}-\Delta)g 
+ ≥ η ′ ​ u − C ​ g , \displaystyle\geq\eta^{\prime}u-Cg, 
+
+ for some η ′ > 0 \eta^{\prime}>0 , since | ∇ A | 2 ≥ 1 2 ​ | Z | 2 − C ​ | A | 2 |\nabla A|^{2}\geq\tfrac{1}{2}|Z|^{2}-C|A|^{2} . For f = u / g 2 f=u/g^{2} , the product rule and | ∇ u | ≤ 2 ​ u ​ | ∇ Z | |\nabla u|\leq 2\sqrt{u}|\nabla Z| give 
+
+ (6.16) 
+
+ ( ∂ t − Δ ) f \displaystyle(\partial_{t}-\Delta)f 
+ ≤ 2 g ​ ⟨ ∇ f , ∇ g ⟩ + C ​ g ​ ( f + 1 ) − c ​ g ​ f 2 \displaystyle\leq\frac{2}{g}\langle\nabla f,\nabla g\rangle+Cg(f+1)-cgf^{2} 
+
+ with c > 0 c>0 . To see that no uncontrolled gradient term was discarded, the terms left after keeping the drift 2 ∇ g / g 2\nabla g/g are bounded by 
+
+ − 2 g 2 ​ | ∇ Z | 2 + 4 g 3 ​ u ​ | ∇ Z | ​ | ∇ g | − 2 ​ u g 4 ​ | ∇ g | 2 \displaystyle-\frac{2}{g^{2}}|\nabla Z|^{2}+\frac{4}{g^{3}}\sqrt{u}\,|\nabla Z||\nabla g|-\frac{2u}{g^{4}}|\nabla g|^{2} 
+ = − 2 g 2 ​ ( | ∇ Z | − u g ​ | ∇ g | ) 2 ≤ 0 . \displaystyle=-\frac{2}{g^{2}}\left(|\nabla Z|-\frac{\sqrt{u}}{g}|\nabla g|\right)^{2}\leq 0. 
+
+ The boundary pinching identity ( 5.2 ) gives 
+
+ (6.17) 
+
+ ∂ μ g \displaystyle\partial_{\mu}g 
+ ≥ − 2 ​ ( g − 1 ) ≥ − 2 ​ g . \displaystyle\geq-2(g-1)\geq-2g. 
+
+ Together with the homogeneous bound ( 6.9 ), this yields 
+
+ (6.18) 
+
+ ∂ μ f \displaystyle\partial_{\mu}f 
+ ≤ C ​ f . \displaystyle\leq Cf. 
+
+ Set ρ = ( 1 − | F | 2 ) / 2 \rho=(1-|F|^{2})/2 . Thus 0 ≤ ρ ≤ 1 2 0\leq\rho\leq\frac{1}{2} , | ∇ ρ | ≤ 1 |\nabla\rho|\leq 1 , ( ∂ t − Δ ) ρ = n (\partial_{t}-\Delta)\rho=n , and ∂ μ ρ = − 1 \partial_{\mu}\rho=-1 . Choose a fixed λ > C \lambda>C in ( 6.18 ) and put f ~ = e λ ​ ρ ​ ( f + 1 ) \widetilde{f}=e^{\lambda\rho}(f+1) . Its outward derivative is strictly negative, so a spatial maximum occurs in the interior. At such a maximum, ∇ f = − λ ( f + 1 ) ∇ ρ \nabla f=-\lambda(f+1)\nabla\rho . Before using the gradient estimate being proved, we have 
+
+ | ∇ g | \displaystyle|\nabla g| 
+ ≤ C ​ | A | ​ | ∇ A | ≤ C ⁡ ( g 3 / 2 ​ f + g ) , \displaystyle\leq C|A||\nabla A|\leq C\bigl(g^{3/2}\sqrt{f}+g\bigr), 
+
+ by ∇ A = Z + B \nabla A=Z+B and ( 6.3 ). Consequently the drift and weight terms in ( 6.16 ) are absorbed by c 2 ​ g ​ f 2 + C λ ​ g ​ ( f + 1 ) \tfrac{c}{2}gf^{2}+C_{\lambda}g(f+1) and 
+
+ ( ∂ t − Δ ) f ~ \displaystyle(\partial_{t}-\Delta)\widetilde{f} 
+ ≤ e λ ​ ρ ​ [ C λ ​ g ​ ( f + 1 ) − c 2 ​ g ​ f 2 ] . \displaystyle\leq e^{\lambda\rho}\left[C_{\lambda}g(f+1)-\frac{c}{2}gf^{2}\right]. 
+
+ The maximum principle therefore bounds f f in terms of its initial maximum and the fixed constants. We obtain 
+
+ (6.19) 
+
+ | Z | 2 \displaystyle|Z|^{2} 
+ ≤ C ​ g 2 , | ∇ A | 2 ≤ 2 ​ | Z | 2 + 2 ​ | B | 2 ≤ C ​ g 2 . \displaystyle\leq Cg^{2},\qquad|\nabla A|^{2}\leq 2|Z|^{2}+2|B|^{2}\leq Cg^{2}. 
+
+ Rescaling proves ( 6.13 ).
+∎ 
+
+ 6.3. The second derivative correction 
+
+ Continue with R = 1 R=1 , fix c 0 , c 1 , g c_{0},c_{1},g as in the preceding proof and use Theorem 6.3 . In particular, 
+
+ (6.20) 
+
+ | ∇ A | + | Z | \displaystyle|\nabla A|+|Z| 
+ ≤ C ​ g , | ∇ g | ≤ C ​ g 3 / 2 , | ∇ B | ≤ C ​ g . \displaystyle\leq Cg,\qquad|\nabla g|\leq Cg^{3/2},\qquad|\nabla B|\leq Cg. 
+
+ We now prescribe every component of B ~ \widetilde{B} explicitly. Define the tensors with values in the normal bundle 
+
+ Z i ​ j ​ k ⊤ \displaystyle Z^{\top}_{ijk} 
+ = ∑ p , q , r π i ​ π j p ​ π k q ​ Z p ​ q ​ r r , ζ i = ∑ p , q , r π i ​ v q p ​ v r ​ Z p ​ q ​ r , τ i = ∑ p , q , r π i ​ π q ​ r p ​ Z p ​ q ​ r . \displaystyle=\sum_{p,q,r}\pi_{i}{}^{p}\pi_{j}{}^{q}\pi_{k}{}^{r}Z_{pqr},\qquad\zeta_{i}=\sum_{p,q,r}\pi_{i}{}^{p}v_{q}v_{r}Z_{pqr},\qquad\tau_{i}=\sum_{p,q,r}\pi_{i}{}^{p}\pi_{qr}Z_{pqr}. 
+
+ Set 
+
+ (6.21) 
+
+ B ~ i ​ j ​ k ​ l \displaystyle\hskip 28.45274pt\widetilde{B}_{ijkl} 
+ = v i [ π j ​ k ζ l + π j ​ l ζ k + π k ​ l ζ j − 2 Z j ​ k ​ l ⊤ + v j v k ( 2 τ l − ( n + 1 ) ζ l ) \displaystyle=v_{i}\Bigl[\pi_{jk}\zeta_{l}+\pi_{jl}\zeta_{k}+\pi_{kl}\zeta_{j}-2Z^{\top}_{jkl}+v_{j}v_{k}\bigl(2\tau_{l}-(n+1)\zeta_{l}\bigr) 
+
+ + v j v l ( 2 τ k − ( n + 1 ) ζ k ) + v k v l ( 2 τ j − ( n + 1 ) ζ j ) ] + v j [ − Z i ​ k ​ l ⊤ + π i ​ k ζ l + π i ​ l ζ k ] \displaystyle+v_{j}v_{l}\bigl(2\tau_{k}-(n+1)\zeta_{k}\bigr)+v_{k}v_{l}\bigl(2\tau_{j}-(n+1)\zeta_{j}\bigr)\Bigr]+v_{j}\bigl[-Z^{\top}_{ikl}+\pi_{ik}\zeta_{l}+\pi_{il}\zeta_{k}\bigr] 
+
+ + v k ​ [ − Z i ​ j ​ l ⊤ + π i ​ j ​ ζ l + π i ​ l ​ ζ j ] + v l ​ [ − Z i ​ j ​ k ⊤ + π i ​ j ​ ζ k + π i ​ k ​ ζ j ] − 3 ​ v j ​ v k ​ v l ​ ζ i , \displaystyle+v_{k}\bigl[-Z^{\top}_{ijl}+\pi_{ij}\zeta_{l}+\pi_{il}\zeta_{j}\bigr]+v_{l}\bigl[-Z^{\top}_{ijk}+\pi_{ij}\zeta_{k}+\pi_{ik}\zeta_{j}\bigr]-3v_{j}v_{k}v_{l}\zeta_{i}, 
+
+ and define Y i ​ j ​ k ​ l = ( ∇ i Z ) j ​ k ​ l − B ~ i ​ j ​ k ​ l Y_{ijkl}=(\nabla_{i}Z)_{jkl}-\widetilde{B}_{ijkl} . The tensor B ~ \widetilde{B} is symmetric in its last three indices and is a bounded polynomial coefficient in v v applied linearly to Z Z . Thus it is defined on all of M t M_{t} , without a collar construction. 
+
+ Lemma 6.4 . 
+
+ The correction ( 6.21 ) satisfies 
+
+ (6.22) 
+
+ | B ~ | \displaystyle|\widetilde{B}| 
+ ≤ C ​ | Z | ≤ C ​ g , | ∇ 2 A | 2 ≤ C ⁡ ( | Y | 2 + g 2 ) . \displaystyle\leq C|Z|\leq Cg,\qquad|\nabla^{2}A|^{2}\leq C(|Y|^{2}+g^{2}). 
+
+ At the free boundary, 
+
+ (6.23) 
+
+ ∂ μ | Y | 2 \displaystyle\partial_{\mu}|Y|^{2} 
+ ≤ C ⁡ ( | Y | 2 + g 3 ) . \displaystyle\leq C(|Y|^{2}+g^{3}). 
+
+ In the interior, 
+
+ (6.24) 
+
+ ( ∂ t − Δ ) | Y | 2 \displaystyle(\partial_{t}-\Delta)|Y|^{2} 
+ ≤ − 2 ​ | ∇ Y | 2 + C ​ g ​ | Y | 2 + C ​ g 4 . \displaystyle\leq-2|\nabla Y|^{2}+Cg|Y|^{2}+Cg^{4}. 
+
+ All constants depend on the preceding first derivative estimate and not on any bound for ∇ 2 A \nabla^{2}A or ∇ 3 A \nabla^{3}A . 
+
+ Proof. 
+
+ The first bound in ( 6.22 ) follows directly from ( 6.21 ). Since ∇ 2 A = ∇ Z + ∇ B = Y + B ~ + ∇ B \nabla^{2}A=\nabla Z+\nabla B=Y+\widetilde{B}+\nabla B , ( 6.20 ) proves the second bound. 
+
+ Boundary components. At the boundary, ( 6.21 ) has the following nonzero component prescriptions, together with symmetry in the last three indices: 
+
+ (6.25) 
+
+ B ~ μ ​ a ​ b ​ c \displaystyle\widetilde{B}_{\mu abc} 
+ = δ b ​ c ​ Z a ​ μ ​ μ + δ a ​ b ​ Z c ​ μ ​ μ + δ a ​ c ​ Z b ​ μ ​ μ − 2 ​ Z a ​ b ​ c , \displaystyle=\delta_{bc}Z_{a\mu\mu}+\delta_{ab}Z_{c\mu\mu}+\delta_{ac}Z_{b\mu\mu}-2Z_{abc}, 
+
+ B ~ μ ​ a ​ μ ​ μ \displaystyle\widetilde{B}_{\mu a\mu\mu} 
+ = 2 ​ ∑ b Z a ​ b ​ b − ( n + 1 ) ​ Z a ​ μ ​ μ , \displaystyle=2\sum_{b}Z_{abb}-(n+1)Z_{a\mu\mu}, 
+
+ B ~ a ​ μ ​ b ​ c \displaystyle\widetilde{B}_{a\mu bc} 
+ = − Z a ​ b ​ c + δ a ​ b ​ Z c ​ μ ​ μ + δ a ​ c ​ Z b ​ μ ​ μ , \displaystyle=-Z_{abc}+\delta_{ab}Z_{c\mu\mu}+\delta_{ac}Z_{b\mu\mu}, 
+
+ B ~ a ​ μ ​ μ ​ μ \displaystyle\widetilde{B}_{a\mu\mu\mu} 
+ = − 3 ​ Z a ​ μ ​ μ . \displaystyle=-3Z_{a\mu\mu}. 
+
+ Every component with an even number of conormal indices is zero. The first two lines agree with ( 6.7 ) and ( 6.8 ). The last two follow by differentiating ( 6.6 ) tangentially: 
+
+ ( ∇ a Z ) μ ​ b ​ c \displaystyle(\nabla_{a}Z)_{\mu bc} 
+ = − Z a ​ b ​ c + δ a ​ b ​ Z c ​ μ ​ μ + δ a ​ c ​ Z b ​ μ ​ μ , ( ∇ a Z ) μ ​ μ ​ μ = − 3 ​ Z a ​ μ ​ μ . \displaystyle=-Z_{abc}+\delta_{ab}Z_{c\mu\mu}+\delta_{ac}Z_{b\mu\mu},\qquad(\nabla_{a}Z)_{\mu\mu\mu}=-3Z_{a\mu\mu}. 
+
+ It follows that every component of Y Y with an odd number of conormal indices vanishes at the boundary. 
+
+ Let a , b , c , d a,b,c,d denote tangential indices along ∂ M t \partial M_{t} . Work in an adapted orthonormal frame satisfying 
+
+ ∇ a μ \displaystyle\nabla_{a}\mu 
+ = e a , ∇ a e b = − δ a ​ b ​ μ , ∇ μ e i = 0 \displaystyle=e_{a},\qquad\nabla_{a}e_{b}=-\delta_{ab}\mu,\qquad\nabla_{\mu}e_{i}=0 
+
+ at the boundary point. Recall from ( 6.6 ) that Z a ​ b ​ μ = Z μ ​ μ ​ μ = 0 Z_{ab\mu}=Z_{\mu\mu\mu}=0 . Since every component of Y Y with one or three conormal indices vanishes, only 
+
+ Y a ​ b ​ c ​ d , Y a ​ b ​ μ ​ μ , Y μ ​ a ​ b ​ μ , Y μ ​ μ ​ μ ​ μ \displaystyle Y_{abcd},\qquad Y_{ab\mu\mu},\qquad Y_{\mu ab\mu},\qquad Y_{\mu\mu\mu\mu} 
+
+ can contribute to ∂ μ | Y | 2 \partial_{\mu}|Y|^{2} , up to symmetry in the last three indices. 
+
+ The conormal derivatives of the corresponding components of B ~ \widetilde{B} vanish. Indeed, differentiating ( 6.21 ) and using v = μ v=\mu and ∇ μ v = μ \nabla_{\mu}v=\mu gives 
+
+ (6.26) 
+
+ ( ∇ μ B ~ ) a ​ b ​ c ​ d \displaystyle(\nabla_{\mu}\widetilde{B})_{abcd} 
+ = 0 , \displaystyle=0, 
+
+ ( ∇ μ B ~ ) a ​ b ​ μ ​ μ \displaystyle(\nabla_{\mu}\widetilde{B})_{ab\mu\mu} 
+ = 4 ​ Z a ​ b ​ μ − 4 ​ δ a ​ b ​ Z μ ​ μ ​ μ = 0 , \displaystyle=4Z_{ab\mu}-4\delta_{ab}Z_{\mu\mu\mu}=0, 
+
+ ( ∇ μ B ~ ) μ ​ a ​ b ​ μ \displaystyle(\nabla_{\mu}\widetilde{B})_{\mu ab\mu} 
+ = 6 ​ Z a ​ b ​ μ − 2 ​ δ a ​ b ​ Z μ ​ μ ​ μ = 0 , \displaystyle=6Z_{ab\mu}-2\delta_{ab}Z_{\mu\mu\mu}=0, 
+
+ ( ∇ μ B ~ ) μ ​ μ ​ μ ​ μ \displaystyle(\nabla_{\mu}\widetilde{B})_{\mu\mu\mu\mu} 
+ = − 12 ∑ c Z c ​ c ​ μ + 6 ( n + 2 ) Z μ ​ μ ​ μ = 0 . \displaystyle=-12\sum_{c}Z_{cc\mu}+6(n+2)Z_{\mu\mu\mu}=0. 
+
+ Terms containing ∇ μ Z \nabla_{\mu}Z have zero coefficients in these components. The remaining terms vanish by ( 6.6 ). Consequently, for the four component types above, differentiating Y = ∇ Z − B ~ Y=\nabla Z-\widetilde{B} amounts to estimating the corresponding second derivatives of Z Z . 
+
+ For Y a ​ b ​ c ​ d Y_{abcd} and Y a ​ b ​ μ ​ μ Y_{ab\mu\mu} , differentiate ( 6.7 ) and ( 6.8 ) tangentially and interchange the two derivatives. The normal curvature terms vanish because 
+
+ R ⟂ ​ ( μ , e a ) \displaystyle R^{\perp}(\mu,e_{a}) 
+ = 0 . \displaystyle=0. 
+
+ The tangent curvature terms also vanish: the Gauss equation and A a ​ μ = 0 A_{a\mu}=0 imply that R ⁡ ( μ , e a ) R(\mu,e_{a}) interchanges tangential and conormal directions. Its action on Z b ​ c ​ d Z_{bcd} or Z b ​ μ ​ μ Z_{b\mu\mu} therefore produces a component with one or three conormal indices, which is zero. Differentiating the adapted frame introduces only bounded multiples of Z Z and ∇ Z \nabla Z . Together with ( 6.26 ), this gives 
+
+ | ( ∇ μ Y ) a ​ b ​ c ​ d | + | ( ∇ μ Y ) a ​ b ​ μ ​ μ | \displaystyle|(\nabla_{\mu}Y)_{abcd}|+|(\nabla_{\mu}Y)_{ab\mu\mu}| 
+ ≤ C ⁡ ( | ∇ Z | + | Z | ) . \displaystyle\leq C\bigl(|\nabla Z|+|Z|\bigr). 
+
+ The remaining components require two conormal derivatives of Z Z , which we obtain from its evolution equation. First, at the boundary, 
+
+ (6.27) 
+
+ | ( ℒ ​ Z ) a ​ b ​ μ | + | ( ℒ ​ Z ) μ ​ μ ​ μ | \displaystyle|(\mathcal{L}Z)_{ab\mu}|+|(\mathcal{L}Z)_{\mu\mu\mu}| 
+ ≤ C ⁡ ( | A | 3 + | A | ) . \displaystyle\leq C\bigl(|A|^{3}+|A|\bigr). 
+
+ To prove this, expand 
+
+ ℒ ​ Z \displaystyle\mathcal{L}Z 
+ = ℒ ∇ A − ℒ B \displaystyle=\mathcal{L}\nabla A-\mathcal{L}B 
+
+ using ℒ ∇ A = A ∗ A ∗ ∇ A \mathcal{L}\nabla A=A*A*\nabla A and the explicit formula ( 6.2 ). After using A a ​ μ = 0 A_{a\mu}=0 , every term involving ∇ A \nabla A in the a ​ b ​ μ ab\mu and μ ​ μ ​ μ \mu\mu\mu components contains only derivatives of the following types: 
+
+ ( ∇ a A ) b ​ μ \displaystyle(\nabla_{a}A)_{b\mu} 
+ = δ a ​ b ​ A μ ​ μ − A a ​ b , \displaystyle=\delta_{ab}A_{\mu\mu}-A_{ab}, 
+
+ ( ∇ μ A ) a ​ b \displaystyle(\nabla_{\mu}A)_{ab} 
+ = δ a ​ b ​ A μ ​ μ − A a ​ b , \displaystyle=\delta_{ab}A_{\mu\mu}-A_{ab}, 
+
+ ( ∇ μ A ) μ ​ μ \displaystyle(\nabla_{\mu}A)_{\mu\mu} 
+ = 2 ​ H − n ​ A μ ​ μ . \displaystyle=2H-nA_{\mu\mu}. 
+
+ These are bounded by C ​ | A | C|A| . The remaining terms are cubic or linear in A A , by ( 6.1 ) and ∇ k v = e k \nabla_{k}v=e_{k} at the boundary. This proves ( 6.27 ). 
+
+ To recover the two conormal derivatives, differentiate the tangential identities obtained from Z a ​ b ​ μ = Z μ ​ μ ​ μ = 0 Z_{ab\mu}=Z_{\mu\mu\mu}=0 once more and sum over c c . Including the derivatives of the adapted frame gives 
+
+ ∑ c ( ∇ 2 Z ) c ​ c ​ a ​ b ​ μ = \displaystyle\sum_{c}(\nabla^{2}Z)_{ccab\mu}={} 
+ 2 ​ ( ∇ a Z ) b ​ μ ​ μ + 2 ​ ( ∇ b Z ) a ​ μ ​ μ − 2 ​ ∑ c ( ∇ c Z ) a ​ b ​ c + ( n − 1 ) ​ ( ∇ μ Z ) a ​ b ​ μ , \displaystyle 2(\nabla_{a}Z)_{b\mu\mu}+2(\nabla_{b}Z)_{a\mu\mu}-2\sum_{c}(\nabla_{c}Z)_{abc}+(n-1)(\nabla_{\mu}Z)_{ab\mu}, 
+
+ ∑ c ( ∇ 2 Z ) c ​ c ​ μ ​ μ ​ μ = \displaystyle\sum_{c}(\nabla^{2}Z)_{cc\mu\mu\mu}={} 
+ − 6 ∑ c ( ∇ c Z ) c ​ μ ​ μ + ( n − 1 ) ( ∇ μ Z ) μ ​ μ ​ μ . \displaystyle-6\sum_{c}(\nabla_{c}Z)_{c\mu\mu}+(n-1)(\nabla_{\mu}Z)_{\mu\mu\mu}. 
+
+ The terms with coefficient n − 1 n-1 arise from the Hessian correction − ∇ ∇ c e c Z = ∇ μ Z -\nabla_{\nabla_{c}e_{c}}Z=\nabla_{\mu}Z for each tangential direction c c . 
+
+ The time connection preserves the tangential and conormal subspaces, since μ = F \mu=F and ∂ t F = H \partial_{t}F=H is normal. The vanishing boundary components therefore satisfy 
+
+ ( ∇ ∂ t Z ) a ​ b ​ μ \displaystyle(\nabla_{\partial_{t}}Z)_{ab\mu} 
+ = ( ∇ ∂ t Z ) μ ​ μ ​ μ = 0 . \displaystyle=(\nabla_{\partial_{t}}Z)_{\mu\mu\mu}=0. 
+
+ Using ℒ ​ Z = ∇ ∂ t Z − Δ ​ Z \mathcal{L}Z=\nabla_{\partial_{t}}Z-\Delta Z and ( 6.26 ), we obtain the double conormal derivatives explicitly: 
+
+ ( ∇ μ Y ) μ ​ a ​ b ​ μ = \displaystyle(\nabla_{\mu}Y)_{\mu ab\mu}={} 
+ − ( ℒ ​ Z ) a ​ b ​ μ − 2 ​ ( ∇ a Z ) b ​ μ ​ μ − 2 ​ ( ∇ b Z ) a ​ μ ​ μ \displaystyle-(\mathcal{L}Z)_{ab\mu}-2(\nabla_{a}Z)_{b\mu\mu}-2(\nabla_{b}Z)_{a\mu\mu} 
+
+ + 2 ∑ c ( ∇ c Z ) a ​ b ​ c − ( n − 1 ) ( ∇ μ Z ) a ​ b ​ μ , \displaystyle+2\sum_{c}(\nabla_{c}Z)_{abc}-(n-1)(\nabla_{\mu}Z)_{ab\mu}, 
+
+ ( ∇ μ Y ) μ ​ μ ​ μ ​ μ = \displaystyle(\nabla_{\mu}Y)_{\mu\mu\mu\mu}={} 
+ − ( ℒ ​ Z ) μ ​ μ ​ μ + 6 ​ ∑ c ( ∇ c Z ) c ​ μ ​ μ − ( n − 1 ) ​ ( ∇ μ Z ) μ ​ μ ​ μ . \displaystyle-(\mathcal{L}Z)_{\mu\mu\mu}+6\sum_{c}(\nabla_{c}Z)_{c\mu\mu}-(n-1)(\nabla_{\mu}Z)_{\mu\mu\mu}. 
+
+ Every term on the right is now controlled by ( 6.27 ) or a first derivative of Z Z . Hence 
+
+ | ( ∇ μ Y ) μ ​ a ​ b ​ μ | + | ( ∇ μ Y ) μ ​ μ ​ μ ​ μ | \displaystyle|(\nabla_{\mu}Y)_{\mu ab\mu}|+|(\nabla_{\mu}Y)_{\mu\mu\mu\mu}| 
+ ≤ C ⁡ ( | ∇ Z | + | A | 3 + | A | ) . \displaystyle\leq C\bigl(|\nabla Z|+|A|^{3}+|A|\bigr). 
+
+ We have controlled every component that contributes to ∂ μ | Y | 2 \partial_{\mu}|Y|^{2} . By ( 6.22 ), ( 6.20 ) and the comparison between g g and 1 + | A | 2 1+|A|^{2} , 
+
+ ∇ Z \displaystyle\nabla Z 
+ = Y + B ~ , | B ~ | + | Z | ≤ C ​ g , 1 + | A | 2 ≤ C ​ g . \displaystyle=Y+\widetilde{B},\qquad|\widetilde{B}|+|Z|\leq Cg,\qquad 1+|A|^{2}\leq Cg. 
+
+ Consequently, 
+
+ ∂ μ | Y | 2 \displaystyle\partial_{\mu}|Y|^{2} 
+ = 2 ​ ∑ i , j , k , l ⟨ ( ∇ μ Y ) i ​ j ​ k ​ l , Y i ​ j ​ k ​ l ⟩ \displaystyle=2\sum_{i,j,k,l}\bigl\langle(\nabla_{\mu}Y)_{ijkl},Y_{ijkl}\bigr\rangle 
+
+ ≤ C ​ | Y | ​ ( | ∇ Z | + | Z | + | A | 3 + | A | ) \displaystyle\leq C|Y|\bigl(|\nabla Z|+|Z|+|A|^{3}+|A|\bigr) 
+
+ ≤ C ​ | Y | ​ ( | Y | + g 3 / 2 ) ≤ C ⁡ ( | Y | 2 + g 3 ) . \displaystyle\leq C|Y|\bigl(|Y|+g^{3/2}\bigr)\leq C\bigl(|Y|^{2}+g^{3}\bigr). 
+
+ This proves ( 6.23 ) without assuming a bound for ∇ Y \nabla Y . 
+
+ Interior evolution. The first derivative estimate and ( 6.1 ) give | ∇ 2 v | ≤ C ​ g |\nabla^{2}v|\leq Cg . Differentiating the explicit product formula for ℒ ​ B \mathcal{L}B , and using ℒ ∇ A = A ∗ A ∗ ∇ A \mathcal{L}\nabla A=A*A*\nabla A , gives 
+
+ | ∇ ℒ Z | \displaystyle|\nabla\mathcal{L}Z| 
+ ≤ C ​ g ​ | ∇ Z | + C ​ g 5 / 2 . \displaystyle\leq Cg|\nabla Z|+Cg^{5/2}. 
+
+ Here ∇ 2 A = ∇ Z + ∇ B \nabla^{2}A=\nabla Z+\nabla B , while every term containing two first derivatives of A A is bounded by C ​ | A | ​ | ∇ A | 2 ≤ C ​ g 5 / 2 C|A||\nabla A|^{2}\leq Cg^{5/2} . The connection commutator satisfies 
+
+ | [ ℒ , ∇ ] ​ Z | \displaystyle|[\mathcal{L},\nabla]Z| 
+ ≤ C ⁡ ( | A | 2 ​ | ∇ Z | + | A ​ ‖ ∇ A ‖ ​ Z | ) . \displaystyle\leq C\bigl(|A|^{2}|\nabla Z|+|A||\nabla A||Z|\bigr). 
+
+ Write ( 6.21 ) as B ~ = 𝒞 ⁡ ( v ) ​ Z \widetilde{B}=\mathcal{C}(v)Z . Its product rule, ( 6.10 ), and ( 6.20 ) imply 
+
+ | ℒ ​ B ~ | \displaystyle|\mathcal{L}\widetilde{B}| 
+ ≤ C ​ g ​ | ∇ Z | + C ​ g 2 . \displaystyle\leq C\sqrt{g}\,|\nabla Z|+Cg^{2}. 
+
+ Thus 
+
+ | ℒ ​ Y | \displaystyle|\mathcal{L}Y| 
+ ≤ C ​ g ​ | ∇ Z | + C ​ g 5 / 2 ≤ C ​ g ​ | Y | + C ​ g 5 / 2 . \displaystyle\leq Cg|\nabla Z|+Cg^{5/2}\leq Cg|Y|+Cg^{5/2}. 
+
+ Taking the inner product with 2 ​ Y 2Y and using 2 ​ C ​ g 5 / 2 ​ | Y | ≤ C ​ g ​ | Y | 2 + C ​ g 4 2Cg^{5/2}|Y|\leq Cg|Y|^{2}+Cg^{4} proves ( 6.24 ). No bound for ∇ Y \nabla Y was used in these error estimates.
+∎ 
+
+ 6.4. The second derivative estimate 
+
+ Theorem 6.5 . 
+
+ Let F : M n × [ 0 , T ) → B ¯ R n + m F:M^{n}\times[0,T)\to\overline{B}_{R}^{n+m} , n ≥ 4 n\geq 4 , m ≥ 2 m\geq 2 , be a smooth compact MCF with free boundary on 𝕊 R n + m − 1 \mathbb{S}_{R}^{n+m-1} , satisfying ( 6.12 ) at t = 0 t=0 . Then, for C = C ⁡ ( n , m , M 0 , R ) C=C(n,m,M_{0},R) , 
+
+ | ∇ 2 A | 2 \displaystyle|\nabla^{2}A|^{2} 
+ ≤ C ​ ( | A | 2 + R − 2 ) 3 ,  on  ​ M × [ 0 , T ) . \displaystyle\leq C\left(|A|^{2}+R^{-2}\right)^{3},\quad\text{ on }M\times[0,T). 
+
+ Proof. 
+
+ Rescale to R = 1 R=1 and use the same c 0 , c 1 c_{0},c_{1} and g g as in the first derivative estimate. The preserved gap and the positive lower bound for | H | |H| follow from Lemma 4.3 . Set u = | Z | 2 u=|Z|^{2} , f = u / g 2 f=u/g^{2} , and q = | Y | 2 / g 3 q=|Y|^{2}/g^{3} . By Theorem 6.3 , f ≤ C f\leq C . Since ∇ Z = Y + B ~ \nabla Z=Y+\widetilde{B} , ( 6.11 ), ( 6.14 ) and ( 6.22 ) give 
+
+ (6.28) 
+
+ ( ∂ t − Δ ) u \displaystyle(\partial_{t}-\Delta)u 
+ ≤ − | ∇ Z | 2 − 1 2 ​ | Y | 2 + C ​ g 3 . \displaystyle\leq-|\nabla Z|^{2}-\tfrac{1}{2}|Y|^{2}+Cg^{3}. 
+
+ We retain the exact quotient drifts. Using ( 6.15 ), ( 6.20 ) and ( 6.28 ), 
+
+ (6.29) 
+
+ ( ∂ t − Δ ) f \displaystyle(\partial_{t}-\Delta)f 
+ ≤ 4 g ​ ⟨ ∇ f , ∇ g ⟩ − c ​ g ​ q + C ​ g \displaystyle\leq\frac{4}{g}\langle\nabla f,\nabla g\rangle-cgq+Cg 
+
+ for c > 0 c>0 . Indeed, the remaining gradient term from the denominator is 2 ​ f ​ | ∇ g | 2 / g 2 ≤ C ​ g 2f|\nabla g|^{2}/g^{2}\leq Cg . Similarly ( 6.24 ) gives 
+
+ (6.30) 
+
+ ( ∂ t − Δ ) q \displaystyle(\partial_{t}-\Delta)q 
+ ≤ 6 g ​ ⟨ ∇ q , ∇ g ⟩ + C ​ g ​ ( q + 1 ) , \displaystyle\leq\frac{6}{g}\langle\nabla q,\nabla g\rangle+Cg(q+1), 
+
+ since the corresponding term is 6 ​ q ​ | ∇ g | 2 / g 2 ≤ C ​ g ​ q 6q|\nabla g|^{2}/g^{2}\leq Cgq . The different coefficients in ( 6.29 ) and ( 6.30 ) must be accounted for. From ( 6.20 ) and ( 6.22 ), 
+
+ | ∇ f | \displaystyle|\nabla f| 
+ ≤ C ​ g ​ ( q + 1 ) , | ∇ f | ​ | ∇ g | g ≤ C ​ g ​ ( q + 1 ) . \displaystyle\leq C\sqrt{g}(\sqrt{q}+1),\qquad\frac{|\nabla f||\nabla g|}{g}\leq Cg(\sqrt{q}+1). 
+
+ For N ≥ 1 N\geq 1 , set Φ = q + N ​ f + 1 \Phi=q+Nf+1 . Adding ( 6.30 ) to N N times ( 6.29 ), the drift is exactly 
+
+ 6 g ​ ⟨ ∇ Φ , ∇ g ⟩ − 2 ​ N g ​ ⟨ ∇ f , ∇ g ⟩ . \displaystyle\frac{6}{g}\langle\nabla\Phi,\nabla g\rangle-\frac{2N}{g}\langle\nabla f,\nabla g\rangle. 
+
+ Young’s inequality therefore yields 
+
+ (6.31) 
+
+ ( ∂ t − Δ ) Φ \displaystyle(\partial_{t}-\Delta)\Phi 
+ ≤ 6 g ​ ⟨ ∇ Φ , ∇ g ⟩ − ( c ​ N 2 − C ) ​ g ​ q + C N ​ g . \displaystyle\leq\frac{6}{g}\langle\nabla\Phi,\nabla g\rangle-\left(\frac{cN}{2}-C\right)gq+C_{N}g. 
+
+ At the boundary, ( 6.23 ) and ( 6.17 ) imply ∂ μ q ≤ C ⁡ ( q + 1 ) \partial_{\mu}q\leq C(q+1) , whereas ( 6.18 ) is homogeneous. Consequently 
+
+ (6.32) 
+
+ ∂ μ Φ \displaystyle\partial_{\mu}\Phi 
+ ≤ C ​ Φ , \displaystyle\leq C\Phi, 
+
+ with C C independent of N N . First choose a fixed λ > C \lambda>C in ( 6.32 ), and then set Φ ~ = e λ ​ ρ ​ Φ \widetilde{\Phi}=e^{\lambda\rho}\Phi , where ρ = ( 1 − | F | 2 ) / 2 \rho=(1-|F|^{2})/2 . Its outward derivative is strictly negative. At an interior spatial maximum, ∇ Φ = − λ Φ ∇ ρ \nabla\Phi=-\lambda\Phi\nabla\rho . Using | ∇ g | / g ≤ C ​ g |\nabla g|/g\leq C\sqrt{g} , g ≥ 1 g\geq 1 and f ≤ C f\leq C , all drift and weight terms in ( 6.31 ) are bounded above by 
+
+ C λ ​ g ​ Φ \displaystyle C_{\lambda}g\Phi 
+ ≤ C λ ​ g ​ q + C λ , N ​ g , \displaystyle\leq C_{\lambda}gq+C_{\lambda,N}g, 
+
+ where C λ C_{\lambda} is independent of N N . We now choose N N so large that c ​ N / 2 − C − C λ ≥ 1 cN/2-C-C_{\lambda}\geq 1 . At the maximum, 
+
+ ( ∂ t − Δ ) Φ ~ \displaystyle(\partial_{t}-\Delta)\widetilde{\Phi} 
+ ≤ e λ ​ ρ ​ ( − g ​ q + C λ , N ​ g ) . \displaystyle\leq e^{\lambda\rho}(-gq+C_{\lambda,N}g). 
+
+ Since q ≥ e − λ / 2 Φ ~ − N sup f − 1 q\geq e^{-\lambda/2}\widetilde{\Phi}-N\sup f-1 , this inequality bounds Φ ~ \widetilde{\Phi} , and hence q q , in terms of its initial maximum and the fixed constants. Thus | Y | 2 ≤ C ​ g 3 |Y|^{2}\leq Cg^{3} . Finally ( 6.22 ) and ( 6.14 ) imply | ∇ 2 A | 2 ≤ C ​ g 3 ≤ C ​ ( | A | 2 + 1 ) 3 |\nabla^{2}A|^{2}\leq Cg^{3}\leq C(|A|^{2}+1)^{3} . Rescaling proves the theorem. The quotient and boundary estimates above use only the positivity in ( 6.15 ) and the correction identities and apply for n ≥ 4 n\geq 4 .
+∎ 
+
+ 7. Boundary Proof 
+
+ Corollary 7.1 (Derivative estimates under initial quadratic convexity) . 
+
+ Let n ≥ 4 n\geq 4 , m ≥ 2 m\geq 2 and κ = 14 / 5 \kappa=14/5 . Suppose a smooth compact MCF with free boundary on 𝕊 R n + m − 1 \mathbb{S}_{R}^{n+m-1} satisfies F ε > 0 F_{\varepsilon}>0 initially, for some fixed ε > 0 \varepsilon>0 . If 4 ≤ n ≤ 7 4\leq n\leq 7 , assume in addition that ( 6.12 ) holds initially. Then, for C = C ⁡ ( n , m , M 0 , R ) C=C(n,m,M_{0},R) , 
+
+ | ∇ A | 2 \displaystyle|\nabla A|^{2} 
+ ≤ C ​ ( | A | 2 + R − 2 ) 2 , | ∇ 2 A | 2 ≤ C ​ ( | A | 2 + R − 2 ) 3 \displaystyle\leq C\left(|A|^{2}+R^{-2}\right)^{2},\qquad|\nabla^{2}A|^{2}\leq C\left(|A|^{2}+R^{-2}\right)^{3} 
+
+ throughout the smooth flow. 
+
+ Proof. 
+
+ Lemma 2.3 , specifically ( 2.3 ) at t = 0 t=0 , gives ( 6.12 ), for n ≥ 8 n\geq 8 . For 4 ≤ n ≤ 7 4\leq n\leq 7 , it holds by assumption. The conclusion follows directly from Theorems 6.3 and 6.5 .
+∎ 
+
+ 7.1. Boundary derivative lemma 
+
+ The boundary step specific to quadratic convexity is a strictly positive outward conormal derivative at a possible first zero. We prove this for a minimum eigenvector tangent to the boundary and for the conormal eigenvector. Combined with Lemma 3.1 , the estimate completes the preservation argument for spherical free boundary flow in arbitrary codimension. 
+
+ Lemma 7.2 (Boundary inequality) . 
+
+ Let F : M n × [ 0 , T ) → B ¯ R n + m F:M^{n}\times[0,T)\to\overline{B}_{R}^{n+m} , n ≥ 4 n\geq 4 , be a smooth MCF with free boundary on 𝕊 R n + m − 1 \mathbb{S}_{R}^{n+m-1} and outward conormal μ = F / R \mu=F/R . Set 
+
+ c ∂ ​ ( κ ) \displaystyle c_{\partial}(\kappa) 
+ = − 4 ​ κ 2 + 12 ​ κ − 1 8 ​ κ . \displaystyle=\frac{-4\kappa^{2}+12\kappa-1}{8\kappa}. 
+
+ Suppose κ > 0 \kappa>0 and c ∂ ​ ( κ ) > 0 c_{\partial}(\kappa)>0 . There exists ε 0 = ε 0 ​ ( n , κ ) > 0 \varepsilon_{0}=\varepsilon_{0}(n,\kappa)>0 such that, for every 0 < ε ≤ ε 0 0<\varepsilon\leq\varepsilon_{0} , the following holds. Suppose that F ε = 0 F_{\varepsilon}=0 at a boundary point with | H | > 0 |H|>0 . At that point, choose a minimum eigenvector e e tangent to ∂ M \partial M or equal to μ \mu , and extend it as a unit vector field with ∇ μ e = 0 \nabla_{\mu}e=0 at that point. Then 
+
+ ∂ μ F ε , e \displaystyle\partial_{\mu}F_{\varepsilon,e} 
+ ≥ c ∂ ​ ( κ ) 2 ​ n ​ R ​ | H | 2 > 0 . \displaystyle\geq\frac{c_{\partial}(\kappa)}{2nR}|H|^{2}>0. 
+
+ Proof. 
+
+ By Lemma 2.2 , we have ( 2.1 ), and F ε , e F_{\varepsilon,e} is a smooth upper support at the chosen minimum eigenvector. The equation at the zero can also be written as 
+
+ (7.1) 
+
+ κ ​ | A | 2 \displaystyle\kappa|A|^{2} 
+ = | H | ​ λ 1 − n − 1 2 ​ ( λ 1 2 + | A − | 2 ) + κ ⁡ ( 1 n − 1 − ε ) ​ | H | 2 . \displaystyle=|H|\lambda_{1}-\frac{n-1}{2}\bigl(\lambda_{1}^{2}+|A^{-}|^{2}\bigr)+\kappa\left(\frac{1}{n-1}-\varepsilon\right)|H|^{2}. 
+
+ By Lemma 4.1 , together with ( 4.3 ), ( 5.8 ) and ( 5.4 ), we can compute the conormal derivative of F ε , e F_{\varepsilon,e} . We distinguish the cases in which a minimum eigenvector is tangential or conormal.
+Since h a ​ μ = 0 h_{a\mu}=0 , a minimum eigenvector can be chosen in the boundary tangent space or the conormal line. For a tangential minimum eigenvector, R ​ ∇ μ h ​ ( e , e ) = h μ ​ μ − λ 1 R\nabla_{\mu}h(e,e)=h_{\mu\mu}-\lambda_{1} and similarly in the conormal case, R ​ ( ∇ μ h ) μ ​ μ = 2 ​ | H | − n ​ λ 1 R(\nabla_{\mu}h)_{\mu\mu}=2|H|-n\lambda_{1} . Differentiating ( 1.1 ) step by step, we have 
+
+ R ​ ∂ μ ( | H | ​ λ 1 ) \displaystyle R\partial_{\mu}(|H|\lambda_{1}) 
+ = | H | ​ λ 1 + | H | ( h μ ​ μ − λ 1 ) = | H | ​ h μ ​ μ . \displaystyle=|H|\lambda_{1}+|H|\left(h_{\mu\mu}-\lambda_{1}\right)=|H|h_{\mu\mu}. 
+
+ R ​ ∂ μ [ − n − 1 2 ​ λ 1 2 ] \displaystyle R\partial_{\mu}\left[-\frac{n-1}{2}\lambda_{1}^{2}\right] 
+ = − ( n − 1 ) ​ λ 1 ​ ( h μ ​ μ − λ 1 ) \displaystyle=-(n-1)\lambda_{1}\left(h_{\mu\mu}-\lambda_{1}\right) 
+
+ R ​ ∂ μ [ − n − 1 2 ​ | A − | 2 ] \displaystyle R\partial_{\mu}\left[-\frac{n-1}{2}\left|A^{-}\right|^{2}\right] 
+ = ( n − 1 ) ​ | A − | 2 + n ⁡ ( n − 1 ) ​ | A μ ​ μ − | 2 \displaystyle=(n-1)\left|A^{-}\right|^{2}+n(n-1)\left|A_{\mu\mu}^{-}\right|^{2} 
+
+ R ​ ∂ μ { κ ⁡ [ ( 1 n − 1 − ε ) ​ | H | 2 − | A | 2 ] } \displaystyle\hskip-48.36958ptR\partial_{\mu}\left\{\kappa\left[\left(\frac{1}{n-1}-\varepsilon\right)|H|^{2}-|A|^{2}\right]\right\} 
+ = κ [ 2 ( 1 n − 1 − ε ) | H | 2 + 2 | A | 2 − 6 | H | h μ ​ μ \displaystyle=\kappa\Big[2\left(\frac{1}{n-1}-\varepsilon\right)|H|^{2}+2|A|^{2}-6|H|h_{\mu\mu} 
+
+ + 2 n h μ ​ μ 2 + 2 n | A μ ​ μ − | 2 ] . \displaystyle+2nh_{\mu\mu}^{2}+2n\left|A_{\mu\mu}^{-}\right|^{2}\Big]. 
+
+ Eliminating κ ​ | A | 2 \kappa|A|^{2} by ( 7.1 ) gives 
+
+ R ​ ∂ μ F ε , e \displaystyle R\partial_{\mu}F_{\varepsilon,e} 
+ = 2 ​ κ ​ n ​ h μ ​ μ 2 − ( ( 6 ​ κ − 1 ) ​ | H | + ( n − 1 ) ​ λ 1 ) ​ h μ ​ μ + 4 ​ κ ​ ( 1 n − 1 − ε ) ​ | H | 2 \displaystyle=2\kappa nh_{\mu\mu}^{2}-\bigl((6\kappa-1)|H|+(n-1)\lambda_{1}\bigr)h_{\mu\mu}+4\kappa\left(\frac{1}{n-1}-\varepsilon\right)|H|^{2} 
+
+ + 2 ​ | H | ​ λ 1 + n ⁡ ( n − 1 + 2 ​ κ ) ​ | A μ ​ μ − | 2 . \displaystyle+2|H|\lambda_{1}+n(n-1+2\kappa)|A^{-}_{\mu\mu}|^{2}. 
+
+ For fixed h μ ​ μ h_{\mu\mu} this is affine in λ 1 ∈ [ 0 , | H | / n ] \lambda_{1}\in[0,|H|/n] . At the two endpoints, square completion gives the respective coefficients 
+
+ 4 ​ κ n − 1 − ( 6 ​ κ − 1 ) 2 8 ​ κ ​ n , 2 n + 4 ​ κ n − 1 − ( 6 ​ κ − 1 / n ) 2 8 ​ κ ​ n \displaystyle\frac{4\kappa}{n-1}-\frac{(6\kappa-1)^{2}}{8\kappa n},\qquad\frac{2}{n}+\frac{4\kappa}{n-1}-\frac{(6\kappa-1/n)^{2}}{8\kappa n} 
+
+ in front of | H | 2 |H|^{2} , before subtracting 4 ​ κ ​ ε 4\kappa\varepsilon . The second exceeds the first by 
+
+ n + 3 2 ​ n 2 + n 2 − 1 8 ​ κ ​ n 3 \displaystyle\frac{n+3}{2n^{2}}+\frac{n^{2}-1}{8\kappa n^{3}} 
+ > 0 . \displaystyle>0. 
+
+ The first is at least c ∂ ​ ( κ ) / n c_{\partial}(\kappa)/n , where 
+
+ c ∂ ​ ( κ ) \displaystyle c_{\partial}(\kappa) 
+ = − 4 ​ κ 2 + 12 ​ κ − 1 8 ​ κ . \displaystyle=\frac{-4\kappa^{2}+12\kappa-1}{8\kappa}. 
+
+ For a conormal minimum eigenvector, h μ ​ μ = λ 1 h_{\mu\mu}=\lambda_{1} and R ​ ∇ μ h μ ​ μ = 2 ​ | H | − n ​ λ 1 R\nabla_{\mu}h_{\mu\mu}=2|H|-n\lambda_{1} .
+This gives 
+
+ R ​ ∂ μ F ε , e \displaystyle R\partial_{\mu}F_{\varepsilon,e} 
+ = ( ( n − 1 ) 2 + 2 ​ κ ​ n ) ​ λ 1 2 − ( 3 ​ n + 6 ​ κ − 5 ) ​ | H | ​ λ 1 \displaystyle=\bigl((n-1)^{2}+2\kappa n\bigr)\lambda_{1}^{2}-(3n+6\kappa-5)|H|\lambda_{1} 
+
+ + ( 2 + 4 ​ κ ​ ( 1 n − 1 − ε ) ) ​ | H | 2 + n ⁡ ( n − 1 + 2 ​ κ ) ​ | A μ ​ μ − | 2 . \displaystyle+\left(2+4\kappa\left(\frac{1}{n-1}-\varepsilon\right)\right)|H|^{2}+n(n-1+2\kappa)|A^{-}_{\mu\mu}|^{2}. 
+
+ The quadratic term is decreasing on [ 0 , | H | / n ] [0,|H|/n] , since its derivative at the right endpoint, divided by | H | |H| , is − n + 1 + 2 / n − 2 ​ κ < 0 -n+1+2/n-2\kappa<0 . Thus its lower bound is 
+
+ ( 3 n + 1 n 2 + 4 ​ κ n ⁡ ( n − 1 ) − 4 ​ κ ​ ε ) ​ | H | 2 . \displaystyle\left(\frac{3}{n}+\frac{1}{n^{2}}+\frac{4\kappa}{n(n-1)}-4\kappa\varepsilon\right)|H|^{2}. 
+
+ Since c ∂ ​ ( κ ) ≤ 1 c_{\partial}(\kappa)\leq 1 for every κ > 0 \kappa>0 , both cases give 
+
+ R ​ ∂ μ F ε , e \displaystyle R\partial_{\mu}F_{\varepsilon,e} 
+ ≥ ( c ∂ ​ ( κ ) n − 4 ​ κ ​ ε ) ​ | H | 2 . \displaystyle\geq\left(\frac{c_{\partial}(\kappa)}{n}-4\kappa\varepsilon\right)|H|^{2}. 
+
+ The coefficient c ∂ ​ ( κ ) c_{\partial}(\kappa) is positive precisely when 
+
+ 3 2 − 2 \displaystyle\frac{3}{2}-\sqrt{2} 
+ < κ < 3 2 + 2 . \displaystyle<\kappa<\frac{3}{2}+\sqrt{2}. 
+
+ Fix such a κ \kappa . Since c ∂ ​ ( κ ) / n > 0 c_{\partial}(\kappa)/n>0 , we may choose ε 0 = ε 0 ​ ( n , κ ) > 0 \varepsilon_{0}=\varepsilon_{0}(n,\kappa)>0 sufficiently small that 
+
+ c ∂ ​ ( κ ) n − 4 ​ κ ​ ε \displaystyle\frac{c_{\partial}(\kappa)}{n}-4\kappa\varepsilon 
+ ≥ c ∂ ​ ( κ ) 2 ​ n > 0 ,  for every  ​ 0 < ε ≤ ε 0 . \displaystyle\geq\frac{c_{\partial}(\kappa)}{2n}>0,\qquad\text{ for every }0<\varepsilon\leq\varepsilon_{0}. 
+
+ The outward derivative is therefore at least c ∂ ​ ( κ ) ​ | H | 2 / ( 2 ​ n ​ R ) c_{\partial}(\kappa)|H|^{2}/(2nR) , as required.
+∎ 
+
+ 7.2. Preservation of quadratic convexity 
+
+ Theorem 7.3 (Preservation of quadratic convexity for spherical free boundary flow) . 
+
+ Let F : M n × [ 0 , T ) → B ¯ R n + m F:M^{n}\times[0,T)\to\overline{B}_{R}^{n+m} be a smooth compact MCF with free boundary on 𝕊 R n + m − 1 \mathbb{S}_{R}^{n+m-1} , where n ≥ 4 n\geq 4 . Fix κ = 14 / 5 \kappa=14/5 and let ε > 0 \varepsilon>0 be sufficiently small. Suppose that F ε F_{\varepsilon} , as defined in ( 1.1 ), is strictly positive initially. If 4 ≤ n ≤ 7 4\leq n\leq 7 , assume in addition that ( 6.12 ) holds initially. Then F ε > 0 F_{\varepsilon}>0 throughout the smooth flow. Moreover, there exist constants a > 0 a>0 and 1 n < c < 4 3 ​ n \frac{1}{n}<c<\frac{4}{3n} , such that 
+
+ | A | 2 + a \displaystyle|A|^{2}+a 
+ ≤ c ​ | H | 2 , | H | 2 ≥ a c − 1 / n > 0 \displaystyle\leq c|H|^{2},\qquad|H|^{2}\geq\frac{a}{c-1/n}>0 
+
+ throughout the flow. In particular, 
+
+ h \displaystyle h 
+ ≥ κ ​ ε 1 + 2 ​ κ / ( n − 1 ) ​ | H | ​ g . \displaystyle\geq\frac{\kappa\varepsilon}{1+2\kappa/(n-1)}|H|g. 
+
+ Proof. 
+
+ For n ≥ 8 n\geq 8 , the strict initial quadratic pinching follows from ( 2.3 ), while for 4 ≤ n ≤ 7 4\leq n\leq 7 it holds by assumption. Lemma 4.3 therefore gives constants a > 0 a>0 and c < 4 3 ​ n c<\frac{4}{3n} such that 
+
+ | A | 2 + a \displaystyle|A|^{2}+a 
+ ≤ c ​ | H | 2 \displaystyle\leq c|H|^{2} 
+
+ throughout the smooth flow. With c = c 0 c=c_{0} in that lemma, ( 4.5 ) gives the preserved additive gap and the positive lower bound for | H | |H| . In particular the principal normal remains defined. 
+
+ Preservation of F ε > 0 F_{\varepsilon}>0 . Since c ∂ ​ ( 14 / 5 ) = 31 / 560 > 0 c_{\partial}(14/5)=31/560>0 , take ε > 0 \varepsilon>0 sufficiently small for Lemma 7.2 . Compactness gives min M 0 ⁡ F ε / | H | 2 > 0 \min_{M_{0}}F_{\varepsilon}/|H|^{2}>0 . Choose ε ′ > ε \varepsilon^{\prime}>\varepsilon sufficiently close that F ε ′ > 0 F_{\varepsilon^{\prime}}>0 on M 0 M_{0} and ε ′ \varepsilon^{\prime} also satisfies its smallness restriction. 
+
+ Fix S < T S<T and take σ > 0 \sigma>0 small enough that δ ⁡ ( t ) = ε ′ − σ ​ t > 0 \delta(t)=\varepsilon^{\prime}-\sigma t>0 on [ 0 , S ] [0,S] . At a first zero of F δ ⁡ ( t ) F_{\delta(t)} , Lemma 2.2 provides a smooth upper support F δ ⁡ ( t ) , e F_{\delta(t),e} with a local minimum equal to zero at the point of contact. If the contact is interior, Lemma 3.1 applies with the coefficient held constant at its value at that time, since ( 4.5 ) implies the quadratic pinching. The time dependence of δ \delta contributes κ ​ σ ​ | H | 2 \kappa\sigma|H|^{2} , so 
+
+ ( ∂ t − Δ ) F δ ⁡ ( t ) , e \displaystyle(\partial_{t}-\Delta)F_{\delta(t),e} 
+ ≥ κ ​ σ ​ | H | 2 > 0 , \displaystyle\geq\kappa\sigma|H|^{2}>0, 
+
+ contradicting the differential inequality at the first minimum. At a boundary contact, choose e e and its extension as in Lemma 7.2 . That lemma gives ∂ μ F δ ⁡ ( t ) , e > 0 \partial_{\mu}F_{\delta(t),e}>0 , whereas the outward derivative at the minimum is nonpositive. Letting σ → 0 \sigma\to 0 and taking S < T S<T arbitrary gives F ε ′ ≥ 0 F_{\varepsilon^{\prime}}\geq 0 throughout the smooth flow. Hence 
+
+ F ε \displaystyle F_{\varepsilon} 
+ = F ε ′ + κ ⁡ ( ε ′ − ε ) ​ | H | 2 ≥ κ ⁡ ( ε ′ − ε ) ​ | H | 2 > 0 . \displaystyle=F_{\varepsilon^{\prime}}+\kappa(\varepsilon^{\prime}-\varepsilon)|H|^{2}\geq\kappa(\varepsilon^{\prime}-\varepsilon)|H|^{2}>0. 
+
+ The estimate for h h follows from ( 2.1 ).
+∎ 
+
+ 8. Free Boundary Convergence 
+
+ The derivative estimates established above provide the compactness needed to analyse singularities. We use the compactness and continuation result in Appendix A , which adapts the graphical compactness theory for immersed submanifolds to spherical free boundary MCF. It gives smooth pointed convergence up to the boundary and continuation whenever the curvature and its first two covariant derivatives remain bounded. When the rescaled support spheres converge to a hyperplane, reflection extends the limiting flow smoothly across its boundary. 
+
+ We combine known rigidity results for ancient flows with boundary compactness to prove contraction to a round hemisphere. Quantitative planarity then gives an integrable bound for the rotation of its ambient plane near extinction. This proves uniqueness of the limiting plane and smooth convergence of the whole rescaled flow up to the boundary. 
+
+ 8.1. Classification of ancient limits 
+
+ Lemma 8.1 . 
+
+ Let n ≥ 4 n\geq 4 and let a nonflat complete connected ancient MCF have bounded curvature on compact time intervals. Suppose 
+
+ | A | 2 \displaystyle|A|^{2} 
+ ≤ c ​ | H | 2 , h ≥ η ​ | H | ​ g , c < 4 3 ​ n , η > 0 , \displaystyle\leq c|H|^{2},\qquad h\geq\eta|H|g,\qquad c<\frac{4}{3n},\quad\eta>0, 
+
+ where the condition on h h is imposed wherever H ≠ 0 H\neq 0 . If n ≥ 5 n\geq 5 , assume in addition that A − = 0 A^{-}=0 wherever H ≠ 0 H\neq 0 . If the flow has no boundary, it consists of shrinking round spheres in a fixed affine ( n + 1 ) (n+1) -plane. If instead it has nonempty orthogonal free boundary on a hyperplane and lies on one side of it, the conclusion is shrinking round hemispheres. 
+
+ Proof. 
+
+ In the boundary case, reflect across the support using Lemma A.1 . For c < c 1 < 4 3 ​ n c<c_{1}<\frac{4}{3n} , the quadratic gap c 1 ​ | H | 2 − | A | 2 c_{1}|H|^{2}-|A|^{2} is a nonnegative supersolution by the Andrews–Baker reaction estimate [ 1 ] , as in ( 6.15 ). The strong maximum principle and uniqueness for a flow that is totally geodesic at one time therefore give | H | > 0 |H|>0 throughout the ancient flow. For n = 4 n=4 , we have c < 1 / 3 c<1/3 , and hence 
+
+ | A | 2 − 1 3 ​ | H | 2 \displaystyle|A|^{2}-\frac{1}{3}|H|^{2} 
+ ≤ − ( 1 3 − c ) ​ | H | 2 . \displaystyle\leq-\left(\frac{1}{3}-c\right)|H|^{2}. 
+
+ Taking 0 < δ < 1 / 3 − c 0<\delta<1/3-c gives | A | 2 − 1 3 ​ | H | 2 < − δ ​ | H | 2 |A|^{2}-\frac{1}{3}|H|^{2}<-\delta|H|^{2} . At every fixed time, the limiting submanifold is complete with bounded, nonvanishing mean curvature, so [ 15 , Corollary 3.3] implies that it is compact. The ancient rigidity theorem [ 15 , Theorem 1.1] then shows that the flow consists of shrinking round spheres. Uniqueness of the flow starting from a round sphere implies that these spheres have a fixed centre and a fixed affine ( n + 1 ) (n+1) -plane. In the boundary case, reflection symmetry gives shrinking round hemispheres. This proves the assertion for n = 4 n=4 . Henceforth, assume n ≥ 5 n\geq 5 . Since 
+
+ | H | ​ g − h \displaystyle|H|g-h 
+ ≥ ( 1 − c ) ​ | H | ​ g , \displaystyle\geq(1-\sqrt{c})|H|g, 
+
+ Naff’s result on codimension reduction [ 19 , Proposition 2.5] applies. At each time, the nonflat limiting submanifold is a complete strictly convex hypersurface in an affine ( n + 1 ) (n+1) -plane. Completeness and strict convexity imply that the immersion is embedded and bounds a convex region. Hamilton’s compactness theorem [ 9 , Theorem 1.1] then applies to h ≥ η ​ | H | ​ g h\geq\eta|H|g , so the domain is compact. 
+
+ Uniqueness excludes a totally geodesic submanifold at an earlier time, and nonvanishing of the mean curvature persists at later times. The affine plane is fixed because its normal coordinate functions solve the heat equation. Extend forward by Huisken’s convex flow [ 11 ] and shift its extinction time to zero. The pinching remains uniform, so Huisken-Sinestrari’s ancient rigidity theorem [ 12 , Theorem 3.2] gives shrinking spheres. Reflection symmetry then gives hemispheres in the boundary case.
+∎ 
+
+ 8.2. Convergence to a round hemisphere 
+
+ Proof of Theorem 1.3 . 
+
+ Theorem 7.3 gives 
+
+ | A | 2 + a \displaystyle|A|^{2}+a 
+ ≤ c | H | 2 , h ≥ η | H | g , a , η > 0 , c < 4 3 ​ n . \displaystyle\leq c|H|^{2},\qquad h\geq\eta|H|g,\qquad a,\eta>0,\quad c<\frac{4}{3n}. 
+
+ In particular, | H | |H| has a positive lower bound. 
+
+ Singularity formation in finite time. Write V ⁡ ( t ) = Area ⁡ ( M t ) V(t)=\operatorname{Area}(M_{t}) . The Michael-Simon inequality [ 18 ] with boundary term and the identity 
+
+ R ​ Area ⁡ ( ∂ M t ) \displaystyle R\operatorname{Area}(\partial M_{t}) 
+ = n ​ V ​ ( t ) + ∫ M t ⟨ F , H ⟩ \displaystyle=nV(t)+\int_{M_{t}}\langle F,H\rangle 
+
+ give 
+
+ V ​ ( t ) ( n − 1 ) / n \displaystyle V(t)^{(n-1)/n} 
+ ≤ C ⁡ ( ∫ M t | H | + Area ⁡ ( ∂ M t ) ) ≤ C ​ ∫ M t | H | . \displaystyle\leq C\left(\int_{M_{t}}|H|+\operatorname{Area}(\partial M_{t})\right)\leq C\int_{M_{t}}|H|. 
+
+ Here we used | F | ≤ R |F|\leq R and the positive lower bound for | H | |H| . Since V ′ = − ∫ M t | H | 2 V^{\prime}=-\int_{M_{t}}|H|^{2} , Cauchy-Schwarz yields 
+
+ V ′ \displaystyle V^{\prime} 
+ ≤ − C − 1 ​ V ( n − 2 ) / n , \displaystyle\leq-C^{-1}V^{(n-2)/n}, 
+
+ and hence 
+
+ (8.1) 
+
+ T − t \displaystyle T-t 
+ ≤ C ​ V ​ ( t ) 2 / n . \displaystyle\leq CV(t)^{2/n}. 
+
+ Thus T < ∞ T<\infty , and Lemma A.1 (iii) together with Theorems 6.3 and 6.5 implies unbounded curvature at T T . 
+
+ Blowup and contraction to a point. Use rescaling at times when the running maximum is attained, as in Lynch–Nguyen’s blowup argument [ 16 , Section 5] , with Lemma A.1 . Specifically, choose 
+
+ Q j \displaystyle Q_{j} 
+ = | H | ( p j , t j ) = max M × [ 0 , t j ] | H | ⟶ ∞ \displaystyle=|H|(p_{j},t_{j})=\max_{M\times[0,t_{j}]}|H|\longrightarrow\infty 
+
+ and set 
+
+ F j ​ ( p , τ ) \displaystyle F_{j}(p,\tau) 
+ = Q j ​ ( F ⁡ ( p , t j + Q j − 2 ​ τ ) − F ⁡ ( p j , t j ) ) , − Q j 2 ​ t j ≤ τ ≤ 0 . \displaystyle=Q_{j}\bigl(F(p,t_{j}+Q_{j}^{-2}\tau)-F(p_{j},t_{j})\bigr),\qquad-Q_{j}^{2}t_{j}\leq\tau\leq 0. 
+
+ The curvature and derivative estimates give a complete nonflat ancient limit on ( − ∞ , 0 ] (-\infty,0] .
+For n ≥ 5 n\geq 5 , the planarity estimate ( 5.10 ) gives A ∞ − = 0 A^{-}_{\infty}=0 and Lemma 8.1 classifies the ancient limit. For n = 4 n=4 , the inherited bound c < 1 / 3 c<1/3 is sufficient to apply Lemma 8.1 , without assuming A ∞ − = 0 A^{-}_{\infty}=0 . Thus, in either dimension range, that lemma classifies the ancient limit as a shrinking round sphere or hemisphere. 
+
+ Because the limit is compact, its convergence maps are eventually defined on the whole limiting manifold. Their images are open and closed in the connected manifold M M , so convergence is global. Since ∂ M ≠ ∅ \partial M\neq\varnothing , the limit is a hemisphere. Its radius at time zero is n n . Hence 
+
+ Q j n ​ V ​ ( t j ) \displaystyle Q_{j}^{n}V(t_{j}) 
+ ⟶ 1 2 ​ | 𝕊 n | ​ n n , \displaystyle\longrightarrow\frac{1}{2}|\mathbb{S}^{n}|n^{n}, 
+
+ and ( 8.1 ) gives 
+
+ (8.2) 
+
+ ( T − t j ) ​ Q j 2 \displaystyle(T-t_{j})Q_{j}^{2} 
+ ≤ C . \displaystyle\leq C. 
+
+ The latter bound implies Type I. Indeed, any sequence violating Type I can be replaced by earlier times when the running maximum is attained, for which ( T − t ) ​ max ⁡ | H | 2 (T-t)\max|H|^{2} is at least as large. Consequently, 
+
+ (8.3) 
+
+ | A | 2 \displaystyle|A|^{2} 
+ ≤ C T − t , | H | ≤ C T − t . \displaystyle\leq\frac{C}{T-t},\qquad|H|\leq\frac{C}{\sqrt{T-t}}. 
+
+ The speed is integrable, and global convergence along the sequence of times when the running maximum is attained makes the unscaled diameters tend to zero. Thus the flow contracts to a single point q ∈ 𝕊 R n + m − 1 q\in\mathbb{S}_{R}^{n+m-1} , with 
+
+ (8.4) 
+
+ | F ⁡ ( p , t ) − q | \displaystyle|F(p,t)-q| 
+ ≤ C ​ T − t . \displaystyle\leq C\sqrt{T-t}. 
+
+ Limits at the extinction scale. Given any t ^ j → T \widehat{t}_{j}\to T , put l j = T − t ^ j l_{j}=\sqrt{T-\widehat{t}_{j}} and 
+
+ F ^ j ​ ( p , τ ) \displaystyle\widehat{F}_{j}(p,\tau) 
+ = l j − 1 ( F ( p , T + l j 2 τ ) − q ) , − T / l j 2 ≤ τ < 0 . \displaystyle=l_{j}^{-1}\bigl(F(p,T+l_{j}^{2}\tau)-q\bigr),\qquad-T/l_{j}^{2}\leq\tau<0. 
+
+ With a boundary basepoint at time − 1 -1 , the Type I and derivative estimates give smooth subsequential convergence on every [ − S , − δ ] [-S,-\delta] , S > 1 S>1 , 0 < δ < 1 0<\delta<1 . The limit has free boundary on q ⟂ q^{\perp} , lies in ⟨ q , x ⟩ ≤ 0 \langle q,x\rangle\leq 0 , and by ( 8.4 ) satisfies 
+
+ | F ∞ ​ ( p , τ ) | \displaystyle|F_{\infty}(p,\tau)| 
+ ≤ C ​ − τ . \displaystyle\leq C\sqrt{-\tau}. 
+
+ Its reflected double cannot be flat, since a complete totally geodesic immersion has unbounded image. When n ≥ 5 n\geq 5 , the planarity estimate again gives A ∞ − = 0 A^{-}_{\infty}=0 . When n = 4 n=4 , the strict bound c < 1 / 3 c<1/3 is inherited. Lemma 8.1 therefore gives shrinking hemispheres. The position bound fixes their centre at zero and extinction time at zero. 
+
+ Every sequence consequently has a globally smoothly convergent subsequence whose limiting submanifold at time − 1 -1 is a hemisphere of radius 2 ​ n \sqrt{2n} . In particular, for r = T − t r=\sqrt{T-t} and all sufficiently late times, 
+
+ (8.5) 
+
+ r ​ | H | \displaystyle r|H| 
+ ≥ b > 0 , diam ⁡ ( M , g ⁡ ( t ) ) ≤ C ​ r . \displaystyle\geq b>0,\qquad\diam(M,g(t))\leq Cr. 
+
+ Uniqueness of the limiting plane. For n = 4 n=4 , every sequence of rescalings at the extinction scale has a globally smoothly convergent subsequence whose limiting submanifold at time − 1 -1 is a round hemisphere. The mean curvature of the limit is nonzero.
+Thus 
+
+ lim t → T sup M t | A | 2 | H | 2 \displaystyle\lim_{t\to T}\sup_{M_{t}}\frac{|A|^{2}}{|H|^{2}} 
+ = 1 4 . \displaystyle=\frac{1}{4}. 
+
+ Choose 
+
+ 9 32 \displaystyle\frac{9}{32} 
+ < c 0 < c 1 < 5 16 . \displaystyle<c_{0}<c_{1}<\frac{5}{16}. 
+
+ Because the limiting ratio is 1 / 4 < c 0 1/4<c_{0} , there is t 0 < T t_{0}<T such that | A | 2 < c 0 ​ | H | 2 |A|^{2}<c_{0}|H|^{2} at t = t 0 t=t_{0} . Proposition 4.2 applies because c 0 > 9 8 ​ n = 9 / 32 c_{0}>\frac{9}{8n}=9/32 and preserves this inequality on [ t 0 , T ) [t_{0},T) . Hence, 
+
+ Q \displaystyle Q 
+ = c 1 ​ | H | 2 − | A | 2 ≥ ( c 1 − c 0 ) ​ | H | 2 > 0 . \displaystyle=c_{1}|H|^{2}-|A|^{2}\geq(c_{1}-c_{0})|H|^{2}>0. 
+
+ The local calculations in the second cases of [ 19 , Lemmas 4.6-4.9] remain valid for n = 4 n=4 , where the coefficient in their pinching assumption is 3 ​ ( n + 1 ) / ( 2 ​ n ​ ( n + 2 ) ) = 5 / 16 3(n+1)/(2n(n+2))=5/16 . Since c 1 < 5 / 16 c_{1}<5/16 , these estimates, together with [ 19 , Lemmas 4.4-4.5 and Section 4.3] , give, for sufficiently small σ > 0 \sigma>0 , 
+
+ ( ∂ t − Δ ) P σ \displaystyle(\partial_{t}-\Delta)P_{\sigma} 
+ ≤ 2 ​ ( 1 − σ ) Q ​ ⟨ ∇ Q , ∇ P σ ⟩ , P σ = | A − | 2 Q 1 − σ . \displaystyle\leq\frac{2(1-\sigma)}{Q}\langle\nabla Q,\nabla P_{\sigma}\rangle,\qquad P_{\sigma}=\frac{|A^{-}|^{2}}{Q^{1-\sigma}}. 
+
+ The boundary calculations ( 5.3 ) and ( 5.8 ) remain valid and give 
+
+ R 2 ​ ∂ μ P σ \displaystyle\frac{R}{2}\partial_{\mu}P_{\sigma} 
+ ≤ − σ ​ P σ − 4 ​ | A μ ​ μ − | 2 Q 1 − σ . \displaystyle\leq-\sigma P_{\sigma}-\frac{4|A^{-}_{\mu\mu}|^{2}}{Q^{1-\sigma}}. 
+
+ The maximum principle therefore yields 
+
+ | A − | 2 \displaystyle|A^{-}|^{2} 
+ ≤ C ​ | H | 2 − 2 ​ σ , \displaystyle\leq C|H|^{2-2\sigma}, 
+
+ on M × [ t 0 , T ) M\times[t_{0},T) . 
+
+ For n ≥ 5 n\geq 5 , the planarity estimate ( 5.10 ) holds throughout the flow, while for n = 4 n=4 the preceding argument gives the same estimate on [ t 0 , T ) [t_{0},T) . Thus, in either case, on the extinction scale we have | A ~ − | ≤ C ​ r σ |\widetilde{A}^{-}|\leq Cr^{\sigma} . 
+
+ Lemma A.1 (i) supplies uniform higher derivative bounds on rescaled backward intervals, and ( 8.5 ) allows differentiation of the decomposition along the principal normal. Interpolation between the C 0 C^{0} decay and uniform C 4 C^{4} bounds for the rescaled A − A^{-} , using bounded extension operators in charts on half balls at the boundary, gives, with α = σ / 2 > 0 \alpha=\sigma/2>0 , 
+
+ (8.6) 
+
+ | A − | \displaystyle|A^{-}| 
+ ≤ C ​ r − 1 + σ , | ∇ A − | ≤ C ​ r − 2 + α , | ∇ 2 A − | ≤ C ​ r − 3 + α . \displaystyle\leq Cr^{-1+\sigma},\qquad|\nabla A^{-}|\leq Cr^{-2+\alpha},\qquad|\nabla^{2}A^{-}|\leq Cr^{-3+\alpha}. 
+
+ Set w i = ∇ i ⟂ ν w_{i}=\nabla_{i}^{\perp}\nu , and let π \pi be normal projection onto ν ⟂ \nu^{\perp} . Contracted Codazzi gives 
+
+ (8.7) 
+
+ ∑ i ( | H | ​ δ k ​ i − h k ​ i ) ​ w i \displaystyle\sum_{i}(|H|\delta_{ki}-h_{ki})w_{i} 
+ = ∑ i π ⁡ ( ( ∇ i A − ) k ​ i ) . \displaystyle=\sum_{i}\pi\bigl((\nabla_{i}A^{-})_{ki}\bigr). 
+
+ Since | H | ​ g − h ≥ ( 1 − c ) ​ | H | ​ g |H|g-h\geq(1-\sqrt{c})|H|g , ( 8.7 ) and its first derivative imply 
+
+ | w | \displaystyle|w| 
+ ≤ C ​ r − 1 + α , | ∇ w | ≤ C ​ r − 2 + α . \displaystyle\leq Cr^{-1+\alpha},\qquad|\nabla w|\leq Cr^{-2+\alpha}. 
+
+ The normal evolution equation 
+
+ ∇ ∂ t ⟂ ​ ν \displaystyle\nabla_{\partial_{t}}^{\perp}\nu 
+ = π ⁡ ( Δ ⟂ ​ ν ) + 2 ​ ∑ i ( ∇ i ​ log ​ | H | ) ​ w i + ∑ i , j h i ​ j ​ A i ​ j − \displaystyle=\pi(\Delta^{\perp}\nu)+2\sum_{i}(\nabla_{i}\log|H|)w_{i}+\sum_{i,j}h_{ij}A^{-}_{ij} 
+
+ then gives | ∇ ∂ t ⟂ ν | ≤ C ​ r − 2 + α |\nabla_{\partial_{t}}^{\perp}\nu|\leq Cr^{-2+\alpha} . Let Π ⁡ ( p , t ) \Pi(p,t) denote ambient orthogonal projection onto 
+
+ d ​ F ​ ( T p ​ M ) ⊕ ℝ ​ ν . \displaystyle dF(T_{p}M)\oplus\mathbb{R}\nu. 
+
+ Differentiating an orthonormal frame gives 
+
+ (8.8) 
+
+ | D ​ Π | \displaystyle|D\Pi| 
+ ≤ C ⁡ ( | A − | + | w | ) ≤ C ​ r − 1 + α , \displaystyle\leq C\bigl(|A^{-}|+|w|\bigr)\leq Cr^{-1+\alpha}, 
+
+ | ∂ t Π | \displaystyle|\partial_{t}\Pi| 
+ ≤ C ⁡ ( | H | ​ | w | + | ∇ ∂ t ⟂ ν | ) ≤ C ​ ( T − t ) − 1 + α / 2 . \displaystyle\leq C\bigl(|H||w|+|\nabla_{\partial_{t}}^{\perp}\nu|\bigr)\leq C(T-t)^{-1+\alpha/2}. 
+
+ The time bound in ( 8.8 ) is integrable, while the spatial oscillation is at most 
+
+ C ​ r − 1 + α ​ diam ⁡ ( M , g ⁡ ( t ) ) \displaystyle Cr^{-1+\alpha}\diam(M,g(t)) 
+ ≤ C ​ r α . \displaystyle\leq Cr^{\alpha}. 
+
+ Hence Π \Pi converges uniformly to a single rank n + 1 n+1 projection Π ∞ \Pi_{\infty} . Every subsequential hemisphere therefore lies in the same plane V = im ⁡ Π ∞ V=\operatorname{im}\Pi_{\infty} . The boundary condition gives q / R ∈ V q/R\in V , so the centre, radius, plane and side of the limiting hemisphere are all fixed. 
+
+ After flattening the rescaled support sphere, boundary preserving graph parametrisations over this fixed hemisphere identify the submanifolds for all times sufficiently close to T T with the same domain. Every sequence has a subsequence converging smoothly to the inclusion in these parametrisations. Thus the entire family 
+
+ F ⁡ ( ⋅ , t ) − q 2 ​ n ​ ( T − t ) \displaystyle\frac{F(\cdot,t)-q}{\sqrt{2n(T-t)}} 
+
+ converges smoothly, up to the free boundary, to the unit hemisphere in V V .
+∎ 
+
+ Appendix A Compactness and continuation for spherical free boundary flow 
+
+ The compactness theory for immersed submanifolds originates with Langer’s theorem for surfaces [ 13 ] and was extended to arbitrary dimension and codimension by Breuning [ 2 ] . We adapt this graphical approach to spherical free boundary flow, retaining the boundary regularity, reflection and continuation arguments needed in Section 8 . 
+
+ Lemma A.1 (Smooth boundary compactness and continuation) . 
+
+ Let F j : M j n × [ a , b ] → B ¯ R j ​ ( c j ) F_{j}:M_{j}^{n}\times[a,b]\to\overline{B}_{R_{j}}(c_{j}) be smooth compact connected spherical free boundary flows, where n , m ≥ 1 n,m\geq 1 , a < b a<b and R j ≥ R ∗ > 0 R_{j}\geq R_{*}>0 , satisfying 
+
+ (A.1) 
+
+ | A j | \displaystyle|A_{j}| 
+ ≤ K 0 , | ∇ A j | ≤ K 1 , | ∇ 2 A j | ≤ K 2 . \displaystyle\leq K_{0},\qquad|\nabla A_{j}|\leq K_{1},\qquad|\nabla^{2}A_{j}|\leq K_{2}. 
+
+ Then: 
+
+ (i) 
+
+ For every k ≥ 0 k\geq 0 and 0 < δ < b − a 0<\delta<b-a , 
+
+ sup M j × [ a + δ , b ] | ∇ k A j | \displaystyle\sup_{M_{j}\times[a+\delta,b]}|\nabla^{k}A_{j}| 
+ ≤ C k , \displaystyle\leq C_{k}, 
+
+ including the boundary, with constants depending only on n , m , R ∗ , K 0 , K 1 , K 2 , k , δ n,m,R_{*},K_{0},K_{1},K_{2},k,\delta . 
+
+ (ii) 
+
+ Given t ∗ ∈ ( a , b ] t_{*}\in(a,b] and points p j p_{j} with F j ​ ( p j , t ∗ ) F_{j}(p_{j},t_{*}) bounded, a subsequence converges smoothly on compact subsets of space and on every [ a + δ , b ] [a+\delta,b] to a complete pointed flow. Convergence is through time independent boundary preserving embeddings whose images exhaust intrinsic balls about p j p_{j} at t ∗ t_{*} . Completeness includes the boundary. 
+
+ The limit has empty boundary when the intrinsic distances of p j p_{j} from ∂ M j \partial M_{j} diverge, and nonempty boundary when they remain bounded. In the latter case, if R j → ∞ R_{j}\to\infty , the limiting support is a hyperplane and reflection gives a smooth complete flow without boundary. 
+
+ (iii) 
+
+ A compact spherical free boundary flow on [ 0 , T ) [0,T) , with T < ∞ T<\infty , extends smoothly past T T if the above three curvature quantities remain bounded. 
+
+ Proof. 
+
+ We use Breuning’s local graph construction [ 2 , Section 2] and take diagonal subsequences on intrinsic balls. The required boundary charts follow by making the ambient metric a product near the support and doubling the immersion. Orthogonality gives a C 1 , 1 C^{1,1} double with bounded second fundamental form, so projection onto tangent planes supplies uniform graphical charts over balls and half balls. 
+
+ In Fermi coordinates, with s s the inward distance from the support, the graphical equation and boundary condition are 
+
+ ∂ t u α \displaystyle\partial_{t}u^{\alpha} 
+ = g i ​ j ​ ( y , s , u , D ​ u ) ​ ∂ i ​ j u α + b α ​ ( y , s , u , D ​ u ) , \displaystyle=g^{ij}(y,s,u,Du)\partial_{ij}u^{\alpha}+b^{\alpha}(y,s,u,Du), 
+
+ ∂ s u α \displaystyle\partial_{s}u^{\alpha} 
+ = 0 ,  on  ​ s = 0 . \displaystyle=0,\qquad\text{ on }s=0. 
+
+ The principal operator is uniformly parabolic and the boundary operator is componentwise Neumann. Thus the complementing condition holds in arbitrary codimension. The assumed curvature bounds and boundary Schauder estimates [ 21 ] give (i); pointed compactness in these charts gives (ii). When the limiting support is a hyperplane, even reflection of the Neumann graphs and parabolic regularity give the asserted smooth double. 
+
+ For (iii), the higher derivative bounds give a smooth limiting immersion F T F_{T} , satisfying the support and angle conditions and all compatibility conditions. In normal graph coordinates that preserve the boundary position, the linearised angle operator is 
+
+ B 0 ​ V \displaystyle B_{0}V 
+ = ∇ μ ⟂ V − R − 1 ​ V . \displaystyle=\nabla_{\mu}^{\perp}V-R^{-1}V. 
+
+ Its principal part is again Neumann. The standard local existence argument for quasilinear equations based on the linear solvability theorem [ 21 , Theorem 4.9] therefore restarts the flow from F T F_{T} ; compatibility gives smoothness across T T . A boundary preserving reparametrisation restores the normal velocity equation.
+∎ 
+
+ References 
+
+ [1] 
+
+B. Andrews and C. Baker.
+
+ Mean curvature flow of pinched submanifolds to spheres .
+
+ J. Differential Geom. 85 (2010), no.3, 357–395.
+
+ [2] 
+
+P. Breuning.
+
+ Immersions with bounded second fundamental form .
+
+ J. Geom. Anal. 25 (2015), no.2, 1344–1386.
+
+ [3] 
+
+J. A. Buckland.
+
+ Mean curvature flow with free boundary on smooth hypersurfaces .
+
+ J. Reine Angew. Math. 586 (2005), 71–90.
+
+ [4] 
+
+T.-K. A. Chow.
+
+ Tensorial pinching by deforming curvature cones in higher codimension mean curvature flow.
+
+ Preprint (2026), arXiv:2610.25610 .
+
+ [5] 
+
+N. Edelen.
+
+ Convexity estimates for mean curvature flow with free boundary .
+
+ Adv. Math. 294 (2016), 1–36.
+
+ [6] 
+
+N. Edelen.
+
+ The free-boundary Brakke flow .
+
+ J. Reine Angew. Math. 758 (2020), 95–137.
+
+ [7] 
+
+N. Edelen, R. Haslhofer, M. N. Ivaki and J. J. Zhu.
+
+ Mean convex mean curvature flow with free boundary .
+
+ Comm. Pure Appl. Math. 75 (2022), no.4, 767–817.
+
+ [8] 
+
+C. G. Evans, B. Lambert and A. Wood.
+
+ Lagrangian mean curvature flow with boundary .
+
+ Calc. Var. Partial Differential Equations 61 (2022), article no.106.
+
+ [9] 
+
+R. S. Hamilton.
+
+ Convex hypersurfaces with pinched second fundamental form .
+
+ Comm. Anal. Geom. 2 (1994), no.1, 167–172.
+
+ [10] 
+
+R. S. Hamilton.
+
+ Harnack estimate for the mean curvature flow .
+
+ J. Differential Geom. 41 (1995), no.1, 215–226.
+
+ [11] 
+
+G. Huisken.
+
+ Flow by mean curvature of convex surfaces into spheres .
+
+ J. Differential Geom. 20 (1984), 237–266.
+
+ [12] 
+
+G. Huisken and C. Sinestrari.
+
+ Convex ancient solutions of the mean curvature flow .
+
+ J. Differential Geom. 101 (2015), no.2, 267–287.
+
+ [13] 
+
+J. Langer.
+
+ A compactness theorem for surfaces with L p L_{p} -bounded second fundamental form .
+
+ Math. Ann. 270 (1985), no.2, 223–234.
+
+ [14] 
+
+S. Lynch.
+
+ The planarity estimate in dimensions five and six.
+
+ Preprint (2026), arXiv:2609.39330v1 .
+
+ [15] 
+
+S. Lynch and H. T. Nguyen.
+
+ Pinched ancient solutions to the high codimension mean curvature flow .
+
+ Calc. Var. Partial Differential Equations 60 (2021), Article29.
+
+ [16] 
+
+S. Lynch and H. T. Nguyen.
+
+ Convexity estimates for high codimension mean curvature flow .
+
+ Math. Ann. 388 (2024), 575–613.
+
+ [17] 
+
+S. Lynch and H. T. Nguyen.
+
+ High codimension mean curvature flow with surgery.
+
+ Preprint (2025), arXiv:2004.07163v3 .
+
+ [18] 
+
+J. H. Michael and L. M. Simon.
+
+ Sobolev and mean-value inequalities on generalized submanifolds of ℝ n \mathbb{R}^{n} .
+
+ Comm. Pure Appl. Math. 26 (1973), 361–379.
+
+ [19] 
+
+K. Naff.
+
+ A planarity estimate for pinched solutions of mean curvature flow .
+
+ Duke Math. J. 171 (2022), no.2, 443–482.
+
+ [20] 
+
+H. T. Nguyen and A. A. Vogiatzi.
+
+ High Codimension Curve Shortening Flow with Free Boundary.
+
+ Preprint (2026), arXiv:2602.20865 
+
+ [21] 
+
+V. A. Solonnikov.
+
+ On boundary value problems for linear parabolic systems of differential equations of general form.
+
+ Proc. Steklov Inst. Math. 83 (1965), 1–184.
+
+ https://www.mathnet.ru/eng/tm2755 .
+
+ [22] 
+
+A. Stahl.
+
+ Regularity estimates for solutions to the mean curvature flow with a Neumann boundary condition .
+
+ Calc. Var. Partial Differential Equations 4 (1996), no.4, 385–407.
+
+ [23] 
+
+A. Stahl.
+
+ Convergence of solutions to the mean curvature flow with a Neumann boundary condition .
+
+ Calc. Var. Partial Differential Equations 4 (1996), no.5, 421–441.
+
+ Experimental support, please
+ view the build logs 
+ for errors. Generated by
+
+ L
+ A 
+ T
+ E 
+
+ xml 
+
+ .
+
+ Instructions for reporting errors 
+ We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+ support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+ methods listed below: 
+
+ Click the "Report Issue" ( 
+
+ ) button, located in the page header. 
+
+ Tip: You can select the relevant text first, to include it in your report. 
+ Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+ may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+ should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+ all. 
+ Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions . 
+
+ We gratefully acknowledge support from our major funders ,
+ member institutions , ,
+ and all contributors.
+
+ About · 
+ Help · 
+ Contact · 
+ Subscribe · 
+ Copyright · 
+ Privacy · 
+ Accessibility · 
+ Operational Status (opens in new tab) 
+

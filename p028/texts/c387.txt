@@ -1,0 +1,26 @@
+
+
+Concept: closed-case convergence — quadratic
+convexity rounds a closed submanifold to a point
+Theorem 1.1 of the paper. Let the flow be the
+maximal smooth mean curvature flow of a compact
+connected manifold without boundary, n >= 5,
+codimension m >= 2 (the statement also covers m
+= 1). For n >= 8 assume F_eps > 0 initially; for
+5 <= n <= 7 assume in addition |A|^2 < c_n |H|^2
+with c_n = 3(n+1)/(2n(n+2)). Then F_eps > 0 is
+preserved (1.2.386), T is finite, the flow
+contracts to a point q, and (F -
+q)/sqrt(2n(T-t)) converges in C^infinity to a
+parametrisation of the unit round n-sphere in a
+fixed (n+1)-dimensional linear subspace. Proof
+shape: finite time from the |F|^2 identity;
+blowup at the running maximum of |H|; the
+ancient limit is convex in a fixed (n+1)-plane,
+strictly convex by the preserved bound, compact,
+hence a family of shrinking round spheres; at a
+late time the whole submanifold satisfies strict
+Andrews-Baker pinching (1.2.383) and that
+theorem finishes. Corollary: critical pinching
+evolves to a round point for n >= 4. Source:
+Paper 028. NEW in Paper 028.

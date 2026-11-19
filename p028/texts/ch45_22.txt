@@ -1,0 +1,53 @@
+
+
+# Paper 028 — Open questions Q141-Q144
+
+Q141 — the low dimensions under quadratic
+convexity alone. The closed theorem starts at n
+= 5 and the free boundary theorem at n = 4; for
+2 <= n <= 4 the closed theorem's extra pinching
+is the strict Andrews-Baker condition itself, so
+nothing new is said there, and no free boundary
+statement is made below n = 4. Does quadratic
+convexity alone still round off in the low
+dimensions — closed n = 2, 3, 4 and free
+boundary n = 2, 3 — or does a product-like
+obstruction of the sharpness family's shape
+stand there first?
+
+Q142 — the critical coefficient at the free
+boundary in high dimensions. Preservation of P
+<= 0 is proved for 9/(8n) <= c <= 4/(3n); the
+Andrews-Baker coefficient 1/(n-1) falls below
+the range for n >= 10, where the boundary
+identity (4.3) no longer gives the sign at P =
+0. Is that a failure of the proof or of
+preservation: does a spherical free boundary
+flow in dimension n >= 10 with |A|^2 <=
+|H|^2/(n-1) initially somewhere break the
+pinching, or does a different argument keep it?
+
+Q143 — sharpness at the free boundary. The sign
+condition's sharpness is established for closed
+flows, by the product family of 1.2.385, and the
+paper asserts no sharpness for flows with
+spherical free boundary. Is the sign sharp there
+too — is there a free boundary family, convex in
+the principal direction, failing the sign by
+less than any delta, whose flow does not
+converge to a hemisphere — and are the pinching
+range's endpoints 9/(8n) and 4/(3n) themselves
+sharp, or artefacts of the two signs that
+produced them?
+
+Q144 — necessity, and the price of the
+constants. Quadratic convexity is sufficient for
+the round endings it forces. Is some weakening
+of it necessary — must a high codimension flow
+that rounds off to a point or a hemisphere from
+an open set of initial data satisfy a condition
+of F_eps's shape — and can the proof's constants
+be made effective: an explicit eps in terms of
+the initial data, or a reason the chosen kappa =
+14/5 is the value the estimates need rather than
+one they tolerate?

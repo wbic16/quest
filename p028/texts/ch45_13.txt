@@ -1,0 +1,49 @@
+
+
+# Paper 028 — the formal core: preservation and
+the two convergences
+
+PRESERVATION (concept 1.2.386; the boundary
+instrument at 1.2.390). At a first interior zero
+of F_eps, the reaction terms and gradient terms
+of its evolution are estimated apart (Sections
+3.3-3.4 of the paper); at kappa = 14/5 the sum
+is the differential inequality of Section 3.5,
+and the tensor maximum principle keeps F_eps
+positive inside. At the boundary, the conormal
+derivative of an upper support for F_eps at a
+possible first zero (Section 7, on the boundary
+derivative lemma) has the excluding sign: the
+first zero cannot sit on the boundary. The
+invariant is whole.
+
+THE BOUNDARY MACHINERY (concepts 1.2.391,
+1.2.392, 1.2.393). The conormal identities give
+preservation of ordinary pinching exactly on
+9/(8n) <= c <= 4/(3n), and an additive gap under
+strict pinching that keeps |H| away from zero.
+The planarity quotient's conormal derivative
+extends the planarity estimate to the boundary,
+so A^- dies in blowups. Corrections to nabla A
+and nabla^2 A make the maximum principle bound
+them up to the boundary (Theorem 6.3 and its
+companion), with the compactness and
+continuation of Appendix A behind them.
+
+THEOREM 1.1 (concept 1.2.387). Closed, n >= 5:
+preservation, finite extinction, rescaled
+convergence to the unit round sphere in a fixed
+(n+1)-plane — by blowup to a convex ancient
+limit in one plane, shrinking round spheres by
+Huisken-Sinestrari, and a late-time restart of
+Andrews-Baker once |A|^2/|H|^2 -> 1/n.
+
+THEOREM 1.3 (concept 1.2.394). Free boundary, n
+>= 4, m >= 2: preservation, finite extinction to
+a point of the sphere, rescaled convergence up
+to the boundary to the unit round hemisphere in
+one determined (n+1)-plane — the ancient limits
+classified as shrinking round hemispheres
+(Lynch-Nguyen rigidity, by reflection), the
+plane's drift controlled by quantitative
+planarity until the plane is the flow's own.

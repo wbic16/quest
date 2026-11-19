@@ -1,0 +1,37 @@
+
+
+# Paper 028 — the formal core: the condition and
+its algebra
+
+THE SETTING (foundations 1.3.309, 1.3.314,
+1.3.315; concept 1.2.389 for the boundary
+theatre). Immersions F: M^n -> R^{n+m} move by
+mean curvature flow, d_t F = Delta F = H, H the
+trace of the vector-valued second fundamental
+form A. Where |H| > 0 the principal normal nu =
+H/|H| splits A = h nu + A^-, h a symmetric form
+with smallest eigenvalue lambda_1.
+
+THE CONDITION (concept 1.2.382). For kappa > 0
+and eps >= 0, F_eps = |H| lambda_1 - (n-1)/2
+(lambda_1^2 + |A^-|^2) + kappa [ (1/(n-1) - eps)
+|H|^2 - |A|^2 ], and quadratic convexity is
+F_eps > 0, read through |H|^2 F_eps extended by
+zero where H vanishes. Both theorems run at
+kappa = 14/5.
+
+THE ALGEBRA (Section 2 of the paper; concepts
+1.2.383, 1.2.384, 1.2.385, 1.2.388). The chain:
+critical pinching implies F_0 >= 0 implies h >=
+0; strict pinching on a compact initial
+submanifold implies F_eps > 0 for small eps
+(Lemma 2.1); F_eps >= 0 prices h from below by
+[kappa eps / (1 + 2 kappa/(n-1))] |H|, excluding
+the round cylinder. For n >= 8 the condition
+itself yields |A|^2 < (4/3n) |H|^2 at kappa =
+14/5; below 8 each theorem assumes a quadratic
+bound beside it — the dimension split. The
+products S^{n-1}(r) x S^1(1), convex in the
+principal direction with F_0 < 0 approaching the
+critical ratio from the failing side, show the
+sign condition sharp for closed flows.
