@@ -1,0 +1,21 @@
+
+
+Foundation: transfer matrix Many rules that
+act site by site along a line can be followed
+one step at a time. When the rule at each
+site ties a value to its two neighbours, the
+pair of neighbouring values at one site
+determines the pair at the next, by a
+two-by-two array of numbers — a matrix — that
+depends on the site and on the energy being
+tested. That array is the step's transfer
+matrix. A long stretch of the line is then
+one product of many small matrices, and
+questions about waves on the whole line —
+whether they grow, decay, or stay bounded —
+become questions about how that product
+stretches directions. A direction is written
+as a slope, the ratio of the pair's entries,
+and each matrix acts on slopes by a
+fractional-linear rule. Builds on: spectrum
+of an operator (1.3.322). Source: Paper 030.

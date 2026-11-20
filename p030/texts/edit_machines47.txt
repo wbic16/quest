@@ -1,0 +1,55 @@
+
+
+CHAPTER 47 (Paper 030 — spectral theory of
+random operators; four stated in the paper,
+none inferred) M1 — the transfer-matrix
+machine. States: a slope at a site — the
+negative ratio of a solution's neighbouring
+values — and the energy being tested. Moves:
+one step applies the site's one-step matrix
+to the slope by its fractional-linear rule;
+three steps with the period's coin values
+fixed apply one of the eight blocks
+(1.2.409). Rest states: none of its own — the
+machine runs as the step-engine inside the
+chapter's other machines, and its long-run
+behaviour (growth, decay, boundedness) is
+what they price. Home: 47.1.2. [stated]
+
+M2 — the tower iteration machine. States: a
+level of a tower — an interval of slopes
+after k applications of a block or its
+inverse (1.2.412). Moves: apply B once more,
+or A-inverse then C, to pass from level k to
+level k+1; the endpoints close on the limit
+direction at the exact rate of the expansion
+factor to the -2k. Rest state: the limit
+direction itself, never attained at any
+finite level — the machine's product is the
+tower, not its top. Home: 47.1.3. [stated]
+
+M3 — the boundary-transition machine. States:
+a boundary piece of the multicone (1.2.414)
+under a block word, carrying its positive
+whole-number rank. Moves: one block carries
+each piece to its named successor pieces by
+the four rules; along every passage the rank
+strictly falls. Rest state: after m + n + 1
+steps every piece stands compactly inside the
+interior — the rank, which cannot fall
+forever, has spent itself, and the strict
+invariance is attained. Home: 47.1.3.
+[stated]
+
+M4 — the scale-matching threshold machine.
+States: a depth n of the second tower, and
+the least depth m whose scaled ratio clears
+the fixed threshold r_0 (1.2.413). Moves: at
+each new n, m is chosen as the least whole
+number with the ratio past the threshold —
+the strict window guarantees the choice
+exists and is a genuine threshold crossing,
+not a tie. Rest state: none — the machine
+issues one matched pair (m, n) per depth, and
+the sequence of pairs is the construction's
+spine. Home: 47.1.3. [stated]

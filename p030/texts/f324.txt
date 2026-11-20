@@ -1,0 +1,19 @@
+
+
+Foundation: hyperbolic matrix in SL(2,R)
+SL(2,R) is the family of two-by-two arrays of
+real numbers whose determinant — the signed
+area factor by which the array scales shapes
+— is exactly one. Such an array is hyperbolic
+when it stretches one direction and shrinks
+another by the same factor, larger than one:
+it has two fixed slopes, one attracting under
+repeated application and one repelling, and
+the stretching factor is read off its trace,
+the sum of its diagonal entries — a trace
+beyond two in size is exactly the hyperbolic
+case. Powers of a hyperbolic matrix drive
+every slope but the repelling one toward the
+attracting one, at a rate set by the factor.
+Builds on: transfer matrix (1.3.323). Source:
+Paper 030.

@@ -1,0 +1,47 @@
+
+
+# Paper 030 — the formal core: the operator, the blocks, and the connection
+
+THE SETTING (concept 1.2.405; foundations
+1.3.322, 1.3.325). The operator acts on
+square-summable waves on the whole-number
+line: each value is replaced by the sum of
+its two neighbours plus a potential times
+itself. The potential is a bounded real
+background v, periodic with least period
+q(v), plus a strength lambda times a
+Bernoulli toss at the site. The almost-sure
+spectrum does not depend on the toss chance p
+in (0,1): every finite binary word has
+positive probability.
+
+THE BLOCKS (concept 1.2.409; foundations
+1.3.323, 1.3.324). One step of the eigenvalue
+equation is carried by a two-by-two matrix;
+three steps with the period's three coin
+values fixed give one of eight blocks, each
+conjugated by the sign-reversing diagonal.
+Named: A for 000, R for 001, C for 010, B for
+011, and D = C squared. The identities: R
+A-inverse C = B exactly, and the blocks whose
+first coin differs are related by a shear
+whose entry is the energy minus lambda.
+Slopes — the negative ratio of a vector's
+entries — carry the computation: a matrix
+acts on a slope by the fractional-linear rule
+built from its entries.
+
+THE CONNECTION (concepts 1.2.410, 1.2.411).
+The connection function is the difference, at
+each energy, between B's growing direction
+carried across D and A's decaying direction.
+Its root E* is where a left-decaying and a
+right-decaying solution join into one
+square-summable eigenfunction. By Proposition
+2.1 the derivative of the connection function
+at E* is the squared length of that
+eigenfunction — strictly positive, by a
+Wronskian count — so the connection function
+is a local coordinate for energy, and later
+energies are prescribed by prescribing its
+values.

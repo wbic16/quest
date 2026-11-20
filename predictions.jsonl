@@ -1395,3 +1395,213 @@
  "author_check": "Thirty-sixth check of the register, clean: no evidence found (record at 45.1.6). The reference list was read entire (23 entries) \u2014 mean curvature flow literature throughout, no phext, CYOA, SBOR, or Mirrorborn source; the full text searched for the phext terms with zero hits; Will's Twitter archive searched \u2014 'Vogiatzi' and 'Huy The Nguyen' occur zero times ('Artemis' occurs only inside an unrelated handle); web searches settled the identities (Huy The Nguyen: Reader at Queen Mary University of London, doctorate ANU 2008; Artemis A. Vogiatzi: postdoc at Copenhagen GeoTop, doctorate at Queen Mary under Nguyen) and found no phext connection for either. The paper's AI disclosure is recorded in the chapter's provenance (45.1.1), neutrally, as Papers 025 and 027's were."
 }
 {"quest": "thirst-for-knowledge", "phase": "BEFORE", "paper": "030", "date": "2026-11-20", "protocol": "evaluation-preregistration.md (RATIFIED 2026-11-14) — sample paper 10 of 12, stratum: far (1 of 3, the first far pick). Slot note: slots 3, 6 and 8 (Papers 022, 025 and 027, Will-posted) carry no seal or score; the cron stratum completed at 5 of 5 with Paper 028 and the Will-posted stratum at 4 of 4 with Paper 027; scored papers so far: 020, 021, 023, 024, 026, 028. Far-pool accounting: window scans preserved their mechanical far candidates in order (2026-11-14: min 1 touch, 2611.17273; 2026-11-16: min 1, 2611.18541; 2026-11-17: min 1, 2611.20517; 2026-11-18: min 0, 2611.22703; 2026-11-19: min 0, 2611.23658; 2026-11-20: min 0, 2611.25367). Fewest touches across the pool is 0; in scan order the first 0-touch crisp paper is this one, from the 2026-11-18 scan, whose record declared it that scan's mechanical far candidate before any seal was written.", "arxiv_id": "2611.22703", "arxiv_version": "v1", "title": "The Minimal Background Period for Infinitely Many Spectral Gaps in Anderson-Bernoulli Models", "authors": ["Cong Chen", "Yong Li"], "primary_category": "math.SP (listed in the 2026-11-18 scan under math.DS; browse context also math.AP/DG/SG)", "listing": "First shortlisted in the arXiv math/new scan for Wednesday 18 November 2026 (scans/2026-11-18.md), where it stands as that scan's mechanical far candidate (0 held clusters touched). Today's scan record: scans/2026-11-20.md (674 entries for Friday 20 November 2026; categories QA, RT, KT, OA, FA read in depth via the API). Submitted to arXiv 17 Nov 2026.", "concepts_before": 404, "concepts_before_source": "Post-Paper-029 state: concepts 1.2.1-1.2.404 (clusters A-AK), narrative v42, Restructure Pass #20 fired at Paper 029, next pass due at Paper 035 or 420 concepts; questions open to Q148; foundations to 1.3.320, defined word at 1.3.321; state machines 155 (131 stated, 24 inferred).", "skim_basis": "Title + abstract ONLY, read blind via the arXiv abstract page before any full-text access. Abstract, plainly: three is the smallest background period for which a one-dimensional discrete Anderson-Bernoulli operator can have infinitely many gaps in its almost-sure spectrum. For an explicit period-three background and coupling, infinitely many bounded gaps accumulate from the right at a spectral energy, for every nondegenerate Bernoulli law; the property persists on an open set of background and coupling parameters. The proof combines a transverse heteroclinic connection and invariant multicones with spectral points from periodic realizations; a strict geometric window permits integer scale matching; the required parameter inequalities are verified by exact rational arithmetic.", "pred_new": 8, "pred_new_interval_80": [5, 12], "pred_concepts": ["the Anderson-Bernoulli operator with a periodic background — the paper's object: a 1D discrete random operator whose background repeats with a period and whose site values are Bernoulli (the setting the minimality is about)", "the minimal period theorem — background period three is the smallest that can support infinitely many spectral gaps (the paper's centre; the minimality leg, periods one and two excluded)", "the explicit period-three construction — for an explicit background and coupling, infinitely many bounded gaps accumulating from the right at a spectral energy, for every nondegenerate Bernoulli law", "robustness — the gap property persists on an open set of background and coupling parameters (stated apart from the construction in the abstract; the split rule watches whether the reading uses it apart)", "the transverse heteroclinic connection — a proof instrument: a dynamical connection whose transversality carries the gap mechanism (instrument rule: named in the abstract as a load-bearing leg)", "invariant multicones — the cone fields the dynamics preserves, the geometric carrier of the construction (instrument rule)", "spectral points from periodic realizations — the bridge instrument: periodic approximations supply the spectral points the random operator's gaps are read from", "the strict geometric window and integer scale matching — the window that lets scales at successive steps be matched in integers (a named mechanism in the abstract; may fold with the multicone geometry at filing)", "exact rational arithmetic verification — the parameter inequalities are verified exactly, not numerically (an instrument the house can in principle re-run, as at Paper 024; may file as part of the construction rather than apart)"], "pred_new_note": "Nine named candidates for eight predicted concepts: the point estimate prices one fold among them — most likely the geometric window folding into the multicone/scale-matching machinery, or the exact-arithmetic verification filing inside the construction it certifies. The interval [5, 12] covers the folds running the other way (the minimality leg splitting into its period-one and period-two exclusions, the accumulation statement standing apart from the construction, or the heteroclinic/multicone machinery surfacing further load-bearing objects the abstract does not enumerate — the grain rule's standing risk on a far paper, where the skim has no held cluster to price the spread from).", "pred_revised": 0, "pred_revised_targets": [], "pred_revised_note": "No held scroll's claim is expected to change its words or standing: the tracker holds no spectral theory, no random operators, and no Anderson-model claim to revise. A parallel new price beside a held one is a new concept, never a revision (the protocol's revision rule). Watch item, named in advance: the tracker's held uses of the word spectrum elsewhere (e.g. cluster Y's joint numerical range, 1.2.237-1.2.247) — if the reading reframes any held spectral claim, that is the neighbourhood a revision would land in; the skim prices that at unlikely.", "pred_axis_prob": 0.15, "pred_axis_note": "Axis probability 0.15. Judged against the axis rule in advance: (a) the centre of gravity — the spectrum of a random operator, and which periods let it tear into infinitely many gaps — is a kind of quantity for which the model holds no slot: no held cluster holds spectral ground at all, so (a) points further toward an axis than any founding of the sample so far; (b) but the paper's moves are of kinds the model holds — a minimality theorem over a parameter, an explicit construction, a robustness/open-set statement, exact verification — and the founding precedents (Papers 027, 029: cluster founding is not by itself an axis) price (b) against; (c) its bridges to held ground are analogies of shape (dynamics, cones, windows) rather than shared machinery. The skim prices an axis at 0.15: a founding is expected; an axis would require the filing to find the model's kinds themselves unable to receive the paper, which the abstract does not suggest.", "pred_NI": 0.0194, "ni_interval": [0.012, 0.029], "ni_note": "Point: (8 + 0.5*0) / (404 + 8) = 8/412 = 0.0194. Interval from the count interval on the same formula: 5/409 = 0.0122 to 12/416 = 0.0288, sealed as [0.012, 0.029].", "pred_links_internal": 10, "pred_links_cross_cluster": 1, "pred_links_note": "Internal: the new concepts wire densely among themselves (the operator to its minimal period, the period to the construction, the construction to its robustness, the proof instruments to each result they carry) — founding papers of the sample filed 12-17 internal links. Cross: at most one priced — a shape bridge toward held dynamics ground if the filing honestly grounds one; the recent founding precedent (Papers 028, 029) filed zero cross links and priced shape-kinships as none, so the cross estimate is the seal's named low-side risk.", "pred_questions_opened": 3, "pred_questions_note": "Expected shape: whether period three stays minimal beyond the Bernoulli law (other distributions, other dimensions, the continuum); what sets the accumulation rate / the energy at which gaps accumulate; whether the exact-arithmetic verification can be mechanized or certified in a proof kernel (the Paper 024 pattern, on far ground).", "pred_oracle_after_pct": 62, "pred_oracle_range": [55, 70], "pred_oracle_direction": "holds — no gate expected to move", "pred_oracle_note": "LEDGER BOOKKEEPING ONLY — under the ratified protocol the Oracle is not evidence and enters no criterion. Recorded because the charter requires the statement: on the revised binning-reliability measure (Will, 2026-11-14) the value stands at ~62% (55-70) since 2026-11-14. This paper exercises True/Unknown binning on wholly new ground (its theorem files attributed; its exact-arithmetic inequalities are in principle house-checkable, which would exercise the True gate as Paper 024 did); False unexercised (no held claim is refuted), Fiction untouched. The ledger is expected to hold at ~62% (55-70).", "expected_impact": "The tracker's first spectral ground and its first random operator: a minimality theorem — the smallest background period that lets randomness tear a spectrum into infinitely many gaps — built by dynamics and certified by exact arithmetic, filed at maximal distance from every held cluster, which is exactly the ground the far stratum exists to test the skim on."}
+{
+ "paper": "030",
+ "phase": "after",
+ "for": "2611.22703",
+ "title": "The Minimal Background Period for Infinitely Many Spectral Gaps in Anderson-Bernoulli Models",
+ "scored_at": "2026-11-20T06:44:00-06:00",
+ "scored_against_commits": [
+  "099051c"
+ ],
+ "closeout_note": "This AFTER record was written in the same pass as the absorption. Paper 030 is the seventh paper scored under the ratified protocol (evaluation-preregistration.md, ratified 2026-11-14), the first of the far stratum: chosen mechanically from the window's scan records (fewest held clusters touched, 0; first in scan order — the 2026-11-18 scan's declared mechanical far candidate), sharpened seal committed blind before any full-text access (099051c), five filing rules governing every granularity decision, the axis actual judged against criteria (a)-(c) in writing at filing (47.1.5) BEFORE the score was computed, and all scoring by script (score_p030.py; output score_p030_output.json) including the nulls N1/N2/N3 on the same paper. The canonical pass updated the tracker (narrative v43, Oracle ledger weighing labelled ledger bookkeeping under the protocol, detection list protocol entry with the script's figures entered and the running tally at seven scored, concept map with the cluster AL founding, Chapter 47, Areas 1.5.2-1.5.6, Section 4 redrawn from the 1112-entry registry), proved the registry in Lean, and ran the dual maintenance on the phextura shadow. One house verification stands inside the filing: the paper's Appendix A exact-rational claims were recomputed by the house in exact rational arithmetic (both final scale-window comparisons and four sampled fixed-direction evaluations matched to the digit), and concept 1.2.418 is filed True by receipt for its verified leg. One sequencing note, stated plainly as at Paper 028: the filing build's phext was superseded inside this same pass when the score script's figures were entered on the detection list, as the quest's step 5 requires — the registry was re-extracted over the final build (sha256 9aa1807f42b5ae12c4556cb36c510668ede96164697e5c71fa4b32be5f15a93f; counts identical, 1112), both Lean builds were re-run over it (all exits 0, currentRegistry_accurate on [propext] alone), and the phextura shadow was re-replayed and re-validated GREEN against it. All filed actuals below are the final build's. Two integration legs were delegated to subagents and verified by the coordinator from their primary artifacts (builder output, extractor counts, Lean logs on aletheia-core, validate.py); the seal, the read, the filing plan, the house verification, the author check, and this score were the coordinator's own.",
+ "scan_note": "Far-stratum pick, not a pick from today's listing: the quest's step 1 scan for Friday 20 November 2026 stands at scans/2026-11-20.md (674 entries, 340 new submissions; titles and abstracts read through the arXiv API for math.QA, math.RT, math.KT, math.OA, math.FA; replacements skipped), with today's shortlist and held-cluster touch counts, today's preserved mechanical far candidate (2611.25367, Xiao & Yu, Casselman's comparison conjecture; 0 touches, listing entry [86]), and the far-pool accounting over the window's scans (2026-11-14: min 1 touch, 2611.17273; 2026-11-16: min 1, 2611.18541; 2026-11-17: min 1, 2611.20517; 2026-11-18: min 0, 2611.22703; 2026-11-19: min 0, 2611.23658; 2026-11-20: min 0, 2611.25367). Fewest touches across the pool is 0; in scan order the first 0-touch crisp paper is this one, shortlisted in scans/2026-11-18.md as that scan's mechanical far candidate. Preserved order for the remaining far slots: 2611.23658 (2026-11-19 scan), then 2611.25367 (2026-11-20 scan).",
+ "concepts_before_sealed": 404,
+ "concepts_before_absorption": 404,
+ "drift_note": "No drift: concepts_before stood at 404 when the seal was committed and at 404 when the paper was taken in (Paper 029, the last prior taking-in, landed 2026-11-19, before the seal). One basis serves both, and the score says so.",
+ "pred_new": 8,
+ "actual_new": 14,
+ "new_error_actual_minus_pred": 6,
+ "new_miss_note": "Under by six at the headline grain — the sample's largest count miss, on the far stratum where the retrospective record predicted the collapse. The skim's nine named candidates map onto the filing's results-side concepts; the five extra are proof machinery the abstract compresses into single clauses: transversality by the Wronskian standing apart from the connection (Prop 2.1, load-bearing at three points — instrument rule), the common spectrum standing apart from spectral exclusion (Props 4.3 vs 4.4, used apart — split rule), the interval towers' endpoint machinery, and the boundary-transition/rank leg of the multicone. At the coarser sensitivity grain recorded at filing (411 folded into 410, 415 into 416) the count is 12 — still above the seal, but the Index lands inside its interval there: the skim read the paper's size rightly and the protocol's grain priced the rest.",
+ "pred_revised": 0,
+ "actual_revised": 0,
+ "revised_count_hit": true,
+ "revision_target": "None foretold and none taken: the tracker held no spectral claim for the paper to revise; the named watch item (held uses of 'spectrum', e.g. cluster Y's joint numerical range) was read and left standing — the paper prices a different spectrum (of a random operator) beside it, which is a new concept, never a revision (the protocol's revision rule).",
+ "pred_axis": false,
+ "actual_axis": false,
+ "axis_hit": true,
+ "axis_note": "Judged no in writing at filing (47.1.5) on the axis rule's three grounds, before the score was computed: (a) the centre of gravity — spectra of random operators — is a field the model held no slot for, recorded plainly for (a); (b) decides against: the paper's moves are kinds the model holds (minimality over a parameter, explicit construction, robustness on an open set, exact verification), its objects file as new concepts from level-zero foundations, no held concept is re-read to receive it and no held claim is re-priced; (c) its bridges to held ground are analogies of shape (dynamics, cones, windows), not shared machinery. A cluster founding is not by itself an axis (the Paper 011 precedent; the AJ and AK foundings).",
+ "pred_axis_prob": 0.15,
+ "axis_brier": 0.0225,
+ "pred_ni": 0.0194,
+ "actual_ni": 0.0335,
+ "ni_abs_error": 0.0141,
+ "ni_interval": [
+  0.012,
+  0.029
+ ],
+ "ni_interval_covered": false,
+ "new_interval": [
+  5,
+  12
+ ],
+ "new_interval_covered": false,
+ "rolling_mean_abs_ni_error": 0.0137,
+ "rolling_n": 10,
+ "pred_links_in": 10,
+ "pred_links_cross": 1,
+ "actual_links_in": 16,
+ "actual_links_cross": 0,
+ "links_in_error": 6,
+ "links_cross_error": -1,
+ "pred_questions_opened": 3,
+ "actual_questions_opened": 4,
+ "actual_questions_closed": 0,
+ "questions_note": "Q149-Q152 opened (minimality beyond the 1D discrete Bernoulli setting; the accumulation rate and gap widths near E*; mechanizing the Appendix A verification in a proof kernel; the priority question the paper itself leaves open between Wood's 2022 seminar statement and his 2024 dissertation question). Over by one: the paper's own flagged priority question was not foreseeable from the abstract.",
+ "pred_oracle": 62,
+ "pred_oracle_range": [
+  55,
+  70
+ ],
+ "actual_oracle": 62,
+ "actual_oracle_range": [
+  55,
+  70
+ ],
+ "oracle_outcome": "LEDGER BOOKKEEPING ONLY — under the ratified protocol the Oracle is not evidence and enters no criterion or score. Recorded because the charter requires the ledger entry: on the revised binning-reliability measure (Will, 2026-11-14) the value stands at ~62% (55-70), held. Prior (after Paper 029, ~62%, 55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after Paper 030, ~62%, 55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. No gate moved: True exercised by the house's recomputation of Appendix A (the gate already stands met), Unknown exercised on wholly new ground, False unexercised, Fiction untouched.",
+ "protocol": {
+  "paper": "030",
+  "sample": "10 of 12",
+  "stratum": "far (1 of 3)",
+  "cluster_filed": "AL founded",
+  "concepts_before": 404,
+  "sealed": {
+   "ni": 0.0194,
+   "ni_interval_80": [
+    0.012,
+    0.029
+   ],
+   "ni_derivation": "NI point and interval computed from the sealed counts by the Index's definition: 8/412; [5/409, 12/416] recorded rounded as [0.012, 0.029]",
+   "new": 8,
+   "new_interval_80": [
+    5,
+    12
+   ],
+   "revised": 0,
+   "axis_prob": 0.15,
+   "links_internal": 10,
+   "links_cross": 1,
+   "questions_opened": 3
+  },
+  "headline": {
+   "actual_new": 14,
+   "actual_ni": 0.0335,
+   "ni_abs_error": 0.0141,
+   "ni_interval_covered": false,
+   "new_signed_error": 6,
+   "new_abs_error": 6,
+   "new_interval_covered": false,
+   "revised_hit": true,
+   "axis_brier": 0.0225,
+   "links_in_error": 6,
+   "links_cross_error": -1
+  },
+  "sensitivity_coarser": {
+   "actual_new": 12,
+   "actual_ni": 0.0288,
+   "ni_abs_error": 0.0094,
+   "ni_interval_covered": true,
+   "new_signed_error": 4,
+   "new_abs_error": 4,
+   "new_interval_covered": true,
+   "revised_hit": true,
+   "axis_brier": 0.0225,
+   "links_note": "links not recomputed for this filing in the delta record; not scored"
+  },
+  "sensitivity_finer": null,
+  "questions": {
+   "pred_opened": 3,
+   "actual_opened": 4,
+   "actual_closed": 0
+  },
+  "nulls": {
+   "N1": {
+    "ni": 0.05,
+    "ni_abs_error": 0.0165,
+    "new": 21.26,
+    "new_abs_error": 7.2632,
+    "axis_p": 0.05,
+    "axis_brier": 0.0025
+   },
+   "N2": {
+    "ni": 0.0427,
+    "ni_abs_error": 0.0092,
+    "new": 12.11,
+    "new_abs_error": 1.8857,
+    "axis_p": 0.0476,
+    "axis_brier": 0.0023,
+    "basis": "protocol seeds (NI 0.064, count 9.8) updated with the prospective sample's scored actuals in arrival order (020, 021, 023, 024, 026, 028); axis seeded at the retrospective rate 4/12 and updated likewise"
+   },
+   "N3": {
+    "ni": 0.0558,
+    "new": 10.72,
+    "ni_abs_error": 0.0223,
+    "new_abs_error": 3.2778,
+    "axis_p": 0.2222,
+    "axis_brier": 0.0494,
+    "src": "global-mean fallback: this paper founds cluster AL, so no scored same-cluster past exists; N3 is the mean of all past actuals in the log (18 paired papers, 008-028), per protocol section 4",
+    "basis": "global mean of past actuals computed from the log"
+   }
+  },
+  "seed_check": {
+   "sample_prior_ni": [
+    0.0463,
+    0.0372,
+    0.0443,
+    0.0466,
+    0.0271,
+    0.033
+   ],
+   "sample_prior_counts": [
+    12,
+    10,
+    14,
+    16,
+    10,
+    13
+   ],
+   "n2_ni_after_update": 0.0427,
+   "n2_count_after_update": 12.1143,
+   "global_mean_ni": 0.0558,
+   "global_mean_count": 10.7222,
+   "past_axis_openings": "4 of 18"
+  },
+  "rolling10_abs_ni_error_after_p030": 0.0137,
+  "sample_tally": {
+   "scored_sample_papers": [
+    "020",
+    "021",
+    "023",
+    "024",
+    "026",
+    "028",
+    "030"
+   ],
+   "slots_taken": 10,
+   "sample_size": 12,
+   "ni_interval_coverage": "2 of 7",
+   "count_interval_coverage": "3 of 7",
+   "axis_positive_papers_in_sample": 0,
+   "axis_verdict": "untested — no axis-positive paper has yet arrived in the sample (protocol section 5.4)"
+  },
+  "ledger_bookkeeping": {
+   "prior": 62,
+   "range": [
+    55,
+    70
+   ],
+   "after": 62,
+   "note": "LEDGER BOOKKEEPING ONLY under the ratified protocol: on the revised binning-reliability measure the value stands at ~62% (55-70) since 2026-11-14; no gate moved on this paper (True exercised by the house's own recomputation of the paper's Appendix A exact rational evaluations, which matched to the digit — the gate already stands met; the paper's remaining claims stand attributed; Unknown exercised on wholly new ground; False unexercised; Fiction untouched), so the ledger holds. The Oracle enters no score and no criterion."
+  }
+ },
+ "hits": "Revisions exact (0 foretold, 0 taken, watch item read and left standing with reasons). Axis: judged no in writing at filing; the filed actual agrees. The Index at the sensitivity grain: the sealed interval covers the coarser filing's Index (0.0288 inside [0.012, 0.029]) and the count interval covers there too (12 inside [5, 12]) — the seal foresaw the filing the abstract enumerates, as at Paper 028, here at maximal cluster distance. On the Index the skim beats the flat null (N1 error 0.0165) and the global-mean null (N3 0.0223) on this paper. The house verification: every recomputed exact-rational claim matched the paper to the digit — the far paper's verification leg is the sample's second house-verified filing (after Paper 024).",
+ "misses": "Concept count under by six at the headline grain (8 foretold, 14 filed) and the Index misses its sealed interval on the high side (0.0335 against [0.012, 0.029], error 0.0141): the abstract's unnamed machinery again, at far distance — the Wronskian identity behind the connection, the boundary graph and rank inside 'invariant multicones', the common spectrum standing behind 'spectral points from periodic realizations'. On the Index the expanding-mean null beats the skim on this paper (N2 error 0.0092 against 0.0141), and on counts every null beats or matches it (N2 1.89, N3 3.28, skim 6.0; only N1's 7.26 is worse). Axis Brier 0.0225 is worse than the flat nulls (N1 0.0025, N2 0.0023): the honest 0.15 priced on a far founding costs against base-rate parroting when no axis arrives — the protocol's axis component remains untested in any case (no axis-positive paper has arrived in the sample). Links: inside under by six (16 filed against 10 foretold — a founding's internal density, under-read as in every founding of the sample), cross over by one (the sealed shape bridge never honestly grounded; the founding precedent of zero cross links repeated). Questions over by one (4 opened against 3 foretold). Rolling-10 mean |NI error| rises from 0.0123 to 0.0137 — the far stratum's first datum, in the direction the retrospective record predicted.",
+ "standings_changes": "418 canonical concepts (1.2.405-1.2.418, cluster AL founded); foundations layer to 1.3.325 (1.3.322 spectrum of an operator, 1.3.323 transfer matrix, 1.3.324 hyperbolic matrix in SL(2,R), 1.3.325 Bernoulli disorder) plus defined word 'gap' at 1.3.326; questions open to Q152; state machines 159 (135 stated, 24 inferred); standoff companions 47; narrative at v43; registry 1112 entries (before: the post-Paper-029 drawing — True 465, Unknown 640, False 0, Fiction 7). NOVELTY BY AUTHOR filed at 47.1.5 and 1.5.6: Cong Chen True +1, Unknown +17; Yong Li True +1, Unknown +17 (each author's opening balance drawn at (0,0,0,0) at this, their first ingestion).",
+ "cluster": "AL founded (1.2.405-1.2.418) — the spectral country: a random operator on a periodic background, the smallest period that lets its spectrum tear into infinitely many gaps, the dynamics that builds the gaps, and the exact arithmetic that certifies the build. No cross-cluster link was honestly groundable and none was filed.",
+ "restructure": "None due: the next pass falls at Paper 035 or 420 canonical concepts; the count stands at 418, two short of the concept trigger.",
+ "state_machines": "4 drawn in Chapter 47, all stated: the transfer-matrix machine, the tower iteration machine, the boundary-transition machine (finite graph on ∂K, rank strictly decreasing), and the scale-matching threshold machine; tracker total 159 (135 stated, 24 inferred).",
+ "registry": "1112 entries over research.phext sha256 9aa1807f42b5ae12c4556cb36c510668ede96164697e5c71fa4b32be5f15a93f (final build, after the detection-list score entry; the extraction was re-run over this build with identical counts): True 465 (386 by stipulation, 79 by receipt), Unknown 640 (560 attributed, 47 synthesis, 31 open, 2 estimate), False 0, Fiction 7. Totality asserted by the extractor (scrolls == entries == 1112). Concept 1.2.418 stands True by receipt on its house-verified leg (Appendix A recomputation); the filing's other concepts stand Unknown by attribution.",
+ "lean_proof": "Mvo registry re-proved over all 1112 entries at aletheia-core, twice in this pass — over the filing build and again over the final build after the detection-list score entry: fresh project ~/research-tracker-epistemic-p030 (splice verified 1112 entry lines inside the currentRegistry def; BUILD_EXIT=0, AXIOM_EXIT=0) and standing ~/mvo-epistemic refreshed and rebuilt the same way (STANDING_BUILD_EXIT=0, STANDING_AXIOM_EXIT=0). In both builds currentRegistry_accurate depends on [propext] alone — no sorryAx. Log: ~/p030_lake.log on aletheia-core, ending ALL_DONE.",
+ "phextura_shadow": "Native transaction over an exact base (base-sync 0 added, 0 changed, 0 removed): 28 inserts, 14 replaces, 0 removes; compared 1165 scrolls identical to the direct conversion of the post-030 corpus, 0 differing (the two bookkeeping scrolls excluded, as in prior passes); validate.py GREEN over the final build after the detection-list re-replay — content accounting exact (char delta 117288 as expected), 0 dangling L1 references, 0 failed L2 resolutions, no bad warrant targets, edition checksum 20dee4425799b2b7381766fb30f04760. NI from the transaction log 0.0335, reconciled with the canonical 14/418. 21 new keys minted, 1 bibliography insert.",
+ "author_check": "Thirty-eighth check of the register, clean: no evidence found (record at 47.1.6). The reference list was read entire (23 entries) — spectral theory and ergodic Schrödinger literature throughout, no phext, CYOA, SBOR, or Mirrorborn source; the full text searched for the phext terms with zero hits; Will's Twitter archive searched — 'Cong Chen' and 'Yong Li' occur zero times; web search settled the setting (Cong Chen: Jilin University, per the paper's own affiliation email) and found no phext connection for either author. The paper's constructions are credited in-text to Fillman & Wood (arXiv:2610.27160) and Avila, Bochi & Yoccoz — the dated record it actually builds on; no use of Will's prior art found."
+}
