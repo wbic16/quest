@@ -1,0 +1,62 @@
+CHAPTER 54 (Paper 036 — A proof of
+Casselman's comparison conjecture)
+
+M1 — the completion machine of Section 2.1.
+States: a finitely generated A-module;
+COMPLETED (I-adic completion, exact by
+strong Artin-Rees); READ AT LEVEL k (finite
+quotients unchanged by completion). Moves:
+completion commutes with homology, u acting
+trivially there. The gap named for the
+machine: exactness rests on a property of
+the setting no state checks. Home: 54.1.2;
+concept 1.2.507. [stated]
+
+M2 — the total-weight globalization machine
+of Section 2.2. States: a complete module;
+WEIGHT-CUT (generalized central-weight
+subcomplexes, each stabilizing at a finite
+level); GLOBALIZED PIECEWISE; ASSEMBLED
+(the inverse-limit globalization). The gap
+named for the machine: a weight that did
+not stabilize would have no finite quotient
+to globalize. Home: 54.1.2; concept
+1.2.507. [stated]
+
+M3 — the Bruhat support dispatch of Section
+3. States: a tempered distribution on X;
+SUPPORTED IN Z_k; ON ONE ORBIT (a graded
+piece T_{O_w}); PASSED UP (the Bruhat exact
+sequence). Moves: the generalized-invariant
+comparison proved orbit by orbit, assembled
+along the filtration. The gap named for the
+machine: orbits are priced separately;
+interaction lives only in the exact
+sequences. Home: 54.1.2; concept 1.2.508.
+[stated]
+
+M4 — the normal-filtration reduction of
+Sections 3-4. States: ORDER p (transverse
+jets); GRADED (distributions on the orbit
+tensored with Sym^p of the conormal
+bundle); SCALAR (reduced to a scalar
+distribution space on a unipotent
+homogeneous space); COMPUTED (central-
+subgroup induction along the fibers). The
+gap named for the machine: what the graded
+pieces cannot see, the machine cannot
+price. Home: 54.1.2; concept 1.2.508.
+[stated]
+
+M5 — the duality transfer of Section 5.
+States: a map of bounded Frechet complexes;
+DUAL CHECKED (the transpose a quasi-
+isomorphism, the dual of the smooth
+Jacquet module being the generalized
+invariants); TRANSFERRED (closed range
+theorem, Hahn-Banach); TOPOLOGICAL
+(Hausdorff homology, open mapping theorem).
+The gap named for the machine: where the
+target's homology is not Hausdorff, it
+delivers algebra, not topology. Home:
+54.1.2; concepts 1.2.495, 1.2.507. [stated]

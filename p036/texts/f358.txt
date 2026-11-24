@@ -1,0 +1,13 @@
+Foundation: Tor and Ext — the derived
+functors of tensor and Hom. For modules over
+a ring, Tor_i(M, N) measures the failure of
+tensoring with M to be exact, computed from a
+flat resolution of either side; Ext^i(M, N)
+measures the failure of Hom(M, -) to be
+exact, from a projective resolution of M or
+an injective resolution of N. They are the
+standard derived functors of homological
+algebra: Tor_0 is the tensor product, Ext^0
+is Hom, and the higher terms carry the
+obstructions. Builds on: module, exact
+sequence. Source: Paper 036.

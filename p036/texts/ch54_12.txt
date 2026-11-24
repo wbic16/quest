@@ -1,0 +1,125 @@
+# Paper 036 — the formal core: what the paper states, and the machines it runs
+
+THE SETTING AND THE THEOREM. Q = LU is a
+standard parabolic of a real linear
+reductive group G (1.2.497); pi ranges over
+Casselman-Wallach representations (1.2.496);
+pi_K is its Harish-Chandra module
+(1.2.499). Theorem 1.1 (1.2.495): H_i(u,
+pi_K)^infinity -> H_i(u, pi) is a
+topological L-equivariant isomorphism for
+all i >= 0; Corollary 1.2 is the
+cohomological form, by Poincare duality.
+
+THE AUGMENTATION FORM. Corollary 1.3: the
+same comparison for Tor_i and Ext^i over
+U = U(u) with coefficients F_k = U/I_u^k
+(1.2.501, 1.2.502, 1.2.503), natural in pi
+and compatible across k.
+
+THE CLOSEDNESS PACKAGE. Corollary 1.4:
+u^k C_j(u, pi) and u^k C^j(u, pi) are closed
+(1.2.504). Corollary 1.5: the same
+closedness, with closed differential images
+and Casselman-Wallach homology, on the
+smooth Bruhat pieces J_a and J_{a-1}/J_a
+(1.2.505) of a principal series (1.2.506).
+
+THE PROOF ROUTE. The comparison chain (1.3)
+of the paper: homology passes from V = pi_K
+to its Casselman-Jacquet completion E =
+CJ_U(V) (1.2.507) — completion is exact by
+the strong Artin-Rees property (Lemma 2.2)
+and exactness moves completion to homology,
+where u already acts trivially (Section
+2.1); E is globalized weight by weight, a
+fixed central weight stabilizing at a
+finite level because u raises weight height
+(Section 2.2, total weights); the finite-
+level globalization theorem of [CWYZ26]
+identifies the result with CJ_U^infinity
+(pi); and Theorem 5.1 closes the chain by
+showing q_pi induces the isomorphism back
+to pi. For principal series, duality turns
+that last step into the generalized-
+invariant comparison (1.4) on J', proved by
+the orbit comparison (1.2.508): Bruhat
+filtration by supports, normal filtration
+by transverse order, reduction to the
+scalar case on a parabolic orbit, and
+central-subgroup induction along unipotent
+fibers (Sections 3-4). Section 6 extends
+the comparison to finite-dimensional
+coefficients (Proposition 6.2, by devissage
+along the I_u-filtration of the coefficient)
+and reads the closedness corollaries off
+it. The cohomological form follows by
+Poincare duality in Section 5.
+
+STATE MACHINES (charter rule 13) — five,
+all stated by the work, drawn here:
+M1 — the completion machine of Section 2.1.
+States: a finitely generated module over
+A = U(q); COMPLETED (its I-adic completion,
+exact by strong Artin-Rees); READ AT LEVEL
+k (the finite quotients M/I^k M, unchanged
+by completion). Moves: completion commutes
+with homology because u acts trivially on
+homology. The gap named: exactness rests on
+the strong Artin-Rees property of the
+nilpotent ideal — a property of this
+setting, not a state the machine checks.
+M2 — the total-weight globalization machine
+of Section 2.2. States: a complete module
+E; WEIGHT-CUT (its generalized central-
+weight subcomplexes, each stabilizing at a
+finite level because u raises weight
+height); GLOBALIZED PIECEWISE (ordinary
+globalization on each finite quotient);
+ASSEMBLED (the inverse-limit globalization
+E-hat). The gap named: a weight that did
+not stabilize at a finite level would have
+no finite quotient to globalize — the
+machine trusts the height-raising of u.
+M3 — the Bruhat support dispatch of
+Section 3. States: a tempered distribution
+on X; SUPPORTED IN Z_k (the filtration
+I_k); ON ONE ORBIT (a graded piece
+T_{O_w}); PASSED UP (the Bruhat exact
+sequence 0 -> I_{k-1} -> I_k -> T_{O_w} ->
+0). Moves: the generalized-invariant
+comparison is proved orbit by orbit and
+assembled along the filtration (Theorem
+3.1). The gap named: the dispatch prices
+each orbit separately; interaction between
+orbits lives only in the exact sequences.
+M4 — the normal-filtration reduction of
+Sections 3-4. States: a distribution on an
+orbit; ORDER p (the normal filtration F_p
+by transverse jets); GRADED (the piece
+G_{p,O}, distributions on the orbit tensored
+with Sym^p of the conormal bundle); SCALAR
+(the finite filtration of Section 4.4
+reducing a graded piece to a scalar
+distribution space on a unipotent
+homogeneous space); COMPUTED (central-
+subgroup induction along the fibers). The
+gap named: the reduction is a filtration
+argument — what the graded pieces cannot
+see, the machine cannot price.
+M5 — the duality transfer of Section 5.
+States: a map f of bounded Frechet
+complexes; DUAL CHECKED (the transpose f'
+a quasi-isomorphism on the strong duals,
+where the dual of CJ_U^infinity(pi) is the
+generalized invariants (pi')^[u], (5.1));
+TRANSFERRED (closed range theorem and
+Hahn-Banach make f a quasi-isomorphism);
+TOPOLOGICAL (Hausdorff homology plus the
+open mapping theorem make the induced maps
+homeomorphisms; Lemma 5.2). The gap named:
+the transfer needs the target's homology
+Hausdorff — where that fails, the machine
+delivers algebra, not topology.
+Tracker total after this filing: 187 state
+machines (158 stated, 29 inferred).

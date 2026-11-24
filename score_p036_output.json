@@ -1,0 +1,311 @@
+{
+ "paper": "036",
+ "sample": "12 of 12",
+ "stratum": "far (3 of 3)",
+ "cluster_filed": "AR founded",
+ "concepts_before": 494,
+ "sealed": {
+  "ni": 0.0237,
+  "ni_interval_80": [
+   0.014,
+   0.035
+  ],
+  "new": 12,
+  "new_interval_80": [
+   7,
+   18
+  ],
+  "revised": 0,
+  "axis_prob": 0.15,
+  "links_internal": 14,
+  "links_cross": 0,
+  "questions_opened": 3
+ },
+ "headline": {
+  "actual_new": 14,
+  "actual_ni": 0.0276,
+  "ni_abs_error": 0.0039,
+  "ni_interval_covered": true,
+  "new_signed_error": 2,
+  "new_abs_error": 2,
+  "new_interval_covered": true,
+  "revised_hit": true,
+  "axis_brier": 0.0225,
+  "links_in_error": 2,
+  "links_cross_error": 0
+ },
+ "sensitivity_coarser": {
+  "actual_new": 12,
+  "actual_ni": 0.0237,
+  "ni_abs_error": 0.0,
+  "ni_interval_covered": true,
+  "new_signed_error": 0,
+  "new_abs_error": 0,
+  "new_interval_covered": true,
+  "revised_hit": true,
+  "axis_brier": 0.0225,
+  "links_note": "links not recomputed for this filing in the delta record; not scored"
+ },
+ "sensitivity_finer": null,
+ "questions": {
+  "pred_opened": 3,
+  "actual_opened": 3,
+  "actual_closed": 0
+ },
+ "nulls": {
+  "N1": {
+   "ni": 0.05,
+   "ni_abs_error": 0.0224,
+   "new": 26.0,
+   "new_abs_error": 12.0,
+   "axis_p": 0.05,
+   "axis_brier": 0.0025
+  },
+  "N2": {
+   "ni": 0.04,
+   "ni_abs_error": 0.0125,
+   "new": 12.53,
+   "new_abs_error": 1.4667,
+   "axis_p": 0.037,
+   "axis_brier": 0.0014,
+   "basis": "protocol seeds (NI 0.064, count 9.8) updated with the prospective sample's scored actuals in arrival order (020, 021, 023, 024, 026, 028, 030, 035); axis seeded at 4/12 and updated likewise"
+  },
+  "N3": {
+   "ni": 0.0533,
+   "new": 11.05,
+   "ni_abs_error": 0.0257,
+   "new_abs_error": 2.95,
+   "axis_p": 0.2,
+   "axis_brier": 0.04,
+   "src": "global-mean fallback: this paper founds cluster AR, so no scored same-cluster past exists; N3 is the mean of all past actuals in the log (20 paired papers, 008-035), per protocol section 4",
+   "basis": "global mean of past actuals computed from the log"
+  }
+ },
+ "seed_check": {
+  "sample_prior_ni": [
+   0.0463,
+   0.0372,
+   0.0443,
+   0.0466,
+   0.0271,
+   0.033,
+   0.0335,
+   0.0283
+  ],
+  "sample_prior_counts": [
+   12,
+   10,
+   14,
+   16,
+   10,
+   13,
+   14,
+   14
+  ],
+  "n2_ni_after_update": 0.04,
+  "n2_count_after_update": 12.5333,
+  "global_mean_ni": 0.0533,
+  "global_mean_count": 11.05,
+  "past_axis_openings": "4 of 20"
+ },
+ "rolling10_abs_ni_error_after_p036": 0.0121,
+ "sample_tally": {
+  "scored_sample_papers": [
+   "020",
+   "021",
+   "023",
+   "024",
+   "026",
+   "028",
+   "030",
+   "035",
+   "036"
+  ],
+  "slots_taken": 12,
+  "sample_size": 12,
+  "ni_interval_coverage": "4 of 9 scored",
+  "count_interval_coverage": "5 of 9 scored",
+  "axis_positive_papers_in_sample": 0,
+  "per_paper": {
+   "020": {
+    "skim_ni_err": 0.0188,
+    "skim_cnt_err": 5,
+    "skim_cnt_abs": 5,
+    "n1_ni_err": 0.0037,
+    "n1_cnt_abs": 1.0,
+    "n2_ni_err": 0.0177,
+    "n2_cnt_abs": 2.2,
+    "n3_ni_err": 0.0178,
+    "n3_cnt_abs": 2.1667,
+    "ni_cov": null,
+    "cnt_cov": false,
+    "axis_brier": 0.01,
+    "axis_actual": 0
+   },
+   "021": {
+    "skim_ni_err": 0.0109,
+    "skim_cnt_err": 3,
+    "skim_cnt_abs": 3,
+    "n1_ni_err": 0.0128,
+    "n1_cnt_abs": 3.6316,
+    "n2_ni_err": 0.018,
+    "n2_cnt_abs": 0.9,
+    "n3_ni_err": 0.0256,
+    "n3_cnt_abs": 0.0,
+    "ni_cov": null,
+    "cnt_cov": true,
+    "axis_brier": 0.0225,
+    "axis_actual": 0
+   },
+   "023": {
+    "skim_ni_err": 0.0169,
+    "skim_cnt_err": 6,
+    "skim_cnt_abs": 6,
+    "n1_ni_err": 0.0057,
+    "n1_cnt_abs": 1.8947,
+    "n2_ni_err": 0.0049,
+    "n2_cnt_abs": 3.4,
+    "n3_ni_err": 0.0166,
+    "n3_cnt_abs": 4.0,
+    "ni_cov": null,
+    "cnt_cov": false,
+    "axis_brier": 0.0144,
+    "axis_actual": 0
+   },
+   "024": {
+    "skim_ni_err": 0.0228,
+    "skim_cnt_err": 8,
+    "skim_cnt_abs": 8,
+    "n1_ni_err": 0.0034,
+    "n1_cnt_abs": 1.2105,
+    "n2_ni_err": 0.0013,
+    "n2_cnt_abs": 4.55,
+    "n3_ni_err": 0.0048,
+    "n3_cnt_abs": 8.75,
+    "ni_cov": null,
+    "cnt_cov": false,
+    "axis_brier": 0.0025,
+    "axis_actual": 0
+   },
+   "026": {
+    "skim_ni_err": 0.008,
+    "skim_cnt_err": 3,
+    "skim_cnt_abs": 3,
+    "n1_ni_err": 0.0229,
+    "n1_cnt_abs": 8.8947,
+    "n2_ni_err": 0.0206,
+    "n2_cnt_abs": 2.36,
+    "n3_ni_err": 0.0234,
+    "n3_cnt_abs": 1.0,
+    "ni_cov": null,
+    "cnt_cov": true,
+    "axis_brier": 0.0016,
+    "axis_actual": 0
+   },
+   "028": {
+    "skim_ni_err": 0.0099,
+    "skim_cnt_err": 4,
+    "skim_cnt_abs": 4,
+    "n1_ni_err": 0.017,
+    "n1_cnt_abs": 7.0526,
+    "n2_ni_err": 0.0113,
+    "n2_cnt_abs": 1.0333,
+    "n3_ni_err": 0.0241,
+    "n3_cnt_abs": 2.4118,
+    "ni_cov": null,
+    "cnt_cov": true,
+    "axis_brier": 0.0025,
+    "axis_actual": 0
+   },
+   "030": {
+    "skim_ni_err": 0.0141,
+    "skim_cnt_err": 6,
+    "skim_cnt_abs": 6,
+    "n1_ni_err": 0.0165,
+    "n1_cnt_abs": 7.2632,
+    "n2_ni_err": 0.0092,
+    "n2_cnt_abs": 1.8857,
+    "n3_ni_err": 0.0223,
+    "n3_cnt_abs": 3.2778,
+    "ni_cov": false,
+    "cnt_cov": false,
+    "axis_brier": 0.0225,
+    "axis_actual": 0
+   },
+   "035": {
+    "skim_ni_err": 0.0079,
+    "skim_cnt_err": 4,
+    "skim_cnt_abs": 4,
+    "n1_ni_err": 0.0217,
+    "n1_cnt_abs": 11.2632,
+    "n2_ni_err": 0.0132,
+    "n2_cnt_abs": 1.65,
+    "n3_ni_err": 0.0262,
+    "n3_cnt_abs": 3.1053,
+    "ni_cov": true,
+    "cnt_cov": true,
+    "axis_brier": 0.0225,
+    "axis_actual": 0
+   },
+   "036": {
+    "skim_ni_err": 0.0039,
+    "skim_cnt_err": 2,
+    "skim_cnt_abs": 2,
+    "n1_ni_err": 0.0224,
+    "n1_cnt_abs": 12.0,
+    "n2_ni_err": 0.0125,
+    "n2_cnt_abs": 1.4667,
+    "n3_ni_err": 0.0257,
+    "n3_cnt_abs": 2.95,
+    "ni_cov": true,
+    "cnt_cov": true,
+    "axis_brier": 0.0225,
+    "axis_actual": 0
+   }
+  },
+  "section5": {
+   "ni": {
+    "skim_mean_abs_ni_error": 0.0126,
+    "null_mean_abs_ni_errors": {
+     "n1": 0.014,
+     "n2": 0.0121,
+     "n3": 0.0207
+    },
+    "best_null": 0.0121,
+    "ratio_vs_best_null": 1.0419,
+    "criterion": "<= 0.6 pass; > 0.85 false",
+    "verdict": "false"
+   },
+   "counts": {
+    "skim_mae": 4.5556,
+    "n3_mae": 3.0735,
+    "ratio_vs_n3": 1.4822,
+    "signed_bias": 4.5556,
+    "criterion": "MAE ratio <= 0.6 and |bias| <= 1.0 pass; ratio > 0.85 or |bias| > 2.0 false",
+    "verdict": "false"
+   },
+   "intervals": {
+    "ni_coverage_scored": 4,
+    "of_scored": 9,
+    "criterion": "7 to 11 of 12 pass; <= 4 of 12 false (coverage counted over the 9 scored papers; 3 slots carry no seal)",
+    "verdict": "false"
+   },
+   "axis": {
+    "axis_positive": 0,
+    "skim_mean_brier": 0.0134,
+    "criterion": "needs >= 3 axis-positive papers; sample has 0, so untested and the overall verdict cannot be 'real'; pooled N2 here follows the protocol text (seeded, updated within the prospective sample) \u2014 the 021/023/024 score scripts used an all-past expanding mean for their per-paper N2 lines, a deviation recorded in their basis strings",
+    "verdict": "untested"
+   },
+   "overall_verdict": "false"
+  }
+ },
+ "ledger_bookkeeping": {
+  "prior": 75,
+  "range": [
+   68,
+   82
+  ],
+  "after": 75,
+  "note": "LEDGER BOOKKEEPING ONLY under the ratified protocol: the standing value is ~75% (68-82), reached when the FALSE gate moved at Papers 033/034; no gate moved on this paper (claims attributed; no house-verified leg; Unknown exercised on wholly new ground; False unexercised; Fiction untouched), so the ledger holds. The Oracle enters no score and no criterion."
+ }
+}
