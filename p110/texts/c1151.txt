@@ -1,0 +1,20 @@
+Concept: one-sided Gaussian PRDS.
+For one-sided Gaussian tests P_i =
+1 - Phi(Z_i) with Z ~ N(mu,
+Gamma), nonnegative correlations
+on the null coordinates make the
+p-values PRDS on the null set
+(Corollary 4.10, from the one-
+sided concentration of Proposition
+4.9); and weighted BH under
+conditional PRDS controls FDR at
+its level for admissible weights
+(Proposition 4.4, via the
+dependency-control inequality of
+Lemma 4.3). This is the sufficient
+dependence regime the certificate
+certifies: not independence, not
+arbitrary dependence priced by BY
+— the sign of the checked
+correlations. Source: Paper 105,
+§4. NEW in Paper 105.

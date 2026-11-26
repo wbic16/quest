@@ -1,0 +1,3162 @@
+ 
+
+ Certifying a Sufficient Gaussian Dependence Regime for Learned Weighted FDR Control 
+
+ Skip to main content 
+
+ Report GitHub Issue 
+ × 
+
+ Title: 
+
+ Content selection saved. Describe the issue below: 
+
+ Description: 
+
+ Submit without GitHub 
+ Submit in GitHub 
+
+ Why HTML? 
+
+ Report Issue 
+
+ Back to Abstract 
+
+ Download PDF 
+
+ Contents 
+
+ Reading mode 
+
+ Colour theme 
+
+ Abstract 
+ 1 Introduction 
+ 2 Setup 
+
+ 2.1 Conditional separation and validity 
+ 2.2 Gaussian model 
+ 2.3 Idealized Gaussian connectivity construction 
+
+ 3 Certified weighted testing 
+
+ 3.1 Weighted and fallback branches 
+ 3.2 Gaussian sign certificate 
+
+ 4 Theory 
+
+ 4.1 FDR control under routing 
+ 4.2 Gaussian certification and sample complexity 
+
+ Worst-case certification complexity 
+
+ 5 Experiments 
+
+ Routing transition. 
+ Behavior inside the transition. 
+ Certificate calibration and sample size. 
+ Moderate-dimensional stress test. 
+ Certification and testing under a fixed subject budget. 
+ Gaussian simulation using HBN correlations. 
+
+ 6 Discussion 
+
+ Code and data availability. 
+ AI use statement. 
+
+ References 
+ A Additional numerical results 
+
+ A.1 Gaussian routing transition 
+
+ Refined grid. 
+
+ A.2 Certificate-calibration design 
+ A.3 Moderate-dimensional routing stress test 
+ A.4 Gaussian simulation using HBN correlations 
+ A.5 Additional Gaussian comparisons with fixed subject budgets 
+ A.6 Sensitivity to changes in an HBN-derived Gaussian covariance 
+ A.7 HBN data construction and exploratory audit 
+
+ Data access and use. 
+ Connectivity summaries. 
+ Adjustment and testing. 
+ Certification. 
+ Coverage and interpretation. 
+
+ A.8 Computational details 
+
+ License: CC BY 4.0
+
+arXiv:2611.33892v1 [stat.ME] 25 Nov 2026 
+
+ Certifying a Sufficient Gaussian Dependence Regime for Learned Weighted FDR Control 
+
+ Soyeong Oh
+
+ Affiliation:  Department of Statistics and Probability, Michigan State University 
+
+ November 2026 
+
+ Abstract 
+
+ Learning hypothesis weights from informative auxiliary data can improve the power of multiple testing. Even when the weights are learned independently of the tests, the validity of weighted Benjamini–Hochberg depends on their joint distribution. We use reference observations to certify a sufficient dependence condition for one-sided Gaussian tests. An intersection–union test of uncertain correlation signs determines whether to apply weighted Benjamini–Hochberg or a prespecified fallback at an adjusted level. Under conditional separation of certification and testing, the procedure controls the false discovery rate (FDR) for every Gaussian correlation matrix satisfying the stated sampling assumptions and weight constraints. We establish a boundary obstruction to uniform certification and matching minimax sample-size bounds for worst-case pair sets and the all-pairs problem. In the parameter ranges of the matching bounds, the minimax sample size grows logarithmically with the number of checked pairs and quadratically with the inverse of their positive margin. For homogeneous Gaussian observations with known marginal variances, residual contrasts from the testing subjects provide an independent source of certification scores. Simulations with up to 4,950 checked pairs, comparisons under a common subject budget, and Gaussian designs based on correlations estimated from the Healthy Brain Network illustrate the trade-off between certification and detection power. 
+
+ 1 Introduction 
+
+ Auxiliary information about which hypotheses are likely to be false can improve the power of multiple testing. Prior weights formalize this idea by allowing rejection thresholds to vary across hypotheses ( Benjamini and Hochberg,, 1997 ; Genovese et al.,, 2006 ) . The weights can also be learned from data ( Ignatiadis et al.,, 2016 ; Ignatiadis and Huber,, 2021 ) . Learning weights independently of the testing data addresses one source of selection bias, but it does not determine whether the tests have the dependence structure required by a weighted procedure. 
+
+ The false discovery rate (FDR) is the expected proportion of false rejections among all rejections, with the proportion defined as zero
+when there are none. The Benjamini–Hochberg (BH) step-up procedure controls FDR under independence and under positive regression
+dependence on a subset (PRDS)
+ ( Benjamini and Hochberg,, 1995 ; Benjamini and Yekutieli,, 2001 ; Sarkar,, 2002 ) .
+The Benjamini–Yekutieli (BY) correction allows arbitrary dependence at the cost of smaller rejection thresholds ( Benjamini and Yekutieli,, 2001 ) .
+Their weighted counterparts, wBH and wBY, allow rejection thresholds to vary according to nonnegative hypothesis weights.
+The distinction between structured and arbitrary dependence also arises in the p p -filter of Ramdas et al., (2019) , which
+incorporates weighting and dependence-specific reshaping into a framework for multilayer FDR control. 
+
+ Methods that use auxiliary information include adaptive thresholding and data-driven weighting
+ ( Lei and Fithian,, 2018 ; Li and Barber,, 2019 ; Leung and Sun,, 2022 ; Ignatiadis and Huber,, 2021 ) , as well as independent e-value weights ( Ignatiadis et al., 2024b, ) .
+Dependence among tests has been addressed through factor models and estimation of the false discovery proportion (FDP) ( Sun and Cai,, 2009 ; Friguet et al.,, 2009 ; Fan et al.,, 2012 ; Fan and Han,, 2017 ) .
+Conditional calibration uses the joint distribution of the tests to adjust rejection thresholds ( Fithian and Lei,, 2022 ) .
+Symmetrization provides another approach through statistics constructed from independent data splits ( Du et al.,, 2023 ) . 
+
+ Recent results establish FDR inflation for BH under two-sided Gaussian tests ( Dobriban,, 2026 ) and, more generally, under both one-sided and two-sided Gaussian tests ( Lei,, 2026 ) . Shifted BH procedures modify rejection thresholds using covariance information ( Sarkar and Zhang,, 2025 ; Ghosh and Sarkar,, 2025 ) . In particular, Ghosh and Sarkar, (2026) use an independent Wishart covariance estimator to obtain confidence bounds for conditional variances in two-sided Gaussian mean testing. Testing Gaussian multivariate total positivity of order two (MTP 2 ) concerns a different dependence restriction ( Furmańczyk,, 2023 ) . The sample-size scaling in covariance support recovery and large-scale correlation testing is related ( Jiang,, 2013 ; Cai and Liu,, 2016 ) , although their error criteria differ from those of sign certification. 
+
+ An alternative to imposing positive dependence conditions is to use e-BH, which controls FDR under arbitrary dependence given valid e-values ( Wang and Ramdas,, 2022 ) . Compound e-values provide a broader representation of FDR-controlling procedures ( Ignatiadis et al., 2024a, ) , and closure methods can improve e-BH and BY ( Xu et al.,, 2025 ) . A different statistical problem arises when the weighted testing rule is specified in advance and a sufficient dependence condition for its validity must itself be assessed from reference observations. 
+
+ We develop a certification procedure for learned weighted BH in one-sided Gaussian testing. Nonnegative correlations involving true nulls suffice for PRDS. Since the true nulls are unknown, we use an intersection–union test of the correlation signs that are not otherwise justified. The certificate selects weighted BH when the sign condition is supported by reference observations and a prespecified fallback otherwise. Conditional separation of certification and testing, together with a bound on erroneous certification, yields finite-sample FDR control for the resulting procedure. 
+
+ We also characterize the information required for certification. If d d correlation signs must be checked and their population correlations are bounded below by a positive margin γ \gamma , a reference sample of order γ − 2 ​ log ⁡ ( d / β ) \gamma^{-2}\log(d/\beta) suffices, where β \beta is the certification error budget. We establish matching minimax lower bounds for worst-case pair sets and for the all-pairs problem in the stated parameter ranges. A boundary result explains why uniform soundness precludes frequent certification at independence whenever at least one pair is checked. These limits concern certification rather than the validity of the full testing procedure. 
+
+ Reference scores can be constructed from a separate cohort whose population correlation matrix agrees with that of the testing scores. In a homogeneous Gaussian model with known marginal variances, orthogonal residual contrasts are independent of the sample mean. Consequently, n n subjects can supply n − 1 n-1 certification scores without reducing the number of subjects used for testing. We compare this construction with disjoint certification and testing samples under a fixed subject budget. We also establish a power comparison in the completeness regime with Gaussian exponential e-values whose parameters are chosen independently of the testing scores. 
+
+ FDR control in neuroimaging and inference on brain networks motivate our numerical study ( Genovese et al.,, 2002 ; Zalesky et al.,, 2010 ) . We examine how often the certificate selects weighted BH, how the required reference sample size changes with dimension, and how the choice of testing branch affects power. We also simulate Gaussian scores using correlations estimated from the Healthy Brain Network (HBN) ( Alexander et al.,, 2017 ) . The separate analysis of observed participants documents the construction of these scores and the assumptions that have not been verified. 
+
+ 2 Setup 
+
+ Let X X denote side information available before certification and testing. Let 𝒟 W \mathcal{D}_{W} , 𝒟 C \mathcal{D}_{C} , and 𝒟 T \mathcal{D}_{T} denote the data used for family and weight learning, dependence certification, and hypothesis testing, respectively. These data may consist of scores or other transformations of subject-level observations. Using only ( X , 𝒟 W ) (X,\mathcal{D}_{W}) , the procedure may select a finite hypothesis family. If the selected family is empty, take the rejection set to be empty with zero false discovery proportion. All formulas involving division by m m below are for m ≥ 1 m\geq 1 . Otherwise, relabel the selected hypotheses as
+ H 1 , … , H m H_{1},\ldots,H_{m} , where m ≥ 1 m\geq 1 , and define
+ I 0 := { i ∈ { 1 , … , m } : H i ​  is true } I_{0}:=\{i\in\{1,\ldots,m\}:H_{i}\text{ is true}\} .
+Let P = ( P 1 , … , P m ) ∈ [ 0 , 1 ] m P=(P_{1},\ldots,P_{m})\in[0,1]^{m} be the corresponding testing p p -values.
+For a rejection set S ⊆ { 1 , … , m } S\subseteq\{1,\ldots,m\} , define 
+
+ FDP ⁡ ( S ) = | S ∩ I 0 | | S | ∨ 1 and FDR ⁡ ( S ) = 𝔼 ⁡ { FDP ⁡ ( S ) } . \FDP(S)=\frac{|S\cap I_{0}|}{|S|\vee 1}\quad\text{and}\quad\FDR(S)=\mathbb{E}\{\FDP(S)\}. 
+
+ When m > | I 0 | m>|I_{0}| , define Power ⁡ ( S ) = | S ∖ I 0 | / ( m − | I 0 | ) \Power(S)=|S\setminus I_{0}|/(m-|I_{0}|) , the fraction of false nulls rejected. 
+
+ 2.1 Conditional separation and validity 
+
+ Define ℋ := σ ⁡ ( X , 𝒟 W ) . \mathcal{H}:=\sigma(X,\mathcal{D}_{W}). Conditional on ℋ \mathcal{H} , the selected and relabeled family, its size m m , its null subset I 0 I_{0} , and the learned weights W = ( W 1 , … , W m ) W=(W_{1},\ldots,W_{m}) are fixed. The certificate C ∈ { 0 , 1 } C\in\{0,1\} is measurable with respect to σ ⁡ ( ℋ , 𝒟 C ) \sigma(\mathcal{H},\mathcal{D}_{C}) , and
+ P P is measurable with respect to
+ σ ⁡ ( ℋ , 𝒟 T ) \sigma(\mathcal{H},\mathcal{D}_{T}) . 
+
+ Assumption 2.1 (Conditional routing separation) . 
+
+ The certificate and testing p p -values satisfy C ⟂ P | ℋ . C\perp P\mid\mathcal{H}. 
+
+ A sufficient implementation condition is 𝒟 C ⟂ 𝒟 T | ℋ \mathcal{D}_{C}\perp\mathcal{D}_{T}\mid\mathcal{H} . For example, it follows from 
+
+ ℒ ⁡ ( 𝒟 W , 𝒟 C , 𝒟 T ∣ X ) = ℒ ⁡ ( 𝒟 W ∣ X ) ⊗ ℒ ⁡ ( 𝒟 C ∣ X ) ⊗ ℒ ⁡ ( 𝒟 T ∣ X ) . \mathcal{L}(\mathcal{D}_{W},\mathcal{D}_{C},\mathcal{D}_{T}\mid X)=\mathcal{L}(\mathcal{D}_{W}\mid X)\otimes\mathcal{L}(\mathcal{D}_{C}\mid X)\otimes\mathcal{L}(\mathcal{D}_{T}\mid X). 
+
+ The routing theorem itself requires only
+ C ⟂ P | ℋ C\perp P\mid\mathcal{H} . 
+
+ Assumption 2.2 (Conditional null validity) . 
+
+ For each i ∈ I 0 i\in I_{0} and 0 ≤ t ≤ 1 0\leq t\leq 1 , Pr ⁡ ( P i ≤ t ∣ ℋ ) ≤ t \Pr(P_{i}\leq t\mid\mathcal{H})\leq t almost surely. 
+
+ Assumption 2.3 (Admissible learned weights) . 
+
+ The weights are ℋ \mathcal{H} -measurable and satisfy W i ≥ 0 W_{i}\geq 0 for i = 1 , … , m i=1,\ldots,m and ∑ i = 1 m W i = m \sum_{i=1}^{m}W_{i}=m almost surely. 
+
+ 2.2 Gaussian model 
+
+ Assumption 2.4 (Conditional Gaussian testing model) . 
+
+ The testing score is Z | ℋ ∼ N m ​ ( μ , Γ ) Z\mid\mathcal{H}\sim N_{m}(\mu,\Gamma) , where μ \mu and Γ \Gamma are ℋ \mathcal{H} -measurable and
+ Γ \Gamma is a correlation matrix. The hypotheses and p p -values are
+ H i : μ i ≤ 0 H_{i}\colon\mu_{i}\leq 0 and P i = 1 − Φ ⁡ ( Z i ) P_{i}=1-\Phi(Z_{i}) , where Φ \Phi is the standard normal distribution function. 
+
+ Under Assumption   2.4 , for i ∈ I 0 i\in I_{0} and t ∈ ( 0 , 1 ) t\in(0,1) , 
+
+ Pr ⁡ ( P i ≤ t ∣ ℋ ) \displaystyle\Pr(P_{i}\leq t\mid\mathcal{H}) 
+ = Pr ⁡ { Z i ≥ Φ − 1 ​ ( 1 − t ) | ℋ } \displaystyle=\Pr\left\{Z_{i}\geq\Phi^{-1}(1-t)\,\middle|\,\mathcal{H}\right\} 
+
+ = 1 − Φ ⁡ { Φ − 1 ​ ( 1 − t ) − μ i } \displaystyle=1-\Phi\left\{\Phi^{-1}(1-t)-\mu_{i}\right\} 
+
+ ≤ 1 − Φ ⁡ { Φ − 1 ​ ( 1 − t ) } \displaystyle\leq 1-\Phi\left\{\Phi^{-1}(1-t)\right\} 
+
+ = t , \displaystyle=t, 
+
+ where the inequality follows from μ i ≤ 0 \mu_{i}\leq 0 .
+The cases t = 0 t=0 and t = 1 t=1 are immediate. Thus Assumption   2.2 holds. 
+
+ Assumption 2.5 (Shared-correlation conditional Gaussian certification) . 
+
+ Let N C ≥ 1 N_{C}\geq 1 be a positive integer fixed given ℋ \mathcal{H} . Conditional on ℋ \mathcal{H} , the vectors Y ( 1 ) , … , Y ( N C ) Y^{(1)},\ldots,Y^{(N_{C})} are i.i.d. N m ​ ( 0 , Γ ) N_{m}(0,\Gamma) , where Γ \Gamma is an ℋ \mathcal{H} -measurable correlation matrix.
+When Assumption   2.4 is also imposed, this is the same
+ Γ \Gamma that governs Z Z , and
+ ( Y ( 1 ) , … , Y ( N C ) ) ⟂ Z | ℋ (Y^{(1)},\ldots,Y^{(N_{C})})\perp Z\mid\mathcal{H} . 
+
+ Define the certification cross-moment matrix by 
+
+ Γ ^ = 1 N C ​ ∑ ℓ = 1 N C Y ( ℓ ) ​ Y ( ℓ ) ⊤ . \widehat{\Gamma}=\frac{1}{N_{C}}\sum_{\ell=1}^{N_{C}}Y^{(\ell)}Y^{(\ell)\top}. 
+
+ (2.1) 
+
+ Under Assumption   2.5 , its conditional expectation is Γ \Gamma . The estimator is not renormalized to have unit diagonal. 
+
+ The shared Γ \Gamma is an assumption on the population distribution. It does not follow from sample splitting. It must follow from the score construction or an
+externally justified sampling model. Here N C N_{C} is the number of independent certification score vectors, not necessarily the number of raw subjects. We use N T N_{T} for the number of subjects contributing to the testing score in subject-level constructions and N W N_{W} for the number of learning subjects. 
+
+ 2.3 Idealized Gaussian connectivity construction 
+
+ Condition on ℋ \mathcal{H} after a nonempty family has been selected
+and relabeled. For one fixed connectivity target, we suppress its label. The resulting argument concerns one selected hypothesis family. Let V s = ( V s ​ 1 , … , V s ​ m ) ⊤ V_{s}=(V_{s1},\ldots,V_{sm})^{\top} denote the standardized subject-level connectivity summaries for subject s s . For example, V s ​ i V_{si} may be a standardized Fisher-transformed association between the fixed seed and candidate region i i . 
+
+ Suppose the certification and testing subject-level vectors are
+independent conditional on ℋ \mathcal{H} , with
+ V s | ℋ ∼ N m ​ ( θ , Γ ) V_{s}\mid\mathcal{H}\sim N_{m}(\theta,\Gamma) for every subject,
+where θ \theta and the correlation matrix Γ \Gamma are
+ ℋ \mathcal{H} -measurable. We test H i : θ i ≤ 0 H_{i}:\theta_{i}\leq 0 .
+The split and pairing indices and sample sizes are fixed given ℋ \mathcal{H} . Locally index the N T ≥ 1 N_{T}\geq 1 testing subjects by s = 1 , … , N T s=1,\ldots,N_{T} and define
+ Z = N T − 1 / 2 ∑ s = 1 N T V s Z=N_{T}^{-1/2}\sum_{s=1}^{N_{T}}V_{s} , so
+ Z | ℋ ∼ N m ​ ( N T ​ θ , Γ ) Z\mid\mathcal{H}\sim N_{m}(\sqrt{N_{T}}\theta,\Gamma) . 
+
+ For certification, use 2 ​ N C 2N_{C} other subjects, locally relabeled
+ V 1 , … , V 2 ​ N C V_{1},\ldots,V_{2N_{C}} , and set
+ Y ( ℓ ) = ( V 2 ​ ℓ − V 2 ​ ℓ − 1 ) / 2 Y^{(\ell)}=(V_{2\ell}-V_{2\ell-1})/\sqrt{2} for
+ ℓ = 1 , … , N C \ell=1,\ldots,N_{C} . Conditional on ℋ \mathcal{H} ,
+ Y ( 1 ) , … , Y ( N C ) Y^{(1)},\ldots,Y^{(N_{C})} are iid N m ​ ( 0 , Γ ) N_{m}(0,\Gamma) . 
+
+ Proposition 2.6 (Fixed-target connectivity reduction) . 
+
+ Under the Gaussian subject-level connectivity model and the three-way subject split above, the testing score satisfies
+ Assumption   2.4 with μ = N T ​ θ \mu=\sqrt{N_{T}}\theta , while the paired certification scores satisfy Assumption   2.5 with the same correlation matrix Γ \Gamma . Moreover, the paired certification scores and Z Z are conditionally
+independent given ℋ \mathcal{H} , so every certificate constructed from
+the paired scores satisfies Assumption   2.1 . 
+
+ Proof. 
+
+ Conditional independence and Gaussian closure give
+ 𝔼 ⁡ ( Z ∣ ℋ ) = N T ​ θ \mathbb{E}(Z\mid\mathcal{H})=\sqrt{N_{T}}\theta and
+ Cov ⁡ ( Z ∣ ℋ ) = N T − 1 ​ ∑ s = 1 N T Γ = Γ \operatorname{Cov}(Z\mid\mathcal{H})=N_{T}^{-1}\sum_{s=1}^{N_{T}}\Gamma=\Gamma .
+For each certification pair,
+ 𝔼 ⁡ ( Y ( ℓ ) ∣ ℋ ) = ( θ − θ ) / 2 = 0 \mathbb{E}(Y^{(\ell)}\mid\mathcal{H})=(\theta-\theta)/\sqrt{2}=0 
+and Cov ⁡ ( Y ( ℓ ) ∣ ℋ ) = 1 2 ​ ( Γ + Γ ) = Γ \operatorname{Cov}(Y^{(\ell)}\mid\mathcal{H})=\tfrac{1}{2}(\Gamma+\Gamma)=\Gamma .
+The paired differences are jointly Gaussian and independent across
+ ℓ \ell because they involve disjoint subjects. Their defining subjects
+are also disjoint from the testing sample. Hence
+ ( Y ( 1 ) , … , Y ( N C ) ) ⟂ Z | ℋ (Y^{(1)},\ldots,Y^{(N_{C})})\perp Z\mid\mathcal{H} .
+Since C C is measurable with respect to ℋ \mathcal{H} and the paired
+scores, and P P with respect to ℋ \mathcal{H} and Z Z , it follows that
+ C ⟂ P | ℋ C\perp P\mid\mathcal{H} .
+∎ 
+
+ Proposition 2.7 (Gaussian certification from the testing subjects) . 
+
+ Conditionally on ℋ \mathcal{H} , suppose V 1 , … , V n V_{1},\ldots,V_{n} are independent N m ​ ( θ , Γ ) N_{m}(\theta,\Gamma) observations, where n ≥ 2 n\geq 2 , Γ \Gamma has unit diagonal, and θ , Γ \theta,\Gamma are ℋ \mathcal{H} -measurable. The study observations are separate from the information used to learn the admissible weights in Assumption   2.3 . The sample size n n and the checked set J J are fixed given ℋ \mathcal{H} . Let V ¯ = n − 1 ​ ∑ s = 1 n V s \bar{V}=n^{-1}\sum_{s=1}^{n}V_{s} and Z = n ​ V ¯ Z=\sqrt{n}\,\bar{V} . Choose a deterministic ( n − 1 ) × n (n-1)\times n matrix A A with A ​ 𝟏 n = 0 A\mathbf{1}_{n}=0 and A ​ A ⊤ = I n − 1 AA^{\top}=I_{n-1} . Here I k I_{k} denotes the k × k k\times k identity matrix and 𝟏 k \mathbf{1}_{k} the vector of k k ones. Let V V be the n × m n\times m matrix with rows V s ⊤ V_{s}^{\top} , and let Y ( ℓ ) Y^{(\ell)} be the transpose of row ℓ \ell of A ​ V AV . Then 
+
+ Z ⟂ ( Y ( 1 ) , … , Y ( n − 1 ) ) ∣ ℋ , Y ( ℓ ) ∣ ℋ ∼ iid N m ( 0 , Γ ) . Z\perp(Y^{(1)},\ldots,Y^{(n-1)})\mid\mathcal{H},\qquad Y^{(\ell)}\mid\mathcal{H}\stackrel{{\scriptstyle\mathrm{iid}}}{{\sim}}N_{m}(0,\Gamma). 
+
+ In particular, the sample covariance satisfies 
+
+ Γ ^ \displaystyle\widehat{\Gamma} 
+ = ( A ​ V ) ⊤ ​ ( A ​ V ) n − 1 = 1 n − 1 ​ ∑ s = 1 n ( V s − V ¯ ) ​ ( V s − V ¯ ) ⊤ . \displaystyle=\frac{(AV)^{\top}(AV)}{n-1}=\frac{1}{n-1}\sum_{s=1}^{n}(V_{s}-\bar{V})(V_{s}-\bar{V})^{\top}. 
+
+ Moreover, 
+
+ ( n − 1 ) ​ Γ ^ | ℋ ∼ Wishart m ⁡ ( n − 1 , Γ ) . (n-1)\widehat{\Gamma}\mid\mathcal{H}\sim\operatorname{Wishart}_{m}(n-1,\Gamma). 
+
+ Thus the testing score and the certificate based on Γ ^ \widehat{\Gamma} satisfy Assumption   2.1 with N T = n N_{T}=n and N C = n − 1 N_{C}=n-1 . The Wishart notation includes singular distributions, defined through sums of Gaussian outer products. 
+
+ Proof. 
+
+ Condition on ℋ \mathcal{H} . The linear transformation that maps the observation matrix V V to its normalized row mean n ​ V ¯ \sqrt{n}\,\bar{V} and the residual contrasts A ​ V AV has orthogonal rows in the subject index. The covariance of the transformed observations, stacked by row, is I n ⊗ Γ I_{n}\otimes\Gamma . All transformed rows are jointly Gaussian. Their cross-covariances are zero because A ​ 𝟏 n = 0 A\mathbf{1}_{n}=0 . Joint Gaussianity therefore gives independence. The contrast rows have mean zero and covariance A ​ A ⊤ ⊗ Γ = I n − 1 ⊗ Γ AA^{\top}\otimes\Gamma=I_{n-1}\otimes\Gamma . The identity A ⊤ ​ A = I n − 𝟏 n ​ 𝟏 n ⊤ / n A^{\top}A=I_{n}-\mathbf{1}_{n}\mathbf{1}_{n}^{\top}/n gives the stated representation of Γ ^ \widehat{\Gamma} . The Wishart distribution and the conditional independence follow.
+∎ 
+
+ With known marginal variances, this construction provides n − 1 n-1 certification scores while testing with all n n subjects. Orthogonal contrasts also provide M C − 1 M_{C}-1 scores from a separate cohort of M C ≥ 2 M_{C}\geq 2 subjects with a common mean, compared with ⌊ M C / 2 ⌋ \lfloor M_{C}/2\rfloor disjoint paired differences. Pairing is useful if means differ between pairs but agree within each pair. Studentization using the same subjects requires a separate validity argument. Estimated preprocessing need not preserve the assumed population covariance or centering, as discussed in Section   A.7 . 
+
+ 3 Certified weighted testing 
+
+ Let q ∈ ( 0 , 1 ) q\in(0,1) be the target FDR level and let 0 < β < q 0<\beta<q be the certificate soundness budget. Define the internal level 
+
+ q ∘ = q − β 1 − β . q^{\circ}=\frac{q-\beta}{1-\beta}. 
+
+ (3.1) 
+
+ Then q ∘ + ( 1 − q ∘ ) ​ β = q q^{\circ}+(1-q^{\circ})\beta=q . 
+
+ 3.1 Weighted and fallback branches 
+
+ We use the weighted step-up representation standard in weighted multiple testing ( Genovese et al.,, 2006 ; Blanchard and Roquain,, 2008 ) .
+For m ≥ 1 m\geq 1 and w = ( w 1 , … , w m ) ∈ [ 0 , ∞ ) m w=(w_{1},\ldots,w_{m})\in[0,\infty)^{m} satisfying
+ ∑ i = 1 m w i = m \sum_{i=1}^{m}w_{i}=m , α ∈ ( 0 , 1 ) \alpha\in(0,1) , and a vector p ∈ [ 0 , 1 ] m p\in[0,1]^{m} , define 
+
+ K ( w , α ; p ) := max ( { k ∈ { 1 , … , m } : ∑ i = 1 m 𝟏 { p i ≤ α ​ w i ​ k m } ≥ k } ∪ { 0 } ) , K(w,\alpha;p):=\max\left(\left\{k\in\{1,\ldots,m\}:\sum_{i=1}^{m}\mathbf{1}\left\{p_{i}\leq\frac{\alpha w_{i}k}{m}\right\}\geq k\right\}\cup\{0\}\right), 
+
+ (3.2) 
+
+ and 
+
+ wBH ⁡ ( w , α , p ) := { i ∈ { 1 , … , m } : p i ≤ α ​ w i ​ K ​ ( w , α , p ) m } . \wBH(w,\alpha;p):=\left\{i\in\{1,\ldots,m\}\colon p_{i}\leq\frac{\alpha w_{i}K(w,\alpha;p)}{m}\right\}. 
+
+ (3.3) 
+
+ When the last argument in ( 3.2 ) or ( 3.3 ) is omitted, the maps are evaluated at the random testing vector P P . In particular, K ⁡ ( w , α ) = K ⁡ ( w , α , P ) K(w,\alpha)=K(w,\alpha;P) and wBH ⁡ ( w , α ) = wBH ⁡ ( w , α , P ) \wBH(w,\alpha)=\wBH(w,\alpha;P) . The displayed threshold convention includes a zero p p -value even at a coordinate with zero weight. Under the Gaussian model, every testing p p -value is strictly positive almost surely. 
+
+ Lemma 3.1 (Self-consistency) . 
+
+ For m ≥ 1 m\geq 1 , every admissible w w , and α ∈ ( 0 , 1 ) \alpha\in(0,1) , | wBH ⁡ ( w , α ) | = K ⁡ ( w , α ) . |\wBH(w,\alpha)|=K(w,\alpha). 
+
+ Hence 
+
+ i ∈ wBH ⁡ ( w , α ) ⟹ P i ≤ α ​ w i ​ | wBH ⁡ ( w , α ) | m . i\in\wBH(w,\alpha)\quad\Longrightarrow\quad P_{i}\leq\frac{\alpha w_{i}|\wBH(w,\alpha)|}{m}. 
+
+ Proof. 
+
+ Let k = K ⁡ ( w , α ) , r = | wBH ⁡ ( w , α ) | . k=K(w,\alpha),\;r=|\wBH(w,\alpha)|. By ( 3.3 ), 
+
+ r = ∑ i = 1 m 𝟏 { P i ≤ α ​ w i ​ k m } ≥ k . r=\sum_{i=1}^{m}\mathbf{1}\left\{P_{i}\leq\frac{\alpha w_{i}k}{m}\right\}\geq k. 
+
+ If r > k r>k , then 
+
+ ∑ i = 1 m 𝟏 { P i ≤ α ​ w i ​ r m } ≥ ∑ i = 1 m 𝟏 { P i ≤ α ​ w i ​ k m } = r . \sum_{i=1}^{m}\mathbf{1}\left\{P_{i}\leq\frac{\alpha w_{i}r}{m}\right\}\geq\sum_{i=1}^{m}\mathbf{1}\left\{P_{i}\leq\frac{\alpha w_{i}k}{m}\right\}=r. 
+
+ Thus r r belongs to the set over which
+ K ⁡ ( w , α ) K(w,\alpha) is maximized, contradicting
+ r > k r>k . Therefore r = k r=k , and 
+
+ i ∈ wBH ⁡ ( w , α ) ⟹ P i ≤ α ​ w i ​ k m = α ​ w i ​ | wBH ⁡ ( w , α ) | m . i\in\wBH(w,\alpha)\Longrightarrow P_{i}\leq\frac{\alpha w_{i}k}{m}=\frac{\alpha w_{i}|\wBH(w,\alpha)|}{m}. 
+
+ ∎ 
+
+ For m ≥ 1 m\geq 1 , let c m = ∑ r = 1 m 1 / r c_{m}=\sum_{r=1}^{m}1/r . The weighted branch is R w := wBH ⁡ ( W , q ) . R^{w}:=\wBH(W,q). The two arbitrary-dependence fallbacks are 
+
+ R BY := wBH ⁡ ( 𝟏 m , q ∘ / c m ) , R wBY := wBH ⁡ ( W , q ∘ / c m ) , R^{\mathrm{BY}}:=\wBH(\mathbf{1}_{m},q^{\circ}/c_{m}),\qquad R^{\mathrm{wBY}}:=\wBH(W,q^{\circ}/c_{m}), 
+
+ (3.4) 
+
+ where 𝟏 m \mathbf{1}_{m} is the vector of ones.
+The first fallback is the harmonic BY correction ( Benjamini and Yekutieli,, 2001 ) . The prior-weighted and reshaped formulations are also treated by Ramdas et al., (2019) . The weighted fallback applies the
+corresponding harmonic reshaping to the weighted step-up rule ( Blanchard and Roquain,, 2008 ) . 
+
+ Before observing 𝒟 C \mathcal{D}_{C} or 𝒟 T \mathcal{D}_{T} , choose the fallback type using at most ℋ \mathcal{H} and set R 0 R^{0} equal to the corresponding rule, either R BY R^{\mathrm{BY}} or R wBY R^{\mathrm{wBY}} .
+These choices define Cert-BY and Cert-wBY, respectively. 
+
+ 3.2 Gaussian sign certificate 
+
+ Assumption 3.2 (Conditional sign-uncertainty set) . 
+
+ The pair set J ⊆ { ( i , j ) : 1 ≤ i < j ≤ m } J\subseteq\{(i,j):1\leq i<j\leq m\} is ℋ \mathcal{H} -measurable. Require Γ i ​ j ≥ 0 \Gamma_{ij}\geq 0 almost surely for every omitted pair 1 ≤ i < j ≤ m 1\leq i<j\leq m with ( i , j ) ∉ J (i,j)\notin J . 
+
+ Thus J J contains every pair whose sign is not justified independently
+of 𝒟 C \mathcal{D}_{C} and 𝒟 T \mathcal{D}_{T} . Allowing J J to depend on
+ ℋ \mathcal{H} accommodates family selection, but an empirical
+correlation computed from 𝒟 W \mathcal{D}_{W} does not by itself establish
+the omitted-pair sign condition. 
+
+ Let d := | J | d:=|J| . For ( i , j ) ∈ J (i,j)\in J , the entry Γ ^ i ​ j \widehat{\Gamma}_{ij} of the certification cross-moment matrix estimates Γ i ​ j \Gamma_{ij} .
+For d ≥ 1 d\geq 1 , write s J ​ ( Γ ) = min ( i , j ) ∈ J ⁡ Γ i ​ j s_{J}(\Gamma)=\min_{(i,j)\in J}\Gamma_{ij} and set 
+
+ τ \displaystyle\tau 
+ = 2 log ⁡ ( 1 / β ) N C + 2 ​ log ⁡ ( 1 / β ) N C , Δ = τ + 2 log ⁡ ( d / β ) N C + 2 ​ log ⁡ ( d / β ) N C . \displaystyle=2\sqrt{\frac{\log(1/\beta)}{N_{C}}}+\frac{2\log(1/\beta)}{N_{C}},\;\Delta=\tau+2\sqrt{\frac{\log(d/\beta)}{N_{C}}}+\frac{2\log(d/\beta)}{N_{C}}. 
+
+ (3.5) 
+
+ For d ≥ 1 d\geq 1 , the certificate is 
+
+ C = 𝟏 { min ( i , j ) ∈ J Γ ^ i ​ j ≥ τ } . C=\mathbf{1}\left\{\min_{(i,j)\in J}\widehat{\Gamma}_{ij}\geq\tau\right\}. 
+
+ (3.6) 
+
+ For d = 0 d=0 , set C = 1 C=1 . This is an intersection–union test in the sense of Berger and Hsu, (1996) . Setting C = 1 C=1 requires rejection of every component null Γ i ​ j ≤ 0 \Gamma_{ij}\leq 0 . False-acceptance control needs no multiplicity correction. The bound for uniform completeness over J J , by contrast, uses a union bound. 
+
+ Remark 3.3 (Role of the certificate soundness budget) . 
+
+ The parameter β \beta is prespecified. For fixed q q , N C N_{C} , and
+ d ≥ 1 d\geq 1 , increasing β \beta decreases τ \tau , Δ \Delta , and
+ q ∘ q^{\circ} . Certification therefore becomes easier, but the permitted
+false-acceptance probability increases and the fallback becomes more
+conservative. Decreasing β \beta reverses these effects. We do not tune
+ β \beta data-adaptively. 
+
+ For a desired positive population margin γ > 0 \gamma>0 , Corollary   4.15 provides a sufficient choice of N C N_{C} that makes Δ ≤ γ \Delta\leq\gamma . The margin γ \gamma is used for the sample-size calculation. The decision threshold is τ \tau , whereas Δ \Delta is a sufficient population margin for completeness and is not used to make the certification decision. In particular, the high-acceptance regime may be empty if Δ > 1 \Delta>1 . Nothing in the algorithm assumes that the population margin is known. 
+
+ The global construction takes J = { ( i , j ) : 1 ≤ i < j ≤ m } . J=\{(i,j):1\leq i<j\leq m\}. 
+Externally known exact zeros are one special case of the omitted-pair
+condition in Assumption   3.2 . Estimated, small, or nonsignificant
+correlations do not justify removing pairs from J J . The routed rejection set is 
+
+ R = { R w , C = 1 , R 0 , C = 0 . R=\begin{cases}R^{w},&C=1,\\
+R^{0},&C=0.\end{cases} 
+
+ (3.7) 
+
+ Algorithm 1 Certified weighted testing 
+
+ 1: 
+
+ target q ∈ ( 0 , 1 ) q\in(0,1) , soundness budget β ∈ ( 0 , q ) \beta\in(0,q) ,
+ ( X , 𝒟 W , 𝒟 C , 𝒟 T ) (X,\mathcal{D}_{W},\mathcal{D}_{C},\mathcal{D}_{T}) ,
+a rule for J J satisfying Assumption   3.2 and a fallback type,
+both chosen before certification and testing
+
+ 2: 
+
+ Using only ( X , 𝒟 W ) (X,\mathcal{D}_{W}) , select and relabel the hypothesis
+family and obtain weights W W satisfying
+ W i ≥ 0 W_{i}\geq 0 and ∑ i = 1 m W i = m \sum_{i=1}^{m}W_{i}=m .
+If m = 0 m=0 , return ∅ \varnothing .
+
+ 3: 
+
+ Using only ( X , 𝒟 W ) (X,\mathcal{D}_{W}) , construct the pair set J J from the input rule.
+
+ 4: 
+
+ Set
+ q ∘ q^{\circ} according to ( 3.1 ).
+
+ 5: 
+
+ If J = ∅ J=\varnothing , set C ← 1 C\leftarrow 1 . Otherwise, compute τ \tau by ( 3.5 ), the cross-moments by ( 2.1 ), and C C by ( 3.6 ).
+
+ 6: 
+
+ Using 𝒟 T \mathcal{D}_{T} , compute the testing p p -values and
+ R w ← wBH ⁡ ( W , q ) R^{w}\leftarrow\wBH(W,q) .
+
+ 7: 
+
+ Set R 0 R^{0} to the selected fallback in ( 3.4 ).
+
+ 8: 
+
+ return R R according to ( 3.7 ).
+
+ Given the scores, weights, and checked pairs, the cross-moments require O ⁡ ( N C ​ d ) O(N_{C}d) arithmetic operations. Sorting the weighted p p -values for the step-up rules costs O ⁡ ( m ​ log ⁡ m ) O(m\log m) , so the total cost of certification and testing is O ⁡ ( N C ​ d + m ​ log ⁡ m ) O(N_{C}d+m\log m) for m ≥ 2 m\geq 2 . This excludes the cost of constructing the scores and learning the weights. 
+
+ 4 Theory 
+
+ Conditioning on ℋ \mathcal{H} makes the learned weights fixed. The next two branch-validity results follow from standard weighted step-up and dependency-control arguments
+ ( Benjamini and Yekutieli,, 2001 ; Genovese et al.,, 2006 ; Blanchard and Roquain,, 2008 ) .
+We state them explicitly because they isolate the assumptions used by the certified procedure. 
+
+ 4.1 FDR control under routing 
+
+ The next lemma is the harmonic specialization of the reshaping argument used for arbitrary-dependence FDR control by Blanchard and Roquain, (2008) . 
+
+ Lemma 4.1 (Arbitrary-dependence reshaping inequality) . 
+
+ Let m ≥ 1 m\geq 1 and let U ∈ [ 0 , 1 ] U\in[0,1] be superuniform, so Pr ⁡ ( U ≤ t ) ≤ t \Pr(U\leq t)\leq t for 0 ≤ t ≤ 1 0\leq t\leq 1 .
+Let K ∈ { 0 , 1 , … , m } K\in\{0,1,\ldots,m\} be arbitrary. No independence between
+ U U and K K is required. Then, for every c ≥ 0 c\geq 0 , 
+
+ 𝔼 ⁡ [ 𝟏 { U ≤ c K } K ∨ 1 ] ≤ c ​ c m . \mathbb{E}\left[\frac{\mathbf{1}\{U\leq cK\}}{K\vee 1}\right]\leq cc_{m}. 
+
+ Proof. 
+
+ Superuniformity at zero gives Pr ⁡ ( U ≤ 0 ) = 0 \Pr(U\leq 0)=0 , so the claim is immediate
+when c = 0 c=0 . Suppose c > 0 c>0 . For
+ k = 1 , … , m k=1,\ldots,m , let
+ A k := { c ( k − 1 ) < U ≤ c k } A_{k}:=\{c(k-1)<U\leq ck\} .
+On { U ≤ c K } ∩ A k \{U\leq cK\}\cap A_{k} , necessarily K ≥ k K\geq k .
+Therefore, 
+
+ 𝟏 { U ≤ c K } K ∨ 1 ≤ ∑ k = 1 m 𝟏 ​ ( A k ) k almost surely . \frac{\mathbf{1}\{U\leq cK\}}{K\vee 1}\leq\sum_{k=1}^{m}\frac{\mathbf{1}(A_{k})}{k}\qquad\text{almost surely}. 
+
+ Taking expectations and summing by parts, 
+
+ ∑ k = 1 m Pr ⁡ ( A k ) k \displaystyle\sum_{k=1}^{m}\frac{\Pr(A_{k})}{k} 
+ = Pr ⁡ ( U ≤ c ​ m ) m + ∑ k = 1 m − 1 Pr ⁡ ( U ≤ c ​ k ) ​ ( 1 k − 1 k + 1 ) \displaystyle=\frac{\Pr(U\leq cm)}{m}+\sum_{k=1}^{m-1}\Pr(U\leq ck)\left(\frac{1}{k}-\frac{1}{k+1}\right) 
+
+ ≤ c + c ​ ∑ k = 1 m − 1 k ⁡ ( 1 k − 1 k + 1 ) \displaystyle\leq c+c\sum_{k=1}^{m-1}k\left(\frac{1}{k}-\frac{1}{k+1}\right) 
+
+ = c ​ ∑ k = 1 m 1 k = c ​ c m , \displaystyle=c\sum_{k=1}^{m}\frac{1}{k}=cc_{m}, 
+
+ where
+ Pr ⁡ ( U ≤ c ​ k ) ≤ min ⁡ ( c ​ k , 1 ) ≤ c ​ k \Pr(U\leq ck)\leq\min(ck,1)\leq ck .
+∎ 
+
+ Proposition 4.2 (Validity of the prespecified fallbacks) . 
+
+ Suppose m ≥ 1 m\geq 1 and Assumptions   2.2 and  2.3 hold. Then 
+
+ 𝔼 ⁡ { FDP ⁡ ( R BY ) ∣ ℋ } ≤ q ∘ ​ and ​ 𝔼 ​ { FDP ⁡ ( R wBY ) ∣ ℋ } ≤ q ∘ \mathbb{E}\left\{\FDP(R^{\mathrm{BY}})\mid\mathcal{H}\right\}\leq q^{\circ}\;\text{and}\;\mathbb{E}\left\{\FDP(R^{\mathrm{wBY}})\mid\mathcal{H}\right\}\leq q^{\circ} 
+
+ almost surely. Consequently, every prespecified choice R 0 ∈ { R BY , R wBY } R^{0}\in\{R^{\mathrm{BY}},R^{\mathrm{wBY}}\} satisfies 
+
+ 𝔼 ⁡ { FDP ⁡ ( R 0 ) ∣ ℋ } ≤ q ∘ . \mathbb{E}\{\FDP(R^{0})\mid\mathcal{H}\}\leq q^{\circ}. 
+
+ Proof. 
+
+ Let K := | R wBY | . K:=|R^{\mathrm{wBY}}|. By Lemma   3.1 , 
+
+ i ∈ R wBY ⟹ P i ≤ q ∘ ​ W i ​ K m ​ c m . i\in R^{\mathrm{wBY}}\quad\Longrightarrow\quad P_{i}\leq\frac{q^{\circ}W_{i}K}{mc_{m}}. 
+
+ Hence 
+
+ 𝔼 ​ { FDP ⁡ ( R wBY ) ∣ ℋ } \displaystyle\mathbb{E}\left\{\FDP(R^{\mathrm{wBY}})\mid\mathcal{H}\right\} 
+ = ∑ i ∈ I 0 𝔼 ⁡ [ 𝟏 { i ∈ R wBY } K ∨ 1 | ℋ ] \displaystyle=\sum_{i\in I_{0}}\mathbb{E}\left[\frac{\mathbf{1}\{i\in R^{\mathrm{wBY}}\}}{K\vee 1}\,\middle|\,\mathcal{H}\right] 
+
+ ≤ ∑ i ∈ I 0 𝔼 ⁡ [ 𝟏 { P i ≤ q ∘ ​ W i ​ K m ​ c m } K ∨ 1 | ℋ ] \displaystyle\leq\sum_{i\in I_{0}}\mathbb{E}\left[\frac{\mathbf{1}\left\{P_{i}\leq\frac{q^{\circ}W_{i}K}{mc_{m}}\right\}}{K\vee 1}\,\middle|\,\mathcal{H}\right] 
+
+ ≤ q ∘ m ​ ∑ i ∈ I 0 W i \displaystyle\leq\frac{q^{\circ}}{m}\sum_{i\in I_{0}}W_{i} 
+
+ ≤ q ∘ . \displaystyle\leq q^{\circ}. 
+
+ The second inequality applies Lemma   4.1 
+conditionally on ℋ \mathcal{H} , with U = P i U=P_{i} ,
+ c = q ∘ ​ W i / ( m ​ c m ) c=q^{\circ}W_{i}/(mc_{m}) , and K = | R wBY | K=|R^{\mathrm{wBY}}| .
+Taking W i ≡ 1 W_{i}\equiv 1 gives the corresponding result for
+ R BY R^{\mathrm{BY}} .
+∎ 
+
+ We use the following cumulative PRDS condition, which is implied by the
+PRDS formulation of Benjamini and Yekutieli, (2001) , also studied by Sarkar, (2002) , and is the form
+used in the dependency-control argument of Blanchard and Roquain, (2008) .
+Conditionally on a sigma-field ℋ \mathcal{H} , the vector
+ P = ( P 1 , … , P m ) P=(P_{1},\ldots,P_{m}) satisfies this condition on I 0 I_{0} if, for every
+ i ∈ I 0 i\in I_{0} and every coordinatewise nondecreasing measurable set
+ D ⊆ [ 0 , 1 ] m D\subseteq[0,1]^{m} ,
+ t ⟼ Pr ⁡ ( P ∈ D ∣ P i ≤ t , ℋ ) t\longmapsto\Pr(P\in D\mid P_{i}\leq t,\mathcal{H}) 
+is nondecreasing wherever the conditional probability is defined. 
+
+ Lemma 4.3 (PRDS dependency-control inequality) . 
+
+ Let m ≥ 1 m\geq 1 , let U ∈ [ 0 , 1 ] U\in[0,1] be superuniform, and let
+ K ∈ { 0 , 1 , … , m } K\in\{0,1,\ldots,m\} . Suppose that, for each
+ r = 1 , … , m r=1,\ldots,m ,
+ u ⟼ Pr ⁡ ( K < r ∣ U ≤ u ) u\longmapsto\Pr(K<r\mid U\leq u) 
+is nondecreasing wherever the conditional probability
+is defined. Then, for every c ≥ 0 c\geq 0 , 
+
+ 𝔼 ⁡ [ 𝟏 { U ≤ c K } K ∨ 1 ] ≤ c . \mathbb{E}\left[\frac{\mathbf{1}\{U\leq cK\}}{K\vee 1}\right]\leq c. 
+
+ Proof. 
+
+ If c = 0 c=0 , superuniformity gives
+ Pr ⁡ ( U = 0 ) = 0 \Pr(U=0)=0 , so the expectation is zero.
+Assume c > 0 c>0 , and set
+ u r = min ( c r , 1 ) , r = 1 , … , m u_{r}=\min(cr,1),\;r=1,\ldots,m .
+Write F ⁡ ( u ) = Pr ⁡ ( U ≤ u ) F(u)=\Pr(U\leq u) .
+If F ⁡ ( u m ) = 0 F(u_{m})=0 , then F ⁡ ( u r ) = 0 F(u_{r})=0 for every
+ r ≤ m r\leq m , and the expectation is again zero.
+Otherwise define
+ r 0 = min ⁡ { r : F ⁡ ( u r ) > 0 } r_{0}=\min\{r:F(u_{r})>0\} . 
+
+ For r = r 0 , … , m + 1 r=r_{0},\ldots,m+1 and u u with F ⁡ ( u ) > 0 F(u)>0 ,
+write
+ A r ​ ( u ) = Pr ⁡ ( K < r ∣ U ≤ u ) A_{r}(u)=\Pr(K<r\mid U\leq u) .
+Then
+ Pr ⁡ ( K = r ∣ U ≤ u r ) = A r + 1 ​ ( u r ) − A r ​ ( u r ) \Pr(K=r\mid U\leq u_{r})=A_{r+1}(u_{r})-A_{r}(u_{r}) .
+Since U ∈ [ 0 , 1 ] U\in[0,1] ,
+ { U ≤ c r } = { U ≤ u r } \{U\leq cr\}=\{U\leq u_{r}\} .
+The terms with r < r 0 r<r_{0} vanish. Therefore 
+
+ 𝔼 ⁡ [ 𝟏 { U ≤ c K } K ∨ 1 ] \displaystyle\mathbb{E}\left[\frac{\mathbf{1}\{U\leq cK\}}{K\vee 1}\right] 
+ = ∑ r = r 0 m 1 r ​ Pr ⁡ ( U ≤ u r , K = r ) \displaystyle=\sum_{r=r_{0}}^{m}\frac{1}{r}\Pr(U\leq u_{r},K=r) 
+
+ = ∑ r = r 0 m F ⁡ ( u r ) r ​ { A r + 1 ​ ( u r ) − A r ​ ( u r ) } . \displaystyle=\sum_{r=r_{0}}^{m}\frac{F(u_{r})}{r}\{A_{r+1}(u_{r})-A_{r}(u_{r})\}. 
+
+ Superuniformity gives F ⁡ ( u r ) ≤ u r ≤ c ​ r F(u_{r})\leq u_{r}\leq cr .
+Hence 
+
+ 𝔼 ⁡ [ 𝟏 { U ≤ c K } K ∨ 1 ] ≤ c ​ ∑ r = r 0 m { A r + 1 ​ ( u r ) − A r ​ ( u r ) } . \mathbb{E}\left[\frac{\mathbf{1}\{U\leq cK\}}{K\vee 1}\right]\leq c\sum_{r=r_{0}}^{m}\{A_{r+1}(u_{r})-A_{r}(u_{r})\}. 
+
+ For the first summand,
+ A r 0 + 1 ​ ( u r 0 ) − A r 0 ​ ( u r 0 ) ≤ A r 0 + 1 ​ ( u r 0 ) A_{r_{0}+1}(u_{r_{0}})-A_{r_{0}}(u_{r_{0}})\leq A_{r_{0}+1}(u_{r_{0}}) .
+For r = r 0 + 1 , … , m r=r_{0}+1,\ldots,m , monotonicity and
+ u r − 1 ≤ u r u_{r-1}\leq u_{r} yield
+ A r ​ ( u r − 1 ) ≤ A r ​ ( u r ) A_{r}(u_{r-1})\leq A_{r}(u_{r}) ,
+so
+ A r + 1 ​ ( u r ) − A r ​ ( u r ) ≤ A r + 1 ​ ( u r ) − A r ​ ( u r − 1 ) A_{r+1}(u_{r})-A_{r}(u_{r})\leq A_{r+1}(u_{r})-A_{r}(u_{r-1}) .
+Thus 
+
+ ∑ r = r 0 m { A r + 1 ​ ( u r ) − A r ​ ( u r ) } \displaystyle\sum_{r=r_{0}}^{m}\{A_{r+1}(u_{r})-A_{r}(u_{r})\} 
+ ≤ A r 0 + 1 ​ ( u r 0 ) + ∑ r = r 0 + 1 m { A r + 1 ​ ( u r ) − A r ​ ( u r − 1 ) } \displaystyle\leq A_{r_{0}+1}(u_{r_{0}})+\sum_{r=r_{0}+1}^{m}\{A_{r+1}(u_{r})-A_{r}(u_{r-1})\} 
+
+ = A m + 1 ​ ( u m ) = 1 , \displaystyle=A_{m+1}(u_{m})=1, 
+
+ because K ≤ m K\leq m . Therefore 
+
+ 𝔼 ⁡ [ 𝟏 { U ≤ c K } K ∨ 1 ] ≤ c . \mathbb{E}\left[\frac{\mathbf{1}\{U\leq cK\}}{K\vee 1}\right]\leq c. 
+
+ ∎ 
+
+ Proposition 4.4 (Weighted BH under conditional PRDS) . 
+
+ Suppose m ≥ 1 m\geq 1 and Assumption   2.3 holds. Assume that,
+conditionally on ℋ \mathcal{H} , 
+
+ Pr ⁡ ( P i ≤ t ∣ ℋ ) ≤ t , i ∈ I 0 , 0 ≤ t ≤ 1 , \Pr(P_{i}\leq t\mid\mathcal{H})\leq t,\qquad i\in I_{0},\quad 0\leq t\leq 1, 
+
+ and P P satisfies the cumulative PRDS condition
+stated above on I 0 I_{0} . Then, for every fixed
+ α ∈ ( 0 , 1 ) \alpha\in(0,1) , 
+
+ 𝔼 ⁡ { FDP ⁡ ( wBH ⁡ ( W , α ) ) ∣ ℋ } ≤ α \mathbb{E}\{\FDP(\wBH(W,\alpha))\mid\mathcal{H}\}\leq\alpha 
+
+ almost surely. 
+
+ Proof. 
+
+ Let K = | wBH ⁡ ( W , α ) | K=|\wBH(W,\alpha)| . By
+ Lemma   3.1 ,
+ i ∈ wBH ⁡ ( W , α ) ⟹ P i ≤ α ​ W i ​ K m i\in\wBH(W,\alpha)\Longrightarrow P_{i}\leq\frac{\alpha W_{i}K}{m} . 
+
+ Condition on ℋ \mathcal{H} , so W W is fixed. Write K ⁡ ( W , α , p ) K(W,\alpha;p) for the step-up index evaluated at p ∈ [ 0 , 1 ] m p\in[0,1]^{m} . For p ≤ p ′ p\leq p^{\prime} coordinatewise and
+ k = 1 , … , m k=1,\ldots,m , 
+
+ ∑ j = 1 m 𝟏 { p j ′ ≤ α ​ W j ​ k m } ≤ ∑ j = 1 m 𝟏 { p j ≤ α ​ W j ​ k m } . \sum_{j=1}^{m}\mathbf{1}\left\{p^{\prime}_{j}\leq\frac{\alpha W_{j}k}{m}\right\}\leq\sum_{j=1}^{m}\mathbf{1}\left\{p_{j}\leq\frac{\alpha W_{j}k}{m}\right\}. 
+
+ Every step-up index feasible for p ′ p^{\prime} is therefore
+feasible for p p , and
+ K ⁡ ( W , α , p ′ ) ≤ K ⁡ ( W , α , p ) K(W,\alpha;p^{\prime})\leq K(W,\alpha;p) .
+By Lemma   3.1 ,
+ | wBH ⁡ ( W , α , p ′ ) | ≤ | wBH ⁡ ( W , α , p ) | |\wBH(W,\alpha;p^{\prime})|\leq|\wBH(W,\alpha;p)| .
+Hence, for each r = 1 , … , m r=1,\ldots,m , the event
+ { | wBH ( W , α ; p ) | < r } \{|\wBH(W,\alpha;p)|<r\} is coordinatewise
+nondecreasing in p p .
+The cumulative PRDS assumption gives, for every
+ i ∈ I 0 i\in I_{0} ,
+ u ⟼ Pr ⁡ ( K < r ∣ P i ≤ u , ℋ ) u\longmapsto\Pr(K<r\mid P_{i}\leq u,\mathcal{H}) 
+nondecreasing. Conditional null validity gives
+ Pr ⁡ ( P i ≤ u ∣ ℋ ) ≤ u \Pr(P_{i}\leq u\mid\mathcal{H})\leq u .
+Apply Lemma   4.3 
+conditionally on ℋ \mathcal{H} with
+ U = P i , c = α ​ W i m U=P_{i},\;c=\frac{\alpha W_{i}}{m} .
+Then 
+
+ 𝔼 ⁡ [ 𝟏 { P i ≤ α W i K / m } K ∨ 1 | ℋ ] ≤ α ​ W i m . \mathbb{E}\left[\frac{\mathbf{1}\{P_{i}\leq\alpha W_{i}K/m\}}{K\vee 1}\,\middle|\,\mathcal{H}\right]\leq\frac{\alpha W_{i}}{m}. 
+
+ Consequently, 
+
+ 𝔼 ​ { FDP ⁡ ( wBH ⁡ ( W , α ) ) ∣ ℋ } \displaystyle\mathbb{E}\{\FDP(\wBH(W,\alpha))\mid\mathcal{H}\} 
+ = ∑ i ∈ I 0 𝔼 ⁡ [ 𝟏 { i ∈ wBH ( W , α ) } K ∨ 1 | ℋ ] \displaystyle=\sum_{i\in I_{0}}\mathbb{E}\left[\frac{\mathbf{1}\{i\in\wBH(W,\alpha)\}}{K\vee 1}\,\middle|\,\mathcal{H}\right] 
+
+ ≤ ∑ i ∈ I 0 𝔼 ⁡ [ 𝟏 { P i ≤ α W i K / m } K ∨ 1 | ℋ ] \displaystyle\leq\sum_{i\in I_{0}}\mathbb{E}\left[\frac{\mathbf{1}\{P_{i}\leq\alpha W_{i}K/m\}}{K\vee 1}\,\middle|\,\mathcal{H}\right] 
+
+ ≤ α m ​ ∑ i ∈ I 0 W i ≤ α m ​ ∑ i = 1 m W i = α . \displaystyle\leq\frac{\alpha}{m}\sum_{i\in I_{0}}W_{i}\leq\frac{\alpha}{m}\sum_{i=1}^{m}W_{i}=\alpha. 
+
+ ∎ 
+
+ Example 4.5 (Failure of direct weighted BH under negative correlation) . 
+
+ Let m = 2 m=2 , q = 0.1 q=0.1 , and W = ( 0.7 , 1.3 ) W=(0.7,1.3) . Both hypotheses are true. Suppose Z Z is centered bivariate normal with unit marginal variances and correlation − 0.3 -0.3 , and set P i = 1 − Φ ⁡ ( Z i ) P_{i}=1-\Phi(Z_{i}) . For u , v ∈ [ 0 , 1 ] u,v\in[0,1] , define F ⁡ ( u , v ) = Pr ⁡ ( P 1 ≤ u , P 2 ≤ v ) F(u,v)=\Pr(P_{1}\leq u,P_{2}\leq v) . Direct integration yields 
+
+ FDR ⁡ { wBH ⁡ ( W , q ) } \displaystyle\FDR\{\wBH(W,q)\} 
+ = q + F ⁡ ( 0.07 , 0.13 ) − F ⁡ ( 0.035 , 0.13 ) − F ⁡ ( 0.07 , 0.065 ) ≈ 0.1005506 > q . \displaystyle=q+F(0.07,0.13)-F(0.035,0.13)-F(0.07,0.065)\approx 0.1005506>q. 
+
+ For β = 0.01 \beta=0.01 , the discounted weighted BY fallback in ( 3.4 ) uses q ∘ / c 2 q^{\circ}/c_{2} with c 2 = 3 / 2 c_{2}=3/2 . Its FDR in this example is approximately 0.0608 0.0608 . A sound certificate accepts with probability at most β \beta . Conditional separation therefore bounds routed FDR by 
+
+ 0.01 ​ ( 0.1006 ) + 0.99 ​ ( 0.0608 ) < 0.0612 < q . 0.01(0.1006)+0.99(0.0608)<0.0612<q. 
+
+ The excess of direct weighted BH over q q is small, but it is a strict finite-sample violation. This example illustrates the protective role of routing without asserting that the same violation occurs in the simulations below. 
+
+ Lemma 4.6 (Conditional routing identity) . 
+
+ Suppose Assumption   2.1 holds.
+Let f f be a bounded real-valued set
+functional such that f ⁡ ( S ) f(S) is
+ ℋ \mathcal{H} -measurable for every fixed
+ S ⊆ { 1 , … , m } S\subseteq\{1,\ldots,m\} .
+Then 
+
+ 𝔼 ​ { f ⁡ ( R ) ∣ ℋ } \displaystyle\mathbb{E}\{f(R)\mid\mathcal{H}\} 
+ = Pr ⁡ ( C = 1 ∣ ℋ ) ​ 𝔼 ​ { f ⁡ ( R w ) ∣ ℋ } + Pr ⁡ ( C = 0 ∣ ℋ ) ​ 𝔼 ​ { f ⁡ ( R 0 ) ∣ ℋ } \displaystyle=\Pr(C=1\mid\mathcal{H})\mathbb{E}\{f(R^{w})\mid\mathcal{H}\}+\Pr(C=0\mid\mathcal{H})\mathbb{E}\{f(R^{0})\mid\mathcal{H}\} 
+
+ almost surely. 
+
+ Proof. 
+
+ Both R w R^{w} and R 0 R^{0} are measurable functions of
+ ( ℋ , P ) (\mathcal{H},P) . Hence Assumption   2.1 gives C ⟂ ( R w , R 0 ) | ℋ . C\perp(R^{w},R^{0})\mid\mathcal{H}. 
+Moreover,
+ f ( R ) = f ( R w ) 𝟏 { C = 1 } + f ( R 0 ) 𝟏 { C = 0 } f(R)=f(R^{w})\mathbf{1}\{C=1\}+f(R^{0})\mathbf{1}\{C=0\} .
+Taking conditional expectations and applying conditional independence
+gives the stated identity.
+∎ 
+
+ Conditional on ℋ \mathcal{H} , the null set I 0 I_{0} is fixed. Hence
+ Lemma   4.6 applies with f = FDP f=\FDP . 
+
+ Theorem 4.7 (Certified FDR control) . 
+
+ Let 0 < β < q < 1 0<\beta<q<1 and define q ∘ q^{\circ} by ( 3.1 ). Suppose Assumption   2.1 holds and 
+
+ 𝔼 ⁡ { FDP ⁡ ( R 0 ) ∣ ℋ } ≤ q ∘ \mathbb{E}\{\FDP(R^{0})\mid\mathcal{H}\}\leq q^{\circ} 
+
+ almost surely. Assume that, for almost every realization of
+ ℋ \mathcal{H} , either 
+
+ 𝔼 ⁡ { FDP ⁡ ( R w ) ∣ ℋ } ≤ q ​ or ​ Pr ⁡ ( C = 1 ∣ ℋ ) ≤ β . \mathbb{E}\{\FDP(R^{w})\mid\mathcal{H}\}\leq q\;\text{or}\;\Pr(C=1\mid\mathcal{H})\leq\beta. 
+
+ Then 
+
+ 𝔼 ⁡ { FDP ⁡ ( R ) ∣ ℋ } ≤ q almost surely , \mathbb{E}\{\FDP(R)\mid\mathcal{H}\}\leq q\quad\text{almost surely}, 
+
+ (4.1) 
+
+ and consequently FDR ⁡ ( R ) ≤ q \FDR(R)\leq q . 
+
+ Proof. 
+
+ Fix a realization of ℋ \mathcal{H} outside a null set on which the
+conditional routing identity and all stated conditional bounds hold.
+Write
+ p C := Pr ⁡ ( C = 1 ∣ ℋ ) p_{C}:=\Pr(C=1\mid\mathcal{H}) .
+If
+ 𝔼 ⁡ { FDP ⁡ ( R w ) ∣ ℋ } ≤ q \mathbb{E}\{\FDP(R^{w})\mid\mathcal{H}\}\leq q ,
+then Lemma   4.6 gives 
+
+ 𝔼 ​ { FDP ⁡ ( R ) ∣ ℋ } \displaystyle\mathbb{E}\{\FDP(R)\mid\mathcal{H}\} 
+ ≤ p C ​ q + ( 1 − p C ) ​ q ∘ \displaystyle\leq p_{C}q+(1-p_{C})q^{\circ} 
+
+ ≤ q . \displaystyle\leq q. 
+
+ Otherwise, the theorem assumption gives p C ≤ β p_{C}\leq\beta . Since
+ 0 ≤ FDP ⁡ ( R w ) ≤ 1 0\leq\FDP(R^{w})\leq 1 , 
+
+ 𝔼 ​ { FDP ⁡ ( R ) ∣ ℋ } \displaystyle\mathbb{E}\{\FDP(R)\mid\mathcal{H}\} 
+ ≤ p C + ( 1 − p C ) ​ q ∘ \displaystyle\leq p_{C}+(1-p_{C})q^{\circ} 
+
+ = q ∘ + ( 1 − q ∘ ) ​ p C \displaystyle=q^{\circ}+(1-q^{\circ})p_{C} 
+
+ ≤ q ∘ + ( 1 − q ∘ ) ​ β = q . \displaystyle\leq q^{\circ}+(1-q^{\circ})\beta=q. 
+
+ Thus
+ 𝔼 ⁡ { FDP ⁡ ( R ) ∣ ℋ } ≤ q ​ almost surely \mathbb{E}\{\FDP(R)\mid\mathcal{H}\}\leq q\;\text{almost surely} .
+Taking expectations completes the proof.
+∎ 
+
+ Theorem 4.8 (Boundary obstruction for uniformly sound certification) . 
+
+ Condition on ℋ \mathcal{H} . Let Q 0 , Q 1 , … Q_{0},Q_{1},\ldots be conditional laws
+of the certification data, with ‖ Q − Q ′ ‖ TV = sup A | Q ⁡ ( A ) − Q ′ ​ ( A ) | \|Q-Q^{\prime}\|_{\mathrm{TV}}=\sup_{A}|Q(A)-Q^{\prime}(A)| denoting total variation distance. If 
+
+ Q r ​ ( C = 1 ) ≤ β for every  ​ r ≥ 1 , ‖ Q r − Q 0 ‖ TV ⟶ 0 , Q_{r}(C=1)\leq\beta\quad\text{for every }r\geq 1,\qquad\|Q_{r}-Q_{0}\|_{\mathrm{TV}}\longrightarrow 0, 
+
+ then 
+
+ Q 0 ​ ( C = 1 ) ≤ β . Q_{0}(C=1)\leq\beta. 
+
+ Proof. 
+
+ For every r ≥ 1 r\geq 1 , 
+
+ Q 0 ​ ( C = 1 ) ≤ Q r ​ ( C = 1 ) + ‖ Q r − Q 0 ‖ TV ≤ β + ‖ Q r − Q 0 ‖ TV . Q_{0}(C=1)\leq Q_{r}(C=1)+\|Q_{r}-Q_{0}\|_{\mathrm{TV}}\leq\beta+\|Q_{r}-Q_{0}\|_{\mathrm{TV}}. 
+
+ Letting r → ∞ r\to\infty proves the claim.
+∎ 
+
+ 4.2 Gaussian certification and sample complexity 
+
+ Proposition 4.9 (One-sided Gaussian correlation concentration) . 
+
+ Under Assumptions   2.5 and  3.2 , for each checked pair ( i , j ) ∈ J (i,j)\in J and x > 0 x>0 , 
+
+ Pr ⁡ ( Γ ^ i ​ j − Γ i ​ j ≥ 2 ​ x N C + 2 ​ x N C | ℋ ) ≤ e − x , \Pr\left(\widehat{\Gamma}_{ij}-\Gamma_{ij}\geq 2\sqrt{\frac{x}{N_{C}}}+2\frac{x}{N_{C}}\,\middle|\,\mathcal{H}\right)\leq e^{-x}, 
+
+ and 
+
+ Pr ⁡ ( Γ i ​ j − Γ ^ i ​ j ≥ 2 ​ x N C + 2 ​ x N C | ℋ ) ≤ e − x . \Pr\left(\Gamma_{ij}-\widehat{\Gamma}_{ij}\geq 2\sqrt{\frac{x}{N_{C}}}+2\frac{x}{N_{C}}\,\middle|\,\mathcal{H}\right)\leq e^{-x}. 
+
+ Proof of Proposition   4.9 . 
+
+ Condition on ℋ \mathcal{H} and fix ( i , j ) ∈ J (i,j)\in J .
+Write ρ = Γ i ​ j \rho=\Gamma_{ij} .
+For any ρ ∈ [ − 1 , 1 ] \rho\in[-1,1] , consider one certification
+vector, take independent U 1 , U 2 ∼ N ⁡ ( 0 , 1 ) U_{1},U_{2}\sim N(0,1) 
+and write 
+
+ Y i = 1 + ρ ​ U 1 + 1 − ρ ​ U 2 2 , Y j = 1 + ρ ​ U 1 − 1 − ρ ​ U 2 2 . Y_{i}=\frac{\sqrt{1+\rho}\,U_{1}+\sqrt{1-\rho}\,U_{2}}{\sqrt{2}},\qquad Y_{j}=\frac{\sqrt{1+\rho}\,U_{1}-\sqrt{1-\rho}\,U_{2}}{\sqrt{2}}. 
+
+ Then 
+
+ Y i ​ Y j − ρ = 1 + ρ 2 ​ ( U 1 2 − 1 ) − 1 − ρ 2 ​ ( U 2 2 − 1 ) . Y_{i}Y_{j}-\rho=\frac{1+\rho}{2}(U_{1}^{2}-1)-\frac{1-\rho}{2}(U_{2}^{2}-1). 
+
+ For U ∼ N ⁡ ( 0 , 1 ) U\sim N(0,1) and | a | < 1 / 2 |a|<1/2 , 
+
+ log ⁡ 𝔼 ​ e a ⁡ ( U 2 − 1 ) \displaystyle\log\mathbb{E}e^{a(U^{2}-1)} 
+ = − a − 1 2 ​ log ⁡ ( 1 − 2 ​ a ) \displaystyle=-a-\frac{1}{2}\log(1-2a) 
+
+ = 1 2 ​ ∑ k = 2 ∞ ( 2 ​ a ) k k \displaystyle=\frac{1}{2}\sum_{k=2}^{\infty}\frac{(2a)^{k}}{k} 
+
+ ≤ 1 2 ​ ∑ k = 2 ∞ 2 k − 1 ​ | a | k \displaystyle\leq\frac{1}{2}\sum_{k=2}^{\infty}2^{k-1}|a|^{k} 
+
+ = a 2 1 − 2 ​ | a | . \displaystyle=\frac{a^{2}}{1-2|a|}. 
+
+ Hence, for | t | < 1 / 2 |t|<1/2 , independence gives 
+
+ log ⁡ 𝔼 ​ e t ⁡ ( Y i ​ Y j − ρ ) \displaystyle\log\mathbb{E}e^{t(Y_{i}Y_{j}-\rho)} 
+ ≤ ( 1 + ρ ) 2 ​ t 2 / 4 1 − ( 1 + ρ ) ​ | t | + ( 1 − ρ ) 2 ​ t 2 / 4 1 − ( 1 − ρ ) ​ | t | \displaystyle\leq\frac{(1+\rho)^{2}t^{2}/4}{1-(1+\rho)|t|}+\frac{(1-\rho)^{2}t^{2}/4}{1-(1-\rho)|t|} 
+
+ ≤ { ( 1 + ρ ) 2 + ( 1 − ρ ) 2 } ​ t 2 / 4 1 − 2 ​ | t | \displaystyle\leq\frac{\{(1+\rho)^{2}+(1-\rho)^{2}\}t^{2}/4}{1-2|t|} 
+
+ = ( 1 + ρ 2 ) ​ t 2 / 2 1 − 2 ​ | t | ≤ t 2 1 − 2 ​ | t | . \displaystyle=\frac{(1+\rho^{2})t^{2}/2}{1-2|t|}\leq\frac{t^{2}}{1-2|t|}. 
+
+ The bound includes ρ = ± 1 \rho=\pm 1 , since
+ 1 − ( 1 ± ρ ) ​ | t | ≥ 1 − 2 ​ | t | > 0 1-(1\pm\rho)|t|\geq 1-2|t|>0 for | t | < 1 / 2 |t|<1/2 . 
+
+ For 0 < λ < N C / 2 0<\lambda<N_{C}/2 , independence across
+certification observations gives 
+
+ log ⁡ 𝔼 ​ exp ⁡ { λ ⁡ ( Γ ^ i ​ j − Γ i ​ j ) } \displaystyle\log\mathbb{E}\exp\left\{\lambda(\widehat{\Gamma}_{ij}-\Gamma_{ij})\right\} 
+ = ∑ ℓ = 1 N C log ⁡ 𝔼 ​ exp ⁡ [ λ N C ​ { Y i ( ℓ ) ​ Y j ( ℓ ) − ρ } ] \displaystyle=\sum_{\ell=1}^{N_{C}}\log\mathbb{E}\exp\left[\frac{\lambda}{N_{C}}\{Y_{i}^{(\ell)}Y_{j}^{(\ell)}-\rho\}\right] 
+
+ ≤ N C ​ ( λ / N C ) 2 1 − 2 ​ λ / N C \displaystyle\leq N_{C}\frac{(\lambda/N_{C})^{2}}{1-2\lambda/N_{C}} 
+
+ = ( 2 / N C ) ​ λ 2 2 ​ { 1 − ( 2 / N C ) ​ λ } . \displaystyle=\frac{(2/N_{C})\lambda^{2}}{2\{1-(2/N_{C})\lambda\}}. 
+
+ For x > 0 x>0 , put t = x / N C t=\sqrt{x/N_{C}} and
+ λ = N C ​ t / ( 1 + 2 ​ t ) \lambda=N_{C}t/(1+2t) .
+Then 0 < λ < N C / 2 0<\lambda<N_{C}/2 . Chernoff’s
+bound and the preceding MGF inequality give 
+
+ log ⁡ Pr ⁡ ( Γ ^ i ​ j − Γ i ​ j ≥ 2 ​ t + 2 ​ t 2 | ℋ ) \displaystyle\log\Pr\left(\widehat{\Gamma}_{ij}-\Gamma_{ij}\geq 2t+2t^{2}\,\middle|\,\mathcal{H}\right) 
+ ≤ λ 2 N C ​ ( 1 − 2 ​ λ / N C ) − λ ⁡ ( 2 ​ t + 2 ​ t 2 ) \displaystyle\leq\frac{\lambda^{2}}{N_{C}(1-2\lambda/N_{C})}-\lambda(2t+2t^{2}) 
+
+ = N C ​ t 2 1 + 2 ​ t − 2 ​ N C ​ t 2 ​ ( 1 + t ) 1 + 2 ​ t \displaystyle=\frac{N_{C}t^{2}}{1+2t}-\frac{2N_{C}t^{2}(1+t)}{1+2t} 
+
+ = − N C ​ t 2 = − x . \displaystyle=-N_{C}t^{2}=-x. 
+
+ The MGF bound is symmetric in the sign of t t .
+Therefore 
+
+ log ⁡ 𝔼 ​ exp ⁡ { λ ⁡ ( Γ i ​ j − Γ ^ i ​ j ) } ≤ ( 2 / N C ) ​ λ 2 2 ​ { 1 − ( 2 / N C ) ​ λ } . \log\mathbb{E}\exp\left\{\lambda(\Gamma_{ij}-\widehat{\Gamma}_{ij})\right\}\leq\frac{(2/N_{C})\lambda^{2}}{2\{1-(2/N_{C})\lambda\}}. 
+
+ The same Chernoff calculation applied to
+ Γ i ​ j − Γ ^ i ​ j \Gamma_{ij}-\widehat{\Gamma}_{ij} proves the lower-tail bound.
+∎ 
+
+ Corollary 4.10 (One-sided Gaussian PRDS) . 
+
+ Under Assumptions   2.3 and  2.4 , suppose Γ i ​ j ≥ 0 \Gamma_{ij}\geq 0 for every i ∈ I 0 i\in I_{0} and j ≠ i j\neq i . Then, conditionally on ℋ \mathcal{H} , the p p -value vector P P is
+PRDS on I 0 I_{0} . Consequently, 𝔼 ⁡ { FDP ⁡ ( R w ) ∣ ℋ } ≤ q . \mathbb{E}\{\FDP(R^{w})\mid\mathcal{H}\}\leq q. 
+
+ Proof. 
+
+ Fix i ∈ I 0 i\in I_{0} and let D ⊆ [ 0 , 1 ] m D\subseteq[0,1]^{m} be coordinatewise
+nondecreasing. For t ∈ ( 0 , 1 ) t\in(0,1) ,
+ P i ≤ t ⟺ Z i ≥ Φ − 1 ( 1 − t ) P_{i}\leq t\quad\Longleftrightarrow\quad Z_{i}\geq\Phi^{-1}(1-t) . 
+
+ For z ∈ ℝ z\in\mathbb{R} , define
+ g i ​ ( z ) := Pr ⁡ ( P ∈ D ∣ Z i = z , ℋ ) g_{i}(z):=\Pr(P\in D\mid Z_{i}=z,\mathcal{H}) .
+The conditional law of Z − i Z_{-i} is Gaussian with mean
+ μ − i + Γ − i , i ​ ( z − μ i ) \mu_{-i}+\Gamma_{-i,i}(z-\mu_{i}) 
+and covariance
+ Γ − i , − i − Γ − i , i ​ Γ i , − i \Gamma_{-i,-i}-\Gamma_{-i,i}\Gamma_{i,-i} ,
+which does not depend on z z .
+Couple the conditional Gaussian vectors at z ≤ z ′ z\leq z^{\prime} using the same centered residual.
+Then
+ Z − i ​ ( z ′ ) − Z − i ​ ( z ) = Γ − i , i ​ ( z ′ − z ) ≥ 0 Z_{-i}(z^{\prime})-Z_{-i}(z)=\Gamma_{-i,i}(z^{\prime}-z)\geq 0 
+coordinatewise. Since u ↦ 1 − Φ ⁡ ( u ) u\mapsto 1-\Phi(u) is decreasing, the associated p p -value vectors satisfy
+ P ⁡ ( z ′ ) ≤ P ⁡ ( z ) P(z^{\prime})\leq P(z) .
+Because D D is coordinatewise nondecreasing,
+ 𝟏 { P ( z ′ ) ∈ D } ≤ 𝟏 { P ( z ) ∈ D } \mathbf{1}\{P(z^{\prime})\in D\}\leq\mathbf{1}\{P(z)\in D\} .
+Therefore g i g_{i} is nonincreasing.
+Since P i = 1 − Φ ⁡ ( Z i ) P_{i}=1-\Phi(Z_{i}) , the map
+ t ⟼ g i ​ { Φ − 1 ​ ( 1 − t ) } t\longmapsto g_{i}\{\Phi^{-1}(1-t)\} 
+is a regular conditional version of
+ Pr ⁡ ( P ∈ D ∣ P i = t , ℋ ) \Pr(P\in D\mid P_{i}=t,\mathcal{H}) 
+for 0 < t < 1 0<t<1 .
+Both constituent maps are nonincreasing, so their composition is nondecreasing.
+This proves standard PRDS on I 0 I_{0} . 
+
+ For 0 < t ≤ t ′ ≤ 1 0<t\leq t^{\prime}\leq 1 , the conditional distribution of P i P_{i} given P i ≤ t P_{i}\leq t is stochastically dominated by that given P i ≤ t ′ P_{i}\leq t^{\prime} , conditional on ℋ \mathcal{H} . Indeed, for u < t u<t its distribution function is Pr ⁡ ( P i ≤ u ∣ ℋ ) / Pr ⁡ ( P i ≤ t ∣ ℋ ) \Pr(P_{i}\leq u\mid\mathcal{H})/\Pr(P_{i}\leq t\mid\mathcal{H}) , which decreases as t t increases; for u ≥ t u\geq t it equals one. Since the conditional probability of D D given P i = u P_{i}=u is nondecreasing in u u , averaging over these truncated laws gives 
+
+ Pr ⁡ ( P ∈ D ∣ P i ≤ t , ℋ ) ≤ Pr ⁡ ( P ∈ D ∣ P i ≤ t ′ , ℋ ) . \Pr(P\in D\mid P_{i}\leq t,\mathcal{H})\leq\Pr(P\in D\mid P_{i}\leq t^{\prime},\mathcal{H}). 
+
+ The case t = 0 t=0 is excluded because its conditioning event has probability zero. Thus cumulative PRDS holds. Proposition   4.4 with α = q \alpha=q yields 𝔼 ⁡ { FDP ⁡ ( R w ) ∣ ℋ } ≤ q \mathbb{E}\{\FDP(R^{w})\mid\mathcal{H}\}\leq q .
+∎ 
+
+ Because I 0 I_{0} is unknown, the operational certificate verifies a
+stronger null-free sign condition on all prespecified certified pairs.
+This condition is sufficient, but not necessary, for the validity of the
+weighted-BH branch. 
+
+ Remark 4.11 (Sufficiency rather than necessity) . 
+
+ The distinction between the null-index condition in
+ Corollary   4.10 and the operational null-free condition is
+substantive. For example, let m = 3 m=3 , I 0 = { 1 } I_{0}=\{1\} , and 
+
+ Γ a = ( 1 a a a 1 − a a − a 1 ) , 0 < a < 1 2 . \Gamma_{a}=\begin{pmatrix}1&a&a\\
+a&1&-a\\
+a&-a&1\end{pmatrix},\qquad 0<a<\frac{1}{2}. 
+
+ The eigenvalues of Γ a \Gamma_{a} are
+ 1 − 2 ​ a ,  1 + a ,  1 + a 1-2a,\;1+a,\;1+a ,
+so Γ a \Gamma_{a} is a valid correlation matrix. Moreover,
+ ( Γ a ) 1 ​ j ≥ 0 ​ for every  ​ j ≠ 1 (\Gamma_{a})_{1j}\geq 0\;\text{for every }j\neq 1 .
+Thus, under the remaining assumptions of
+ Corollary   4.10 , the p p -values are PRDS on I 0 I_{0} and the
+weighted-BH branch controls FDR. Nevertheless, for the global pair set,
+ s J ​ ( Γ a ) = − a < 0 s_{J}(\Gamma_{a})=-a<0 .
+Hence a negative certified-pair correlation can arise entirely between
+nonnull coordinates. More generally, neither s J ​ ( Γ ) < 0 s_{J}(\Gamma)<0 nor the
+sample-level outcome C = 0 C=0 implies that weighted BH is invalid. It means
+only that the chosen sufficient null-free sign class was not certified. 
+
+ Theorem 4.12 (Intersection–union Gaussian sign certification) . 
+
+ Suppose Assumptions   2.5 and  3.2 hold. Let
+ d = | J | d=|J| and let C C be defined as in
+ Section   3.2 , using ( 3.6 ) for d ≥ 1 d\geq 1 . When d ≥ 1 d\geq 1 , let
+ τ \tau and Δ \Delta be defined by ( 3.5 ), with s J ​ ( Γ ) = min ( i , j ) ∈ J ⁡ Γ i ​ j s_{J}(\Gamma)=\min_{(i,j)\in J}\Gamma_{ij} . 
+
+ If d ≥ 1 d\geq 1 , then, almost surely, 
+
+ s J ​ ( Γ ) ≤ 0 \displaystyle s_{J}(\Gamma)\leq 0 
+ ⟹ Pr ( C = 1 ∣ ℋ ) ≤ β , s J ( Γ ) ≥ Δ ⟹ Pr ( C = 0 ∣ ℋ ) ≤ β . \displaystyle\Longrightarrow\ \Pr(C=1\mid\mathcal{H})\leq\beta,\;\ s_{J}(\Gamma)\geq\Delta\ \Longrightarrow\ \Pr(C=0\mid\mathcal{H})\leq\beta. 
+
+ If, in addition,
+ Assumptions   2.3 and  2.4 hold and R 0 R^{0} is
+a prespecified fallback from Section   3.1 , then, for
+every d ≥ 0 d\geq 0 , 
+
+ 𝔼 ⁡ { FDP ⁡ ( R ) ∣ ℋ } ≤ q almost surely , \mathbb{E}\{\FDP(R)\mid\mathcal{H}\}\leq q\quad\text{almost surely}, 
+
+ and consequently FDR ⁡ ( R ) ≤ q \FDR(R)\leq q . 
+
+ Proof. 
+
+ Fix a realization of ℋ \mathcal{H} for which the stated assumptions hold. On { m = 0 } \{m=0\} the rejection set is empty and the FDR contribution is zero. For m ≥ 1 m\geq 1 and d ≥ 1 d\geq 1 , first use only Assumptions   2.5 and  3.2 . 
+
+ If s J ​ ( Γ ) ≤ 0 s_{J}(\Gamma)\leq 0 , choose ( i , j ) ∈ J (i,j)\in J such that
+ Γ i ​ j ≤ 0 \Gamma_{ij}\leq 0 . Then 
+
+ Pr ⁡ ( C = 1 ∣ ℋ ) \displaystyle\Pr(C=1\mid\mathcal{H}) 
+ ≤ Pr ⁡ ( Γ ^ i ​ j ≥ τ ∣ ℋ ) \displaystyle\leq\Pr(\widehat{\Gamma}_{ij}\geq\tau\mid\mathcal{H}) 
+
+ ≤ Pr ⁡ ( Γ ^ i ​ j − Γ i ​ j ≥ τ ∣ ℋ ) \displaystyle\leq\Pr(\widehat{\Gamma}_{ij}-\Gamma_{ij}\geq\tau\mid\mathcal{H}) 
+
+ ≤ β , \displaystyle\leq\beta, 
+
+ where the last inequality follows from
+ Proposition   4.9 with
+ x = log ⁡ ( 1 / β ) x=\log(1/\beta) . 
+
+ If s J ​ ( Γ ) ≥ Δ s_{J}(\Gamma)\geq\Delta , then 
+
+ { C = 0 } \displaystyle\{C=0\} 
+ ⊆ ⋃ ( i , j ) ∈ J { Γ ^ i ​ j < τ } ⊆ ⋃ ( i , j ) ∈ J { Γ i ​ j − Γ ^ i ​ j ≥ Δ − τ } . \displaystyle\subseteq\bigcup_{(i,j)\in J}\{\widehat{\Gamma}_{ij}<\tau\}\subseteq\bigcup_{(i,j)\in J}\left\{\Gamma_{ij}-\widehat{\Gamma}_{ij}\geq\Delta-\tau\right\}. 
+
+ Since
+ Δ − τ = 2 ​ log ⁡ ( d / β ) N C + 2 ​ log ⁡ ( d / β ) N C \Delta-\tau=2\sqrt{\frac{\log(d/\beta)}{N_{C}}}+2\frac{\log(d/\beta)}{N_{C}} ,
+ Proposition   4.9 and the union bound give
+ Pr ⁡ ( C = 0 ∣ ℋ ) ≤ d ​ exp ⁡ { − log ⁡ ( d / β ) } = β \Pr(C=0\mid\mathcal{H})\leq d\exp\{-\log(d/\beta)\}=\beta . 
+
+ For FDR control, now impose the additional assumptions in the second part of
+ Theorem   4.12 . The certificate is a measurable function of ℋ \mathcal{H} and the reference scores. Since the testing p p -values are functions of Z Z , the conditional independence in Assumption   2.5 implies Assumption   2.1 .
+For m ≥ 1 m\geq 1 , Assumption   2.4 implies conditional null validity, so
+ Proposition   4.2 gives 𝔼 ⁡ { FDP ⁡ ( R 0 ) ∣ ℋ } ≤ q ∘ \mathbb{E}\{\FDP(R^{0})\mid\mathcal{H}\}\leq q^{\circ} . 
+
+ Because J J and Γ \Gamma are ℋ \mathcal{H} -measurable, the events { d = 0 } \{d=0\} , { d ≥ 1 , s J ​ ( Γ ) ≥ 0 } \{d\geq 1,\ s_{J}(\Gamma)\geq 0\} , and { d ≥ 1 , s J ​ ( Γ ) < 0 } \{d\geq 1,\ s_{J}(\Gamma)<0\} form an ℋ \mathcal{H} -measurable partition of the nonempty-family event. On the first event all pairs are omitted, so Assumption   3.2 gives nonnegative correlations and C = 1 C=1 . On the second event the same sign condition follows from s J ​ ( Γ ) ≥ 0 s_{J}(\Gamma)\geq 0 and Assumption   3.2 . On both events, Corollary   4.10 yields 𝔼 ⁡ { FDP ⁡ ( R w ) ∣ ℋ } ≤ q \mathbb{E}\{\FDP(R^{w})\mid\mathcal{H}\}\leq q . On the third event, soundness gives Pr ⁡ ( C = 1 ∣ ℋ ) ≤ β \Pr(C=1\mid\mathcal{H})\leq\beta . Thus the conditional hypotheses of Theorem   4.7 hold on the entire partition. On the empty-family event, both branches have zero FDP by convention. Applying Theorem   4.7 yields ( 4.1 ) and hence FDR ⁡ ( R ) ≤ q \FDR(R)\leq q .
+∎ 
+
+ Remark 4.13 (Exact Gaussian calibration) . 
+
+ Conditional on ℋ \mathcal{H} , for a checked pair with correlation ρ = Γ i ​ j \rho=\Gamma_{ij} , the Gaussian cross-moment representation is 
+
+ Γ ^ i ​ j ​ = 𝑑 ​ ( 1 + ρ ) ​ U + − ( 1 − ρ ) ​ U − 2 ​ N C , U + , U − ∼ iid χ N C 2 . \widehat{\Gamma}_{ij}\overset{d}{=}\frac{(1+\rho)U_{+}-(1-\rho)U_{-}}{2N_{C}},\qquad U_{+},U_{-}\stackrel{{\scriptstyle\mathrm{iid}}}{{\sim}}\chi^{2}_{N_{C}}. 
+
+ (4.2) 
+
+ This follows by summing the independent Gaussian quadratic forms used in the proof of Proposition   4.9 . Under a common coupling of U + U_{+} and U − U_{-} , the right-hand side is nondecreasing in ρ \rho . Hence zero correlation is least favorable for testing ρ ≤ 0 \rho\leq 0 . For d ≥ 1 d\geq 1 , let τ ex \tau_{\mathrm{ex}} satisfy 
+
+ Pr ⁡ ( U + − U − 2 ​ N C ≥ τ ex ) = β . \Pr\left(\frac{U_{+}-U_{-}}{2N_{C}}\geq\tau_{\mathrm{ex}}\right)=\beta. 
+
+ (4.3) 
+
+ The cumulative distribution function of ( U + − U − ) / ( 2 ​ N C ) (U_{+}-U_{-})/(2N_{C}) is continuous and strictly increasing on ℝ \mathbb{R} , so the quantile in ( 4.3 ) is unique. Replacing τ \tau by τ ex \tau_{\mathrm{ex}} in the intersection–union decision preserves soundness by the same component-test argument. Moreover, τ ex ≤ τ \tau_{\mathrm{ex}}\leq\tau by Proposition   4.9 , so the exact-calibrated certificate accepts whenever the original certificate accepts. Under the assumptions of Theorem   4.12 , the same FDR guarantee follows. With weighted BY fallback, the routed rejection set can only increase, because the fallback is contained in the weighted BH branch. The explicit threshold in ( 3.5 ) is retained throughout the numerical study and the sample-size bounds. The exact threshold provides an alternative calibration under the same Gaussian model. 
+
+ An e-value for H i H_{i} is a nonnegative statistic with expectation at most one under that null. For m ≥ 1 m\geq 1 and nonnegative evidence values e 1 , … , e m e_{1},\ldots,e_{m} , e-BH orders them as e ( 1 ) ≥ ⋯ ≥ e ( m ) e_{(1)}\geq\cdots\geq e_{(m)} and rejects the hypotheses with the k k largest values, where k k is the largest index satisfying e ( k ) ≥ m / ( q ​ k ) e_{(k)}\geq m/(qk) . If no such index exists, it rejects none. The procedure controls FDR when the sum of the expectations of the true-null e-values is at most m m ( Wang and Ramdas,, 2022 ; Ignatiadis et al., 2024a, ) . 
+
+ Proposition 4.14 (Comparison with Gaussian exponential e-values) . 
+
+ Suppose m ≥ 1 m\geq 1 and Assumptions   2.3 and  2.4 hold. Let λ i ≥ 0 \lambda_{i}\geq 0 be ℋ \mathcal{H} -measurable and define E i = exp ⁡ ( λ i ​ Z i − λ i 2 / 2 ) E_{i}=\exp(\lambda_{i}Z_{i}-\lambda_{i}^{2}/2) . Let R eBH R_{\mathrm{eBH}} be the rejection set from e-BH at level q q applied to W i ​ E i W_{i}E_{i} , and let R w R^{w} be the rejection set from weighted BH applied to P i = 1 − Φ ⁡ ( Z i ) P_{i}=1-\Phi(Z_{i}) with the same weights and testing scores. Then 
+
+ R eBH ⊆ R w for every realization of the scores . R_{\mathrm{eBH}}\subseteq R^{w}\quad\text{for every realization of the scores}. 
+
+ The weighted exponential e-values are valid for e-BH under arbitrary dependence. Under the further assumptions of Assumptions   2.1 , 2.5 and  3.2 , with d ≥ 1 d\geq 1 and s J ​ ( Γ ) ≥ Δ s_{J}(\Gamma)\geq\Delta , let R R denote the routed rejection set with weighted BY fallback. If m > | I 0 | m>|I_{0}| , then 
+
+ 𝔼 ⁡ { Power ⁡ ( R ) ∣ ℋ } ≥ ( 1 − β ) ​ 𝔼 ​ { Power ⁡ ( R eBH ) ∣ ℋ } . \mathbb{E}\{\Power(R)\mid\mathcal{H}\}\geq(1-\beta)\mathbb{E}\{\Power(R_{\mathrm{eBH}})\mid\mathcal{H}\}. 
+
+ Proof. 
+
+ For each true null, the conditional Gaussian moment generating function gives
+ 𝔼 ⁡ ( E i ∣ ℋ ) = exp ⁡ ( λ i ​ μ i ) ≤ 1 \mathbb{E}(E_{i}\mid\mathcal{H})=\exp(\lambda_{i}\mu_{i})\leq 1 .
+Hence ∑ i ∈ I 0 𝔼 ⁡ ( W i ​ E i ∣ ℋ ) ≤ ∑ i ∈ I 0 W i ≤ m \sum_{i\in I_{0}}\mathbb{E}(W_{i}E_{i}\mid\mathcal{H})\leq\sum_{i\in I_{0}}W_{i}\leq m , which is the weighted e-BH validity condition. Indeed, for a nonempty e-BH rejection set, each rejected null contributes at most q ​ W i ​ E i / m qW_{i}E_{i}/m to the FDP. Summing over the true nulls and taking conditional expectations gives FDR at most q q . For a standard normal variable G G , Markov’s inequality applied to exp ⁡ ( λ i ​ G ) \exp(\lambda_{i}G) gives 1 − Φ ⁡ ( z ) ≤ exp ⁡ ( − λ i ​ z + λ i 2 / 2 ) 1-\Phi(z)\leq\exp(-\lambda_{i}z+\lambda_{i}^{2}/2) for λ i ≥ 0 \lambda_{i}\geq 0 . Taking z = Z i z=Z_{i} yields P i ≤ 1 / E i P_{i}\leq 1/E_{i} . If e-BH rejects k k hypotheses, each rejected index satisfies W i ​ E i ≥ m / ( q ​ k ) W_{i}E_{i}\geq m/(qk) and therefore P i ≤ q ​ W i ​ k / m P_{i}\leq qW_{i}k/m . The weighted BH step-up rule can reject at least k k hypotheses and includes every e-BH rejection. 
+
+ Completeness yields Pr ⁡ ( C = 1 ∣ ℋ ) ≥ 1 − β \Pr(C=1\mid\mathcal{H})\geq 1-\beta . By Lemma   4.6 and nonnegativity of power, 
+
+ 𝔼 ⁡ { Power ⁡ ( R ) ∣ ℋ } ≥ ( 1 − β ) ​ 𝔼 ​ { Power ⁡ ( R w ) ∣ ℋ } ≥ ( 1 − β ) ​ 𝔼 ​ { Power ⁡ ( R eBH ) ∣ ℋ } . \mathbb{E}\{\Power(R)\mid\mathcal{H}\}\geq(1-\beta)\mathbb{E}\{\Power(R^{w})\mid\mathcal{H}\}\geq(1-\beta)\mathbb{E}\{\Power(R_{\mathrm{eBH}})\mid\mathcal{H}\}. 
+
+ ∎ 
+
+ The inclusion compares one specified family of exponential e-values. It does not order the power of our procedure against optimized compound e-values, empirical Bayes constructions, or methods based on e-closure ( Ignatiadis et al., 2024a, ; Xu et al.,, 2025 ) . Those methods may outperform the baseline considered here. 
+
+ Worst-case certification complexity 
+
+ Throughout the Gaussian certification complexity analysis, every supremum over Γ \Gamma is restricted to symmetric positive-semidefinite matrices with unit diagonal.
+Fix m ≥ 2 m\geq 2 , ∅ ≠ J ⊆ { ( i , j ) : 1 ≤ i < j ≤ m } \varnothing\neq J\subseteq\{(i,j):1\leq i<j\leq m\} , and 0 < γ ≤ 1 0<\gamma\leq 1 . Let Pr Γ \Pr_{\Gamma} denote probability under N m ​ ( 0 , Γ ) ⊗ N C N_{m}(0,\Gamma)^{\otimes N_{C}} for N C ≥ 1 N_{C}\geq 1 . For a measurable certificate ϕ : ( ℝ m ) N C → { 0 , 1 } \phi:(\mathbb{R}^{m})^{N_{C}}\to\{0,1\} , write ϕ = 1 \phi=1 for the event that it declares positive signs. We also use C C to denote the particular measurable rule defined in Section   3.2 . Define 
+
+ r N C ( ϕ ; m , J , γ ) := max { \displaystyle r_{N_{C}}(\phi;m,J,\gamma):=\max\Bigg\{ 
+ sup Γ i ​ j ≥ 0 ​  for  ​ 1 ≤ i < j ≤ m , ( i , j ) ∉ J s J ​ ( Γ ) < 0 Pr Γ ( ϕ = 1 ) , sup Γ i ​ j ≥ 0 ​  for  ​ 1 ≤ i < j ≤ m , ( i , j ) ∉ J s J ​ ( Γ ) ≥ γ Pr Γ ( ϕ = 0 ) } . \displaystyle\sup_{\begin{subarray}{c}\Gamma_{ij}\geq 0\text{ for }1\leq i<j\leq m,\ (i,j)\notin J\\
+s_{J}(\Gamma)<0\end{subarray}}\Pr_{\Gamma}(\phi=1),\sup_{\begin{subarray}{c}\Gamma_{ij}\geq 0\text{ for }1\leq i<j\leq m,\ (i,j)\notin J\\
+s_{J}(\Gamma)\geq\gamma\end{subarray}}\Pr_{\Gamma}(\phi=0)\Bigg\}. 
+
+ (4.4) 
+
+ For the outer supremum below, m ≥ 2 m\geq 2 , ( m 2 ) ≥ d \binom{m}{2}\geq d , and
+ J ⊆ { ( i , j ) : 1 ≤ i < j ≤ m } J\subseteq\{(i,j):1\leq i<j\leq m\} 
+with | J | = d |J|=d .
+For d ≥ 1 d\geq 1 and 0 < β < 1 0<\beta<1 , define the worst-case minimax certification sample size by 
+
+ N ⋆ ​ ( d , γ , β ) \displaystyle N^{\star}(d,\gamma,\beta) 
+ = inf { N C ∈ ℕ : sup m , J inf ϕ ​ measurable r N C ​ ( ϕ , m , J , γ ) ≤ β } . \displaystyle=\inf\Bigl\{N_{C}\in\mathbb{N}:\sup_{m,J}\inf_{\phi\ \mathrm{measurable}}r_{N_{C}}(\phi;m,J,\gamma)\leq\beta\Bigr\}. 
+
+ (4.5) 
+
+ Thus N ⋆ N^{\star} takes the worst case over admissible ambient dimensions and pair sets of size d d . It does not describe the minimax complexity of each fixed J J . The adverse class in this risk uses strictly negative signs, whereas the explicit intersection–union certificate controls false acceptance even when the minimum checked correlation is zero. 
+
+ Corollary 4.15 (Sufficient certification sample size) . 
+
+ In the Gaussian certification benchmark defining N ⋆ N^{\star} , let d ≥ 1 d\geq 1 ,
+ 0 < γ ≤ 1 0<\gamma\leq 1 , and 0 < β < 1 0<\beta<1 .
+If 
+
+ N C ≥ 4 ​ log ⁡ ( d / β ) { 1 + γ − 1 } 2 , N_{C}\geq\frac{4\log(d/\beta)}{\{\sqrt{1+\gamma}-1\}^{2}}, 
+
+ (4.6) 
+
+ then the explicit certificate has risk at
+most β \beta uniformly over admissible
+ambient dimensions and pair sets of size d d . 
+
+ In particular, 
+
+ N ⋆ ​ ( d , γ , β ) ≤ ⌈ 4 ​ ( 1 + 2 ) 2 ​ γ − 2 ​ log ⁡ ( d / β ) ⌉ . N^{\star}(d,\gamma,\beta)\leq\left\lceil 4(1+\sqrt{2})^{2}\gamma^{-2}\log(d/\beta)\right\rceil. 
+
+ Proof. 
+
+ Since d ≥ 1 d\geq 1 , ( 3.5 ) gives 
+
+ Δ ≤ 4 ​ log ⁡ ( d / β ) N C + 4 ​ log ⁡ ( d / β ) N C = 4 ​ u + 4 ​ u 2 , u = log ⁡ ( d / β ) N C . \Delta\leq 4\sqrt{\frac{\log(d/\beta)}{N_{C}}}+4\frac{\log(d/\beta)}{N_{C}}=4u+4u^{2},\qquad u=\sqrt{\frac{\log(d/\beta)}{N_{C}}}. 
+
+ Under ( 4.6 ), 
+
+ u ≤ 1 + γ − 1 2 ⟹ Δ ≤ 4 ​ u + 4 ​ u 2 ≤ γ . u\leq\frac{\sqrt{1+\gamma}-1}{2}\quad\Longrightarrow\quad\Delta\leq 4u+4u^{2}\leq\gamma. 
+
+ Take ℋ \mathcal{H} to be trivial. The fixed pair set and the outside- J J 
+sign restriction in the risk class verify Assumption   3.2 .
+If s J ​ ( Γ ) < 0 s_{J}(\Gamma)<0 , the soundness conclusion of Theorem   4.12 gives Pr Γ ⁡ ( C = 1 ) ≤ β . \Pr_{\Gamma}(C=1)\leq\beta. If s J ​ ( Γ ) ≥ γ s_{J}(\Gamma)\geq\gamma , then
+ s J ​ ( Γ ) ≥ γ ≥ Δ , s_{J}(\Gamma)\geq\gamma\geq\Delta, 
+and the completeness conclusion of Theorem   4.12 gives Pr Γ ⁡ ( C = 0 ) ≤ β . \Pr_{\Gamma}(C=0)\leq\beta. Thus
+ r N C ​ ( C , m , J , γ ) ≤ β r_{N_{C}}(C;m,J,\gamma)\leq\beta .
+The bound holds for every admissible m m and J J with | J | = d |J|=d .
+Taking the inner infimum over certificates and the outer supremum over
+ ( m , J ) (m,J) in ( 4.5 ) proves the stated upper
+bound. 
+
+ Finally, for 0 < γ ≤ 1 0<\gamma\leq 1 ,
+ 1 + γ − 1 = γ 1 + γ + 1 ≥ γ 1 + 2 \sqrt{1+\gamma}-1=\frac{\gamma}{\sqrt{1+\gamma}+1}\geq\frac{\gamma}{1+\sqrt{2}} .
+Therefore 
+
+ 4 ​ log ⁡ ( d / β ) { 1 + γ − 1 } 2 ≤ 4 ​ ( 1 + 2 ) 2 ​ γ − 2 ​ log ⁡ ( d / β ) . \frac{4\log(d/\beta)}{\{\sqrt{1+\gamma}-1\}^{2}}\leq 4(1+\sqrt{2})^{2}\gamma^{-2}\log(d/\beta). 
+
+ Since N ⋆ N^{\star} is integer-valued,
+ N ⋆ ​ ( d , γ , β ) ≤ ⌈ 4 ​ ( 1 + 2 ) 2 ​ γ − 2 ​ log ⁡ ( d / β ) ⌉ N^{\star}(d,\gamma,\beta)\leq\left\lceil 4(1+\sqrt{2})^{2}\gamma^{-2}\log(d/\beta)\right\rceil . 
+
+ ∎ 
+
+ The lower bound uses a two-point testing argument for the confidence term
+and a chi-square mixture argument for the multiplicity term. Standard
+versions of these testing reductions are reviewed by
+ Tsybakov, (2009, Chapter 2) . 
+
+ Theorem 4.16 (Certification lower bound, worst case over pair sets) . 
+
+ There exists a universal constant c > 0 c>0 such that, for
+ d ≥ 2 ,  0 < γ ≤ 1 6 ,  0 < β ≤ 1 16 d\geq 2,\;0<\gamma\leq\frac{1}{6},\;0<\beta\leq\frac{1}{16} ,
+the worst-case certification complexity satisfies 
+
+ N ⋆ ​ ( d , γ , β ) ≥ c ​ γ − 2 ​ { log ⁡ ( d + 1 ) + log ⁡ ( 1 / β ) } . N^{\star}(d,\gamma,\beta)\geq c\gamma^{-2}\left\{\log(d+1)+\log(1/\beta)\right\}. 
+
+ Lemma 4.17 (Gaussian divergence identities) . 
+
+ Let 
+
+ Γ + = ( 1 γ γ 1 ) , Γ − = ( 1 − γ − γ 1 ) , 0 < γ < 1 3 . \Gamma_{+}=\begin{pmatrix}1&\gamma\\
+\gamma&1\end{pmatrix},\qquad\Gamma_{-}=\begin{pmatrix}1&-\gamma\\
+-\gamma&1\end{pmatrix},\qquad 0<\gamma<\frac{1}{3}. 
+
+ Then 
+
+ KL { N 2 ( 0 , Γ + ) ∥ N 2 ( 0 , Γ − ) } = 2 ​ γ 2 1 − γ 2 , \operatorname{KL}\{N_{2}(0,\Gamma_{+})\|N_{2}(0,\Gamma_{-})\}=\frac{2\gamma^{2}}{1-\gamma^{2}}, 
+
+ and 
+
+ 1 + χ 2 { N 2 ( 0 , Γ − ) ∥ N 2 ( 0 , Γ + ) } = 1 − γ 2 1 − 9 ​ γ 2 . 1+\chi^{2}\{N_{2}(0,\Gamma_{-})\|N_{2}(0,\Gamma_{+})\}=\sqrt{\frac{1-\gamma^{2}}{1-9\gamma^{2}}}. 
+
+ More generally, let Σ 0 , Σ 1 \Sigma_{0},\Sigma_{1} be m × m m\times m positive-definite matrices such that 2 ​ Σ 1 − 1 − Σ 0 − 1 ≻ 0 2\Sigma_{1}^{-1}-\Sigma_{0}^{-1}\succ 0 .
+Then 
+
+ 1 + χ 2 { N ( 0 , Σ 1 ) ∥ N ( 0 , Σ 0 ) } = | Σ 1 | − 1 | Σ 0 | 1 / 2 | 2 Σ 1 − 1 − Σ 0 − 1 | − 1 / 2 . 1+\chi^{2}\{N(0,\Sigma_{1})\|N(0,\Sigma_{0})\}=|\Sigma_{1}|^{-1}|\Sigma_{0}|^{1/2}\left|2\Sigma_{1}^{-1}-\Sigma_{0}^{-1}\right|^{-1/2}. 
+
+ Proof. 
+
+ Direct calculation gives
+ | Γ + | = | Γ − | = 1 − γ 2 |\Gamma_{+}|=|\Gamma_{-}|=1-\gamma^{2} ,
+and 
+
+ Γ − − 1 ​ Γ + = 1 1 − γ 2 ​ ( 1 + γ 2 2 ​ γ 2 ​ γ 1 + γ 2 ) . \Gamma_{-}^{-1}\Gamma_{+}=\frac{1}{1-\gamma^{2}}\begin{pmatrix}1+\gamma^{2}&2\gamma\\
+2\gamma&1+\gamma^{2}\end{pmatrix}. 
+
+ The Gaussian KL formula therefore yields 
+
+ KL { N 2 ( 0 , Γ + ) ∥ N 2 ( 0 , Γ − ) } \displaystyle\operatorname{KL}\{N_{2}(0,\Gamma_{+})\|N_{2}(0,\Gamma_{-})\} 
+ = 1 2 ​ { tr ⁡ ( Γ − − 1 ​ Γ + ) − 2 − log ⁡ | Γ + | | Γ − | } \displaystyle=\frac{1}{2}\left\{\operatorname{tr}(\Gamma_{-}^{-1}\Gamma_{+})-2-\log\frac{|\Gamma_{+}|}{|\Gamma_{-}|}\right\} 
+
+ = 2 ​ γ 2 1 − γ 2 . \displaystyle=\frac{2\gamma^{2}}{1-\gamma^{2}}. 
+
+ For centered Gaussian densities f 0 , f 1 f_{0},f_{1} 
+with positive definite covariance matrices Σ 0 , Σ 1 \Sigma_{0},\Sigma_{1} , 
+
+ f 1 ​ ( x ) 2 f 0 ​ ( x ) = ( 2 π ) − m / 2 | Σ 1 | − 1 | Σ 0 | 1 / 2 exp { − 1 2 x ⊤ ( 2 Σ 1 − 1 − Σ 0 − 1 ) x } . \frac{f_{1}(x)^{2}}{f_{0}(x)}=(2\pi)^{-m/2}|\Sigma_{1}|^{-1}|\Sigma_{0}|^{1/2}\exp\left\{-\frac{1}{2}x^{\top}(2\Sigma_{1}^{-1}-\Sigma_{0}^{-1})x\right\}. 
+
+ If 2 ​ Σ 1 − 1 − Σ 0 − 1 2\Sigma_{1}^{-1}-\Sigma_{0}^{-1} is positive definite, integrating the Gaussian kernel gives 
+
+ 1 + χ 2 ( f 1 ∥ f 0 ) \displaystyle 1+\chi^{2}(f_{1}\|f_{0}) 
+ = ∫ f 1 ​ ( x ) 2 f 0 ​ ( x ) d x = | Σ 1 | − 1 | Σ 0 | 1 / 2 | 2 Σ 1 − 1 − Σ 0 − 1 | − 1 / 2 . \displaystyle=\int\frac{f_{1}(x)^{2}}{f_{0}(x)}\,dx=|\Sigma_{1}|^{-1}|\Sigma_{0}|^{1/2}\left|2\Sigma_{1}^{-1}-\Sigma_{0}^{-1}\right|^{-1/2}. 
+
+ In the present construction, 
+
+ 2 ​ Γ − − 1 − Γ + − 1 = 1 1 − γ 2 ​ ( 1 3 ​ γ 3 ​ γ 1 ) , 2\Gamma_{-}^{-1}-\Gamma_{+}^{-1}=\frac{1}{1-\gamma^{2}}\begin{pmatrix}1&3\gamma\\
+3\gamma&1\end{pmatrix}, 
+
+ and
+ | 2 ​ Γ − − 1 − Γ + − 1 | = 1 − 9 ​ γ 2 ( 1 − γ 2 ) 2 \left|2\Gamma_{-}^{-1}-\Gamma_{+}^{-1}\right|=\frac{1-9\gamma^{2}}{(1-\gamma^{2})^{2}} .
+The matrix is positive definite for
+ γ < 1 / 3 \gamma<1/3 . Consequently, 
+
+ 1 + χ 2 { N 2 ( 0 , Γ − ) ∥ N 2 ( 0 , Γ + ) } \displaystyle 1+\chi^{2}\{N_{2}(0,\Gamma_{-})\|N_{2}(0,\Gamma_{+})\} 
+ = ( 1 − γ 2 ) − 1 / 2 { 1 − 9 ​ γ 2 ( 1 − γ 2 ) 2 } − 1 / 2 = 1 − γ 2 1 − 9 ​ γ 2 . \displaystyle=(1-\gamma^{2})^{-1/2}\left\{\frac{1-9\gamma^{2}}{(1-\gamma^{2})^{2}}\right\}^{-1/2}=\sqrt{\frac{1-\gamma^{2}}{1-9\gamma^{2}}}. 
+
+ ∎ 
+
+ Proof of Theorem   4.16 . 
+
+ Take
+ m = 2 d , J = { ( 2 j − 1 , 2 j ) : j = 1 , … , d } m=2d,\;J=\{(2j-1,2j):j=1,\ldots,d\} .
+Let
+ Γ ( 0 ) = diag ⁡ ( Γ + , … , Γ + ) \Gamma^{(0)}=\operatorname{diag}(\Gamma_{+},\ldots,\Gamma_{+}) ,
+and let Γ ( j ) \Gamma^{(j)} , j = 1 , … , d j=1,\ldots,d ,
+equal Γ ( 0 ) \Gamma^{(0)} except that its j j th
+block is Γ − \Gamma_{-} . 
+
+ Write 
+
+ Q 0 = N 2 ​ d ​ ( 0 , Γ ( 0 ) ) ⊗ N C , Q j = N 2 ​ d ​ ( 0 , Γ ( j ) ) ⊗ N C . Q_{0}=N_{2d}(0,\Gamma^{(0)})^{\otimes N_{C}},\qquad Q_{j}=N_{2d}(0,\Gamma^{(j)})^{\otimes N_{C}}. 
+
+ All these covariance matrices are positive
+definite with unit diagonal, and all correlations
+outside J J equal zero. Moreover,
+ s J ( Γ ( 0 ) ) = γ , s J ( Γ ( j ) ) = − γ < 0 , j = 1 , … , d s_{J}(\Gamma^{(0)})=\gamma,\;s_{J}(\Gamma^{(j)})=-\gamma<0,\quad j=1,\ldots,d .
+Thus they belong to the two parameter classes
+defining r N C ​ ( ϕ , 2 ​ d , J , γ ) r_{N_{C}}(\phi;2d,J,\gamma) . 
+
+ For any measurable certificate ϕ \phi 
+and j ≥ 1 j\geq 1 , tensorization and
+ Lemma   4.17 give
+ KL ( Q 0 ∥ Q j ) = 2 ​ N C ​ γ 2 1 − γ 2 \operatorname{KL}(Q_{0}\|Q_{j})=\frac{2N_{C}\gamma^{2}}{1-\gamma^{2}} .
+The Bretagnolle–Huber inequality yields 
+
+ Q 0 ​ ( ϕ = 0 ) + Q j ​ ( ϕ = 1 ) \displaystyle Q_{0}(\phi=0)+Q_{j}(\phi=1) 
+ ≥ 1 − ‖ Q 0 − Q j ‖ TV ≥ 1 2 ​ exp ⁡ { − 2 ​ N C ​ γ 2 1 − γ 2 } . \displaystyle\geq 1-\|Q_{0}-Q_{j}\|_{\mathrm{TV}}\geq\frac{1}{2}\exp\left\{-\frac{2N_{C}\gamma^{2}}{1-\gamma^{2}}\right\}. 
+
+ By ( 4.4 ), 
+
+ inf ϕ ​ measurable r N C ​ ( ϕ , 2 ​ d , J , γ ) ≥ 1 4 ​ exp ⁡ { − 2 ​ N C ​ γ 2 1 − γ 2 } . \inf_{\phi\ \mathrm{measurable}}r_{N_{C}}(\phi;2d,J,\gamma)\geq\frac{1}{4}\exp\left\{-\frac{2N_{C}\gamma^{2}}{1-\gamma^{2}}\right\}. 
+
+ For γ ≤ 1 / 6 \gamma\leq 1/6 and β ≤ 1 / 16 \beta\leq 1/16 ,
+ 1 − γ 2 ≥ 35 36 , log ⁡ 1 4 ​ β ≥ 1 2 ​ log ⁡ 1 β 1-\gamma^{2}\geq\frac{35}{36},\;\log\frac{1}{4\beta}\geq\frac{1}{2}\log\frac{1}{\beta} .
+Therefore
+ N C < 35 144 ​ γ − 2 ​ log ⁡ 1 β N_{C}<\frac{35}{144}\gamma^{-2}\log\frac{1}{\beta} 
+implies 
+
+ inf ϕ ​ measurable r N C ​ ( ϕ , 2 ​ d , J , γ ) > β . \inf_{\phi\ \mathrm{measurable}}r_{N_{C}}(\phi;2d,J,\gamma)>\beta. 
+
+ For the multiplicity term, define 
+
+ Q ¯ = 1 d ​ ∑ j = 1 d Q j , L j = d ​ Q j d ​ Q 0 . \overline{Q}=\frac{1}{d}\sum_{j=1}^{d}Q_{j},\qquad L_{j}=\frac{\mathrm{d}Q_{j}}{\mathrm{d}Q_{0}}. 
+
+ Under Q 0 Q_{0} , the likelihood ratios L j L_{j} depend on disjoint Gaussian blocks. Write 𝔼 0 \mathbb{E}_{0} for expectation under Q 0 Q_{0} . Hence 𝔼 0 ​ ( L j ) = 1 \mathbb{E}_{0}(L_{j})=1 and
+ 𝔼 0 ​ ( L j ​ L k ) = 1 \mathbb{E}_{0}(L_{j}L_{k})=1 for j ≠ k j\neq k .
+The divergence identity and tensorization give
+ 𝔼 0 ​ ( L j 2 ) = ( 1 − γ 2 1 − 9 ​ γ 2 ) N C / 2 \mathbb{E}_{0}(L_{j}^{2})=\left(\frac{1-\gamma^{2}}{1-9\gamma^{2}}\right)^{N_{C}/2} .
+Consequently, 
+
+ 1 + χ 2 ( Q ¯ ∥ Q 0 ) \displaystyle 1+\chi^{2}(\overline{Q}\|Q_{0}) 
+ = 𝔼 0 ​ [ ( 1 d ​ ∑ j = 1 d L j ) 2 ] \displaystyle=\mathbb{E}_{0}\left[\left(\frac{1}{d}\sum_{j=1}^{d}L_{j}\right)^{2}\right] 
+
+ = 1 d 2 ​ ∑ j = 1 d 𝔼 0 ​ ( L j 2 ) + 1 d 2 ​ ∑ j ≠ k 𝔼 0 ​ ( L j ​ L k ) \displaystyle=\frac{1}{d^{2}}\sum_{j=1}^{d}\mathbb{E}_{0}(L_{j}^{2})+\frac{1}{d^{2}}\sum_{j\neq k}\mathbb{E}_{0}(L_{j}L_{k}) 
+
+ = 1 + 1 d ​ [ ( 1 − γ 2 1 − 9 ​ γ 2 ) N C / 2 − 1 ] . \displaystyle=1+\frac{1}{d}\left[\left(\frac{1-\gamma^{2}}{1-9\gamma^{2}}\right)^{N_{C}/2}-1\right]. 
+
+ Thus 
+
+ χ 2 ( Q ¯ ∥ Q 0 ) = 1 d [ ( 1 − γ 2 1 − 9 ​ γ 2 ) N C / 2 − 1 ] . \chi^{2}(\overline{Q}\|Q_{0})=\frac{1}{d}\left[\left(\frac{1-\gamma^{2}}{1-9\gamma^{2}}\right)^{N_{C}/2}-1\right]. 
+
+ For γ ≤ 1 / 6 \gamma\leq 1/6 , 
+
+ log ⁡ 1 − γ 2 1 − 9 ​ γ 2 \displaystyle\log\frac{1-\gamma^{2}}{1-9\gamma^{2}} 
+ ≤ − log ⁡ ( 1 − 9 ​ γ 2 ) \displaystyle\leq-\log(1-9\gamma^{2}) 
+
+ ≤ 9 ​ γ 2 1 − 9 ​ γ 2 ≤ 12 ​ γ 2 . \displaystyle\leq\frac{9\gamma^{2}}{1-9\gamma^{2}}\leq 12\gamma^{2}. 
+
+ If
+ N C < 1 6 ​ γ 2 ​ log ⁡ ( d + 1 ) N_{C}<\frac{1}{6\gamma^{2}}\log(d+1) ,
+then
+ ( 1 − γ 2 1 − 9 ​ γ 2 ) N C / 2 < d + 1 \left(\frac{1-\gamma^{2}}{1-9\gamma^{2}}\right)^{N_{C}/2}<d+1 ,
+so
+ χ 2 ( Q ¯ ∥ Q 0 ) < 1 \chi^{2}(\overline{Q}\|Q_{0})<1 .
+For every measurable ϕ \phi , 
+
+ 2 ​ r N C ​ ( ϕ , 2 ​ d , J , γ ) \displaystyle 2r_{N_{C}}(\phi;2d,J,\gamma) 
+ ≥ Q 0 ​ ( ϕ = 0 ) + Q ¯ ​ ( ϕ = 1 ) \displaystyle\geq Q_{0}(\phi=0)+\overline{Q}(\phi=1) 
+
+ ≥ 1 − ‖ Q 0 − Q ¯ ‖ TV \displaystyle\geq 1-\|Q_{0}-\overline{Q}\|_{\mathrm{TV}} 
+
+ ≥ 1 − 1 2 ​ χ 2 ( Q ¯ ∥ Q 0 ) \displaystyle\geq 1-\frac{1}{2}\sqrt{\chi^{2}(\overline{Q}\|Q_{0})} 
+
+ > 1 2 . \displaystyle>\frac{1}{2}. 
+
+ Therefore 
+
+ inf ϕ ​ measurable r N C ​ ( ϕ , 2 ​ d , J , γ ) ≥ 1 4 > β . \inf_{\phi\ \mathrm{measurable}}r_{N_{C}}(\phi;2d,J,\gamma)\geq\frac{1}{4}>\beta. 
+
+ Finally, 
+
+ max ⁡ { 35 144 ​ log ⁡ 1 β , 1 6 ​ log ⁡ ( d + 1 ) } \displaystyle\max\left\{\frac{35}{144}\log\frac{1}{\beta},\frac{1}{6}\log(d+1)\right\} 
+ ≥ 1 2 ​ { 35 144 ​ log ⁡ 1 β + 1 6 ​ log ⁡ ( d + 1 ) } \displaystyle\geq\frac{1}{2}\left\{\frac{35}{144}\log\frac{1}{\beta}+\frac{1}{6}\log(d+1)\right\} 
+
+ ≥ 1 12 ​ { log ⁡ ( d + 1 ) + log ⁡ ( 1 / β ) } . \displaystyle\geq\frac{1}{12}\left\{\log(d+1)+\log(1/\beta)\right\}. 
+
+ Consequently, whenever
+ N C < 1 12 ​ γ − 2 ​ { log ⁡ ( d + 1 ) + log ⁡ ( 1 / β ) } N_{C}<\frac{1}{12}\gamma^{-2}\left\{\log(d+1)+\log(1/\beta)\right\} ,
+one of the two risk bounds implies 
+
+ inf ϕ ​ measurable r N C ​ ( ϕ , 2 ​ d , J , γ ) > β . \inf_{\phi\ \mathrm{measurable}}r_{N_{C}}(\phi;2d,J,\gamma)>\beta. 
+
+ Because this pair-set construction is included
+in the outer supremum defining N ⋆ N^{\star} ,
+no such N C N_{C} belongs to its defining set.
+Thus 
+
+ N ⋆ ​ ( d , γ , β ) ≥ 1 12 ​ γ − 2 ​ { log ⁡ ( d + 1 ) + log ⁡ ( 1 / β ) } . N^{\star}(d,\gamma,\beta)\geq\frac{1}{12}\gamma^{-2}\left\{\log(d+1)+\log(1/\beta)\right\}. 
+
+ ∎ 
+
+ The preceding construction uses a disjoint matching with m = 2 ​ d m=2d to
+obtain a worst-case result over pair sets. We next treat the all-pairs
+choice directly. The proof again uses binary and mixture testing
+reductions ( Tsybakov,, 2009 , Chapter 2) and introduces a
+Gaussian common factor similar to the representation in
+ Arias-Castro et al., (2015) . Their problem concerns sparse positive-correlation
+alternatives, whereas our positive class requires every certified
+correlation to be at least γ \gamma and the adverse class contains a
+negative pair. 
+
+ Theorem 4.18 (Certification lower bound for the all-pairs set) . 
+
+ There exists a universal constant c > 0 c>0 such that the following holds.
+Let m ≥ 2 m\geq 2 , and set
+ J = { ( i , j ) : 1 ≤ i < j ≤ m } , d = | J | = ( m 2 ) J=\{(i,j):1\leq i<j\leq m\},\;d=|J|=\binom{m}{2} .
+For
+ 0 < γ ≤ 1 6 ,  0 < β ≤ 1 4 0<\gamma\leq\frac{1}{6},\;0<\beta\leq\frac{1}{4} ,
+every measurable certificate
+ ϕ : ( ℝ m ) N C → { 0 , 1 } \phi:(\mathbb{R}^{m})^{N_{C}}\to\{0,1\} 
+satisfying
+ r N C ​ ( ϕ , m , J , γ ) ≤ β r_{N_{C}}(\phi;m,J,\gamma)\leq\beta 
+must have 
+
+ N C ≥ c ​ γ − 2 ​ { log ⁡ ( d + 1 ) + log ⁡ ( 1 / β ) } . N_{C}\geq c\gamma^{-2}\left\{\log(d+1)+\log(1/\beta)\right\}. 
+
+ Proof. 
+
+ Let
+ k = ⌊ m 2 ⌋ , ρ = 2 ​ γ 1 − γ k=\left\lfloor\frac{m}{2}\right\rfloor,\;\rho=\frac{2\gamma}{1-\gamma} ,
+and let e 1 , … , e m e_{1},\ldots,e_{m} be the standard
+basis of ℝ m \mathbb{R}^{m} . Define G ( 0 ) = I m G^{(0)}=I_{m} and, for j = 1 , … , k j=1,\ldots,k , 
+
+ G ( j ) = I m − ρ ⁡ ( e 2 ​ j − 1 ​ e 2 ​ j ⊤ + e 2 ​ j ​ e 2 ​ j − 1 ⊤ ) . G^{(j)}=I_{m}-\rho\left(e_{2j-1}e_{2j}^{\top}+e_{2j}e_{2j-1}^{\top}\right). 
+
+ Set 
+
+ Γ ( j ) = γ 𝟏 m 𝟏 m ⊤ + ( 1 − γ ) G ( j ) , j = 0 , … , k . \Gamma^{(j)}=\gamma\mathbf{1}_{m}\mathbf{1}_{m}^{\top}+(1-\gamma)G^{(j)},\qquad j=0,\ldots,k. 
+
+ Since 0 < γ ≤ 1 / 6 0<\gamma\leq 1/6 ,
+ 0 < ρ ≤ 2 5 < 1 0<\rho\leq\frac{2}{5}<1 .
+The only nonidentity block of G ( j ) G^{(j)} 
+has eigenvalues 1 − ρ 1-\rho and 1 + ρ 1+\rho .
+Thus G ( j ) ≻ 0 G^{(j)}\succ 0 . For x ≠ 0 x\neq 0 , 
+
+ x ⊤ ​ Γ ( j ) ​ x = γ ​ ( 𝟏 m ⊤ ​ x ) 2 + ( 1 − γ ) ​ x ⊤ ​ G ( j ) ​ x > 0 . x^{\top}\Gamma^{(j)}x=\gamma(\mathbf{1}_{m}^{\top}x)^{2}+(1-\gamma)x^{\top}G^{(j)}x>0. 
+
+ Moreover,
+ ( Γ ( j ) ) r ​ r = 1 ​ ( r = 1 , … , m ) (\Gamma^{(j)})_{rr}=1\;(r=1,\ldots,m) ,
+so each Γ ( j ) \Gamma^{(j)} is a correlation matrix. 
+
+ Under Γ ( 0 ) \Gamma^{(0)} , every off-diagonal
+correlation equals γ \gamma . Thus
+ s J ​ ( Γ ( 0 ) ) = γ s_{J}(\Gamma^{(0)})=\gamma .
+For j ≥ 1 j\geq 1 , the exceptional pair satisfies
+ ( Γ ( j ) ) 2 ​ j − 1 , 2 ​ j = γ − ( 1 − γ ) ​ ρ = − γ (\Gamma^{(j)})_{2j-1,2j}=\gamma-(1-\gamma)\rho=-\gamma ,
+while ( Γ ( j ) ) r ​ s = γ (\Gamma^{(j)})_{rs}=\gamma for ( r , s ) ∈ J ∖ { ( 2 ​ j − 1 , 2 ​ j ) } (r,s)\in J\setminus\{(2j-1,2j)\} . Symmetry determines the lower triangle. Therefore
+ s J ​ ( Γ ( j ) ) = − γ < 0 s_{J}(\Gamma^{(j)})=-\gamma<0 . 
+
+ For j = 0 , … , k j=0,\ldots,k , write
+ Q j = N m ​ ( 0 , Γ ( j ) ) ⊗ N C Q_{j}=N_{m}(0,\Gamma^{(j)})^{\otimes N_{C}} .
+Suppose that a measurable certificate satisfies
+ r N C ​ ( ϕ , m , J , γ ) ≤ β r_{N_{C}}(\phi;m,J,\gamma)\leq\beta .
+Then
+ Q 0 ​ ( ϕ = 0 ) ≤ β , max 1 ≤ j ≤ k ⁡ Q j ​ ( ϕ = 1 ) ≤ β Q_{0}(\phi=0)\leq\beta,\;\max_{1\leq j\leq k}Q_{j}(\phi=1)\leq\beta . 
+
+ Let Q ~ j \widetilde{Q}_{j} denote the
+joint distribution of independent
+augmented observations ( U t , ε t ) (U_{t},\varepsilon_{t}) , t = 1 , … , N C t=1,\ldots,N_{C} ,
+where 
+
+ U t ∼ N ⁡ ( 0 , 1 ) , ε t ∼ N m ​ ( 0 , G ( j ) ) , U t ⟂ ε t . U_{t}\sim N(0,1),\qquad\varepsilon_{t}\sim N_{m}(0,G^{(j)}),\qquad U_{t}\perp\varepsilon_{t}. 
+
+ The common observation map 
+
+ ( U t , ε t ) ⟼ γ ​ U t ​ 𝟏 m + 1 − γ ​ ε t (U_{t},\varepsilon_{t})\longmapsto\sqrt{\gamma}\,U_{t}\mathbf{1}_{m}+\sqrt{1-\gamma}\,\varepsilon_{t} 
+
+ has distribution N m ​ ( 0 , Γ ( j ) ) N_{m}(0,\Gamma^{(j)}) .
+Hence Q j Q_{j} is the image of
+ Q ~ j \widetilde{Q}_{j} under the same map. 
+
+ Fix j ≥ 1 j\geq 1 . Put
+ a j = Q j ​ ( ϕ = 1 ) , a 0 = Q 0 ​ ( ϕ = 1 ) a_{j}=Q_{j}(\phi=1),\;a_{0}=Q_{0}(\phi=1) .
+Then
+ a j ≤ β , a 0 ≥ 1 − β a_{j}\leq\beta,\;a_{0}\geq 1-\beta .
+Data processing through the binary
+statistic ϕ \phi gives 
+
+ KL ( Q j ∥ Q 0 ) ≥ kl ( a j , a 0 ) , \operatorname{KL}(Q_{j}\|Q_{0})\geq\operatorname{kl}(a_{j},a_{0}), 
+
+ where
+ kl ⁡ ( u , v ) = u ​ log ⁡ u v + ( 1 − u ) ​ log ⁡ 1 − u 1 − v \operatorname{kl}(u,v)=u\log\frac{u}{v}+(1-u)\log\frac{1-u}{1-v} .
+For 0 ≤ u < v < 1 0\leq u<v<1 , ∂ ∂ v ​ kl ⁡ ( u , v ) = v − u v ⁡ ( 1 − v ) > 0 \frac{\partial}{\partial v}\operatorname{kl}(u,v)=\frac{v-u}{v(1-v)}>0 .
+For 0 < u ≤ β < 1 / 2 0<u\leq\beta<1/2 , 
+
+ ∂ ∂ u ​ kl ⁡ ( u , 1 − β ) = log ⁡ u ​ β ( 1 − β ) ​ ( 1 − u ) ≤ 0 . \frac{\partial}{\partial u}\operatorname{kl}(u,1-\beta)=\log\frac{u\beta}{(1-\beta)(1-u)}\leq 0. 
+
+ Including the endpoints by continuity, 
+
+ kl ⁡ ( a j , a 0 ) ≥ kl ⁡ ( β , 1 − β ) = ( 1 − 2 ​ β ) ​ log ⁡ 1 − β β . \operatorname{kl}(a_{j},a_{0})\geq\operatorname{kl}(\beta,1-\beta)=(1-2\beta)\log\frac{1-\beta}{\beta}. 
+
+ Since β ≤ 1 / 4 \beta\leq 1/4 ,
+ 1 − 2 ​ β ≥ 1 2 ,  1 − β ≥ β 1-2\beta\geq\frac{1}{2},\;1-\beta\geq\sqrt{\beta} ,
+and consequently 
+
+ KL ( Q j ∥ Q 0 ) ≥ 1 4 log 1 β . \operatorname{KL}(Q_{j}\|Q_{0})\geq\frac{1}{4}\log\frac{1}{\beta}. 
+
+ The common observation map and the
+data-processing inequality give 
+
+ KL ( Q j ∥ Q 0 ) \displaystyle\operatorname{KL}(Q_{j}\|Q_{0}) 
+ ≤ KL ( Q ~ j ∥ Q ~ 0 ) \displaystyle\leq\operatorname{KL}(\widetilde{Q}_{j}\|\widetilde{Q}_{0}) 
+
+ = N C KL { N m ( 0 , G ( j ) ) ∥ N m ( 0 , I m ) } . \displaystyle=N_{C}\operatorname{KL}\{N_{m}(0,G^{(j)})\|N_{m}(0,I_{m})\}. 
+
+ Since G ( j ) G^{(j)} differs from I m I_{m} 
+only in its exceptional 2 × 2 2\times 2 
+block,
+ tr ⁡ ( G ( j ) ) = m , det ( G ( j ) ) = 1 − ρ 2 \operatorname{tr}(G^{(j)})=m,\;\det(G^{(j)})=1-\rho^{2} .
+Therefore 
+
+ KL { N m ( 0 , G ( j ) ) ∥ N m ( 0 , I m ) } \displaystyle\operatorname{KL}\{N_{m}(0,G^{(j)})\|N_{m}(0,I_{m})\} 
+ = 1 2 { tr ( G ( j ) ) − m − log det ( G ( j ) ) } \displaystyle=\frac{1}{2}\left\{\operatorname{tr}(G^{(j)})-m-\log\det(G^{(j)})\right\} 
+
+ = − 1 2 ​ log ⁡ ( 1 − ρ 2 ) . \displaystyle=-\frac{1}{2}\log(1-\rho^{2}). 
+
+ Consequently, 
+
+ KL ( Q j ∥ Q 0 ) ≤ − N C 2 log ( 1 − ρ 2 ) . \operatorname{KL}(Q_{j}\|Q_{0})\leq-\frac{N_{C}}{2}\log(1-\rho^{2}). 
+
+ Because 
+
+ − log ⁡ ( 1 − ρ 2 ) ≤ ρ 2 1 − ρ 2 = 4 ​ γ 2 1 − 2 ​ γ − 3 ​ γ 2 -\log(1-\rho^{2})\leq\frac{\rho^{2}}{1-\rho^{2}}=\frac{4\gamma^{2}}{1-2\gamma-3\gamma^{2}} 
+
+ and
+ 1 − 2 ​ γ − 3 ​ γ 2 ≥ 7 12 1-2\gamma-3\gamma^{2}\geq\frac{7}{12} ,
+we have
+ KL ( Q j ∥ Q 0 ) ≤ 24 7 N C γ 2 \operatorname{KL}(Q_{j}\|Q_{0})\leq\frac{24}{7}N_{C}\gamma^{2} .
+Combining the two inequalities yields 
+
+ N C ≥ 7 96 ​ γ − 2 ​ log ⁡ 1 β . N_{C}\geq\frac{7}{96}\gamma^{-2}\log\frac{1}{\beta}. 
+
+ For the multiplicity term, define 
+
+ Q ¯ = 1 k ​ ∑ j = 1 k Q j , Q ~ ¯ = 1 k ​ ∑ j = 1 k Q ~ j . \overline{Q}=\frac{1}{k}\sum_{j=1}^{k}Q_{j},\qquad\overline{\widetilde{Q}}=\frac{1}{k}\sum_{j=1}^{k}\widetilde{Q}_{j}. 
+
+ The common observation map gives 
+
+ χ 2 ( Q ¯ ∥ Q 0 ) ≤ χ 2 ( Q ~ ¯ ∥ Q ~ 0 ) . \chi^{2}(\overline{Q}\|Q_{0})\leq\chi^{2}(\overline{\widetilde{Q}}\|\widetilde{Q}_{0}). 
+
+ The risk bound implies 
+
+ Q 0 ​ ( ϕ = 1 ) ≥ 1 − β , Q ¯ ​ ( ϕ = 1 ) ≤ β . Q_{0}(\phi=1)\geq 1-\beta,\qquad\overline{Q}(\phi=1)\leq\beta. 
+
+ Consequently, 
+
+ 1 2 \displaystyle\frac{1}{2} 
+ ≤ 1 − 2 ​ β \displaystyle\leq 1-2\beta 
+
+ ≤ ‖ Q 0 − Q ¯ ‖ TV \displaystyle\leq\|Q_{0}-\overline{Q}\|_{\mathrm{TV}} 
+
+ ≤ 1 2 ​ χ 2 ( Q ~ ¯ ∥ Q ~ 0 ) . \displaystyle\leq\frac{1}{2}\sqrt{\chi^{2}(\overline{\widetilde{Q}}\|\widetilde{Q}_{0})}. 
+
+ Thus 
+
+ χ 2 ( Q ~ ¯ ∥ Q ~ 0 ) ≥ 1 . \chi^{2}(\overline{\widetilde{Q}}\|\widetilde{Q}_{0})\geq 1. 
+
+ Let
+ L j = d ​ Q ~ j d ​ Q ~ 0 L_{j}=\frac{\mathrm{d}\widetilde{Q}_{j}}{\mathrm{d}\widetilde{Q}_{0}} . The common-factor coordinates have the
+same distribution under every augmented law, and therefore cancel from the likelihood ratio. Under Q ~ 0 \widetilde{Q}_{0} , each L j L_{j} depends only on residual coordinates 2 ​ j − 1 2j-1 and 2 ​ j 2j , which are independent across j j . In this proof 𝔼 0 \mathbb{E}_{0} denotes expectation under Q ~ 0 \widetilde{Q}_{0} . Hence, for j ≠ ℓ j\neq\ell ,
+ 𝔼 0 ​ ( L j ​ L ℓ ) = 𝔼 0 ​ ( L j ) ​ 𝔼 0 ​ ( L ℓ ) = 1 \mathbb{E}_{0}(L_{j}L_{\ell})=\mathbb{E}_{0}(L_{j})\mathbb{E}_{0}(L_{\ell})=1 . 
+
+ The exceptional covariance block is 
+
+ G ρ = ( 1 − ρ − ρ 1 ) . G_{\rho}=\begin{pmatrix}1&-\rho\\
+-\rho&1\end{pmatrix}. 
+
+ Its inverse is 
+
+ G ρ − 1 = 1 1 − ρ 2 ​ ( 1 ρ ρ 1 ) , G_{\rho}^{-1}=\frac{1}{1-\rho^{2}}\begin{pmatrix}1&\rho\\
+\rho&1\end{pmatrix}, 
+
+ so 
+
+ 2 ​ G ρ − 1 − I 2 = 1 1 − ρ 2 ​ ( 1 + ρ 2 2 ​ ρ 2 ​ ρ 1 + ρ 2 ) . 2G_{\rho}^{-1}-I_{2}=\frac{1}{1-\rho^{2}}\begin{pmatrix}1+\rho^{2}&2\rho\\
+2\rho&1+\rho^{2}\end{pmatrix}. 
+
+ The two eigenvalues are
+ 1 − ρ 1 + ρ , 1 + ρ 1 − ρ \frac{1-\rho}{1+\rho},\;\frac{1+\rho}{1-\rho} .
+Thus 2 ​ G ρ − 1 − I 2 ≻ 0 2G_{\rho}^{-1}-I_{2}\succ 0 .
+Moreover,
+ det ( 2 ​ G ρ − 1 − I 2 ) = 1 \det(2G_{\rho}^{-1}-I_{2})=1 .
+The remaining coordinates contribute
+identity blocks. Consequently,
+ | G ( j ) | = 1 − ρ 2 , | 2 ​ ( G ( j ) ) − 1 − I m | = 1 |G^{(j)}|=1-\rho^{2},\;\left|2(G^{(j)})^{-1}-I_{m}\right|=1 .
+By Lemma   4.17 , 
+
+ 1 + χ 2 { N m ( 0 , G ( j ) ) ∥ N m ( 0 , I m ) } = 1 1 − ρ 2 . 1+\chi^{2}\{N_{m}(0,G^{(j)})\|N_{m}(0,I_{m})\}=\frac{1}{1-\rho^{2}}. 
+
+ Tensorization gives
+ 𝔼 0 ​ ( L j 2 ) = ( 1 − ρ 2 ) − N C \mathbb{E}_{0}(L_{j}^{2})=(1-\rho^{2})^{-N_{C}} .
+It follows that 
+
+ 1 + χ 2 ( Q ~ ¯ ∥ Q ~ 0 ) \displaystyle 1+\chi^{2}(\overline{\widetilde{Q}}\|\widetilde{Q}_{0}) 
+ = 𝔼 0 ​ [ ( 1 k ​ ∑ j = 1 k L j ) 2 ] \displaystyle=\mathbb{E}_{0}\left[\left(\frac{1}{k}\sum_{j=1}^{k}L_{j}\right)^{2}\right] 
+
+ = 1 k 2 ​ { k ​ ( 1 − ρ 2 ) − N C + k ⁡ ( k − 1 ) } \displaystyle=\frac{1}{k^{2}}\left\{k(1-\rho^{2})^{-N_{C}}+k(k-1)\right\} 
+
+ = 1 + 1 k ​ { ( 1 − ρ 2 ) − N C − 1 } . \displaystyle=1+\frac{1}{k}\left\{(1-\rho^{2})^{-N_{C}}-1\right\}. 
+
+ Since the chi-square divergence is at least one,
+ ( 1 − ρ 2 ) − N C ≥ k + 1 (1-\rho^{2})^{-N_{C}}\geq k+1 .
+Taking logarithms,
+ N C ​ { − log ⁡ ( 1 − ρ 2 ) } ≥ log ⁡ ( k + 1 ) N_{C}\{-\log(1-\rho^{2})\}\geq\log(k+1) .
+Using
+ − log ⁡ ( 1 − ρ 2 ) ≤ 48 7 ​ γ 2 -\log(1-\rho^{2})\leq\frac{48}{7}\gamma^{2} 
+gives 
+
+ N C ≥ 7 48 ​ γ − 2 ​ log ⁡ ( k + 1 ) . N_{C}\geq\frac{7}{48}\gamma^{-2}\log(k+1). 
+
+ Since
+ d = ( m 2 ) , k = ⌊ m 2 ⌋ d=\binom{m}{2},\;k=\left\lfloor\frac{m}{2}\right\rfloor ,
+we have m ≤ 2 ​ ( k + 1 ) m\leq 2(k+1) and d + 1 ≤ m 2 d+1\leq m^{2} .
+As k + 1 ≥ 2 k+1\geq 2 , 
+
+ log ⁡ ( d + 1 ) \displaystyle\log(d+1) 
+ ≤ 2 ​ log ⁡ m \displaystyle\leq 2\log m 
+
+ ≤ 2 ​ log ⁡ { 2 ​ ( k + 1 ) } \displaystyle\leq 2\log\{2(k+1)\} 
+
+ ≤ 4 ​ log ⁡ ( k + 1 ) . \displaystyle\leq 4\log(k+1). 
+
+ Therefore 
+
+ N C ≥ 7 192 ​ γ − 2 ​ log ⁡ ( d + 1 ) . N_{C}\geq\frac{7}{192}\gamma^{-2}\log(d+1). 
+
+ Combining the confidence and multiplicity
+bounds and using
+ max ⁡ { a , b } ≥ ( a + b ) / 2 \max\{a,b\}\geq(a+b)/2 , we obtain 
+
+ N C \displaystyle N_{C} 
+ ≥ max ⁡ { 7 96 ​ γ − 2 ​ log ⁡ 1 β , 7 192 ​ γ − 2 ​ log ⁡ ( d + 1 ) } \displaystyle\geq\max\left\{\frac{7}{96}\gamma^{-2}\log\frac{1}{\beta},\frac{7}{192}\gamma^{-2}\log(d+1)\right\} 
+
+ ≥ 7 384 ​ γ − 2 ​ { log ⁡ ( d + 1 ) + log ⁡ ( 1 / β ) } . \displaystyle\geq\frac{7}{384}\gamma^{-2}\left\{\log(d+1)+\log(1/\beta)\right\}. 
+
+ This proves the result.
+∎ 
+
+ Under the respective parameter ranges of
+ Theorems   4.16 and  4.18 , the rate 
+
+ γ − 2 ​ { log ⁡ ( d + 1 ) + log ⁡ ( 1 / β ) } \gamma^{-2}\left\{\log(d+1)+\log(1/\beta)\right\} 
+
+ is necessary both for the worst-case benchmark over pair sets and,
+separately, for the all-pairs problem. The latter result
+does not establish the same lower bound for every prespecified pair
+set, and neither lower bound is a lower bound for FDR control itself. 
+
+ Corollary 4.19 (Independence boundary) . 
+
+ Condition on ℋ \mathcal{H} , let m ≥ 2 m\geq 2 , fix N C < ∞ N_{C}<\infty , and let J J be any nonempty subset of { ( i , j ) : 1 ≤ i < j ≤ m } \{(i,j):1\leq i<j\leq m\} .
+Let
+ ϕ : ( ℝ m ) N C → { 0 , 1 } \phi:(\mathbb{R}^{m})^{N_{C}}\to\{0,1\} 
+be a measurable certificate based on N C N_{C} iid observations from
+ N m ​ ( 0 , Γ ) N_{m}(0,\Gamma) .
+The supremum below is over correlation matrices satisfying the omitted-pair condition of Assumption   3.2 . Suppose 
+
+ sup Γ s J ​ ( Γ ) < 0 Pr Γ ⁡ ( ϕ = 1 ∣ ℋ ) ≤ β . \sup_{\begin{subarray}{c}\Gamma\\
+s_{J}(\Gamma)<0\end{subarray}}\Pr_{\Gamma}(\phi=1\mid\mathcal{H})\leq\beta. 
+
+ Then 
+
+ Pr I m ⁡ ( ϕ = 1 ∣ ℋ ) ≤ β . \Pr_{I_{m}}(\phi=1\mid\mathcal{H})\leq\beta. 
+
+ Proof. 
+
+ Fix ( i , j ) ∈ J (i,j)\in J and choose
+ − 1 < ρ r < 0 -1<\rho_{r}<0 with ρ r ↑ 0 \rho_{r}\uparrow 0 .
+Set Γ ρ r = I m + ρ r ​ ( e i ​ e j ⊤ + e j ​ e i ⊤ ) . \Gamma_{\rho_{r}}=I_{m}+\rho_{r}(e_{i}e_{j}^{\top}+e_{j}e_{i}^{\top}). The eigenvalues of Γ ρ r \Gamma_{\rho_{r}} are
+ 1 + ρ r 1+\rho_{r} , 1 − ρ r 1-\rho_{r} , and 1 1 with
+multiplicity m − 2 m-2 .
+Hence Γ ρ r \Gamma_{\rho_{r}} is a correlation matrix satisfying the omitted-pair condition of Assumption   3.2 .
+Moreover,
+ s J ​ ( Γ ρ r ) < 0 , det ( Γ ρ r ) = 1 − ρ r 2 , tr ⁡ ( Γ ρ r ) = m s_{J}(\Gamma_{\rho_{r}})<0,\;\det(\Gamma_{\rho_{r}})=1-\rho_{r}^{2},\;\operatorname{tr}(\Gamma_{\rho_{r}})=m .
+For one observation, 
+
+ KL ( N m ( 0 , Γ ρ r ) ∥ N m ( 0 , I m ) ) \displaystyle\operatorname{KL}\left(N_{m}(0,\Gamma_{\rho_{r}})\|N_{m}(0,I_{m})\right) 
+ = 1 2 { tr ( Γ ρ r ) − m − log det ( Γ ρ r ) } = − 1 2 log ( 1 − ρ r 2 ) . \displaystyle=\frac{1}{2}\left\{\operatorname{tr}(\Gamma_{\rho_{r}})-m-\log\det(\Gamma_{\rho_{r}})\right\}=-\frac{1}{2}\log(1-\rho_{r}^{2}). 
+
+ Tensorization gives 
+
+ KL ( N m ( 0 , Γ ρ r ) ⊗ N C ∥ N m ( 0 , I m ) ⊗ N C ) \displaystyle\operatorname{KL}\left(N_{m}(0,\Gamma_{\rho_{r}})^{\otimes N_{C}}\|N_{m}(0,I_{m})^{\otimes N_{C}}\right) 
+ = − N C 2 ​ log ⁡ ( 1 − ρ r 2 ) . \displaystyle=-\frac{N_{C}}{2}\log(1-\rho_{r}^{2}). 
+
+ By Pinsker’s inequality, 
+
+ ‖ N m ​ ( 0 , Γ ρ r ) ⊗ N C − N m ​ ( 0 , I m ) ⊗ N C ‖ TV ≤ 1 2 ​ − N C ​ log ⁡ ( 1 − ρ r 2 ) ⟶ 0 . \displaystyle\left\|N_{m}(0,\Gamma_{\rho_{r}})^{\otimes N_{C}}-N_{m}(0,I_{m})^{\otimes N_{C}}\right\|_{\mathrm{TV}}\leq\frac{1}{2}\sqrt{-N_{C}\log(1-\rho_{r}^{2})}\longrightarrow 0. 
+
+ Let
+ Q r = N m ​ ( 0 , Γ ρ r ) ⊗ N C , Q 0 = N m ​ ( 0 , I m ) ⊗ N C Q_{r}=N_{m}(0,\Gamma_{\rho_{r}})^{\otimes N_{C}},\;Q_{0}=N_{m}(0,I_{m})^{\otimes N_{C}} .
+Since s J ​ ( Γ ρ r ) < 0 s_{J}(\Gamma_{\rho_{r}})<0 , uniform soundness implies
+ Q r ​ ( ϕ = 1 ) ≤ β Q_{r}(\phi=1)\leq\beta for every r r .
+Applying Theorem   4.8 to Q r → Q 0 Q_{r}\to Q_{0} gives 
+
+ Q 0 ​ ( ϕ = 1 ) = Pr I m ⁡ ( ϕ = 1 ∣ ℋ ) ≤ β . Q_{0}(\phi=1)=\Pr_{I_{m}}(\phi=1\mid\mathcal{H})\leq\beta. 
+
+ ∎ 
+
+ The low acceptance probability at independence is intrinsic to certification that is uniformly sound against arbitrarily small negative correlations. 
+
+ Corollary 4.20 (Comparison with the population-sign branch selector) . 
+
+ Under Assumptions   2.5 and  3.2 , let d ≥ 1 d\geq 1 ,
+and let R w R^{w} and R 0 R^{0} be the two testing branches defined in
+ Section   3.1 . Define 
+
+ R ⋆ = { R w , s J ​ ( Γ ) ≥ 0 , R 0 , s J ​ ( Γ ) < 0 . R^{\star}=\begin{cases}R^{w},&s_{J}(\Gamma)\geq 0,\\
+R^{0},&s_{J}(\Gamma)<0.\end{cases} 
+
+ (4.7) 
+
+ For every [ 0 , 1 ] [0,1] -valued set functional f f such that f ⁡ ( S ) f(S) is
+ ℋ \mathcal{H} -measurable for every fixed
+ S ⊆ { 1 , … , m } S\subseteq\{1,\ldots,m\} , 
+
+ | 𝔼 ⁡ { f ⁡ ( R ) ∣ ℋ } − 𝔼 ⁡ { f ⁡ ( R ⋆ ) ∣ ℋ } | ≤ β \left|\mathbb{E}\{f(R)\mid\mathcal{H}\}-\mathbb{E}\{f(R^{\star})\mid\mathcal{H}\}\right|\leq\beta 
+
+ almost surely on
+ { s J ( Γ ) < 0 } ∪ { s J ( Γ ) ≥ Δ } \{s_{J}(\Gamma)<0\}\cup\{s_{J}(\Gamma)\geq\Delta\} . 
+
+ Proof. 
+
+ Condition on ℋ \mathcal{H} and restrict to the stated comparison region. By ( 3.7 ) and ( 4.7 ), the two rejection sets coincide whenever C = 𝟏 { s J ( Γ ) ≥ 0 } C=\mathbf{1}\{s_{J}(\Gamma)\geq 0\} . Since f f takes values in [ 0 , 1 ] [0,1] , 
+
+ | 𝔼 ⁡ { f ⁡ ( R ) − f ⁡ ( R ⋆ ) ∣ ℋ } | \displaystyle\left|\mathbb{E}\{f(R)-f(R^{\star})\mid\mathcal{H}\}\right| 
+ ≤ 𝔼 ⁡ { | f ⁡ ( R ) − f ⁡ ( R ⋆ ) | ∣ ℋ } \displaystyle\leq\mathbb{E}\{|f(R)-f(R^{\star})|\mid\mathcal{H}\} 
+
+ ≤ Pr ⁡ ( R ≠ R ⋆ ∣ ℋ ) \displaystyle\leq\Pr(R\neq R^{\star}\mid\mathcal{H}) 
+
+ ≤ Pr ( C ≠ 𝟏 { s J ( Γ ) ≥ 0 } ∣ ℋ ) . \displaystyle\leq\Pr(C\neq\mathbf{1}\{s_{J}(\Gamma)\geq 0\}\mid\mathcal{H}). 
+
+ The last probability is at most β \beta by soundness when s J ​ ( Γ ) < 0 s_{J}(\Gamma)<0 and by completeness when s J ​ ( Γ ) ≥ Δ s_{J}(\Gamma)\geq\Delta , using Theorem   4.12 .
+∎ 
+
+ The population-sign branch selector R ⋆ R^{\star} is defined for every
+value of s J ​ ( Γ ) s_{J}(\Gamma) , but
+ Corollary   4.20 controls its discrepancy from the
+routed rule only when
+ s J ​ ( Γ ) < 0 ​ or ​ s J ​ ( Γ ) ≥ Δ s_{J}(\Gamma)<0\;\text{or}\;s_{J}(\Gamma)\geq\Delta .
+We refer to this set as the comparison region. In the transition region
+ 0 ≤ s J ​ ( Γ ) < Δ 0\leq s_{J}(\Gamma)<\Delta , the selector remains a descriptive
+comparator without the corollary’s guarantee. 
+
+ Remark 4.21 (Cert-wBY decomposition relative to direct wBY) . 
+
+ Suppose Assumptions   2.1 and  2.3 hold and m ≥ 1 m\geq 1 . Set R 0 = R wBY R^{0}=R^{\mathrm{wBY}} , and let f f 
+be as in Lemma   4.6 and
+nondecreasing under set inclusion.
+Let
+ R dir = wBH ⁡ ( W , q / c m ) R^{\mathrm{dir}}=\wBH(W,q/c_{m}) 
+be the direct weighted BY rejection set at level q q .
+The routing identity gives, almost surely, 
+
+ 𝔼 ⁡ { f ⁡ ( R ) − f ⁡ ( R dir ) ∣ ℋ } \displaystyle\mathbb{E}\{f(R)-f(R^{\mathrm{dir}})\mid\mathcal{H}\} 
+ = Pr ⁡ ( C = 1 ∣ ℋ ) ​ 𝔼 ​ { f ⁡ ( R w ) − f ⁡ ( R dir ) ∣ ℋ } \displaystyle=\Pr(C=1\mid\mathcal{H})\mathbb{E}\{f(R^{w})-f(R^{\mathrm{dir}})\mid\mathcal{H}\} 
+
+ − Pr ⁡ ( C = 0 ∣ ℋ ) ​ 𝔼 ​ { f ⁡ ( R dir ) − f ⁡ ( R 0 ) ∣ ℋ } . \displaystyle-\Pr(C=0\mid\mathcal{H})\mathbb{E}\{f(R^{\mathrm{dir}})-f(R^{0})\mid\mathcal{H}\}. 
+
+ Since q ∘ < q q^{\circ}<q and c m ≥ 1 c_{m}\geq 1 ,
+ q ∘ c m ≤ q c m ≤ q \frac{q^{\circ}}{c_{m}}\leq\frac{q}{c_{m}}\leq q .
+For fixed weights W W , monotonicity
+in the testing level gives 
+
+ α ≤ α ′ ⟹ wBH ⁡ ( W , α ) ⊆ wBH ⁡ ( W , α ′ ) . \alpha\leq\alpha^{\prime}\quad\Longrightarrow\quad\wBH(W,\alpha)\subseteq\wBH(W,\alpha^{\prime}). 
+
+ For each k ∈ { 1 , … , m } k\in\{1,\ldots,m\} , 
+
+ ∑ i = 1 m 𝟏 { P i ≤ α ​ W i ​ k m } ≤ ∑ i = 1 m 𝟏 { P i ≤ α ′ ​ W i ​ k m } , \sum_{i=1}^{m}\mathbf{1}\left\{P_{i}\leq\frac{\alpha W_{i}k}{m}\right\}\leq\sum_{i=1}^{m}\mathbf{1}\left\{P_{i}\leq\frac{\alpha^{\prime}W_{i}k}{m}\right\}, 
+
+ so
+ K ⁡ ( W , α ) ≤ K ⁡ ( W , α ′ ) K(W,\alpha)\leq K(W,\alpha^{\prime}) .
+Consequently, 
+
+ R 0 = wBH ⁡ ( W , q ∘ / c m ) ⊆ wBH ⁡ ( W , q / c m ) = R dir ⊆ wBH ⁡ ( W , q ) = R w . R^{0}=\wBH(W,q^{\circ}/c_{m})\subseteq\wBH(W,q/c_{m})=R^{\mathrm{dir}}\subseteq\wBH(W,q)=R^{w}. 
+
+ Thus both differences are nonnegative. Under Assumptions   2.5 and  3.2 , if d ≥ 1 d\geq 1 and s J ​ ( Γ ) ≥ Δ s_{J}(\Gamma)\geq\Delta ,
+ Theorem   4.12 gives
+ Pr ⁡ ( C = 0 ∣ ℋ ) ≤ β \Pr(C=0\mid\mathcal{H})\leq\beta ,
+which bounds the coefficient of the fallback-cost term. Moreover, when m > | I 0 | m>|I_{0}| , the same inclusion and routing identity give 0 ≤ 𝔼 ⁡ { Power ⁡ ( R w ) − Power ⁡ ( R ) ∣ ℋ } ≤ β 0\leq\mathbb{E}\{\Power(R^{w})-\Power(R)\mid\mathcal{H}\}\leq\beta .
+No analogous ordering follows for FDP \FDP , which is not monotone under set inclusion. 
+
+ 5 Experiments 
+
+ We examine how the procedure behaves near the sign boundary, how the certificate responds to changes in sample size and dimension, and how much power can be gained when all subjects contribute to testing. We then consider a Gaussian model using correlations estimated from HBN. Throughout, q = 0.10 q=0.10 and β = 0.01 \beta=0.01 . Except where the comparison explicitly changes subject allocation, competing methods use the same testing p p -values and weights within each replication. Mean FDP estimates FDR, and mean power estimates the expected fraction of false nulls rejected. We report simultaneous 95% Hoeffding–Bonferroni (HB) intervals for prespecified families of bounded Monte Carlo means and a Clopper–Pearson (CP) interval for HBN Gaussian certificate acceptance. The interval half-width is given by ( A.9 ). Full designs, comparator definitions, and computational details appear in Appendix   A . 
+
+ Routing transition. 
+
+ The first experiment tracks end-to-end routing along a common Gaussian
+dependence path with the all-pairs choice of J J . Learning,
+certification, and testing share the same population correlation matrix at each grid point, while the marginal signal configuration and weight rule remain fixed. Write x = s J ​ ( Γ ) / Δ x=s_{J}(\Gamma)/\Delta . Cert-wBY denotes the proposed rule with a weighted BY fallback, and direct wBY applies weighted BY at q q without certification. The population-sign selector uses the weighted BH branch when all checked population correlations are nonnegative and the fallback otherwise. Diagnostic wBH applies weighted BH at q q without certification. The values x = − 0.25 x=-0.25 , 0.50 0.50 , and 1 1 represent the negative-sign regime, the transition region, and the sufficient completeness threshold, respectively. At x = − 0.25 x=-0.25 , Cert-wBY had 0.0131 0.0131 lower mean power than direct wBY, with 95% HB interval [ − 0.0214 , − 0.0048 ] [-0.0214,-0.0048] . At x = 0.50 x=0.50 , certificate acceptance was 0.2201 0.2201 , and the mean-power difference became 0.0387 0.0387 , with interval [ 0.0304 , 0.0470 ] [0.0304,0.0470] . At x = 1 x=1 , the difference was 0.2229 0.2229 , with interval [ 0.2145 , 0.2312 ] [0.2145,0.2312] . 
+
+ Figure 1 : Routing along the Gaussian dependence path x = s J ​ ( Γ ) / Δ x=s_{J}(\Gamma)/\Delta . Panels (a)–(c) show certificate acceptance, mean FDP, and mean power. Vertical lines mark x = 0 x=0 and x = 1 x=1 ; horizontal lines in (a) mark β \beta and 1 − β 1-\beta . The population-sign selector is shown only for x < 0 x<0 or x ≥ 1 x\geq 1 . Uncertified wBH is diagnostic. Monte Carlo intervals appear in Section   A.1 . 
+
+ The comparator that discounts both branches uses q ∘ q^{\circ} in the certified branch as well as the fallback. Its comparison with Cert-wBY isolates the gain from using q q after certification. At
+ x = 0.50 x=0.50 , the mean-power difference was 0.0043 0.0043 , with interval
+ [ − 0.0040 , 0.0127 ] [-0.0040,0.0127] , and at x = 1 x=1 it was 0.0193 0.0193 , with interval
+ [ 0.0110 , 0.0276 ] [0.0110,0.0276] . Across the transition grid, the largest upper endpoint
+of the prespecified 95% HB intervals for the mean FDP of Cert-wBY was
+ 0.0603 < q = 0.10 0.0603<q=0.10 , which is consistent with the finite-sample FDR guarantee
+in Theorem   4.12 . Diagnostic weighted BH also remained below
+ q q in these simulated laws, so the experiment does not demonstrate an
+empirical FDR failure of weighted BH. 
+
+ Behavior inside the transition. 
+
+ The original grid has only two points in the interval where acceptance changes sharply. We therefore evaluated the refined grid x = 0.25 , 0.30 , … , 0.75 x=0.25,0.30,\ldots,0.75 , with 50,000 additional Gaussian replications at each point. We kept m = 20 m=20 , N C = 5000 N_{C}=5000 , q = 0.10 q=0.10 , β = 0.01 \beta=0.01 , and the original weights and nonnull configuration. The testing and learning samples within each replication were reused across the compared procedures. 
+
+ Certificate acceptance increased from 0.0520 0.0520 at x = 0.45 x=0.45 to 0.5191 0.5191 at x = 0.55 x=0.55 and 0.9465 0.9465 at x = 0.65 x=0.65 . At x = 0.55 x=0.55 , the mean-power difference between Cert-wBY and direct wBY was 0.1108 0.1108 , with a simultaneous 95% HB interval of [ 0.0952 , 0.1264 ] [0.0952,0.1264] . Across the 11 points, the maximum mean FDP of Cert-wBY was 0.0558 0.0558 , with a simultaneous upper bound of 0.0636 0.0636 . 
+
+ Figure 2 : Certificate acceptance (a) and paired mean-power difference between Cert-wBY and direct wBY (b) on the refined margin grid. Error bars in (b) are simultaneous 95% HB intervals. 
+
+ Certificate calibration and sample size. 
+
+ The second experiment isolates the certificate and varies the number of
+checked correlations d ∈ { 5 , 20 , 100 } d\in\{5,20,100\} and the population margin
+ γ ∈ { 0.05 , 0.10 , 0.20 } \gamma\in\{0.05,0.10,0.20\} . We use the nominal multiplier of the sufficient sample size r r , so the number of certification scores is 
+
+ N C = ⌈ r ⁡ ⌈ 4 ​ log ⁡ ( d / β ) { 1 + γ − 1 } 2 ⌉ ⌉ . N_{C}=\left\lceil r\left\lceil\frac{4\log(d/\beta)}{\{\sqrt{1+\gamma}-1\}^{2}}\right\rceil\right\rceil. 
+
+ The original Monte Carlo experiment used
+ r ∈ { 1 / 8 , 1 / 4 , 1 / 2 , 1 } r\in\{1/8,1/4,1/2,1\} , with 200,000 replications per
+configuration. Across the nine positive-margin configurations,
+certificate acceptance was between 0.0181 0.0181 and 0.2320 0.2320 at r = 1 / 4 r=1/4 
+and between 0.9869 0.9869 and 0.9996 0.9996 at r = 1 / 2 r=1/2 . It was one
+in every configuration at r = 1 r=1 . 
+
+ We resolve this transition more finely using the exact independent-block
+distribution from Section   A.2 . For each of the nine
+ ( d , γ ) (d,\gamma) settings, we evaluate acceptance by one-dimensional
+numerical integration at 11 multipliers between 0.25 0.25 and 0.50 0.50 .
+At r = 0.30 r=0.30 , the nine acceptance probabilities range from 0.4089 0.4089 
+to 0.5144 0.5144 . At r = 0.40 r=0.40 , they range from 0.8952 0.8952 to 0.9774 0.9774 .
+The Monte Carlo estimates at r = 0.25 r=0.25 and r = 0.50 r=0.50 are consistent with the numerical integration results. The intermediate values are numerical integration
+results rather than additional Monte Carlo replications. 
+
+ Across the original full grid, the certificate accepted none of
+7.2 million negative-sign replications and 18 of 7.2 million
+boundary replications. At the sufficient bound, it accepted all
+1.8 million positive-margin replications. These results illustrate
+the finite-sample sufficient bound and its conservative sample-size
+constant. They do not estimate the minimax constant in
+ Theorems   4.16 and  4.18 . 
+
+ Figure 3 : Certificate acceptance under positive-margin Gaussian block models. Panels fix γ = 0.05 \gamma=0.05 , 0.10 0.10 , and 0.20 0.20 ; curves distinguish d = 5 d=5 , 20 20 , and 100 100 . Solid curves are numerical evaluations of ( A.2 ); endpoint symbols are Monte Carlo estimates. 
+
+ Moderate-dimensional stress test. 
+
+ We next repeat the end-to-end routing comparison with
+ m ∈ { 20 , 50 , 100 } m\in\{20,50,100\} and the all-pairs choice of J J , giving
+ d ∈ { 190 , 1225 , 4950 } d\in\{190,1225,4950\} . The certification sample size is adjusted to
+keep the completeness margin essentially matched across dimensions. The
+same three normalized-margin regimes are used at every dimension. This
+experiment therefore changes the multiplicity of the all-pairs problem
+without introducing a new routing mechanism. 
+
+ In the simulated replications, the certificate never accepted at x = − 0.5 x=-0.5 and always accepted at x = 1.25 x=1.25 for all three dimensions. At x = 0.5 x=0.5 , the acceptance frequency decreased as m m increased. The 95% HB upper endpoints for the mean FDP of Cert-wBY
+remained below q = 0.10 q=0.10 . The sign of the power contrast with direct wBY
+was negative at x = − 0.5 x=-0.5 and
+positive at x = 0.5 x=0.5 and x = 1.25 x=1.25 . The design is described in
+ Section   A.3 . 
+
+ Figure 4 : Certificate acceptance (a), mean FDP for Cert-wBY (b), and paired mean-power difference relative to direct wBY (c) across dimensions. Dotted lines in (b) and (c) mark q q and zero. See Section   A.3 for the design and intervals. 
+
+ Certification and testing under a fixed subject budget. 
+
+ The Gaussian construction in Proposition   2.7 allows us to compare procedures that use the same subjects and separately learned weights. We simulated six Gaussian correlation structures with m = 20 m=20 hypotheses, four nonnull means equal to 2.5 / 600 2.5/\sqrt{600} at the subject level, and 20,000 replications per regime. Each method used 600 study subjects and a common independent pilot of 100 additional subjects to learn the weights. The reuse procedure tested with the mean of all 600 study subjects and certified with 599 orthogonal contrasts. A split comparator tested with 300 subjects and certified using 150 paired differences from the remaining 300. Direct weighted BY used all 600 subjects for testing. The split comparison combines differences in subject allocation and reference-score construction; see Section   A.5 for details. 
+
+ Under equicorrelation 0.30 0.30 , the reused-subject procedure had mean power 0.5954 0.5954 versus 0.4668 0.4668 for direct weighted BY. Under heterogeneous positive dependence, the corresponding powers were 0.6773 0.6773 and 0.4726 0.4726 . The paired differences were 0.1286 0.1286 and 0.2046 0.2046 , exceeding the simultaneous 95% half-width of 0.0234 0.0234 for the six regimes. No certifications occurred under mixed signs, independence, or weak positive dependence in the 20,000 replications per regime. The associated power losses relative to direct weighted BY ranged from 0.0143 0.0143 to 0.0150 0.0150 . The largest mean FDP of the certified reuse procedure was 0.0585 0.0585 , with a simultaneous 95% upper bound of 0.0702 0.0702 . 
+
+ Figure 5 : Certificate acceptance for the two certified procedures (a) and mean power for all three procedures (b) under a common subject budget. See Table   5 . 
+
+ Gaussian simulation using HBN correlations. 
+
+ We estimate a 10 × 10 10\times 10 correlation matrix from the HBN learning split and treat it as the population matrix of a new Gaussian simulation. The primary setting uses signal strength ν = 2 \nu=2 , weight parameter η = 1 \eta=1 , and N C = 682 N_{C}=682 reference scores, as defined in Section   A.4 . Here s J ​ ( Γ ) / Δ = 0.5611 s_{J}(\Gamma)/\Delta=0.5611 . Certificate acceptance was 0.9358 0.9358 , with 95% CP interval [ 0.9343 , 0.9374 ] [0.9343,0.9374] . Although the minimum correlation is below the sufficient margin, acceptance is frequent in this particular geometry. 
+
+ Cert-wBY attained mean power 0.5445 0.5445 , compared with 0.3734 0.3734 for direct wBY. Its mean FDP was 0.0480 0.0480 , with a 95% HB upper endpoint of 0.0542 < q 0.0542<q . Table   1 compares the methods at this setting. The full simulation design and HBN provenance appear in Sections   A.4 and  A.7 . 
+
+ Table 1 : Gaussian simulation using HBN correlations at the primary setting. Brackets give simultaneous 95% HB intervals over 63 prespecified means for each metric. Weighted BH is diagnostic. 
+
+ Method 
+ Mean FDP [95% HB] 
+ Mean power [95% HB] 
+
+ Cert-wBY (proposed) 
+ 0.0480 [0.0417, 0.0542] 
+ 0.5445 [0.5382, 0.5507] 
+
+ two-discounted branch 
+ 0.0436 [0.0374, 0.0499] 
+ 0.5280 [0.5218, 0.5343] 
+
+ direct wBY( q q ) 
+ 0.0174 [0.0112, 0.0237] 
+ 0.3734 [0.3671, 0.3796] 
+
+ diagnostic wBH( q q ) 
+ 0.0503 [0.0440, 0.0566] 
+ 0.5572 [0.5509, 0.5634] 
+
+ The separate analysis of the observed HBN participants yielded uniform weights and ten rejections under every reported method. It documents the implementation but cannot distinguish the procedures in this setting. We report its assumptions and coverage limitations in Section   A.7 . 
+
+ 6 Discussion 
+
+ Reference data can support the use of a more powerful weighted testing rule without requiring its dependence condition to be assumed in advance. The boundary obstruction and minimax bounds explain why uniform certification becomes difficult near zero correlation. Under the Gaussian model, the routed procedure controls FDR even when the sign condition fails. A more powerful fallback could improve detection if it satisfies the conditional bound in Theorem   4.7 . 
+
+ The sign condition is sufficient for weighted BH but does not characterize all Gaussian laws under which that rule is valid. In particular, some negative correlations are compatible with FDR control. Diagnostic weighted BH remained below the target FDR in the six regimes of the fixed-budget experiment. The example in Example   4.5 shows that a violation is possible. The numerical comparisons measure the power cost of using the fallback and the gains when certification succeeds. The comparison with Gaussian exponential e-values in Proposition   4.14 is limited to that construction. Comparisons with compound e-values and conditional calibration remain open. The exact threshold in ( 4.3 ) can improve acceptance without changing the routing guarantee. Its numerical comparison with the explicit concentration threshold is left for future work. 
+
+ The applicability of the Gaussian certificate depends on how the reference and testing scores are obtained. The construction in Proposition   2.7 is useful for multiple endpoints measured on independent subjects with a common Gaussian distribution and known marginal variances. It avoids reserving subjects exclusively for certification. Site differences, family dependence, and unknown marginal scales may invalidate the assumptions on the scores. In the HBN analysis, variances were estimated in the learning sample and family identifiers were unavailable. We therefore have not established conditional normality or equality of the population correlation matrices. Nor do the observed data provide known null labels. The Gaussian simulations quantify power and FDR under their specified models. The observed-data analysis illustrates preprocessing and implementation rather than verifying finite-sample FDR control. Certification under covariance shift, weaker sufficient sign conditions, and calibration after variance estimation remain open problems. 
+
+ Code and data availability. 
+
+ The numerical designs and preprocessing procedures are described in Appendix   A . A subsequent reproducibility release is planned to include simulation code, aggregate numerical outputs, and the full-precision HBN-derived correlation matrix, subject to the original data-use conditions. The fixed ROI order is reported, although the original label-ranking procedure cannot be reconstructed exactly. Reproduction from participant-level data is subject to the access and use conditions in Section   A.7 . 
+
+ AI use statement. 
+
+ The author formulated the research questions, developed the initial mathematical arguments and manuscript drafts, and directed the methodological and numerical studies. ChatGPT (GPT-5.6) was used during the revision process to audit arguments and suggest clarifications, additional derivations, and edits. In preparing this first arXiv version, the author primarily used the GPT-6 series of ChatGPT to check the mathematical exposition and presentation. AI assistance also included suggestions for supplementary calculations and simulations, code implementation, and figure preparation. The author evaluated the suggestions, decided which to retain, modify, or reject, and determined the scope and interpretation of the research. The author takes responsibility for the mathematical statements, proofs, numerical results, and conclusions. These checks supplement the author’s evaluation and do not constitute independent peer review. 
+
+ References 
+
+ Alexander et al., (2017) 
+
+Alexander, L. M., Escalera, J., Ai, L., et al. (2017).
+
+ An open resource for transdiagnostic research in pediatric mental
+health and learning disorders.
+
+ Scientific Data , 4:170181.
+
+ Arias-Castro et al., (2015) 
+
+Arias-Castro, E., Bubeck, S., and Lugosi, G. (2015).
+
+ Detecting positive correlations in a multivariate sample.
+
+ Bernoulli , 21(1):209–241.
+
+ Benjamini and Hochberg, (1995) 
+
+Benjamini, Y. and Hochberg, Y. (1995).
+
+ Controlling the false discovery rate: A practical and powerful
+approach to multiple testing.
+
+ Journal of the Royal Statistical Society: Series B
+(Methodological) , 57(1):289–300.
+
+ Benjamini and Hochberg, (1997) 
+
+Benjamini, Y. and Hochberg, Y. (1997).
+
+ Multiple hypotheses testing with weights.
+
+ Scandinavian Journal of Statistics , 24(3):407–418.
+
+ Benjamini and Yekutieli, (2001) 
+
+Benjamini, Y. and Yekutieli, D. (2001).
+
+ The control of the false discovery rate in multiple testing under
+dependency.
+
+ The Annals of Statistics , 29(4):1165–1188.
+
+ Berger and Hsu, (1996) 
+
+Berger, R. L. and Hsu, J. C. (1996).
+
+ Bioequivalence trials, intersection–union tests and equivalence
+confidence sets.
+
+ Statistical Science , 11(4):283–319.
+
+ Blanchard and Roquain, (2008) 
+
+Blanchard, G. and Roquain, E. (2008).
+
+ Two simple sufficient conditions for fdr control.
+
+ Electronic Journal of Statistics , 2:963–992.
+
+ Cai and Liu, (2016) 
+
+Cai, T. T. and Liu, W. (2016).
+
+ Large-scale multiple testing of correlations.
+
+ Journal of the American Statistical Association ,
+111(513):229–240.
+
+ (9) 
+
+Child Mind Institute (2026a).
+
+ Healthy brain network: Frequently asked questions.
+
+ https://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/FAQ.html .
+
+ (10) 
+
+Child Mind Institute (2026b).
+
+ Healthy brain network: MRI and EEG data.
+
+ Data license,
+ https://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/MRI_EEG.html .
+
+ Accessed November 23, 2026.
+
+ Dobriban, (2026) 
+
+Dobriban, E. (2026).
+
+ The benjamini–hochberg procedure can fail to control the fdr for
+correlated two-sided gaussian tests.
+
+ Proceedings of the National Academy of Sciences ,
+123(41):e2626267123.
+
+ Du et al., (2023) 
+
+Du, L., Guo, X., Sun, W., and Zou, C. (2023).
+
+ False discovery rate control under general dependence by symmetrized
+data aggregation.
+
+ Journal of the American Statistical Association ,
+118(541):607–621.
+
+ Esteban et al., (2019) 
+
+Esteban, O., Markiewicz, C. J., Blair, R. W., Moodie, C. A., Isik, A. I.,
+Erramuzpe, A., et al. (2019).
+
+ fMRIPrep: A robust preprocessing pipeline for functional MRI.
+
+ Nature Methods , 16(1):111–116.
+
+ Fan and Han, (2017) 
+
+Fan, J. and Han, X. (2017).
+
+ Estimation of the false discovery proportion with unknown dependence.
+
+ Journal of the Royal Statistical Society: Series B (Statistical
+Methodology) , 79(4):1143–1164.
+
+ Fan et al., (2012) 
+
+Fan, J., Han, X., and Gu, W. (2012).
+
+ Estimating false discovery proportion under arbitrary covariance
+dependence.
+
+ Journal of the American Statistical Association ,
+107(499):1019–1035.
+
+ Fithian and Lei, (2022) 
+
+Fithian, W. and Lei, L. (2022).
+
+ Conditional calibration for false discovery rate control under
+dependence.
+
+ The Annals of Statistics , 50(6):3091–3118.
+
+ Friguet et al., (2009) 
+
+Friguet, C., Kloareg, M., and Causeur, D. (2009).
+
+ A factor model approach to multiple testing under dependence.
+
+ Journal of the American Statistical Association ,
+104(488):1406–1415.
+
+ Furmańczyk, (2023) 
+
+Furmańczyk, K. (2023).
+
+ A multitest procedure for testing MTP2 for gaussian distributions.
+
+ Communications in Statistics – Theory and Methods ,
+52(24):8865–8874.
+
+ Genovese et al., (2002) 
+
+Genovese, C. R., Lazar, N. A., and Nichols, T. E. (2002).
+
+ Thresholding of statistical maps in functional neuroimaging using the
+false discovery rate.
+
+ NeuroImage , 15(4):870–878.
+
+ Genovese et al., (2006) 
+
+Genovese, C. R., Roeder, K., and Wasserman, L. (2006).
+
+ False discovery control with p-value weighting.
+
+ Biometrika , 93(3):509–524.
+
+ Ghosh and Sarkar, (2025) 
+
+Ghosh, D. and Sarkar, S. K. (2025).
+
+ Dependence-Aware False Discovery Rate Control in Two-Sided Gaussian
+Mean Testing.
+
+ arXiv:2511.19960.
+
+ Ghosh and Sarkar, (2026) 
+
+Ghosh, D. and Sarkar, S. K. (2026).
+
+ Further results on controlling the false discovery rate in two-sided
+Gaussian mean testing.
+
+ arXiv:2608.21267v2.
+
+ Gordon et al., (2016) 
+
+Gordon, E. M., Laumann, T. O., Adeyemo, B., Huckins, J. F., Kelley, W. M., and
+Petersen, S. E. (2016).
+
+ Generation and evaluation of a cortical area parcellation from
+resting-state correlations.
+
+ Cerebral Cortex , 26(1):288–303.
+
+ Ignatiadis and Huber, (2021) 
+
+Ignatiadis, N. and Huber, W. (2021).
+
+ Covariate powered cross-weighted multiple testing.
+
+ Journal of the Royal Statistical Society Series B: Statistical
+Methodology , 83(4):720–751.
+
+ Ignatiadis et al., (2016) 
+
+Ignatiadis, N., Klaus, B., Zaugg, J., and Huber, W. (2016).
+
+ Data-driven hypothesis weighting increases detection power in
+genome-scale multiple testing.
+
+ Nature Methods , 13(7):577–580.
+
+ (26) 
+
+Ignatiadis, N., Wang, R., and Ramdas, A. (2024a).
+
+ Asymptotic and compound e-values: Multiple testing and empirical
+bayes.
+
+ arXiv:2409.19812.
+
+ (27) 
+
+Ignatiadis, N., Wang, R., and Ramdas, A. (2024b).
+
+ E-values as unnormalized weights in multiple testing.
+
+ Biometrika , 111(2):417–439.
+
+ Jiang, (2013) 
+
+Jiang, B. (2013).
+
+ Covariance selection by thresholding the sample correlation matrix.
+
+ Statistics & Probability Letters , 83(11):2492–2498.
+
+ Lei, (2026) 
+
+Lei, L. (2026).
+
+ How much can gaussian dependence inflate the benjamini–hochberg
+procedure’s fdr?
+
+ arXiv:2607.14812.
+
+ Lei and Fithian, (2018) 
+
+Lei, L. and Fithian, W. (2018).
+
+ Adapt: an interactive procedure for multiple testing with side
+information.
+
+ Journal of the Royal Statistical Society Series B: Statistical
+Methodology , 80(4):649–679.
+
+ Leung and Sun, (2022) 
+
+Leung, D. and Sun, W. (2022).
+
+ ZAP: Z-value adaptive procedures for false discovery rate control
+with side information.
+
+ Journal of the Royal Statistical Society: Series B (Statistical
+Methodology) , 84(5):1886–1946.
+
+ Li and Barber, (2019) 
+
+Li, A. and Barber, R. F. (2019).
+
+ Multiple testing with the structure-adaptive benjamini–hochberg
+algorithm.
+
+ Journal of the Royal Statistical Society Series B: Statistical
+Methodology , 81(1):45–74.
+
+ Mehta et al., (2024) 
+
+Mehta, K., Salo, T., Madison, T. J., Adebimpe, A., Bassett, D. S., Bertolero,
+M. A., et al. (2024).
+
+ XCP-D: A robust pipeline for the post-processing of fMRI data.
+
+ Imaging Neuroscience , 2:1–26.
+
+ Ramdas et al., (2019) 
+
+Ramdas, A. K., Barber, R. F., Wainwright, M. J., and Jordan, M. I. (2019).
+
+ A unified treatment of multiple testing with prior knowledge using
+the p-filter.
+
+ The Annals of Statistics , 47(5):2790–2821.
+
+ (35) 
+
+Reproducible Brain Charts Initiative (2026a).
+
+ HBN fMRIPrep-Func: Functional MRI derivatives.
+
+ Git repository,
+ https://github.com/ReproBrainChart/HBN_fMRIPrep-Func .
+
+ Accessed September 2026.
+
+ (36) 
+
+Reproducible Brain Charts Initiative (2026b).
+
+ HBN XCP-D: Post-processed functional MRI derivatives.
+
+ Git repository, https://github.com/ReproBrainChart/HBN_XCP-D .
+
+ Commit b05a3c535f2c8f30596458f1368f37211d730d00, accessed September,
+2026.
+
+ Sarkar, (2002) 
+
+Sarkar, S. K. (2002).
+
+ Some results on false discovery rate in stepwise multiple testing
+procedures.
+
+ The Annals of Statistics , 30(1):239–257.
+
+ Sarkar and Zhang, (2025) 
+
+Sarkar, S. K. and Zhang, S. (2025).
+
+ Shifted bh methods for controlling false discovery rate in multiple
+testing of the means of correlated normals against two-sided alternatives.
+
+ Journal of Statistical Planning and Inference , 236:106238.
+
+ Sun and Cai, (2009) 
+
+Sun, W. and Cai, T. T. (2009).
+
+ Large-scale multiple testing under dependence.
+
+ Journal of the Royal Statistical Society: Series B (Statistical
+Methodology) , 71(2):393–424.
+
+ Tsybakov, (2009) 
+
+Tsybakov, A. B. (2009).
+
+ Introduction to Nonparametric Estimation .
+
+ Springer Series in Statistics. Springer.
+
+ Wang and Ramdas, (2022) 
+
+Wang, R. and Ramdas, A. (2022).
+
+ False discovery rate control with e-values.
+
+ Journal of the Royal Statistical Society: Series B (Statistical
+Methodology) , 84(3):822–852.
+
+ Xu et al., (2025) 
+
+Xu, Z., Solari, A., Fischer, L., de Heide, R., Ramdas, A., and Goeman, J.
+(2025).
+
+ Bringing closure to false discovery rate control: A general principle
+for multiple testing.
+
+ arXiv:2509.02517.
+
+ Zalesky et al., (2010) 
+
+Zalesky, A., Fornito, A., and Bullmore, E. T. (2010).
+
+ Network-based statistic: Identifying differences in brain networks.
+
+ NeuroImage , 53(4):1197–1207.
+
+ Appendix A Additional numerical results 
+
+ A.1 Gaussian routing transition 
+
+ The transition experiment used m = 20 m=20 ,
+ J = { ( i , j ) : 1 ≤ i < j ≤ 20 } J=\{(i,j):1\leq i<j\leq 20\} , d = 190 d=190 , and N C = 5000 N_{C}=5000 .
+For normalized margin 
+
+ x = s J ​ ( Γ ) / Δ ∈ { − 1.50 , − 1.00 , − 0.50 , − 0.25 , 0 , 0.25 , 0.50 , 0.75 , 1 , 1.25 } , x=s_{J}(\Gamma)/\Delta\in\{-1.50,-1.00,-0.50,-0.25,0,0.25,0.50,0.75,1,1.25\}, 
+
+ we set 
+
+ Γ ⁡ ( x ) = a ⁡ ( x ) ​ a ​ ( x ) ⊤ + diag ⁡ { 1 − a i ​ ( x ) 2 } , \Gamma(x)=a(x)a(x)^{\top}+\operatorname{diag}\{1-a_{i}(x)^{2}\}, 
+
+ where 
+
+ a i ​ ( x ) = 0.5 , i ≤ 19 , a 20 ​ ( x ) = 2 ​ x ​ Δ . a_{i}(x)=0.5,\quad i\leq 19,\qquad a_{20}(x)=2x\Delta. 
+
+ Hence s J ​ { Γ ⁡ ( x ) } = x ​ Δ s_{J}\{\Gamma(x)\}=x\Delta . Across the specified grid,
+ | a 20 ​ ( x ) | < 1 |a_{20}(x)|<1 , so every Γ ⁡ ( x ) \Gamma(x) is a correlation matrix. 
+
+ The four nonnull coordinates were { 1 , 2 , 11 , 12 } \{1,2,11,12\} , with μ i = 2 \mu_{i}=2 for these coordinates and μ i = 0 \mu_{i}=0 elsewhere. For each x x , the learning score Z W Z^{W} and testing score Z Z were independent draws from N m ​ ( μ , Γ ​ ( x ) ) N_{m}(\mu,\Gamma(x)) .
+For a ≤ b a\leq b , define clip ⁡ ( u , a , b ) = min ⁡ { b , max ⁡ { a , u } } \operatorname{clip}(u,a,b)=\min\{b,\max\{a,u\}\} . For the learning score Z W Z^{W} , the normalized weights were 
+
+ W i = m ​ clip ⁡ { exp ⁡ ( Z i W ) , 0.25 , 4 } ∑ j = 1 m clip ⁡ { exp ⁡ ( Z j W ) , 0.25 , 4 } , W_{i}=\frac{m\,\operatorname{clip}\{\exp(Z_{i}^{W}),0.25,4\}}{\sum_{j=1}^{m}\operatorname{clip}\{\exp(Z_{j}^{W}),0.25,4\}}, 
+
+ (A.1) 
+
+ corresponding to the prespecified weight parameter η = 1 \eta=1 .
+Independently of the learning and testing scores, the certification
+cross-moment matrix satisfied 
+
+ N C ​ Γ ^ ∼ Wishart m ⁡ { N C , Γ ⁡ ( x ) } . N_{C}\widehat{\Gamma}\sim\operatorname{Wishart}_{m}\{N_{C},\Gamma(x)\}. 
+
+ The three information sources therefore shared the same population
+correlation matrix at each grid point, while the common dependence law
+changed across the grid. The full testing distribution was not held fixed
+while the certificate alone was varied. 
+
+ Each grid point used 200,000 replications. In each replication the same weights and testing scores were used for the seven procedures. Direct BY and direct wBY apply wBH ⁡ ( 𝟏 m , q / c m ) \wBH(\mathbf{1}_{m},q/c_{m}) and wBH ⁡ ( W , q / c m ) \wBH(W,q/c_{m}) , respectively. Diagnostic wBH applies wBH ⁡ ( W , q ) \wBH(W,q) without certification. Cert-BY and Cert-wBY use the prescribed BY and weighted BY fallbacks. The population-sign selector R ⋆ R^{\star} uses the population sign as defined in Corollary   4.20 , with R wBY R^{\mathrm{wBY}} as its fallback. The discounted wBH/wBY comparator applies weighted BH at q ∘ q^{\circ} upon certification and the same weighted BY fallback otherwise. For FDP and power separately,
+each HB family contains 70 prespecified means from the ten grid points and
+seven procedures. The 26 paired power contrasts form a separate HB family
+and use the [ − 1 , 1 ] [-1,1] range of a paired difference. Figure
+ 1 shows the transition curves, and the tables
+below report the full numerical results and paired contrasts. 
+
+ Table 2 : 
+Full results for the Gaussian routing transition. HB denotes the Hoeffding–Bonferroni interval for a bounded mean.
+Daggered values for the population-sign branch selector in 0 ≤ s J / Δ < 1 0\leq s_{J}/\Delta<1 are descriptive because the comparison guarantee in Corollary   4.20 does not cover that region.
+
+ s J / Δ s_{J}/\Delta 
+ Method 
+ Mean FDP [95% HB] 
+ Mean power [95% HB] 
+
+ -1.50 
+ BY( q q ) 
+ 0.0206 [0.0162, 0.0251] 
+ 0.2125 [0.2080, 0.2170] 
+
+ -1.50 
+ wBY( q q ) 
+ 0.0154 [0.0110, 0.0199] 
+ 0.2921 [0.2877, 0.2966] 
+
+ -1.50 
+ wBH( q q ), diagnostic 
+ 0.0559 [0.0514, 0.0603] 
+ 0.5164 [0.5120, 0.5209] 
+
+ -1.50 
+ Cert-wBY 
+ 0.0140 [0.0096, 0.0185] 
+ 0.2791 [0.2747, 0.2836] 
+
+ -1.50 
+ Cert-BY 
+ 0.0187 [0.0142, 0.0231] 
+ 0.2020 [0.1976, 0.2065] 
+
+ -1.50 
+ population-sign branch selector 
+ 0.0140 [0.0096, 0.0185] 
+ 0.2791 [0.2747, 0.2836] 
+
+ -1.50 
+ two-discounted branch 
+ 0.0140 [0.0096, 0.0185] 
+ 0.2791 [0.2747, 0.2836] 
+
+ -1.00 
+ BY( q q ) 
+ 0.0207 [0.0162, 0.0251] 
+ 0.2120 [0.2076, 0.2165] 
+
+ -1.00 
+ wBY( q q ) 
+ 0.0158 [0.0114, 0.0203] 
+ 0.2925 [0.2881, 0.2970] 
+
+ -1.00 
+ wBH( q q ), diagnostic 
+ 0.0556 [0.0511, 0.0600] 
+ 0.5149 [0.5105, 0.5194] 
+
+ -1.00 
+ Cert-wBY 
+ 0.0144 [0.0099, 0.0188] 
+ 0.2794 [0.2750, 0.2839] 
+
+ -1.00 
+ Cert-BY 
+ 0.0187 [0.0143, 0.0232] 
+ 0.2017 [0.1972, 0.2061] 
+
+ -1.00 
+ population-sign branch selector 
+ 0.0144 [0.0099, 0.0188] 
+ 0.2794 [0.2750, 0.2839] 
+
+ -1.00 
+ two-discounted branch 
+ 0.0144 [0.0099, 0.0188] 
+ 0.2794 [0.2750, 0.2839] 
+
+ -0.50 
+ BY( q q ) 
+ 0.0209 [0.0164, 0.0253] 
+ 0.2129 [0.2084, 0.2173] 
+
+ -0.50 
+ wBY( q q ) 
+ 0.0156 [0.0112, 0.0201] 
+ 0.2931 [0.2886, 0.2975] 
+
+ -0.50 
+ wBH( q q ), diagnostic 
+ 0.0558 [0.0514, 0.0603] 
+ 0.5165 [0.5121, 0.5210] 
+
+ -0.50 
+ Cert-wBY 
+ 0.0142 [0.0097, 0.0186] 
+ 0.2801 [0.2756, 0.2845] 
+
+ -0.50 
+ Cert-BY 
+ 0.0190 [0.0145, 0.0234] 
+ 0.2026 [0.1981, 0.2070] 
+
+ -0.50 
+ population-sign branch selector 
+ 0.0142 [0.0097, 0.0186] 
+ 0.2801 [0.2756, 0.2845] 
+
+ -0.50 
+ two-discounted branch 
+ 0.0142 [0.0097, 0.0186] 
+ 0.2801 [0.2756, 0.2845] 
+
+ -0.25 
+ BY( q q ) 
+ 0.0204 [0.0160, 0.0249] 
+ 0.2140 [0.2095, 0.2184] 
+
+ -0.25 
+ wBY( q q ) 
+ 0.0154 [0.0109, 0.0198] 
+ 0.2941 [0.2897, 0.2986] 
+
+ -0.25 
+ wBH( q q ), diagnostic 
+ 0.0559 [0.0514, 0.0603] 
+ 0.5164 [0.5120, 0.5209] 
+
+ -0.25 
+ Cert-wBY 
+ 0.0140 [0.0096, 0.0185] 
+ 0.2811 [0.2766, 0.2855] 
+
+ -0.25 
+ Cert-BY 
+ 0.0186 [0.0141, 0.0230] 
+ 0.2037 [0.1993, 0.2082] 
+
+ -0.25 
+ population-sign branch selector 
+ 0.0140 [0.0096, 0.0185] 
+ 0.2811 [0.2766, 0.2855] 
+
+ -0.25 
+ two-discounted branch 
+ 0.0140 [0.0096, 0.0185] 
+ 0.2811 [0.2766, 0.2855] 
+
+ 0.00 
+ BY( q q ) 
+ 0.0206 [0.0161, 0.0250] 
+ 0.2131 [0.2086, 0.2176] 
+
+ 0.00 
+ wBY( q q ) 
+ 0.0155 [0.0111, 0.0200] 
+ 0.2937 [0.2893, 0.2982] 
+
+ 0.00 
+ wBH( q q ), diagnostic 
+ 0.0557 [0.0513, 0.0602] 
+ 0.5157 [0.5113, 0.5202] 
+
+ 0.00 
+ Cert-wBY 
+ 0.0141 [0.0097, 0.0186] 
+ 0.2807 [0.2762, 0.2851] 
+
+ 0.00 
+ Cert-BY 
+ 0.0186 [0.0142, 0.0231] 
+ 0.2028 [0.1984, 0.2073] 
+
+ 0.00 
+ population-sign branch selector † 
+ 0.0557 [0.0513, 0.0602] 
+ 0.5157 [0.5113, 0.5202] 
+
+ 0.00 
+ two-discounted branch 
+ 0.0141 [0.0097, 0.0186] 
+ 0.2807 [0.2762, 0.2851] 
+
+ 0.25 
+ BY( q q ) 
+ 0.0205 [0.0161, 0.0250] 
+ 0.2127 [0.2082, 0.2171] 
+
+ 0.25 
+ wBY( q q ) 
+ 0.0155 [0.0111, 0.0200] 
+ 0.2930 [0.2886, 0.2975] 
+
+ 0.25 
+ wBH( q q ), diagnostic 
+ 0.0558 [0.0513, 0.0602] 
+ 0.5172 [0.5128, 0.5217] 
+
+ 0.25 
+ Cert-wBY 
+ 0.0141 [0.0097, 0.0186] 
+ 0.2798 [0.2753, 0.2842] 
+
+ 0.25 
+ Cert-BY 
+ 0.0186 [0.0142, 0.0231] 
+ 0.2026 [0.1981, 0.2070] 
+
+ 0.25 
+ population-sign branch selector † 
+ 0.0558 [0.0513, 0.0602] 
+ 0.5172 [0.5128, 0.5217] 
+
+ 0.25 
+ two-discounted branch 
+ 0.0141 [0.0097, 0.0186] 
+ 0.2798 [0.2753, 0.2842] 
+
+ 0.50 
+ BY( q q ) 
+ 0.0207 [0.0162, 0.0251] 
+ 0.2135 [0.2090, 0.2179] 
+
+ 0.50 
+ wBY( q q ) 
+ 0.0155 [0.0111, 0.0200] 
+ 0.2938 [0.2893, 0.2982] 
+
+ 0.50 
+ wBH( q q ), diagnostic 
+ 0.0556 [0.0511, 0.0600] 
+ 0.5169 [0.5125, 0.5214] 
+
+ 0.50 
+ Cert-wBY 
+ 0.0234 [0.0190, 0.0279] 
+ 0.3325 [0.3280, 0.3369] 
+
+ 0.50 
+ Cert-BY 
+ 0.0271 [0.0227, 0.0316] 
+ 0.2722 [0.2678, 0.2767] 
+
+ 0.50 
+ population-sign branch selector † 
+ 0.0556 [0.0511, 0.0600] 
+ 0.5169 [0.5125, 0.5214] 
+
+ 0.50 
+ two-discounted branch 
+ 0.0223 [0.0178, 0.0267] 
+ 0.3282 [0.3237, 0.3326] 
+
+ 0.75 
+ BY( q q ) 
+ 0.0209 [0.0165, 0.0254] 
+ 0.2133 [0.2088, 0.2177] 
+
+ 0.75 
+ wBY( q q ) 
+ 0.0155 [0.0111, 0.0200] 
+ 0.2935 [0.2890, 0.2979] 
+
+ 0.75 
+ wBH( q q ), diagnostic 
+ 0.0559 [0.0514, 0.0603] 
+ 0.5164 [0.5119, 0.5208] 
+
+ 0.75 
+ Cert-wBY 
+ 0.0558 [0.0513, 0.0603] 
+ 0.5160 [0.5115, 0.5204] 
+
+ 0.75 
+ Cert-BY 
+ 0.0558 [0.0514, 0.0603] 
+ 0.5159 [0.5114, 0.5203] 
+
+ 0.75 
+ population-sign branch selector † 
+ 0.0559 [0.0514, 0.0603] 
+ 0.5164 [0.5119, 0.5208] 
+
+ 0.75 
+ two-discounted branch 
+ 0.0508 [0.0464, 0.0553] 
+ 0.4965 [0.4921, 0.5010] 
+
+ 1.00 
+ BY( q q ) 
+ 0.0210 [0.0166, 0.0255] 
+ 0.2133 [0.2088, 0.2178] 
+
+ 1.00 
+ wBY( q q ) 
+ 0.0155 [0.0110, 0.0200] 
+ 0.2941 [0.2896, 0.2985] 
+
+ 1.00 
+ wBH( q q ), diagnostic 
+ 0.0558 [0.0513, 0.0602] 
+ 0.5169 [0.5125, 0.5214] 
+
+ 1.00 
+ Cert-wBY 
+ 0.0558 [0.0513, 0.0602] 
+ 0.5169 [0.5125, 0.5214] 
+
+ 1.00 
+ Cert-BY 
+ 0.0558 [0.0513, 0.0602] 
+ 0.5169 [0.5125, 0.5214] 
+
+ 1.00 
+ population-sign branch selector 
+ 0.0558 [0.0513, 0.0602] 
+ 0.5169 [0.5125, 0.5214] 
+
+ 1.00 
+ two-discounted branch 
+ 0.0508 [0.0463, 0.0552] 
+ 0.4976 [0.4932, 0.5021] 
+
+ 1.25 
+ BY( q q ) 
+ 0.0209 [0.0165, 0.0254] 
+ 0.2134 [0.2090, 0.2179] 
+
+ 1.25 
+ wBY( q q ) 
+ 0.0156 [0.0111, 0.0201] 
+ 0.2944 [0.2899, 0.2989] 
+
+ 1.25 
+ wBH( q q ), diagnostic 
+ 0.0555 [0.0510, 0.0600] 
+ 0.5173 [0.5128, 0.5217] 
+
+ 1.25 
+ Cert-wBY 
+ 0.0555 [0.0510, 0.0600] 
+ 0.5173 [0.5128, 0.5217] 
+
+ 1.25 
+ Cert-BY 
+ 0.0555 [0.0510, 0.0600] 
+ 0.5173 [0.5128, 0.5217] 
+
+ 1.25 
+ population-sign branch selector 
+ 0.0555 [0.0510, 0.0600] 
+ 0.5173 [0.5128, 0.5217] 
+
+ 1.25 
+ two-discounted branch 
+ 0.0507 [0.0462, 0.0551] 
+ 0.4981 [0.4937, 0.5026] 
+
+ Table 3 : 
+Prespecified differences in mean power, computed as Cert-wBY minus the
+listed comparator. Contrasts with the population-sign branch selector are reported only where the comparison guarantee in Corollary   4.20 applies.
+
+ s J / Δ s_{J}/\Delta 
+ Left method 
+ Right method 
+ Mean power difference [95% HB] 
+
+ -1.50 
+ Cert-wBY 
+ two-discounted branch 
+ 0.0000 [-0.0083, 0.0083] 
+
+ -1.50 
+ Cert-wBY 
+ population-sign branch selector 
+ 0.0000 [-0.0083, 0.0083] 
+
+ -1.50 
+ Cert-wBY 
+ wBY( q q ) 
+ -0.0130 [-0.0213, -0.0046] 
+
+ -1.00 
+ Cert-wBY 
+ two-discounted branch 
+ 0.0000 [-0.0083, 0.0083] 
+
+ -1.00 
+ Cert-wBY 
+ population-sign branch selector 
+ 0.0000 [-0.0083, 0.0083] 
+
+ -1.00 
+ Cert-wBY 
+ wBY( q q ) 
+ -0.0131 [-0.0214, -0.0047] 
+
+ -0.50 
+ Cert-wBY 
+ two-discounted branch 
+ 0.0000 [-0.0083, 0.0083] 
+
+ -0.50 
+ Cert-wBY 
+ population-sign branch selector 
+ 0.0000 [-0.0083, 0.0083] 
+
+ -0.50 
+ Cert-wBY 
+ wBY( q q ) 
+ -0.0130 [-0.0213, -0.0046] 
+
+ -0.25 
+ Cert-wBY 
+ two-discounted branch 
+ 0.0000 [-0.0083, 0.0083] 
+
+ -0.25 
+ Cert-wBY 
+ population-sign branch selector 
+ 0.0000 [-0.0083, 0.0083] 
+
+ -0.25 
+ Cert-wBY 
+ wBY( q q ) 
+ -0.0131 [-0.0214, -0.0048] 
+
+ 0.00 
+ Cert-wBY 
+ two-discounted branch 
+ 0.0000 [-0.0083, 0.0083] 
+
+ 0.00 
+ Cert-wBY 
+ wBY( q q ) 
+ -0.0131 [-0.0214, -0.0047] 
+
+ 0.25 
+ Cert-wBY 
+ two-discounted branch 
+ 0.0000 [-0.0083, 0.0083] 
+
+ 0.25 
+ Cert-wBY 
+ wBY( q q ) 
+ -0.0133 [-0.0216, -0.0049] 
+
+ 0.50 
+ Cert-wBY 
+ two-discounted branch 
+ 0.0043 [-0.0040, 0.0127] 
+
+ 0.50 
+ Cert-wBY 
+ wBY( q q ) 
+ 0.0387 [0.0304, 0.0470] 
+
+ 0.75 
+ Cert-wBY 
+ two-discounted branch 
+ 0.0195 [0.0111, 0.0278] 
+
+ 0.75 
+ Cert-wBY 
+ wBY( q q ) 
+ 0.2225 [0.2142, 0.2309] 
+
+ 1.00 
+ Cert-wBY 
+ two-discounted branch 
+ 0.0193 [0.0110, 0.0276] 
+
+ 1.00 
+ Cert-wBY 
+ population-sign branch selector 
+ 0.0000 [-0.0083, 0.0083] 
+
+ 1.00 
+ Cert-wBY 
+ wBY( q q ) 
+ 0.2229 [0.2145, 0.2312] 
+
+ 1.25 
+ Cert-wBY 
+ two-discounted branch 
+ 0.0192 [0.0108, 0.0275] 
+
+ 1.25 
+ Cert-wBY 
+ population-sign branch selector 
+ 0.0000 [-0.0083, 0.0083] 
+
+ 1.25 
+ Cert-wBY 
+ wBY( q q ) 
+ 0.2229 [0.2145, 0.2312] 
+
+ Refined grid. 
+
+ The experiment in Figure   2 uses the same Gaussian model, weights in ( A.1 ), and seven procedures on x ∈ { 0.25 , 0.30 , … , 0.75 } x\in\{0.25,0.30,\ldots,0.75\} . Each of the 11 configurations uses 50,000 independent replications. The paired mean-power differences between Cert-wBY and direct wBY form one HB family of size 11. The mean FDPs of Cert-wBY form a separate family of size 11; both use ( A.9 ). 
+
+ A.2 Certificate-calibration design 
+
+ The certificate-calibration experiment used
+ d ∈ { 5 , 20 , 100 } d\in\{5,20,100\} , γ ∈ { 0.05 , 0.10 , 0.20 } \gamma\in\{0.05,0.10,0.20\} , and nominal multipliers r ∈ { 1 / 8 , 1 / 4 , 1 / 2 , 1 } r\in\{1/8,1/4,1/2,1\} .
+For each ( d , γ , r ) (d,\gamma,r) , the certification sample size was 
+
+ N C = ⌈ r ⁡ ⌈ 4 ​ log ⁡ ( d / β ) { 1 + γ − 1 } 2 ⌉ ⌉ . N_{C}=\left\lceil r\left\lceil\frac{4\log(d/\beta)}{\{\sqrt{1+\gamma}-1\}^{2}}\right\rceil\right\rceil. 
+
+ The inner ceiling rounds the sufficient bound in ( 4.6 ). Because N C N_{C} is rounded twice, r r is a nominal multiplier of the
+sufficient bound and need not equal the realized ratio of N C N_{C} to that
+bound. 
+
+ The certification law consisted of d d independent Gaussian 2 × 2 2\times 2 blocks, with m = 2 ​ d m=2d and J J containing the within-block pairs. For a block with population correlation ρ \rho , the empirical cross-moment was sampled exactly according to ( 4.2 ).
+In the positive-margin configuration every certified correlation was
+ γ \gamma . The boundary and negative-sign configurations replaced the
+first certified correlation by 0 0 and − γ -\gamma , respectively, while keeping the remaining d − 1 d-1 correlations at + γ +\gamma . 
+
+ The design contains 3 × 3 × 4 × 3 = 108 3\times 3\times 4\times 3=108 configurations,
+each evaluated with 200,000 replications. Of the 27 configurations
+with r = 1 r=1 , nine correspond to the positive-margin law.
+In Figure   3 , the solid curves supplement these results with numerical integration of the exact distribution at
+ r ∈ { 0.25 , 0.275 , … , 0.50 } r\in\{0.25,0.275,\ldots,0.50\} . For independent Gaussian pairs, 
+
+ Pr ⁡ ( C = 1 ) = [ ∫ 0 ∞ F χ N C 2 ​ ( ( 1 + γ ) ​ x − 2 ​ N C ​ τ 1 − γ ) ​ f χ N C 2 ​ ( x ) ​ 𝑑 x ] d , \Pr(C=1)=\left[\int_{0}^{\infty}F_{\chi^{2}_{N_{C}}}\!\left(\frac{(1+\gamma)x-2N_{C}\tau}{1-\gamma}\right)f_{\chi^{2}_{N_{C}}}(x)\,dx\right]^{d}, 
+
+ (A.2) 
+
+ where F χ N C 2 F_{\chi^{2}_{N_{C}}} and f χ N C 2 f_{\chi^{2}_{N_{C}}} denote the CDF and
+density of a chi-square random variable with N C N_{C} degrees of
+freedom. The integral follows from the displayed cross-moment
+representation and independence across the d d Gaussian blocks.
+The table below reports aggregate
+acceptance counts from the original Monte Carlo experiment. 
+
+ Table 4 : Aggregate certificate-calibration counts. 
+
+ Configuration 
+ Replications 
+ Acceptances 
+
+ Negative sign 
+ 7,200,000 
+ 0 
+
+ Boundary 
+ 7,200,000 
+ 18 
+
+ Positive margin at the sufficient bound 
+ 1,800,000 
+ 1,800,000 
+
+ A.3 Moderate-dimensional routing stress test 
+
+ We repeated the Gaussian routing experiment for m = 20 , 50 , 100 m=20,50,100 . The all-pairs choice of J J gives d = 190 , 1225 , 4950 d=190,1225,4950 , respectively. The normalized margins were x = s J ​ ( Γ ) / Δ ∈ { − 0.5 , 0.5 , 1.25 } x=s_{J}(\Gamma)/\Delta\in\{-0.5,0.5,1.25\} .
+We retained the one-factor construction used in the routing-transition
+experiment. For each m m , its loading vector was 
+
+ a i ( x ) = 0.5 , i = 1 , … , m − 1 , a m ( x ) = 2 x Δ , a_{i}(x)=0.5,\qquad i=1,\ldots,m-1,\qquad a_{m}(x)=2x\Delta, 
+
+ where Δ \Delta was evaluated using the corresponding values of
+ d d , N C N_{C} , and β \beta .
+The resulting correlation matrix satisfies 
+
+ s J ​ { Γ ⁡ ( x ) } = x ​ Δ s_{J}\{\Gamma(x)\}=x\Delta 
+
+ for the all-pairs choice of J J .
+The score-scale signal strength, weight rule ( A.1 ), and testing procedures were otherwise unchanged. 
+
+ The certification sample sizes were 5000 5000 , 5559 5559 , and 5967 5967 for
+ m = 20 m=20 , 50 50 , and 100 100 , respectively. These choices approximately
+match the completeness margin of the original m = 20 m=20 design after
+integer rounding. The nonnull proportion remained 0.20 0.20 . The nonnull
+coordinates were { 1 , 2 , 11 , 12 } \{1,2,11,12\} for m = 20 m=20 ,
+ { 1 , … , 5 , 26 , … , 30 } \{1,\ldots,5,26,\ldots,30\} for m = 50 m=50 , and
+ { 1 , … , 10 , 51 , … , 60 } \{1,\ldots,10,51,\ldots,60\} for m = 100 m=100 . 
+
+ Each of the nine configurations used 200,000 replications. For FDP and
+power separately, each HB family contained 63 prespecified means from the
+nine configurations and seven procedures. The nine paired differences between Cert-wBY and direct wBY formed a separate HB family. Figure   4 shows the principal results. This study
+changes the all-pairs multiplicity while retaining the same Gaussian
+routing construction. It is not an empirical test of the minimax lower
+bound and does not establish performance on observed connectivity data. 
+
+ A.4 Gaussian simulation using HBN correlations 
+
+ The simulation uses a ten-dimensional correlation
+matrix estimated only from the HBN learning split.
+A rule based only on region-of-interest (ROI) labels selected the ten coordinates before analysis.
+ Section   A.7 describes the rule
+and the fixed coordinate order. 
+
+ The archived geometry record preserves the Pearson correlation matrix of the selected learning features after the nuisance adjustment in ( A.6 ). This fixed matrix, denoted by Γ HBN \Gamma_{\mathrm{HBN}} , is the population correlation matrix Γ \Gamma in the Gaussian simulations. It was positive definite without projection, and no nonnegativity constraint was imposed on the off-diagonal entries. As shown in Figure   6 , the off-diagonal correlations range from 0.2383 0.2383 to 0.7071 0.7071 , with minimum eigenvalue 0.2081 0.2081 . 
+
+ The first two coordinates were nonnull.
+For signal level ν ∈ { 1.5 , 2 , 2.5 } \nu\in\{1.5,2,2.5\} , set μ = ( ν , ν , 0 , … , 0 ) ⊤ \mu=(\nu,\nu,0,\ldots,0)^{\top} .
+Conditional on the frozen correlation matrix
+ Γ \Gamma , the learning and testing score
+vectors were generated independently as 
+
+ Z W , Z ∼ N 10 ​ ( μ , Γ ) . Z^{W},Z\sim N_{10}(\mu,\Gamma). 
+
+ Independently, the certification cross-moment
+matrix was generated from 
+
+ N C ​ Γ ^ ∼ Wishart 10 ⁡ ( N C , Γ ) , N C = 682 . N_{C}\widehat{\Gamma}\sim\operatorname{Wishart}_{10}(N_{C},\Gamma),\qquad N_{C}=682. 
+
+ The learned weights were 
+
+ W i ​ ( η ) = 10 ​ clip ⁡ { exp ⁡ ( η ​ Z i W ) , 0.25 , 4 } ∑ j = 1 10 clip ⁡ { exp ⁡ ( η ​ Z j W ) , 0.25 , 4 } , η ∈ { 0 , 0.5 , 1 } . W_{i}(\eta)=\frac{10\,\operatorname{clip}\{\exp(\eta Z_{i}^{W}),0.25,4\}}{\sum_{j=1}^{10}\operatorname{clip}\{\exp(\eta Z_{j}^{W}),0.25,4\}},\qquad\eta\in\{0,0.5,1\}. 
+
+ (A.3) 
+
+ For a fixed signal level and Monte Carlo
+replication, the same pair ( Z W , Z ) (Z^{W},Z) 
+was reused across the three values of η \eta .
+Thus comparisons across η \eta are paired,
+while Z W Z^{W} and Z Z remain independent
+within each replication. 
+
+ Each of the nine ( ν , η ) (\nu,\eta) configurations used 100,000 replications. The primary configuration was ( 2 , 1 ) (2,1) . 
+
+ We compared the same seven procedures as in
+the Gaussian routing simulations, namely
+direct BY, direct wBY, diagnostic weighted BH,
+Cert-wBY, Cert-BY, the population-sign branch
+selector, and the discounted wBH/wBY comparator. 
+
+ For FDP and power separately, the HB family
+fixed before simulation contained 63 means
+from the nine ( ν , η ) (\nu,\eta) configurations
+and seven procedures. 
+
+ The primary setting has 0 < s J ​ ( Γ ) / Δ = 0.5611 < 1 0<s_{J}(\Gamma)/\Delta=0.5611<1 , outside the comparison region of Corollary   4.20 . The four primary method summaries are in Table   1 . 
+
+ Figure 6 : Population correlation matrix used in the HBN-derived Gaussian simulations. Coordinates follow the order specified in Section   A.7 . 
+
+ A.5 Additional Gaussian comparisons with fixed subject budgets 
+
+ We use the homogeneous Gaussian model of Proposition   2.7 with m = 20 m=20 , n = 600 n=600 study subjects and an independent 100-subject learning pilot. The subject mean vector θ \theta has entries 2.5 / 600 2.5/\sqrt{600} at coordinates 1 , 2 , 11 , 12 1,2,11,12 and zero elsewhere. All procedures share the pilot. Its score has law N m ​ ( 100 ​ θ , Γ ) N_{m}(\sqrt{100}\,\theta,\Gamma) , and its weights follow ( A.1 ). The six covariance regimes each use 20,000 independent replications. Three are independence and equicorrelations .30 .30 and .50 .50 . The other three have Γ = a ​ a ⊤ + diag ⁡ ( 1 − a i 2 ) \Gamma=aa^{\top}+\operatorname{diag}(1-a_{i}^{2}) , with common loading on the first 19 coordinates and the last loading given by ( .7 , − .43 ) (.7,-.43) , ( .7 , .10 ) (.7,.10) , and ( .75 , .55 ) (.75,.55) for the mixed, weak positive, and heterogeneous positive cases, respectively. 
+
+ The comparison uses two independent group means V ¯ 1 , V ¯ 2 ∼ N m ​ ( θ , Γ / 300 ) \bar{V}_{1},\bar{V}_{2}\sim N_{m}(\theta,\Gamma/300) , each based on 300 subjects. Let S 1 , S 2 S_{1},S_{2} be the corresponding centered scatters before division by the degrees of freedom. To couple the split and reuse procedures, decompose the second group scatter into S 2 = S p + S r S_{2}=S_{p}+S_{r} , where S p S_{p} is the scatter of the 150 paired contrasts and S r S_{r} is the scatter of the remaining 149 orthogonal residual contrasts. Independently of the group means and the pilot, generate mutually independent scatters 
+
+ S 1 ∼ Wishart m ⁡ ( 299 , Γ ) , S p ∼ Wishart m ⁡ ( 150 , Γ ) , S r ∼ Wishart m ⁡ ( 149 , Γ ) . S_{1}\sim\operatorname{Wishart}_{m}(299,\Gamma),\qquad S_{p}\sim\operatorname{Wishart}_{m}(150,\Gamma),\qquad S_{r}\sim\operatorname{Wishart}_{m}(149,\Gamma). 
+
+ The full mean and centered scatter are 
+
+ V ¯ \displaystyle\bar{V} 
+ = ( V ¯ 1 + V ¯ 2 ) / 2 , S = S 1 + S 2 + 150 ( V ¯ 1 − V ¯ 2 ) ( V ¯ 1 − V ¯ 2 ) ⊤ . \displaystyle=(\bar{V}_{1}+\bar{V}_{2})/2,\quad S=S_{1}+S_{2}+150(\bar{V}_{1}-\bar{V}_{2})(\bar{V}_{1}-\bar{V}_{2})^{\top}. 
+
+ (A.4) 
+
+ The reuse procedure uses the testing score 600 ​ V ¯ \sqrt{600}\,\bar{V} and the certification matrix S / 599 S/599 from ( A.4 ). The split procedure uses 300 ​ V ¯ 1 \sqrt{300}\,\bar{V}_{1} and S p / 150 S_{p}/150 . The sum and difference of the independent group means are independent Gaussian vectors. Hence the full testing score is independent of its certification scatter, which has 599 degrees of freedom. The split score is independent of S p S_{p} . Both certified procedures use the weighted BY fallback at q ∘ q^{\circ} , and direct weighted BY uses the full testing score at q q . All correlations are checked in each certificate. We also evaluate diagnostic weighted BH on the full testing scores. The split comparator uses 150 rather than 299 residual contrasts, so the comparison combines the effects of subject allocation and reference-score construction. The six paired mean-power differences between reuse and direct weighted BY form one HB family, and the six FDP means of certified reuse form another. 
+
+ Table 5 : Monte Carlo summaries under a common subject budget. Acc. denotes certificate acceptance frequency. The split comparator uses 300 testing subjects and 150 paired certification contrasts. 
+
+ Certified reuse 
+ Direct wBY 
+ Certified split 
+
+ Regime 
+ s J ​ ( Γ ) s_{J}(\Gamma) 
+ Acc. 
+ FDP 
+ Power 
+ FDP 
+ Power 
+ Acc. 
+ FDP 
+ Power 
+
+ Mixed sign 
+ -0.301 
+ 0.000 
+ 0.017 
+ 0.454 
+ 0.018 
+ 0.468 
+ 0.000 
+ 0.015 
+ 0.183 
+
+ Independence 
+ 0.000 
+ 0.000 
+ 0.017 
+ 0.438 
+ 0.018 
+ 0.453 
+ 0.000 
+ 0.016 
+ 0.158 
+
+ Weak positive 
+ 0.070 
+ 0.000 
+ 0.016 
+ 0.449 
+ 0.017 
+ 0.464 
+ 0.000 
+ 0.015 
+ 0.182 
+
+ Equicorr. 0.30 0.30 
+ 0.300 
+ 0.641 
+ 0.046 
+ 0.595 
+ 0.018 
+ 0.467 
+ 0.000 
+ 0.015 
+ 0.177 
+
+ Heterogeneous positive 
+ 0.413 
+ 1.000 
+ 0.058 
+ 0.677 
+ 0.017 
+ 0.473 
+ 0.080 
+ 0.019 
+ 0.201 
+
+ Equicorr. 0.50 0.50 
+ 0.500 
+ 1.000 
+ 0.059 
+ 0.673 
+ 0.017 
+ 0.471 
+ 0.083 
+ 0.018 
+ 0.201 
+
+ The diagnostic weighted BH had mean FDP below 0.1 0.1 in each of the six regimes. This fixed-budget study shows power recovery in the certified positive dependence cases, but it does not itself show a nominal-FDR violation of weighted BH. The analytical counterexample in Example   4.5 addresses the latter question. 
+
+ A.6 Sensitivity to changes in an HBN-derived Gaussian covariance 
+
+ We use the frozen ten-dimensional correlation matrix Γ HBN \Gamma_{\mathrm{HBN}} from Section   A.4 . Let D D be a diagonal matrix that changes the sign of coordinate 9, a true null, and leaves the remaining coordinates unchanged. For t ∈ [ 0 , 1 ] t\in[0,1] , set 
+
+ Γ t = ( 1 − t ) ​ Γ HBN + t ​ D ​ Γ HBN ​ D . \Gamma_{t}=(1-t)\Gamma_{\mathrm{HBN}}+tD\Gamma_{\mathrm{HBN}}D. 
+
+ (A.5) 
+
+ Every Γ t \Gamma_{t} is a valid correlation matrix because it is a convex combination of correlation matrices. The sequence progressively attenuates and then reverses the signs of correlations involving one null endpoint. It represents controlled covariance perturbations, not longitudinal or additional observational HBN data. 
+
+ We simulated 30,000 replications at each t ∈ { 0 , .05 , .10 , .20 , .50 , .75 , 1 } t\in\{0,.05,.10,.20,.50,.75,1\} . The study sample contains 600 Gaussian subjects and the independent pilot contains 100 subjects. The first two subject means equal 2 / 600 2/\sqrt{600} and all others are zero. The pilot weights follow the construction in Section   A.5 . The full testing score and its independent certification scatter have distributions N 10 ​ ( 600 ​ θ , Γ t ) N_{10}(\sqrt{600}\,\theta,\Gamma_{t}) and Wishart 10 ⁡ ( 599 , Γ t ) \operatorname{Wishart}_{10}(599,\Gamma_{t}) , respectively. We check all pairs, divide the scatter by 599, and compare Cert-wBY with direct weighted BY using the same weights and scores. 
+
+ At t = 0 t=0 , the certificate accepted in 0.8653 0.8653 of replications, with mean power 0.4681 0.4681 versus 0.3216 0.3216 for direct weighted BY. At t = 0.10 t=0.10 , acceptance fell to 0.4445 0.4445 and the paired mean-power difference decreased to 0.0689 0.0689 . By t = 0.20 t=0.20 , acceptance was 0.0685 0.0685 and the difference was 0.0004 0.0004 . The seven paired differences form one HB family with simultaneous 95% half-width 0.0194 0.0194 . 
+
+ Figure 7 : Certificate acceptance (a) and paired mean-power difference relative to direct weighted BY (b) along ( A.5 ). Dashed vertical lines mark the sign boundary t = 0.5 t=0.5 . Error bars in (b) are simultaneous 95% HB intervals. 
+
+ A.7 HBN data construction and exploratory audit 
+
+ The exploratory analysis used functional-connectivity derivatives from the Healthy Brain Network ( Alexander et al.,, 2017 ) , distributed through the Reproducible Brain Charts HBN XCP-D resource ( Reproducible Brain Charts Initiative,
+2026b, ) . The analyzed resources correspond to XCP-D 0.10.6 and fMRIPrep 25.0.0 derivatives ( Reproducible Brain Charts Initiative,
+2026b, ; Reproducible Brain Charts Initiative,
+2026a, ) .
+The XCP-D and fMRIPrep pipelines are described by Mehta et al., (2024) and Esteban et al., (2019) , respectively. No restricted phenotypic variables entered the analysis. The XCP-D revision is identified in the cited repository record; the upstream fMRIPrep commit could not be verified. 
+
+ Data access and use. 
+
+ The HBN neuroimaging data are available without a data use agreement, unlike restricted phenotypic records ( Child Mind Institute, 2026a, ) . The original Healthy Brain Network study obtained institutional ethical approval and informed consent from participants or their legal guardians ( Alexander et al.,, 2017 ) . The present study uses existing imaging derivatives for noncommercial methodological research and does not involve participant recruitment or the collection of new participant data. HBN distributes its data under CC BY 4.0 or, for a subset of participants, a Creative Commons Attribution-NonCommercial-ShareAlike license. The participant-specific licensing metadata identify those subject to noncommercial restrictions ( Child Mind Institute, 2026b, ) . No participant-level records are redistributed with this manuscript. 
+
+ The archived preprocessing configuration specifies resting-state fMRI, Pearson correlation derivatives in fsLR space, and the Gordon cortical parcellation ( Gordon et al.,, 2016 ) . The Gordon cortical atlas has a nominal resolution of 333 parcels. The Default network comprises 41 regions of interest(ROIs) in the feature bundles. The archived quality-control configuration required no motion-exclusion flag, median framewise displacement at most 0.2, 365–420 retained volumes, and coverage above 0.5 for every Default parcel. Its scan-selection rule prioritized the largest numeric run (a missing run was ranked as zero), then the largest retained-volume count, then descending lexicographic file name. The final scan-level manifest has not been independently reconciled with these settings, and the archived geometry and observed-data summaries have not been independently reconstructed from participant-level inputs. After retaining one scan per participant, the reported learning, certification, and testing splits contained 292, 1,365, and 292 participants, respectively. 
+
+ Connectivity summaries. 
+
+ For participant s s and Default-network ROI i i , let 
+
+ F s ​ i = 1 40 ​ ∑ k ≠ i atanh ⁡ { clip ⁡ ( r s , i ​ k , − 1 + 10 − 12 , 1 − 10 − 12 ) } , F_{si}=\frac{1}{40}\sum_{k\neq i}\operatorname{atanh}\{\operatorname{clip}(r_{s,ik},-1+10^{-12},1-10^{-12})\}, 
+
+ where r s , i ​ k r_{s,ik} is the participant-level Pearson correlation between ROIs i i and k k , and the sum runs over the other 40 ROIs in the Default network.
+Thus the hypotheses concern node-level mean Fisher- z z connectivity
+summaries, not individual seed–target edges. 
+
+ Ten ROI summaries were selected by a prespecified ranking of their labels without using connectivity values. The coordinate order was fixed throughout the numerical study: 
+
+ L_Default_20 , R_Default_35 , L_Default_17 , L_Default_16 , R_Default_31 , R_Default_36 , R_Default_27 , L_Default_9 , R_Default_22 , L_Default_12 . \begin{split}&\texttt{L\_Default\_20},\texttt{R\_Default\_35},\texttt{L\_Default\_17},\texttt{L\_Default\_16},\texttt{R\_Default\_31},\\
+&\texttt{R\_Default\_36},\texttt{R\_Default\_27},\texttt{L\_Default\_9},\texttt{R\_Default\_22},\texttt{L\_Default\_12}.\end{split} 
+
+ Adjustment and testing. 
+
+ Let x s x_{s} consist of two acquisition-stratum indicators (with the standard stratum omitted), median framewise displacement, and the number of retained volumes, each centered at its learning-sample mean. For each selected feature, we fit a linear regression with an intercept using only 𝒟 W \mathcal{D}_{W} . Let b ^ i \widehat{b}_{i} denote the four fitted slope coefficients and define 
+
+ F ~ s ​ i = F s ​ i − x s ⊤ ​ b ^ i . \widetilde{F}_{si}=F_{si}-x_{s}^{\top}\widehat{b}_{i}. 
+
+ (A.6) 
+
+ The scale σ ^ i \widehat{\sigma}_{i} is the sample standard deviation of the adjusted feature in 𝒟 W \mathcal{D}_{W} , with divisor N W − 1 N_{W}-1 . The fitted slopes and scales are held fixed for the certification and testing samples. 
+
+ For a reference value r 0 r_{0} , set z 0 = atanh ⁡ ( r 0 ) z_{0}=\operatorname{atanh}(r_{0}) and define the standardized subject-level score 
+
+ V s ​ i = F ~ s ​ i − z 0 σ ^ i . V_{si}=\frac{\widetilde{F}_{si}-z_{0}}{\widehat{\sigma}_{i}}. 
+
+ (A.7) 
+
+ Locally index the testing subjects by s = 1 , … , N T s=1,\ldots,N_{T} . The testing score and p p -value are 
+
+ Z i = N T − 1 / 2 ∑ s = 1 N T V s ​ i , P i = 1 − Φ ( Z i ) . Z_{i}=N_{T}^{-1/2}\sum_{s=1}^{N_{T}}V_{si},\qquad P_{i}=1-\Phi(Z_{i}). 
+
+ (A.8) 
+
+ The test in ( A.8 ) therefore concerns the mean adjusted node-level Fisher- z z summary relative to z 0 z_{0} and should not be interpreted as a test that the mean raw correlation exceeds r 0 r_{0} . 
+
+ Because the marginal scales are estimated, finite-sample
+conditional standard-normal calibration of Z i Z_{i} has not been established. The resulting p p -values are therefore used only in the exploratory analysis. 
+
+ Certification. 
+
+ Within each acquisition stratum, certification participants were permuted using a prespecified pseudorandom rule and grouped into consecutive disjoint pairs. If the stratum size was odd, the final participant was omitted. Write V s = ( V s ​ 1 , … , V s ​ m ) ⊤ V_{s}=(V_{s1},\ldots,V_{sm})^{\top} using ( A.7 ).
+For pair ( a ℓ , b ℓ ) (a_{\ell},b_{\ell}) , 
+
+ Y ( ℓ ) = V b ℓ − V a ℓ 2 . Y^{(\ell)}=\frac{V_{b_{\ell}}-V_{a_{\ell}}}{\sqrt{2}}. 
+
+ The cross-moment matrix is computed by ( 2.1 ). The reference value z 0 z_{0} cancels from each paired difference, so the cross-moment calculation is unchanged by this centering. 
+
+ The three strata contributed 119, 82, and 481 disjoint pairs, giving
+ N C = 682 N_{C}=682 . Thus 1,364 of the 1,365 certification participants entered the paired cross-moment calculation. The remaining participant belonged to the standard stratum and was not used for certification. 
+
+ This matrix averages paired cross-products and is not renormalized. Under Assumption   2.5 , its conditional expectation is Γ \Gamma and its diagonal elements have the distribution χ N C 2 / N C \chi^{2}_{N_{C}}/N_{C} . A realization of the matrix need not have diagonal entries equal to one. In observed data, the adjustment estimated in the learning sample need not yield centered paired differences or unit marginal variances. In particular, if the paired subjects have different conditional means, the cross-moment includes an additional product of mean differences. Thus the Gaussian calibration of the estimator requires assumptions beyond the observed preprocessing. 
+
+ Coverage and interpretation. 
+
+ The primary eligibility criterion required coverage greater than one half in every Default-network parcel. Complete coverage was not required. Among the retained participants, 4 in the learning sample, 29 in the certification sample, and 7 in the testing sample had incomplete coverage in at least one parcel. All retained feature vectors contained finite summaries for the 820 within-network edges and 41 nodes. A sensitivity analysis restricted to complete coverage was not performed. 
+
+ Conditioning on 𝒟 W \mathcal{D}_{W} fixes the fitted adjustment and scale
+estimates but does not establish conditional Gaussianity or equality of
+the certification and testing population correlation matrices.
+Site-specific covariance may differ, and family identifiers were
+unavailable, so separation of related participants across splits could
+not be audited. The observed-data analysis therefore does not provide
+finite-sample validation of Theorem   4.12 . 
+
+ At r 0 = 0.1 r_{0}=0.1 , the minimum checked cross-moment was 0.2416 0.2416 , exceeding the threshold 0.1779 0.1779 . The certificate therefore selected the weighted BH branch. For weighting, index the learning subjects by s = 1 , … , N W s=1,\ldots,N_{W} and set Z i W = N W − 1 / 2 ∑ s = 1 N W V s ​ i Z_{i}^{W}=N_{W}^{-1/2}\sum_{s=1}^{N_{W}}V_{si} . We use ( A.3 ) with η = 1 \eta=1 . The learned weights were uniform, and all compared procedures rejected all ten hypotheses. Consequently, this analysis does not distinguish their comparative performance. 
+
+ A.8 Computational details 
+
+ For L L prespecified Monte Carlo means, each based on B B independent replications of a variable U ∈ [ a , b ] U\in[a,b] , let U ¯ \bar{U} denote its sample mean and set 
+
+ h = ( b − a ) ​ log ⁡ ( 2 ​ L / 0.05 ) 2 ​ B . h=(b-a)\sqrt{\frac{\log(2L/0.05)}{2B}}. 
+
+ (A.9) 
+
+ Hoeffding’s inequality gives 
+
+ Pr ( | U ¯ − 𝔼 U | > h ) ≤ 2 exp { − 2 B h 2 / ( b − a ) 2 } = 0.05 / L . \Pr(|\bar{U}-\mathbb{E}U|>h)\leq 2\exp\{-2Bh^{2}/(b-a)^{2}\}=0.05/L. 
+
+ The union bound gives simultaneous coverage of at least 0.95 0.95 . 
+
+ We used [ a , b ] = [ 0 , 1 ] [a,b]=[0,1] for FDP and power and [ − 1 , 1 ] [-1,1] for paired
+power differences. Intervals were truncated to the corresponding
+parameter range. Certificate acceptance in the HBN Gaussian simulation used the two-sided 95% Clopper–Pearson interval. 
+
+ Table 6 : Computational details for the numerical study. 
+
+ Item 
+
+ Specification 
+
+ Routing transition 
+
+ 200,000 200{,}000 per original grid point and 50,000 50{,}000 per refined grid point 
+
+ Certificate calibration 
+
+ 200,000 200{,}000 per configuration 
+
+ Moderate-dimensional stress 
+
+ 200,000 200{,}000 per configuration 
+
+ HBN Gaussian simulation 
+
+ 100,000 100{,}000 per ( ν , η ) (\nu,\eta) 
+
+ Fixed budget and covariance sensitivity 
+
+ 20,000 20{,}000 and 30,000 30{,}000 per configuration, respectively 
+
+ Randomness 
+
+ Independent Monte Carlo replications within each configuration. Competing procedures share the draws specified in their designs. 
+
+ Experimental support, please
+ view the build logs 
+ for errors. Generated by
+
+ L
+ A 
+ T
+ E 
+
+ xml 
+
+ .
+
+ Instructions for reporting errors 
+ We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+ support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+ methods listed below: 
+
+ Click the "Report Issue" ( 
+
+ ) button, located in the page header. 
+
+ Tip: You can select the relevant text first, to include it in your report. 
+ Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+ may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+ should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+ all. 
+ Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions . 
+
+ We gratefully acknowledge support from our major funders ,
+ member institutions , ,
+ and all contributors.
+
+ About · 
+ Help · 
+ Contact · 
+ Subscribe · 
+ Copyright · 
+ Privacy · 
+ Accessibility · 
+ Operational Status (opens in new tab) 
+

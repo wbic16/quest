@@ -1,0 +1,21 @@
+Concept: the exact-calibrated
+threshold. The explicit threshold
+tau of (3.5) is a concentration
+bound, hence conservative; the
+paper also defines tau_ex (4.3),
+the exact quantile of the
+certificate's own least-favourable
+null distribution (zero
+correlation least favourable, by
+the coupling in Proposition 4.9's
+proof), which preserves soundness
+by the same component-test
+argument, accepts whenever the
+explicit certificate accepts, and
+can only enlarge the routed
+rejection set under a wBY
+fallback. Its numerical comparison
+against the explicit threshold is
+left open by the paper (Q480).
+Source: Paper 105, §4.2. NEW in
+Paper 105.

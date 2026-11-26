@@ -1,0 +1,21 @@
+Concept: the minimax price of
+certification. Certifying the sign
+regime to margin gamma over d
+checked pairs at soundness beta
+costs Theta(gamma^-2 {log(d + 1) +
+log(1/beta)}) reference scores:
+above, the explicit certificate of
+1.2.1147 succeeds once N_C >= 4
+log(d/beta)/{sqrt(1 + gamma) -
+1}^2 (Corollary 4.15) —
+logarithmic in the pairs,
+quadratic in the inverse margin;
+below, no certificate does better
+in the worst case over pair sets
+(Theorem 4.16) or for the all-
+pairs set (Theorem 4.18). The
+bounds match in rate in their
+stated ranges; neither is a lower
+bound for FDR control itself.
+Source: Paper 105, §4.2. NEW in
+Paper 105.

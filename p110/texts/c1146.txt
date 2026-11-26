@@ -1,0 +1,22 @@
+Concept: conditional separation —
+the three-way split the routing
+stands on. The data are divided by
+role before anything is computed:
+side information X and the
+learning data D_W fix the sigma-
+field H; the selected family, its
+size m, its null set and the
+learned weights W (nonnegative,
+summing to m) are H-measurable —
+fixed, conditionally. The
+certificate C is built from the
+certification data D_C alone, the
+p-values P from the testing data
+D_T alone, and the load-bearing
+assumption (2.1) is C independent
+of P given H. Everything the paper
+proves about routing is bought by
+this separation: a certificate
+that has seen the tests certifies
+nothing. Source: Paper 105, §2.1.
+NEW in Paper 105.

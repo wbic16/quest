@@ -1,0 +1,51 @@
+# 123.1.4 — Caveats, and what would settle the claim
+
+(1) The shared-Gamma assumption is
+an assumption, not a consequence
+of splitting: certification and
+testing scores must carry the same
+population correlation matrix, and
+the paper says so itself (§2.2).
+Site differences, family
+dependence, and unknown marginal
+scales can break it; the HBN
+analysis estimates variances in
+the learning sample and lacks
+family identifiers, so the paper
+files it as implementation
+illustration, not verified FDR
+control — the filing follows the
+paper's own grading.
+
+(2) The sign condition is
+sufficient, not necessary: some
+negative correlations are
+compatible with wBH control
+(diagnostic wBH stayed below q in
+all six fixed-budget regimes), so
+the certificate's regime is a
+certified subset of the valid set,
+priced at 1.2.1153. What the full
+valid set is stands open (Q481).
+
+(3) The minimax bounds match in
+rate, not in constants: the
+experiments show acceptance
+reaching 1 well below the
+sufficient bound (at r = 1/2 of
+Corollary 4.15's N_C, acceptance
+already 0.9869-0.9996), so the
+sufficient constant is
+conservative by the paper's own
+numbers; the minimax constant is
+not estimated.
+
+(4) AI assistance is declared in
+the paper (ChatGPT used to audit
+arguments and derivations in
+revision); the author takes
+responsibility for the statements.
+As at Paper 104, the filing's
+answer is its two-layer shape:
+checkable joints verified at
+123.1.3, the rest attributed.

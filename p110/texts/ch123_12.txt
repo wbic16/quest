@@ -1,0 +1,47 @@
+# 123.1.2 — The formal core: separation, the certificate, and the routed guarantee
+
+Concepts filed: 1.2.1146
+conditional separation; 1.2.1147
+the Gaussian sign certificate;
+1.2.1148 certified routing;
+1.2.1149 residual contrasts;
+1.2.1150 paired differences;
+1.2.1151 one-sided Gaussian PRDS;
+1.2.1152 the boundary obstruction;
+1.2.1153 the minimax price of
+certification; 1.2.1154 direct
+wBH's failure under negative
+correlation; 1.2.1155 the exact-
+calibrated threshold.
+
+The chain: separation (Assumption
+2.1) makes the certificate and the
+tests conditionally independent
+given the learning field H; the
+routing identity (Lemma 4.6) then
+prices the routed FDP as the
+certificate-weighted mixture of
+its branches. The certificate
+(3.6) is an intersection-union
+test of the checked correlations'
+signs at threshold tau (3.5),
+sound at beta and complete above
+the margin Delta (Theorem 4.12).
+Nonnegative checked correlations
+give one-sided Gaussian PRDS
+(Corollary 4.10), under which wBH
+controls FDR (Proposition 4.4);
+the fallback branches control at
+qcirc/cm under arbitrary
+dependence (Proposition 4.2, Lemma
+4.1); Theorem 4.7's budget
+identity qcirc + (1 - qcirc) beta
+= q closes the routed guarantee.
+Certification's price is matched:
+Corollary 4.15 above, Theorems
+4.16 and 4.18 below, at gamma^-2
+{log(d + 1) + log(1/beta)}.
+Example 4.5 is the standing
+warning: uncertified wBH at
+correlation -0.3 already violates,
+strictly.

@@ -1,0 +1,25 @@
+Concept: the Gaussian sign
+certificate. From N_C reference
+scores Y, iid N(0, Gamma) given H,
+form the cross-moment matrix Ghat
+(2.1), not renormalized. For the
+checked pair set J (every pair
+whose sign is not justified
+independently must be in J —
+Assumption 3.2), the certificate
+is C = 1{min over J of Ghat_ij >=
+tau}, tau as in (3.5), an
+intersection–union test: C = 1
+requires every component null
+Gamma_ij <= 0 rejected, so false
+acceptance needs no multiplicity
+correction, while completeness
+over J is bought with a union
+bound through Delta (3.5).
+Soundness: if the minimum checked
+correlation s_J(Gamma) < 0, Pr(C =
+1 | H) <= beta; completeness: if
+s_J(Gamma) >= Delta, Pr(C = 0 | H)
+<= beta (Theorem 4.12). Source:
+Paper 105, §§3.2, 4.2. NEW in
+Paper 105.

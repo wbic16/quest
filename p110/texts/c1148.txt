@@ -1,0 +1,24 @@
+Concept: certified routing. The
+routed rejection set R is wBH(W,
+q) when C = 1 and a prespecified
+arbitrary-dependence fallback R0
+when C = 0: either BY (unit
+weights) or wBY (the learned
+weights), each run at the internal
+level qcirc/cm, where qcirc = (q -
+beta)/(1 - beta) (3.1) and cm is
+the harmonic number. The identity
+qcirc + (1 - qcirc) beta = q is
+the whole budget: the fallback is
+discounted by exactly the
+certificate's false-acceptance
+allowance. Theorem 4.7: under
+conditional separation, if the
+fallback controls conditional FDP
+at qcirc and on each H-realization
+either wBH controls at q or Pr(C =
+1 | H) <= beta, the routed
+procedure controls FDR at q — for
+every Gaussian correlation matrix,
+certified or not. Source: Paper
+105, §§3.1, 4.1. NEW in Paper 105.

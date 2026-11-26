@@ -1,0 +1,53 @@
+# 123.1.5 — Open questions, Paper 105 (Q478–Q481)
+
+Q478 — Certification under
+covariance shift: the certificate
+assumes certification and testing
+scores share one Gamma. What
+soundness survives when the
+testing Gamma differs from the
+certification Gamma by a priced
+amount — is there a robust
+certificate whose budget identity
+absorbs a stated shift, or does
+shift break routing at any price?
+
+Q479 — Calibration after variance
+estimation: Proposition 2.7's
+contrasts need known marginal
+variances; studentizing on the
+same subjects needs a separate
+validity argument the paper does
+not give. Does a studentized
+certificate keep the soundness
+budget, and at what sample-size
+price?
+
+Q480 — The exact threshold in use:
+tau_ex (1.2.1155) accepts whenever
+the explicit certificate accepts,
+but the paper leaves their
+numerical comparison to future
+work. How much acceptance — and
+routed power — does exact
+calibration actually buy across
+the transition grid of §5?
+
+Q481 — The shape of the valid set:
+the sign condition is sufficient
+for wBH under one-sided Gaussian
+tests, not necessary (123.1.4).
+What characterizes the Gaussian
+laws under which learned weighted
+BH controls FDR — and can a
+certificate certify a strictly
+larger, still checkable regime at
+the same minimax price? The
+comparisons with compound e-values
+and conditional calibration, also
+left open by the paper, belong to
+this question.
+
+NOVELTY BY AUTHOR — Soyeong Oh:
+True +2, False +0, Unknown +20,
+Fiction +0.

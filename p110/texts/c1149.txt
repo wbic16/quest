@@ -1,0 +1,20 @@
+Concept: residual contrasts —
+certification from the testing
+subjects. For homogeneous Gaussian
+observations with known marginal
+variances, an orthogonal contrast
+matrix A (A1 = 0, AA' = I) applied
+to the subject matrix V yields n -
+1 residual contrasts AV that are
+iid N(0, Gamma) given H and
+independent of the testing score Z
+= sqrt(n) Vbar (Proposition 2.7):
+the sample mean and the residuals
+of the same subjects are
+independent, so certification need
+not reserve subjects — all n test,
+and n - 1 contrasts certify. The
+sample covariance is the
+contrasts' cross-moment, Wishart(n
+- 1, Gamma) given H. Source: Paper
+105, §2.3. NEW in Paper 105.

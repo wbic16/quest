@@ -1,0 +1,64 @@
+# 123.1.3 — The house check: Example 4.5 recomputes to the printed digits; the budget identity and the sample-size shape close
+
+The house check ran at intake, in
+the p110 working directory
+(hand_check.py, 20 assertions, 20
+pass):
+
+EXAMPLE 4.5 AGREES TO THE PRINTED
+DIGITS. The paper's direct-
+integration value FDR{wBH(W, q)}
+approximately 0.1005506 at m = 2,
+q = 0.1, W = (0.7, 1.3),
+correlation -0.3, both nulls true,
+recomputes by bivariate-normal
+integration to 0.10055059951... —
+agreement at every printed digit,
+and strictly above q, as claimed.
+The example's routed bound also
+closes: 0.01(0.1006) +
+0.99(0.0608) = 0.06119... < 0.0612
+< q.
+
+THE BUDGET IDENTITY (3.1) closes
+exactly at three (q, beta) pairs:
+qcirc + (1 - qcirc) beta = q to
+machine precision. THE SAMPLE-SIZE
+SHAPE (Corollary 4.15) verifies
+numerically at four (d, gamma,
+beta) settings: at N_C = ceil(4
+log(d/beta)/{sqrt(1 + gamma) -
+1}^2), the paper's own Delta of
+(3.5) satisfies Delta <= gamma,
+and the closed-form bound ceil(4(1
++ sqrt(2))^2 gamma^-2 log(d/beta))
+dominates the sufficient N_C — the
+claimed rate gamma^-2 log(d/beta)
+is the bound's own shape. THE ALL-
+PAIRS COUNTS close: m = 20, 50,
+100 give d = 190, 1225, 4950, the
+abstract's 'up to 4,950 checked
+pairs'. TABLE 1 is internally
+consistent: Cert-wBY mean FDP
+0.0480 < q = 0.10 with its
+interval's upper endpoint 0.0542 <
+q; the power gain over direct wBY
+is 0.5445 - 0.3734 = 0.1711 as the
+text's framing requires. The HBN
+primary setting's ratio
+s_J(Gamma)/Delta = 0.5611 lies in
+(0, 1), outside Corollary 4.20's
+comparison region, exactly as the
+paper states at A.4.
+
+Not recomputed, stated plainly:
+the Monte Carlo experiments of §5
+and Appendix A (the paper's code
+release is announced as
+forthcoming, not held); the chi-
+square mixture arguments of
+Theorems 4.16/4.18 were read for
+structure and spending, not re-
+derived line by line. The
+checkable joints close; the
+simulation body stands attributed.

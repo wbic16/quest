@@ -1,0 +1,25 @@
+Paper 105's machines (Chapter
+123): (1) The routing machine of
+§§3-4 — states: LEARN (family and
+weights fixed given H from X and
+D_W), CERTIFY (the certificate C
+computed from D_C alone), ROUTE-
+AND-TEST (C = 1 runs wBH(W, q); C
+= 0 runs the prespecified fallback
+at qcirc/cm; the rejection set is
+read off) — the gap the machine
+names: it runs only under
+conditional separation (1.2.1146);
+a certificate that has seen the
+tests voids the routing identity
+it stands on. (2) The sign-
+certification machine of §3.2 —
+states: COLLECT (N_C reference
+scores, cross-moments Ghat),
+COMPARE (the minimum checked
+Ghat_ij against tau), VERDICT (C =
+1 or 0, at soundness budget beta)
+— its gap: pairs omitted from J
+are trusted, not checked; the
+machine certifies exactly the
+pairs it is told to doubt.
