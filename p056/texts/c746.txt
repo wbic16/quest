@@ -1,0 +1,22 @@
+# 1.2.746 — DoLa, decoding by contrasting layers
+
+Decoding by contrasting layers: the
+next-token distribution is built from
+the difference in logits between the
+final layer and a premature layer of
+the same model, both projected to the
+vocabulary space by the model's own
+affine head. The contrast amplifies
+what the later layers added — where
+factual knowledge is taken to live —
+and suppresses what the earlier layer
+already believed. No external
+knowledge, no fine-tuning, no second
+model: the amateur is the model's own
+past. (Paper 056, Chapter 74; the
+method descends from contrastive
+decoding, 1.2.525, by moving the
+contrast inside one network, and
+stands behind self-contrast decoding,
+1.2.722, which Chapter 72 filed
+first.)

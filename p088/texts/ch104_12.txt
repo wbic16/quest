@@ -1,0 +1,160 @@
+# 104.1.2 — The formal core: six stated machines
+
+THE SETTING AND THE THEOREMS. G is a
+connected semisimple linear Lie
+group, P_0 a minimal parabolic, eta a
+character of its nilpotent algebra
+n_0, and I(sigma, lambda) the
+representation induced from a
+parabolic P containing P_0. The work
+defines the generalized Jacquet
+modules J^eta_0 and J^eta_* (1.2.962)
+and describes J^eta_0(I(sigma,
+lambda)) orbit by orbit: the Bruhat
+filtration by support (1.2.963)
+breaks the induced representation
+over the cells of G/P; on each cell
+the piece is a normal derivative of
+polynomial densities valued in the
+Levi side's generalized Jacquet
+module at the twisted character
+(1.2.964), a local form the
+appendix's characterization
+(1.2.973) supplies. Section 4's
+analysis reaches the model from the
+module: the pairing integral
+continues meromorphically (1.2.965),
+its deformations shed their poles
+(1.2.966), and the nonvanishing
+criterion (1.2.967) identifies the
+quotients with the model exactly
+where unitarity, vanishing on the
+cell's intersection, and the Levi
+side's nonvanishing agree. Section 5
+names the quotients algebraically —
+twisted inductions under the
+generalized twisting functor
+(1.2.968, 1.2.969) — Section 7
+transports the whole description to
+the K-finite dual (1.2.970), and
+Section 8 counts Whittaker vectors
+cell by cell (1.2.971), the counts
+collapsing to a product when sigma is
+finite-dimensional (1.2.972).
+
+STATE MACHINES (charter rule 13) —
+six, all stated by the work, drawn
+here:
+M1 — the Bruhat filtration machine
+of Section 2. States: I(sigma,
+lambda); FILTERED by support on the
+closed unions Z_i of Bruhat cells;
+RESTRICTED to the open cell
+complement U_i, the restriction Res_i
+injective into tempered distributions
+supported on the closed cell; MODELED
+by normal derivatives of polynomial
+densities (Lemma 2.9: the restriction
+lands inside the model I_i^0). The
+gap named: the model at this stage is
+an inclusion, not an equality — that
+the quotient is the model waits for
+Section 4's analysis (Theorem 4.7),
+and the tempered distributions it
+runs on are defined through a chosen
+compactification whose independence
+the work leaves open (Q384).
+M2 — the analytic-continuation
+machine of Section 4. States: a model
+element x in I_i^0; PAIRED against the
+induced representation's sections
+over the cell, the integral
+convergent for Re lambda large;
+CONTINUED meromorphically to all of
+a*, its poles priced by the
+Knapp-Stein intertwining operators
+(Proposition 4.4); DEFORMED along
+lambda + t rho with every annihilating
+equation preserved (Lemma 4.5). The
+gap named: the deformation is
+meromorphic — holomorphicity at
+t = 0 is approached, never given, and
+buying it is the next machine's whole
+work.
+M3 — the pole-removal machine of
+Lemmas 4.5-4.6. States: a meromorphic
+deformation of pole order p; its
+LAURENT COEFFICIENTS read off — they
+lie one filtration step down, in
+I_{i-1}(lambda); each coefficient
+DEFORMED holomorphically by
+induction on i; the deformed
+coefficients SUBTRACTED, dropping
+the pole order; induction on p
+closing at a holomorphic deformation
+(Lemma 4.6). The gap named: the
+machine runs only under its three
+hypotheses — unitarity, vanishing on
+the cell's intersection, the Levi
+side's nonvanishing — and outside
+them the quotient it would compute
+is zero anyway (Theorem 4.7): the
+gap and the criterion are the same
+fact read from two sides.
+M4 — the twisting machine of Section
+5. States: a module V; TWISTED by w
+to wV; LOCALIZED at the shifted root
+vectors e_j - eta(e_j) along the
+ideal-chain ordering of the root
+basis; TENSored with the bimodule
+S_{w, eta} to T_{w, eta} V. The gap
+named: the construction passes
+through an ordering of the root
+vectors, and its canonicity is a
+theorem (Proposition 5.1), not a
+form — the functor is well-defined
+because independence is proved, and
+a reader who skips the proof holds a
+construction, not yet a functor.
+M5 — the dual-transport machine of
+Section 7. States: J*(V), the
+untwisted Jacquet module; DUALIZED
+with the h-finite part taken, C(V);
+its ETA-TORSION extracted by
+Gamma_eta; the composite identified
+with J^eta_*(V) (Proposition 7.1),
+the filtration transported quotient
+by quotient (Theorem 7.5). The gap
+named: the identification is proved
+by reduction — a general eta is
+moved to Matumoto's nondegenerate
+case through the parabolic P_eta of
+its support — so the transport is
+established by changing the group,
+not by a direct argument at eta, and
+the intermediate category O'_{P_0}
+finiteness conditions are carried,
+not examined.
+M6 — the Whittaker counting machine
+of Section 8. States: the two
+filtrations, Frechet and transported;
+their quotients' Whittaker spaces
+COMPUTED on the model (Proposition
+8.7: the pure tensors (eta_i^{-1}
+tensor u^0) delta_i); the exact
+sequences SPLIT by
+infinitesimal-character separation
+through the block decomposition of
+the category; DIMENSIONS summed over
+the admissible Weyl elements
+(Theorems 8.8, 8.16), collapsing at
+finite-dimensional sigma (Theorem
+8.20). The gap named: the count runs
+only under its separation hypotheses
+— where infinitesimal characters
+collide across cells the splitting
+fails, and the work offers no count
+there (Q388).
+Tracker total after this filing: 330
+state machines (293 stated, 37
+inferred).

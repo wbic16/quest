@@ -1,0 +1,33 @@
+# 1.2.1003 — The dual vanishing and the one-dimensional Whittaker homology
+
+The work's second half of the engine
+(Section 5). Theorem 5.12 is the
+cohomology dual of 1.2.1002, obtained
+from it by the duality of Lemma 5.11:
+the twisted cohomology H^p(n, S(U\\N)'
+tensor C_eta) is finite-dimensional,
+vanishes above dim U, and vanishes
+entire when Re eta is nonzero or eta
+does not vanish on the centre. On the
+open cell the homology does not
+vanish but is as small as possible:
+Proposition 5.13 — for Re eta = 0,
+H_0(n, S(N) tensor C_eta) is
+one-dimensional, the isomorphism
+induced by the tempered distribution
+f |-> integral over N of f(n)
+psi(n)^{-1} dn, psi the character of
+N integrating eta. Corollary 5.14
+draws the functional itself:
+H^0(n, S(N)' tensor C_eta) is
+one-dimensional, spanned by the
+Jacquet integral f |-> integral of
+f(n) psi(n) dn. The one-dimensionality
+is the local form of multiplicity
+one: before any representation is
+chosen, the open cell already carries
+exactly one Whittaker functional, and
+the holomorphic family of 1.2.1006 is
+this functional varying with the
+inducing parameter. (Paper 089,
+Chapter 107.)

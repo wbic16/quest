@@ -1,0 +1,21 @@
+# 1.2.768 — incorrect judging
+
+The ninth and last entry in the
+paper's own error taxonomy, and the
+only one that is the instrument's
+error rather than the model's: a
+correct answer the scoring pipeline
+marks wrong. Its named causes are
+the pipeline's two soft spots — a
+precision set by hand for a physics
+answer, tight enough to exclude the
+model's more exact value (the
+paper's example: 5,615.88 against an
+official 5,614.43 under a 1e-1
+tolerance band placed by hand); and
+expression equalities the simplifier
+cannot decide (a√b against √(a²b)).
+The class is named and exemplified
+but never sized — the one error in
+the taxonomy with no count attached
+(Q266). (Paper 057, Chapter 75.)

@@ -1,0 +1,18 @@
+Concept: the recurrent trajectory. For one
+input prefix, the states h_0, h_1, ..., h_R
+a looped Transformer (1.2.523) passes
+through: h_0 the block's starting state,
+each later state one more application of
+the shared block, h_R the state the output
+layers read. Every state on the trajectory
+can be sent through the same coda and
+head, and each yields a distribution over
+the same next token — the states differ
+only in how much computation stands behind
+them. Ordinary decoding keeps h_R and
+throws the rest away. The trajectory is
+the paper's raw material: a sequence of
+predictions of rising strength from a
+single network (1.2.530), and the store
+LoopCD (1.2.526) draws its reference from.
+Source: Paper 038.

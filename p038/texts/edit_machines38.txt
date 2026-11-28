@@ -1,0 +1,42 @@
+CHAPTER 56 (Paper 038 — Decoding Looped
+Transformers Better for (Almost) Free)
+
+M1 — the LoopCD decoding loop (the paper's
+Sections 2-3). States, per token: ITERATED
+(the shared block applied R times from
+h_0; the first state h_1 kept aside); READ
+OUT (the final state through coda and
+head; the logit form reads h_1 out too);
+CONTRASTED (Eq. 2 in hidden space or Eq. 3
+in logit space, at strength w); GATED (the
+adaptive form only: w set from the
+unguided prediction's top-two margin,
+Eq. 4); EMITTED (the token drawn from the
+guided distribution, and the loop returns
+to ITERATED for the next token). The gap
+named for the machine: it trusts the
+first state as the weak pole — where the
+recurrence starts from noise, the hidden
+form's contrast amplifies the noise it
+means to subtract, and the reference must
+wait for burn-in (1.2.536). Home: 56.1.2;
+concepts 1.2.526, 1.2.527, 1.2.528,
+1.2.529. [stated]
+
+M2 — the depth-halving substitution (the
+paper's Section 4.3 and Appendix D).
+States: FULL DEPTH (the unguided baseline
+set at R iterations); HALVED (the loop run
+at R/2 unguided, its deficit measured —
+0.17 to 1.29 points on the scoring mean);
+GUIDED AT HALF (LoopCD applied at the
+halved depth, the deficit closed in all
+six settings); ACCOUNTED (the forward
+FLOPs taken as a fraction of the full
+pass, guidance overhead included — 0.52 to
+0.78). The gap named for the machine: its
+savings are bounded by the loop's share of
+the pass — a model whose work sits outside
+the loop has little to halve, and the
+logit form pays its readout back. Home:
+56.1.2; concept 1.2.533. [stated]

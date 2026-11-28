@@ -1,0 +1,23 @@
+Concept: the block as a forward Euler
+step. Paper 040's founding reading: a
+pre-norm residual layer computes
+x + F(x), which is exactly one forward
+Euler step of step size h = 1 on the
+ordinary differential equation
+dx/dt = F(x) — so a loop block, one
+pass, is one coarse Euler step on its
+own residual field (1.2.548), and the
+network reads as a numerical integration
+carried out at the coarsest possible
+step. The reading is exact, not an
+analogy: the Euler update and the
+residual update are the same arithmetic.
+What it buys is a literature: once the
+block is an integrator, the question of
+how to loop it becomes the question of
+how to integrate its equation well, and
+the classical numerical methods become
+candidate answers — most of which the
+paper then tests and watches fail
+(1.2.557). Source: Paper 040
+(Section 2.3).

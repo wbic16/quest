@@ -1,0 +1,97 @@
+# 88.1.2 — State machines
+
+M1, the HumanEval grading machine:
+the work's Sections 2 and 3.2.
+ASSEMBLE each problem into a
+prompt — a header, a signature, a
+docstring; SAMPLE n = 200
+completions at the chosen
+temperature under nucleus sampling
+(p = 0.95), stopping at the named
+stop sequences (a new class, a new
+function, a comment, a branch, a
+print); EXECUTE each completion in
+the sandbox (1.2.857) against the
+problem's unit tests; COUNT the
+correct c; and ESTIMATE pass@k for
+every k up to 100 by the unbiased
+form (1.2.855). NAMED GAPS: no
+state chooses the temperature —
+it is swept outside the machine,
+and its optimum moves with the
+budget (0.2 for pass@1, 0.8 for
+pass@100 at the 679M size), so the
+machine's headline numbers are
+read at settings the machine does
+not contain; and no state audits
+the tests — a problem whose tests
+are wrong grades wrong, silently,
+the fallible ground truth the
+examination's descendant later
+priced (1.2.834). Home: 88.1.2;
+concepts 1.2.854, 1.2.855, 1.2.857.
+[stated]
+
+M2, the continuous-integration
+tracing machine: the work's
+Section 4.2. READ a project's CI
+configuration; BUILD its
+environment and INSTALL its
+dependencies; RUN its integration
+tests under a profiling hook that
+RECORDS the inputs and outputs of
+every function called; HARVEST
+each recorded pair as a unit
+test, assembling problems in the
+examination's own form — all of
+it inside the sandbox, the traced
+code being untrusted. NAMED GAPS:
+of millions of candidate functions
+only some 40,000 were collected —
+most objects captured at runtime
+cannot be pickled and restored
+outside the room, so the harvest
+is bounded by a serialization
+limit nowhere in the work's
+design; and the hook sweeps in
+builtin and library calls with
+the project's own, so the
+machine's problems skew toward
+instruction-following over
+algorithmics — a skew the work
+itself names, and prices as a
+complement to the contest
+problems' puzzle nature. Home:
+88.1.2; concepts 1.2.854, 1.2.857.
+[stated]
+
+M3, the self-filtering machine:
+the work's Section 4.3. For each
+curated problem, SAMPLE 100
+solutions from the largest held
+model; KEEP the problem if at
+least one sample passes its unit
+tests; DISCARD it as ambiguous or
+too difficult if none does; and
+REPEAT the verification several
+times to remove stateful or
+non-deterministic problems. The
+survivors are the supervised
+fine-tuning set from which Codex-S
+is trained. NAMED GAP: the
+filter's standard is the filter
+model's own present reach — a
+problem every sample fails may be
+a sound problem standing beyond
+the model, and the machine cannot
+tell ambiguity from difficulty,
+so the curriculum's ceiling is
+set by the very capability the
+curriculum exists to raise; the
+verdict here is spent on the
+training data of the next model,
+one stage above the judged
+computation (weighed for cluster
+J at 88.2.2). Home: 88.1.2;
+concepts 1.2.854, 1.2.855.
+[stated]

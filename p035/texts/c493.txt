@@ -1,0 +1,23 @@
+
+
+Concept: cubic-exponential strong mixing —
+the long-range input to Paper 035. The
+Airy_1 process (1.2.481) mixes at a
+cubic-exponential rate: its alpha-mixing
+coefficient (1.3.354) obeys alpha(d) <=
+C e^{-c d^3} for separation d (Chen and Pu,
+the authors' own two-time decorrelation
+work). At the scale of the assembly this
+sets the gap scale q_N = ceil(A (log
+N)^{1/3}): blocks of the Y_j sequence
+(1.2.489) separated by q_N discarded indices
+inherit mixing alpha_Y(m) <=
+C e^{-c(m-1)^3}, strong enough that the big
+blocks of the assembly (1.2.494) behave as
+if independent at the precision the Gumbel
+limit (1.2.483) needs. The cubic in the
+exponent is the same cubic that governs the
+covariance decay spent at mesoscopic range
+(1.2.492) — one decorrelation law, spent at
+two ranges. Source: Paper 035. NEW in
+Paper 035.

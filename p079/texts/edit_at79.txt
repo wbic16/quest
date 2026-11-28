@@ -1,0 +1,85 @@
+Paper 079 extends the cluster
+(Chapter 97): 1.2.914 the loop
+as a dynamical system; 1.2.915
+the negative diagonal; 1.2.916
+per-sequence depth sampling;
+1.2.917 the faithful depth
+sample; 1.2.918 the tandem
+scaling laws; 1.2.919 the
+unified scaling law; 1.2.920
+the prelude norm. The cluster's
+twenty-first paper, and its
+stability theory: the
+construction the head concept
+(1.2.523) names and Chapter 66's
+resident builds on, read at
+last as a dynamical system whose
+spectrum decides whether its
+trajectory can be trusted, and
+then priced — recurrence as a
+scaling axis with exponents of
+its own. Standoff map for the
+extension (1.2.914-1.2.920):
+1.2.914 stands against the
+recurrent trajectory (1.2.524)
+as the lens stands against the
+object it is pointed at — the
+trajectory is what runs; the
+dynamical system is the form in
+which its stability can be
+decided in advance. 1.2.915
+stands against truncated
+backpropagation (1.2.650): the
+one bounds the state's growth by
+construction, in the parameters;
+the other bounds the gradient's
+reach by schedule, in the
+training loop — stability
+enforced where the state lives,
+not where the credit flows.
+1.2.916 stands against
+sampled-depth training (1.2.648)
+as the draw's unit against the
+regime: the regime names that
+depths are sampled; the device
+changes how many draws a batch
+makes, one per sequence against
+one per micro-batch. 1.2.917
+stands against the log-normal
+Poisson depth law (1.2.649): the
+law names the distribution; the
+faithful sample is the repair of
+the algorithm that drew from a
+shifted, compressed image of it.
+1.2.918 stands against the
+LoopLM scaling laws (1.2.734):
+those fit loss in maximum step
+for a gated family; these fit it
+in the mean of a sampled depth
+at parameters held fixed, the
+variable a training budget's
+division between looping and
+data. 1.2.919 stands against
+the convergence exit (1.2.653):
+the exit reads a run's states to
+decide when to stop it; the law
+prices a run's depths before it
+starts, and its floor is the
+trained depth itself. 1.2.920
+stands against coda attenuation
+(1.2.534) as the two interfaces
+of one loop: the coda's damping
+measured on the way out, the
+prelude's output bounded on the
+way in — the citing chapter
+measured the first at this
+work's own 1.3B model before
+the book held the work. The
+extension weighs cluster J at
+97.2.2 — not joined, its
+halting a stopping rule, its
+spectral condition a property
+of its own parameters, its laws
+prices set before any judged
+run — and founds no new
+foundation.

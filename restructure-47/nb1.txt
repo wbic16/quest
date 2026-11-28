@@ -1,0 +1,300 @@
+===== 1.1.1/1.1.1/1.2.985 =====
+# 1.2.985 — The four canonical globalizations
+
+The theory's frame (Theorem 1.5,
+summarizing Casselman, Wallach and
+Schmid). Let V_K be an irreducible
+admissible Harish-Chandra module. It
+carries four canonical completions,
+nested: the analytic or minimal
+globalization V^omega, the smooth
+globalization V^infty, a Hilbert space
+globalization V, the distribution
+globalization V^-infty, and the
+hyperfunction or maximal globalization
+V^-omega, each depending only on the
+infinitesimal equivalence class of
+V_K, never on the Hilbert space chosen
+to build it. The chain's engine is the
+theorem's last clause: an invariant
+Hermitian form on V_K extends uniquely
+to continuous forms on V^omega and on
+V^infty, and — unless V_K is
+finite-dimensional — admits no
+continuous extension to V^-infty or to
+V^-omega. Which globalization a
+representation is realized on is
+therefore not a bookkeeping choice:
+the forms the unitarity problem
+(1.2.986) asks for live at the chain's
+small end, and the work's whole
+apparatus is built to construct
+representations at the ends where
+forms can and cannot reach. The
+assertions about forms are proved as
+Theorem 9.16 (1.2.996). (Paper 088,
+Chapter 106.)
+
+
+===== 1.1.1/1.1.1/1.2.986 =====
+# 1.2.986 — The unitarity problem
+
+The problem the work is organized to
+attack (Problem 1.2 and (1.2)). Given
+an irreducible admissible
+representation of a real reductive
+group — admissible in the sense of
+Definition 4.12, its K-types
+finite-dimensional and finitely
+occurring — decide whether it is
+unitarizable. The work splits the
+question in two at the outset: (A)
+existence — does the representation
+carry a non-zero invariant Hermitian
+form at all; (B) definiteness — is
+such a form positive definite. The two
+parts have different machinery: (A) is
+a self-duality condition (Theorem
+9.16(6): an irreducible X^K admits a
+non-zero invariant form exactly when
+it is equivalent to its Hermitian
+dual), while (B) is the analytic
+question the Dolbeault constructions
+of Sections 7-9 are built to answer in
+families. The problem is posed against
+the two duals of Definition 1.3: the
+admissible dual, the infinitesimal
+equivalence classes of irreducible
+admissible representations,
+classifiable by the work of
+Harish-Chandra, Knapp and Zuckerman;
+and the unitary dual, the classes
+carrying a unitary structure, standing
+inside the admissible dual by
+Harish-Chandra's theorem. The gap
+between the two duals is the problem.
+(Paper 088, Chapter 106.)
+
+
+===== 1.1.1/1.1.1/1.2.987 =====
+# 1.2.987 — Casselman-Wallach norm canonicity
+
+The technical heart of the
+globalization theory (Theorem 4.17). A
+Hilbert space globalization X of a
+Harish-Chandra module determines, for
+each K-type mu, a norm on the
+mu-isotypic part, and the family of
+these norms (4.16) measures the growth
+of K-finite vectors; the smooth and
+analytic vectors are then cut out by
+growth conditions against the family.
+The theorem: the family is canonical
+up to polynomial factors in |mu| — the
+dimension-weighted size of the K-type
+— so any two Hilbert globalizations
+give the same smooth globalization and
+the same analytic vectors, and the
+comparison (4.16)(f) between a
+vector's Hilbert norm and its isotypic
+norms is a theorem about the module,
+not about the choice. It is this
+canonicity that makes the four
+globalizations of 1.2.985 canonical
+rather than constructed, and it is
+what the sequence-space descriptions
+of 1.2.988 silently spend: rapidly or
+exponentially decreasing is
+well-defined only because the
+measuring norms are. The result is
+Casselman's and Wallach's; the work
+states it as the load-bearing fact of
+its Section 4. (Paper 088, Chapter
+106.)
+
+
+===== 1.1.1/1.1.1/1.2.988 =====
+# 1.2.988 — The sequence-space globalizations
+
+The four canonical globalizations read
+off a K-type expansion (Section 4).
+Fix a Hilbert globalization X with
+orthonormal basis of K-finite vectors
+indexed by K-types mu. Then (Theorem
+4.18, Definition 4.19) the smooth
+globalization X^infty is the space of
+rapidly decreasing sequences —
+coefficients decaying faster than
+every polynomial in |mu| — a nuclear
+Frechet space; (Theorem 4.20 (Schmid),
+Definition 4.21) the minimal or
+analytic globalization X^omega is the
+exponentially decreasing sequences;
+(Definition 4.22) the distribution
+globalization X^-infty is the slowly
+increasing sequences, polynomially
+bounded; (Definition 4.23) the maximal
+or hyperfunction globalization
+X^-omega allows subexponential growth.
+The full chain (4.24) runs X^K inside
+X^omega inside X^infty inside X^-infty
+inside X^-omega inside X^-K, six
+growth conditions on one sequence
+space. The worked example of Section 3
+is SL(2,R) on the disc, where the
+chain is read off Taylor coefficients
+directly: exponentially decaying,
+rapidly decreasing, square-summable,
+polynomially bounded, subexponential.
+Every later construction in the work —
+induction, cohomology, forms — is
+stated in these growth terms. (Paper
+088, Chapter 106.)
+
+
+===== 1.1.1/1.1.1/1.2.989 =====
+# 1.2.989 — Real parabolic induction in the compact picture
+
+Induction made concrete (Section 5). A
+real parabolic is a parabolic
+subalgebra p of g that is the
+complexification of its real points
+(Definition 5.1); its Levi factor is
+not chosen arbitrarily but by the
+Cartan involution, L = P cap theta P
+(5.2), and Proposition 5.3 packages
+the geometry: G = KP, and K x (l_0 cap
+s_0) x U -> G is a diffeomorphism
+interpolating the Iwasawa and Cartan
+decompositions. Inducing a
+representation of L in the compact
+picture realizes it on functions on K,
+and the Hilbert globalization is the
+L^2 sections over K (Proposition
+5.11). The point of the picture is
+(5.15): the four canonical
+globalizations of the induced
+representation are the four regularity
+classes of those functions — analytic,
+smooth, distribution and hyperfunction
+functions on K with values in the
+corresponding globalization of the
+inducing data — so globalization and
+induction commute in a form one can
+compute with. The example carried is
+U(p,q): an isotropic r-plane gives
+Levi GL(r,C) x U(p-r,q-r) (5.4).
+(Paper 088, Chapter 106.)
+
+
+===== 1.1.1/1.1.1/1.2.990 =====
+# 1.2.990 — The measurable complex partial flag variety
+
+The geometric stage of cohomological
+induction (Section 6). Complexify G to
+G_C and take a parabolic subalgebra q
+with quotient X = G_C/Q_C, a complex
+partial flag variety (Definitions
+6.1-6.2). Wolf's theorem (Theorem
+6.3): G has finitely many orbits on X,
+and the open orbits are complex
+homogeneous spaces for G. The
+subalgebra q is nice when q cap q-bar
+is a Levi subalgebra, and very nice
+when it is also theta-stable
+(Definition 6.5); for very nice q the
+open orbit is the measurable space X_0
+= G/L, and its compact core Z = K/(L
+cap K) meets every component of the
+open orbit exactly once (Proposition
+6.6). Measurability is a real
+condition, not a formality: on the
+Grassmannian of m-planes in C^n,
+GL(n,R)'s orbits are indexed by r =
+dim(F cap F-bar), and for n/2 < m < n
+the open orbit is not measurable — q
+cap q-bar has a nil radical of
+dimension 2(n-m)(2m-n) (6.8). At the
+boundary n = 2m the open orbit is the
+space of complex structures on R^2m,
+with isotropy GL(m,C) and compact core
+O(2m)/U(m) (Proposition 6.9); for
+U(p,q) every open orbit is measurable,
+indexed by signature sequences
+(Proposition 6.11). (Paper 088,
+Chapter 106.)
+
+
+===== 1.1.1/1.1.1/1.2.991 =====
+# 1.2.991 — The maximal Hausdorff quotient
+
+The quotient that makes Dolbeault
+cohomology a representation
+(Proposition 7.19). Dolbeault
+cohomology H^{p,q}(X,V), formed
+naively as kernel modulo image of
+d-bar, need not be Hausdorff: the
+image of d-bar need not be closed, and
+a non-Hausdorff locally convex space
+carries no reasonable representation
+theory. The work therefore defines
+H_top^{p,q} as kernel modulo the
+closure of the image — the maximal
+Hausdorff quotient of the naive
+cohomology — and it is H_top, not H,
+that carries the smooth representation
+of G. Every theorem of Sections 7-9 is
+stated for the top form: Wong's
+theorem (1.2.992) is precisely that
+for maximal coefficients the d-bar has
+closed range, so the quotient is
+unnecessary there; Bratten's theorem
+(1.2.995) is the same closedness on
+the compactly supported side; and
+Serre duality (1.2.994) is a duality
+of top spaces. The concept is small
+and the whole analytic weight of the
+theory passes through it: closed range
+is the difference between a cohomology
+group and a representation. (Paper
+088, Chapter 106.)
+
+
+===== 1.1.1/1.1.1/1.2.992 =====
+# 1.2.992 — Cohomological parabolic induction, the maximal form
+
+The construction of representations in
+Dolbeault cohomology (Section 7).
+Plain holomorphic sections fail: for
+U(1,1) on the disc the section spaces
+are irreducible only off the
+antidominant range, and for U(2,1)
+they vanish unless antidominant, when
+they are finite-dimensional
+(Propositions 7.2 and 7.4). The
+derived construction replaces sections
+by cohomology. An equivariant
+holomorphic bundle over X = G/L is the
+same as a (q,L)-representation
+(Definition 7.14, Proposition 7.15:
+sections are functions on G satisfying
+the Cauchy-Riemann equations
+(rho(Z)f)(g) = Z.f(g) for Z in q), and
+Kostant's proposition (7.17)
+identifies its Dolbeault cohomology
+with Lie algebra cohomology H^q(q, L;
+C^infty(G,V)). Wong's theorem (Theorem
+7.21): when V is the maximal
+globalization of an admissible
+(q,L)-module, d-bar has closed range
+and every H^{p,q}(X,V) is admissible
+and the maximal globalization of its
+Harish-Chandra module. Cohomological
+parabolic induction is this functor —
+parabolic induction carried out by a
+derived functor on a complex flag
+variety instead of by functions on a
+real one (1.2.989). (Paper 088,
+Chapter 106.)
+
+

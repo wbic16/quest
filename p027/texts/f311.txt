@@ -1,0 +1,19 @@
+
+Foundation: retraction and homotopy
+A retraction of a space X onto a subspace A is a
+continuous map r : X -> A that is the identity on
+A: every point of A is fixed, and every point of X
+is carried into A. A deformation retraction is a
+homotopy — a continuous family of maps of X,
+parametrized by [0, 1] — from the identity to a
+retraction, holding A fixed throughout; it is the
+stronger statement, since the intermediate maps
+must remain maps of X into itself. Homotopy groups
+pi_N(X, A) measure the maps of N-dimensional balls
+into X with boundary in A, up to such families; a
+map of pairs inducing the zero map on all of them
+carries no relative class across. The paper proves
+a retraction with the vanishing, and leaves the
+deformation form open (44.2.2, Q138).
+Builds on: continuous map; identity map; subspace.
+Source: Paper 027.

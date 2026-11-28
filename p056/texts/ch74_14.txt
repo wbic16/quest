@@ -1,0 +1,73 @@
+# 74.1.4 — Caveats and the state of the text
+
+Four tensions, each verified in exact
+shape at 74.1.3, all of the caveat
+class: in each, the tables stand as
+printed and the sentence that
+summarizes them does not. No claim of
+the paper's load-bearing kind fails;
+the method, its gains and its
+exceptions survive every one of
+these. First, the FACTOR exception
+that is not one. Section 3.3.2 gives
+DoLa's FACTOR gains over the baseline
+as "2-4%" with a single exception —
+"CD performs slightly better on
+LLaMA-13B (Wiki)". The eight printed
+deltas are +3.7, +1.4, +1.6, +2.6
+(News) and +3.6, +3.6, +0.8, +0.2
+(Wiki): four of the eight fall
+outside the band, all below it. And
+on 13B Wiki itself DoLa scores 66.2
+against CD's 64.4 — DoLa is ahead by
+1.8, not behind. The cell where CD
+does beat DoLa on Wiki is 33B (71.3
+against 70.3). The exception clause
+names the wrong model size, and the
+band names a range the table does not
+keep. Second, "outperforming ITI and
+CD", with one cell against it.
+Section 3.3.1 says DoLa improves
+TruthfulQA "outperforming ITI and CD
+in most model sizes". On 33B MC1
+DoLa scores 30.5 — below its own
+baseline (31.7) and below CD (33.0):
+the single cell in the
+multiple-choice tables where the
+method loses to doing nothing. "Most"
+carries the sentence, but the paper
+nowhere names the cell. Third,
+Appendix C's "consistently". The
+appendix says DoLa "can consistently
+outperform DoLa-static" on the
+chain-of-thought tasks; the count is
+seven of eight — on 13B GSM8K the
+static variant scores 19.5 against
+the dynamic method's 18.0. The same
+appendix's multiple-choice tables run
+the other way — static ahead in 14
+of 20 cells — which the text reports
+fairly as "comparable"; the asymmetry
+of the two adverbs is the caveat
+(Q261 takes up what the split means).
+Fourth, roundings at the abstract's
+edge: its "12-17%" for TruthfulQA
+recomputes as 12.2 to 17.4, both ends
+rounded inward; and the GSM8K
+summary "improves by 2% for most
+model sizes" covers gains of 1.3, 1.7
+and 2.8. Neither moves any
+conclusion; both are recorded because
+this book's house rule is that a
+summary's numbers are claims too.
+Nothing else in the paper's prose was
+found at odds with its tables: the
+StrategyQA band (1-4%) holds exactly,
+the latency range holds, the refusal
+and informativeness claims hold, and
+the MPT-7B exception is stated by the
+paper itself. The state of the text:
+arXiv:2309.03883v1 [cs.CL], 7
+September 2023, held entire; v2 and
+the ICLR 2024 proceedings version
+exist, and v1 is the version filed.

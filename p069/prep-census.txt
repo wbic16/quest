@@ -1,0 +1,38 @@
+file: /home/wbic16/p069-paper.txt
+  bytes: 67999
+  sha256: 4b9552602a56f0902ee3cf29f3744fd1fb9908bcf8b533f5724455066b9ae615
+  lines: 1565
+  kind: text
+  sections:
+    L49: 1 Introduction
+    L66: 2 Method
+    L146: # Binary encoding: discrete to analog bits.
+    L152: # Corrupt data.
+    L162: # Compute self-cond estimate.
+    L172: # Predict and compute loss.
+    L192: # Get time for current and next states.
+    L198: # Predict x_0.
+    L206: # Estimate x at t_next.
+    L212: # Binary decoding to discrete data.
+    L216: 3 Experiments
+    L220: 3.1 Experimental Setup and Implementation Details
+    L244: 3.2 Discrete Image Generation
+    L375: 3.3 Image Captioning
+    L489: 4 Related Work
+    L508: 5 Conclusion
+    L1104: # Convert integers into the corresponding binary bits.
+    L1114: # Convert binary bits into the corresponding integers.
+    L1130: # A scheduling function based on cosine function.
+    L1136: # Estimate x at t_next with DDIM updating rule.
+    L1152: # Estimate x at t_next with DDPM updating rule.
+    L1385: # Get time for current and next states.
+    L1391: # Predict x_0 (with self-cond).
+    L1397: # Estimate x at t_next.
+    L1401: # Binary decoding: analog bits to discrete data.
+    L1419: # Get time for current and next states.
+    L1425: # Predict x_0 wo/ self-cond.
+    L1429: # Predict x_0 w/ self-cond.
+    L1433: # Apply self-guidance.
+    L1437: # Estimate x at t_next.
+    L1441: # Binary decoding: analog bits to discrete data.
+  numbers: 270 distinct literals

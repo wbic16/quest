@@ -1,0 +1,20 @@
+# 1.2.673 — full-answer prediction
+
+The prediction scheme Paper 050 trains
+and tests under, against next-token
+prediction: the input is the query
+alone, padded with EOS tokens to a fixed
+canvas, and the model emits the whole
+answer at once, after whatever internal
+processing it performs. Nothing is
+generated token by token, and no
+intermediate token is ever produced to
+be supervised. The scheme is what makes
+the looped model's inner life possible —
+the steps happen in embedding space,
+before any answer exists — and its
+fixed-depth form (the FAP baselines) is
+the control that separates the scheme
+from the loop: FAP alone does not
+length-generalize; FAP with a schooled
+loop does.

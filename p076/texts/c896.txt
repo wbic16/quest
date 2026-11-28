@@ -1,0 +1,39 @@
+# 1.2.896 — per-position halting
+
+The founding form of the adaptive
+count, spent per position rather
+than per input. Graves's adaptive
+computation time (2016), carried
+into the looped Transformer (Paper
+076, its Section 2.2 and Appendix
+C): at each depth step, every
+position's block predicts a scalar
+halting probability from its own
+state; the probabilities accumulate
+per position, and when a position's
+sum crosses a threshold it halts —
+the mass still missing is its
+remainder, and its state is carried
+forward unchanged while the other
+positions continue. Positions
+therefore finish at different
+depths inside one synchronous run:
+the machine's depth is a field over
+the sequence, not a number over the
+input. Held apart from the adaptive
+loop count (1.2.676), which is one
+count per input, set by a task's law
+or a run-level rule; from the
+convergence exit (1.2.653), which
+halts a whole run on its states'
+stability rather than on an
+accumulated probability per
+position; and from exit-probability
+weighting (1.2.640), which spends a
+halting distribution at training
+time. What the mechanism decides is
+how long each position computes —
+a decision about compute, taken
+from the run's own state, spent
+inside the run. (Paper 076,
+Chapter 94.)

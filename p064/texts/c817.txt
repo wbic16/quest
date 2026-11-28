@@ -1,0 +1,35 @@
+# 1.2.817 — virtual logical depth
+
+The depth a model computes with,
+minus the depth it stores (Zhu et
+al., Paper 064, Section 3): a
+transformer whose layers repeat
+with tied parameters runs an
+effective algorithmic depth of
+base layers plus virtual layers,
+and virtual logical depth (VLD) is
+the virtual part — depth bought by
+repetition, at no new parameters.
+The paper names it a fourth
+scaling dimension beside depth,
+width and parameter count, and
+counts it in its own unit: its
+'VLD Depth ×k' multiplies the
+added passes, so ×2 on four base
+layers runs twelve deep — the
+factor counts passes, the depth
+counts layers, and the two agree
+only through the base. The book
+already holds the axis from the
+storage side (1.2.658: recurrence
+as a third scaling axis, priced in
+materialized parameters) and its
+first fitted form (1.2.734, the
+LoopLM laws, priced in loss); this
+concept names the same axis from
+the depth side, as a count of
+layers computed rather than layers
+held. What the axis buys, split by
+quantity, is 1.2.819; how the
+repetition is arranged is 1.2.818.
+(Paper 064, Chapter 82.)

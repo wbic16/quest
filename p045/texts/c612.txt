@@ -1,0 +1,21 @@
+Concept: the learned latent thought
+space. The space LaDiR reasons in: built
+before any reasoning is trained, by a
+beta-VAE whose encoder is the backbone
+LLM fine-tuned and whose decoder is the
+same LLM frozen, so the latent tokens
+stay decodable into the text they
+encode. Each reasoning sentence becomes
+one block of latent thought tokens
+(1.2.613); robustness is trained in —
+Gaussian noise added to the latents and
+random token substitution at the input —
+so the space tolerates the imperfect
+latents a generator will actually
+produce. The space is an artifact the
+method stands on: unlike the hidden-state
+spaces of the recurrent line (1.2.524),
+it is learned for the purpose,
+sentence-grained, and readable by
+construction (1.2.622). Source: Paper
+045, Section 3.1 and Appendix E.

@@ -1,0 +1,20 @@
+
+
+Foundation: the Airy function Ai. A special
+function of one real variable, defined as
+the decaying solution of the equation
+y'' = x y: it oscillates for negative x and
+dies faster than any exponential power
+short of e^{-c x^{3/2}} for positive x, with
+Ai(x) ~ (1/(2 sqrt(pi))) x^{-1/4}
+e^{-(2/3) x^{3/2}} and a matching law for its
+derivative. It is the edge function of
+random-matrix theory and of the KPZ class:
+laws at a soft spectral edge are written in
+it, and Paper 035 spends it twice — in the
+kernel of the determinant that prices an
+interval (1.2.488) and in the tail integral
+that becomes the second term of the tail
+expansion (1.2.487). Builds on: the everyday
+notions of a function, an equation, and a
+rate of decay. Source: Paper 035.

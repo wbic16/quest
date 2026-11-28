@@ -1,0 +1,21 @@
+Concept: path independence. The
+property a recurrent-depth model's
+design is built to earn: for a fixed
+input, trajectories begun from
+different random initial states
+converge to the same behaviour — the
+same fixed point, or the same orbit
+(1.2.657) — so the computation does
+not depend on the path the state
+happened to take. Imported from
+equilibrium-model theory and verified
+in the trained model: continuations
+and final states agree across
+starting states. Two design choices
+stand as its guards — noise injected
+into the state does not help, and the
+core is never told which step it is
+on, since a step-conditioned core
+could not be path-independent.
+Source: Paper 048, Sections 3.2
+and 7.

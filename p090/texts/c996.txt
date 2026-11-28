@@ -1,0 +1,41 @@
+# 1.2.996 — Invariant Hermitian forms as cohomology classes
+
+The work's destination (Section 9). A
+Hermitian form on a representation is
+a special map between representations,
+and maps between function spaces are
+kernels: the Schwartz kernel theorem
+(Theorem 9.3) and Grothendieck's
+tensor product theorem (9.8) turn the
+space of continuous maps between
+globalizations into a globalization of
+a tensor product (Lemma 9.9, Corollary
+9.10). Theorem 9.16 then settles the
+algebra: invariant Hermitian pairings
+on X^K are the (g,K)-maps X ->
+(X^herm)^-K; the continuous pairings
+on X^omega and on X^infty are the
+G-maps into (X^herm)^-omega and
+(X^herm)^-infty; restriction between
+the three is an isomorphism — proving
+Theorem 1.5's extension claims
+(1.2.985). Corollary 9.18 geometrizes
+it: the Hermitian pairings on the
+compactly supported cohomology
+X^{p,omega} are the Dolbeault classes
+H^{(n,n),(p,p)}(Y x Y^op, F^-omega),
+the invariant forms among them the
+G^Delta-invariant real classes, and
+the form itself is the integral
+(9.19)(g) of the class against the
+representatives. Corollary 9.20 draws
+the consequence: under weak
+antidominance H_c^{0,r}(X, V^omega)
+carries a natural continuous positive
+definite invariant form, and
+completing it is a unitary
+representation of G — non-zero under
+strict antidominance. What the
+explicit form of that class is, the
+work leaves as its Question 10.1
+(Q394). (Paper 088, Chapter 106.)

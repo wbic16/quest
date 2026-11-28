@@ -1,0 +1,25 @@
+Concept: the non-monotonic loop-count
+effect. The measured shape of
+performance against loop count in
+LoopCoder-v2 (1.2.575), under the
+matched protocol (1.2.586): one extra
+loop improves broadly and steeply — the
+row average rises 38.0 to 46.5,
+SWE-bench Verified 43.0 to 64.4 points,
+Multi-SWE 14.0 to 31.0 — and further
+loops take it back: the three-loop
+variant's average falls below the
+baseline (36.9) on the collapse of the
+agentic pair (SWE-bench Verified 27.6,
+Multi-SWE 11.0), even while it still
+improves six of the table's ten cells;
+the four-loop variant falls further
+(average 34.3 as printed; its cells
+recompute to 35.7 — 60.1.4). More
+latent computation is therefore not
+monotone in the loop count for this
+architecture: the curve rises once and
+then falls, and the paper's account of
+the fall is the gain-cost crossing
+(1.2.579). Source: Paper 042 (Abstract;
+Sections 1, 4.1, Table 2).

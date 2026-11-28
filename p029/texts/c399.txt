@@ -1,0 +1,27 @@
+
+
+Concept: Earley parsing as a serialised
+parallel processor — the paper's recasting of
+the Earley algorithm [earley] from a state
+chart to a machine of processes. Each rule is
+a process: its right-hand side a series of
+instructions for matching the input from the
+current position, executed sequentially. A
+rule with several alternatives forks into a
+sub-process per alternative, each from the
+same start position. Processes sit in a queue
+ordered by input position: all processes for
+position n run before any for n+1. A process
+that matches a symbol pauses and joins the
+queue for n+1; one that finishes its
+instructions succeeds and returns to its
+parent; one that meets an unexpected symbol
+fails and returns. A rule succeeds if any
+alternative does; several can, if the grammar
+is ambiguous. The sharing clause is the
+machine's heart: a rule already queued for a
+position is not queued again but linked — a
+process can have more than one parent, and on
+its success all its parents must be
+restarted. Source: Paper 029. NEW in Paper
+029.

@@ -1,0 +1,25 @@
+
+Paper 077's machines (Chapter 95):
+the adversarial filtering machine in
+its parent form — a generator supplies
+candidate endings, a discriminator
+re-initialized from its pretrained
+checkpoint and finetuned each iteration
+on an 80/20 re-split scores them, the
+deceptive ones replace the easy ones
+(k=9 assigned negatives per ActivityNet
+context, k=5 per WikiHow context), and
+the loop runs until the discriminator's
+accuracy converges (stated); the human
+validation machine — six endings shown,
+a Naive-Bayes worker model combining
+the votes, the three least-preferred
+wrong endings kept, two rounds for
+ActivityNet and one for WikiHow
+(stated); the zero-shot split machine —
+the category inventory divided into
+trained and withheld halves before any
+question is drawn (stated); the
+four-way scoring machine — each ending
+encoded with the context, a logit per
+ending, the highest taken (stated).

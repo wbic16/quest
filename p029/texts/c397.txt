@@ -1,0 +1,26 @@
+
+
+Concept: round-tripping and its limit — the
+return of generated XML to its original
+format by serialisation, and the exact point
+where the return stops being faithful. With
+the parse tree in hand the return is exact
+(1.2.398). From the serialisation alone it is
+semantically identical but not necessarily
+character-identical: material the grammar
+elided and the serialisation never recorded
+cannot be recovered. The paper's witness: a
+grammar allowing several sorts of brackets
+with no separate meaning gives (b+1) and
+{b+1} the identical serialisation, so no
+serialiser can tell which stood in the
+original — and nested double brackets cannot
+even be inferred. The repair the paper
+prices: effective information about the
+elided characters has to appear in the
+serialisation, for instance by splitting one
+factor rule into marked pexpr and bexpr
+rules, so the distinction is carried as
+structure. What is not recorded is not
+restored: the limit is information, not
+effort. Source: Paper 029. NEW in Paper 029.

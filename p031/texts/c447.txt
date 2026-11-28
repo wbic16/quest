@@ -1,0 +1,17 @@
+
+
+Concept: prediction is compression — the
+founding identity of Paper 031. For a fixed
+tokenization, a model's summed cross-entropy
+loss in bits is exactly the ideal compressed
+length of the text it predicts: a token the
+model prices at probability p costs -log2 p
+bits, no more in the ideal than the loss
+already counts. An arithmetic coder turns
+the identity into a machine: any next-token
+predictor becomes a lossless compressor, its
+probabilities dividing the coding interval
+token by token. Learning to predict and
+learning to compress are one objective read
+two ways. Source: Paper 031. NEW in
+Paper 031.

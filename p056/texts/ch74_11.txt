@@ -1,0 +1,112 @@
+# Chapter 74 — Paper 056: DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models (Chuang, Xie, Luo, Kim, Glass & He)
+
+THE DELTA. Eleven concepts
+(1.2.746-1.2.756), no revision of held
+concepts, no foundation laid, no word
+coined: CLUSTER AT EXTENDED — its
+thirteenth paper. A language model's
+factual knowledge is not spread evenly
+through its depth — it is injected
+late, by the mature layers, while the
+early layers hold surface statistics
+and plausible guesses. DoLa decodes
+from the difference: project a
+premature layer (1.2.747) and the
+final layer through the same
+vocabulary head, subtract, and the
+late injection (1.2.750) is amplified
+while the early guess is suppressed.
+The premature layer is chosen per
+token, by Jensen-Shannon divergence
+within a bucket fixed per task
+(1.2.748, 1.2.749), the contrast
+gated by the plausibility set
+(1.2.752) and taxed by a repetition
+penalty (1.2.755); its ablations —
+the static layer (1.2.753), the
+random layer (1.2.754) — bracket what
+the choice buys. Cluster J weighed at
+74.2.2 and NOT joined: every
+reference the method consults is the
+judged model's own earlier layer, and
+the gold labels behind the bucket are
+spent before the judged run begins;
+1.2.716 remains J's only resident
+mechanism. The concept count reaches
+756, under the 760 line; no
+restructuring falls due.
+
+The work: DoLa, from MIT and
+Microsoft. No retrieval, no
+fine-tuning, no second model — the
+amateur that contrastive decoding
+(1.2.525) imported as a separate
+network is found inside the model
+itself, in its own past. Across the
+LLaMA family (7B to 65B) on
+TruthfulQA, FACTOR, StrategyQA and
+GSM8K, the method improves nearly
+every cell of its tables, by 12.2 to
+17.4 points of truth-and-
+informativeness on open-ended
+TruthfulQA, at 1.01 to 1.08 times the
+baseline's latency, and transfers to
+an unrelated model family unchanged;
+it also states its own ceiling
+(1.2.756) — the contrast can only
+amplify what the model already holds.
+The house check recomputed the
+paper's printed arithmetic from the
+held text: forty-four checkfile
+declarations run through the
+pre-processor's harness — forty-four
+pass, none at tension, none failing
+(74.1.3); four tensions stand as
+caveats at 74.1.4, and every
+benchmark score stands attributed —
+several are judge-mediated, and the
+house cannot rerun the evaluations.
+
+Its provenance: rank 20 of the
+reference frontier built at leg 1 of
+the network walk — cited by Chapter
+72 (ALW) among others, a descendant
+of this work — taken in as leg 17,
+the walk's third pre-processed pass.
+The queue record carried the title;
+the work was identified by title to
+arXiv:2309.03883, and held in its
+first version entire: the arXiv HTML
+rendering (276,945 bytes), references
+and appendices included. The work is
+a network taking-in outside the
+pre-registered sample (closed at
+Paper 036); no seal, no score. The
+order fact stands on the record: the
+walk filed the descendant first,
+twice over — ALW at Chapter 72, one
+leg ago, and LoopCD's contrast line
+at Chapter 56, which cited DoLa from
+the start — so the ancestor arrives
+third in its own line, the mirror of
+Paper 050, filed seven legs after the
+LOTUS chapter that descended from it.
+
+Axis judgment: no new axis — the
+depth axis is the instrument, not
+the news. That kinds of knowledge
+sit at kinds of depth in a
+transformer already stands in the
+book in pieces (the knowledge
+neurons of the work's own references
+among them); this work does not open
+the dimension, it spends it — a
+decoding rule that reads the axis
+token by token and a measured
+account of what the reading buys
+(factuality, at a repetition tax).
+An axis with a spending rule is a
+different object from an axis with a
+description, and the filing records
+the difference at the concept level
+rather than as a dimension event.

@@ -1,0 +1,35 @@
+# 1.2.920 — the prelude norm
+
+A single normalization layer placed on
+the prelude's output — e = LN(P(s)) —
+before the input is ever injected into
+the loop. It exists because of a
+forensic finding at the largest scale:
+a Parcae run stable for some 150k
+steps began to explode late in
+training, and checkpoint dissection
+cleared the dynamical block (the
+spectral norms of Ā and B̄ stayed low;
+C's growth proved empirically tame)
+and the loop itself (the recurrent
+state jumped on the first recurrence
+and then held), localizing the
+explosion to a single layer of the
+prelude, whose output the injection
+then amplified at every step.
+Normalizing that output steadies the
+recurrent state norm and the gradient
+path back into the prelude at once.
+In the work's ablation ladder it is
+the final and smallest of the three
+fixes — T=1 validation loss 3.38 to
+3.28, after the spectral constraint
+made convergence possible and
+per-sequence sampling made it calm.
+The device generalizes the work's
+moral: in a looped model the dangerous
+magnitudes live at the interfaces —
+the injection matrix's spectrum
+(1.2.915) and the injected signal's
+scale (this scroll). (Paper 079,
+Chapter 97.)

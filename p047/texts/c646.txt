@@ -1,0 +1,18 @@
+Concept: controlled confidence. Paper
+047's interpretation of its entropy
+finding: trajectory-trained policies'
+output entropy falls faster and further
+than terminal-only training's, in
+tandem with rising reward and falling
+response length — and the fall is
+confidence, not collapse, because
+Pass@k scaling steepens rather than
+flattens: the policy concentrates mass
+on correct solution manifolds while
+keeping a richer set of viable paths
+than the baseline. The concept names
+the distinction the paper is careful
+to draw: entropy reduction is
+degeneration only when diversity dies
+with it. Builds on 1.2.637. Source:
+Paper 047, Sections 5.1.3 and A.4.

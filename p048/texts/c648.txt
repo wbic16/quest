@@ -1,0 +1,18 @@
+Concept: sampled-depth training. The
+training regime of a recurrent-depth
+model (1.2.647): no sequence is ever
+trained at a fixed depth. For each
+sequence a recurrence count r is
+drawn from a heavy-tailed law
+(1.2.649), the shared block is
+unrolled exactly that far, and the
+loss is read at the end — so one set
+of weights must serve every depth at
+once, and test-time depth becomes a
+free dial the training never set.
+Small-scale deep-thinking work had
+sampled depths before; the paper's
+claim is the regime at scale, with
+the law and the truncation (1.2.650)
+that make it affordable. Source:
+Paper 048, Sections 3-4.

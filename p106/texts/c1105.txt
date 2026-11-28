@@ -1,0 +1,28 @@
+Concept: the first-order law of
+the maximum — Paper 101's Theorem
+1.4 (§1, proved in §6): almost
+surely, max_{0≤x≤N} A_1(x) / (log
+N)^{2/3} → (1/2) (3/2)^{2/3}. This
+is the law Chapter 53's filing
+presupposes — its γ of 1.2.483,
+printed there as κ^{−2/3} with κ =
+4√2/3, is the same number in
+another dress: (4√2/3)^{−2/3} =
+(1/2)(3/2)^{2/3}, recomputed at
+119.1.3 — filed here at its
+source. Its engine is the
+fixed-interval tail rate of
+Proposition 6.1: log P{max_{[0,1]}
+A_1 > M} / M^{3/2} → −(4/3)√2,
+proved from Quastel–Remenik's
+Fredholm determinant ([28, Theorem
+4]) by the weighted-operator
+estimate (6.14), and the joint
+bound of Lemma 2.1 ((2.4)–(2.5)),
+which prices dependent block
+events by the pairwise quadrant
+terms. Basu and Bhattacharjee [4]
+later gave a different proof of
+the same limit by last-passage
+methods. Source: Paper 101. NEW in
+Paper 101.

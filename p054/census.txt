@@ -1,0 +1,36 @@
+file: alw.pdf
+  bytes: 1294842
+  sha256: 9a53b5070ef19ff8f6ae12584ca84e32e9f72616d684ce6c596b3caec945199d
+  kind: binary
+file: alw.txt
+  bytes: 106968
+  sha256: dd15f11d51b816f93b8d0c326ab294eb879ccb55eafef67be309b774c3ebd6d5
+  lines: 1153
+  kind: text
+  sections:
+    L40: 1       Introduction
+    L101: 2.2    Noise Suppression
+    L102: 2    Preliminary
+    L104: 2.1 Noise across Different Layers of LLMs                   to randomly select contrastive layers for noise sup-
+    L141: 3       Method                                                                                         In the generation tasks, given a prompt X and a
+    L143: 3.1 Self-Contrast Decoding                                                                             m, we analyze each token ai ∈ A individually. For
+    L200: ...                                                    MAX loglikelihood
+    L216: 1 Xb X
+    L238: 3.4         Decoding Strategy
+    L242: 3.3 Layer Prediction                                                                        positive and false negative errors in contrastive ob-
+    L273: 4   Experiments                                          12: return xn = arg max softmax(ψ(x))
+    L275: 4.1 Experimental Setup
+    L340: 4.2.2 Commonsense Reasoning                                     BBH MathQ PiQA ARC MMLU Gsm8k Folio StrQA
+    L356: 4.2.4   Accuracy of Predictor
+    L360: 4.2.3 Comprehensive Evaluation                           in Table 2 (left). For open-ended generation tasks,
+    L385: 4.3 Ablation                                             Base         13.6      22.3       34.8     34.1      66.4
+    L435: 45       Base
+    L438: 40       ALW
+    L488: 5     Related work                                                     decoding to mitigate hallucinations. However, we
+    L489: 5.1 Early-Exiting Approaches                                           focus on downstream reasoning tasks and offer a
+    L504: 2024. Adaptive contrastive search: Uncertainty-
+    L548: 7    Acknowledgments                                      with batching and caching for efficient LLM infer-
+    L565: 2019. Mathqa: Towards interpretable math word            Akhil Mathur, Alan Schelten, Amy Yang, Angela
+    L650: 2024. Contrastive decoding reduces hallucinations       Wayne Xin Zhao, Kun Zhou, Junyi Li, Tianyi Tang,
+    L701: 7. The observed phenomenon is consistent with the                    former decode layers, labeled 1 to M . We employ
+  numbers: 518 distinct literals

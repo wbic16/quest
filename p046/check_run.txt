@@ -1,0 +1,112 @@
+PASS T1 avg 1B Explicit CoT :: cells mean 29.950 vs printed 29.9
+PASS T1 avg 1B Soft-Thinking :: cells mean 26.375 vs printed 26.4
+PASS T1 avg 1B Coconut :: cells mean 25.225 vs printed 25.2
+PASS T1 avg 1B SoftCoT :: cells mean 33.225 vs printed 33.2
+PASS T1 avg 1B SemCoT :: cells mean 28.450 vs printed 28.5
+PASS T1 avg 1B LT-Tuning :: cells mean 36.425 vs printed 36.4
+PASS T1 avg 3B Explicit CoT :: cells mean 50.550 vs printed 50.5
+FAIL T1 avg 3B Soft-Thinking :: cells mean 46.075 vs printed 44.5
+PASS T1 avg 3B Coconut :: cells mean 50.250 vs printed 50.3
+PASS T1 avg 3B SoftCoT :: cells mean 43.675 vs printed 43.7
+PASS T1 avg 3B SemCoT :: cells mean 33.175 vs printed 33.2
+PASS T1 avg 3B LT-Tuning :: cells mean 52.350 vs printed 52.4
+PASS T1 avg 8B Explicit CoT :: cells mean 61.675 vs printed 61.7
+PASS T1 avg 8B Soft-Thinking :: cells mean 66.000 vs printed 66.0
+PASS T1 avg 8B Coconut :: cells mean 41.550 vs printed 41.5
+FAIL T1 avg 8B SoftCoT :: cells mean 49.350 vs printed 46.1
+PASS T1 avg 8B SemCoT :: cells mean 53.200 vs printed 53.2
+PASS T1 avg 8B LT-Tuning :: cells mean 68.850 vs printed 68.8
+PASS T1 avg 8B LT-Tuning + Adapter :: cells mean 70.250 vs printed 70.3
+PASS S5.3 best average 1B is LT-Tuning's :: LT 36.4 vs best baseline 33.2
+PASS S5.3 best average 3B is LT-Tuning's :: LT 52.4 vs best baseline 50.5
+PASS S5.3 best average 8B is LT-Tuning's :: LT 68.8 vs best baseline 66.0
+PASS T1 gain 1B LT-Tuning GSM8K-NL :: computed +0.8 vs printed +0.8
+PASS T1 gain 1B LT-Tuning MultiArith :: computed +12.8 vs printed +12.8
+PASS T1 gain 1B LT-Tuning avg :: computed +3.2 vs printed +3.2
+PASS T1 gain 3B LT-Tuning GSM8K-NL :: computed +0.3 vs printed +0.3
+PASS T1 gain 3B LT-Tuning MultiArith :: computed +1.1 vs printed +1.1
+PASS T1 gain 3B LT-Tuning avg :: computed +1.9 vs printed +1.9
+PASS T1 gain 8B LT-Tuning + Adapter GSM8K-NL :: computed +5.4 vs printed +5.4
+PASS T1 gain 8B LT-Tuning + Adapter MultiArith :: computed +11.1 vs printed +11.1
+PASS T1 gain 8B LT-Tuning + Adapter SVAMP :: computed +4.7 vs printed +4.7
+PASS T1 gain 8B LT-Tuning + Adapter avg :: computed +4.3 vs printed +4.3
+PASS Intro 'up to 4.3' as points :: +4.3 points
+     (relative reading: 6.52%)
+PASS S5.3 Coconut 3B average 50.3
+PASS S5.3 Coconut 8B average 41.5
+FAIL S5.3 'nearly double Coconut' at 8B :: 68.8 / 41.5 = 1.66x
+PASS S5.3 adapter MultiArith 92.8 -> 96.1
+FAIL S5.3 SemCoT 3B ASDiv-Aug is 73.5 :: Table 1 prints 52.5
+FAIL S5.3 SemCoT 3B MultiArith is 6.6 :: Table 1 prints 32.7
+     73.5 anywhere in Table 1 cells: False; 6.6 anywhere: False
+PASS T2 3B LT row equals T1 row
+PASS T2 avg 3B LT-Tuning :: cells mean 52.350 vs printed 52.4
+PASS T2 avg 3B w/o Stage 2 :: cells mean 48.500 vs printed 48.5
+PASS T2 drop 3B w/o Stage 2 :: computed -3.9 vs printed -3.9
+PASS T2 avg 3B w/o Stage 3 :: cells mean 44.350 vs printed 44.4
+PASS T2 drop 3B w/o Stage 3 :: computed -8.0 vs printed -8.0
+PASS T2 avg 3B w/o Latent :: cells mean 41.100 vs printed 41.1
+PASS T2 drop 3B w/o Latent :: computed -11.3 vs printed -11.3
+PASS T2 avg 3B w/o TT-Latent :: cells mean 43.250 vs printed 43.3
+PASS T2 drop 3B w/o TT-Latent :: computed -9.1 vs printed -9.1
+PASS T2 8B LT row equals T1 row
+PASS T2 avg 8B LT-Tuning :: cells mean 68.850 vs printed 68.8
+PASS T2 avg 8B w/o Stage 2 :: cells mean 62.100 vs printed 62.1
+PASS T2 drop 8B w/o Stage 2 :: computed -6.7 vs printed -6.7
+PASS T2 avg 8B w/o Stage 3 :: cells mean 45.275 vs printed 45.3
+PASS T2 drop 8B w/o Stage 3 :: computed -23.5 vs printed -23.5
+PASS T2 avg 8B w/o Latent :: cells mean 61.600 vs printed 61.6
+PASS T2 drop 8B w/o Latent :: computed -7.2 vs printed -7.2
+PASS T2 avg 8B w/o TT-Latent :: cells mean 62.300 vs printed 62.3
+PASS T2 drop 8B w/o TT-Latent :: computed -6.5 vs printed -6.5
+PASS S5.4 8B w/o Latent > w/o Stage 3 :: 61.6 vs 45.3
+PASS S5.4 3B largest drop is w/o Latent
+PASS S5.4 8B largest drop is w/o Stage 3
+PASS T6 avg Layer-1 :: cells mean 68.850 vs printed 68.8
+PASS T6 avg Layer-2 :: cells mean 68.575 vs printed 68.5
+PASS T6 avg Layer-3 :: cells mean 59.125 vs printed 59.1
+PASS T6 Layer-1 row equals T1 8B LT-Tuning row
+PASS T6 best average is Layer-1 (last layer)
+PASS F Ex1 CoT <<46-6=40>> :: evaluates to 40
+PASS F Ex1 CoT <<3000*40=120000>> :: evaluates to 120000
+PASS F Ex1 CoT <<120000*2=240000>> :: evaluates to 240000
+PASS F Ex1 LT <<46-6=40>> :: evaluates to 40
+PASS F Ex1 LT <<1/2*40=20>> :: evaluates to 20.0
+PASS F Ex1 LT <<3000*20=60000>> :: evaluates to 60000
+PASS F Ex1 LT <<46+20=66>> :: evaluates to 66
+PASS F Ex1 LT <<60000*2=120000>> :: evaluates to 120000
+PASS F Ex2 CoT <<60/3=20>> :: evaluates to 20.0
+PASS F Ex2 CoT <<20/2=10>> :: evaluates to 10.0
+PASS F Ex2 CoT <<20+10=30>> :: evaluates to 30
+PASS F Ex2 CoT <<20*2=40>> :: evaluates to 40
+PASS F Ex2 CoT <<30+40=70>> :: evaluates to 70
+PASS F Ex2 LT <<60/3=20>> :: evaluates to 20.0
+PASS F Ex2 LT <<20*2=40>> :: evaluates to 40
+PASS F Ex2 LT <<20*4=80>> :: evaluates to 80
+PASS F Ex2 LT <<40*2=80>> :: evaluates to 80
+PASS F Ex2 LT <<80+80=160>> :: evaluates to 160
+PASS F Ex3 CoT <<7/2=3.5>> :: evaluates to 3.5
+PASS F Ex3 CoT <<2+3.5=5.5>> :: evaluates to 5.5
+PASS F Ex3 CoT <<5.5+5.5=11>> :: evaluates to 11.0
+PASS F Ex3 CoT <<11/2=5.5>> :: evaluates to 5.5
+PASS F Ex3 LT <<2/2=1>> :: evaluates to 1.0
+PASS F Ex3 LT <<7-2-1=4>> :: evaluates to 4
+PASS F Ex3 LT <<4/2=2>> :: evaluates to 2.0
+FAIL F Ex4 CoT <<25-1-20*.01-2=2>> :: evaluates to 21.8
+PASS F Ex4 LT <<25*20*.01=5>> :: evaluates to 5.0
+PASS F Ex4 LT <<5+1+2=8>> :: evaluates to 8
+PASS F Ex4 LT <<25-8=17>> :: evaluates to 17
+PASS F Ex5 CoT <<210/7=30>> :: evaluates to 30.0
+PASS F Ex5 CoT <<6+30=36>> :: evaluates to 36
+PASS F Ex5 CoT <<36/36=1>> :: evaluates to 1.0
+PASS F Ex5 LT <<7*6=42>> :: evaluates to 42
+PASS F Ex5 LT <<210/42=5>> :: evaluates to 5.0
+     LT final answers as printed: {'Ex1': 120000, 'Ex2': 160, 'Ex3': 2, 'Ex4': 17, 'Ex5': 5} (each re-derived by hand: correct)
+
+TOTAL FAILS: 6
+FAIL: T1 avg 3B Soft-Thinking
+FAIL: T1 avg 8B SoftCoT
+FAIL: S5.3 'nearly double Coconut' at 8B
+FAIL: S5.3 SemCoT 3B ASDiv-Aug is 73.5
+FAIL: S5.3 SemCoT 3B MultiArith is 6.6
+FAIL: F Ex4 CoT <<25-1-20*.01-2=2>>

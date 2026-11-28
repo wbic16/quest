@@ -1,0 +1,20 @@
+
+Concept: Asymptotic graphicality — the expander
+decays onto its cone like 1/|x| (Proposition 2.4)
+A cited proposition of Bernstein and Wang, in the
+form the paper uses: a self-expander asymptotic to
+a regular cone is, outside a sufficiently large
+ball, a graph over the cone, with height and
+gradient decaying as |f| + |grad f| <= M |x|^{-1},
+the constant M depending on the expander. The decay
+is the t = 1 leg of Theorem 1.2: the retraction is
+built from sphere-sections of the expander at
+radius r(t) = r/(1-t), and as t tends to 1 the
+sections escape to infinity, where this estimate
+says the expander and its cone agree to first
+order — so the sections converge to the link
+itself, and the homotopy is continuous at its
+endpoint. Without a rate, asymptotic agreement
+alone would give the limit but not the continuity
+of the family; the 1/|x| is what is spent.
+Source: Paper 027. NEW in Paper 027.

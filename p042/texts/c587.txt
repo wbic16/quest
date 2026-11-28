@@ -1,0 +1,31 @@
+Concept: latent-explicit
+complementarity. The paper's Section
+4.3 finding at the two-loop operating
+point: an explicit chain-of-thought
+(the thinking variant, fine-tuned to
+emit a reasoning trace) and the latent
+loop are not substitutes but
+complements, and their joint gain is
+super-additive. On LiveCodeBench the
+thinking variant improves over the
+instruction-tuned variant by +26.9
+points, +6.6 on CRUX, +3.9 on
+MultiPL-E, +2.7 on FullStackBench and
+BCB-Hard (the paper's Table 4) — more
+than either ingredient alone, the loop
+alone contributing single-digit gains
+on the shared benchmarks and explicit
+CoT alone, by the paper's assertion,
+not improving the non-looped model on
+these tasks at all. The paper's
+mechanism: the two channels work at
+different granularities — the explicit
+trace decomposes the problem into
+textual steps; the latent loop refines
+the representation under each step — so
+chaining the refinement through the
+trace compounds them. The CoT-alone leg
+is asserted in prose, not tabulated;
+the filing carries the claim as the
+paper's reading (60.1.4). Source: Paper
+042 (Section 4.3, Table 4).

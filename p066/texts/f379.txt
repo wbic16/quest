@@ -1,0 +1,25 @@
+# 1.3.379 — set cover
+
+Given a collection of requirements
+and a stock of sets, each set
+covering some of the requirements,
+choose the fewest sets whose union
+covers every requirement. Finding
+the true fewest is beyond feasible
+computation once the stock is
+large; the working rule is greedy —
+take next the set that covers the
+most still-uncovered requirements —
+and it lands within a logarithmic
+factor of the best possible. Builds
+on: a set, a union, a requirement,
+and choosing — ordinary words.
+Paper 066 spends the construction
+to shrink a test suite: the
+requirements are what the tests
+achieve (branches covered, mutants
+and wrong samples killed, 1.2.832),
+the sets are the tests, and the
+cover is the smallest suite that
+achieves everything the full suite
+achieves (1.2.833).

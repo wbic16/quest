@@ -1,0 +1,41 @@
+binary: /home/wbic16/tluf-solver-build/target/release/tluf-solver
+-rw-rw-r-- 1 wbic16 wbic16 3811147 Nov 24 22:46 /home/wbic16/p056-after.phext
+-rw-rw-r-- 1 wbic16 wbic16 3774684 Nov 24 22:34 /home/wbic16/p056-before.phext
+1c8dc4a70f6fb63b97a1a0d5b56c59fd2e3c567b920ef0db8b47ab61f75ef8eb  /home/wbic16/p056-before.phext
+76b9d7ebc2e73054b87215692d3b39915944d8c86ae6d9a8466b320998eb1b5c  /home/wbic16/p056-after.phext
+=== CHECK ===
+mode: check
+input: /home/wbic16/p056-after.phext (3811147 bytes, xxh64 77c0c6341c1e3f4d)
+scrolls: 1743
+registry: section 1.1.1/1.1.1/1.4. — 1737 listed entries + 6 section pages (True/stipulation by self-entry)
+counts: True 582 (stipulation 448, verified 134); False 2 (refuted 2); Unknown 1152 (attributed 1044, open 46, synthesis 60, estimate 2); Fiction 7 (construction 7)
+verdict: ACCURATE
+assumptions: none
+check exit: 0
+=== PRESERVE ===
+mode: preserve
+before: /home/wbic16/p056-before.phext (3774684 bytes, xxh64 39271f4fbd46dbd6) — 1723 scrolls, 1723 entries; counts: True 580 (stipulation 448, verified 132); False 2 (refuted 2); Unknown 1134 (attributed 1027, open 45, synthesis 60, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/p056-after.phext (3811147 bytes, xxh64 77c0c6341c1e3f4d) — 1743 scrolls, 1743 entries; counts: True 582 (stipulation 448, verified 134); False 2 (refuted 2); Unknown 1152 (attributed 1044, open 46, synthesis 60, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 20 additions, 0 legal transitions, 1723 unchanged
+verdict: ACCURATE
+assumptions: none
+preserve exit: 0
+=== ARITH ===
+before (/home/wbic16/p056-before.phext):
+  scrolls: 1723
+  entries: 1723
+  by status: True 580, False 2, Unknown 1134, Fiction 7
+  by basis: stipulation 448, verified 132, refuted 2, attributed 1027, open 45, synthesis 60, estimate 2, construction 7
+  concepts: 745
+after (/home/wbic16/p056-after.phext):
+  scrolls: 1743
+  entries: 1743
+  by status: True 582, False 2, Unknown 1152, Fiction 7
+  by basis: stipulation 448, verified 134, refuted 2, attributed 1044, open 46, synthesis 60, estimate 2, construction 7
+  concepts: 756
+delta:
+  additions: 20
+  deletions: 0
+  transitions: 0
+  new concepts: 11 / 756 — NI = 0.0146

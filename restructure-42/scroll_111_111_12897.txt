@@ -1,0 +1,34 @@
+# 1.2.897 — the ponder time
+
+Adaptive computation time's own
+name for what per-position halting
+(1.2.896) spends: the number of
+depth steps a single position
+consumes before it halts — its
+ponder time. Paper 076 makes the
+quantity do analytic work. On the
+bAbI stories, the mean ponder time
+over positions grows with the
+reasoning the story demands: 2.3
+steps (plus or minus 0.8) for
+questions needing one supporting
+fact, 3.1 (plus or minus 1.1) for
+two, 3.8 (plus or minus 2.2) for
+three — the model's spent depth
+reading the task's depth back to
+the examiner. On LAMBADA the
+halting model's mean ponder time
+is 8.2 steps (plus or minus 2.1),
+against which the work prices its
+fixed-step controls at six, eight
+and nine steps. The ponder time is
+thus the first per-symbol
+difficulty reading in this line:
+a depth assigned by the run
+itself, position by position,
+which an examiner can average,
+histogram, and compare against
+the task's own structure. Whether
+it reads difficulty or merely
+length and distraction is Q342.
+(Paper 076, Chapter 94.)

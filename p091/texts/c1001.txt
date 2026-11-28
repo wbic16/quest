@@ -1,0 +1,35 @@
+# 1.2.1001 — The graded pieces over a Bruhat cell
+
+The work's computation of what a
+single cell contributes (Section 4).
+Fix a Bruhat cell C(w), identified
+with an open subset of N, and write
+E_w for the fibre of the induced
+bundle at the cell's base point.
+Lemma 4.2: the tempered distributions
+supported on the cell are a tensor
+product, T(C(w), E) = T(N cap U^w)
+tensor E_w^*, the cell's own
+distribution space against the dual
+fibre. Lemma 4.3 refines it by the
+transversal degree of 1.2.998: the
+p-th graded piece is Gr_p T(C(w), E)
+= L_p(w) tensor_{R(C(w))} S(C(w))'
+tensor E_w^*, a U(p)-module
+isomorphism, where L_p(w) is the
+space of polynomial densities of
+transversal degree p along the cell
+and R(C(w)) the ring of regular
+functions on it. Lemma 4.4 closes the
+form: L_p(w) itself carries a finite
+filtration, N-equivariant, whose
+graded pieces are copies of R(C(w))
+— so each cell's contribution is
+built, finitely many layers deep,
+from the cell's own function ring and
+its Schwartz dual. The vanishing
+theorems of 1.2.1002 are proved on
+exactly these pieces: the homology
+of a graded piece is the homology of
+a tensor product over the cell.
+(Paper 089, Chapter 107.)

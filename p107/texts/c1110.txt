@@ -1,0 +1,26 @@
+Concept: the block-causal latent
+prior — Paper 102's prior
+factorization: the latent sequence
+is split into blocks and the prior
+factorizes block-causally,
+p_psi(z_0) = p(z_0^(1)) prod_b
+p(z_0^(b) | z_0^(<b)) (3.3), so
+dependence across blocks is causal
+while formation within a block is
+parallel. A DiT parameterizes the
+vector field; its visible set for
+block b is the stop-gradient clean
+history plus the current noisy
+block (3.17), enforcing
+bidirectional attention inside the
+block and causal dependence across
+blocks. The field is learned by
+conditional flow matching (3.7) —
+flow matching stands as the prior's
+solver, not the model's definition
+— inside a stage-2 objective that
+keeps the VAE trainable under a
+reference-encoder KL that
+suppresses latent drift (3.18).
+Source: Paper 102. NEW in Paper
+102.

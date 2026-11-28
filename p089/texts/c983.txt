@@ -1,0 +1,45 @@
+# 1.2.983 — The filtration of supported generalized sections
+
+The devissage itself (Section 5.5),
+and the exact pair of statements
+Chapter 54 spends for its
+Borel-lemma facts, exhaustivity
+included: '[AG08, Lemma 5.5.3 and
+Corollary 5.5.4]'. Let Z be a closed
+Nash submanifold of M with normal
+bundle N and conormal bundle CN. For
+each i, differentiation i times in
+the normal directions — the i-th
+transversal derivative — maps the
+supported generalized sections onto
+the Schwartz sections of the i-th
+symmetric power of the conormal
+bundle: every member of
+S(Z, S^i(CN)) is the i-th
+transversal derivative of a
+supported generalized section
+(Lemma 5.5.3). Hence
+the space G(M, E)_Z of generalized
+sections supported on Z is filtered
+by transversal degree, and the
+filtration's factors are generalized
+sections on Z itself, twisted:
+gr_i is G(Z, E|_Z tensor S^i(N_Z^M)
+tensor D_M|_Z tensor D_Z*)
+(Corollary 5.5.4) — a supported
+generalized section is, degree by
+degree, an ordinary generalized
+section of the submanifold carrying
+a polynomial in the normal
+directions. The corollary is the
+Borel lemma of this theory: jets
+across Z are exhausted by the
+filtration, no transversal order is
+skipped and none is missing, which
+is precisely the exhaustivity the
+citing chapter imports. The work's
+Remark 5.4.5 records that the
+corollary appeared in a similar
+form in Casselman's unpublished
+work on the Bruhat filtration
+(Q393). (Paper 087, Chapter 105.)

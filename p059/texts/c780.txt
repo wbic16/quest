@@ -1,0 +1,34 @@
+# 1.2.780 — the quality gap inside CFG
+
+The paper's reinterpretation of
+classifier-free guidance (Paper 059,
+Section 3). CFG's celebrated image-
+quality effect is not, on this
+reading, the class-likelihood boost
+its form suggests. The unconditional
+denoiser faces the harder task — all
+classes at once, on a small slice of
+the training budget — and attains a
+worse fit: the paper's example
+stands at FID 11.67 unconditional
+against 2.56 conditional for the
+same EDM2-S network. The guidance
+ratio therefore divides the sharp
+conditional density by a more
+spread-out one, and its gradient
+points inward toward the manifold
+for the same reason autoguidance's
+difference does (1.2.778): CFG has
+been running a quality contrast all
+along, with the class contrast
+riding on it and taxing it — mode
+dropping, skewed compositions,
+canonical templates. CFG, re-read,
+is an adaptive truncation that
+identifies under-fit samples and
+pushes them toward better ones,
+overshooting as it goes. The
+reinterpretation is the diagnosis
+autoguidance (1.2.776) is the cure
+for: keep the quality gap, drop the
+task gap. (Paper 059, Chapter 77.)

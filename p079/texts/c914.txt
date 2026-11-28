@@ -1,0 +1,33 @@
+# 1.2.914 — the loop as a dynamical system
+
+The recasting by which a middle-looped
+model's forward pass is written exactly
+as a nonlinear time-variant dynamical
+system over the residual stream:
+h_{t+1} = Āh_t + B̄e + R̄(h_t, e), where
+Ā carries the state's own continuation,
+B̄ the input's injection, and R̄
+everything the transformer blocks do
+nonlinearly. Drop R̄ and the system is
+a discrete linear time-invariant one,
+whose fate is read off a single number,
+the spectral norm of Ā: below one,
+stable; at one, marginal; above one,
+explosive. Under the lens the family's
+two injection forms sort themselves —
+addition is the identity, Ā = I,
+marginally stable; concatenation an
+unconstrained learned matrix, its norm
+free to grow — and the trained record
+agrees: divergent runs are found to
+have learned ρ(Ā) ≥ 1, convergent runs
+to sit below it. The lens is the
+contribution: instability stops being
+a training anecdote and becomes a
+property of two matrices, checkable in
+advance of any run. Distinct from the
+recurrent trajectory (1.2.524), which
+is the object the lens is pointed at,
+and from the negative diagonal
+(1.2.915), the construction the lens
+prescribes. (Paper 079, Chapter 97.)

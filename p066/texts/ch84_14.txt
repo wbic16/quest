@@ -1,0 +1,122 @@
+# 84.1.4 — Caveats
+
+The paper's two commercial
+percentages do not recompute. The
+text gives ChatGPT a 12.6 percent
+reduction and GPT-4 a 13.1 percent
+reduction; under the convention
+that recomputes the three open
+models' percentages exactly — the
+relative drop of the greedy pass
+rate — ChatGPT's drop is 13.4 and
+GPT-4's is 13.8 (84.1.3). No other
+column pairing in Table 3 yields
+the printed pair either. The two
+models whose scores the field
+quotes most are the two whose
+printed drops the table cannot
+support; the numbers stand as
+printed, attributed, and flagged.
+
+The headline maxima do not
+recompute from the printed table
+under any reading the desk tried.
+The abstract and text claim drops
+of up to 23.1, 19.3, 24.9 and 28.9
+percent at the four pass@k values;
+the maxima over Table 3's printed
+cells, read as relative drops from
+the base value, are 23.3, 21.0,
+23.7 and 24.7; read against the
+augmented value they are larger
+still, and read as point
+differences smaller. The printed
+maxima presumably come from
+unrounded sample-level data the
+desk does not hold — the samples
+are the work's to publish and are
+not in the held artifact — so the
+claim stands attributed, with the
+readings named.
+
+The paper's prose disagrees with
+its own Table 2 once, plainly: the
+reduction section prices HumanEval+
+at an average of 774.8 tests, where
+the table prints 764.1 and the
+artifact recomputes 764.09 in both
+held states. A single digit's
+difference, and the artifact sides
+with the table.
+
+The contract count disagrees with
+the artifact at both bracketing
+states. The paper prints 83 of 164
+tasks annotated with hand-crafted
+contracts; both held dataset
+states carry marked contract
+assertions in all 164 rows
+(84.1.3). Either the annotation
+was completed after the count was
+taken — and the earlier state the
+count describes is not among the
+states the desk can hold — or the
+printed count names a narrower
+thing than the artifact's field.
+The filing records the artifact's
+count and the paper's, and does
+not reconcile them.
+
+The distilled suite has drifted
+from its printed row. Table 2
+prints the mini suite at an
+average of 16.1 tests and a
+maximum of 110; both held mini
+states recompute an average of
+16.34 and a maximum of 109, their
+median and minimum exact. A
+reduction is a function of the
+samples it was distilled against,
+and those are not held; the drift
+is the expected kind, recorded
+because the book prices this
+artifact's claims by its rows.
+
+And the artifact is alive under a
+fixed name. Between the two held
+states — six weeks apart, either
+side of the version of record —
+one task loses two of its added
+inputs and another task's
+canonical solution is rewritten,
+while every printed statistic
+stands unchanged to its precision.
+A score cited against 'HumanEval+'
+without a dataset version is a
+score against a moving table:
+Q298's question, met again in
+miniature, in the artifact this
+filing could hold twice.
+
+Smaller print, recorded: the
+paper's own headline numbers were
+revised at every version — the
+first version's abstract claims
+81x tests, 14 models and a 15.1
+percent average drop; the second,
+81x and 19 models; the filed
+version, 80x, 26 models and drops
+of up to 19.3-28.9 percent. The
+byline's footnote reads 'Equal
+contribution. Author ordering is
+decided by Nigiri' — the order of
+the first two names is a ritual's
+output, recorded as printed. And
+the commercial rows of Table 3
+are thinner than the open rows:
+GPT-4 stands on greedy decoding
+alone, one sample per task, and
+ChatGPT on greedy plus a single
+temperature, by the paper's own
+setup — the two most-quoted rows
+are the two least-sampled.

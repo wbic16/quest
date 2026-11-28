@@ -1,0 +1,27 @@
+Foundation: an explicit Runge-Kutta
+method. A scheme for integrating an
+ordinary differential equation
+dx/dt = F(x) when only evaluations of F
+are available: from the current point, F
+is evaluated at s carefully chosen
+intermediate points (the stages), and
+the step is a weighted average of those
+evaluations, the weights and stage
+points given by the scheme's tableau.
+Forward Euler is the one-stage case — a
+single evaluation, the step taken whole.
+Higher-stage schemes buy accuracy per
+step when F is smooth, at s evaluations
+per step; 'explicit' means each stage
+depends only on stages already computed,
+never on the step's own result. Paper
+040's wrapper states its looping
+strategies in this vocabulary: damped
+sub-stepping (1.2.551) is Euler on a
+finer grid, and its shipped strategy is
+a three-stage scheme whose tableau is
+chosen so the result blends the one-pass
+output with the refined endpoint
+(1.2.552). Source: the definition as
+Paper 040 uses it (its Section 2.3 and
+Appendix B.2).

@@ -1,0 +1,25 @@
+# 1.2.723 — layer noise
+
+Task-irrelevant interference carried
+upward through a network's depth:
+attention settled on tokens the task
+does not need, read at each layer as
+the entropy of that layer's readout —
+high in the shallows (about ten, in
+the paper's cases), low at the final
+layer (about one) — and accumulating
+as it propagates, so the final layer
+hesitates between candidates its own
+depth had already separated. The
+paper extends a head-level observation
+(noise suppressed by subtracting
+attention distributions across heads)
+to the vertical axis: the noise has an
+address in depth, which is what makes
+it subtractable (1.2.722). Noise here
+is a property of a layer's readout on
+an input, not of the layer alone: the
+same shallow layer is quiet on an easy
+input, which is why no fixed layer can
+be the contrast for all inputs
+(1.2.724).

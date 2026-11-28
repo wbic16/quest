@@ -1,0 +1,52 @@
+=== check_answers.py ===
+PASS rows total 30: got 30, key 30
+PASS columns exact: got ['answer', 'id', 'problem', 'solution', 'url', 'year'], key ['answer', 'id', 'problem', 'solution', 'url', 'year']
+PASS ids 60..89 contiguous: got [60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89], key [60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89]
+PASS sittings 15 + 15 in order: got ['I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II'], key ['I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II', 'II']
+PASS all 30 answers bare integers in [0,999]: got 30, key 30
+PASS zero-padded answers (025,073,023,045,033,080,055): got 7, key 7
+PASS all rows carry a solution: got 30, key 30
+PASS all urls AoPS: got 30, key 30
+PASS all years 2024: got {'2024'}, key {'2024'}
+PASS duplicate answer within 2024 (104 twice): got [104], key [104]
+PASS answers shared with 2025 key: got [104, 113, 204, 468], key [104, 113, 204, 468]
+PASS I-1: got 204, key 204
+PASS I-3: got 371, key 371
+PASS I-5 (least m for p=17): got 110, key 110
+PASS I-8 (xy, solution exists): got 25, key 25
+PASS I-9: got 809, key 809
+PASS I-10: got 116, key 116
+PASS I-11 (CE = 107 - e): got 104, key 104
+PASS I-12: got 294, key 294
+PASS I-13: got 540, key 540
+PASS I-14 (inradius m+n): got 197, key 197
+PASS I-15 (infimum of BD^2): got 480, key 480
+PASS II-1: got 73, key 73
+PASS II-3: got 601, key 601
+PASS II-5 (mod 1000): got 321, key 321
+PASS II-6 (least b, count=15): got 211, key 211
+PASS II-8 (unique sum of squares): got [236], key [236]
+PASS II-9: got 45, key 45
+PASS II-10: got 33, key 33
+PASS II-12: got 55, key 55
+PASS II-13 (Q+R for N=5694): got 699, key 699
+PASS II-15: got 902, key 902
+PASS I-7 (r^2 = p/q): got 721, key 721
+PASS II-2 (AB*AC): got 468, key 468
+PASS II-4 (OC^2 = p/q): got 23, key 23
+
+35/35 checks pass in part 1
+=== check_answers2.py ===
+PASS I-2 (AP = m/n): got 113, key 113
+PASS I-6 (m+n+p): got 104, key 104
+PASS II-14 (ri - ro = m/n): got 127, key 127
+   II-11 angles beta=0.923122 gamma=1.650046, s from each side: 80.0000 80.0000 80.0000
+PASS II-11 (side length): got 80, key 80
+   I-4: sign changes 384, endpoints 1, isolated tangencies 0, cross-check 385
+PASS I-4: got 385, key 385
+
+5/5 checks pass in part 2 (II-7 runs separately)
+=== check_answers3.py ===
+distinct lines through vertex pairs: 66 in 12 directions
+rectangles: 315
+PASS II-7: got 315, key 315

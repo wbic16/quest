@@ -1,0 +1,15 @@
+Foundation: p-adic numbers
+For a prime p — a whole number divisible only by 1 and
+itself — the p-adic numbers Q_p are the completion of the
+rationals in the p-adic measure of size, where a number is
+small when a high power of p divides it. Every p-adic
+number is an infinite series a_0 + a_1 p + a_2 p^2 + ...
+with digits in 0..p-1, possibly with finitely many
+negative powers first; Q_p is a field, and its integers
+Z_p are the series with no negative powers. A prime of a
+curve's bad reduction, an auxiliary prime of good
+reduction, and the whole linear algebra of Paper 025 —
+Tate modules, Iwasawa algebras, fundamental groups — live
+over Q_p and Z_p.
+Builds on: limit.
+Source: Paper 025.

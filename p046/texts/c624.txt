@@ -1,0 +1,22 @@
+Concept: context-prediction fusion.
+Paper 046's construction of a latent
+step: the input embedding fed back for
+a latent token is neither the previous
+hidden state alone (the raw recurrence,
+which mismatches the input space,
+1.2.630) nor the probability-weighted
+vocabulary embedding alone (which
+discards context), but a convex blend
+of the two — e_fusion = alpha * h +
+(1 - alpha) * e_pred, with alpha = 0.6
+in the paper's runs — the hidden state
+read at a chosen layer supplying the
+contextual history, the predictive
+component (1.2.625) supplying the
+semantic guidance of the model's own
+next-token distribution. The fusion is
+the paper's answer to the question its
+preliminaries pose as a mapping Phi:
+what a latent step should be made of.
+Builds on 1.2.524 and 1.2.625. Source:
+Paper 046, Sections 3.2 and 4.3.

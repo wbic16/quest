@@ -1,0 +1,56 @@
+# 90.1.4 — Caveats (Paper 072)
+
+The chapter's evidence stands
+under six caveats, each stated
+by the work itself or found by
+the house check (90.1.3).
+First, the headline claims are
+figure-borne: the work's central
+comparison — a 6B generator under
+verification against a finetuned
+175B generator — and every solve
+rate the work is cited for stand
+in figures, with no number in the
+text; they are filed attributed,
+not verified, because there is
+nothing printed to recompute.
+Second, the largest model's
+verification result is a single
+run: Figure 5's caption states
+that the 175B verification curve
+was run once, where the other
+sizes are means over three runs
+with standard deviations.
+Third, the scaling extrapolation
+is self-labelled naive: the claim
+that eighty percent solve rates
+want a 10^16-parameter model
+rests on a log-linear fit the
+work itself calls a naive
+extrapolation.
+Fourth, every reported number
+ran on a buggy calculator: the
+work's Appendix C discloses that
+its calculator mis-scored
+solutions using certain
+functions, that the effect is
+under one percent, and that
+fixing it improves verification
+by about one percent on the full
+set — the filed scores are the
+buggy instrument's.
+Fifth, the judge's labels bless
+false positives by construction:
+training labels come from final
+answers alone (1.2.872), so the
+verifier's education includes
+flawed reasoning with lucky
+answers, a defect the work names
+itself.
+Sixth, the budget is not uniform:
+the headline sampling budget is
+one hundred completions, but
+Figure 8(c)'s coverage curves
+were drawn at three hundred —
+declared in the note to Table 1,
+and easy to miss.

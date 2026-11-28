@@ -1,0 +1,45 @@
+# 120.2.1 — Synthesis [synthesis]: the path moved from the sample to the prior
+
+Read against the book, Paper 102
+relocates the diffusion path. The
+book's diffusion country was built
+on recovery: LaDiR's trajectory
+denoises a latent thought toward a
+clean one; the CFG founding's
+trajectory forms an image from
+noise; Plaid, named in this
+paper's own table, recovers
+token-aligned embeddings. Cola
+DLM's path does none of these —
+it transports a prior, from a base
+Gaussian to the learned
+distribution of a semantic latent,
+and text appears only afterwards,
+at the decoder. The bookkeeping
+consequence the paper itself
+draws is the ELBO's third term:
+prior matching becomes a named,
+separately owned job, and its
+quality is measurable apart from
+reconstruction. The theoretical
+consequence is the burden
+criterion: a latent model is not
+an autoregressive model with an
+extra part — it is a different
+risk decomposition, and it wins
+only where the data's global
+structure is cheap to carry
+(1.2.1114). The empirical
+consequence the paper is honest
+about: the two smoothnesses come
+apart (1.2.1115), so the class
+must be judged on generation, not
+likelihood. Filed as the cluster's
+extension because the construction
+keeps AV's arrangement — learned
+latent space, flow path, decodable
+blocks — while changing the path's
+object; the change itself is filed
+as 1.2.1108, where a future paper
+can cite it without reopening the
+cluster call.

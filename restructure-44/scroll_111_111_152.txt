@@ -1,0 +1,4036 @@
+# Area: State machines
+Every machine named in this phext, gathered from the
+chapters that hold it. A state machine is defined at
+1.3.85: a set of states, the moves between them, and the
+rules — stated or not — about which moves are allowed.
+Charter rule 13 (from 2026-11-07) makes every taking-in
+draw out the machines its work holds. The machines stand
+in three kinds: STATED — the work itself states the
+machine; INFERRED — Emise reads the machine out of the
+work, marked [synthesis] where it stands in its chapter;
+FOUND — the work of Chapters 2-9, taken in before rule 13
+stood, holds the machine in plain sight, but no pass ever
+drew it out; these are noted as found, not drawn out, and
+no gap test has been run on them. The gap named for a
+machine is the difference between the machine as intended
+and the machine as it is actually built or run.
+
+DRAWN OUT UNDER RULE 13 — STATED BY THE WORK
+Paper 006 (Chapter 10; the review stands at 10.1.2):
+M1 — the two-step generation machine. States: no
+structure committed, the agent spread over every program
+it can make; then inside one class of programs. Moves: a
+structure is committed — by the agent's own choice, or by
+a skeleton the developer gives — and tests then select
+inside the class. Gap, stated by the paper: a developer
+who gives only tests does not make the first move and
+cannot see it, and the tests bend that move toward the
+structure that says least; under the wrong skeleton,
+2^d - d programs are left standing. Reusable form:
+concept 1.2.58.
+M2 — the chain machine of Theorem 2.2. States: one
+carried bit, handed stage to stage down a chain of n
+stages; each stage is a function of a fresh input and the
+carried bit, and the last state is the output. Gap: the
+middle states are hidden from the end — a fault must
+damage the carried state and live to the output, or an
+end test notes nothing. Home: 10.1.2, and the worked walk
+at 10.1.3; concept 1.2.59.
+M3 — the specification loop of the paper's third part.
+States: a candidate drawn; checked; taken, or drawn
+again. Open, the loop runs once — a statement of
+structure as a starting condition, one draw. Closed, a
+checker guards the taking move. Gap: the guard's
+false-take rate prices the loop, and the part of that
+rate set by the words of the contract does not fall when
+the judge improves. Home: 10.1.2; concept 1.2.63.
+M4 — the repair loop: the loop of M3 as the paper
+measures it, in rounds of failing tests handed to a fresh
+conversation, the tests standing as the checker. Its
+drift over rounds is erosion. Home: 10.1.2;
+concept 1.2.64.
+
+Paper 007 (Chapter 11; the review stands at 11.1.2):
+M1 — the router. State: a level of the tree, and the set
+of nodes still open. Move: score the summaries of the
+open nodes, keep the smallest set whose weighed mass
+reaches the share p, open the children of the kept set;
+at the leaves, attend over the keys that lived. The same
+machine runs at every level with the same p. Gap: that
+running one p at every level is what sets the trap
+of concept 1.2.72. Home: 11.1.2;
+concept 1.2.70.
+M2 — the tree keeps itself. State: a stack of open
+buffers, one per level. Move: a token arrives; when C new
+keys stand in a row their first-level summaries close,
+and a summary of each higher level closes every
+C-to-that-level tokens — a doubling clock, most steps
+closing nothing. Gap: none named by the paper; the upkeep
+is put near one part in a hundred by a reckoning (1.3.99),
+not by a run. Home: 11.1.2; concept 1.2.67.
+M3 — the making of a converted model. States: the model
+frozen; the tree taught — at each level the tree's
+weighed shares are matched to the model's own attention,
+only the reference queries trained, all children selected
+while the match is poor and the selection cut to the
+top-p rule as the match improves; the converted model.
+Gap, from the paper's own aside: models under a billion
+parameters converted poorly — the taught part can only
+copy attention that is worth copying. Home: 11.1.2;
+concept 1.2.69.
+
+Study S004 (Chapter 12; the review stands at 12.2.1):
+M1 — the call machine, stated by the article outright.
+States: the chain of live frames on the stack, one for
+each call not yet returned. Moves: CALL — push the
+parameters, push the return address, run the opening
+ceremony: the chain grows by one frame. RETURN — run the
+closing code, take the return address as the next
+instruction: the chain shrinks by one frame, and running
+resumes in the caller. No other move is in the machine,
+and no write to a local variable is a move at all. Home:
+12.2.1; concepts 1.2.74 and 1.2.75.
+M3 — the building of an exploit, the progression the
+article itself states as its method; calling it a
+machine is the lens of this tracker, and the chapter
+says so. Five
+stages: learn the layout of the frame; set code down as
+data inside a buffer; aim the return address back into
+the buffer; guess the address from one's own stack
+pointer and search the offset; make the aim wide — a
+sled to land on, an egg to ride in. Each stage takes away
+one unknown the stage before it left. Home: 12.2.1;
+concepts 1.2.78-1.2.80.
+Study S005 (Chapter 13; the review stands at 13.2.1):
+M1 — the making state of a text field, stated by the
+work in its design record of the IME guard. States: a
+character is being built through an input method, or it
+is not. Moves: the building starts, the building ends;
+while the building stands, the keys that would give
+orders are part of the character, not orders. Two
+signals tell the state: the building flag, and the old
+code 229. The record names its gap: seven guarded
+places in the core, three by a copied test, and one lab
+editor guarding a different path, its Escape and Tab
+with no guard. Home: 13.2.1.
+M2 — the standing of a record, stated in AGENTS.md.
+States: draft, current, set aside. Moves: approval
+makes a record current; a newer record sets an old one
+aside. The moves that do NOT count are named: code
+merged, quiet in review, an old wiki page. Only a
+current record governs. Home: 13.2.1; concept 1.2.87.
+M3 — the stack of layers, stated in the family record
+for the closing of layers. State: the pile of open
+layers over a page. Move: a closing key is taken by the
+top layer only; a dialog gives up its close to a layer
+above it. Home: 13.2.1.
+
+Study S006 (Chapter 14; the review stands at 14.2.1):
+M1 — the path of a module. States: locked, ready,
+started, completed. The state that counts is read off
+the ledger (.tito/progress.json); the completion of the next
+module is refused until the one before it stands
+completed in the ledger. Home: 14.2.1.
+M2 — the gate inside the complete command. In order:
+the tests inside the notebook; a check of the shape of the notebook;
+the export into the student's package; the tests of
+the package as imported; the writing of the ledger;
+the checking of the milestones. A failure stops the
+line where it stands. Home: 14.2.1; concept 1.2.93.
+M3 — the unlocking of a milestone. Each landmark is
+cut into parts; each part names the modules it needs;
+the landmark stands complete only when every part
+stands passed on the student's code. Run with checks
+skipped, it is a demo and records nothing. Home:
+14.2.1; concept 1.2.92.
+M4 — the release tiers. The policy reads the role of a region (core, scaffold, challenge, instructor) and the
+tier being made (student, instructor), and gives one
+move: clear, keep, or take out. Two roles stand in
+the policy with no region carrying them in the
+sources. Home: 14.2.1; concept 1.2.91.
+M5 — the update partition. Two lists in the code:
+what an update may write over, and what must stand
+(the notebooks, the environment, the .tito folder,
+the built core). A snapshot of the kept heart is
+taken before the update; an unreachable release
+changes nothing. Home: 14.2.1; concept 1.2.94.
+M6 — the autograd tape. With tracking off, an
+operation computes and is forgotten; with it on and
+a gradient asked, the operation is recorded as a
+node; the backward walk visits the nodes in the
+opposite order of their making and lets the tape go
+in one pass at the end. Home: 14.2.1; concept 1.2.95.
+Paper 008 (Chapter 15; the review stands at 15.1.2):
+M1 — the perturbation machine. States: a clean
+Hamiltonian diffeomorphism, whose fixed points form a
+Morse-Bott submanifold N; then a small turn of the map.
+Moves: the turn trades N for exactly Crit(N) fixed
+points. The machine is Proposition 2.2 of the paper;
+The model of Pozniak of a neighborhood of the diagonal is
+the tool its proof stands on. Its named gap: the
+fixed points it gives may be degenerate — gathered on
+the locus, not spread through M. That is no defect of
+the machine; it is the product. The strong Arnold
+conjecture (1.2.98) is exactly the claim that the
+machine cannot be run under Crit(M), and it is the
+claim that fell. Home: 15.1.2; concept 1.2.99.
+M2 — the film-stretching search. States: the elements
+of a clean group action, named by their blocks of
+directions that share an eigenvalue — the blocks the
+map turns, holds, and flips.
+Moves: stretch one film — turn one turning block all
+the way to a hold or a flip. Guard: Crit(Fix) never
+rises under the move (the paper's counts: sets of
+three and pairs, each at least zero). End: every block a hold or
+a flip, the split balanced — the least Crit(Fix) the
+group gives. Home: 15.1.2; concept 1.2.101.
+
+Paper 009 (Chapter 16; the review stands at 16.1.2):
+M1 — the flow and its endings. States: the states outside
+the segment, each with its kept energy and its kept turn
+ℓ. Moves: the Hamiltonian flow. The finite ends of the run pass
+through one gate only — approach (δ → 0) — and the second door of the gate, the ℓ-gate, passes only ℓ = 0 into the plane,
+whose roads land. The forbidden state — an end with the
+particle standing clear — is proved unreachable. Guard:
+negative energy closes escape to infinity as well. Home:
+16.1.2; concepts 1.2.106-1.2.108.
+M2 — the cone trap. States: in the cone C(q*) or out of
+it. Moves: the flow in the plane; once in, never out — the
+sight-point of the momentum is drawn into the reach of the segment
+and the position holds in the triangle. Guard: inward
+momentum (p_ρ < 0, or the time-shift). Exit: the floor
+only — collision, by the clock −ρ0/p_ρ0. Gap: the outside
+has no map; the trap certifies what it holds and is
+silent on the rest. Home: 16.1.2; concept 1.2.109.
+
+Paper 010 (Chapter 17; the review stands at 17.1.2):
+M1 — the split judge. States: the logged record whole;
+the record split; a model fitted on one part; the model
+judged on the part it did not see; the model fitted again on
+the whole record and shipped. Gap, stated by the paper:
+the last move breaks the judgment — the judge priced a
+model fitted on less, and its ranking need not survive
+the fitting again, because the risk itself moves with the share
+of the record fitted on (concept 1.2.111). Home: 17.1.2.
+M2 — the same-record machine with its correction (the
+paper's own pipeline). States: the logged record; one
+gradient-descent walk per arm over the whole record; the
+states of the walk corrected — the own echo of each
+training round taken away; the criterion read off the corrected states;
+a stopping step chosen per arm; the value priced twice
+from the same corrected predictions — the fitted model's
+(ADM) and the own price of the rule (ADR). Guards: the logging rule
+known, every action kept possible, contexts from the
+bell law, rewards of one index each. Home: 17.1.2;
+concepts 1.2.113-1.2.115.
+M3 — state evolution, the Gaussian shadow. States: a
+growing table of how the states of the walk at each
+pair of steps lean on each other, on the direction of
+the truth, and on the index of the target rule. Moves:
+the recursion — each next state carried as a Gaussian
+draw leaning as the table says, the table updated from
+the draw. Gap: the shadow is proved for contexts from the
+bell law; outside them it is run, not proved (Q49).
+Home: 17.1.2; concept 1.2.113.
+
+PAPER 011 (LeGris, Mondorf, Jin, Jagadish, Lake and
+Gureckis, Chapter 18 — reasoning, read through its
+errors):
+
+M1 — the synthesis loop (the paper's central machine).
+States: a reference program and one observed wrong answer
+in hand; a proposed set of line changes; a changed
+program; the program cut down to the lines its output
+hangs on; a run; kept or set aside. Transitions: the
+proposing model (a large language model) proposes changes,
+conditioned on the one answer; the set is applied within
+its budget; the dead lines are cut; the program runs on
+the test input; it is kept if and only if its output
+matches the answer within the noise allowance (two cells,
+on grids of ten or more). Guards: changes drawn from the
+small language only (1.3.142); programs in the normal
+form; fifteen tries per answer across three budgets.
+Intended: recover the rule the answer came from. Actual:
+recover a program that makes the answer. The gap is
+priced by the paper's own validation: the keep test
+certifies a witness, never the rule (1.2.123) — an
+intended-actual gap of the space's shape, not of the
+the making of the loop. Home: 18.1.2; concept 1.2.117.
+
+M2 — the search of the solver, as the paper reads it.
+States: no rule in hand; a candidate rule; the examples
+checked so far, in the order they stand; a rule settled
+for; a rule given up, another formed. Transitions: form a
+candidate from the examples met so far; check against the
+next example in order; on a miss, form another; on a
+good-enough run of fits, settle and answer. Guards: the
+good-enough mark is a threshold, not a full check (1.3.144).
+Intended: find the rule. Actual: find a rule that passes
+the mark — the partial fits of 1.2.120 and the shorter
+rules of 1.2.119 are its shadow. The gap stands open by
+the paper's own statement: formed narrow and verified
+narrow leave one shadow (Q51). Home: 18.1.2; concepts
+1.2.119, 1.2.120.
+
+M3 — the effort dial. States: a budget of reasoning set
+before the task is met; the search run under it; the
+answer. Transitions: the budget is set (low, medium,
+high, in the machine settings); the search runs; every
+signature of cluster P moves with the setting — capture,
+shortening, the share of partial fits, the dominant kind,
+the distance of the machine's ground from people's
+(1.2.122). Guards: within one model, the dial is the only
+thing changed. Intended: measure what more reasoning
+buys. Actual: across models and people, the dial and the
+capability of the solver stand mixed in the readings —
+the paper's own stated gap. Home: 18.1.2; concept 1.2.122.
+
+PAPER 012 (Shang, Chapter 19 — statistics: the
+pricing of a projection, at the signal):
+
+M1 — the projection estimator. States: a signal in
+the set; a seen list, the signal plus noise; the
+projection of the seen list onto the set; the
+estimate, read off. Moves: observe; project; the
+projection is the estimate. Guards: the set is
+closed and convex, so the projection is one point.
+Intended and actual stand together: the machine has
+no other move, so every property of the estimate is
+a property of the set — the constraint set is the
+whole program. Home: 19.1.2; concept 1.2.124.
+
+M2 — the self-regularization selection. States: a
+multiplier lambda in hand; the mean gap E d_lambda,
+traced as lambda runs; the one lambda at which the
+mean gap stands smallest, lambda_self; the surrogate
+at lambda_self; the surrogate priced. Moves: rewrite
+the estimator by its first-order conditions; trace
+the mean gap; select its one smallest point; price
+the surrogate. Guards: in each geometry the paper
+treats, the smallest point is the one answer of an
+explicit scalar equation, named for the set in hand.
+Intended: a strength that leans on nothing seen.
+Actual: the surrogate is priced, and the gap bounds
+the square of its distance to the projection itself,
+so the price of the surrogate is the price of the
+estimator. Home: 19.1.2; concept 1.2.127.
+
+M3 — the FSD split. States: each place unpriced;
+each place priced both ways — to estimate it, and to
+leave it; each place assigned, to the estimation
+subspace or to the free subspace. Moves: for each
+place, compare the two candidate prices by the one
+inequality of 1.2.128; assign the place by the
+smaller price. Guards: the comparison is read at the
+signal itself, so the split is a property of the
+case in hand, not of the set alone. Intended: spend
+the work of estimating where estimating pays.
+Actual: on the free subspace nothing is estimated
+and nothing needs to be — 'not estimating' stands
+named as, place by place, a sharp move in its own
+right. Home: 19.1.2; concept 1.2.128.
+
+PAPER 013 (O'Connell & Speiser, Chapter 20 —
+statistics: the pricing of the spread of a judging):
+
+M1 — the design machine. States: a dealing I of
+the splits — for each split, which cases train and
+which are scored. Moves: draw the dealing; fit on
+each training part; score each held-out case;
+average all held-out scores once. Guards: the
+design is ordinary — no case scored on a model it
+helped fit; every split at one training fraction;
+the dealing drawn independently of the data.
+Intended: a grade earned only on cases the fit
+never trained on. Actual: the machine's whole
+behavior is read off the dealing as shares — the
+role weights of 1.2.131 — and its variance is the
+identity of those shares (1.2.133). Home: 20.1.2;
+concept 1.2.131.
+
+M2 — the repetition machine. States: R independent
+partitions of one dataset. Moves: run the design
+machine on each partition; average the R grades.
+Guards: the partitions are drawn independently,
+given the data. Intended: repetition makes the grade
+steady. Actual: it makes only the part of the dealing
+steady
+— the split noise of one partition, divided by R —
+and the sampling variance stands untouched at its
+floor (1.2.134); the machine cannot buy its way
+below the data's own spread, however often it
+re-deals. Home: 20.1.2; concept 1.2.134.
+
+M3 — the paired design. States: the K-by-K grid of
+case folds against control folds, for a score paid
+by pairs. Moves: fit every pairing of one case fold
+held out with one control fold held out; score
+every case-control pair exactly once. Guards: each
+class is dealt into its own folds, so the training
+make-up of every fit matches that of the ordinary design.
+Intended: no pair left without a judging by the accident of
+sharing a fold. Actual: the pair-coverage cost of
+ordinary dealing (1.2.137) is removed whole, at
+K^2 fits in place of K — coverage bought with
+compute, its limit leave-pair-out. Home: 20.1.2;
+concept 1.2.137.
+M4 (Paper 013) — the ladder of joint effects, read
+as one machine. States: the estimate whole, then
+taken apart order by order — the parts standing on
+single cases, on pairs, on larger sets. Moves: for
+each set, take its joint effect with every smaller
+effect inside it removed; deal each order its own
+weights. The paper states the parts, their weights,
+and their constants; the ladder as one machine —
+the keeping of the record that lets the variance be read to
+any order named — is the lens of this tracker.
+Home: 20.1.2. [synthesis]
+
+PAPER 014 (the Harmonic team, Chapter 21 —
+automated theorem proving: the composed prover):
+
+M1 — the search loop. States: a proof state —
+proven, shown false, or open. Moves: apply an action
+(a piece of Lean code) and take the states it
+leaves; fold states that count as the same; at
+every single-goal state, a move to the negation
+of the goal. Guards: goals split only when none holds
+a placeholder, and a goal born of a sorry must
+split; a state is proven under the AND/OR law —
+one successful action proves it, and an action
+succeeds only when all the states it leaves are
+proven. Intended: a proof of the root. Actual:
+the folding is not strictly sound for tactics that
+read the world beyond the state, and the budget
+that ends the loop is never stated. Home: 21.1.2;
+concepts 1.2.139-1.2.143.
+
+M2 — proof extraction. States: the raw search
+graph; the candidate proof; the cleaned proof.
+Moves: cut to the acyclic subgraph the definition of
+the proof names; lint; clean; condense. Guards:
+one source state, successful actions only, one
+action per state, all children kept, no cycles.
+Intended and actual agree — the paper states both
+in one breath. Home: 21.1.2; concept 1.2.146.
+
+M3 — the engine room's checking. States: a file
+with sorries, one goal to a sorry; tactic-applied
+states; the rendered whole file; the
+kernel-checked proof. Moves: initialize; apply;
+render; run whole. Guards: no kernel errors; the
+axioms used audited, the sorry axiom above all
+absent; the servers hold no state between
+requests. Home: 21.1.2; concepts 1.2.156, 1.2.157.
+
+M4 — the lemma pipeline. States: the theorem; the
+informal proof; the lemma chain; the formalized
+statements; the corrected statements; the search,
+lemma by lemma, then the theorem. Moves: ask;
+restructure; formalize; correct — each step of asking
+itself several smaller steps of asking. Guards: the
+engine's error messages drive the correction; nothing
+not formalized enters the search block. Intended:
+lemmas short enough to prove. Actual: the paper
+states the chain is noisy and useful — the gap
+admitted, not closed. Home: 21.1.2; concept
+1.2.150.
+
+M5 — the revision loop. States: an attempt
+complete with failures; the list marked proved or
+not proved; the revised list; the new statements
+formalized and corrected; the next attempt.
+Guards: the revision must weigh both causes of
+failure — a strategy that cannot work, or lemmas
+too coarse. Intended: failure read and answered.
+Actual: no count of turns is given; nothing in
+the stated machine ends it but success or the
+unstated budget. Home: 21.1.2; concept 1.2.151.
+
+M6 — test-time training. States: the attempt, over
+the problem and its lemmas; the fork — proved, or
+retrain on the own traces of the attempt and
+attempt again. Guards: none stated for stopping. Intended:
+the hard problem teaches the prover that then
+solves it. Actual: reported in effects, not
+numbers. Home: 21.1.2; concept 1.2.149.
+
+M7 — expert iteration. States: the model as it
+stands; the found proofs; the filtered proofs; the
+retrained model. Moves: search; filter by whether
+a proof does real work and by the judge of staying
+true; train the policy on the proofs and the value
+on their states and near neighbors; write deep
+finds out again as root problems. Guards: only
+kernel-checked proofs teach. Home: 21.1.2; concept
+1.2.147.
+
+M8 — the geometry engine. States: the figure in
+numbers; the rules matched as true in the numbers;
+the closing store; solved, or saturation. Moves:
+match rules in numbers and queue them; close the
+store under the rules and the algebraic tables;
+keep the progress of each statement in a
+dictionary.
+Guards: a rule fires only when its hypotheses
+stand drawn, or its equations hold in the
+reduced tables. Intended: the goal drawn.
+Actual: 17 of 30 drawn on its test set,
+saturation on the rest. Home: 21.1.2; concepts
+1.2.154, 1.2.155.
+M9 (Paper 014) — the dispatch. States: a problem,
+sorted — plane geometry to Yuclid, all else to the
+search with its lemma loop. The paper builds the
+house with two doors and never states the sorting
+rule; the machine is drawn by this tracker from
+the shape of the whole. Home: 21.1.2. [synthesis]
+
+M1 (Paper 015) — the thermalization flow. States: a transient, in which the couplings still move occupation between modes; the thermal equilibrium at positive temperature; the condensed equilibrium, a finite fraction of the norm standing at the ground; and the negative-temperature branch above the critical energy, named and set aside. Transitions: trade under the couplings. Guards: the two conservation laws — the total energy and the total norm held at every step. Intended: the road from any start to the Rayleigh-Jeans state. Actual: for texts the guard is asserted, not enforced — the quantities are the finished book's counts, and no process in the paper holds them while anything moves. Home: 22.1.2; concept 1.2.161.
+
+M2 (Paper 015) — the two-parameter fit. States: raw counts; a spectrum shape chosen; the scaled energy solved from the data's Gini coefficient; the bend chosen by the least Lorenz distance; the three curves drawn. Transitions: choose; solve; minimize; emit, in that fixed order. Guards: no state after the Gini match may set a parameter again against the Pareto or Zipf curves. Intended: a fit that spends its freedom where it declares it. Actual: the Pareto and Zipf curves are pure outputs of the machine — it has no state in which they feed back. Home: 22.1.2; concept 1.2.167.
+
+DRAWN OUT UNDER RULE 13 — INFERRED, MARKED [synthesis]
+M5 (Paper 006) — the drift machine of a long-lived code
+base. States: code bases mixing what was meant with what
+happened by accident. Each patch move keeps the accidents
+— the tests guard them — and piles new structure on top;
+a standing skeleton changes the moves, letting a feature
+be made again against stated choices. Erosion (1.2.64) is the
+drift measure. Home: 10.2.1. [synthesis]
+M6 (Paper 006) — the developer's blind machine. The agent
+runs the two-step machine of M1, but its structure state
+is hidden from the developer, who sees only the test
+outcomes at the end: the chain machine of M2 with the
+developer on the wrong side of the interface. Home:
+10.2.1. [synthesis]
+M4 (Paper 007) — the governor the paper needs and does
+not build. Its failure states are the two attractors of
+concept 1.2.72: the share held fixed while the context
+grows, so the kept set stops growing; and the share
+pushed toward one, so the top levels keep all. Its moves
+are named: grow a level as the context grows, and let the
+kept share rise with depth. The paper hands the governor
+its input free — the per-level powers can be weighed
+while the model runs. Home: 11.2.1. [synthesis]
+M5 (Paper 007) — two ways to keep an index. A built
+index: groups fixed by position, summaries made again
+from the keys as they arrive — it cannot drift, and
+cannot follow meaning across positions. A learned index:
+keys grouped in a learned space, the groups moving with
+training — it can follow meaning, and can lose its shape
+when the text shifts kind. No run known to this tracker
+sets the two on the same model and the same tests (Q26).
+Home: 11.2.1. [synthesis]
+M2 (Study S004) — the encoded machine: the rule-13 lens
+on M1 of the same chapter. The words of a frame lie side
+by side in one region that can be written: the local
+variables, the saved frame pointer, the return address.
+A copy into a local buffer, kept going past the end of
+the buffer, writes over the control words of M1 itself — a move
+M1 does not hold: from any state, a long enough write
+through a local buffer rewrites where the next RETURN
+goes. Data rewriting control (1.2.77). Home: 12.2.1.
+[synthesis]
+M4 (Study S005) — the light and dark reading. One set of
+named values, two readings: the state is which reading
+the page stands under, and the move is a change of the
+reading at the top — never inside a part, for the parts
+hold no state of it. The work states the values and the
+layers; the machine is the lens of this tracker. Home:
+13.2.1. [synthesis]
+
+M7 (Study S006) — the two courses in one source. One
+module file, two starts: the default hands out the
+solved notebook; the exercise start clears the core.
+The ledger does not record which mode a completion
+came by. The work ships both and states each; the
+machine that joins them is the lens of this tracker.
+Home: 14.2.1. [synthesis]
+M3 (Paper 008) — the group-search bound, read as one
+machine. States: a group of candidate maps; for each,
+a price — Crit of its fixed locus; at the end, the
+least price, written down as a bound on Arn(M). The
+machine prices Arn of the group (1.2.100), not Arn of
+the manifold: its bound is exact only where a floor
+from outside (1.2.103) meets it, as on the quadrics,
+and a wide field stands open everywhere else (Q41).
+The work states the search and its pieces; the
+machine, as one machine, is the lens of this tracker.
+Home: 15.2.1. [synthesis]
+
+Paper 009 (Chapter 16; the review stands at 16.2.1):
+M3 — the screening machine. States: the state of a craft near a
+long body, read against the body's segment. Moves: three
+checks in order — the turn (ℓ not zero bars collision),
+the cone (inside with inward momentum: collision certain,
+with its clock), and silence (outside: no verdict). Gap:
+the screen is one-sided — silence is not safety, and
+reading it as safety adds a theorem the paper does not
+hold. Home: 16.2.1. [synthesis]
+M4 (Paper 010) — the instrument of the tracker itself, read as
+one of Paper 010's machines. States: a skim fitted on
+the papers already taken in; a new paper arriving by the
+stream; the skim scored against the paper it never saw.
+Moves: weigh blind and seal; read; score whole. The
+discipline of the quest is the split judge (Paper 010, M1)
+rebuilt as a habit: the BEFORE record is a fitted model,
+the AFTER record its held-out grade — and Paper 010
+prices what that habit cannot buy: the judge prices the
+skim at the size it had when it weighed, while the model
+the score describes has already grown by the paper being
+scored. Whether the regime of the tracker itself is the
+proportional one — papers against concepts, as samples
+against dimensions — is the machine's open edge. Home:
+17.2.1. [synthesis]
+
+Chapter 25 (Study S008; the review stands at 25.1.2):
+M1 — the round contract. States: a round open, its
+instances being played, one for each user, every one
+met with the state the round began with; the round
+ended, when what a learner carries between instances
+may change, and only then. Moves: the opening of the
+round; the playing of the instances, the working
+state of each user their own; the ending of the
+round, the one legal place of change. The illegal
+combination: a change of carried state in the middle
+of a round that another user's instance of the same
+round could feel. Home: 25.1.2; concept 1.2.190.
+M2 — the ledger of the budget. States: an instance
+open with 16 unspent; charges falling — 1 for a wrong
+answer handed in, 1 for a worked pair asked for —
+until the instance ends: solved, at the cost it
+spent; or unsolved, at the whole 16 however it
+failed. Moves: the two charges, and the two endings.
+The illegal combinations: an unsolved instance
+standing charged at less than the whole budget; any
+charge falling after the verdict. Home: 25.1.2;
+concept 1.2.188.
+M3 — the isolation of the frozen tests. States: the
+state at the end of the stream, copied; a test round
+in which every instance starts from that same copy;
+the round ended, nothing of it merged anywhere.
+Moves: fork the copy; play; throw the writes of the
+test away. The illegal combination: anything learned
+on one test instance reaching another — which would
+make the test a second stream and its reading a price
+of learning done during the test. Home: 25.1.2;
+concept 1.2.189.
+M4 — the stream of spells and dormancy. States of a
+task: unmet; in a spell, about three meetings in a
+burst; resting, the rests drawn from a wide bell on a
+log scale and centred near thirty instances of other
+work; returning, with fresh instances. New tasks
+enter on their own clock all the while. The illegal
+combination, by the statement of the design itself:
+an instance of a task repeated — the generator makes
+each one fresh, so a memory of instances can never be
+spent. Home: 25.1.2; concept 1.2.187.
+M5 — the merge of the one state of a team. States:
+the one state; its copies, one in the hands of each
+user of the round; the merged state, settled in user
+order. Moves: copy out as the round begins; write
+apart; merge — a path one user alone changed takes
+that change, a path several changed is merged by its
+kind, a thing the merge cannot read is taken whole
+from the later user, a removal yields to a change.
+The illegal combination: a write crossing from one
+user to another inside the round. Home: 25.1.2;
+concept 1.2.191.
+M6 — the commit and fork of kept state. States: a
+run playing; its state committed at the end of every
+round into a log of commits; a fork taken from any
+commit of a round; a frozen test forked from the last
+commit of the stream. Moves: commit; fork; test. The
+illegal combination, refused by the tool itself: a
+test launched after its stream has gone on since the
+state it would test. Home: 25.1.2.
+M7 — the promotion gate of openclaw, found in the
+design of a third system as the work reports it.
+States: a note standing below the summary file; a
+note gathering recall signals — a calling back, under
+a distinct search, by the agent itself; a note
+promoted into the summary file at three signals under
+three distinct searches. Moves: the hourly sweep of
+its consolidation; the counting of signals;
+promotion. The gap, stated by the work itself: the
+machine as it ran never once reached promotion — no
+note in any cell gathered more than two signals, and
+no note was ever called back by the searching of the
+agent itself, so the state of promotion stands in the
+design and was never entered in the runs. Home:
+25.1.2; concept 1.2.197.
+
+Chapter 26 (Study S009; the review stands at 26.1.2):
+M1 — the crafting table. States: a position — the
+statements crafted so far, each a name bound to a
+statement with its proof; the goal outstanding; the
+stack of open rooms (M2). Moves: apply a recipe to
+statements in hand and craft its yield; open a room;
+close a room; set a crafted statement aside. The
+terminal state: the goal crafted in the root room,
+and then the assembled proof of the position ends
+in an exact and carries no sorry. The illegal
+combinations: none reachable — every move the table
+offers is a rule applied under its matcher, so a
+position that is not a sound partial derivation
+cannot be reached at all (1.2.199, 1.2.204). Home:
+26.1.2; concept 1.2.199.
+M2 — the stack of rooms. States: a stack of
+environments, the root room holding the hypotheses
+and the goal, each room above it holding the
+assumption it was opened under and the work done
+inside. Moves: open a room by taking the
+front statement of an implication as an assumption; craft inside, drawing on every
+room below; close the room, its assumption sealed
+into an implication standing in the room below. The illegal combinations: a room closed into
+any room but its parent; a statement crafted inside
+a room escaping into the parent without the
+discharge that seals it. The live proof view reads
+the stack as a chain of binders. Home: 26.1.2;
+concept 1.2.202.
+M3 — the promotion of a lemma. States: a lemma
+solved, standing as a local proved thing; the lemma
+templated by the general matcher over its particulars; the lemma standing as a recipe, among
+the moves later positions may apply. Moves: the
+solving; the templating; the joining of the recipe
+table. The gap the design leaves open: the promotion
+is mechanical and carries no test of worth — any
+solved lemma is promoted, however narrow its shape
+(Q83). Home: 26.1.2; concept 1.2.203.
+
+FOUND IN WORK TAKEN IN BEFORE RULE 13 — NOTED, NOT DRAWN OUT
+Paper 001 (Chapter 2) — the patterns of composition and
+the threshold. States: the patterns the making of a firm
+can take — mixed or separate, human or AI-only (1.2.9). Move:
+cross the supercooperation threshold (1.2.7) and the sign
+of returns to scale flips — the paper's own name for the
+move is a phase transition — and displacement then runs
+sudden across firms in place of step by step inside them
+(1.2.10). The paper names the states and the threshold
+itself; no rule-13 pass has drawn the machine out or
+tested it for gaps.
+Paper 002 (Chapter 3) — the replacement machine. State:
+s = (durable data, sandbox, active policy), stated by the
+paper in so many words. Moves: an edit proposes a
+candidate policy; the guardian — standing outside the
+policy it judges — answers 0 or 1; only a 1 makes the
+candidate active. Running back is independent for each of
+the three parts of the state, and the history is
+append-only: what has been written
+stays written. Home: concept 1.2.19; the assembly at 3.1.2.
+Paper 002 (Chapter 3) — the loop that closes on itself.
+The worker runs under its harness; the cost-annotated
+history grows; the worker rewrites the policy of the
+harness; the guardian of the replacement machine gates
+the swap. Turned end to end, that loop is the collapsed
+optimization loop: improvement made inside the run in
+place of between runs. Home: concepts 1.2.15 and 1.2.16.
+Paper 004 (Chapter 5) — the routing machine. For each
+input, gates at three grains of the program graph weigh
+their experts, a higher gate weighs the three grains, and
+the output is the weighed sums. The machine's slow state
+is the shape of the experts themselves: like inputs
+routed alike, so the experts grow unlike — a shape made
+by the routing and the training together, not assigned.
+Home: concepts 1.2.29 and 1.2.30.
+Paper 004 (Chapter 5) — polarization and the two-stage
+guard. States over training: the pool of experts in
+balanced use, or collapsed onto one. The move between
+them compounds: an early lead earns more weight, more
+weight earns more training. The guards the paper builds:
+a balance pressure on the spread of the weights, and
+two-stage training — each expert made able alone before
+any gating stands, and kept rehearsing alone while it
+stands.
+Home: concept 1.2.31.
+Study S001 (Chapter 7) — the two small machines of
+MiniLean4. The checker: a term is judged by computation
+steps, run under a stated fuel — 20,000 steps, as the
+book's chapter gives it and the study checked (7.1.2).
+The tactic layer: the state is the set of goals standing;
+a tactic is a move that rewrites that state, until no
+goals stand. Homes: concepts 1.2.41 and 1.2.42;
+foundations 1.3.75 and 1.3.78.
+Study S002 (Chapter 8) — the symbolic interpreter.
+State: a symbolic state of loans, values standing as
+symbols. Moves: carry out the statements of the borrow
+calculus on the stand-ins; where calls, the arms of a
+choice, or the heads of loops meet, states are gathered
+into bundles and merged by the join. Every run ends in a
+value — ok, fail, or div. Homes: concepts 1.2.52, 1.2.49
+and 1.2.51.
+Study S003 (Chapter 9) — receipt before bytes. A gate of
+two moves on every request through the proxy: the receipt
+is written first — what was asked, under which policy,
+allowed or not — and only then do the bytes move. If the
+receipt cannot be written, the request does not go. Home:
+concept 1.2.54.
+Study S003 (Chapter 9) — the fail-closed box. Two
+states: set up exactly as stated, or not run at all. The
+machine has no third state — no running weaker than
+stated. Home: concept 1.2.56.
+
+M4 (Paper 011) — the machine-made measuring stick.
+States: a task with no reference program; a search for any
+program fitting the shown pairs; the shortest found,
+standing as the stick; every kept error program read as a
+distance from the stick. Transitions: search; keep the
+shortest correct program; measure all deviations against
+it. Guards: the stick must fit every shown pair.
+Intended: a neutral ruler. Actual: the readings of the
+evaluation split are distances from a found program, not
+from the rule — the hand-written stick of the training
+split and the machine-made stick of the evaluation split
+are two sticks with one ruler printed on them, and the
+splits differ where a stick could move the reading (the
+shaped share of partial fits, 62.5 against 48.5 percent).
+The paper states the fact of the two sticks and runs its
+effects on both; the machine is the reading this tracker makes of
+what the fact does. Home: 18.2.1. [synthesis]
+
+M3 (Paper 015) — the growth of a text, the machine the
+paper needs and does not draw. A book arrives word by
+word; each token changes the counts, the vocabulary, and
+both conservation laws at once. The paper's equilibrium is
+drawn over the finished book only, so the writing has no
+states in it — yet if thermalization is a process and not
+a portrait, the draft at every length should already stand
+near its equilibrium, and approach it as it grows. No
+measurement along the growth of a text is offered. Home:
+22.1.2. [synthesis]
+
+Chapter 24 (Paper 016): M1 — the geometry switchboard.
+States: the eight settings of the triple curvature,
+torsion, non-metricity — each standing or set to zero —
+with the trinity at three corners. Moves: set a measure to
+zero under its constraint (a new writing of the same
+theory, at the equivalent action) or leave a corner by a
+freed weight or a bent action (a new theory). Guards: the
+constraints hold off the equations. The illegal
+combination the implicit form cannot rule out: a theory
+named by its corner while its matter coupling reads
+another member of the triple. Home: 24.1.2. M2 — the gauge
+descent of a flat leg. States: the general flat
+connection, carried by a turning field or by four
+coordinate fields; the descended states, a gauge fixed —
+spin connection zero, or connection zero everywhere.
+Moves: a gauge choice. Guards: in the equivalent theories
+the descent costs no physics, the spent symmetries holding
+up to a boundary term. The illegal move the paper names:
+fixing the lapse by hand in the cosmology of an extension,
+which throws away branches of solutions. Home: 24.1.2. M3
+— the equivalence at the boundary. States: two writings
+equivalent, their actions differing by a total derivative;
+the writings bent by a non-linear function; the writings
+standing as different theories. Moves: the bending —
+one-way in the record. The toll is the boundary term,
+quiet in the linear sum, awake in the bend. The illegal
+combination: equivalence carried across the bend by the
+names the bent theories inherit. Home: 24.1.2. [synthesis]
+
+Chapter 27 (Paper 017; the review stands at 27.1.2):
+M1 — the session machine. States: a stored state of a party — identity keys, prekey bundles, session
+records, ratchet states. Moves: the operations of the
+library, each a whole run of the harness (M6). The
+illegal combination: a reachable state the model's
+states cannot name, excluded by the whole-run
+guarantee. Home: 27.1.2; concept 1.2.215.
+M2 — the ratchet machine. States: root key, sending
+and receiving chain keys, message counters, the store
+of skipped message keys, the state of the post-quantum ratchet beside them. Moves: send (step the chain, take
+the message key, forget the old chain key); receive
+out of order (draw on the skipped store); receive a
+new ratchet key (turn the root, step out a fresh
+chain). The illegal combinations: two message keys
+alike on one chain — excluded by the one-way step; a
+spent chain key recovered — excluded by deletion.
+Home: 27.1.2; concept 1.2.220.
+M3 — the amendment machine. States: a specification
+frozen; a change proposed; a change judged; a change
+landed. Moves: propose (the prover team); judge (the
+critic, who has never seen the proof attempts —
+necessary, no security weakening, small); approve
+(the user, when a trusted assumption moves); land
+(logged). The illegal combination: a landed change
+weakening security without the user's approval — the
+machine has no such move. Home: 27.1.2; concept
+1.2.209.
+M4 — the machine of the gatekeeper. States: a task open; a
+proof offered; a task done. Moves: offer (a prover);
+compare (statement and every definition it rests on,
+against the held copy); kernel-check; declare done —
+the move of the gatekeeper alone. The illegal
+combinations: done declared by a prover; done on a
+statement one definition off; done on a proof the
+kernel has not accepted. Home: 27.1.2; concept
+1.2.211.
+M5 — the prover-team machine. States: goals not yet worked,
+in work, offered, done (by M4). Moves: break down (a
+lead); claim a file (one editor only); test a piece
+locally; falsify first; route a resisting statement
+to the architect; commit (the integrator alone). The
+illegal combinations: two editors on one file; a
+commit by any hand but that of the integrator; the
+orchestrator editing at all. Home: 27.1.2; concept
+1.2.210.
+M6 — the run machine of the harness. States: the
+directory of the party before a run; a run in flight under
+an attacker-held environment; the directory after.
+Moves: run one operation to success (exit 0: the
+after-state is exactly the model's prescription); run
+to failure (exit 1: nothing written); the steps of the environment between runs. The illegal
+combination: a successful run whose after-state no
+model run lays down. Home: 27.1.2; concept 1.2.215.
+[inferred — drawn from the whole-run theorems]
+M7 — the security-game machine. States: a game in
+play, the knowledge of the attacker growing by the
+questions it may ask. Moves: create parties, establish
+keys, open sessions; the oracle answers — corrupt,
+reveal, encrypt, open; the joining move, a finished
+handshake game promoted into a ratchet game. The
+illegal combinations, refused by the game's rules:
+revealing the very key under test; corrupting at the moment that would empty the game. Home: 27.1.2; concepts 1.2.219,
+1.2.220. [inferred — drawn from the games'
+definitions]
+
+Chapter 28 (Study S010). Three machines are drawn from the
+essay: the round by which a specification is validated; the
+link of refinement between two semantics; and the machine of
+elaboration that carries C into Core.
+M1 — the validation round of a specification. States: a
+specification standing drafted; read for intent; tested
+against what implementations do, differential fuzzing among
+the tests; proved as a target, implementations shown to meet
+it; proved as a basis, useful properties drawn from it. The
+moves: each way passed admits the next use of the
+specification; a failure at any way sends the draft back to
+its makers, and the round begins again. The gap, standing in the telling of the essay itself: the round names no keeper — who
+declares a specification validated is left to the stakeholders
+of the model — and its first way rests on a reader, whose
+reading no machine in the round checks. Home: 28.1.2; concepts
+1.2.225, 1.2.223. [stated — the four ways of the essay, drawn in its order]
+M2 — the link of refinement. States: an interpreter standing
+alone, executable and carrying the details of its running; a
+second semantics standing apart, clean and unlinked; the pair
+standing linked, the interpreter proved a refinement of the
+semantics. The moves: write the second semantics, guided by
+the documents of the first; prove the refinement; and, on any
+change to either side, the link stands stale until the proof
+is run again. The fault the machine itself brought to light:
+the expressions that name where a jump may land are gathered
+into a map of labels ahead of the work and lifted out of their
+place, losing the scope of that place — the design bug for
+jumping to labels, found in the gap of the machine. The
+illegal combination: reasoning from the clean semantics about
+a pair whose link has gone stale. Home: 28.1.2; concept
+1.2.228. [stated — drawn from the milestone as the essay tells
+it]
+M3 — the machine of elaboration. States: a program standing in
+C; the same program standing in Core; a trace of the program
+running under the interpreter of Core. The moves: parse the
+source; elaborate it — the loops and early returns of C made
+into the one construct of jumps, run and save; run the
+interpreter over what stands in Core. The gap, stated by the
+essay itself: the step of elaboration is where the nesting
+dies — the trace no longer carries which loop a step belongs
+to, and any reasoning that needs the nesting must build it
+again from what was annotated, or do without it. Home: 28.1.2;
+concepts 1.3.220, 1.2.226. [inferred — drawn from the account the essay gives of the machine]
+
+CHAPTER 29 (Paper 018 — the isotonic estimator under
+noise of uneven spread; all stated in the paper but
+Machine 3, which is drawn from its proof)
+M1 — the test machine. States: a candidate held against
+the data, and its running price — the largest charge any
+rival lays on it through the sign test. Moves: each
+rival charges the sum of the signed gaps at the points
+where the two differ; the estimator is any state whose
+charge stands within a small constant of the least. On
+the monotone class the machine rests at the projection
+of the readings, whose price is exactly zero. Home:
+29.1.2; concepts 1.2.230, 1.2.233. [stated — section 2.1
+and Theorem 2 of the paper]
+M2 — the sign-step machine. States: a candidate, a
+rival, and the stepped candidate found by moving
+against the signs of their difference. Moves: shrink
+the step until the stepped candidate stands inside the
+class, or find that no positive step does; on the
+monotone cone, half the smallest positive gap is always
+safe. Where the machine halts inside for every pair,
+the projection is the answer of the test. Home: 29.1.2;
+concept 1.2.234. [stated — Assumption 1 and the proof of
+Theorem 2]
+M3 — the loud-point machine. States: a fit tracking the
+plateau truth, or raised on the one loud reading. Moves:
+the loud reading arrives; the peak may be raised on it
+at a total square cost under a quarter of the design;
+any fit near the truth pays more than that at the loud
+point alone; on an event of chance at least 30 percent
+the rule that squares comes to rest raised, and its
+l_1-error never closes, while the sign machine never
+moves. Home: 29.1.2; concept 1.2.235. [inferred — drawn
+from the proof of Theorem 3]
+M4 — the hearing machine. States: two running sums on a
+line — the flat sum of the readings, and the sum
+weighted by the shape. Moves: each reading enters the
+flat sum at weight one and the weighted sum at the
+value of the shape at its point; which estimator wins
+is set by whether the noise stands where the shape
+stands large. Home: 29.1.2; concept 1.2.236.
+[stated — Proposition 1]
+
+Chapter 30 (Paper 019) — five machines.
+M1 — the factor pipeline. States: the factors of the determinantal polynomial, each waiting, tested, computed,
+certified, or marked. Moves: Katz's test sends a factor
+to the marker 0 or into the computation; the computation
+sends it to its certified equation; the output is one
+entry per factor, an equation or 0. Home: 30.1.2;
+concept 1.2.238. [stated — section 3.6]
+M2 — the sampler. States: a prime and a root live, the
+points gathered, and a counter of tries since the last
+new Gauss image. Moves: each try fixes all variables
+but one, takes at most one root, tests smoothness by
+the gradient; a new image resets the counter, and the
+budget spent at any root kills the whole prime. Gap:
+the budget is a count, not a judgment — a sound prime
+with sparse points can be abandoned, and no record of
+why a prime failed is kept to spend on the next. Home:
+30.1.2; concept 1.2.242. [stated — section 3.2]
+M3 — the degree search. States: an interval of degrees
+with a tested midpoint, and the kernel's size there:
+none, one, or several. Moves: search above on none,
+below on several, halt at exactly one. Gap: the signal
+takes for granted that the kernel's size reads the degree honestly;
+with too few or too dependent points a wrong degree
+can show a kernel of one — the tenth of surplus guards
+it, and the certificate is the only proof. Home:
+30.1.2; concept 1.2.243. [stated — section 3.3]
+M4 — the gathering of the reconstruction. States: the
+retained primes sharing one leading term, what has been
+joined so far, and a candidate over K. Moves: a smaller
+leading term discards the prime; a larger discards all
+states and restarts from that prime; the same joins what
+the prime gives and builds the candidate again; the candidate
+unchanged after one more prime is handed to
+certification. Gap: standing unchanged once is a
+stopping rule of habit, not of proof. Home: 30.1.2;
+concept 1.2.245. [stated — section 3.4]
+M5 — the restart machine. States: running, certified,
+failed. Moves: on the failure of certification the
+computation stops, the error names the last prime
+spent, and the user restarts from the beginning with
+the prime floor raised above every spent prime, all
+modular data discarded. Gap: the failure state is
+total — samples and all that was joined are thrown away
+with the rest, though nothing shows they were the
+fault (Q99). Home: 30.1.2; concept 1.2.244. [stated —
+section 3.6]
+
+Chapter 31 (Paper 020) — four machines.
+M1 — the translation recursion. States: a formula in
+context under construction, standing at one of its parts.
+Moves: at a relation symbol, read the relation function
+over the tuples of pieces; at a connective step, pass
+through; at a for-every step, join one guarded claim per
+piece of the bound sort, each guarded by its domain
+formula; the canonical context is carried, with its
+repeats struck out, as the walk proceeds. Gap: the
+product is fixed only up to a renaming of bound
+variables — the output is a class of texts, not a text,
+and any hand that runs it must choose representatives
+the paper does not choose. Home: 31.1.2. [stated —
+section 2.1 and Appendix A]
+M2 — the building of the dual. States: a model of the
+target theory; the union, kept apart by pieces, of the
+sets its domain formulas cut out; the quotient of that
+union by the translated identity; the relations read
+through the projection. Moves run in one fixed order:
+union, then quotient, then projection. Gap: the quotient
+state is sound only where the translated identity is an
+equivalence on the union — guaranteed for interpretations
+by the Domain condition and the translated laws, but the
+machine as drawn runs on any translation, and for a
+translation that is not identity-respecting the middle
+state is not well-defined; the guard is a theorem about
+the machine, not a state of it. Home: 31.1.2. [stated —
+section 2.4]
+M3 — the composition machine. States: a pair of
+translations standing end to end; the composite, whose
+pieces are pairs; and the two ways of grouping a triple
+composite, matched by the matching that groups the pieces
+again. Moves: nest the pieces, join the domain formulas
+along the translated context, and group again. Gap: that
+the machine is associative holds only up to the
+ii-isomorphism the matching induces — two runs that
+group differently end in states the machine itself
+cannot call equal, only isomorphic; the equality of its
+states is a fact one level up from the machine. Home:
+31.1.3. [stated — sections 3.1 and 3.2]
+M4 — the reflection. States: a pre-bicategory, its laws
+unchecked, with associators and unitors standing as
+isomorphisms; and a locally faithful pseudofunctor from
+it into a strict 2-category. Moves: each law of the
+target is pulled back along the faithful reading to the
+same law in the source, so the standing of the source as
+a bicategory is inherited whole. Gap: the inheritance is
+all or nothing — the machine has no partial state; the
+reading failing to be faithful at one family of ways, or
+a law the target itself lacks, voids the whole transfer
+at once, and no part of the coherence is kept on its own.
+Home: 31.1.3. [inferred — read out of the Reflection
+Theorem by Emise, synthesis]
+
+CHAPTER 32 (Paper 021 — the logic of programs, priced
+by a failure; all stated in the paper)
+M1 — the length machine. States: a test-free program
+over one program, and the set of lengths it can run.
+Moves: one after another adds the lengths; choice joins
+the sets; the star closes the set under all sums of its
+own lengths. The machine rests at a semilinear set.
+Home: 32.1.3; concept 1.2.264. [stated — section 5]
+M2 — the agreement walk. States: two states of the
+countermodel, and a count of steps still to spend.
+Moves: at each count, pair every state reachable from
+the one side with a state reachable from the other in
+the same count — itself, or the chain state of the same
+index on the other chain — and step inside one box with
+one less depth to spend. Gap: the walk is priced only
+for the shared vocabulary and only up to the depth
+spent; a deeper formula, or one letter more of
+vocabulary, walks off the table it is proved on. Home:
+32.1.3; concept 1.2.266. [stated — section 6, the proof
+of Lemma 17]
+M3 — the chain machine. States: a chain of states from
+the meeting state down to the dead end, each carrying
+the letters the two sets have forced on it. Moves: q is
+pushed back along the chain, p carried with it, s pushed
+forward along the same chain; the machine halts in the
+clash at the dead end, which owes a next step and has
+none. Home: 32.1.2; concept 1.2.263. [stated — section
+4, the proof of Lemma 8]
+M4 — the repair machine. States: a checked proof in
+Lean, written with the full language; then the same
+proof with one builder taken out of the syntax. Moves:
+strike the cases the builder fed, delete the code gone
+dead, by hand and by machine prover, until the machine
+halts at the one definition that cannot be repaired.
+From the halting state the goal turns: the failed
+repairs are spent as hints toward a counterexample.
+Gap: the turn is the move of a human, not the machine's —
+nothing in the repair states that the halting point is
+a theorem waiting to be flipped, rather than a repair
+not yet found. Home: 32.1.4; concept 1.2.269. [stated —
+section 7]
+
+CHAPTER 33 (Paper 022 — the gift network, drawn in a
+story) — three machines, all stated in the story:
+
+THE OBLIGATION LOOP. States: a need stands in the
+network; a prompt is sent to the member placed to
+meet it; the act is done; the deed stands in the
+memory of the machines. Guards: the prompt goes by
+place and moment, not by who owes; a prompt that
+reaches the wrong person is corrected and re-sent.
+Gap: no state shows a member refusing, and no state
+shows the ledger being read. Home: 33.1.2; concept
+1.2.271. [stated — the story]
+
+THE LEDGER. States: a deed is done; the deed stands
+remembered; a favor is returned in kind, through
+other hands, at the choosing of the network. Guards: the
+machines never forget, so no deed leaves the first state without its record; the network owes the return, not the receiver. Gap: no state of forgetting or
+forgiving, and no measure weighing a big deed against
+a small one. Home: 33.1.3; concept 1.2.270. [stated —
+the story]
+
+THE IMMUNE ANSWER. States: a part of the network is
+broken from outside; small harms gather around the one who broke it; that one is pressed, at rising cost,
+toward exit or repair. Guards: each act stays small, and provable as nothing in a court to have a
+center; the pressure does not stop while the break
+stands. Gap: no state shows the answer turned inward,
+on a member. Home: 33.1.3; concept 1.2.272. [stated —
+the story]
+
+CHAPTER 34 (Study S011 — the Vimalakirti Sutra) —
+four machines, all stated in the work:
+
+THE ASKING ROUND. States: the Buddha names one
+to send; the one sent begs off, telling how the
+layman once turned the teaching back on him at
+his own work; the next is named; at the end of
+the round, one accepts and goes. Guards: no one
+is named twice, and no refusal is argued with — each
+account is accepted as it is told, and the round
+moves on. Gap: no state shows one of those sent persuaded,
+or sent back a second time; the machine's memory
+is the telling itself, and it ends only in an
+acceptance. Home: 34.1.2; concept 1.2.274.
+[stated — chapters 3-4]
+
+THE ILLNESS. States: living beings are sick; the
+bodhisattva is sick; living beings are freed
+of sickness; the bodhisattva's sickness is
+cured. Guards: the bodhisattva's state is never
+his own — it follows the beings' state at every
+step, and his cure cannot run ahead of theirs;
+the illness arises from compassion and from
+nothing else. Gap: no state shows the bodhisattva
+sick from a cause of his own, or well while
+beings are sick; the machine has no input but
+theirs. Home: 34.1.2; concept 1.2.280. [stated —
+chapter 5]
+
+THE EXCHANGE OF FORMS. States: the goddess and
+Shariputra stand each in their own form; the
+powers are used, and each stands in the other's
+form; the powers are withdrawn, and each is
+restored. Guards: the change is to be found
+nowhere — not inside, not outside, not in between
+— for all things have no fixed form; and the
+machine carries its own reading, the flowers,
+which stick to the one who still makes
+distinctions and fall from the one who has cut
+them off. Gap: no state shows a change that
+cannot be undone, or one bearer left in the
+other's form. Home: 34.1.2; concept 1.2.276.
+[stated — chapter 7]
+
+THE RICE THAT WAITS. States: the rice is eaten;
+it is not digested; the poisons of the eater are wiped
+out; then it is digested. Guards: the digestion
+waits on the standing of the eater — the one who has
+not set his mind on the great way digests it only
+after he sets it; the one who has set his mind,
+only after he accepts the truth of no birth; the
+one who has accepted that, only after the next
+stage — as the medicine stays in the body until
+the poisons are gone. Gap: no state shows the
+rice failing, or refused, or digested early.
+Home: 34.1.2; concept 1.2.279. [stated —
+chapters 10-11]
+
+CHAPTER 35 (Study S012 — 'Beating the frontier
+on NetHack') — five machines, all stated in
+the work:
+
+THE MOVEMENT-POINT TURN ENGINE. States: a
+monster acts, or it waits. Guards: every act
+that takes time costs 12 movement points, and
+a monster acts when it holds 12 or more; a
+speed that is not a multiple of 12 is rounded
+by chance at the boundary of the turn — a
+speed of
+9 takes its 12 three times in four, and one
+time in four takes none. Gap: the post does
+not say what the game does with points left
+over when an act costs less than a turn.
+Home: 35.1.3; concept 1.2.287. [stated — the
+worked core]
+
+THE BRIBING DEMON. States: a demon prince is
+made invisible, peaceful, and waiting in his
+lair; leaves waiting on seeing the player or
+on taking harm; comes to the side of the one
+who carries the Amulet by a covetous teleport;
+asks his
+bribe through demon_talk; and ends vanished
+(if the bribe is paid), or angry and visible
+(if it is refused), or angry without any
+asking (if the player has no gold, or is
+helpless). Guards: the move out of waiting,
+the teleport to the side of the one who
+carries the Amulet, and the three ways the
+asking can end. Gap: the post does
+not say what sets the price of the bribe.
+Home: 35.1.3; concept 1.2.287. [stated — the
+worked core]
+
+THE POLYMORPH LIFECYCLE. States: the base
+form; a taken form, which gives the powers and
+limits of the form itself; and, on harm that would
+kill the form, the base form again, in place
+of death. Guards: a turn into your own kind
+applies chance deltas to level and stats, made
+to average zero, and one time in ten a change
+of gender. Gap: the post does not say which
+forms the game refuses to a player of a given
+kind. Home: 35.1.3; concept 1.2.285. [stated —
+the worked core]
+
+THE CAMPAIGN LOOP. States: a run of fuzzing
+from a distribution of interesting states; a
+state advised by the strategy, which may be
+taken back to a near ancestor and rolled out
+again; and a campaign stopped and started
+again, its strategy memory filled again from
+the milestone states alone. Guards: the advice
+of the strategy opens the rewind; the restart
+fills the memory from milestones only. Gap:
+the post does not say how a state is chosen
+for the distribution it keeps. Home: 35.1.2;
+concept 1.2.282. [stated — the method]
+
+CONDUCT GATING. States: a run is under its
+conducts, or it is refused. Guards: the four
+conducts of the hardest ascension — weaponless,
+vegan, atheist, nudist — are constraints of the
+whole run; a run that breaks one is refused,
+however far it got. Gap: the post does not say
+at what moment a broken conduct is found out.
+Home: 35.1.3; concept 1.2.283. [stated — the
+worked core]
+
+FROM STUDY S013 — Hexagon (Chapter 36):
+
+THE SCREEN — [stated — the About page of the
+repository]. States: a deposit submitted;
+under the automatic checks; under the eye of
+a human moderator (the beta); appeared;
+refused. The guards of the passage to
+appeared: the work compiles without error;
+it is a scholarly contribution to the
+mathematical sciences or theoretical
+computer science; it carries no offensive
+or abusive material; it carries no obvious
+defect. The gap: what a refused depositor
+is told is not stated, beyond 'without
+comment' for the worked example — an
+incorrect proof of a famous conjecture — and
+no road back is drawn.
+
+THE LABELS AT THE GATE — [inferred —
+synthesis]. States: a work not yet declared;
+declared on both axes at submission;
+standing under its labels on every listing.
+The guards: the answers the depositor gave,
+and nothing downstream — no step of the pipeline
+tests either label. The gap: whether a new
+version re-declares its labels, the site
+does not say.
+
+THE VERSION THAT STAYS — [stated — the About
+page]. States: a version public; a later
+version public beside it, each under its own
+permanent identifier; withdrawn — still
+available, marked; removed — only on the
+exceptional grounds: a clear error in the
+submission, a consent that was missing, a
+serious concern of privacy or of rights —
+on request, with an answer within a week.
+The gap: what counts as a clear error in a
+submission is not defined.
+
+THE DAILY LIMIT — [stated — the About page].
+States: a new account, held to one deposit a
+day; an account with works published, its
+limit risen. The guards: the count of the
+day, by UTC; publication raises the limit.
+The gap: the schedule of the rising is not
+stated.
+
+FROM FRINGE F001 — Cardchoose (Chapter 37):
+
+THE URN — [stated — Section 2.3]. States:
+the count vector — how many balls of each
+colour stand in the urn. Transitions: a ball
+is drawn uniformly, its colour recorded, and
+it is returned with one more ball of the
+same colour, so that colour's count rises by
+one. Guards: the draw is uniform over balls,
+so a colour's chance at each step is its
+count over the whole. Gap: none stated —
+the paper's model is exact. Home: 37.1.2;
+concept 1.2.292. [stated — Section 2.3]
+
+THE INSERTION — [stated — Section 2.4, the
+first proof]. States: the row of t-1 bars
+and i stars, each star labelled by its step.
+Transitions: the new star takes one of the
+row's t+i slots uniformly, counting the
+ends. Guards: a cell of c stars holds c+1
+slots — before its first star, between each
+pair, after its last. Gap: none stated.
+Home: 37.1.2. [stated — Section 2.4]
+
+THE SCAN THAT KEEPS ORDER — [stated —
+Section 3.4, the optimisation of quadratic
+F2]. States: the output array as its own
+set, partly filled. Transitions: draw r
+below m+1; if r stands in the array, that
+entry becomes m and r is appended; if not,
+r is appended. Guards: the scan finds the
+entry the set form cannot locate — the one
+whose replacement keeps the output in fair
+random order. Gap: none stated. Home:
+37.1.4. [stated — Section 3.4]
+
+FROM STUDY S014 — 'Please Implement A Quorum Database' (Chapter 38):
+
+THE QUORUM COMMIT — [stated — the ABD slides
+and the Spectrum frame]. States: a value at a
+set of replicas — unwritten; written at some
+replicas, short of a quorum; held by a quorum.
+Transitions: a write travels to the replicas
+and stands when a quorum has taken it; a read
+asks a quorum and takes the newest it meets.
+Guards: any two quorums of a set share a
+member, so a read that follows a quorum write
+meets it. Illegal: a read quorum and a write
+quorum with no member in common — the
+arithmetic of the majority does not allow it. Home:
+38.1.2; concept 1.2.295. [stated]
+
+THE DUELLING PROPOSERS — [stated — the
+Megastore slides]. States: a log slot — open;
+proposed by one proposer; proposed by two;
+committed. Transitions: a proposer targets the
+next open slot; a second proposer's proposal
+for the same slot cuts the first off; the
+first tries the next slot and cuts the second
+off in turn. Guards: none that hold — the tried
+guards (the winner of slot N leads N+1; a slot
+closed to others for a time once proposed)
+slow the duel without ending it. The failure:
+the two take their turns in a cycle with no
+exit — liveness lost while every step is
+legal. Home: 38.1.2; concept 1.2.296. [stated]
+
+QUEPAXA'S LOCKSTEP — [stated — slides 29-31].
+States: the phases, walked together — phase N
+open; a quorum of phase N read; the highest-
+priority proposal written to a quorum, opening
+phase N+1; decided. Transitions: read a quorum
+of the phase you stand in; write its best
+proposal forward. Guards: phase 1 records only
+the first proposal heard, so the field of
+proposals is fixed early; a proposer that
+falls off climbs back on with another's state.
+Illegal: two proposals both decided — the
+phases carry the max forward, and a decision
+is the max surviving every phase. Home:
+38.1.3; concept 1.2.299. [stated]
+
+THE LEADING EDGE — [stated — slides 37-39].
+States: the graph of transactions and its
+frontier — a transaction unheard of; heard of
+and fetched, with its unknown ancestors;
+accepted by a quorum into the graph; standing
+on the leading edge; standing behind a newer
+edge, as a parent. Transitions: a new
+transaction takes the current edge as its
+parents and becomes the edge; a replica that
+hears of an unknown node fetches it and its
+unknown ancestors. Guards: the graph stays
+connected — no node stands whose parents are
+not held. Illegal: a snapshot that names a
+node whose ancestors a replica lacks — the
+fetch rule exists to keep exactly that state
+from standing. Home: 38.1.3; concept 1.2.300. [stated]
+
+ACCORD'S TIMESTAMP ORDER — [stated — slides
+43-44]. States: a transaction — proposed with
+its dependencies; collecting agreement on its
+timestamp; timestamped, after all its
+dependencies; executed when its turn in the
+order comes. Transitions: replicas agree a
+timestamp for the transaction; execution runs
+in timestamp order on every replica. Guards:
+the timestamp must stand after that of every
+dependency; the stability of timestamps is
+what the order rests on. Illegal: executing a
+transaction before a dependency with a smaller
+timestamp — the agreed order does not
+allow it, and
+the local snapshot (every transaction to a
+timestamp) is priced by the same guard. Home:
+38.1.3; concept 1.2.301. [stated]
+
+THE UNORDERED POOL — [stated — slides 53-58].
+States: an operation — issued; quorum-written
+into the pool, unordered; ordered, when the
+leadered consensus pulls the log out of the
+pool; read. Transitions: a nil-external
+operation lands in the pool in one round trip;
+each replica keeps its local order; the log is
+extracted afterwards. Guards: only operations
+that return no state may sit in the pool
+unordered — a read that must see a write still
+stalls on read-after-write. Illegal: an
+operation that returns state standing unordered
+in the pool — its answer would depend on an
+order not yet chosen. Home: 38.1.3; concept
+1.2.302. [stated]
+
+CHAPTER 39 (Paper 023 — self-certification, priced
+in tiers; all stated in the paper)
+M1 — the finite-model machine. States: a count k of
+individuals, and the standard model with k
+individuals — finite domains at every type, the full
+function spaces carried by finite graphs. Moves: k
+rises by one; the model's parameter reading
+distinguishes any prescribed finite family of
+constants. The machine rests, for the consistency
+theorem, at k = 1: the one-element state refutes
+every sentence with no finite model. Home: 39.1.2;
+concept 1.2.306. [stated — section 3]
+M2 — the footprint audit. States: a proved theorem
+and the record of what its proof spends. Moves:
+instantiate the theorem at the smallest parameter
+types (bool, unit); read the model's defining
+equations for forbidden operators (SOME, THE beyond
+the interface's own description); walk the proof
+terms and name every place a priced principle
+enters — for this paper, the meta-logic's choice at
+four places, and nowhere in the model. The machine
+halts at the narrow claim: no choice in the model,
+not no choice in the proof. Home: 39.1.2; concept
+1.2.307. [stated — section 3, theories
+Footprint_Checks and Footprint_Deps]
+M3 — the term-model machine. States: a consistent
+context of object formulas, a reserve of unused
+parameters, and the terms built so far. Moves:
+extend the context by witnesses for its existential
+claims, drawing the reserve down (the reserve itself
+made inside the signature, by an injective renaming
+into a part of itself); quotient the terms by
+provable equality; read the quotient as a Henkin
+model. The machine rests at a model of the context
+— countable over a countable signature — built from
+consistency alone, in plain Isabelle/HOL. Gap: the
+machine builds nothing until consistency is handed
+to it; for the Dedekind axiom that premise is the
+whole price of the second tier. Home: 39.1.3;
+concepts 1.2.305, 1.2.310. [stated — sections 2, 5
+and 6]
+M4 — the interface-instantiation chain. States: the
+two interfaces (harrison_universe, hol_universe)
+uninterpreted; then harrison_universe interpreted
+in Paulson's V; then hol_universe constructed from
+it (domains as encoded functional graphs,
+abstraction as encoding, application as decoding);
+then the abstract consistency theorem applied.
+Moves: each state is one theorem — 8.2, 8.1, 7.2 —
+and the chain halts at con{DInf}, which is handed
+back down to M3 as its missing premise. The chain
+is the paper's Figure 1(b), drawn as a machine.
+Home: 39.1.3; concepts 1.2.313, 1.2.314, 1.2.315.
+[stated — sections 7 and 8, Figure 1(b)]
+
+CHAPTER 41 (Paper 024 — a guarantee priced, and found
+wanting; all stated in the paper)
+M1 — the BH step-up machine. States: the counts of
+p-values at or below each grid point t_k = qk/m.
+Moves: k rises; the machine rests at the largest k
+whose count reaches k, and rejects every unit at or
+below t_k. Home: 41.1.2; concept 1.2.329. [stated —
+section 2]
+M2 — the calibration-conditional machine. States: the
+calibration draws D. At each state the test p-values
+are i.i.d. draws from the conditional law F_D, and
+every quantity the step-up machine sees is a function
+of the state. Moves: a new calibration draw. The
+machine is the one the covariance identity and the
+reduction both read. Home: 41.1.2; concepts 1.2.332,
+1.2.333. [stated — section 2]
+M3 — the decoy switch. States: the decoy atom counted
+from t_{k0} (side -) or from t_{k0+1} (side +). Moves:
+the heavy calibration total K crosses the switch
+point, and the counted side changes; at K = omega
+both sides price the FDR at exactly q (saturation),
+with different slopes, so the machine's average
+resting price exceeds q by the kink. Home: 41.1.3;
+concept 1.2.335. [stated — sections 3 and 4]
+M4 — the certificate engine. States: the calibration
+count vectors of a finite covariate support. Moves:
+enumerate the vectors (ordered sequences in the
+independent checker; the multinomial sum in the
+engines), evaluate the false discovery proportion on
+each in exact rational arithmetic, and add its mass.
+The machine halts at a fraction, not an estimate.
+Home: 41.1.3; concepts 1.2.330, 1.2.331. [stated —
+Appendix F]
+M5 — the deflation solver. States: candidate levels
+q'. Moves: recompute the excess bound's eps at the
+candidate. The machine rests at the largest q' with
+q' (1 + eps(q')) <= q — never at the naive
+q/(1 + eps(q)), which it passes through and rejects.
+Home: 41.1.3; concept 1.2.342. [stated — section 6]
+
+CHAPTER 42 (Paper 025 — a dimension inequality proved
+by pricing an error term; three stated in the paper,
+one inferred)
+M1 — the Iwasawa tower. States: the finite layers E
+between F and K_infinity in the tower
+K_infinity = Q(A[p^infinity]) over F = K_c. Moves:
+corestriction from each layer's second cohomology to
+the layer below; the machine's rest state is the
+inverse limit, the module cal X, in which every layer
+stands at once. Gap: none stated in the paper; the
+limit is the definition of Iwasawa cohomology there.
+Home: 42.1.2. [stated]
+
+M2 — the descending central series tower. States: the
+truncations U_n = U / U^{n+1} of the pro-unipotent
+fundamental group, etale and de Rham. Moves: the
+quotient maps U_{n+1} to U_n, and the maps they induce
+on the Selmer schemes and the de Rham quotients of
+Kim's diagram. The machine acquires the dimension
+inequality at some state and keeps it at every later
+state. Gap: no effective state of acquisition is
+given — no n_0 is computed anywhere in the paper; the
+gap stands open at Q130. Home: 42.1.2. [stated]
+
+M3 — the weight specialization. States: the weights
+s in Z. Moves: at each state the central coordinate of
+the Iwasawa algebra specializes, T to
+(1 + p^c)^s - 1, and the prepared operator eta acts as
+eta(t_s) in Z_p[[H_c]]. The finite bad-weight set E
+marks the states where ker delta and ker eta part
+company; outside E the machine's reading is the kernel
+bound of Theorem 1.1. Gap: E is proved finite and
+never listed; its members are the roots of the
+annihilators' polynomials (1.2.350). Home: 42.1.3.
+[stated]
+
+M4 — the two-bound balance. States: the split radii R.
+Moves: below R sqrt(n) the nontrivial kernel bound
+prices the pieces of L_n, with the multiplicities of
+1.2.354; above it the trivial bound prices them, with
+the tail controlled by the second moment of 1.2.355
+through Rankin's trick. The machine rests where the
+two costs meet, at R = n^{1/(2(D+1))}, and the resting
+cost is the exponent of Theorem 1.4. Gap: none in the
+machine itself; its constants are the paper's, and
+ineffective as there. The paper runs the balance twice
+without drawing it as a machine; the drawing is the
+house's. Home: 42.1.3. [inferred]
+
+CHAPTER 43 (Paper 026 — a budget enforced on every
+stream; four stated in the paper)
+M1 — the Counting controller. States: the pairs
+(t, M_{t-1}) with the completion counts H_t(m).
+Moves: read H_t(M_{t-1}) and H_t(M_{t-1} + 1) and
+request their ratio as q_t; a zero count forces the
+full set or the empty set. Rest state: the horizon,
+reached with M_T = b_T exactly. Home: 43.1.2.
+[stated]
+
+M2 — the Barrier controller. States: the slack
+G_{t-1} inside (0, L_t), L_t = 4 + ceil(t^{1/3}).
+Moves: the barrier-weighted request of Algorithm 2,
+which keeps the state inside the interval on every
+stream. No rest state: the machine runs past any
+horizon. Home: 43.1.2. [stated]
+
+M3 — the empirical-rank implementer. States: the
+sorted past scores with the round's request q_t.
+Moves: draw the rounding seed, fix J_t by randomized
+rounding of t (1 - q_t), issue the set at the J_t-th
+order statistic — empty at 0, full at t. Its
+guarantee is the issued set's miscoverage law, the
+request exactly. Home: 43.1.3. [stated]
+
+M4 — the quota guard. States: the wrapped method's
+proposal with the current count M_{t-1}. Moves: pass
+the proposal through unless one more miscoverage
+could break the budget; then issue the full set,
+the wrapped method's update still reading the
+proposal's indicator. Home: 43.1.3. [stated]
+CHAPTER 44 (Paper 027 — a cone resolved by its flow;
+three stated in the paper, one inferred)
+M1 — mean curvature flow, with entropy as its
+spent quantity. States: properly embedded
+hypersurfaces Sigma_t in R^{n+1}. Moves:
+(∂x/∂t)^normal = H, the mean curvature vector; by
+Huisken's monotonicity the Colding-Minicozzi entropy
+never increases along a trajectory. Rest states:
+the hyperplanes — entropy exactly 1, the floor,
+where the flow stands still. Self-similar
+trajectories: the expanders, Sigma_t = sqrt(t)
+Sigma, leaving a cone at t = 0. Home: 44.1.2.
+[stated]
+
+M2 — the squared-distance level-set machine.
+States: the level sets of f = |x|^2 on the unique
+expander of a low-entropy cone, from its single
+critical point upward. Moves: raise the level; the
+topology of the level set can change only at a
+critical point, and f — strictly convex, proper —
+has exactly one, its global minimum. Rest state:
+none finite: the machine runs out to infinity,
+where the level sets arrive at the link of the
+cone. Home: 44.1.3. [stated]
+
+M3 — the retraction homotopy Psi. States: pairs
+(L, t), L a link in L(epsilon), t in [0, 1]. Moves:
+replace L by the sphere-section of its unique
+expander (translated minimum at the origin) at
+radius r/(1-t); at t = 1 the state is L itself.
+Fixed states: every equatorial sphere, at every t —
+the flat cone's expander is a hyperplane, whose
+sections are equators at all radii. Rest states:
+the equators at t = 0's end of the family — the
+image of the retraction. Home: 44.1.3. [stated]
+
+M4 — the compactness-contradiction loop of Step 1.
+States: a sequence of expanders with entropy
+tending to 1 and curvature somewhere at least
+kappa, translated to put the bad point at the
+origin. Moves: pass to a subsequence (compactness);
+read the limit flow; monotonicity forces its
+entropy to be exactly 1. Rest state: the hyperplane
+— curvature zero, contradicting the state's entry
+condition, so the loop's only exit is the bound it
+proves: ||A|| < kappa. Home: 44.1.3. [inferred]
+
+
+CHAPTER 45 (Paper 028 — a sign the flow keeps;
+three stated in the paper, one inferred) M1 —
+the first-zero preservation machine. States: the
+values of F_eps along a mean curvature flow,
+interior points first. Moves: suppose a first
+zero arrives; at it, the reaction terms and the
+gradient terms of the evolution are estimated
+apart, and at kappa = 14/5 their sum has the
+sign the tensor maximum principle forbids at a
+first zero — so no first zero arrives, and the
+state F_eps > 0 is invariant. Rest states: none
+reached in finite time; the machine's output is
+the invariance itself. Home: 45.1.3. [stated]
+
+M2 — the boundary exclusion machine. States: an
+upper support for F_eps at a boundary point of a
+spherical free boundary flow. Moves: compute the
+support's conormal derivative from the spherical
+conormal identities; the sign excludes a first
+zero on the boundary, so the preservation
+machine's state survives contact with the wall.
+Fixed data: the sphere's radius and the identity
+mu = F/R. Home: 45.1.3. [stated]
+
+M3 — the rescaling-to-ancient-limit machine.
+States: a flow near its finite extinction time,
+rescaled at the running maximum of |H|. Moves:
+rescale, take smooth limits (up to the boundary
+in the free theatre), classify the ancient limit
+— shrinking round spheres closed, shrinking
+round hemispheres at the boundary — then return:
+global convergence, a late-time restart under
+critical pinching, and the planarity control
+that makes the limiting plane one plane. Rest
+states: the round point and the round
+hemisphere. Home: 45.1.3. [stated]
+
+M4 — the corrected-derivative machine. States:
+the curvature derivatives nabla A and nabla^2 A
+along a free boundary flow. Moves: correct each
+derivative by an auxiliary quantity whose
+boundary behaviour the conormal identities
+control, until the corrected quantity satisfies
+a maximum principle up to the boundary; read the
+bound back off the correction. Rest state: the
+estimates themselves, consumed by the blowup
+machine. Home: 45.1.3. [inferred]
+
+
+CHAPTER 46 (Paper 029 — the format country;
+four stated in the paper, none inferred) M1 —
+the Earley process machine. States: a process
+of the parse — queued at an input position,
+running its rule's instructions, paused into
+the next position's queue, succeeded, failed.
+Moves: a rule's process executes its
+right-hand side sequentially; alternatives
+fork it, one sub-process each from the same
+start; a matched symbol pauses it into the
+queue for position n+1, all of position n
+running before any of n+1; finishing succeeds
+and returns to the parent, an unexpected
+symbol fails and returns; a rule already
+queued at a position is linked, not
+duplicated, so a process holds several
+parents and its success restarts them all.
+Rest states: the top-level process succeeded
+— the input is parsed — or every process
+failed. Home: 46.1.3. [stated]
+
+M2 — the tree-walk serialiser. States: a node
+of the parse tree under the walk, and the
+output so far. Moves: depth-first — at a
+terminal, copy it to the output; at a
+non-terminal, recurse into its children in
+order. Rest state: the root's walk complete,
+the output the original text. The machine is
+the paper's own five-line program, stated as
+code. Home: 46.1.3. [stated]
+
+M3 — the parse-tree parser. States: a grammar
+rule being matched against an XML
+serialisation, and the partial tree rebuilt
+so far. Moves: a marked terminal and a marked
+nonterminal must be found present in the XML
+— the nonterminal then matched as a
+nonterminal of the original parse; an
+unmarked terminal is assumed present; an
+unmarked nonterminal is matched as any
+nonterminal. Rest states: a complete rebuilt
+tree, fit for the serialiser — or, the paper
+notes without pricing, one of several, the
+match being ambiguous (Q146). Home: 46.1.3.
+[stated]
+
+M4 — the normalisation machine. States: a
+grammar under the procedure, rule by rule.
+Moves: at each symbol — an implicit terminal
+is deleted; a refinement is replaced by its
+definition in brackets, unless the refinement
+is already part of it, being recursive; when
+every rule is processed, the rules no longer
+used are deleted. Rest state: the normalised
+grammar — the parse-tree definition, read by
+the filing as the format's schema (1.2.402).
+Home: 46.1.3. [stated]
+
+
+CHAPTER 47 (Paper 030 — spectral theory of
+random operators; four stated in the paper,
+none inferred) M1 — the transfer-matrix
+machine. States: a slope at a site — the
+negative ratio of a solution's neighbouring
+values — and the energy being tested. Moves:
+one step applies the site's one-step matrix
+to the slope by its fractional-linear rule;
+three steps with the period's coin values
+fixed apply one of the eight blocks
+(1.2.409). Rest states: none of its own — the
+machine runs as the step-engine inside the
+chapter's other machines, and its long-run
+behaviour (growth, decay, boundedness) is
+what they price. Home: 47.1.2. [stated]
+
+M2 — the tower iteration machine. States: a
+level of a tower — an interval of slopes
+after k applications of a block or its
+inverse (1.2.412). Moves: apply B once more,
+or A-inverse then C, to pass from level k to
+level k+1; the endpoints close on the limit
+direction at the exact rate of the expansion
+factor to the -2k. Rest state: the limit
+direction itself, never attained at any
+finite level — the machine's product is the
+tower, not its top. Home: 47.1.3. [stated]
+
+M3 — the boundary-transition machine. States:
+a boundary piece of the multicone (1.2.414)
+under a block word, carrying its positive
+whole-number rank. Moves: one block carries
+each piece to its named successor pieces by
+the four rules; along every passage the rank
+strictly falls. Rest state: after m + n + 1
+steps every piece stands compactly inside the
+interior — the rank, which cannot fall
+forever, has spent itself, and the strict
+invariance is attained. Home: 47.1.3.
+[stated]
+
+M4 — the scale-matching threshold machine.
+States: a depth n of the second tower, and
+the least depth m whose scaled ratio clears
+the fixed threshold r_0 (1.2.413). Moves: at
+each new n, m is chosen as the least whole
+number with the ratio past the threshold —
+the strict window guarantees the choice
+exists and is a genuine threshold crossing,
+not a tie. Rest state: none — the machine
+issues one matched pair (m, n) per depth, and
+the sequence of pairs is the construction's
+spine. Home: 47.1.3. [stated]
+
+SWEPT, NO MACHINE FOUND
+Chapter 4 (Paper 003): its way of working is one pass —
+one prompt held fixed, stories written, features drawn
+out of the differences, the geometry read off. Nothing in
+it keeps a state that later steps consult, so no machine
+in the sense of 1.3.85 was found.
+Chapter 6 (Paper 005): the paper builds by recipes —
+pieces cut, complements taken, sums glued by named maps.
+The steps are ordered, but no state is carried that
+chooses later behavior; no machine was found.
+Chapter 23 (Study S007): the three essays state
+a correspondence and two families of models, and
+assume no machine; nothing in them keeps a state
+that later steps consult, so no machine in the
+sense of 1.3.85 was found.
+
+CHAPTER 40 (Study S015 — the evolved quantizer; all
+stated in the post)
+M1 — the island evolution loop. States: a population of
+candidate graphs standing on four islands, each island
+holding its current best; a round proposes new
+candidates by changing parts of the graph (1.2.326);
+each candidate is scored by the guarded judge of
+1.2.326. Moves: nine rounds of proposal, scoring and
+replacement, the islands evolving apart; a candidate
+that beats the best of its island replaces it, and the
+rest are rejected. The machine rests when a round
+rejects every candidate it proposed — round eight
+rejected all four — and the standing best stands as the
+result: v8, s-means. Gap: the machine's rest is declared
+by one silent round; whether a second silent round would
+have changed the artifact stands open at Q126 (40.2.1).
+Home: 40.1.2; concept 1.2.326. [stated]
+
+M2 — the s-means training loop. States: seeding, over a
+small coreset in four rounds (1.2.321); stepping, in
+mini-batches under the power-cosine decay of the rate,
+with revival checked every five steps and allowed until
+85% of the steps are spent (1.2.322); the final pass,
+its batches weighed by the progress of the pass
+(1.2.323); and the finalize, where each centre is shrunk
+toward its smoothed self by its pass count. Moves: the
+step count and the revival cadence carry the machine
+from state to state; a run is a single walk through the
+four states, never back. Gap: none stated in the source;
+the loop's phases are the algorithm's own statement of
+itself. Home: 40.1.2; concepts 1.2.320-1.2.323. [stated]
+
+M3 — the backend choice. States: a run waits on its
+card; the card's compute capability is read; at SM80 and
+above the run takes the BF16 Triton kernels; below SM80
+it takes the chunked native FP32 path; an explicit
+backend request wins over the reading. Moves: one
+reading, one choice, no return — the choice is made
+before the first step and held for the run. The machine
+belongs to the runner, stated in its code path
+(smeans._gpu._resolve_backend) and in the caveat of the
+post on the Turing cards. Home: 40.1.3; concept 1.2.325.
+[stated]
+
+CHAPTER 48 (Study S016 — the SQL diagnosis)
+
+M1 — the life of a query. States: TEXT;
+PARSED; BOUND; PLANNED; EXECUTING;
+COMMITTED; ROLLED BACK; PARTIAL; EFFECTS
+LIVE; RE-ENTERED; AGED. Moves: submission
+parses against a dialect; resolution binds
+against a schema snapshot; optimization
+plans against a statistics snapshot;
+execution runs inside a transaction; writes
+to trigger-carrying tables re-enter the
+whole machine; commit publishes effects to
+every later reader; drift ages every kept
+query. The gap named for the machine is its
+illegal combinations, six of them, stated in
+full at its home: bound against one schema
+and executed against another; planned from
+stale statistics; re-entry deeper than the
+reader modelled; partial effects read as the
+world; same text, different query; rollback
+that cannot reach what was already read.
+Home: 48.1.4; concept 1.2.444. [synthesis]
+
+M2 — the refinement loop. States: DRAFT;
+RUN; VERDICT; REVISED. Moves: execution
+carries DRAFT to RUN; completion to VERDICT;
+acted-on feedback to REVISED and around
+again. The gap named for the machine is its
+blind state: a wrong query that runs clean
+lands in VERDICT as silence, and the loop
+exits as if at success — it has no state for
+'ran fine, wrong answer'. Home: 48.1.2.
+[stated]
+
+M3 — the two-model reader. States: TRACING;
+SURFACE; MEANING; READY TO CHANGE. Moves:
+practice carries TRACING to SURFACE; a task
+demanding change drives SURFACE to MEANING;
+systematic study carries MEANING to READY TO
+CHANGE. The gap named for the machine is the
+combination the modification studies catch
+failing: READY TO CHANGE claimed from
+SURFACE — the as-needed reader's edit.
+Home: 48.1.3. [stated]
+
+CHAPTER 49 (Paper 031 — tufazip)
+
+M1 — the shared predict-code-learn loop.
+States: PREDICT; CODE; LEARN (with REPLAY
+nested inside it). Moves: both sides predict
+from the text they hold; the encoder writes
+and the decoder recovers the token under the
+same probabilities; both apply the identical
+update and predict again; replay re-enters
+LEARN on a window of already-decoded text.
+The gap named for the machine is its silent
+combination: the two training runs must stay
+bit-identical — probabilities and updates
+fully deterministic — and nothing in the
+stream checks that they have; a drift between
+the sides' weights is invisible until the
+decode fails, and the machine holds no state
+for 'the two sides have quietly become
+different models'. Home: 49.1.2; concept
+1.2.449. [stated]
+
+M2 — the expansion of a shared prior.
+States: STORED SHARED; EXPANDED;
+SPECIALIZING. Moves: the stored blocks are
+copied once, at the run's start, into the
+twelve layer slots, identically on both
+sides; the copies then train independently
+under M1 and their weights diverge. The gap
+named for the machine: after expansion the
+stored form no longer describes the running
+model — the prior's bytes buy a starting
+point whose descendants they do not contain,
+and the accounting charges the ancestor,
+never the descendants. Home: 49.1.2; concept
+1.2.454. [stated]
+
+M3 — the two-bin accounting. States: every
+byte of a finished artifact stands in PAYLOAD
+or in DECODER-AND-WEIGHTS; the scored state
+is the SUM. Moves: a design change moves
+bytes between the bins, or shrinks the sum by
+predicting better; no move between bins
+changes the score by itself. The gap named
+for the machine is the one the piece's
+Discussion points at: the bins price bytes,
+not provenance — knowledge enters at the size
+of its code or its weights, and the machine
+cannot rule out an artifact whose small sum
+hides knowledge smuggled in as engineering.
+Home: 49.2.1; concept 1.2.448. [synthesis]
+
+CHAPTER 50 (Paper 032 — the Riemann remark)
+
+M1 — the chain of theta lifts. States: the
+lift levels between totally definite unitary
+groups, the representation at each level
+carrying a summand with the character power
+µ_j[t]; the multiplicity won, m. Moves: each
+lift is one application of the seesaw — the
+period of the iterated lift a Bessel period
+independent of the Hecke characters — and the
+chain's length is set by the sum it must
+master, the square root of X for a von
+Mangoldt sum of length X. The gap named for
+the machine, stated by the piece: the cost
+computation stops the chain at two-thirds a
+priori; the missing third is supplied outside
+the chain (divisibility of the m-fold lift; a
+gcd glued across Hecke characters), so the
+chain alone does not close. Home: 50.1.2;
+concept 1.2.462. [stated]
+
+M2 — the Stepanov bootstrap. States: a
+positivity W(1_S) at least 0, won by a
+determinant, read as Stepanov with
+multiplicity one; then the same positivity
+re-won at higher multiplicity by feeding the
+machine its own output through M1's lifts.
+Moves: determinant to positivity; positivity,
+interpreted, to the next round's
+multiplicity. The gap named for the machine:
+the interpretation step itself — that a
+determinant's sign is Stepanov's multiplicity
+in disguise is over function fields a
+theorem's shape, and over the integers the
+bet the whole argument rides on. Home:
+50.1.2; concept 1.2.461. [stated]
+
+M3 — the claim-checking machine. States:
+ANNOUNCED (a claim and a pointer); ARTIFACT
+(the checkable object published entire);
+KERNEL CHECK (the object compiled by parties
+other than its author, its axioms printed);
+COMPARATOR (the statement audited symbol by
+symbol, the code compiled under independent
+kernels); EXPOSITION (a human text that
+masters the argument). Moves, as the piece
+ran them: ANNOUNCED and ARTIFACT together;
+KERNEL CHECK within the day by strangers, the
+house's own run of the full cone still
+building at filing; COMPARATOR named and
+awaited; EXPOSITION deferred by the author's
+own plan. The illegal combinations it cannot
+rule out: KERNEL CHECK green while COMPARATOR
+fails — a proved statement that is not the
+intended one, with every earlier state
+reporting success; and EXPOSITION never
+firing at all. Home: 50.2.1; concepts
+1.2.460, 1.2.463. [synthesis]
+
+CHAPTER 51 (Paper 033 — The Music of the
+Primes)
+
+M1 — the trace-formula machine. States: a
+smoothened geometric kernel on the idele
+class group; its trace computed along the
+diagonal in two forms, GEOMETRIC (orbital
+integrals, place by place) and SPECTRAL (the
+zeros, weighted by multiplicity and Mellin
+transform), the output their identity. Moves:
+smoothen along the diagonal; Lebesgue
+differentiation along it; global-to-S-local
+deconstruction of the kernel; the S-local
+trace computation; the whole put back
+together. The gap named for the machine: the
+identity is proved for test functions in a
+coarse topology vanishing on the norm-one
+part, so the machine speaks about the zeros
+only through the test functions it can be fed
+— and the feeding of the one family that
+would locate the zeros is M2's business,
+where the break is filed (1.2.468). Home:
+51.1.2; concept 1.2.466. [stated]
+
+M2 — the step-by-step degeneration. States:
+the global convolution operator; the operator
+after k Euler factors removed, one place at a
+time; at the limit, the S-local operator of
+Connes' calculation. Moves: one replacement
+at a time (the factor of the unit ball for
+that of the unit circle), the loss accounted
+at each step, against the earlier method's
+single infinite iteration in a topology fine
+enough to make the product converge — a
+topology that makes every zero's point-mass
+continuous and collapses the output to Weil's
+explicit formulas. The gap named for the
+machine: a state it cannot pass — at a real
+Archimedean place, as the cutoff approaches
+the identity, the integrals the walk must
+carry diverge, and the uniform bound the
+passage needs does not exist. Home: 51.1.2;
+concept 1.2.467. [stated]
+
+M3 — the vetting machine for a human draft.
+States: PRIVATE DRAFT; VETTED (one expert
+reader, months); RELEASED UNDER PRESSURE;
+COMMUNITY TRIAGE; MAJOR REVISION; and the
+terminals ACCEPTED and ABANDONED, not yet
+reached. Moves: private to vetted on the
+vetter's reading; vetted to released on a
+rival claim's landing rather than the
+readiness of the draft; released to triage on
+the community's reading; triage to revision
+on the counterarguments. The illegal
+combination it cannot rule out, exhibited by
+this instance: RELEASED holding a main
+theorem in the placeholder state — no state
+of the machine checks completeness before
+release, because the release move answers to
+narrative pressure and the vetting state had
+not finished. Home: 51.2.1; concepts 1.2.465,
+1.2.464. [synthesis]
+
+CHAPTER 52 (Paper 034 — CPU-ARC: reasoning
+kept as code)
+
+M1 — the gated-use loop. States: REQUEST;
+CACHE TRIED; ANSWERED BY CACHE; FELL THROUGH
+(on either miss mark — no answer returned,
+or the run's error raised); ANSWERED BY THE
+MODEL. Moves: the cache is tried first,
+always; a returned answer is served; either
+miss mark passes the request untouched to
+the full model. The gap named for the
+machine: the gate tells answer from
+no-answer and nothing finer, so a wrong
+answer in good form passes as a right one —
+the correctness of all it serves is carried
+by the building machine entire. Home:
+52.1.2; concept 1.2.476. [stated]
+
+M2 — the building of an entry. States: the
+four opening phases in order (ISOLATED,
+BROKEN DOWN, PARAMETERS NAMED, PLANNED);
+the candidate loop — CANDIDATE, CHECKED,
+REGISTERED, or back to CANDIDATE with the
+failure written out; the root's two gates —
+RIGHT ON ITS OWN VALUES, RIGHT ON
+FRESH-PULLED VALUES; ENTRY POINTS
+REGISTERED; MERGED into the master cache.
+The gap named for the machine: every gate is
+kept by a judge of the same model's family
+that wrote the candidate — no state at which
+a non-model check decides. Home: 52.1.2;
+concept 1.2.475. [stated]
+
+M3 — the serving of a request. States:
+SEARCHED; BELOW THE LINE (the miss, handed
+to the gated-use loop); FOUND; VALUES
+PULLED; RUNNING; ANSWERED, the narration
+with the results. The gap named for the
+machine: its whole coverage hangs on the one
+likeness threshold at SEARCHED, set by the
+cache's keeper — no state sets it, checks
+it, or reports its cost in either direction.
+Home: 52.1.2; concepts 1.2.476, 1.2.474.
+[stated]
+
+M4 — the context stack. States: a stack of
+memory layers, each read by likeness; a call
+pushes a fresh layer holding its given
+values; reads search from the top down, the
+nearest scope winning; on return the layer
+is lifted and its results handed up as named
+values. The gap named for the machine:
+inside one layer, two values under near
+descriptions are separated only by the
+likeness search — scoping keeps siblings
+apart by construction and cannot keep
+meanings apart within a layer. Home: 52.1.2;
+concept 1.2.473. [stated]
+
+M5 — the making of the target. States: LOGS
+GATHERED (the run-time roles' records only);
+GROWN (made variants at about ten for one,
+their answers the source's); TRAINING;
+STOPPED (three epochs without gain, the
+best state kept); SERVING AS TARGET. The gap
+named for the machine: the grown set's
+answers pass into training with no judge
+state in this machine — a wrong answer in a
+seed grows about ten wrong lessons, and no
+state counts them. Home: 52.1.2; concept
+1.2.479. [stated]
+
+M6 — the threefold testing pipeline. States,
+per change of a problem: MADE; JUDGED
+(unanimity, or the candidate dies); RUN;
+MARKED — against the held answer where the
+values were held, against the maker's
+validated trace where they changed. The gap
+named for the machine: for changed values,
+maker, judges, and mark share one model's
+family, and no state can rule out a
+blindness all three hold in common. Home:
+52.1.2; concept 1.2.478. [stated]
+
+M7 — the life of a cache. States: BUILT
+APART (one problem, one small cache); MERGED
+(into the master cache, on passing its
+gates); GROWING (entries added, none
+rebuilt); SETTLED (the set of functions
+steady); COMPILED (the searches settled in
+advance, the network frozen). The one
+backward move: COMPILED returns to GROWING
+only through a fresh compiling after a
+change. The illegal combination it cannot
+rule out: COMPILED taken while still GROWING
+— the freeze applied before the cache has
+settled; the piece puts the compiling late in
+words, but no state measures
+settledness, so the move rests on a keeper's
+unchecked judgment. Home: 52.2.1; concepts
+1.2.477, 1.2.471. [synthesis]
+
+CHAPTER 53 (Paper 035 — Gumbel fluctuations
+of the maximum of the Airy_1 process)
+
+M1 — the gap-range dispatch. States: a pair
+of blocks at one of four ranges — TOUCHING
+(Corollary 1.3); SHORT GAPS, 1 <= r <=
+chi sqrt(2M) (Proposition 1.4); MESOSCOPIC,
+to O(sqrt(M)) (Proposition 4.3); DISTANT
+(the mixing bound). Moves: each range priced
+by its own instrument; the four prices sum
+into the anti-clustering estimate. The gap
+named for the machine: the ranges meet at
+cutoffs set by the proof's needs — the
+chi^3 > 1/2 condition is where two
+instruments exchange custody — and no state
+prices a boundary pair except by the
+instrument that claims it. Home: 53.1.2;
+concepts 1.2.490-1.2.493. [stated]
+
+M2 — the big-block / small-block assembly.
+States: BLOCKED (cores of length about N/k,
+discarded gaps of length q_N); PRICED BELOW
+and PRICED ABOVE (Bonferroni bounds per
+core); SQUEEZED ((1 - tau/k)^k below,
+(1 - tau/k + delta_k/k)^k above); CLOSED
+(k -> infinity; both bounds to e^{-tau};
+real N between floor(N) and floor(N)+1).
+The gap named for the machine: the discarded
+gaps are thrown away by count, not priced —
+the machine trusts the mixing rate to make
+what it discards harmless, and no state
+measures the discarded mass directly. Home:
+53.1.2; concept 1.2.494. [stated]
+
+M3 — the mesh refinement of Section 4.
+States: MESHED (cells of size h_M = M^{-4});
+QUIET or OSCILLATING (the event D_M(I),
+probability at most C M^4 e^{-cM^2}); REDUCED
+(off D_M, an interval exceedance forces a
+mesh point above M-1); PRICED (mesh-point
+pairs by Newman's inequality on association
+and the covariance law). The gap named for
+the machine: the reduction loses a full unit
+of level (M to M-1), a loss the tail's
+steepness absorbs but no state prices on its
+own. Home: 53.1.2; concept 1.2.492. [stated]
+
+M4 — the dyadic continuum limit of
+Appendix A. States: MESHED AT n (dyadic
+meshes on the two intervals); BARRIERS SET
+(the discrete non-crossing events,
+decreasing in n); LIMIT TAKEN (the events
+decrease to the continuum event; the
+determinants converge, upgraded to trace
+norm by telescoping and domination). The gap
+named for the machine: the domination that
+carries the limit is an analytic bound, not
+a state — a mesh whose barriers failed to
+dominate would leave a limit it cannot
+certify, and no state checks the domination.
+Home: 53.1.2; concept 1.2.491. [stated]
+
+CHAPTER 54 (Paper 036 — A proof of
+Casselman's comparison conjecture)
+
+M1 — the completion machine of Section 2.1.
+States: a finitely generated A-module;
+COMPLETED (I-adic completion, exact by
+strong Artin-Rees); READ AT LEVEL k (finite
+quotients unchanged by completion). Moves:
+completion commutes with homology, u acting
+trivially there. The gap named for the
+machine: exactness rests on a property of
+the setting no state checks. Home: 54.1.2;
+concept 1.2.507. [stated]
+
+M2 — the total-weight globalization machine
+of Section 2.2. States: a complete module;
+WEIGHT-CUT (generalized central-weight
+subcomplexes, each stabilizing at a finite
+level); GLOBALIZED PIECEWISE; ASSEMBLED
+(the inverse-limit globalization). The gap
+named for the machine: a weight that did
+not stabilize would have no finite quotient
+to globalize. Home: 54.1.2; concept
+1.2.507. [stated]
+
+M3 — the Bruhat support dispatch of Section
+3. States: a tempered distribution on X;
+SUPPORTED IN Z_k; ON ONE ORBIT (a graded
+piece T_{O_w}); PASSED UP (the Bruhat exact
+sequence). Moves: the generalized-invariant
+comparison proved orbit by orbit, assembled
+along the filtration. The gap named for the
+machine: orbits are priced separately;
+interaction lives only in the exact
+sequences. Home: 54.1.2; concept 1.2.508.
+[stated]
+
+M4 — the normal-filtration reduction of
+Sections 3-4. States: ORDER p (transverse
+jets); GRADED (distributions on the orbit
+tensored with Sym^p of the conormal
+bundle); SCALAR (reduced to a scalar
+distribution space on a unipotent
+homogeneous space); COMPUTED (central-
+subgroup induction along the fibers). The
+gap named for the machine: what the graded
+pieces cannot see, the machine cannot
+price. Home: 54.1.2; concept 1.2.508.
+[stated]
+
+M5 — the duality transfer of Section 5.
+States: a map of bounded Frechet complexes;
+DUAL CHECKED (the transpose a quasi-
+isomorphism, the dual of the smooth
+Jacquet module being the generalized
+invariants); TRANSFERRED (closed range
+theorem, Hahn-Banach); TOPOLOGICAL
+(Hausdorff homology, open mapping theorem).
+The gap named for the machine: where the
+target's homology is not Hausdorff, it
+delivers algebra, not topology. Home:
+54.1.2; concepts 1.2.495, 1.2.507. [stated]
+
+CHAPTER 55 (Paper 037 — SciNet: The
+Anatomy of Science)
+
+M1 — the taxonomy descent (METHODOLOGY.md
+Sections 1-2). States: a level of the
+taxonomy; TASKS WRITTEN (each new task
+naming the parent it refines); CORRECTED
+(expert review amends the map). Moves:
+universal tasks first, then domain, then
+subfield, each level shown the tasks one
+level up. The gap named for the machine:
+a division no researcher would recognize
+passes every state — recognition is
+checked by the reviewers, not by the
+machine. Home: 55.1.2; concepts 1.2.510,
+1.2.511. [stated]
+
+M2 — the paper-expansion pipeline
+(METHODOLOGY.md Section 3). States: a
+candidate piece of work; DRAWN; JUDGED
+(stated, implied, or not involved);
+ELICITED (uncovered work, quoted);
+REFEREED; CONSOLIDATED (kept at two papers
+and 3%); SCORED (kept at 5%); RAISED
+(filed once at the higher level). Moves:
+the literature amends the taxonomy's
+list. The gap named for the machine: work
+no paper narrates cannot be elicited —
+the machine finds only what papers show.
+Home: 55.1.2; concept 1.2.517. [stated]
+
+M3 — the rating machine (METHODOLOGY.md
+Section 4). States: a group of tasks of
+one subfield and level; POSED (a model
+answering as a researcher of ten or more
+years there); ANCHORED (the prompt's
+distribution anchors hold the group's
+scale); CLASSIFIED (Core at relevance 67
+and importance 3). The gap named for the
+machine: the rater has done none of the
+work it rates — the anchors, tuned on the
+evaluation set itself, are its only
+contact with the surveyed world. Home:
+55.1.2; concept 1.2.515. [stated]
+
+M4 — the decomposition-and-timing machine
+(METHODOLOGY.md Section 5). States: a
+task at a placement; DECOMPOSED (ordered
+steps listed, neighbours shown); TIMED
+(each step's repetitions, hands-on and
+elapsed); DECLINED (the first model may
+answer: not performed here); RESCALED (a
+second model times it, its minutes
+divided by the measured 1.66). The gap
+named for the machine: the rescaling
+constant is measured on 60 placements and
+applied to 1,489 — where the constant
+bends, every time bends with it. Home:
+55.1.2; concepts 1.2.513, 1.2.514.
+[stated]
+
+M5 — the prevalence judging machine
+(METHODOLOGY.md Sections 3, 6.3). States:
+a paper of the sample; READ (the first
+20,000 characters, or 50,000 for the
+higher levels); VERDICT PER TASK (stated
+explicitly, with a verbatim quote;
+clearly implied; not involved);
+AGGREGATED (the verdicts averaged into a
+share, citation-weighted above the
+subfield). The gap named for the machine:
+work a paper must have involved but does
+not narrate is priced by inference at the
+higher levels and missed at the subfield
+level — the machine sees the literature's
+self-portrait, not the work. Home:
+55.1.2; concept 1.2.516. [stated]
+
+CHAPTER 56 (Paper 038 — Decoding Looped
+Transformers Better for (Almost) Free)
+
+M1 — the LoopCD decoding loop (the paper's
+Sections 2-3). States, per token: ITERATED
+(the shared block applied R times from
+h_0; the first state h_1 kept aside); READ
+OUT (the final state through coda and
+head; the logit form reads h_1 out too);
+CONTRASTED (Eq. 2 in hidden space or Eq. 3
+in logit space, at strength w); GATED (the
+adaptive form only: w set from the
+unguided prediction's top-two margin,
+Eq. 4); EMITTED (the token drawn from the
+guided distribution, and the loop returns
+to ITERATED for the next token). The gap
+named for the machine: it trusts the
+first state as the weak pole — where the
+recurrence starts from noise, the hidden
+form's contrast amplifies the noise it
+means to subtract, and the reference must
+wait for burn-in (1.2.536). Home: 56.1.2;
+concepts 1.2.526, 1.2.527, 1.2.528,
+1.2.529. [stated]
+
+M2 — the depth-halving substitution (the
+paper's Section 4.3 and Appendix D).
+States: FULL DEPTH (the unguided baseline
+set at R iterations); HALVED (the loop run
+at R/2 unguided, its deficit measured —
+0.17 to 1.29 points on the scoring mean);
+GUIDED AT HALF (LoopCD applied at the
+halved depth, the deficit closed in all
+six settings); ACCOUNTED (the forward
+FLOPs taken as a fraction of the full
+pass, guidance overhead included — 0.52 to
+0.78). The gap named for the machine: its
+savings are bounded by the loop's share of
+the pass — a model whose work sits outside
+the loop has little to halve, and the
+logit form pays its readout back. Home:
+56.1.2; concept 1.2.533. [stated]
+
+CHAPTER 57 (Paper 039 — Thinking by
+Subtraction: Confidence-Driven
+Contrastive Decoding)
+
+M1 — the CCD decoding loop (the paper's
+Sections 2.2-2.3 and Algorithm 1).
+States: WARM-UP (the confidence window
+not yet full; the thresholds set inert —
+the replacement threshold at +infinity,
+the intervention threshold at -infinity —
+so the loop decodes plainly); ESTIMATE
+(the step's confidence read from the
+main logits as the top-k mean, the
+window updated); GATE (the window's
+quantiles taken; the position classed
+LC, HC or ordinary, inside the reasoning
+region only); CONTRASTED (LC positions
+only: the reference logits read from the
+contrastive cache and fused, (1+alpha)
+main minus alpha reference); EMITTED
+(the token drawn from the final
+distribution; both caches updated; the
+loop returns to ESTIMATE). The gap named
+for the machine: its gate is relative —
+the quantiles are the trace's own, so in
+a uniformly confident trace the loop
+still finds a lowest tail to intervene
+on, whether or not anything there is
+wrong in absolute terms; the machine
+cannot tell a hard trace from an easy
+one, only a position from its
+neighbours. Home: 57.1.2; concepts
+1.2.537, 1.2.538, 1.2.543. [stated]
+
+M2 — the dual-cache maintenance (the
+paper's Section 2.5, Eq. 15). States:
+MAIN (the main cache appends each
+emitted token, ordinary autoregressive
+practice); SUBSTITUTED (inside the
+reasoning region, a high-confidence
+token is written into the contrastive
+cache as the placeholder instead of
+itself); FAITHFUL (every other token is
+written into the contrastive cache as
+itself); READ (at LC positions only, the
+contrastive cache is read for the
+reference logits). The gap named for the
+machine: a substitution is permanent —
+the contrastive cache never recovers
+the anchor it replaced, so the
+reference's confusion compounds along
+the trace with every substitution, and
+late references are read from contexts
+damaged at many points; the paper does
+not measure the compounding. Home:
+57.1.2; concept 1.2.544. [stated]
+
+CHAPTER 58 (Paper 040 — Training-Free
+Looped Transformers)
+
+M1 — the looped forward pass (the
+paper's Algorithms 1-3 and Appendix
+C.1). States: PRE-LOOP (the layers
+before the window applied once; the
+window's input stashed as the anchor);
+STAGES (the K stage evaluations, each a
+damped step read against the anchor, the
+running field accumulated); BLEND (the
+window's output formed as beta parts the
+block's one-pass output and (1 - beta)
+parts the refined endpoint); POST-LOOP
+(the remaining layers applied once to
+the blended state). The gap named for
+the machine: nothing in it checks the
+endpoint it lands on — a window whose
+field is violent is integrated as
+faithfully as a mild one, and the
+failure surfaces only downstream, as
+accuracy lost or won. Home: 58.1.2;
+concepts 1.2.547, 1.2.552. [stated]
+
+M2 — the decode-time cache protocol
+(the paper's Appendix C). States:
+SNAPSHOT (each loop layer's cache length
+recorded before an iteration);
+LOOP-WRITE (the iteration attends to the
+past cache and writes its own entries);
+RESTORE (the cache cropped back to the
+snapshot, the iteration's writes
+annulled); STASH (after the final
+iteration, exactly one canonical entry
+per loop layer written, from the blended
+output — cache=last — or from the
+window's input state — cache=first). The
+gap named for the machine: its soundness
+is per-layer bookkeeping with no audit
+pass — one layer whose crop is missed
+leaves phantom context the model attends
+to for the rest of the generation, and
+the protocol itself would never notice;
+the disabled protocol (cache=none) is
+the paper's most catastrophic decode
+configuration (its Appendix G.2). Home:
+58.1.2; concept 1.2.558. [stated]
+
+CHAPTER 59 (Paper 041 — Ephyra)
+
+M1 — the property run (the library's
+composed runner; the work's blog and
+paper, Sections 1-3). States: GENERATE
+(an input drawn from the generator);
+EXECUTE (the property checked against
+the system under test); SHRINK (on
+violation, the input reduced to its
+minimal reproducer); RECORD (the failure
+remembered by seed in the regression
+file, replayed first on the next run).
+The gap named for the machine: its
+verdict is exactly as sound as the
+property and the reading of the inputs —
+a wrong property blesses wrong code, and
+the machine cannot tell a defect of the
+system from a defect of its own oracle;
+the QED find (1.2.572) is a checker whose
+reading of constants was itself the
+fault. Home: 59.1.2; concepts 1.2.561,
+1.2.566. [stated]
+
+M2 — the generator-optimization loop
+(the work's blog and paper, Sections 2.3
+and 4). States: WRITE (a generator
+authored, by the engineer or by the
+agent from a short description); MEASURE
+(code coverage and input statistics
+collected from the executions); REWRITE
+(the generator changed against the
+measurements — a feature added to its
+vocabulary, a weighting moved); RE-RUN.
+Steering is the engineer's in the open
+loop and the agent's own in the closed
+loop. The gap named for the machine, by
+the work itself: reward hacking
+(1.2.573) — the loop climbs the metric
+it is steered by, and nothing inside the
+loop prices the testing power the metric
+stands for. Home: 59.1.2; concepts
+1.2.562, 1.2.564, 1.2.574. [stated]
+
+CHAPTER 60 (Paper 042 — LoopCoder-v2)
+
+M1 — the PLT forward pass (the work's
+Appendix A, Algorithm 1). States: FIRST
+LOOP (the shared block applied once
+with full attention; its keys and
+values written to the shared cache);
+OFFSET HANDOFF (each later loop's input
+formed as the token embeddings plus the
+previous loop's states shifted one
+position); PARALLEL LOOPS (each loop's
+block evaluation proceeding
+concurrently across the token index,
+attending by the gated fusion of the
+frozen cache and its own
+sliding window); READOUT (the head
+applied to the final loop's states).
+The gap named for the machine: its
+parallelism is bought at the handoff —
+every state past the first refines a
+neighbour's state, not its own, and the
+machine carries no step that prices the
+substitution; the pricing had to be
+added from outside, as the work's own
+offset measure (1.2.582). Home: 60.1.2;
+concepts 1.2.576, 1.2.577, 1.2.578.
+[stated]
+
+M2 — the loop-count selection
+diagnostic (the work's Sections 3.2 and
+5). States: MEASURE (the per-loop
+lenses run over held-out samples — gain
+as output shift and attention
+re-routing, cost as the intrinsic
+offset measure); LOCATE (the loop where
+effective rank peaks and the per-loop
+gain collapses); SELECT (the loop count
+set at the peak — one offset tax paid,
+no more). The gap named for the
+machine: its LOCATE step reads the rank
+trajectory of one trained family; the
+machine cannot tell whether the peak it
+finds is the architecture's law or this
+family's accident — the range question
+stands open at Q204. Home: 60.1.2;
+concepts 1.2.579, 1.2.582, 1.2.583,
+1.2.585. [stated]
+
+CHAPTER 61 (Paper 043 — LOTUS)
+
+M1 — the looped latent computation (the
+work's Section 3.2 and Figure 2).
+States: PREFIX (the question encoded
+once; its KV cache C_pre frozen for the
+run); ITERATE (the latent grid refined
+by the input-injected recurrence,
+t = 1..R, every iteration attending to
+the frozen cache); READOUT (the
+post-loop states tapped twice — by the
+step loss through the LM head, and
+inserted at the latent rows of the
+final forward the answer loss scores).
+The gap named for the machine: its
+READOUT is the machine's only window on
+its own trajectory — at inference the
+tap is removed and nothing in the run
+can tell whether the latents held the
+chain; the legibility the work measures
+(1.2.597) is an analysis-time property,
+not a run-time guard. Home: 61.1.2;
+concepts 1.2.590, 1.2.594. [stated]
+
+M2 — the staged latent curriculum (the
+work's Appendix D). States: STAGE (at
+epoch e, the first K_e CoT steps stand
+as latent blocks and the rest remain
+visible tokens, the loop depth coupled
+to the width at R_e = r * K_e);
+SATURATE (K_e = K and R = 6, the full
+latent machine). The gap named for the
+machine: its staging is open-loop — the
+schedule advances by epoch count, not
+by any measure of the latents'
+readiness; a step is made latent when
+the calendar says so, ready or not.
+Home: 61.1.2; concepts 1.2.590, 1.2.591.
+[stated]
+
+M1 — the LTO sampler (the work's
+Algorithm 1). States: PROPOSE (N
+trajectories drawn from the reference
+policy and scored by the latent reward
+model, the pool's maximum reward
+recorded); FILTER (candidates drawn
+uniformly from the pool and accepted
+with probability exp((r - r_max)/beta)
+until M stand accepted); ANSWER (the
+answer decoded from an accepted
+trajectory). The gap named for the
+machine: it has no repair state — a
+rejected trajectory is discarded whole,
+never edited or continued; the machine
+can only thin the pool it was given,
+which is the selection ceiling (1.2.609)
+as a machine property. Home: 62.1.2;
+concepts 1.2.600, 1.2.603, 1.2.604.
+[stated]
+
+M2 — the latent correctness probe (the
+work's Sections 3.3 and 5, Appendix D).
+States: SAMPLE (trajectory-answer pairs
+drawn from the base model on training
+problems); LABEL (each trajectory
+labelled by its own answer's
+correctness); FIT (the sequence
+classifier trained by binary
+cross-entropy on trajectory prefixes).
+The gap named for the machine: its
+labels are outcome labels — the probe
+learns whatever in the trajectory
+correlates with the final answer, the
+problem's difficulty included; nothing
+in the machine separates signal about
+the thinking from signal about the
+question (Q210). Home: 62.1.2; concepts
+1.2.601, 1.2.606. [stated]
+
+M1 — the LaDiR inference machine (the
+work's Sections 3.2 and 3.4). States:
+BLOCK START (a <BOT> marker emitted; a
+fresh Gaussian drawn at the inflated
+noise scale for the new block); DENOISE
+(velocity-field steps from t = 1 to
+t = 0 form the block, the batch's
+repulsion field applied across parallel
+trajectories, the step count the compute
+dial); STOP CHECK (the classification
+head at <EOT> chooses another block or
+the answer); ANSWER (the answer
+generated autoregressively, conditioned
+on the latent blocks). The gap named for
+the machine: it has no revision state
+across blocks — a committed block is
+never revisited; all correction happens
+inside a block's formation, none after.
+Home: 63.1.2; concepts 1.2.611, 1.2.614,
+1.2.615, 1.2.618, 1.2.619. [stated]
+
+M2 — the two-stage training machine (the
+work's Sections 3.1 and 3.3). States:
+SPACE FIT (the beta-VAE trained on gold
+chains, encoder fine-tuned, decoder
+frozen, robustness augmentations on);
+TEACHER FORCING (the diffusion reasoner
+trained on oracle latents); ROLLOUT (the
+reasoner trained on its own generated
+latents, gradients through the
+trajectory, the flow-matching loss
+retained). The gap named for the
+machine: its stages run one way — the
+thought space is never refit to the
+latents the trained reasoner actually
+forms, so the space stays fitted to gold
+text rather than to the model's own
+thoughts. Home: 63.1.2; concepts 1.2.612,
+1.2.617. [stated]
+
+(M1) The LT-Tuning generation machine
+(Paper 046, its Algorithm 1 and
+Sections 4.2-4.3): EXPLICIT RUN (text
+forwarded to the next thinking-token
+site, the KV cache carried); FUSE (the
+context state read at the chosen
+layer; the predictive component
+computed from the last distribution —
+temperature, top-p, the thinking token
+masked — and the fused embedding
+installed as the site's input); LATENT
+STEP (the position consumed on its
+derived representation, never
+verbalized); ANSWER (greedy decoding
+to the extracted final number). The
+gap named for the machine: the sites
+are placed by learned behaviour, not
+by any checkable rule at inference,
+and a misplaced latent step is spent
+silently. Home: 64.1.2; concepts
+1.2.624, 1.2.626. [stated]
+
+(M2) The three-stage curriculum
+machine (Paper 046, its Sections
+4.1-4.3): WARM-UP (explicit
+chain-of-thought fine-tuning); DYNAMIC
+INSERTION (the stage-1 checkpoint's
+confidence read along gold text; sites
+below the threshold marked; zero to k
+latent tokens inserted per site;
+latents initialized from raw hidden
+states); FUSION (the latent
+representations replaced by the fused
+construction; the adapter trained
+where embeddings untie). The gap named
+for the machine: one-way — the
+insertion sites are drawn by the
+least-trained model in the pipeline
+and never re-scanned as the model
+changes. Home: 64.1.2; concepts
+1.2.626, 1.2.631. [stated]
+
+(M1) The RLTT training machine (Paper
+047, its Algorithm 1 and Section 4.2):
+SAMPLE (g rollouts per prompt under
+the terminal-loop policy); SCORE (each
+rollout's binary outcome reward
+against the ground truth); NORMALIZE
+(group advantages from the rollout
+rewards); CREDIT (the per-loop
+log-probability of every emitted token
+recorded at every loop; the
+trajectory-weighted objective formed
+with the loop weights and the KL
+term); STEP (one optimizer update).
+The gap named for the machine: its
+credit is exactly as fine as its
+weights and no finer — one bit of
+reward per rollout, and nothing
+distinguishes a trajectory that
+reasoned to its answer from one that
+stumbled into it. Home: 65.1.2;
+concepts 1.2.637, 1.2.639. [stated]
+
+(M2) The LoopLM generation machine
+(Paper 047, its Section 3.1): LOOP
+(the shared blocks re-applied to the
+hidden state; a next-token
+distribution readable at every loop;
+the exit head quoting a halting
+probability per loop); EMIT (the next
+token sampled from the terminal
+loop's distribution alone). The gap
+named for the machine: generation
+discards what it computes — the
+intermediate distributions are
+produced and thrown away at inference,
+and only the training machine ever
+sees the trajectory. Home: 65.1.2;
+concepts 1.2.636, 1.2.640. [stated]
+
+(M1) The recurrent-depth forward
+machine (Paper 048, its Sections
+3.1-3.2): EMBED (the prelude maps the
+tokens to the latent input e); INIT
+(the state s_0 sampled from the
+scaled prior); ITERATE (the shared
+core applied to s and e, e re-injected
+at every step, r times); READ (the
+coda and tied head turn any state
+into a distribution). The gap named
+for the machine: its depth is set
+from outside — r arrives from the
+sampler, the budget, or the exit
+criterion, never from the machine.
+Home: 66.1.2; concepts 1.2.647,
+1.2.653. [stated]
+
+(M2) The sampled-depth training
+machine (Paper 048, its Sections 3.2
+and 4.1): SAMPLE (one depth per
+sequence from the log-normal Poisson
+law, locked across workers); UNROLL
+(the forward machine run r
+iterations); TRUNCATE (the backward
+pass through the last k = 8
+iterations only); STEP (Adam updates
+all weights). The gap named for the
+machine: the gradient never sees the
+early iterations — the trajectory's
+beginning is shaped only through the
+states its last k steps inherit.
+Home: 66.1.2; concepts 1.2.648,
+1.2.650. [stated]
+
+(M1) The four-perspective sorting
+machine (Paper 049, its Sections 2-6):
+every candidate work is read once and
+placed under token-wise strategies,
+internal mechanisms, analysis and
+interpretability, or applications,
+cross-cut by the horizontal–vertical
+axis. The gap named for the machine:
+no bin for a work that both performs
+on a trajectory and reads it. Home:
+67.1.2; concepts 1.2.660, 1.2.661.
+[synthesis]
+
+(M2) The living-bibliography machine
+(Paper 049, its abstract and Section
+1): the survey's named repository is
+maintained as a running artifact —
+COLLECT, SORT, PUBLISH, UPDATE — its
+revisions standing on the listing as
+the machine's own trace. The gap named
+for the machine: no stopping state,
+and no stated cadence. Home: 67.1.2;
+concept 1.2.660. [synthesis]
+
+M1 — the step-supervised loop machine
+(the work's Section 4.2). States: the
+carried embedding after each application
+of the single block, the input re-
+injected at every application; across
+the mixed-length dataset, the same block
+at every depth the lengths contain.
+Transitions: APPLY (the block runs once
+more); GRADE (at exactly the state the
+task's step law numbers, the decoded
+answer is compared to the target and the
+loss taken; every other state passes
+ungraded). The gap named for the
+machine: it has no failure state for its
+middle — no intermediate state is ever
+marked wrong. Home: 68.1.2; concepts
+1.2.674, 1.2.675, 1.2.680. [stated]
+
+M2 — the adaptive-halting machine (the
+work's Section 4.3). States: a run in
+progress at step t, holding the decoded
+outputs and confidences of every step so
+far. Transitions: RUN (apply the block
+again); READ (decode the current output
+and score its confidence); HALT (stop at
+the step the task's law names, supplied
+from outside; or, at the cap, keep the
+step of maximum confidence). The gap
+named for the machine: it has no state
+for 'no step was right' — the confidence
+rule returns the best of what ran. Home:
+68.1.2; concepts 1.2.676, 1.2.677,
+1.2.678. [stated]
+
+M1 — the MLISP evaluator (the work's
+Section 2.4). States: a stack of binary
+trees over the one atom, the program's
+remaining suffix, and the bindings of
+the inputs and of every symbol the
+prefix definitions have minted.
+Transitions: PUSH 0 (the atom); CONS
+(pair the top two); TAKE (replace the
+pair i by its first or second part);
+DECIDE (continue with exactly one of
+two branches, the unchosen one never
+evaluated); RECUR (re-enter the
+function being defined); MINT (a prefix
+definition binds its symbol before the
+program runs). Terminal state: one
+value on the stack. The gaps named for
+the machine: it has no error state —
+TAKE on the atom returns no value — and
+no halting state for a recursion whose
+DECIDE never reaches its base branch.
+Home: 69.1.2; concepts 1.2.683, 1.2.685,
+1.2.686. [stated]
+
+M2 — the clone-saturation machine (the
+work's Section 3.4 and Appendix A.3).
+States: a set of generated functions
+held as tables, seeded with the
+projections and the presentation's
+constants. Transitions: COMPOSE (apply
+every generator entrywise to the tables
+present); ADD (admit every table not
+seen before). HALT: a COMPOSE round
+that adds nothing — the set is the
+clone, and sameness up to relabeling is
+read off the saturated sets. The gap
+named for the machine: its state space
+is finite but unbounded by anything
+humane — the four-element magma row
+stands uncomputed above 10^5 CPU-years.
+Home: 69.1.2; concept 1.2.694. [stated]
+
+Paper 052's machines (Chapter 70): the
+scoring machine [inferred] — EXTRACT a
+response to one answer string; COMPARE
+it with the key's entry by equality;
+COUNT the agreements into pass@k or
+mean@k. Its named gaps: no state for a
+right answer in an unextractable form,
+and none for a malformed key row, which
+a strict scorer counts as a miss for
+every response. The circulation machine
+[inferred] — FRESH at issue; CIRCULATING
+as downloads and mirrors spread;
+ABSORBED when the rows stand inside a
+training corpus, a state observed in the
+wild this pass. Its named gaps: no
+transition back, and absorption
+invisible from the artifact itself.
+Home: 70.1.2; concepts 1.2.700, 1.2.703,
+1.2.704. [inferred]
+
+Paper 053's machines (Chapter 71): the
+four-stage post-training pipeline
+[stated] — COLD-STARTED,
+REASONING-TRAINED, FUSED,
+GENERAL-TUNED; the small models take
+the distilled branch and never enter
+it. Its named gaps: no transition
+back, and no state recording which
+road a printed row took. Home: 71.1.2;
+concepts 1.2.710, 1.2.712, 1.2.714,
+1.2.717. [stated] The thinking-budget
+machine [synthesis] — THINKING under a
+harness threshold; at the threshold
+the stop-thinking instruction is
+inserted and the model ANSWERS from
+partial thought. Its named gaps: no
+resumption state, and the threshold
+invisible in the weights. Home:
+71.1.2; concepts 1.2.711, 1.2.710.
+[synthesis]
+
+Paper 054's machines (Chapter 72): the
+quantification-and-decoding pipeline
+[stated] — SCORE a training prompt
+under every candidate contrast of the
+noisy half; LABEL it with the winning
+layer, or NO-CONTRAST; ACCUMULATE the
+pairs into the database; TRAIN the
+predictor; then, at inference,
+CLASSIFY each prompt, CONTRAST the
+two readouts under the plausibility
+gate, and DECODE from the difference.
+Its named gaps: no transition back
+from inference to labelling, and no
+state for the prompts the gate, not
+the contrast, decided. The hesitation
+machine [synthesis] — the final layer
+CONFIDENT or HESITANT over a token;
+HESITANT, the shallow lean tips it
+and the token SETTLES; CONFIDENT, the
+subtraction passes through without
+effect. Its named gaps: no state for
+a hesitation the contrast itself
+made, and no appeal for conviction.
+Home: 72.1.2; concepts 1.2.722,
+1.2.725, 1.2.726, 1.2.727, 1.2.728,
+1.2.730. [the first stated, the
+second synthesis]
+
+Paper 055's machines (Chapter 73): the
+two-stage gate-training machine
+[stated] — Stage I trains gates and
+model JOINTLY under expected loss
+minus beta times entropy, the
+distribution held BROAD; Stage II
+trains the gates ALONE against
+targets from the model's own detached
+losses, the distribution SHARPENED.
+Its named gaps: no transition back to
+broadening, and no audit of the
+targets. The staged pipeline with its
+stability governor [stated] — WARMUP
+to a first STABLE phase at eight
+steps; INSTABILITY presents; the
+governor CUTS steps to four, RAISES
+the batch, HALVES the KL coefficient;
+the trunk SPLITS, kept and upcycled;
+each branch runs STABLE, ANNEALING,
+LONGCT and MID-TRAINING to SFT. Its
+named gaps: the governor is the
+authors' hand, fired by observation,
+not by a threshold state; and the
+retired eight-step configuration is
+never revisited at the larger size.
+The inference depth machine [stated]
+— a token ENTERS the loop, the gate
+READS, the CDF ACCUMULATES, the token
+EXITS at the threshold or FALLS BACK
+to the maximum step, its past served
+in decoding from the last step's
+cache alone. Its named gaps: the
+threshold is set outside the machine,
+and an early-exited token cannot be
+deepened within the run. Home:
+73.1.2; concepts 1.2.735, 1.2.736,
+1.2.737, 1.2.738, 1.2.744, 1.2.745.
+[all three stated]
+
+MACHINE — THE DOLA DECODING MACHINE
+(Paper 056). Project the final layer
+and every candidate premature layer
+through the affine head; score each
+candidate against the final layer by
+Jensen-Shannon divergence; select the
+most divergent; contrast the two
+logit vectors; zero the tokens
+outside the plausibility set; apply
+the repetition penalty; sample;
+repeat.
+Home: 74.1.2; concepts 1.2.746,
+1.2.747, 1.2.748, 1.2.752, 1.2.755.
+[stated]
+
+MACHINE — THE BUCKET-VALIDATION
+MACHINE (Paper 056). Partition the
+candidate layers into two to four
+contiguous buckets; run the
+validation split once per bucket;
+keep the winner; freeze it for the
+task.
+Home: 74.1.2; concepts 1.2.749,
+1.2.753. [stated]
+
+MACHINE — THE CURATION MACHINE
+(Paper 057). Survey the competitions
+and catalog them by difficulty,
+volume, availability, language,
+discipline and years; select against
+the design principles; convert the
+official PDFs by OCR and verify by
+hand; structure each problem as a
+Problem-Solution-Answer triple;
+remove near-duplicates by a small
+mathematics model's embeddings under
+cosine similarity; annotate subfield
+and answer type by hand; compile the
+shared-scenario physics problems
+into progressive units.
+Home: 75.1.2; concepts 1.2.758,
+1.2.759, 1.2.764, 1.2.765, 1.2.766.
+[stated]
+
+MACHINE — THE AUTOMATIC SCORING
+MACHINE (Paper 057). Preprocess the
+ground truth and the model output;
+return true on an exact match;
+compare intervals and tuples
+elementwise; compare numbers within
+the problem's tolerance; normalize
+equations to one side and divide;
+test expressions by simplifying
+their difference toward zero in
+SymPy.
+Home: 75.1.2; concepts 1.2.759,
+1.2.760, 1.2.768. [stated]
+
+MACHINE — THE EVALUATION MACHINE
+(Paper 057). Run each model over the
+open-ended subsets; remove the
+responses never returned; score the
+survivors with the scoring machine;
+combine the subset accuracies as
+micro-averages weighted by problem
+counts.
+Home: 75.1.2; concepts 1.2.757,
+1.2.767. [stated]
+
+Paper 058's machines (Chapter 76): the
+scoring machine [inferred] — Chapter
+70's machine over a furnished key:
+EXTRACT a response to one answer
+string; COMPARE it with the key's
+entry by equality; COUNT the
+agreements. Its named gaps: no state
+for normalization — seven of the
+key's strings are zero-padded
+(1.2.772), and an unpadded extraction
+fails those rows invisibly — and no
+state in which the key is doubted,
+though this key's rows carry their
+own solutions to doubt it with. The
+derivation machine [inferred] — the
+examination's problems and the
+community's solutions COLLECTED on
+the wiki the rows name; ninety of
+them TRANSCRIBED into a validation
+set (1.2.774); the 2024 thirty SLICED
+and RE-ISSUED as one file, the parent
+ids kept (1.2.769, 1.2.771). Its named
+gap: no step in the chain re-derives
+an answer — the key descends through
+two transcriptions unaudited until
+this filing.
+Home: 76.1.2; concepts 1.2.700,
+1.2.769, 1.2.771, 1.2.772, 1.2.774.
+[inferred]
+
+Paper 059's machines (Chapter 77):
+the guided sampling machine
+[stated] — at each noise level,
+EVALUATE the main model and the
+guide at the same sample, FORM the
+extrapolated denoiser, STEP along
+the guided field; at sigma zero,
+EMIT. Its named gaps: no state
+examines the pair's compatibility
+(1.2.779), none records the guide's
+provenance, and none reads the
+sample being formed — the difference
+is spent blind. The guide-manufacture
+machine [stated] — TRAIN the main
+model full; TRAIN the guide smaller
+and shorter on the same data (or
+KEEP an early snapshot); RECONSTRUCT
+both at candidate EMA lengths
+(1.2.783); SEARCH the five
+parameters by grid over
+50,000-image evaluations, best of
+three. Its named gaps: the search,
+not the guide, is the machine's real
+cost (some 30,000 evaluations
+against +3.6% of training), and no
+state selects the guide by a rule.
+Home: 77.1.2; concepts 1.2.615,
+1.2.776, 1.2.777, 1.2.778, 1.2.779,
+1.2.783. [stated]
+
+Paper 060's machines (Chapter 78):
+the looped in-context solver
+[stated] — EMBED the prompt, set the
+state to zero, LOOP-STEP the one
+block over state-plus-prompt (the
+input injection, 1.2.680, spent at
+every step), READ OUT at the query
+position when the run is stopped. Its
+named gaps: no state counts steps
+against a budget, none tests
+convergence — the fixed point
+(1.2.786) is observed, never checked
+— and none detects that the prompt
+has left the training distribution.
+The fixed-point training machine
+[stated] — SAMPLE a prompt, UNROLL
+the block b times, COMPUTE the loss
+on the last T iterates only
+(1.2.785), SCHEDULE b upward over
+training, UPDATE by Adam; the pair
+(b, T) searched per task for the
+minimum that prevents divergence
+(1.2.787). Its named gaps: no state
+verifies the learned map is a
+contraction, and no state chooses
+(b, T) — adaptive looping is the
+paper's own named future work.
+Home: 78.1.2; concepts 1.2.680,
+1.2.784, 1.2.785, 1.2.786, 1.2.787.
+[stated]
+
+Paper 061's machines (Chapter 79):
+the context-aware decoding machine
+[stated] — at each token RUN the
+model twice, once with the context
+and once with it withheld, COMBINE
+the logit streams as (1 + α) times
+the first minus α times the second,
+SAMPLE from the adjusted distribution.
+Its named gaps: no state sets α, no
+state asks whether the context
+deserves its amplification, and no
+state prices the second forward pass.
+The entity-swap construction machine
+[stated] — IDENTIFY the named-entity
+questions, TAKE each gold document,
+REPLACE its answer entity at random,
+SCORE exact match against the planted
+entity. Its named gaps: the random
+draw is unrecorded, and no state
+separates reading from compliance.
+Home: 79.1.2; concepts 1.2.791,
+1.2.792, 1.2.793, 1.2.794, 1.2.796,
+1.2.797. [stated]
+
+Paper 062's machines (Chapter 80):
+the classifier-free guidance
+decoding machine [stated] — at each
+token RUN the model twice, once on
+the conditioning prompt and once on
+the reference conditioning, COMBINE
+the logit streams as reference +
+γ·(conditional − reference), SAMPLE
+from the combined distribution. Its
+named gaps: no state sets γ, no
+state fixes the reference branch's
+seed, and no state measures whether
+adherence improved. The
+paired-preference study machine
+[stated] — ENUMERATE system prompts
+against user prompts, SAMPLE
+combinations, GENERATE a paired
+completion for each (γ = 1 against
+a γ drawn at random from 1 to 6),
+COLLECT blind human votes on two
+questions, AGGREGATE preference by
+γ. Its named gaps: most sampled
+pairs were never judged and the
+per-γ vote counts are unreported,
+and the random dose mixes the dose
+with the effect.
+Home: 80.1.2; concepts 1.2.800,
+1.2.802, 1.2.803. [stated]
+
+Paper 063's machines (Chapter 81):
+the contrastive decoding machine
+[stated] — at each token RUN the
+expert and the amateur, MASK by
+the expert's plausibility (the
+α-mask), COMBINE the logit streams
+as (1 + β)·expert − β·amateur,
+DECODE greedily or by sampling.
+Its named gaps: no state sets β or
+α, no state measures the
+expert–amateur gap it spends, and
+no state checks the arithmetic of
+what it generates. The contrastive
+ranking machine [stated] — SCORE
+each candidate completion by the
+contrastive objective,
+length-normalized, RANK the
+candidates, SELECT the highest.
+Its named gaps: no state
+calibrates β per task, and the
+machine cannot abstain or report
+its margin. The error-census
+machine [stated] — SAMPLE a
+hundred problems, CLASSIFY each
+arm's wrong answers by primary
+failure (arithmetic, missing step,
+semantic, degeneration), COUNT by
+category and arm. Its named gaps:
+the classification is manual and
+single-label with no agreement
+count, and the census reads errors
+only.
+Home: 81.1.2; concepts 1.2.808,
+1.2.809, 1.2.810, 1.2.811, 1.2.814,
+1.2.815. [stated]
+
+Paper 064's machines (Chapter 82):
+the VLD scaling machine [stated] —
+TAKE a base transformer, APPLY a
+reuse pattern at a repetition
+factor, TRAIN from scratch or by
+fine-tuning, MEASURE absorbed
+entropy and exact-answer accuracy.
+Its named gaps: no state chooses
+pattern or factor, no state
+watches the dose for
+non-monotonicity, and its two
+measures never meet inside the
+machine. The capacity-measurement
+machine [stated] — BUILD a corpus
+of uniform random tokens, TRAIN
+the model to remember it, READ the
+summed entropy of its own
+next-token distributions, SUBTRACT
+from the corpus's known entropy:
+ΔH. Its named gaps: its verdict in
+this work is a figure, not
+numbers, and it carries no state
+distinguishing a fact stored from
+a noise token stored. The iGSM
+reasoning-measurement machine
+[stated] — GENERATE problems at
+controlled operation counts, TRAIN
+at fifteen or fewer, GENERATE
+solutions greedily, GRADE final
+answers by exact match. Its named
+gaps: the grading stands outside
+the run, and the census reads
+final answers only.
+Home: 82.1.2; concepts 1.2.817,
+1.2.818, 1.2.819, 1.2.820.
+[stated]
+
+Paper 065's machines (Chapter 83):
+the evaluation machine [stated] —
+ENUMERATE tasks against a model,
+BUILD each document's context,
+CONSTRUCT requests of the task's
+output type, DISPATCH to the
+model's three methods, SCORE by
+process_results, AGGREGATE, REPORT
+with bootstrap standard error. Its
+named gaps: no state verifies a
+config against the benchmark's
+official procedure, no state runs
+decontamination, and the machine
+believes the model's returns
+entire. The few-shot assembly
+machine [stated] — DRAW examples
+from the fewshot split by the
+seeded sampler, FORMAT by
+doc_to_text, JOIN ahead of the
+target document. Its named gaps:
+the seed is one constant for every
+task, and no state prices the
+draw. The decontamination machine
+[stated] — BUILD the test
+documents' word 13-grams, INDEX
+the training corpus against them,
+CUT a 200-character window around
+each hit, DROP documents past the
+dirtiness cutoff of ten, EMIT the
+cleaned corpus. Its named gaps: it
+sees only exact thirteen-word
+runs, its index is built outside
+it, and no run records whether it
+was ever run.
+Home: 83.1.2; concepts 1.2.821,
+1.2.822, 1.2.823, 1.2.825, 1.2.826,
+1.2.827. [stated]
+
+Paper 066's machines (Chapter 84):
+the input generation machine
+[stated] — BUILD a prompt from the
+ground truth, example inputs and
+an instruction, QUERY ChatGPT for
+seed inputs, FILTER by the input
+contract, then LOOP: DRAW a seed,
+MUTATE by type, FILTER, ADMIT to
+the pool, until the hour's budget
+ends. Its named gaps: no state
+measures coverage of the input
+space, the budget is a wall clock,
+and the filter's discards are
+nowhere counted per problem. The
+differential evaluation machine
+[stated] — SAMPLE two hundred
+programs per temperature and one
+greedy, RUN sample and ground
+truth on each input, COMPARE
+outputs, FAIL on disagreement or
+on the time bound, AGGREGATE the
+unbiased pass@k. Its named gaps:
+the machine believes the ground
+truth entire, and its time bound
+folds speed into correctness with
+no state separating them. The
+reduction machine [stated] —
+COMPUTE each test's requirement
+set in the three currencies,
+leave-one-out for the sample
+kills, GREEDILY cover until the
+union is preserved, EMIT the
+distilled suite. Its named gaps:
+no state re-derives the suite for
+a new model family, and a test
+whose value no currency names is
+dropped without record.
+Home: 84.1.2; concepts 1.2.828,
+1.2.829, 1.2.830, 1.2.831, 1.2.832,
+1.2.833, 1.2.834. [stated]
+
+Paper 067's machines (Chapter 85):
+the contrastive decoding machine
+[stated] — RUN both models on the
+prefix, FILTER the vocabulary by
+the plausibility constraint, SCORE
+the survivors by the difference of
+log-probabilities, BEAM-SEARCH the
+continuation. Its named gaps: no
+state sets alpha or the amateur's
+temperature, and no state tests
+the failure-mode rhyme the premise
+needs. The paired-preference
+machine [stated] — PAIR two
+methods' continuations per prompt,
+COLLECT blind Turker votes on
+fluency and coherence, AGGREGATE
+the preference shares, behind a
+qualification funnel of sixty
+seated and about twenty passed.
+Its named gaps: the shares stand
+without denominators, and its wage
+arithmetic does not recompute. The
+beamprefix machine [stated] —
+SAMPLE prompts, BEAM-SEARCH the
+expert and HARVEST its
+degeneration, PREFIX-TUNE a small
+model on the harvest, INSTALL it
+as the amateur. Its named gaps: no
+state measures the manufactured
+rhyme, and the harvest is one
+search width's degeneration.
+Home: 85.1.2; concepts 1.2.836,
+1.2.837, 1.2.838, 1.2.840, 1.2.841.
+[stated]
+
+Paper 068's machines (Chapter 86):
+the joint training machine
+[stated] — SAMPLE a data pair,
+DISCARD the conditioning with
+probability p_uncond, SAMPLE a log
+signal-to-noise ratio and a noise,
+CORRUPT the sample, TAKE A GRADIENT
+STEP on the noise-prediction loss,
+repeat to convergence. Its named
+gaps: no state sets p_uncond, and
+no state measures the two branches'
+relative fit. The classifier-free
+sampling machine [stated] — DRAW
+noise at the lowest ratio, EVALUATE
+the denoiser twice per step (on the
+conditioning and on the null), FORM
+the guided score (1+w)·cond −
+w·uncond, CONVERT to a clean-sample
+estimate, STEP the ancestral
+transition, RETURN the final
+estimate. Its named gaps: no state
+sets w, no state counts the doubled
+price per step, and no state checks
+the guided field for a potential.
+Home: 86.1.2; concepts 1.2.800,
+1.2.844, 1.2.846, 1.2.847, 1.2.848.
+[stated]
+
+Paper 069's machines (Chapter 87):
+the Bit Diffusion training machine
+[stated] — ENCODE the datum to
+bits, CAST to analog bits, SAMPLE
+a time and a noise, CORRUPT,
+ESTIMATE the clean bits with the
+conditioning input zeroed, KEEP
+that estimate with probability one
+half (gradient stopped) as the
+conditioning signal, PREDICT again
+with the signal concatenated, TAKE
+THE REGRESSION LOSS. Its named
+gaps: no state sets the one-half
+drop rate, and no state measures
+whether the generated bits
+concentrate at the poles. The Bit
+Diffusion sampling machine
+[stated] — DRAW noise, at each
+step FORM the current and next
+times with the td offset, PREDICT
+the clean bits with the carried
+estimate concatenated, STEP by the
+DDIM or DDPM rule, CARRY the
+prediction forward, at the end
+THRESHOLD at zero and DECODE. Its
+named gaps: no state sets the step
+count or the td offset, and no
+state reads the threshold's
+margin. Home: 87.1.2; concepts
+1.2.849, 1.2.850, 1.2.851.
+[stated]
+
+Paper 070's machines (Chapter 88):
+the HumanEval grading machine
+[stated] — ASSEMBLE the prompt,
+SAMPLE two hundred completions at
+the chosen temperature, EXECUTE
+each in the sandbox against the
+problem's tests, COUNT the
+correct, ESTIMATE pass@k by the
+unbiased form. Its named gaps: no
+state chooses the temperature,
+whose optimum moves with the
+budget, and no state audits the
+tests. The continuous-integration
+tracing machine [stated] — READ
+the CI configuration, BUILD the
+environment, RUN the integration
+tests under a profiling hook,
+RECORD every called function's
+inputs and outputs, HARVEST the
+pairs as unit tests. Its named
+gaps: the harvest bounded by what
+can be pickled out of the room —
+some 40,000 functions of millions
+— and builtin and library calls
+swept in with the project's own.
+The self-filtering machine
+[stated] — SAMPLE one hundred
+solutions a curated problem from
+the largest held model, KEEP the
+problem if one passes, DISCARD it
+otherwise, REPEAT to remove the
+stateful. Its named gap: the
+filter's standard is the filter
+model's own reach, and ambiguity
+cannot be told from difficulty.
+Home: 88.1.2; concepts 1.2.854,
+1.2.855, 1.2.857. [stated]
+
+Paper 071's machines (Chapter 89):
+the sampling-and-filtering grading
+machine [stated] — ASSEMBLE the
+prompt, SAMPLE eighty completions
+at temperature 0.5, EXECUTE each
+against the problem's three
+asserts, COUNT the problems any
+sample solves and the samples that
+solve. Its named gaps: no state
+chooses the temperature or the
+budget, and no state audits the
+tests. The dialog repair machine
+[stated] — PRESENT the failed
+problem and attempt, ACCEPT a
+one-sentence hint, RESAMPLE, to at
+most four turns. Its named gaps:
+no state chooses the hint, and no
+memory is kept across problems.
+The execution-prediction machine
+[stated] — PRESENT a ground-truth
+program under a stated
+configuration with a test input,
+PREDICT its output, SCORE by exact
+match against the true execution.
+Its named gap: the score cannot
+separate simulation from
+pattern-matching, the examples
+outscoring the code. Home: 89.1.2;
+concepts 1.2.854, 1.2.861,
+1.2.863, 1.2.866, 1.2.867.
+[stated]
+
+Paper 072's machines (Chapter 90):
+the verifier-training machine
+[stated] — FINETUNE the generator
+two epochs on the worked key,
+SAMPLE one hundred completions
+per training problem, LABEL each
+by its final answer, TRAIN the
+verifier one epoch on the joint
+objective. Its named gaps: the
+labels bless flawed reasoning
+with right answers, and no state
+regenerates the training
+solutions as the verifier
+improves. The rank-and-select
+machine [stated] — SAMPLE one
+hundred completions at
+temperature 0.7, SCORE each with
+the verifier, RETURN the argmax
+or the top-ranked answers' vote.
+Its named gaps: no state bounds
+the search — past roughly four
+hundred completions the output
+worsens as the judge is fooled —
+and no state prunes a partial
+solution, though the judge can
+read one. The calculator-override
+machine [stated] — WATCH for a
+<<...>> annotation, OVERRIDE the
+tokens after the equals sign with
+the evaluated result, CONTINUE
+sampling. Its named gaps: the
+annotation habit is learned from
+imperfect annotations, and the
+original instrument's disclosed
+bugs make every score it produced
+a slight underestimate. Home:
+90.1.2; concepts 1.2.868, 1.2.869,
+1.2.870, 1.2.871, 1.2.874.
+[stated]
+
+Paper 073's machines (Chapter 91):
+the prompted-examination machine
+[stated] — ASSEMBLE the prompt
+from the subject's name, five
+development examples with their
+answers, and the test question,
+SCORE the four answer tokens'
+probabilities, RETURN the argmax.
+Its named gaps: the model never
+writes an answer, its knowledge
+read off four tokens' relative
+probabilities; and the five
+examples are fixed per subject,
+no state adapting the prompt to
+the question. The
+fine-tune-and-transfer machine
+[stated] — FINETUNE on other
+question-answering datasets, or
+on those plus the table's own
+development and validation sets,
+EVALUATE on the test split
+untuned further, PREDICT by token
+overlap or a trained four-class
+head. Its named gaps: the three
+smallest train on 1,825 of the
+table's own questions, so
+transfer and fine-tuned claims
+share one results table; and no
+state asks which source data
+carried the transfer. The
+contamination-audit machine
+[stated] — COMPUTE each task's
+mean question log-probability
+under the examined model,
+CORRELATE against per-task
+accuracy, READ the sign. Its
+named gaps: the audit reads the
+questions only, never the answers
+or the choices' order; and it
+sees verbatim memorization only.
+Home: 91.1.2; concepts 1.2.875,
+1.2.876, 1.2.881.
+[stated]
+
+Paper 074's machines (Chapter 92):
+the pair-scoring machine [stated]
+— for each solution, ASSEMBLE the
+goal, the solution and a [CLS]
+token, SCORE the [CLS] state
+through a linear transformation,
+SOFTMAX over the two scores,
+RETURN the higher. Its named
+gaps: the two solutions are never
+compared inside the model, each
+priced against the goal alone;
+and fine-tuning is unstable, some
+configurations at chance, only
+the best-on-validation reported.
+The annotation machine [stated] —
+SEED annotators with instruction
+pages from six categories, ELICIT
+a goal, a valid solution and a
+trick permutation, QUALIFY above
+80 percent, VALIDATE by other
+annotators, REMOVE the
+low-agreement items. Its named
+gaps: validation deletes the
+expert tail, the commonsense
+boundary set by annotator
+agreement; and the tricks are
+human-authored, the difficulty
+partly a portrait of the
+annotators. The AFLite machine
+[stated] — FINE-TUNE BERT-Large
+on 5,000 examples, EMBED the
+rest, RUN an ensemble of linear
+classifiers on random subsets,
+DISCARD the instances whose
+labels the embeddings indicate,
+PRODUCE the folds from what
+survives. Its named gaps: the
+bias removed is one model's
+portrait, artifacts invisible to
+that model surviving by
+construction; and split identity
+and difficulty entangled, the
+folds the filter's own product.
+Home: 92.1.2; concepts 1.2.882,
+1.2.884, 1.2.885.
+[stated]
+
+Paper 075's machines (Chapter 93):
+the crowdsourcing machine
+[stated] — PRIME each worker with
+an anchor word from a randomly
+assigned WikiHow article, WRITE
+twins of fifteen to thirty words
+with at least 70 percent overlap,
+VALIDATE each question by three
+workers (majority key, agreed
+unambiguity, no word-association
+answer), DISCARD the invalid, 68
+percent surviving. Its named
+gaps: the third validation test
+asks humans to certify the
+absence of a bias humans
+demonstrably insert; and the
+seeding flattens topics, not
+strategies. The AfLite machine
+[stated] — FINE-TUNE RoBERTa on
+6,000 instances, EMBED the
+remaining 47,000, DISCARD the
+6,000, ENSEMBLE sixty-four
+logistic regressions on random
+partitions, SCORE each instance
+by the ensemble's agreement with
+its label, REMOVE the top five
+hundred at or above 0.75, ITERATE
+until a phase removes fewer. Its
+named gaps: the bias removed is
+RoBERTa's portrait; and it
+addresses instances, not pairs,
+breaking twins without knowing
+the pair structure exists. The
+fill-in scoring machine [stated]
+— REPLACE the blank with each
+option in turn, SCORE the two
+completions, RETURN the higher;
+its diagnostic variant restricts
+the input to the local context.
+Its named gaps: each option is
+priced in a separate pass, the
+two candidates never held against
+each other; and the diagnostic
+prices exactly the leak the
+dataset was built to exclude. The
+transfer machine [stated] —
+FINE-TUNE on WinoGrande,
+EVALUATE zero-shot on the target
+or fine-tune further on the
+target's own splits. Its named
+gap: it cannot distinguish
+teaching commonsense from
+teaching the target's artifacts.
+Home: 93.1.2; concepts 1.2.884,
+1.2.889, 1.2.891, 1.2.894.
+[stated]
+
+Paper 076's machines (Chapter 94):
+the universal recurrence machine
+[stated] — INITIALIZE the state
+with the symbols' embeddings;
+STEP: add the two-dimensional
+coordinate embedding, ATTEND
+across all positions, TRANSITION
+by one shared position-wise
+function, with residuals and
+layer normalization; REPEAT T
+times; READ the final state; the
+decoder runs the same machine
+over the output positions,
+attending also to the encoder's
+final state, generating
+autoregressively. Its named
+gaps: the step count arrives
+from outside, and the block
+tells its steps apart only
+through the coordinate
+embedding. The dynamic halting
+machine [stated] — per position
+still running: PREDICT a halting
+probability from the state,
+ACCUMULATE it, HALT at the
+threshold with the remainder
+completing the mass, BLEND the
+output state by the
+remainder-weighted rule, COPY
+halted states forward; STOP when
+all have halted or the maximum
+is reached. Its named gaps: the
+threshold is a hyperparameter
+set outside the run; halted
+positions still occupy their
+steps in the synchronous form;
+and the work's own translation
+headline runs without it. The
+universality reduction [stated]
+— SET the self-attention with
+its residual to the identity,
+the transition to a convolution,
+and the step count to the
+input's length, yielding a
+Neural GPU. Its named gap: the
+reduction runs over
+parameterizations, not over any
+trained instance, and the
+length-scaling count it needs is
+supplied by no experiment.
+Home: 94.1.2; concepts 1.2.523,
+1.2.896, 1.2.897, 1.2.898,
+1.2.899, 1.2.900.
+
+Paper 077's machines (Chapter 95):
+the adversarial filtering machine in
+its parent form — a generator supplies
+candidate endings, a discriminator
+re-initialized from its pretrained
+checkpoint and finetuned each iteration
+on an 80/20 re-split scores them, the
+deceptive ones replace the easy ones
+(k=9 assigned negatives per ActivityNet
+context, k=5 per WikiHow context), and
+the loop runs until the discriminator's
+accuracy converges (stated); the human
+validation machine — six endings shown,
+a Naive-Bayes worker model combining
+the votes, the three least-preferred
+wrong endings kept, two rounds for
+ActivityNet and one for WikiHow
+(stated); the zero-shot split machine —
+the category inventory divided into
+trained and withheld halves before any
+question is drawn (stated); the
+four-way scoring machine — each ending
+encoded with the context, a logit per
+ending, the highest taken (stated).
+
+Paper 078's machines (Chapter 96):
+the failure-partition machine — both
+defining solvers run over every
+question, the jointly-failed becoming
+the Challenge Set and the rest the
+Easy Set, partitions drawn within
+each (stated); the corpus-mining
+machine — roughly 100 hand-written
+templates instantiated over 80
+topics, top documents collected,
+de-duplicated, stripped and chunked,
+an existing corpus added (stated);
+the entailment answering machine —
+question and option converted to a
+fill-in-the-blank assertion, top-8
+premises retrieved and filtered, the
+option scored by its best-entailing
+premise, the argmax taken (stated);
+the span-overlap answering machine —
+retrieved sentences concatenated
+into one paragraph, a span selected,
+the option overlapping it most taken
+(stated); the tie-credit scoring
+machine — one point for the key,
+1/k for a k-way tie including it
+(stated).
+
+Paper 079's machines (Chapter
+97): the Parcae forward machine
+(a normalized prelude output
+injected into a spectrally
+constrained loop, its transition
+discretized from a negative
+diagonal); the per-sequence
+depth-sampling machine (a depth
+drawn per sequence, the batch
+run to its maximum, staggered
+lead-ins holding the late
+sequences still); the faithful
+truncated sampler (the total
+depth drawn from the law at its
+full mean, the backward window
+falling out of the draw); the
+isoFLOP frontier machine
+(budgets swept over mean
+recurrence, parabolic minima
+read per budget, power laws and
+the parametric form fitted over
+the minima); the unified-fit
+machine (saturating exponentials
+fitted per test-time curve,
+floors read against the trained
+depths, the unified law fitted
+jointly and validated on
+held-out models).
+
+Paper 080's machines (Chapter 98): the
+three-stage annotation machine (gate,
+structured reasoning, eight reasoned
+scores under one published prompt);
+the concurrent scoring machine (fifty
+parallel requests, three attempts,
+exponential backoff, honoured
+Retry-After); the occupation
+aggregation machine (importance-
+weighted means over valid tasks, the
+missing excluded, never zeroed); the
+median-quadrant machine (β against RL
+feasibility at both medians, priced in
+93.7 million positions); the PCA
+dimensionality machine (two components
+retained by Kaiser and Horn alike,
+the second a single dimension's).
+
+Paper 081's machines (Chapter 99):
+the quadrant classifier (two
+questions — understanding? use? —
+sorting research into the four
+cells); the exemplar machine (each
+named cell anchored by one
+paradigmatic career: Bohr, Edison,
+Pasteur); the compact machine (the
+interactive view in, a renewed
+science-government settlement out).
+All three stated — in the publisher's
+description, the contents, and the
+fragments; the book's body is not
+held (99.1.1).
+
+Paper 082's machines (Chapter
+100): the closure-filtration
+machine (filter by closed
+subspaces, quotient by inverse
+limit, intersect for the
+submodule — Hausdorff by
+construction); the stability
+machine (act by the nilradical
+and reclose, and the submodule
+returns to itself); the
+Artin-Rees transfer machine (the
+algebraic lemma carried through
+globalization into exactness);
+the Bernstein-Zelevinsky
+filtration machine (derive,
+quotient by the maximal stable
+submodule, induce back, close the
+image, read the subquotient).
+All four stated.
+
+Paper 083's machines (Chapter 101): the
+orbit induction machine (extend on one
+orbit, lift through the finite orbit
+filtration with supports preserved); the
+normal-order recursion machine (split a
+supported distribution by the normal
+presentation into a derivative of an
+order-zero piece and a lower-order
+remainder, and recurse); the parameter-
+line machine (deform along the one
+transverse direction, regularize by the
+Mellin pairing at good parameters,
+remove poles by descent at bad ones);
+the coefficient-lifting machine
+(regularize along the fibre, then lift
+along coefficient embeddings with
+support and normal order preserved). All
+four stated.

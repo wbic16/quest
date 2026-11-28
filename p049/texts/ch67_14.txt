@@ -1,0 +1,42 @@
+# 67.1.4 — Caveats and the state of the text
+
+Three tensions, all caveats; no False.
+(1) The bibliography double-counts the
+field it surveys: Saunshi et al.'s one
+work, 'Reasoning with latent thoughts:
+On the power of looped transformers',
+stands three times — 2025a as an ICLR
+paper, 2025b as arXiv:2502.17416,
+2025c as ICLR again — and Xu et al.'s
+SoftCoT stands twice, 2025a and 2025b,
+both arXiv:2502.12134: the 98 entries
+cover at most 95 distinct works. The
+survey prints no total of its own, so
+no printed claim fails; the tension is
+that a reader counting entries as
+works overcounts the territory by the
+map's own hand. (2) Section 1 rests
+its alignment-risks challenge in part
+on Xu et al. (2025b) — the duplicated
+SoftCoT entry, a methods paper on soft
+prompts — a citation that resolves to
+the wrong kind of source for the claim
+it decorates. The challenge is argued
+in the text and does not stand on the
+citation; the looseness is recorded,
+not charged. (3) Figure 3's caption —
+the taxonomy's central illustration —
+begins 'llustration of representative
+token-wise strategies' in the paper
+itself, verified in the held HTML and
+not an artifact of this pass's
+extraction: a typographical defect,
+touching no claim. A fourth note, not
+a tension: the listing's current
+abstract (v3) compresses the taxonomy
+to its horizontal–vertical axis, while
+the v1 filed here states the four
+perspectives in abstract and body
+alike; the version filed is internally
+consistent, and the drift belongs to
+the work's later revisions.

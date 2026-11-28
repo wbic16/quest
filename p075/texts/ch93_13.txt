@@ -1,0 +1,87 @@
+# 93.1.3 — The house check
+
+Forty-eight declarations ran
+under the harness and all
+forty-eight pass; twenty-three
+further checks were worked by
+hand (verify_tables.py), and all
+twenty-three pass — two of them
+designed negatives, the check
+working as designed against the
+work's own pages, carried at
+93.1.4: the collected questions
+overstated against the work's
+own twin count, and a borrowed
+dataset's split that does not
+sum to its stated whole.
+
+The counting closes where the
+work prints exact figures. The
+debiased release: 9,248 training,
+1,267 development, 1,767 test —
+12,282 in all. The full release:
+40,938 training, the same
+development and test — 43,972 in
+all, and the filtered residue
+the difference, 31,690, printed
+as 31k. The AfLite subset closes:
+5,000 and 1,000 make the 6,000
+the embedder was fine-tuned on,
+and 53,000 less 6,000 is the
+47,000 embedded. The human gaps
+close at the abstract's rounding:
+94.0 less 79.1 is 14.9, printed
+as 15; 94.0 less 59.4 is 34.6,
+printed as 35. The Winogender
+claim closes by derivation: the
+four cells of the work's own
+RoBERTa row — 97.5, 96.7, 96.7,
+97.5 — average to the abstract's
+97.1, and all ten printed gender
+gaps in that table recompute
+from their cells.
+
+The tables close with the
+extraction's gaps named. The
+third table's kept rows stand
+cell-for-cell; its RoBERTa row's
+two scores and its two DPR rows'
+name cells were dropped by the
+tables arm and are read against
+the held text, where the rows
+stand in order entire — RoBERTa
+79.3 and 79.1 the best model
+scores, its XL row in the fourth
+table identical, proving the
+headline model trained on the
+full 40,938. The fourth table's
+test accuracies rise strictly
+with size. The fifth table
+stands cell-for-cell but for its
+two WinoGrande name cells,
+dropped with their subscripts
+and read against the held text.
+The five claimed state-of-the-art
+results stand in the sixth
+table, and the two tables the
+abstract does not claim are
+rightly unclaimed: on PDP the
+work's 87.5 stands below a
+daggered 90.0, and on
+SuperGLUE-WSC its 85.6 below an
+ensemble's 89.0.
+
+The designed negatives stand as
+the check's sharpest findings.
+The crowdsourcing section
+collects '77k questions (i.e.,
+38k twins)': two times 38,000 is
+76,000, and the printed total
+stands 1,000 above the count its
+own parenthetical derives. And
+the DPR section splits 'the
+original training set (1,332)'
+into training (1,200) and
+development (122): the parts sum
+to 1,322, ten problems
+unaccounted in print (Q335).

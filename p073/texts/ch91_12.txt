@@ -1,0 +1,61 @@
+# 91.1.2 — State machines
+
+M1, the prompted-examination
+machine: the work's Sections 3
+and 4 and Appendix B. ASSEMBLE
+the prompt — the subject's name,
+up to five development examples
+of the subject, each with its
+question, its four choices and
+its answer, then the test
+question; SCORE the four answer
+tokens' probabilities at the
+answer position; RETURN the
+highest. NAMED GAPS: the model
+never writes an answer — its
+knowledge is read off four
+tokens' relative probabilities,
+so a model that could answer in
+prose but misprices the tokens
+fails silently; and the five
+examples are fixed for every
+question of a subject — no state
+adapts the prompt to the question
+asked.
+M2, the fine-tune-and-transfer
+machine: the work's Section 4 and
+Appendix A. FINETUNE on other
+question-answering datasets
+(UnifiedQA), or on UnifiedQA's
+training data plus the table's
+own development and validation
+sets (RoBERTa, ALBERT, GPT-2);
+EVALUATE on the test split with
+no further tuning; PREDICT by
+highest token overlap with the
+model's text output (UnifiedQA)
+or by a trained four-class head
+(the three). NAMED GAPS: the
+three's recipe trains on 1,825
+of the table's own questions, so
+transfer claims and fine-tuned
+claims share one results table
+under one heading; and no state
+asks which source data carried
+the transfer.
+M3, the contamination-audit
+machine: the work's Appendix B.2.
+COMPUTE each task's mean question
+log-probability under the
+examined model; CORRELATE
+against per-task accuracy; READ
+the sign — memorization predicts
+predictable questions answered
+best, and the correlation runs
+negative. NAMED GAPS: the audit
+reads the questions only — the
+answers and the choices' order
+go unexamined; and it sees
+verbatim memorization only — a
+paraphrased leak is invisible to
+it.

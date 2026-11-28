@@ -1,0 +1,30 @@
+Paper 060's machines (Chapter 78):
+the looped in-context solver
+[stated] — EMBED the prompt, set the
+state to zero, LOOP-STEP the one
+block over state-plus-prompt (the
+input injection, 1.2.680, spent at
+every step), READ OUT at the query
+position when the run is stopped. Its
+named gaps: no state counts steps
+against a budget, none tests
+convergence — the fixed point
+(1.2.786) is observed, never checked
+— and none detects that the prompt
+has left the training distribution.
+The fixed-point training machine
+[stated] — SAMPLE a prompt, UNROLL
+the block b times, COMPUTE the loss
+on the last T iterates only
+(1.2.785), SCHEDULE b upward over
+training, UPDATE by Adam; the pair
+(b, T) searched per task for the
+minimum that prevents divergence
+(1.2.787). Its named gaps: no state
+verifies the learned map is a
+contraction, and no state chooses
+(b, T) — adaptive looping is the
+paper's own named future work.
+Home: 78.1.2; concepts 1.2.680,
+1.2.784, 1.2.785, 1.2.786, 1.2.787.
+[stated]

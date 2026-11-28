@@ -1,0 +1,25 @@
+
+
+Concept: the normalised grammar as a data
+schema — the paper's reading of
+normalisation's output. The resulting
+parse-tree definition is essentially a
+definition of the data structure for the
+internal representation of the document: in
+other words, a form of schema. Read as
+data-structuring, the normalised rules are
+type definitions: semicolons represent
+unions, commas represent structs, and
+repetitions represent lists. The grammar of a
+format and the schema of its data are
+therefore not two artifacts that must be kept
+in agreement; the schema is the grammar,
+normalised — derived by a procedure
+(1.2.401), not designed beside it. The
+paper's worked endpoint is the parse-tree
+description of the ixml grammar fragment
+itself: ixml: (^rule)+; rule: @name,
+(^alternative)+; alternative: a repetition of
+the six term kinds — a schema of grammars,
+written in the grammar's own output form.
+Source: Paper 029. NEW in Paper 029.

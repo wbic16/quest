@@ -1,0 +1,28 @@
+Concept: trace-level confidence
+separation. A result of Paper 039 beyond
+its accuracy tables: after the method's
+interventions, the confidence signal
+itself becomes a better witness. Before
+intervention, the mean token-level
+confidence (1.2.538) of correct and
+incorrect reasoning traces overlaps
+substantially; after intervention, the
+correct traces' mean confidence rises
+slightly (18.89 to 18.98, as printed)
+while the incorrect traces' falls
+(15.25 to 14.70) — the gap between a
+trace that is right and a trace that is
+wrong widens, in both directions at
+once. The paper reads this as the local
+corrections propagating to the whole
+trajectory: stabilizing the uncertain
+steps raises the confidence of traces
+that were heading somewhere true and
+lowers it for traces that were not, so
+confidence after intervention separates
+what confidence before intervention
+could not. The filing notes the use the
+paper points at and does not itself run:
+a verification or reranking signal for
+downstream selection (Q193). Source:
+Paper 039 (Section 3.4).

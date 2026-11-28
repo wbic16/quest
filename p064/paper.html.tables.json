@@ -1,0 +1,522 @@
+[
+ {
+  "caption": "",
+  "rows": [
+   [
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "H(X)=\u2212\u2211i=1np(xi)log2p(xi)H(X)=-\\sum_{i=1}^{n}p(x_{i})\\mathrm{log_{2}}p(x_{i})",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "H1=\u2212k\u2211i=1n1nlog21n=klog2nH_{1}=-k\\sum_{i=1}^{n}\\frac{1}{n}\\mathrm{log_{2}}\\frac{1}{n}=k\\mathrm{log_{2}}n",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "H2=\u2212\u2211j=1k\u2211i=1npj(xi)log2pj(xi)H_{2}=-\\sum_{j=1}^{k}\\sum_{i=1}^{n}p_{j}(x_{i})\\mathrm{log_{2}}p_{j}(x_{i})",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "\u0394\u200bH=H1\u2212H2\\Delta H=H_{1}-H_{2}",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Model",
+    "VLD Pattern",
+    "VLD Depth*",
+    "iGSM Acc. (4 Base Layer)",
+    "",
+    "iGSM Acc. (8 Base Layer)"
+   ],
+   [
+    "op15",
+    "op20",
+    "op21",
+    "",
+    "op15"
+   ],
+   [
+    "GPT-2",
+    "Base",
+    "\u2013",
+    "46.3",
+    "21.8",
+    "21.2",
+    "",
+    "60.5"
+   ],
+   [
+    "Cycle",
+    "\u00d7\\times1",
+    "54.9",
+    "26.4",
+    "26.2",
+    "",
+    "62.0"
+   ],
+   [
+    "\u00d7\\times2",
+    "62.1",
+    "30.4",
+    "35.4",
+    "",
+    "63.3"
+   ],
+   [
+    "\u00d7\\times3",
+    "61.6",
+    "30.8",
+    "32.0",
+    "",
+    "61.0"
+   ],
+   [
+    "\u00d7\\times4",
+    "65.7",
+    "39.2",
+    "33.0",
+    "",
+    "66.8"
+   ],
+   [
+    "\u00d7\\times5",
+    "70.7",
+    "43.8",
+    "40.2",
+    "",
+    "\u2013"
+   ],
+   [
+    "Sequence",
+    "\u00d7\\times1",
+    "50.7",
+    "25.6",
+    "21.2",
+    "",
+    "59.2"
+   ],
+   [
+    "\u00d7\\times2",
+    "51.2",
+    "27.0",
+    "22.2",
+    "",
+    "62.1"
+   ],
+   [
+    "\u00d7\\times3",
+    "55.5",
+    "28.0",
+    "25.0",
+    "",
+    "62.9"
+   ],
+   [
+    "Inv. Cycle",
+    "\u00d7\\times1",
+    "43.9",
+    "17.4",
+    "15.8",
+    "",
+    "53.3"
+   ],
+   [
+    "\u00d7\\times2",
+    "50.8",
+    "24.2",
+    "18.2",
+    "",
+    "62.0"
+   ],
+   [
+    "\u00d7\\times3",
+    "54.8",
+    "25.2",
+    "22.2",
+    "",
+    "62.8"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Model",
+    "VLD Pattern",
+    "Real-World Benchmarks Performance (%)"
+   ],
+   [
+    "",
+    "",
+    "Math500",
+    "GPQA",
+    "AIME",
+    "HumanEval",
+    "MBPP"
+   ],
+   [
+    "",
+    "",
+    "(Acc.)",
+    "(Acc.)",
+    "(Acc.)",
+    "(pass@1)",
+    "(pass@1)"
+   ],
+   [
+    "Llama-3.2-3B-Inst",
+    "Base",
+    "30.40",
+    "29.80",
+    "3.33",
+    "37.79",
+    "38.36"
+   ],
+   [
+    "",
+    "Cycle",
+    "35.40",
+    "32.32",
+    "6.67",
+    "39.52",
+    "40.22"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Category",
+    "Dataset",
+    "Tokens (M)"
+   ],
+   [
+    "Natural Language SFT Data",
+    "xP3x",
+    "317"
+   ],
+   [
+    "OpenAssistant",
+    "20.9"
+   ],
+   [
+    "OpenHermes",
+    "396"
+   ],
+   [
+    "UltraChat",
+    "251"
+   ],
+   [
+    "Code SFT Data",
+    "Magicoder-OSS",
+    "50.5"
+   ],
+   [
+    "Magicoder-Evol",
+    "74.72"
+   ],
+   [
+    "Code-290k-ShareGPT",
+    "159.99"
+   ],
+   [
+    "CommitPackFT",
+    "38"
+   ],
+   [
+    "Evol-Code Alpaca",
+    "74.77"
+   ],
+   [
+    "Math Data",
+    "Open-web-math",
+    "317"
+   ],
+   [
+    "algebraic-stack",
+    "353.4"
+   ],
+   [
+    "TemplateGSM",
+    "79.7"
+   ],
+   [
+    "StackMathQA",
+    "225"
+   ],
+   [
+    "OpenR1-Math-220k",
+    "46.7"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Parameter",
+    "Value"
+   ],
+   [
+    "Optimizer",
+    "Adam"
+   ],
+   [
+    "Learning rate",
+    "2\u00d710\u221252\\times 10^{-5}"
+   ],
+   [
+    "Precision",
+    "FP16"
+   ],
+   [
+    "Micro-batch size",
+    "24"
+   ],
+   [
+    "Sequence length (training)",
+    "768"
+   ],
+   [
+    "Sequence length (evaluation)",
+    "1024"
+   ],
+   [
+    "Max position embeddings",
+    "1024"
+   ],
+   [
+    "Tensor model parallel size",
+    "1"
+   ],
+   [
+    "Pipeline model parallel size",
+    "1"
+   ],
+   [
+    "Seed",
+    "1234"
+   ],
+   [
+    "Tokenizer type",
+    "RandomNumberTokenizer"
+   ],
+   [
+    "Hardware",
+    "8 \u00d7 A100 GPUs"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Parameter",
+    "Value"
+   ],
+   [
+    "Model Architecture"
+   ],
+   [
+    "Number of layers",
+    "4 (base model)"
+   ],
+   [
+    "Hidden size",
+    "768"
+   ],
+   [
+    "Number of attention heads",
+    "12"
+   ],
+   [
+    "Sequence length",
+    "768"
+   ],
+   [
+    "Max position embeddings",
+    "2048"
+   ],
+   [
+    "Attention backend",
+    "Auto"
+   ],
+   [
+    "Training Hyperparameters"
+   ],
+   [
+    "Micro batch size",
+    "48"
+   ],
+   [
+    "Global batch size",
+    "768"
+   ],
+   [
+    "Training iterations",
+    "30,000"
+   ],
+   [
+    "Learning rate",
+    "0.0005"
+   ],
+   [
+    "LR decay style",
+    "Cosine"
+   ],
+   [
+    "LR warmup fraction",
+    "0.019"
+   ],
+   [
+    "Weight decay",
+    "0.001"
+   ],
+   [
+    "Adam beta1",
+    "0.9"
+   ],
+   [
+    "Adam beta2",
+    "0.95"
+   ],
+   [
+    "Gradient clipping",
+    "1.0"
+   ],
+   [
+    "Precision",
+    "FP16"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Parameter",
+    "Value"
+   ],
+   [
+    "Base model",
+    "LLaMA-3.2-3B-Instruct"
+   ],
+   [
+    "Total parameters",
+    "3,218,828,288"
+   ],
+   [
+    "Trainable parameters (LoRA)",
+    "6,078,464 (0.19%)"
+   ],
+   [
+    "Fine-tuning method",
+    "LoRA"
+   ],
+   [
+    "LoRA target modules",
+    "gate_proj, v_proj, k_proj, up_proj, o_proj, down_proj, q_proj"
+   ],
+   [
+    "Optimizer",
+    "AdamW"
+   ],
+   [
+    "Precision",
+    "BFloat16"
+   ],
+   [
+    "DeepSpeed stage",
+    "ZeRO Stage 3"
+   ],
+   [
+    "World size",
+    "8 GPUs"
+   ],
+   [
+    "Train batch size",
+    "192"
+   ],
+   [
+    "Micro batch size per GPU",
+    "6"
+   ],
+   [
+    "Gradient accumulation steps",
+    "4"
+   ],
+   [
+    "Gradient clipping",
+    "1.0"
+   ],
+   [
+    "Distributed training",
+    "DeepSpeed ZeRO-3 + LoRA"
+   ],
+   [
+    "Parameter offloading",
+    "Enabled"
+   ],
+   [
+    "Gradient checkpointing",
+    "Enabled"
+   ],
+   [
+    "Memory optimization",
+    "ZeRO-3 with parameter persistence"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "VLD Pattern",
+    "No VLD",
+    "1-8 layers",
+    "1-4 layers",
+    "5-8 layers"
+   ],
+   [
+    "cycle_8",
+    "60.5",
+    "62.0",
+    "54.2",
+    "64.2"
+   ]
+  ]
+ }
+]

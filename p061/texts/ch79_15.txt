@@ -1,0 +1,102 @@
+# 79.1.5 — Open questions, novelty
+
+Q279, THE TRUST QUESTION. The entity-
+swap test (1.2.797) pays the model
+for repeating a planted falsehood,
+and CAD's largest wins stand on it —
+faithfulness to the context and
+obedience to it are one mechanism
+with two names, and the mechanism
+cannot tell a corrected fact from a
+planted one (1.2.799). Is there a
+signal available at decoding time —
+in the two distributions CAD already
+computes, or in the context's own
+standing — that separates evidence
+deserving trust from evidence that
+merely arrives as context? Or is the
+trust decision permanently upstream
+of the decoder, so that every
+contrast of this family inherits its
+answer from whoever assembled the
+context?
+
+Q280, THE CONTAMINATED PRIOR
+QUESTION. The context-free prior
+(1.2.792) is computed on the generated
+prefix — which CAD itself generated,
+under the adjusted distribution, with
+the context in force. The withheld
+run therefore reads a context-shaped
+prefix, and the longer the generation
+runs, the more of the 'prior' being
+taxed is the method's own earlier
+output. How much of the measured
+contrast, late in a generation, is
+still context against prior, and how
+much is the method contrasting
+against its own earlier choices? The
+paper's formula spends y<t in both
+terms without remarking on the
+contamination.
+
+Q281, THE ADJUSTMENT QUESTION. The
+adjustment level (1.2.794) is one
+scalar per task family, set by hand,
+and the paper's own analysis finds
+conflict gains still rising with α
+past the spent value — the method's
+central quantity is left at a round
+number on a rising curve. Can the
+right adjustment be computed at run
+time from quantities the machine
+already holds — the PMI itself
+(1.2.793), the two distributions'
+divergence, the token's standing —
+the way DoLa's dynamic selection
+(Chapter 74) computes its contrast's
+other half at run time? A contrast
+whose strength is measured, not
+chosen, is the family's open half.
+
+Q282, THE GROWTH QUESTION. On the
+conflict tasks the gain grows with
+model size across OPT's seven sizes
+(Figure 2), which the authors read as
+larger models relying more on their
+prior knowledge. Two quantities could
+carry the trend: the prior
+strengthening with scale, or
+attention to context weakening
+relative to it. They predict
+different futures — the first, that
+every larger model needs a larger
+correction to read its own input; the
+second, that the correction is a
+fixed tax on a shrinking share. Which
+carries it, and does the trend have a
+ceiling?
+
+NOVELTY BY AUTHOR — Weijia Shi:
+True +1 (the house check, 79.1.3),
+False +0, Unknown +13 (the nine
+concepts 1.2.791-1.2.799, and
+Q279-Q282), Fiction +0.
+NOVELTY BY AUTHOR — Xiaochuang Han:
+True +1, False +0, Unknown +13,
+Fiction +0.
+NOVELTY BY AUTHOR — Mike Lewis:
+True +1, False +0, Unknown +13,
+Fiction +0.
+NOVELTY BY AUTHOR — Yulia Tsvetkov:
+True +1, False +0, Unknown +13,
+Fiction +0.
+NOVELTY BY AUTHOR — Luke Zettlemoyer:
+True +1, False +0, Unknown +13,
+Fiction +0.
+NOVELTY BY AUTHOR — Scott Wen-tau Yih:
+True +1, False +0, Unknown +13,
+Fiction +0.
+All six authors are new to the book
+and their vectors are drawn fresh at
+1.5.6 (79.1.6).

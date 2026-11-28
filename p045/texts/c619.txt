@@ -1,0 +1,24 @@
+Concept: the repulsion field for
+parallel diversity. LaDiR's
+inference-time diversity mechanism:
+within a batch of trajectories being
+denoised in parallel, each latent token
+feels a force pushing it away from the
+batch's other latent tokens, the force's
+bandwidth set by the batch's median
+pairwise distance and its scale decaying
+over the denoising steps, combined with
+the model's prediction in the manner of
+classifier-free guidance. Its evidence
+is the other samples of the same run —
+the one place in the method where a
+trajectory's formation is steered by
+anything beyond itself and its
+conditioning — and its purpose is
+spread, not correction: it prices
+nothing and judges nothing, the
+distinction the holding at 63.2.2 turns
+on. On Countdown it carries the paper's
+diversity results: removed, diversity is
+lowest; over-strong, accuracy falls.
+Source: Paper 045, Sections 3.4 and 4.3.

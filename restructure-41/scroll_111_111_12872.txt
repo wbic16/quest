@@ -1,0 +1,49 @@
+# 1.2.872 — the answer-only label
+
+The trained verifier's (1.2.869)
+training signal, and its original
+sin: a sampled solution is
+labeled correct if its final
+answer matches the key's, and
+incorrect otherwise — the
+reasoning between the question
+and the answer is never read by
+the label at all. A solution that
+reaches the right number by
+broken steps is labeled correct;
+a sound solution with an
+arithmetic slip at the last line
+is labeled incorrect. The work
+names the consequence itself, in
+its own appendix: these false
+positives — flawed reasoning
+blessed by a lucky answer — are
+exactly what a verifier should
+not learn from, and training on
+them teaches the judge to bless
+the pattern. The label is chosen
+anyway, and the choice is the
+concept: it is the only label
+that can be manufactured at
+scale, because the worked
+examination's key (1.2.868)
+carries final answers for every
+problem and judgments of
+reasoning for none. The judge's
+whole education is therefore an
+education in answers: what it
+learns to score is the
+plausibility of a solution's
+ending, with the reasoning as
+evidence only insofar as endings
+correlate with it. How much of
+the judge's measured power is
+judgment of reasoning and how
+much is recognition of plausible
+answers is Q324; the work's own
+Appendix F shows the judge
+sometimes punishing correct
+reasoning and rewarding the
+flawed kind, which is the label's
+signature visible in the trained
+judge. (Paper 072, Chapter 90.)

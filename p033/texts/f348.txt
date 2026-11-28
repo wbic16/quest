@@ -1,0 +1,30 @@
+
+
+Foundation: a Hecke character, and its
+L-function. A Hecke character of a number
+field F is a continuous rule giving each
+element of the idele class group (1.3.347) a
+complex number, by multiplication — the value
+on a product is the product of the values —
+with the field's own elements already divided
+out by the quotient, so the rule prices only
+what the class group adds. It is unitary when
+every value lies on the unit circle. Its
+L-function takes in the rule's local
+behaviour at the finite places into one
+product over the prime ideals of F, each
+prime contributing a factor built from the
+rule's value there, as the zeta function
+(1.3.345) factors over the primes of the
+rationals and a Dirichlet character's
+L-function (1.3.346) twists that product. For
+F = Q the two notions meet: Hecke characters
+of the rationals are, in substance, Dirichlet
+characters. The Generalized Riemann
+Hypothesis in its Hecke form (1.2.464) is the
+claim about the zeros of all these
+L-functions, for all fields and all unitary
+rules at once. Builds on: the idele class
+group (1.3.347), the zeta function (1.3.345),
+and a Dirichlet character and its L-function
+(1.3.346). Source: Paper 033.

@@ -1,0 +1,35 @@
+# 1.2.962 — The generalized Jacquet modules
+
+Definition 2.1 of the work (stated
+first as Definition 1.1). Let V be a
+moderate growth Frechet representation
+of the connected semisimple linear Lie
+group G (or a (g, K)-module), and eta
+a character of the nilpotent algebra
+n_0 of a minimal parabolic. The
+generalized Jacquet modules are the
+two spaces of generalized
+eta-eigenvectors for n_0:
+J^eta_0(V) = {x in V' : (X - eta(X))^k
+x = 0 for some k >= 1, every X in
+n_0}, inside the continuous dual, and
+J^eta_*(V) the same condition inside
+(V_{K-finite})*, the algebraic dual of
+the K-finite part. By Remark 2.2 the
+condition is one condition: x is
+annihilated by some power (Ker eta)^k
+of the ideal Ker eta in U(n_0). At
+eta = 0 the construction is
+conservative at its origin: J^0_0(V)
+is Casselman's Jacquet module J*(V)
+itself, by Wallach's automatic
+continuity theorem [Wal83, Theorem
+4.8] — the generalization adds the
+character and loses nothing at zero.
+The work's title object: the two
+variants, Frechet dual and K-finite
+dual, run in parallel through every
+section that follows, and the induced
+case I(sigma, lambda) is the theory's
+test object (1.2.963-1.2.972).
+(Paper 086, Chapter 104.)

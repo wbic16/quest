@@ -1,0 +1,45 @@
+# 1.2.902 — the Goldilocks zone
+
+The band of example length and
+complexity at which machine-
+generated text is ridiculous to
+humans yet often misclassified by
+state-of-the-art models. Below the
+band the generations are too easy
+for a discriminator to catch;
+above it they grow easier to catch
+again, as the generator's mistakes
+multiply with length; inside it an
+examination can be built that
+humans find trivial and models
+find hard. The zone is found by
+measurement, not intuition: at one
+sentence the filter converges near
+random, at two and three sentences
+the surviving generations stand at
+forty and fifty percent, and the
+construction settles at two —
+long enough for the generator to
+err invisibly, short enough for
+the errors to stay plausible. The
+zone is a property of the pairing
+between a generator and a
+discriminator at a moment in the
+field's history, not of the task:
+a stronger generator or a stronger
+filter moves its edges, which is
+why the examination built inside
+it carries its own expiry
+(1.2.903). It is distinct from the
+adversarial filter (1.2.884) that
+searches it — the filter is the
+instrument, the zone is where the
+instrument's product must live —
+and from reporting bias (1.2.885),
+which explains why the zone's
+human side looks absurd: the real
+continuations the generations are
+judged against are themselves a
+biased sample of what people
+write down. (Paper 077, Chapter
+95.)

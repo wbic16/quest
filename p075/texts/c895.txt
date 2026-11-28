@@ -1,0 +1,50 @@
+# 1.2.895 — the polarity pattern
+
+A bias of a sentence's shape,
+not of its words. Among the
+twins AfLite (1.2.884) removed,
+the work exhibits the pattern:
+the sentiment of the clause
+around the blank agrees with the
+correct option — the balls are
+exciting, the blocks dull; the
+weak twin climbs the beginner
+walls, the strong one the
+advanced — so the label can be
+read off the sentence's
+emotional sign without resolving
+anything at all. No single word
+carries the signal: it lives in
+the agreement between the
+option's associations and the
+continuation's polarity, a
+correlation of structure. That
+is why the lexical instrument
+cannot see it. Measured on the
+first principal component of the
+embeddings, the label separation
+stands at a KL divergence of
+2.53 before filtering; random
+reduction leaves it at 2.51 and
+PMI filtering — the sum of
+word-label associations, the
+strongest lexical test the work
+runs — reaches only 2.42, while
+AfLite brings it to 0.12. Its
+delta is against word
+association, the bias the
+original challenge's critics
+counted at 13.5 percent of its
+items: association is a property
+of word pairs, visible to a
+dictionary. Polarity is a
+property of the whole sentence's
+posture, visible only in the
+geometry of a representation —
+the finding that justifies
+filtering in embedding space,
+and the standing warning of
+Q333's kin: an artifact class
+exists for every instrument
+that cannot express it.
+(Paper 075, Chapter 93.)

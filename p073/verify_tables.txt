@@ -1,0 +1,26 @@
+PASS dev set is 5 x 57 | dev=285
+PASS split sum | sum=15904
+PASS printed total disagrees by exactly 4 | printed 15908 vs split sum 15904 — the house negative
+PASS Table 1 header | ['Model', 'Humanities', 'Social Science', 'STEM', 'Other', 'Average']
+PASS Table 1 Random Baseline average within grain | mean=25.000 printed=25.0 delta=+0.000
+PASS Table 1 RoBERTa average within grain | mean=27.850 printed=27.9 delta=-0.050
+PASS Table 1 ALBERT average within grain | mean=27.125 printed=27.1 delta=+0.025
+PASS Table 1 GPT-2 average within grain | mean=32.350 printed=32.4 delta=-0.050
+PASS Table 1 UnifiedQA average within grain | mean=49.250 printed=48.9 delta=+0.350
+PASS Table 1 GPT-3 Small (few-shot) average within grain | mean=26.350 printed=25.9 delta=+0.450
+PASS Table 1 GPT-3 Medium (few-shot) average within grain | mean=24.700 printed=24.9 delta=-0.200
+PASS Table 1 GPT-3 Large (few-shot) average within grain | mean=25.875 printed=26.0 delta=-0.125
+PASS Table 1 GPT-3 X-Large (few-shot) average within grain | mean=44.175 printed=43.9 delta=+0.275
+PASS A.1 restates Table 1 for RoBERTa | table=['27.9', '28.8', '27.0', '27.7', '27.9'] a1=['27.9', '28.8', '27.0', '27.7', '27.9']
+PASS A.1 restates Table 1 for ALBERT | table=['27.2', '25.7', '27.7', '27.9', '27.1'] a1=['27.2', '25.7', '27.7', '27.9', '27.1']
+PASS A.1 restates Table 1 for GPT-2 | table=['32.8', '33.3', '30.2', '33.1', '32.4'] a1=['32.8', '33.3', '30.2', '33.1', '32.4']
+PASS A.1 RoBERTa sentence present
+PASS A.1 GPT-2 sentence present
+PASS abstract margin is 18.9 points | xl_avg=43.9
+PASS models up to 13B sit at chance | averages=[25.9, 24.9, 26.0]
+PASS Table 2 supercategories sum to 57 | counts={'STEM': 19, 'Humanities': 13, 'Social Sciences': 12, 'Other': 13} sum=57
+PASS Appendix B example figures run 14..70 | found 57 figures
+PASS references counted 32 | references: 32
+PASS minimum test size consistent | 57x100=5700 <= 14079
+
+ALL PASS

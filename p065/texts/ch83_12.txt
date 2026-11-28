@@ -1,0 +1,93 @@
+# 83.1.2 — State machines
+
+M1, the evaluation machine: the
+framework's run (lm_eval/evaluator
+and api). ENUMERATE the named
+tasks against the named model;
+for each document BUILD its
+context (M2), CONSTRUCT the
+task's requests of its output
+type, DISPATCH them to the model's
+three methods (1.2.823), SCORE
+the returns by the task's
+process_results, AGGREGATE by the
+task's aggregation, and REPORT
+each metric with its bootstrap
+standard error (1.2.827). NAMED
+GAPS: no state verifies a task's
+configuration against the
+benchmark's official procedure —
+the README's priority list
+(agreement among trainers, then
+the official implementation, then
+agreement among evaluators) is a
+rule for the humans who write
+configs, not a state of the
+machine; no state runs the
+decontamination pass (M3) — it
+stands outside the machine,
+invoked by hand on corpora
+prepared beforehand, so a run can
+be scored against a contaminated
+table with nothing objecting; and
+the machine believes the model's
+returns entire — a backend that
+misreports its loglikelihoods is
+scored as truth, the interface
+carrying no state that audits the
+answering side. Home: 83.1.2;
+concepts 1.2.821, 1.2.822,
+1.2.823, 1.2.827. [stated]
+
+M2, the few-shot assembly machine:
+the context builder of the task
+API. DRAW the requested number of
+examples from the task's fewshot
+split by the seeded sampler
+(1.2.825), FORMAT each by the
+task's doc_to_text, JOIN them
+ahead of the target document's
+own text under the task's
+template, and HAND the built
+string to M1 as the request's
+context. NAMED GAPS: the seed is
+one constant for every task and
+every document — no state chooses
+it, and no state prices the draw:
+a score's dependence on which
+examples the constant happens to
+pick is nowhere measured inside
+the machine; and the sampler's
+own header comments leave the
+order of the drawn examples an
+open question the code settles by
+default, not by decision. Home:
+83.1.2; concepts 1.2.822, 1.2.825.
+[stated]
+
+M3, the decontamination machine:
+the janitor's pass over a corpus
+(lm_eval/decontamination). BUILD
+the word 13-grams of the test
+documents a task will ask about;
+INDEX the training corpus's
+13-grams against them; CUT a
+window of two hundred characters
+around every hit in the training
+text, and DROP a document whose
+hits pass the dirtiness cutoff of
+ten; EMIT the cleaned corpus.
+NAMED GAPS: the machine sees only
+exact runs of thirteen words — a
+paraphrase, a translation, or a
+re-typeset problem passes entire,
+so the pass certifies the absence
+of a shape, not of the material
+(Q297); its n-gram index must be
+built outside it, beforehand, per
+corpus; and it is invoked by
+hand, outside M1 — no state of a
+run records whether the corpus it
+was trained on ever passed
+through it. Home: 83.1.2; concept
+1.2.826. [stated]

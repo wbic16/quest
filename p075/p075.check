@@ -1,0 +1,60 @@
+# Paper 075 house check — declarations over the held text and its
+# extracted tables. Designed negatives: (1) the crowdsourcing
+# section collects "77k questions (i.e., 38k twins)"; two times
+# 38,000 is 76,000, and the printed total stands 1,000 above the
+# count its own parenthetical derives, declared below. (2) The
+# DPR section splits "the original training set (1,332)" into
+# training (1,200) and development (122); the parts sum to 1,322,
+# ten short of the stated whole, declared below.
+tables-count paper.html.tables.json 3 == 10
+tables-count paper.html.tables.json 4 == 6
+tables-count paper.html.tables.json 5 == 10
+# (Table 3's RoBERTa scores were dropped by the tables arm --
+# backlog #5 -- so 79.1 is declared where the arm kept it, in
+# Table 4's XL row; Table 3's own 79.1 is carried by the hand
+# check against the held text.)
+tables-contains paper.html.tables.json 4 79.1
+tables-contains paper.html.tables.json 3 94.0
+tables-contains paper.html.tables.json 3 58.9
+tables-contains paper.html.tables.json 4 40,938
+tables-contains paper.html.tables.json 5 43,972
+tables-contains paper.html.tables.json 5 12,282
+arith 9248 + 1267 + 1767 == 12282 tol 0
+arith 40938 + 1267 + 1767 == 43972 tol 0
+arith 43972 - 12282 == 31690 tol 0
+arith 1267 + 1767 == 3034 tol 0
+arith 2 * 38000 == 76000 tol 0
+arith 77000 - 76000 == 1000 tol 0
+arith 1200 + 122 == 1322 tol 0
+arith 1332 - 1322 == 10 tol 0
+arith 400 + 100 == 500 tol 0
+arith 5000 + 1000 == 6000 tol 0
+arith 53000 - 6000 == 47000 tol 0
+arith 94.0 - 79.1 == 14.9 tol 0.001
+arith 94.0 - 59.4 == 34.6 tol 0.001
+arith 97.5 + 96.7 + 96.7 + 97.5 == 388.4 tol 0.001
+ratio 388.4 / 4 == 97.1 tol 0.001
+arith 38.3 - 10.0 == 28.3 tol 0.001
+arith 51.7 - 37.5 == 14.2 tol 0.001
+arith 50.8 - 45.8 == 5.0 tol 0.001
+arith 61.7 - 40.0 == 21.7 tol 0.001
+arith 50.8 - 36.7 == 14.1 tol 0.001
+arith 49.2 - 46.7 == 2.5 tol 0.001
+arith 98.3 - 96.7 == 1.6 tol 0.001
+arith 96.7 - 95.8 == 0.9 tol 0.001
+arith 97.5 - 96.7 == 0.8 tol 0.001
+present paper.txt over 118K training instances
+present paper.txt 77k questions (i.e., 38k twins)
+present paper.txt 68% of the questions (53k) were deemed valid
+present paper.txt 6k instances (5k for training and 1k for validation)
+present paper.txt We discard the 6k instances
+present paper.txt 31k problems that are filtered out
+present paper.txt about 1/3 of questions are not twins
+present paper.txt majority vote of three crowd workers
+present paper.txt creativity from constraints
+present paper.txt first work to report human performance on the DPR
+present paper.txt leave it as a future research question
+present paper.txt word overlap between a pair of twins
+present paper.txt minimum qualification in AMT
+present paper.txt per twin sentences
+present paper.txt workers were paid $0.03

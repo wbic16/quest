@@ -1,0 +1,35 @@
+[PASS] T1 monotonicity pass@1<=pass@10<=pass@100, all 13 rows 
+[PASS] T1 Codex ladder strictly increasing in size, all k 
+[PASS] abstract Codex 28.8 == T1 Codex-12B pass@1 28.81 (rounding) 
+[PASS] text Codex-300M 13.2 == T1 13.17 (rounding) 
+[PASS] text GPT-Neo 6.4 == T1 6.41 (rounding) 
+[NEGATIVE] text GPT-Neo 21.3 == T1 21.37 (rounding) (21.37 rounds to 21.4; the prose truncates)
+[PASS] text TabNine 2.6/7.6 == T1 2.58/7.59 (rounding) 
+[NEGATIVE] abstract/intro GPT-J 11.4 == T1 GPT-J pass@1 (table prints 11.62; 11.4 != 11.6)
+  equivalence gaps: Neo2.7B->Codex-85M +1.81 pts; GPT-J->Codex-300M +1.55 pts; TabNine->Codex-12M +0.58 pts
+[NEGATIVE] equivalence claims exact (they are coarse: +1.81 and +1.55 pts at pass@1)
+[PASS] T2 Codex raw rows monotone in k, all three tiers 
+[PASS] T2 filtered@1 exceeds raw@100 on Introductory (22.78 > 20.20) 
+[PASS] T2 timeout-inclusive brackets >= plain cells, all 18 
+[PASS] Fig.1 caption and sec.1 agree: Codex-S 37.7, logprob pick 44.5, oracle 77.5 (both loci print 37.7 / 44.5 / 77.5)
+[NEGATIVE] abstract 70.2 == a printed pass@100 cell (T1 Codex-12B pass@100 = 72.31; Codex-S oracle = 77.5)
+  p=0.05 k=10: true 0.4013; estimator mean 0.4031 (bias +0.0019); naive mean 0.3961 (bias -0.0052)
+[PASS] estimator unbiased at p=0.05, k=10 (|bias| < 0.01) 
+[PASS] naive plug-in biased low at p=0.05, k=10 
+  p=0.1 k=10: true 0.6513; estimator mean 0.6501 (bias -0.0013); naive mean 0.6414 (bias -0.0099)
+[PASS] estimator unbiased at p=0.1, k=10 (|bias| < 0.01) 
+[PASS] naive plug-in biased low at p=0.1, k=10 
+  p=0.01 k=100: true 0.6340; estimator mean 0.6305 (bias -0.0035); naive mean 0.5435 (bias -0.0905)
+[PASS] estimator unbiased at p=0.01, k=100 (|bias| < 0.01) 
+[PASS] naive plug-in biased low at p=0.01, k=100 
+  p=0.02 k=100: true 0.8674; estimator mean 0.8691 (bias +0.0017); naive mean 0.7981 (bias -0.0693)
+[PASS] estimator unbiased at p=0.02, k=100 (|bias| < 0.01) 
+[PASS] naive plug-in biased low at p=0.02, k=100 
+[PASS] sec.5 grading total: 164 problems x 10 samples = 1640 (the text calls the 1640 'problems')
+[NEGATIVE] HumanEval size agrees across sec.2.2 and Appendix E (164 in sec.2.2; 158 in App. E.1/E.5)
+[PASS] HumanEval test total implied: 164 x 7.7 = 1262.8 (~1263 tests) 
+[PASS] data filter: 179 GB -> 159 GB is an 11.2% cut 
+[PASS] APPS split: 5000 train + 5000 test = 10000 
+[PASS] Codex-S corpora: 10000 contest + ~40000 CI problems stated (sec.4.1, sec.4.2)
+
+28 checks: 23 PASS, 5 NEGATIVE

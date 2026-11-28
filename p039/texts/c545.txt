@@ -1,0 +1,30 @@
+Concept: anchor masking raises the
+reference's entropy. Paper 039's
+theoretical claim for why its reference
+works (its Section 2.4): masking a
+semantic anchor (1.2.541) in the context
+can only remove information about the
+next token, never add it — by the
+data-processing inequality, the mutual
+information between the masked context
+and the next token is no greater than
+between the original context and the
+next token, so the conditional entropy
+under the masked context is no smaller.
+The top-logit margin shrinks in
+expectation, and the reference
+distribution comes out flatter — more
+uncertain — than the main one. That
+flatness is the property the subtraction
+needs: contrastive decoding sharpens the
+main distribution only when the reference
+being subtracted is the less confident
+of the two, so a reference engineered to
+be confused (1.2.542) at exactly the
+anchor positions is, on this account,
+the principled choice rather than a
+heuristic one. The argument is the
+paper's derivation, filed as the paper
+states it; the house has not re-derived
+it. Source: Paper 039 (Section 2.4,
+Eqs. 12-14).

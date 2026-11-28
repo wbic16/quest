@@ -1,0 +1,38 @@
+# 1.2.827 — the bootstrap error bar
+
+What a score is, when the harness
+reports it (Gao et al., Paper 065):
+not a point but an estimate with a
+spread. The evaluator aggregates a
+task's per-document results and
+attaches a standard error computed
+by bootstrap resampling — one
+hundred thousand iterations by
+default — so every number the
+framework issues carries the width
+of its own evidence. The concept
+is small and load-bearing: it is
+the one place the instrument
+states, in its own output, that a
+benchmark of thirty documents and
+a benchmark of thirty thousand do
+not speak with the same voice,
+however identical their formats.
+The book's filings have needed the
+distinction at every small table —
+one problem of thirty becoming two
+is a doubling with an error bar
+wider than the gain (82.1.4) — and
+this work is where the instrument
+that prices the field's tables
+builds the pricing of uncertainty
+into the table itself. Its limit:
+the bar prices sampling luck only.
+The larger errors of an evaluation
+— the wrong template, the lucky
+draw (1.2.825), the unnormalized
+ranking (1.2.824) — move the point
+itself and leave the bar narrow,
+so a precise score can be
+precisely wrong. (Paper 065,
+Chapter 83.)

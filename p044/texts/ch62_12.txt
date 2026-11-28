@@ -1,0 +1,119 @@
+THE WORK. Hanwen Du, Yuxin Dong and Xia
+Ning (Ohio State University), 'Latent
+Thinking Optimization: Your Latent
+Reasoning Language Model Secretly
+Encodes Reward Signals in Its Latent
+Thoughts', arXiv:2509.26314v1 [cs.CL],
+30 September 2025 — read entire in HTML
+form (appendices A-K included) on
+2026-11-24. A version 3 stands (24
+February 2026) and the work appears at
+ICLR 2026; the filing reads v1 (62.1.4).
+The paper studies Huginn-3.5B, the
+recurrent-depth latent reasoner of
+Geiping et al. (2025), and asks what its
+latent thoughts know.
+
+THE DIAGNOSIS (the paper's Sections
+3.1-3.2, Appendix C). Latent
+trajectories that end in correct answers
+are geometrically unlike those that end
+in incorrect ones: correct trajectories
+are compact and convergent as the
+thinking steps proceed, where incorrect
+ones remain dispersed; and across
+entropy, effective rank, anisotropy and
+intrinsic dimension, correct thoughts
+stand higher in entropy and intrinsic
+dimension, lower in effective rank,
+higher in anisotropy — richer and less
+noisy, in the paper's reading. The
+differences are present from the early
+steps and grow over the trajectory:
+correctness separability of latent
+trajectories (1.2.602).
+
+THE INSTRUMENT (Sections 3.3 and 5,
+Appendix D). A lightweight sequence
+classifier is trained on trajectories
+the base model sampled on training
+problems, each labelled by its answer's
+correctness. Read at a prefix of t steps
+it predicts the finished answer's
+correctness — prefix probing (1.2.606):
+ROC-AUC near 1.0 on SVAMP and near 0.8
+on MBPP for the recurrent-depth
+reasoner. Spent as a reward, the
+classifier is the latent reward model
+(1.2.601): a scalar price on a thought,
+available before the thought is finished
+and where no answer can be checked.
+
+THE METHOD (Section 5, Appendix E).
+Latent Thinking Optimization (1.2.600)
+maximizes expected LRM reward under a KL
+penalty against the reference policy.
+The optimum is closed-form — the
+reward-tilted latent policy (1.2.603),
+the paper's Theorem 1 — and Algorithm 1
+realizes it exactly by acceptance by
+reward gap (1.2.604), its Theorem 2,
+never estimating the reference density.
+Theorem 3 bounds the price of an
+imperfect reward model: the reward-error
+bound on selection (1.2.605). The
+operating point is small: N = 20 sampled
+trajectories, M = 1 accepted, T = 32
+thinking steps, beta = 1e-3 by default.
+
+THE STUDY (Section 6). On the
+recurrent-depth reasoner across five
+datasets, LTO is best in every column of
+Table 1 — over the base model by +0.059
+on GSM8K, +0.040 on GSM-Symbolic, +0.021
+on SVAMP, +0.017 on CommonsenseQA,
++0.021 on MBPP — with latent-reward
+weighted voting (1.2.610) the strongest
+baseline in every column. Read through
+layer states as a latent chain
+(1.2.607), LTO improves four general
+LLMs (OLMo-7B, Llama-2-7B, Llama-2-13B,
+Mistral-7B) in all twenty model-dataset
+cells of Table 2, by up to 103 percent
+relative. Latent reward models transfer
+across domains, and one generalist
+latent reward model (1.2.608) trained on
+the pooled domains matches the
+domain-specific ones. The instrument is
+cheap: LRM training runs 0.85 to 6.12
+hours at about 10.4 GB on one A100, and
+a reward computation costs about 0.076
+seconds against 6 to 43 seconds of base
+inference per sample. The limits are the
+authors' own (Appendix H): the reward is
+binary correctness only, and the method
+selects — it cannot improve a pool whose
+samples are all incorrect, the selection
+ceiling (1.2.609) the paper also
+measures directly (Appendix G.4).
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The LTO
+sampler (its Algorithm 1): PROPOSE (N
+trajectories drawn from the reference
+policy and scored by the latent reward
+model, the pool's maximum reward
+recorded), FILTER (candidates drawn
+uniformly from the pool and accepted
+with probability exp((r - r_max)/beta)
+until M stand accepted), ANSWER (the
+answer decoded from an accepted
+trajectory). (ii) The latent correctness
+probe (its Sections 3.3 and 5, Appendix
+D): SAMPLE (trajectory-answer pairs
+drawn from the base model on training
+problems), LABEL (each trajectory
+labelled by its own answer's
+correctness), FIT (the sequence
+classifier trained by binary
+cross-entropy on trajectory prefixes).

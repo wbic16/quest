@@ -1,0 +1,19 @@
+FRONTIER — Paper 056 (DoLa), classified by hand.
+The pre-processor's refs leg returned 0: the reference list is
+unnumbered author-year (ICLR style), the v2 backlog's first
+item, exercised again (as at Paper 054). The 36 entries were
+counted and listed by a heading scan of the held text, then
+matched against queue.jsonl by surname and title.
+
+36 references. In-queue: 2 —
+  Cobbe et al. 2021 (GSM8K), rank 36;
+  Li et al. 2022 (Contrastive Decoding), rank 31.
+Already filed as chapters: 0 (the work predates every chapter
+that cites it; the citing chapters are its descendants).
+New to the frontier: 34.
+
+Surname collisions hand-rejected: Brown (the queue's Browns
+are algebraic topology, not GPT-3); Du (multiagent debate,
+not Paper 044's LTO author nor his work); He (ResNet's
+Kaiming He, not OlympiadBench's He); Li (the queue's many
+Lis; the true match is the 2022 CD paper at rank 31).

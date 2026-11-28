@@ -1,0 +1,48 @@
+Concept: the canonical
+Bernstein-Zelevinsky filtration —
+Paper 100's Theorem 1.7 (Theorem
+3.15, §3.2), the paper's title
+construction, with the derivative
+functors of Definition 3.12. For G
+= GL_n over ℝ or ℂ, let M_n be the
+mirabolic subgroup and Ψ, Φ the
+Bernstein-Zelevinsky functors of
+Aizenbud-Gourevitch-Sahi
+[AGS15a/b]: Ψ the twisted Jacquet
+functor at the mirabolic's generic
+character, Φ its induction
+companion. The k-th derivative
+functor is D^k := Φ ∘ Ψ^{k−1},
+landing in representations of
+M_{n−k+1}; the depth of π is the
+largest k₀ with D^{k₀}(π) ≠ 0, and
+D^{k₀}(π) is its highest
+derivative π⁻. Theorem: the
+restriction of any
+Casselman-Wallach π to M_n carries
+a canonical decreasing filtration
+π = π₀ ⊃ π₁ ⊃ ... ⊃ π_n = 0 with
+π_k/π_{k+1} ≃ I^k(D^{k+1}(π)) —
+the representation is rebuilt,
+layer by layer, from its own
+derivatives. The opposite
+filtration (Theorem 3.17) gives
+the left highest derivative ⁻π.
+Conjecture 3.23 states the
+expected symmetry of the highest
+derivative: for irreducible π, the
+socle and co-socle filtrations of
+π⁻ coincide, their lengths are
+symmetric, and π⁻ has a unique
+irreducible quotient and a unique
+irreducible submodule — verified
+in the paper's Examples 3.25-3.27
+(finite-dimensional
+representations, monomial
+representations, and a depth-two
+product γ × χ). The archimedean
+form of the p-adic theory of
+Bernstein-Zelevinsky [BZ77] and
+Zelevinsky [Ze80], made canonical.
+Source: Paper 100. NEW in Paper
+100.

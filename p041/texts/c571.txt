@@ -1,0 +1,27 @@
+Concept: exponential rewriting by
+copying. A defect class in term
+rewriting: a desugaring that copies a
+subterm — PostgreSQL rewrites a BETWEEN
+b AND c as a >= b AND a <= c, copying a
+— makes any nesting of the construct
+exponential, because each level
+multiplies the copies of everything
+inside it: two copies per level for
+BETWEEN, four for BETWEEN SYMMETRIC,
+time and space doubling together. The
+found instance (PostgreSQL BUG #19758):
+a 521-byte query at nesting depth 20
+costs about 1.65 GB of parse memory, and
+the transform's recursion never checks
+for interrupts, so the runaway cannot be
+cancelled until it finishes — the
+timeout is acted on only after parse
+analysis returns. The class generalizes
+to any expansion that duplicates a
+recursive subterm: the input grows
+linearly in the nesting, the work
+exponentially, and brevity is no
+defence — 25 bytes per level bought a
+gigabyte. Source: Paper 041 (blog;
+PostgreSQL bug report 19758, read entire
+by the house).

@@ -1,0 +1,56 @@
+# Paper 077 house check — declarations over the held text and its
+# extracted tables. Table 1's overall column closes as the mean
+# of the in-domain and zero-shot splits (or the source-weighted
+# mean) at the rounding grain — several rows exact, the rest
+# within 0.05 — declared below. Designed tension: §4.2's text
+# puts one-sentence AF convergence at 35% ("slightly higher than
+# random") while Figure 5's caption says the one-sentence case
+# converges "to random" — a wording tension, recorded at 95.1.4.
+# Designed negative: Appendix F gives the human evaluators
+# "five endings" and calls it "the exact same task as is given
+# to the models"; the models' task is four-way (declared by the
+# two present lines at the foot).
+tables-count paper.html.tables.json 1 == 13
+tables-contains paper.html.tables.json 1 95.7
+tables-contains paper.html.tables.json 1 96.5
+tables-contains paper.html.tables.json 1 33.3
+arith 86.7 - 74.8 == 11.9 tol 0.001
+arith 5000 + 5000 == 10000 tol 0
+arith 3.2 + 6.8 == 10.0 tol 0.001
+arith 3.5 + 6.5 == 10.0 tol 0.001
+arith 25000 + 45000 == 70000 tol 0
+arith 95.6 - 50.2 == 45.4 tol 0.001
+arith 95.6 - 49.7 == 45.9 tol 0.001
+arith 95.8 - 43.3 == 52.5 tol 0.001
+arith 95.7 - 45.0 == 50.7 tol 0.001
+arith 49.7 - 45.0 == 4.7 tol 0.001
+arith 40.5 - 36.2 == 4.3 tol 0.001
+arith 39.5 - 35.9 == 3.6 tol 0.001
+arith 46.7 - 34.6 == 12.1 tol 0.001
+arith 54.7 * 3.2 + 42.9 * 6.8 == 466.76 tol 0.001
+ratio 466.76 / 10 == 46.7 tol 0.05
+arith 51.7 * 3.5 + 45.0 * 6.5 == 473.45 tol 0.001
+ratio 473.45 / 10 == 47.3 tol 0.05
+arith 45.7 * 3.5 + 37.7 * 6.5 == 405.0 tol 0.001
+ratio 405.0 / 10 == 40.5 tol 0
+arith 94.0 * 3.2 + 96.5 * 6.8 == 957.0 tol 0.001
+ratio 957.0 / 10 == 95.7 tol 0
+arith 42.9 + 36.1 == 79.0 tol 0.001
+ratio 79.0 / 2 == 39.5 tol 0
+arith 35.7 + 31.5 == 67.2 tol 0.001
+ratio 67.2 / 2 == 33.6 tol 0
+arith 95.6 + 95.8 == 191.4 tol 0.001
+ratio 191.4 / 2 == 95.7 tol 0
+arith 50.2 + 43.3 == 93.5 tol 0.001
+ratio 93.5 / 2 == 46.7 tol 0.05
+ratio 1000000000 / 8760 == 114155.25 tol 0.01
+ratio 41 / 13 == 3.15 tol 0.01
+present paper.txt five independent crowd workers
+present paper.txt the gap is over 45% on in-domain categories, and 50% on zero-shot categories
+present paper.txt lowers its overall performance 4.3%
+present paper.txt lowers performance by 12%
+present paper.txt over 100k GPU years
+present paper.txt three times as many opportunities
+present paper.txt the exact same task as is given to the models
+present paper.txt Workers are given five endings, and must pick the best one
+present paper.txt the same four-way multiple choice problems

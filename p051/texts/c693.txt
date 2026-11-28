@@ -1,0 +1,41 @@
+# 1.2.693 — counting structures by canonical form
+
+How the corpus's censuses are taken.
+A finite presentation, its tables
+written out as one tuple of digits,
+has a canonical form: the
+lexicographically smallest of its n!
+relabelings. Two presentations are
+isomorphic (1.2.690) exactly when
+their canonical forms agree, so the
+number of structures of a kind is the
+number of distinct canonical forms —
+counted by exhaustive enumeration:
+every labeled table generated (all
+19,683 binary operations on three
+elements, semigroups by backtracking
+with associativity pruning, rings and
+fields selected from the semirings),
+one representative kept per class.
+The same device, applied to the set of
+binary functions a presentation
+generates, counts the closed
+structures (1.2.691). The paper's
+Tables 5 and 6 are the results: the
+structure columns reproduce the
+literature's sequences (groups 1, 1,
+1, 2, 1, 2, 1, 5 — OEIS A000001), while
+several clone columns are computed
+here for the first time, among them
+411 clones of a single binary
+operation on three elements, out of
+3,330 structures and 19,683 tables.
+The counts scale wildly by kind —
+the magma row grows like n^(n^2)/n!,
+the group rows stay nearly flat —
+and one cell is left open: the
+four-element magma clones, whose
+binary parts can hold some 4.3 billion
+functions, at a cost the paper puts
+above 10^5 CPU-years (Q240). Filed
+from Paper 051.

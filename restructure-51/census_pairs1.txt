@@ -1,0 +1,145 @@
+===== 1.2.934 (1036 chars) =====
+# 1.2.934 — Surjectivity onto the Casselman-Jacquet quotient
+
+Proposition 6.1 (Theorem 1.2(2)):
+the canonical map pi ->
+CJ^infty_P(pi) is surjective, and
+the sequence 0 -> CJ^infty_{s,P}(pi)
+-> pi -> CJ^infty_P(pi) -> 0 is a
+strict short exact sequence in
+Rep^{infty,F} — the submodule is
+exactly the quotient map's kernel.
+The work marks the contrast itself
+(Remark 1.3): for (g,K)-modules the
+corresponding canonical map is
+INJECTIVE, not surjective; the
+difference is completeness. The
+exactness profile around the result:
+both functors preserve
+epimorphisms, and the quotient
+functor preserves surjectivity
+(Propositions 7.1 and 7.2); but the
+quotient functor does NOT preserve
+injectivity — Example 7.3 is an
+explicit counterexample, built on
+S(R^x) sitting inside a larger
+Frechet space in which it is not
+complete. The surjection the book
+already holds inside 1.2.507 — q_pi,
+stated there for Paper 036's
+setting — is this proposition's
+special case, here proved for the
+whole moderate-growth category.
+(Paper 082, Chapter 100.)
+
+===== 1.2.935 (914 chars) =====
+# 1.2.935 — The Artin-Rees lemma for Casselman-Wallach representations
+
+Lemma 14.2, with its yield Theorem
+1.6 (Theorem 14.3 and Corollary
+14.4): on the Casselman-Wallach
+category, both Casselman-Jacquet
+functors (1.2.931) send short exact
+sequences to strict short exact
+sequences. The lemma is the
+closure-form Artin-Rees property
+for Casselman-Wallach
+representations, proved by transfer:
+the Artin-Rees lemma for
+(g,K)-modules (Lemma 14.1, the
+classical property of commutative
+algebra carried to the enveloping
+algebra) passes through
+Casselman-Wallach globalization
+(1.2.500) to the smooth side. The
+work is plain about the boundary:
+no Artin-Rees lemma is available
+for Rep^{infty,F} in general
+(Remark 1.5) — which is why Part I's
+stability theory runs on seminorms
+(1.2.933) instead, and why
+exactness is a theorem of the
+Casselman-Wallach country, not of
+the whole Frechet one. (Paper 082,
+Chapter 100.)
+
+===== 1.2.1000 (1242 chars) =====
+# 1.2.1000 — The Bruhat filtration of the smooth principal series
+
+The work's title construction
+(Section 4), and the ledger's
+thousandth concept. Let G be a real
+reductive group, P = MAN a minimal
+parabolic, X = P\G the flag variety,
+and the Bruhat cells C(w), w in the
+Weyl group W, the orbits of N on X.
+Let Z_p be the union of the cells of
+dimension less than p, and
+C_p^infty(sigma) the space of the
+smooth principal series Ind^infty
+(sigma) consisting of sections flat
+on Z_p — flatness in the sense of
+1.2.997, vanishing with all
+derivatives along the smaller cells.
+Theorem 4.1: the filtration is a
+filtration by closed G-submodules,
+and its graded module is the direct
+sum over p and over w in W(p), the
+elements of Bruhat length p, of
+J(w, sigma) — the dual of the space
+T(C(w), E_w) of tempered distributions
+supported on the cell C(w), with its
+transversal-degree filtration of
+1.2.998. This is the founding form of
+the Bruhat filtration: the smooth
+Bruhat filtration (J_a) of Paper 036
+(1.2.505), the transversal-degree
+refinement of Paper 084 (1.2.952) and
+the distribution-valued filtration of
+Paper 086 (1.2.963) each descend from
+the construction filed here, at the
+source the citing chapters name.
+(Paper 089, Chapter 107.)
+
+===== 1.2.950 (1451 chars) =====
+# 1.2.950 — Exactness of the Casselman-Jacquet functor on the Bruhat sequences
+
+Lemmas 3.5-3.10 of the work. The
+Casselman-Jacquet functor (1.2.949) is
+only left exact in general; on the
+short exact sequences the comparison
+proof is built from, this work proves
+it exact, by computing the nilpotent
+part at every graded piece. Lemma 3.5:
+T(C(w), E(sigma))^[n] = J_{w,sigma} —
+the span of the derivatives, under the
+left action of U(n^{ww_0} cap n-bar),
+of the regular densities (1.2.951).
+Lemma 3.6: the transversal filtration
+is respected degree by degree,
+F_p T(C(w), E(sigma))^[n] = J_{p,w,sigma}.
+Lemma 3.7: the graded pieces commute
+with the functor, Gr^p T(C(w),
+E(sigma))^[n] = J_{p,w,sigma} /
+J_{p-1,w,sigma} — so Lemma 3.8's
+sequence 0 -> F_{p-1}^[n] -> F_p^[n] ->
+(Gr^p)^[n] -> 0 is exact, and Lemma 3.9
+lifts the exactness up the Bruhat
+filtration, 0 -> I_{k-1,sigma}^[n] ->
+I_{k,sigma}^[n] -> (I_k/I_{k-1})^[n] ->
+0. Lemma 3.10 closes the coefficient
+direction: a short exact sequence
+0 -> sigma_1 -> sigma_2 -> sigma_3 -> 0
+of coefficient modules induces a short
+exact sequence of the induced
+representations' Jacquet modules
+0 -> I(sigma_1)'^[n] -> I(sigma_2)'^[n]
+-> I(sigma_3)'^[n] -> 0. The proofs run
+on the H-grading where Abe's ran on
+backward induction, and use only the
+left action of U(g) by differential
+operators where Abe defined a right
+action as well — the work names both
+simplifications itself. (Paper 084,
+Chapter 102.)
+

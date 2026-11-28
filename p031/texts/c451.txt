@@ -1,0 +1,16 @@
+
+
+Concept: the smaller vocabulary wins —
+Paper 031's tokenizer finding. With a
+5M-token replay window, a 4K word vocabulary
+beat 8K and 16K vocabularies on enwik9, and
+dedicated XML/wiki tokens — cut for the
+markup the input is full of — made
+compression worse, not better. The piece's
+own caveat rides with the finding: a
+tokenization also sets how much source text
+fits inside a fixed context or replay
+window, so the comparison prices whole
+tokenizer configurations, not vocabularies
+in the abstract. Source: Paper 031. NEW in
+Paper 031.

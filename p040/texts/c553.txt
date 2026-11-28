@@ -1,0 +1,14 @@
+Concept: block-mode iteration. Looping
+a window whole: the block
+g = L_b o ... o L_a is composed first
+and the composition iterated, g^K — each
+iteration re-runs the window's layers in
+their original order, each layer reading
+the state the previous layer's latest
+pass left. It is the natural mode for
+dense networks, and the mode in which
+the paper's integration strategies are
+stated. Its failure on
+mixture-of-experts backbones is routing
+thrash (1.2.555). Source: Paper 040
+(Section 2.1).

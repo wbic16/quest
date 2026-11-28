@@ -1,0 +1,24 @@
+# 1.2.729 — similarity layer selection
+
+The tuning-free way to choose the
+contrastive layer: embed the incoming
+prompt, find the stored prompt in the
+prompt–layer database (1.2.726) whose
+embedding is nearest by cosine
+similarity, and take its layer. No
+classifier is trained; the database
+built for other prompts is spent
+directly. In the paper's measurements
+the device lands between plain
+decoding and the trained predictor
+(1.2.727) — better than doing nothing,
+weaker than learning the mapping —
+and its role in the filing is the
+floor it sets: whatever the learned
+predictor earns, it earns over a
+device that costs one retrieval. Some
+of its stored mass is pruned before
+use (part of the no-contrast pairs
+are discarded to balance the classes),
+a reminder that even the free version
+is fitted, lightly, by hand.

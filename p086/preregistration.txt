@@ -1,0 +1,127 @@
+PRE-REGISTRATION — Paper 085 (leg 48 of the network walk)
+Written before Phase A, itemized per scroll, in the
+classifier's own terms; the summary is recomputed from the
+itemization. EE 708, 2026-11-25.
+
+The work: Yangyang Chen and Binyong Sun, 'Schwartz
+homologies of representations of almost linear Nash
+groups', arXiv:1901.00730 — v1 submitted January 3, 2019;
+v2 revised September 11, 2026 = version of record (the
+authors' corrected version: its arXiv comment states
+'Mistakes in Theorem 1.15 and Proposition 7.11 of the
+published version are fixed. Theorems 1.12, 1.13 and 8.5
+are slightly improved'); the journal form is J. Funct.
+Anal. 280 (2021), no. 7, Paper No. 108817, 50 pp — the
+form Chapter 54's bibliography cites as [CS21]. Queue
+rank 54 — a bibliography record, key
+w:chen|2021|schwartz homologies..., authors standing as
+'Y. Chen, B. Sun', cited by Chapter 54 alone. The citing
+chapter spends it once, at its line 708: 'These facts,
+including exhaustivity, follow from the Borel lemma; see
+[AG08, Lemma 5.5.3 and Corollary 5.5.4], [CS21,
+Propositions 8.2–8.3], and [CHM00, Section 2]' — and
+Propositions 8.2–8.3 of the held v2 are Borel's lemma
+exactly (103.1.3). Filed as Chapter 103, cluster AR
+(weighed). Held scope: ENTIRE — the arXiv HTML of v2,
+fetched once (paper.html 1,023,421 bytes, sha256
+3024d518...; extracted text paper.txt 120,357 chars /
+120,766 bytes, 2,453 lines, sha256 499e82f3...).
+
+ITEMIZATION — 17 additions, 0 revisions, 0 transitions:
+
+Concepts (8, all Unknown/attributed):
+  1.2.954 Schwartz homology (Definition 5.12: the
+          homology of the coinvariants of a strong
+          projective resolution; H^S_0 = V_G, Prop 5.13;
+          = smooth homology, Thm 1.8; = H_i(g, K; V),
+          Thm 7.7; finite-dimensional implies Hausdorff,
+          Prop 1.9)
+  1.2.955 the coinvariant identity for Schwartz
+          functions (Thm 1.4, proved in Section 4:
+          integral-zero Schwartz functions are exactly
+          the (g − 1)-sums; Thm 1.7 its module form;
+          Cor 4.8 automatic continuity of invariant
+          functionals)
+  1.2.956 the category Smod_G and its relatively
+          projective representations (Sections 1.3, 5.1:
+          moderate growth priced by Nash functions;
+          Def 1.5 relative projectivity against strong
+          homomorphisms; Props 5.2, 5.4, 5.6; Thm 5.9
+          coinvariants of projectives are Frechet)
+  1.2.957 Shapiro's lemma for Schwartz homology
+          (Thms 1.10, 1.11 = Thms 6.8, 7.5: Frobenius
+          reciprocity (pro V_0)_G = (V_0)_H; Shapiro
+          H^S_i(G; pro V_0) = H^S_i(H; V_0); Props 6.6,
+          6.7, 7.1, 7.3)
+  1.2.958 tempered vector bundles and their Schwartz
+          sections (Sections 2.2–2.4, 3.3, 6.1: tempered
+          linear families, Defs 2.13–2.15; the
+          homogeneous bundle's canonical tempered
+          structure; Gamma^ς(M, E) in Smod_G, Prop 6.3)
+  1.2.959 Borel's lemma for Schwartz sections (Props
+          8.2, 8.3: the vanishing-order filtration of
+          the boundary quotient is exhaustive, Prop 8.2;
+          its graded pieces are Schwartz sections of
+          Sym^k(conormal) over Z, Prop 8.3 — the piece
+          Paper 036 spends as [CS21, Props 8.2–8.3])
+  1.2.960 the automatic extension theorems (Thms 1.12,
+          1.13, 1.15, via Thm 8.5 and Lemma 8.6:
+          stabilizer vanishing and finiteness at Z
+          imply the boundary quotient's homology
+          vanishes and extension by zero induces
+          injection/surjection/isomorphism on Schwartz
+          homology)
+  1.2.961 the vanishing criterion for finite-
+          dimensional representations (Prop 7.11, with
+          Prop 7.10: F^∨|_L avoiding the group's own
+          trivial-coefficient homology implies
+          H^S_i(G; F) = 0 — one of the two results v2
+          corrects against the published version)
+
+Chapter 103 scrolls (9):
+  103.1.1 Unknown/attributed (the delta)
+  103.1.2 Unknown/attributed (the formal core: five
+          stated machines)
+  103.1.3 True/verified (the house check)
+  103.1.4 Unknown/attributed (caveats)
+  103.1.5 Unknown/open (Q380-Q383)
+  103.1.6 True/verified (author check #93)
+  103.2.1 Unknown/synthesis
+  103.2.2 Unknown/attributed (AR extended; J weighed
+          32nd, not joined; no revision)
+  103.3.1 Unknown/attributed (references and the
+          frontier)
+
+No foundation. No revision in place (weighed: 1.2.496
+states Paper 036's Casselman–Wallach class truly — a
+different category from this work's Smod_G; 1.2.498
+states the Chevalley–Eilenberg homology of Paper 036's
+nilradical truly — this work's identification of its
+homology with H_i(g, K; V) is a theorem about its own
+construction, filed at 1.2.954; 1.2.505 states Paper
+036's smooth Bruhat filtration truly — the Borel-lemma
+facts it rests on are cited by Paper 036's text to this
+work, not stated by the scroll as its own paper's
+construction. The Paper 080 ground for revision — a
+held scroll stating another work's construction under
+the founder's name — is absent).
+
+SUMMARY (recomputed from the itemization):
+  additions: 17 (8 concepts + 9 chapter scrolls)
+  True +2 (both verified) -> 646 (stipulated 454,
+    verified 192)
+  Unknown +15 -> 1,560 (attributed +13 -> 1,417;
+    open +1 -> 75; synthesis +1 -> 66; estimate 2
+    unchanged)
+  False 2, Fiction 7 (unchanged)
+  entries: 2,198 -> 2,215
+  concepts: 953 -> 961 — CROSSES Pass #44's 960 line;
+    Restructuring Pass #45 stands due before Paper 086
+  NI = (8 + 0.5 x 0) / 961 = 0.0083
+  machines: 319 + 5 stated -> 324 (287 stated, 37
+    inferred)
+  researchers: 481 named (Yangyang Chen and Binyong
+    Sun both new to the book); 451 + 2 -> 453 across
+    85 papers
+  novelty increments (each author, carried whole):
+    True +1, Unknown +12 (8 concepts + 4 questions)

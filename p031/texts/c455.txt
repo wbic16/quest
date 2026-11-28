@@ -1,0 +1,16 @@
+
+
+Concept: the better predictor can lose —
+Paper 031's L6 result, the total-artifact
+rule's sharpest exhibit. The six-layer prior
+predicted better than Cycle2: its enwik9
+payload, 99.173 MB, was the smallest any
+configuration reached. But its
+decoder-and-weights bundle cost 10.945 MB,
+and the total — 110.118 MB — lost to the
+online run it out-predicted. Prediction
+quality and artifact size are different
+goods, and under the rule only the sum is
+scored: a model can win the payload and lose
+the artifact. Source: Paper 031. NEW in
+Paper 031.

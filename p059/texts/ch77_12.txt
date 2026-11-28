@@ -1,0 +1,65 @@
+# 77.1.2 — State machines
+
+M1, the guided sampling machine: the
+paper's sampler (Sections 2 and 4),
+an ordinary denoising trajectory
+(1.2.615) with a second evaluation
+at every step. From NOISE DRAWN, at
+each noise level the machine
+EVALUATES THE MAIN MODEL at the
+current sample and EVALUATES THE
+GUIDE (1.2.777) at the same sample,
+same conditioning; it FORMS THE
+GUIDED DENOISER — the extrapolation
+D_w = w·D_1 + (1−w)·D_0 — and TAKES
+THE STEP along the guided field;
+at sigma zero it EMITS THE SAMPLE.
+NAMED GAPS: no state in which the
+pair's compatibility (1.2.779) is
+examined — the machine runs as well
+with a mismatched guide as with a
+matched one, and only the output
+knows the difference; no state in
+which the guide's provenance is
+recorded — snapshot, smaller model
+and synthetic corruption enter the
+machine indistinguishably, though
+the paper's own tests give them
+different worth (1.2.779); and no
+state that reads the sample it is
+forming — the difference is spent
+blind, at every noise level alike
+(1.2.782). Home: 77.1.2; concepts
+1.2.615, 1.2.776, 1.2.777, 1.2.778.
+[stated]
+
+M2, the guide-manufacture machine:
+the paper's stated procedure for
+obtaining the pair (Sections 4-5,
+Appendices B.1 and B.2). The main
+model is TRAINED to its full run;
+the guide is TRAINED SMALLER AND
+SHORTER on the same data and
+conditioning — or, in the paper's
+suggested practice, an early
+snapshot is KEPT from a smaller
+model's run; both models are
+RECONSTRUCTED at candidate EMA
+lengths by post-hoc EMA (1.2.783);
+the five parameters — capacity,
+training time, guidance weight, the
+two EMA lengths — are SEARCHED by
+grid over 50,000-image metric
+evaluations, each reported result
+the best of three. NAMED GAPS: the
+search is the machine's real cost
+and the method's advertised one is
+not — some 30,000 evaluations
+against the guide's +3.6% of
+training (77.1.4, Q273); and no
+state SELECTS the guide by a rule —
+which twin, at what degradation,
+the paper leaves to the search and
+to future work (Q272). Home: 77.1.2;
+concepts 1.2.777, 1.2.779, 1.2.783.
+[stated]

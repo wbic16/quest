@@ -1,0 +1,87 @@
+# 88.1.4 — Caveats
+
+The abstract's GPT-J figure
+matches neither of the paper's
+own. The abstract and the
+introduction give GPT-J 11.4
+percent; Table 1 prints 11.62,
+and Section 3.4 rounds it to
+11.6. A reader quoting the
+abstract — the sentence of the
+paper most quoted — understates
+the strongest outside model
+against the paper's own table by
+a fifth of a point, in the
+comparison the abstract exists to
+make.
+
+The abstract's sampling headline
+has no cell. 'We solve 70.2% of
+our problems with 100 samples per
+problem' — but Table 1's Codex-12B
+pass@100 is 72.31, and Figure 1's
+test-selected figure is 77.5, for
+Codex-S. The 70.2 presumably
+stands at Figure 1's stated
+temperature of 0.8 for the base
+model, a reading the paper
+nowhere states; the widest number
+in the abstract cannot be rebuilt
+from anything the paper prints.
+
+The examination changes size
+between the body and the
+appendix. Section 2.2's HumanEval
+holds 164 problems; Appendix E's
+alignment evaluations rest on 'the
+HumanEval dataset: 158 problems'
+and evaluate 'all 158 examples'.
+Six problems are unaccounted —
+no subset is named, no exclusion
+stated — in the appendix whose
+whole method is the careful
+counting of a capability's
+presence.
+
+Section 3.4's equivalences are
+coarse in a way the prose does not
+price. GPT-Neo-2.7B, 'roughly
+equivalent' to Codex-85M, stands
+1.81 points under it at pass@1
+(6.41 against 8.22 — a gap of
+more than a quarter of the
+smaller figure); GPT-J, roughly
+Codex-300M, stands 1.55 points
+under (11.62 against 13.17);
+TabNine, roughly Codex-12M,
+stands 0.58 over (2.58 against
+2.00). The parameter ratios the
+sentences celebrate — thirty
+times fewer, twenty times fewer —
+are exact; the performance
+equality they decorate is an
+approximation of a point and a
+half, at the scale where the
+paper's own ladder moves two to
+five points a doubling.
+
+Smaller print, recorded. Section
+3.4's GPT-Neo pass@100 of '21.3%'
+truncates Table 1's 21.37, which
+rounds to 21.4 — the prose
+truncates here where elsewhere it
+rounds. Section 5 grades '10
+samples per problem, for a total
+of 1640 problems': the 1,640 are
+samples; the problems are 164.
+And Table 3's Codex-S-12B pass@1
+of 32.2 stands below Section 1's
+37.7 — reconciled by the stated
+settings (Table 3 graded at
+temperature 0.8; Section 4.5's
+pass@1 optimum is temperature 0),
+and recorded as reconciled, not
+as a disagreement: the same model
+at two temperatures is two
+readings, and the paper states
+both temperatures.

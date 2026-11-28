@@ -1,0 +1,33 @@
+Concept: the common fluctuation —
+why the thresholds do not each
+have to be paid for. BH's
+threshold is random, so the
+exceedance counts must be
+controlled at every threshold the
+procedure may use; priced level
+by level, a union bound over the
+logarithmically many levels would
+reintroduce the growth the paper
+is removing. The truncated
+Hermite split (1.2.1196) avoids
+the payment: the low-order terms
+of the centered count are, up to
+deterministic coefficients
+c_k(z_j), the same random
+variables H̄_k = m0^{-1} Σ He_k(ξ_i)
+at every dyadic level j. They are
+therefore controlled once — a
+single event B, priced by
+Markov's inequality at
+Λ/θ²(t-2π0)² — rather than once
+per level, and only the remainder
+is summed over the ladder, at the
+better of a Chebyshev and a
+first-moment bound per level.
+The main fluctuations of the
+exceedance indicators are common
+to all thresholds; that sharing
+is the proof's engine. Source:
+Paper 107, §§2.3, 4.4
+(Proposition 2, Step 2). NEW in
+Paper 107.

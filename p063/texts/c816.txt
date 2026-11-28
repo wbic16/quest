@@ -1,0 +1,27 @@
+# 1.2.816 — the copying reduction
+
+The mechanism the paper can
+actually exhibit (O'Brien & Lewis,
+Paper 063, Section 4.1): across
+26,000 sampled generations on
+GSM8K, contrastive decoding's
+outputs match temperature
+sampling's in length (217.2
+against 215.2 characters on
+average) and in adherence to the
+few-shot template, which rules out
+the easy explanations of the gain
+— longer chains, better template
+manners, less degeneration. What
+does change, measured by the
+precision and recall of prompt
+tokens in the generations, is
+copying: CD systematically copies
+less of the question into its
+chain of thought. Surface copying
+supplies no new information to the
+problem, in the paper's phrase —
+the contrast taxes the tokens both
+models find easy, and parroting
+the prompt is the easiest mode
+there is. (Paper 063, Chapter 81.)

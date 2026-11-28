@@ -1,0 +1,102 @@
+
+
+# Paper 032 — the house's verification record
+
+THE FETCH. The remark was read in full (its
+identity and hash stand at 50.3.1). The
+artifact its footnote points to: fourteen
+parts, fetched once each to aletheia-core on
+2026-11-20 at human pace — thirteen parts of
+18,000,000 bytes and a last of 5,275,554,
+239,275,554 bytes in all; the concatenated
+archive stands at SHA-256
+9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc,
+with the per-part hashes held beside it on
+the node (~/rh-artifact/parts.sha256).
+
+THE CENSUS. 175,187 Lean source files,
+1,030,536,719 bytes uncompressed, and no
+compiled objects shipped — a source artifact,
+to be built by whoever would check it. Its
+pins: Lean v4.33.1 (lean-toolchain), mathlib
+at revision
+0df444a360eaa60ab8c11dca51a86af692955474
+(lakefile.toml). The tree's shape stands at
+50.1.2.
+
+THE TOKEN SCANS. Run by the house over all
+175,187 files: the token sorry occurs in no
+file; admit in none; no file declares an
+axiom of its own; native_decide occurs in
+none. What these price: at the text level the
+artifact admits no gaps and smuggles no
+assumptions — nothing in it is an admitted
+hole or a planted axiom. What they do not
+price: whether the proofs compile, and
+whether what they prove is the root
+statements. Those are the next two legs.
+
+THE STATEMENTS. Main.lean and Statements.lean
+read entire — twelve and sixteen lines. The
+name RiemannHypothesis is defined nowhere in
+the tree (searched entire); Main's first
+theorem proves mathlib's predicate under that
+name. The one definitional bridge the search
+found — a local Zeta in the development tree
+standing Iff.rfl to RiemannHypothesis — is an
+equality proved to the same predicate, not a
+redefinition of the target. The house then
+compiled Statements.lean against the pinned
+mathlib, its compiled form taken from the
+project's own cache, and printed the four
+predicates in elaborated form: they are,
+symbol for symbol, the statements written at
+50.1.2, over mathlib's riemannZeta and
+DirichletCharacter.LFunction. The
+statement-fidelity leg that a comparator run
+exists to price (Q163) is therefore priced by
+the house as far as the statements themselves
+go; what remains of Q163 is the
+independent-kernel leg, and the proof leg
+below.
+
+THE BUILD. The dependency cone of Main was
+measured before the run: 175,136 of the
+artifact's 175,187 modules — the root
+theorems rest, transitively, on effectively
+the whole tree, and no smaller target carries
+them (their provider module's cone measures
+the same). The house installed the pinned
+toolchain on aletheia-core — elan's own
+download stalled on the node, and the release
+archive was fetched directly and laid down by
+hand; the detour is recorded here because the
+record is the process — and launched lake
+build Main at 18:36 CST on 2026-11-20,
+mathlib's compiled form from the project's
+cache at the pinned revision. At the making
+of this filing the build stands at 490
+compiled modules of 175,136, its compiler
+processes running clean; at the observed rate
+the run measures in days. The filing is
+therefore made with the build as a named,
+running instrument: on its clean completion
+the house will print the five theorems'
+axioms from Main's compiled form, and 1.2.460
+steps as its own text provides. The build's
+home on the node is ~/rh-artifact; its log is
+~/rh-build2.log.
+
+CORROBORATION, ATTRIBUTED. Independent
+researchers compiled the artifact the same
+day without issues, one of them stating that
+the Lean kernel rechecked it with only the
+three standard axioms (50.1.4). That stands
+as their report, not the house's receipt, and
+this filing does not spend it.
+
+THE SCROLL'S OWN STANDING. This record's
+claims are the checks themselves, each with
+its receipt named above; they stand verified
+as run. The claim they serve — 1.2.460 —
+stands attributed until the build lands.

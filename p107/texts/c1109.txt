@@ -1,0 +1,26 @@
+Concept: the Text VAE — Paper
+102's first stage: a strictly
+causal variational autoencoder
+that learns the stable
+text-to-latent mapping Cola DLM's
+prior will model. Its objective
+(3.16) sums reconstruction, a
+KL pull toward a base prior, and
+a BERT-style masking loss that
+keeps the encoder from collapsing
+semantically while the decoder
+memorizes surface text; in the
+experiments it does not compress
+sequence length (patch size 1;
+compression is weighed separately
+at 1.2.1119). Causality in both
+encoder and decoder prevents
+information leakage and permits
+streaming generation. The stage's
+product is not the generative
+prior — it is the stabilized
+interface the prior is learned
+over, and its smoothness is a
+measured design axis (the VAE
+logSNR of Table 3). Source: Paper
+102. NEW in Paper 102.

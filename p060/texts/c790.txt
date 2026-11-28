@@ -1,0 +1,23 @@
+# 1.2.790 — the iteration–layer exchange rate
+
+Yang et al.'s measurement (Paper 060,
+Section 5.3): a looped transformer
+needs more iterations than the layer
+count of the standard transformer it
+matches — one layer looped some
+twenty times for an eight-layer
+stack's performance — so an iteration
+is worth less than a layer, and the
+exchange rate is set by the task and
+the training (1.2.785), not by the
+architecture alone. Adding layers to
+the looped block buys convergence
+speed, not a different fixed point;
+holding the block at one layer and
+raising the count buys the same
+arrival more slowly. The cluster's
+other papers price the loop in other
+currencies — tokens, exits, prefixes;
+this is the exchange rate against
+depth itself. (Paper 060, Chapter
+78.)

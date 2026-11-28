@@ -1,0 +1,23 @@
+Concept: The multiplicity bound — Proposition 4.9, no
+piece of L_n is thick
+Write L_n as the direct sum over highest weights lambda
+of V_{lambda,n} with multiplicity m_n(lambda).
+Proposition 4.9: for every n at least 1 and every
+lambda, m_n(lambda) is at most a constant times
+d_lambda b_n n^{-D/2}, with D as in 1.2.345. The proof
+is character theory on the compact group USp(2g):
+orthogonality writes the multiplicity as an integral of
+chi_n against an irreducible character, and the engine
+is the first-moment estimate — the integral of |chi_n|
+over USp(2g) against the probability Haar measure is at
+most a constant times b_n n^{-D/2} — read off Filip's
+formula (1.2.353); the estimate itself is folded into
+this concept, as the paper folds it into the
+proposition's proof. Read plainly: no irreducible piece
+occurs in L_n with anything near its dimension's share
+of the whole; each V_{lambda,n} is a thin slice of L_n,
+thinner by the factor n^{-D/2}. It is this thinness
+that lets the per-piece bounds of Theorem 1.1 be summed
+over all lambda without losing the power saving of
+1.2.346.
+Source: Paper 025. NEW in Paper 025.

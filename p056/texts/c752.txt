@@ -1,0 +1,18 @@
+# 1.2.752 — the plausibility set
+
+The candidate tokens admitted to the
+contrast: those whose final-layer
+probability reaches at least a fixed
+fraction — a tenth, in both papers —
+of the most probable token's. Tokens
+outside the set are excluded before
+the contrast is computed, so the
+subtraction can promote only what the
+mature model already finds plausible;
+without the gate, contrasting two
+distributions can crown a token
+neither layer believed in. DoLa
+inherits the device entire from
+contrastive decoding (1.2.525) and
+keeps its constant. (Paper 056,
+Chapter 74.)

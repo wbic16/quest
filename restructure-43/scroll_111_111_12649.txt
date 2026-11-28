@@ -1,0 +1,18 @@
+Concept: the log-normal Poisson depth
+law. The distribution sampled-depth
+training (1.2.648) draws depths from:
+a Poisson whose rate is itself
+log-normal, set so the mean depth is
+the target r-bar (32 in the main run)
+with log-space spread sigma = 1/2.
+The median draw sits at
+exp(-sigma^2/2), about 0.88 of the
+mean — most sequences train shallower
+than the mean depth, while the heavy
+right tail reaches far past it, so
+deep recurrences are rare in training
+but never absent. One draw is locked
+across all workers for a micro-batch,
+keeping every device on the same
+unrolling. Source: Paper 048,
+Section 4.1.

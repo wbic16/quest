@@ -1,0 +1,64 @@
+State machines stated in the
+work (five):
+
+The failure-partition machine:
+run the retrieval solver and the
+co-occurrence solver over every
+question; a question enters the
+Challenge Set if and only if
+both answer it incorrectly, and
+the Easy Set otherwise; the
+train/dev/test partitions are
+then drawn within each set.
+
+The corpus-mining machine:
+instantiate roughly 100
+hand-written query templates
+over 80 science topics (the
+worked example: 360 terms under
+2 templates make 720 queries),
+run them through a search
+engine, collect the top
+documents, de-duplicate, strip
+markup, lists and tables, chunk
+into sentences, and augment
+with the AristoMini corpus —
+14M sentences out.
+
+The entailment answering
+machine: convert the question
+and one option into a
+fill-in-the-blank assertion;
+retrieve the top-8 premises for
+it (a premise must contain the
+answer choice; premises over
+300 characters, or containing
+negation or noise, are
+filtered); score each premise
+for entailment of the
+assertion; the option's score
+is the maximum over its
+premises; answer with the
+argmax option. (The DGEM
+variant builds a graph of
+OpenIE tuples in place of raw
+premises.)
+
+The span-overlap answering
+machine: retrieve sentences
+with the question (and option)
+as query, concatenate them
+into one paragraph, run the
+reading model to select a
+span, and answer with the
+option whose lemmatized
+non-stopword tokens overlap
+the span most.
+
+The tie-credit scoring machine:
+one point for naming the key;
+1/k points for a k-way tie
+that includes it; zero
+otherwise — applied uniformly
+over the test sets to produce
+the work's Table 6.

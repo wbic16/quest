@@ -1,0 +1,98 @@
+# 94.1.3 — The house check
+
+Forty-four declarations ran
+under the harness and all
+forty-four pass; seventeen
+further checks were worked by
+hand (verify_tables.py), and
+all seventeen pass — one of
+them a designed tension and one
+a designed negative, the check
+working as designed against the
+work's own pages, carried at
+94.1.4: the agreement table's
+delta row misprints one of its
+six differences by two
+thousandths, and the
+learning-to-execute section's
+summary sentence sends its two
+tables to their tasks the wrong
+way round.
+
+The counting closes where the
+work prints exact figures.
+Appendix E's best-seed table
+recomputes entire: its twenty
+task rows average to the printed
+averages at rounding grain —
+0.21, 0.285 against the printed
+0.29, 4.55, 7.785 against the
+printed 7.78 — and its failed
+counts, no task above five
+percent at ten thousand
+examples and three and five at
+one thousand, match both its
+own printed row and the first
+table's halting row. The
+appendix's second table, the
+seed averages, recomputes from
+the held text: 0.73, 1.12, 6.34
+and 11.21, its printed average
+row. The translation gaps are
+exact: 28.9 less 28.0 is the
+abstract's 0.9 BLEU, and 28.9
+less 28.4 the 0.5 over the
+weighted Transformer. The
+agreement table's delta row
+recomputes in five of its six
+cells — nothing, 0.002, 0.009,
+0.016 and 0.027 — and its two
+Universal Transformer rows tie
+the best previous total, 0.992.
+On the algorithmic table the
+Universal Transformer stands
+above both trained baselines in
+all six cells; on the two
+learning-to-execute tables it
+stands at or above both
+baselines in every cell, with
+two ties at perfection. On
+LAMBADA its halting row's
+reading-comprehension test
+score, 0.5625, stands above the
+previous best 0.5569 its table
+prints.
+
+The tables close with the
+extraction's gaps named. The
+tables arm dropped the first
+table's halting row entire, the
+third table (LAMBADA) without
+surviving extraction, the
+Universal Transformer rows of
+the fifth and sixth tables, and
+the translation table's 28.9;
+the appendix's second table
+arrived with its mean-and-
+variance pairs mangled. Every
+dropped cell is read against
+the held text, where the rows
+stand in order entire, and the
+hand check carries them there.
+
+The designed tension stands as
+the check's sharpest finding.
+The agreement table's delta row
+prints the one-attractor gap as
+-0.008; its own cells derive
+-0.010 — the halting model's
+0.969 against the best previous
+0.979. The designed negative:
+the learning-to-execute section
+states that its Tables 5 and 6
+present the program evaluation
+and memorization tasks
+'respectively'; the tables' own
+captions stand the other way —
+the fifth is memorization, the
+sixth program evaluation.

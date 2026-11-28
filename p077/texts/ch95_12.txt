@@ -1,0 +1,112 @@
+# 95.1.2 — State machines
+
+M1, the adversarial filtering
+machine in its parent form: the
+work's Section 4 and Appendix A,
+the founding of the adversarial
+filter (1.2.884, revised there).
+SCRAPE the contexts (ActivityNet
+captions; 80,000 WikiHow
+articles, at most three sentences
+on each side); FINE-TUNE the
+generator on each source (GPT:
+two epochs on WikiHow, five on
+ActivityNet) and SAMPLE candidate
+endings at two sentences — random
+sampling, nucleus p=0.98 on
+WikiHow; ASSIGN each context its
+generated negatives (k=9 for
+ActivityNet, k=5 for WikiHow);
+SPLIT the set 80/20; RE-INITIALIZE
+the discriminator (BERT-Large)
+from its pretrained checkpoint
+and FINE-TUNE it three epochs on
+the training portion, its
+hyperparameters randomized each
+iteration (Appendix D); SCORE the
+held-out portion; REPLACE the
+endings the discriminator finds
+easy with fresh generations;
+ITERATE until the discriminator's
+held-out accuracy converges.
+NAMED GAPS: the convergence
+criterion is nowhere stated — no
+threshold, no patience, no cap —
+so the machine's halting is a
+judgment its operators made and
+its readers cannot re-run (Q345);
+and the discriminator is one
+model family throughout, so the
+bias removed is its portrait —
+the per-iteration re-initialization
+and randomized hyperparameters
+re-roll the hand, but within the
+one family, the standing gap of
+1.2.884 narrowed and not closed.
+M2, the human validation machine:
+the work's Section 4.3 and
+Appendix E. SHOW each surviving
+question with six endings — the
+real one and five generated;
+COLLECT the workers' judgments;
+COMBINE them under a Naive-Bayes
+worker model, each worker's
+reliability estimated from how
+often the endings they rate best
+are the real ones; KEEP the real
+ending with the three
+least-preferred wrong ones;
+REPEAT for a second round on
+ActivityNet, where human accuracy
+rises from 60 to 94 percent, and
+KEEP the best 25,000 ActivityNet
+and 45,000 WikiHow questions.
+NAMED GAPS: the machine selects
+for questions humans answer
+reliably, which is also a
+selection on the questions' kind,
+and the work does not price the
+selection's effect on the table's
+coverage; and the per-worker
+accuracies behind the model are
+not printed, so the 94 cannot be
+decomposed from this desk.
+M3, the zero-shot split machine:
+the work's Section 4.4. DIVIDE
+each source's category inventory
+into an in-domain half and a
+zero-shot half; ASSIGN the
+finished questions to validation
+and test at 10,000 each — 5,000
+in-domain and 5,000 zero-shot,
+dividing by source as 3.2 and
+6.8 thousand (validation) and
+3.5 and 6.5 (test). NAMED GAP:
+the categories are the sources'
+own — an activity labeler's
+taxonomy and a how-to site's —
+so a withheld category is only as
+unseen as that taxonomy is
+honest, and the machine inherits
+both taxonomies' grain entire
+(1.2.904).
+M4, the four-way scoring machine:
+the work's Section 5. ENCODE each
+context with each of its four
+endings in a separate pass;
+SCORE one logit per ending;
+RETURN the highest; the human
+reference is the majority vote of
+five independent workers solving
+the same problems. NAMED GAPS:
+the four candidates are priced in
+separate passes and never held
+against each other except at the
+final comparison — the same named
+gap as the paired examination's
+scorer (92.1.2), Q334's kin; and
+the appendix's account of the
+human side gives the workers five
+endings against the models' four
+while calling the tasks the same
+(Q344).

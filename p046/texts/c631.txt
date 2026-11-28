@@ -1,0 +1,25 @@
+Concept: the three-stage latent
+curriculum. Paper 046's training
+shape: the latent machinery is never
+introduced all at once. Stage 1 warms
+the model up on explicit
+chain-of-thought alone, so the
+reasoning the latent steps will carry
+exists before any latent step does.
+Stage 2 teaches dynamic latent
+generation — insertion sites chosen by
+the stage-1 model's confidence
+(1.2.626), latent tokens initialized
+from raw hidden states. Stage 3
+replaces those raw states with the
+context-prediction fusion (1.2.624),
+and trains the embedding-bridge
+adapter (1.2.633) where embeddings are
+untied. Each stage's ablation is a
+measured drop, the third stage's the
+largest at 8B. The curriculum is the
+paper's stability claim in procedural
+form: a latent step is first a place,
+then a state, then a construction.
+Builds on 1.2.623. Source: Paper 046,
+Sections 4.1-4.3 and Appendix B.

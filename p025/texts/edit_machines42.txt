@@ -1,0 +1,49 @@
+
+CHAPTER 42 (Paper 025 — a dimension inequality proved
+by pricing an error term; three stated in the paper,
+one inferred)
+M1 — the Iwasawa tower. States: the finite layers E
+between F and K_infinity in the tower
+K_infinity = Q(A[p^infinity]) over F = K_c. Moves:
+corestriction from each layer's second cohomology to
+the layer below; the machine's rest state is the
+inverse limit, the module cal X, in which every layer
+stands at once. Gap: none stated in the paper; the
+limit is the definition of Iwasawa cohomology there.
+Home: 42.1.2. [stated]
+
+M2 — the descending central series tower. States: the
+truncations U_n = U / U^{n+1} of the pro-unipotent
+fundamental group, etale and de Rham. Moves: the
+quotient maps U_{n+1} to U_n, and the maps they induce
+on the Selmer schemes and the de Rham quotients of
+Kim's diagram. The machine acquires the dimension
+inequality at some state and keeps it at every later
+state. Gap: no effective state of acquisition is
+given — no n_0 is computed anywhere in the paper; the
+gap stands open at Q130. Home: 42.1.2. [stated]
+
+M3 — the weight specialization. States: the weights
+s in Z. Moves: at each state the central coordinate of
+the Iwasawa algebra specializes, T to
+(1 + p^c)^s - 1, and the prepared operator eta acts as
+eta(t_s) in Z_p[[H_c]]. The finite bad-weight set E
+marks the states where ker delta and ker eta part
+company; outside E the machine's reading is the kernel
+bound of Theorem 1.1. Gap: E is proved finite and
+never listed; its members are the roots of the
+annihilators' polynomials (1.2.350). Home: 42.1.3.
+[stated]
+
+M4 — the two-bound balance. States: the split radii R.
+Moves: below R sqrt(n) the nontrivial kernel bound
+prices the pieces of L_n, with the multiplicities of
+1.2.354; above it the trivial bound prices them, with
+the tail controlled by the second moment of 1.2.355
+through Rankin's trick. The machine rests where the
+two costs meet, at R = n^{1/(2(D+1))}, and the resting
+cost is the exponent of Theorem 1.4. Gap: none in the
+machine itself; its constants are the paper's, and
+ineffective as there. The paper runs the balance twice
+without drawing it as a machine; the drawing is the
+house's. Home: 42.1.3. [inferred]

@@ -1,0 +1,186 @@
+
+
+# Paper 034 — the formal core: what the piece states, and the machines it runs
+
+THE FORMAL OPENING. The piece sets three
+roles (1.3.350) — the source, whose reasoning
+is to be kept; the builder, who rebuilds it;
+the target, the small model the kept form
+may still call — and one imagined oracle
+that answers every question correctly. A
+question is held as a template with open
+places (1.3.349), and around any solved
+instance stands the set of value-choices for
+which the same reasoning holds — the
+instance's neighbourhood (1.2.472). On this
+ground the method's two beliefs are stated
+as assumptions: that for every solvable
+instance such a program exists (A1), and
+that the builder can write it from the one
+instance and the source's trace (A2). The
+beliefs are the load-bearing claims of the
+piece; the experiments are their pricing,
+not their proof, and the chapter files them
+where the piece puts them — inside the
+method's own concept (1.2.471), as attributed
+claims.
+
+THE UNIT AND ITS MOVES. A cache entry is a
+network of semantic functions (1.2.473):
+each takes the shared context and returns
+values under natural-language descriptions.
+All traffic between functions moves through
+a small set of moves — read a described
+value from the context, with a kind declared
+for it if one is wanted; call another
+function by describing the work; record a
+line of narration; put a small language
+question to the target; pull a value out of
+raw text; rewrite a value into a declared
+kind, first by plain conversion and, where
+that fails, by the target's rewriting checked
+through a strict literal reader; and call a
+registered outside tool. Kinds matter
+because the traffic is unbound: where a
+value arrives in the wrong kind, the
+conversion moves are the only fence, and the
+piece gives them their own passage. The
+context itself is a stack of layers, each
+backed by the likeness search: a call pushes
+a fresh layer holding its given values, the
+called function reads downward from the top,
+and the
+layer is lifted on return — scoping by
+construction, so that sibling calls cannot
+interfere.
+
+THE SERVING, IN FOUR STEPS. A new question
+is set against the entry points of the cache
+by likeness; above a threshold the keeper
+sets, the matching entry's root is chosen,
+and below it the question is a miss and goes
+to the source. The target then pulls each of
+the entry's named parameters out of the raw
+wording, a fresh context is filled with
+them, and the root runs — calling down by
+description, asking the target where it
+must, narrating as it goes. What returns is
+a set of named results, and the narration,
+which is the entry's own account of how the
+answer was reached. The expensive roles are
+construction-only: serving spends a small
+model and a CPU.
+
+MACHINE M1 — the gated-use loop [stated in
+the piece, its Figure 1]. States: REQUEST;
+CACHE TRIED; ANSWERED BY CACHE; FELL THROUGH
+— reached on either of two miss marks, no
+answer returned or the run's own error
+raised; ANSWERED BY THE MODEL. Moves: every
+request goes to the cache first; a returned
+answer is served; either miss mark passes
+the request, untouched, to the full model.
+The gap named for the machine: the gate
+distinguishes answer from no-answer and
+nothing finer — a wrong answer returned in
+good form passes exactly as a right one does,
+so the correctness of everything the gate
+serves is carried entirely by the building
+machine (M2), and no state here looks at
+what it serves. Home: here; concept 1.2.476.
+
+MACHINE M2 — the building of an entry
+[stated in the piece]. States: the four
+opening phases in order — ISOLATED,
+BROKEN DOWN, PARAMETERS NAMED, PLANNED (the
+phases of 1.2.475) — then the candidate
+loop: CANDIDATE; CHECKED, in form, in
+narration, and by a judge against the
+candidate's own piece of the trace;
+REGISTERED on passing, or returned to
+CANDIDATE with the failure written out; then
+the root's two gates — RIGHT ON ITS OWN
+VALUES, against the trace and the given
+answer, and RIGHT ON FRESH-PULLED VALUES,
+the pull from raw wording repeated many
+times; then ENTRY POINTS REGISTERED and, for
+the per-problem cache, MERGED into the
+master cache. The gap named for the machine:
+every gate in it is kept by a judge of the
+same model's family that wrote the candidate
+— the machine has no state at which a
+non-model check decides, so its correctness
+is committee-deep all the way down. Home:
+here; concept 1.2.475.
+
+MACHINE M3 — the serving of a request
+[stated in the piece]. States: SEARCHED —
+the question set against the entry points by
+likeness; BELOW THE LINE, the miss state,
+handed to M1's fall-through; FOUND; VALUES
+PULLED — the target drawing each named
+parameter out of the raw wording; RUNNING —
+the root function calling down by
+description; ANSWERED — the named results
+returned, the narration with them. The gap
+named for the machine: its whole coverage
+hangs on the one likeness threshold at
+SEARCHED, a number set by the cache's keeper
+— no state of the machine sets it, checks
+it, or reports what it costs in either
+direction. Home: here; concepts 1.2.476,
+1.2.474.
+
+MACHINE M4 — the context stack [stated in
+the piece]. States: a stack of memory
+layers, each a small store read by likeness;
+a call pushes a fresh layer holding the
+call's given values; reads search from the
+top layer down, the nearest scope winning;
+on the callee's return its layer is lifted
+and its results handed up as named values.
+Moves: push on call, lift on return. The gap
+named for the machine: inside one layer, two
+values under near descriptions are separated
+only by the likeness search that reads them
+— the scoping keeps sibling calls apart by
+construction, but no state of the machine
+can rule out a read taking the wrong of two
+near meanings in a single layer. Home: here;
+concept 1.2.473.
+
+MACHINE M5 — the making of the target
+[stated in the piece, its Appendix D].
+States: LOGS GATHERED — the records of real
+run-time calls, the other roles' records set
+aside; GROWN — made variants at about ten
+for one, their answers filled in by the
+source, a thin round asked again up to
+twice; TRAINING — epoch by epoch, the
+held-out loss watched; STOPPED — three
+epochs without gain, the best state kept;
+SERVING AS TARGET. The gap named for the
+machine: the grown set's answers are the
+source's own, passed into training with no
+judge state in this machine — a wrong answer
+in a seed record grows into about ten wrong
+lessons, and no state counts them. Home:
+here; concept 1.2.479.
+
+MACHINE M6 — the threefold testing pipeline
+[stated in the piece]. States, for each
+change of a problem: MADE — a candidate
+change of wording, of values, or of both in
+sequence; JUDGED — the committee's criteria
+for that kind of change, unanimity or the
+candidate dies; RUN — the cache answers the
+changed problem; MARKED — against the held
+answer where the values were held, and
+against the maker's validated trace where
+the values changed. The gap named for the
+machine: for changed values the mark is made
+inside the same model's family that made the
+change — maker, judges, and mark share one
+lineage, and no state of the machine can
+rule out a blindness all three hold in
+common. Home: here; concept 1.2.478.

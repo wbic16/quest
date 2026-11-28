@@ -1,0 +1,23 @@
+TLUF leg — Restructuring Pass #55, run on ni-knight (100.93.140.59)
+by run_tluf55.sh, 2026-11-26, EE 906-907. Evaluator version EV-1
+verified before the run: deployed binary sha256
+504faacbc637c1d69021de8d6fa88061e692cf3fd99a27ed45a0c653ce8a1e34
+and source-tree hash
+7774a1bb4147d37892c369edcdd7cada22e8341900cb11085a47bc3d7e232cf0
+both match the standoff register's EV-1 table — no re-run rule
+fired. Inputs hash-verified on the node before the solver ran.
+
+before-local OK c4088cae23ae206d691ab0e55999775c48bba9cd599d42c11a89a37db48305f5
+after-local OK fff59bcced79dd2125bd29b90d56e8f43782610666d33089835f855fe0c76591
+before node copy OK c4088cae23ae206d691ab0e55999775c48bba9cd599d42c11a89a37db48305f5
+after node copy OK fff59bcced79dd2125bd29b90d56e8f43782610666d33089835f855fe0c76591
+== check ==
+verdict: ACCURATE
+assumptions: none
+counts: {"total":2636,"by_status":{"True":689,"False":2,"Unknown":1938,"Fiction":7},"by_basis":{"stipulation":455,"verified":234,"attributed":1753,"open":96,"synthesis":87,"estimate":2,"refuted":2,"construction":7}}
+== preserve ==
+verdict: ACCURATE
+assumptions: none
+diff: {"added":0,"removed":0,"transitions":0,"unchanged":2636,"illegal":[],"silent_rewrites":[]}
+before: c4088cae23ae206d691ab0e55999775c48bba9cd599d42c11a89a37db48305f5
+after: fff59bcced79dd2125bd29b90d56e8f43782610666d33089835f855fe0c76591

@@ -1,0 +1,27 @@
+Concept: oscillatory refinement. The
+character of the hidden-state updates
+past the productive loop: successive
+update directions anti-align —
+cos theta^(r), the cosine between
+consecutive updates (the paper's
+Equation 3), is negative through the
+refinement loops (-0.72 at loop 2,
+-0.46 at loop 3 in the four-loop model)
+— so the extra computation reverses
+direction rather than converging,
+movement without approach. In the
+four-loop model the middle extra loop
+is the extreme case: a near-dead
+pass-through carrying the smallest
+share of refinement on all three
+diagnostic lenses (1.2.585), while the
+step size rebounds only at the final
+loop, whose work is readout. Filed
+apart from the looped block's
+non-contraction (1.2.557): that prices
+a trained block's failure to be a
+contraction, inferred from behaviour;
+this prices the direction of successive
+updates inside one run, measured
+directly. Source: Paper 042 (Sections
+3.2.1, 4.2; Table 3; Figure 7).

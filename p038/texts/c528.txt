@@ -1,0 +1,19 @@
+Concept: LoopCD-Hidden. The hidden-space
+form of LoopCD (1.2.526): the contrast is
+taken before the output layers,
+h' = h_R + w(h_R - h_1), and the combined
+state passes through the coda and head
+once — the baseline's single output pass,
+so the form adds no output computation at
+all (a FLOP multiplier of 1.000 in the
+paper's accounting). Its reference must be
+a post-burn-in state where the recurrence
+starts from noise (1.2.536), and its
+strength is fixed only: the adaptive rule
+would need the unguided output pass this
+form exists to avoid. What it keeps of the
+logit form's gain depends on the coda it
+must cross (1.2.534); on Huginn it carries
+the paper's largest code gain (HumanEval
+pass@1 from 22.56% to 31.71%). Source:
+Paper 038.

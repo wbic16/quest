@@ -1,0 +1,125 @@
+PRE-REGISTRATION — Paper 084 (leg 47 of the network walk)
+Written before Phase A, itemized per scroll, in the
+classifier's own terms; the summary is recomputed from the
+itemization. EE 705, 2026-11-25.
+
+The work: Ning Li, Gang Liu and Jun Yu, 'A proof of
+Casselman's comparison theorem', arXiv:2102.03204v2
+(v1 submitted February 5, 2021; v2 revised August 25,
+2021, 'Fill in details of proofs of several lemmas in
+Section 3' — v2 is the version of record; the journal
+form is Represent. Theory 25 (2021), 994-1020). Queue
+rank 53 — a mention record, key m:liu||2021, 'Liu et
+al.', 2021, no title, cited by Chapter 54 alone.
+Identification, from held records entire: mentions.json
+holds exactly one Chapter 54 Liu mention (surnames
+[Liu], year 2021); Paper 036's held text contains
+exactly one Liu-authored work, its bibliography entry
+[LLY21] — this work — spent in its body at line 161
+('Li-Liu-Yu [LLY21] gave a direct proof using
+distributions and the Bruhat and transverse-order
+filtrations'); the tracker's own researchers record
+for Jun Yu names it 'the 2021 comparison theorem, with
+Li and Liu', a cited work, not ingested. The mention
+denotes this work uniquely. The same work stands
+queued separately at rank 55 under its bibliography
+key (w:li|2021) — that record is untouched by this
+pass; rank 53 is the record filed. Filed as Chapter
+102, cluster AR (weighed). Held scope: ENTIRE — the
+arXiv HTML of v2, fetched once (paper.html 891,305
+bytes, sha256 eb11a318...; extracted text paper.txt
+93,953 bytes, 1,788 lines, sha256 a6c9f886...).
+
+ITEMIZATION — 16 additions, 0 revisions, 0 transitions:
+
+Concepts (7, all Unknown/attributed):
+  1.2.947 Casselman's comparison theorem at the
+          minimal parabolic (Thm 5.2, with Thm 5.1:
+          H_i(n, V_K) = H_i(n, V) and H^i(n, V') =
+          H^i(n, V_K^*) for V in HF_mod(G), no
+          completion taken; the case 1.2.495's
+          closing clause names '(Hecht-Taylor;
+          Li-Liu-Yu)')
+  1.2.948 the closedness theorem (Thm 5.4, with Cor
+          5.3: n^k V is closed in V for every k >= 0
+          and V_K / n^k V_K = V / n^k V — automatic
+          continuity with the closure bar removed;
+          Koszul boundary images closed NF/DNF)
+  1.2.949 the Casselman-Jacquet module (Section 3:
+          U^[n'] = {v : n'^k . v = 0 for some k},
+          the locally nilpotent part; Lemmas 3.1-3.2
+          in the body; left exact, not right exact
+          in general)
+  1.2.950 exactness of the Casselman-Jacquet functor
+          on the Bruhat sequences (Lemmas 3.5-3.10:
+          T^[n] = J_{w,sigma}, F_p^[n] = J_{p,w,sigma},
+          Gr^p^[n] = J_p / J_{p-1}, the Bruhat steps
+          and the coefficient sequences preserved)
+  1.2.951 the regular-density form of the cell's
+          Jacquet module (Lemmas 3.3-3.4:
+          S(C(w), E(sigma))'^[n] = (R(C(w)) tensor
+          V_sigma^*) delta_{C(w)}; S(N/U)'^[n] =
+          R(N/U) delta_{N/U})
+  1.2.952 the transversal degree filtration and the
+          Bruhat filtration of I(sigma) (Sections
+          1-2: F_p T(C(w), E(sigma)) by transverse
+          order; Gr^p = L_p(w) tensor S(C(w),
+          E(sigma))' with L_p(w) filtered by R(C(w));
+          I_{k,sigma} / I_{k-1,sigma} = T(C(w_k),
+          E(sigma)); [8]'s stratification refined
+          one cell at a time, nontrivial N-action
+          on V_sigma allowed)
+  1.2.953 the scalar comparison on a nilpotent
+          homogeneous space (Prop 4.3: H^i(n, R(N/U)
+          delta_{N/U}) = H^i(n, S(N/U)') for every
+          closed linear U in N, by induction on
+          dim N through central subgroups)
+
+Chapter 102 scrolls (9):
+  102.1.1 Unknown/attributed (the delta)
+  102.1.2 Unknown/attributed (the formal core: four
+          stated machines)
+  102.1.3 True/verified (the house check)
+  102.1.4 Unknown/attributed (caveats)
+  102.1.5 Unknown/open (Q376-Q379)
+  102.1.6 True/verified (author check #92)
+  102.2.1 Unknown/synthesis
+  102.2.2 Unknown/attributed (AR extended; J weighed
+          31st, not joined; no revision)
+  102.3.1 Unknown/attributed (references and the
+          frontier)
+
+No foundation. No revision in place (weighed: 1.2.495
+states Paper 036's theorem truly and names this work
+only as the field's prior case; 1.2.504 is closedness
+inside the (co)chain spaces at a general parabolic,
+not this work's closedness inside V at the minimal
+one; 1.2.505 is the smooth Bruhat filtration of a
+principal series, not the dual cell filtration of
+Sections 1-2; 1.2.507 is the completion functor, a
+quotient-side construction, where Section 3's is the
+invariant-side part; 1.2.508 spends the notation
+D^[u] without defining it. The Paper 080 ground for
+revision — a held scroll stating another work's
+construction under the founder's name — is absent).
+
+SUMMARY (recomputed from the itemization):
+  additions: 16 (7 concepts + 9 chapter scrolls)
+  True +2 (both verified) -> 644 (stipulated 454,
+    verified 190)
+  Unknown +14 -> 1,545 (attributed +12 -> 1,404;
+    open +1 -> 74; synthesis +1 -> 65; estimate 2
+    unchanged)
+  False 2, Fiction 7 (unchanged)
+  entries: 2,182 -> 2,198
+  concepts: 946 -> 953 — below Pass #44's 960 line;
+    the walk continues (next trigger Paper 100 or
+    960 canonical concepts)
+  NI = (7 + 0.5 x 0) / 953 = 0.0073
+  machines: 315 + 4 stated -> 319 (282 stated, 37
+    inferred)
+  researchers: 479 named (Ning Li and Gang Liu new;
+    Jun Yu already stands, Paper 036); 449 + 2 ->
+    451 across 84 papers
+  novelty increments (each author, carried whole):
+    True +1, Unknown +11 (7 concepts + 4 questions)

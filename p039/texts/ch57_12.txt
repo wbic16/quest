@@ -1,0 +1,132 @@
+THE WORK. Lexiang Tang, Weihao Gao,
+Bingchen Zhao, Lu Ma, Qiao Jin, Bang
+Yang and Yuexian Zou (Peking University;
+Zhao at the University of Edinburgh),
+'Thinking by Subtraction:
+Confidence-Driven Contrastive Decoding
+for LLM Reasoning', arXiv:2602.18232v1
+[cs.CL], 20 February 2026 — read entire
+in HTML form (appendices included) on
+2026-11-24. Tang and Gao are co-first
+authors; correspondence to Yang and Zou.
+Code is promised at
+github.com/bolo-web/CCD; the house has
+not examined it.
+
+THE METHOD (the paper's Sections 2-3).
+Reasoning uncertainty is localized
+(1.2.539): a small subset of
+low-confidence tokens drives errors and
+output expansion. The method, CCD
+(1.2.537), estimates token-level
+confidence online (1.2.538), keeps the
+last W confidences in a sliding window,
+and takes both of its thresholds as
+quantiles of that window (1.3.368). A
+position inside the reasoning region
+whose confidence falls below the
+window's q_cd-th quantile is an
+LC-token (1.2.540); only there does the
+method intervene. The intervention is a
+contrast (1.2.525): a reference
+distribution is read from a contrastive
+context in which the high-confidence
+tokens — the semantic anchors (1.2.541)
+— have been replaced by a semantically
+minimal placeholder, and the final
+logits are (1+alpha) times the main
+logits minus alpha times the reference
+logits. The reference lives in a dual
+KV cache (1.2.544), updated by its own
+rule, so the main trajectory is never
+disturbed. Before the window fills, the
+thresholds are set so nothing intervenes
+and nothing is masked: the method warms
+up as plain decoding. The paper's
+Algorithm 1 states the loop entire.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The CCD
+decoding loop: WARM-UP (window not yet
+full; thresholds inert) gives way to the
+per-token cycle ESTIMATE (confidence
+read from the main logits, window
+updated), GATE (window quantiles
+computed; the position classed LC,
+HC or ordinary), CONTRAST (at LC
+positions only, the reference logits
+read from the contrastive cache and
+fused), EMIT (the token drawn from the
+final distribution; both caches
+updated). (ii) The dual-cache
+maintenance: the main cache appends the
+emitted token as usual; the contrastive
+cache appends the placeholder in place
+of any high-confidence token inside the
+reasoning region, and the real token
+otherwise.
+
+THE THEORY (Section 2.4). High-confidence
+tokens act as semantic anchors: large
+attention weights, large Jacobians.
+Masking an anchor perturbs the hidden
+state substantially, and by the
+data-processing inequality can only
+reduce the context's information about
+the next token — so the reference's
+conditional entropy is no smaller and
+its top-logit margin smaller in
+expectation (1.2.545). A flatter
+reference is what a subtraction needs:
+contrast sharpens the main distribution
+only against a less confident pole.
+
+THE EXPERIMENTS (Section 3). Four
+competition mathematics benchmarks —
+AIME 2024, AIME 2025, BRUMO 2025, HMMT
+2025 — under Mean@8 accuracy, a single
+trajectory per input, no ensembling.
+Models: Qwen3-4B, 8B, 14B, 32B (the main
+table reports 4B-14B), the MoE
+Qwen3-30B-A3B, and DeepSeek-R1-Distill-
+Qwen-1.5B, all without fine-tuning.
+Baselines: standard sampling and MTI.
+CCD improves on the base decoder in all
+twelve dense-model cells of the main
+table (gains 1.66 to 5.00 points) and
+stands comparable to MTI (eight cells
+won, one tied, three lost, on the
+house's count at 57.1.3). On AIME 2025
+the MoE model gains 2.92 points and the
+distilled 1.5B gains 2.49. Ablations:
+the gains hold across four threshold
+settings and transfer across benchmarks
+without retuning; masking high-confidence
+tokens induces a higher-entropy
+reference than masking mid- or
+low-confidence ones; semantically
+minimal placeholders give the most
+stable signal. Analyses: the mean
+confidence of intervened positions rises
+from 6.355 to 6.673; correct and
+incorrect traces separate further after
+intervention (1.2.546); responses on the
+AIME sets grow substantially shorter and
+thinking-token frequency falls, while
+HMMT and BRUMO lengths are preserved.
+A case study (Appendix B.1) shows the
+base decoder settling on a wrong answer
+(271) where CCD's trace reaches the
+right one (821) on an AIME 2025
+combinatorics problem.
+
+THE LIMITATIONS, as the paper states
+them (Section 4): the evaluation is
+mathematical reasoning only, and
+general-domain effectiveness remains
+unexplored; the models are text-only,
+and the multimodal extension is future
+work. An impact statement notes the
+method inherits its base models' biases
+and could make wrong content more
+convincing if deployed irresponsibly.

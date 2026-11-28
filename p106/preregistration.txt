@@ -1,0 +1,128 @@
+PAPER 101 PRE-REGISTRATION — written before Phase A (the skim is done;
+the split below is computed from the classifier's bytes, read from
+~/workspace/research-tracker/epistemic/extract_registry.py).
+
+THE PAPER. Fei Pu, "Ergodicity, CLT and asymptotic maximum of the
+Airy_1 process", Bernoulli 31 (2025), no. 4, 2624-2648; arXiv:2311.11217
+(submitted 19 November 2023; version of record v3, last revised
+1 December 2024). Queue rank 76 (mention record m:pu||2025, authors
+"Pu et al.", year 2025, cited by Chapter 53), identified by leg 67 on
+held records entire plus one fetch of the citing paper's bibliography:
+Paper 035's (Chen & Pu, Chapter 53) reference [15], spent at exactly
+two points — the almost-sure first-order law of the maximum (53.1.4)
+and the association of the Airy_1 process (53.1.2, Proposition 4.3's
+pricing). Text held entire from arXiv's HTML (v3): paper.html 799,630 B
+(sha256 db4b26ed...), paper.txt 154,546 B (sha256 e4647aef...), abs.html
+38,359 B (sha256 90356414...). NO partial-text clause: the full text is
+publicly readable in the sanctioned arXiv form; the journal form is the
+citing record's. Solo author.
+
+THE SKIM (held text read entire). Five theorems: 1.1 ergodicity and
+the CLT (variance sigma^2 = the integrated covariance, in (0, inf) on
+Basu-Busani-Ferrari's cubic covariance decay); 1.2 the association of
+the Airy_1 process, proved by transfer from the stochastic heat
+equation (Theorem 3.1, Chen-Khoshnevisan-Nualart-Pu [11]) through the
+KPZ fixed point; 1.3 the Poisson limit theorem for high-level
+exceedances at separations beyond (3 log N)^{1/3}; 1.4 the first-order
+law of the maximum, (1/2)(3/2)^{2/3} — the law Chapter 53 presupposed;
+1.5 the Airy_2 maximum bracket [(1/4)^{2/3}, (3/4)^{2/3}], its constant
+left open by this route (Basu & Bhattacharjee [4] later closed it at
+the upper end, by last-passage methods — attributed). Instruments:
+Newman's inequality (2.1) and its multivariate Lipschitz form (2.2);
+the characteristic-function inequality (2.3); Lemma 2.1's joint bound
+(2.4)-(2.5); Proposition 6.1's fixed-interval tail rate
+-(4/3)sqrt(2) through Quastel-Remenik's determinant. Proposition 3.2:
+Airy_2 is associated by the same route.
+
+THE FILING PLAN. Chapter 119. Eight concepts (1.2.1099-1.2.1106):
+1099 the association of the Airy_1 process; 1100 the association
+transfer; 1101 Newman's inequality; 1102 the characteristic-function
+inequality for associated vectors; 1103 ergodicity and the CLT for
+Airy_1; 1104 the Poisson limit theorem for high-level exceedances;
+1105 the first-order law of the maximum; 1106 the Airy_2 maximum
+bounds. One foundation: 1.3.382, association (the definition at (1.2),
+Esary-Proschan-Walkup [17] — a dependence notion laid as a foundation
+by the house's own grain: alpha-mixing stands as 1.3.354). Four
+questions (Q458-Q461). One state machine STATED (the association
+transfer of section 3) -> machines 368 held (331 stated, 37 inferred).
+Author check #109: Fei Pu — ALREADY STANDING (entered at Paper 035's
+check #43, 2026-11-23, NO EVIDENCE); the check runs entire regardless.
+His drawn novelty vector (True 0, False 0, Unknown 18, Fiction 0,
+first drawing 2026-11-23) is UPDATED IN PLACE by this filing's
+increments (True +2, Unknown +13) to True 2, False 0, Unknown 31,
+Fiction 0, last updated 2026-11-25 — one precedent stands of an
+in-place update (Paper 100's filing). Researchers: 498 named, 470
+across papers (tally basis) — unchanged; the 1.5.6 count line's basis
+468 names unchanged, its papers 100 -> 101.
+
+CLUSTER CALL. Cluster AQ extends to two papers — weighed from the
+work's own construction: the same process (Airy_1), the first-order
+law beneath the founding paper's fluctuation theorem, the association
+its Proposition 4.3 spends; the citing chapter belongs to AQ by its
+own founding. AL kinship (limits of dependent sequences) remains an
+analogy of shape; no cross link. J WEIGHED A 48TH TIME, DECLINED:
+association is a property of the process itself, proved about it;
+Newman's inequality prices the judged object's own covariances; no
+mechanism consults a reference distinct from the judged object for a
+verdict spent inside a computation (77.2.2 as narrowed at Ch 84;
+Q323's shape not met). INFRASTRUCTURE FOUNDING DECLINED A 32ND TIME
+under Ch 84's restated condition (a research paper, not an apparatus).
+
+REVISIONS WEIGHED AND HELD (0): 1.2.481 (states the process and its
+one-point law truly); 1.2.492 (names the association and Newman's
+inequality as the inputs it spends — the sources filing beside it
+does not change its statement); 1.2.483 (presupposes the first-order
+law in its statement of Paper 035's theorem — truly; the law files
+as 1.2.1105).
+
+FRONTIER (35 entries, refs leg yielded all 35 outright — numbered
+bibliography, no backlog-#1 fallback). Tool: 0 in-queue / 0 probable /
+35 new at would-be 625-659. HAND-VERIFIED ENTIRE against the queue
+and the would-be pool: 6 entries stand in-queue under 4 records —
+[18] Ferrari & Liu 2024 at ranks 77 (mention) and 79 (name pair);
+[30] Sasamoto 2005 at rank 78 (mention); [23] Newman 1980 and
+[24] Newman 1984 under rank 83 (the Newman name record); [31] Tracy
+& Widom 1994 and [32] Tracy & Widom 1996 under rank 84 (the pair's
+name record). 0 already filed, 0 pool-standing, 29 NEW at would-be
+ranks 861-889 in bibliography order. Near-misses kept apart: queue
+rank 62's Corwin is Corwin & Greenleaf 1990 (Paper 092), not [14]
+Corwin & Sun 2014; the queue's Chen records are other Chens entire.
+
+CHECKS. House check: 23 harness declarations + 29 hand checks, all
+PASS (harness grammar carries no hash shape — the four held-file
+hashes are asserted in the hand script). Constants identity verified
+by recomputation: (1/2)(3/2)^{2/3} = (4 sqrt(2)/3)^{-2/3} = Chapter
+53's gamma — the citing chapter's constant is this paper's.
+
+PREDICTED SPLIT (from the classifier's bytes — classify() read entire
+at epistemic/extract_registry.py:5293, and its behaviour on the
+predecessor chapter's scrolls verified mechanically against Paper
+100's first build: 13 concepts attributed; 118.1.1/118.1.2/118.1.4/
+118.2.2 attributed; 118.3.1 ATTRIBUTED — the walk-era heading
+"# N.3.1 — References and the frontier" does not meet the
+startswith("Standoff references") test that only the sample-era
+Chapter 53 form meets; 118.1.5 open; 118.2.1 synthesis; the two
+checks verified by override):
+- 8 concepts -> Unknown/attributed +8
+- 1 foundation (1.3.382) -> True/stipulated +1
+- 119.1.1 attributed; 119.1.2 attributed; 119.1.3 OVERRIDE
+  True/verified (house check); 119.1.4 attributed; 119.1.5 open
+  (heading carries "Open questions"); 119.1.6 OVERRIDE True/verified
+  (author check); 119.2.1 synthesis (heading carries "[synthesis]");
+  119.2.2 attributed; 119.3.1 attributed (heading "# 119.3.1 —
+  References and the frontier", the predecessor's form)
+Itemized: attributed +13 (8 concepts + 119.1.1, 119.1.2, 119.1.4,
+119.2.2, 119.3.1); open +1 -> 91; synthesis +1 -> 82; estimate 2.
+Unknown +15 -> 1,817 (attributed 1,642, open 91, synthesis 82,
+estimate 2). True +3 -> 679 (stipulated 455 [+1 foundation],
+verified 224 [+2 checks]). False 2; Fiction 7. Additions 18;
+registry 2,487 + 18 = 2,505. Chapter increments on the standing
+researcher basis: True +2 (the two checks), Unknown +13 (8 concepts
++ 4 questions + 1 machine) — the basis of the novelty update above;
+the foundation stands stipulated in the registry and is not a
+researcher increment.
+
+TRIGGER. Concepts stand at 1,098; this filing's third concept
+(1.2.1101) crosses 1,100 — the line Restructuring Pass #51 set.
+Pass #52 stands due before Paper 102. Filed entire, then stopped
+and said plainly.

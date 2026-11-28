@@ -1,0 +1,29 @@
+
+
+Concept: the compiling of a cache — the
+closing step of Paper 034. While a
+cache is young, every call inside it is
+found by likeness search over descriptions
+(1.2.474), and every value read the same
+way. Once the cache has settled — its set of
+functions stable, no further entries
+expected — the searches can be settled in
+advance: walk the network, replace each
+description-keyed call with a direct call to
+the one function it finds, and each
+described value with a direct look into the
+caller's own given values. What remains is
+one plain program file: no embedding engine,
+no store of descriptions, nothing between
+the reader and the reasoning but the code —
+readable, keepable, and fit to carry on its
+own.
+Only the steps that truly need a model at
+run time still call one; the rest is plain
+computation. The price is written beside the
+gain: a compiled cache is frozen, and any
+later change to the cache — a new function,
+a widened parameter — means compiling again.
+The paper is plain that compiling belongs at
+the end of a cache's growth, not during it.
+Source: Paper 034. NEW in Paper 034.

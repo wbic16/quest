@@ -1,0 +1,20 @@
+[PASS] present paper.txt arXiv:2306.17806v1: found in paper.txt
+[PASS] present paper.txt 75%: found in paper.txt
+[PASS] ratio 81.3 / 73.6 == 1.1046 tol 0.001: 81.3 / 73.6 = 1.1046195652173914
+[PASS] ratio 574 / 419 == 1.3699 tol 0.001: 574 / 419 = 1.369928400954654
+[PASS] ratio 546 / 289 == 1.8893 tol 0.001: 546 / 289 = 1.8892733564013842
+[PASS] ratio 538 / 284 == 1.8944 tol 0.001: 538 / 284 = 1.8943661971830985
+[PASS] ratio 0.111 / 0.090 == 1.2333 tol 0.001: 0.111 / 0.09 = 1.2333333333333334
+[PASS] arith 16 + 19 + 19 + 19 == 73 tol 0: 16 + 19 = 35
+[PASS] arith 21 + 19 + 23 + 23 == 86 tol 0: 21 + 19 = 40
+[PASS] arith 18 + 18 + 22 + 22 == 80 tol 0: 18 + 18 = 36
+[PASS] arith 17 + 16 + 23 + 19 == 75 tol 0: 17 + 16 = 33
+[PASS] ratio 15.81 / 14.16 == 1.1165 tol 0.001: 15.81 / 14.16 = 1.1165254237288136
+[PASS] ratio 17.78 / 15.04 == 1.1822 tol 0.001: 17.78 / 15.04 = 1.1821808510638299
+[PASS] ratio 10.9 / 11.0 == 0.9909 tol 0.001: 10.9 / 11 = 0.990909090909091
+[PASS] arith 25 * 46 == 1150 tol 0: 25 * 46 = 1150
+[PASS] arith 5.4 - 4.7 == 0.7 tol 0.001: 5.4 - 4.7 = 0.7000000000000002
+[PASS] present paper.txt 0.000: found in paper.txt
+[PASS] present paper.txt 0.355: found in paper.txt
+
+18 checks: 18 PASS, 0 TENSION, 0 FAIL

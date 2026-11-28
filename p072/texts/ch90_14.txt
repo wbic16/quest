@@ -1,0 +1,75 @@
+# 90.1.4 — Caveats
+
+The work's most-quoted claim has
+no number. That a 6B generator
+under verification performs
+comparably to a finetuned 175B
+generator is stated in the
+abstract and the introduction,
+and drawn in Figure 5 — and no
+solve rate for any model stands
+in the work's text at all: the
+body's only percentages are an
+ablation pair, a dropout rate
+and a related-dataset census
+(90.1.3). The comparison is
+therefore filed attributed, not
+verified: there is nothing
+printed to recompute, and the
+curves cannot be re-run from
+this desk.
+
+The largest model's curve is a
+single run. Figure 5's caption
+states that the 175B verification
+result was run once, where the
+other sizes are means over three
+runs with standard deviations —
+the comparison the work is known
+by rests, at its top end, on one
+draw.
+
+The scaling claim is self-labelled
+naive. The work fits its
+training-set sweep log-linearly
+and extrapolates to a model of
+10^16 parameters for eighty
+percent solve rates, calling the
+extrapolation naive in its own
+sentence; it is filed as the
+work's hedge, not its finding.
+
+Every number in the work ran on
+a buggy calculator. Appendix C
+discloses that the calculator
+used in all experiments
+mis-scored solutions using
+certain functions, that the
+discrepancy is under one percent,
+and that fixing it improves
+verification by about one percent
+on the full set. The filed scores
+are the buggy instrument's
+scores, and the direction of the
+error is known: they are slight
+underestimates.
+
+The judge's labels bless false
+positives by construction.
+Training labels come from final
+answers alone (1.2.872), so the
+verifier's education includes
+flawed reasoning with lucky
+answers — a defect the work names
+itself, in its own appendix, as
+exactly what a verifier should
+not learn from.
+
+The budget is not uniform. The
+headline sampling budget is one
+hundred completions, but Figure
+8(c)'s coverage curves were drawn
+at three hundred — declared in
+the note to Table 1, and easy to
+miss when the curves are read
+against the headline procedure.

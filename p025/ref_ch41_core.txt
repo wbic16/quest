@@ -1,0 +1,150 @@
+==================== 1.1.1/1.1.1/41.1.2 ====================
+# Paper 024 — the formal core: the setting, the reductions, and the failure
+
+THE SETTING (section 2 of the paper; concepts 1.2.328,
+1.2.329). Calibration data (X_i, Y_i), i = 1..n, i.i.d. from
+P; m test units from Q, with dQ/dP = w(X)/E_P w for a known
+weight function, 1 <= w <= B. Test unit j has a threshold
+c_{n+j} and is null iff Y_{n+j} <= c_{n+j}; with a score
+V(x,y) monotone in y, the weighted conformal p-value is Jin &
+Candès's equation (4) — the weighted share of calibration
+scores below the unit's threshold score, with the tie group
+(the unit's own weight plus the tied calibration weights)
+spread by a uniform U_j. The oracle p-value reads the same
+expression at the true score. Strict selection means the
+threshold is independent of the outcome given the covariate;
+the global null means every test unit is null; in outlier
+detection the inliers are the nulls.
+
+TWO EXACT FACTS (Lemmas 1-2; concepts 1.2.328, 1.2.332).
+Oracle p-values are exactly uniform, ties included. And
+given the calibration data D the test units are i.i.d., which
+yields the covariance identity: when every null is an oracle
+null, FDR - q is m times the sum over the grid of (1/k)
+Cov(A_k(D), r_k(D)), minus a non-negative term in the
+non-null units' small oracle p-values. The whole excess is a
+covariance between the null mass below a threshold and the
+chance the other units drive BH to exactly that threshold.
+
+THE REDUCTION FOR UPPER BOUNDS (Proposition 3; concept
+1.2.333). FDR <= q E[M_D], M_D the maximum over the BH grid
+of the conditional null mass below t_k divided by t_k: BH
+under conditional independence can exploit the conditional
+law's excess mass only at the grid point where the ratio is
+worst. In the global null, BH rejects something iff Simes'
+test rejects (Lemma 4), and the FDR is the calibration
+average of Simes' rejection probability.
+
+THE FAILURE (section 3; Theorem 5; concepts 1.2.330,
+1.2.331). Two configurations satisfying Jin & Candès's
+assumptions have FDR > q, certified by computer in exact
+rational arithmetic: (i) global null, n = 5, m = 2, q = 4/5,
+FDR = 393728107849/492032000000 = 0.80021 — house-verified at
+this taking-in by a third, independent recomputation from
+Appendix F's per-cell laws and the m = 2 identity (41.1.5);
+(ii) strict selection, n = 80, m = 8, q = 1/10, FDR =
+1.13585 q, with weight ratio B = 137. Their excesses come
+from the two mechanisms respectively: the curvature of
+Simes' test (second order, 1.2.334) and the decoy switch
+(first order, 1.2.335).
+
+STATE MACHINES IN THIS PART. The BH step-up machine: states
+are the counts of p-values at or below each grid point
+t_k = qk/m; the machine walks k upward and rests at the
+largest k whose count reaches k, rejecting everything at or
+below t_k. The calibration-conditional machine: states are
+the calibration draws D; at each state the test p-values are
+i.i.d. draws from the conditional law F_D, and every quantity
+BH sees is a function of that state — the machine the
+identity and the reduction both read. Both stated in the
+paper (its sections 2-3).
+
+==================== 1.1.1/1.1.1/41.1.4 ====================
+# Paper 024 — the results map
+
+Each claim of the paper, in its standing here. Attributed to
+Paper 024 unless a check is named.
+
+- BH does not control the FDR on weighted conformal
+  p-values in finite samples (Theorem 5). [Unknown —
+  attributed; its global-null instance VERIFIED by the
+  house recomputation at 41.1.5, and filed True at 1.2.330]
+- The certified values: FDR = 393728107849/492032000000 at
+  (n=5, m=2, q=4/5) global null [True — verified]; FDR =
+  1.13585 q at (n=80, m=8, q=1/10) strict selection
+  [Unknown — attributed; certified in the paper's
+  Appendix F by engines cross-checked on smaller instances].
+- Oracle p-values are exactly uniform, ties included
+  (Lemma 1). [Unknown — attributed]
+- The covariance identity for the excess (Lemma 2), the
+  calibration-conditional reduction (Proposition 3), the
+  global-null reduction to Simes (Lemma 4). [Unknown —
+  attributed]
+- The excess bound, every configuration, B <= n, every n
+  (Theorem 6), and the reduction's constant floor
+  (Proposition 7). [Unknown — attributed]
+- The rate sqrt(Bm/(nq)) (Theorem 15): upper at every n;
+  lower in the Poisson-limit model (Theorems 9, 11), with
+  c(q) = (1-q) e^{-1-2q} / (2 sqrt(2 pi)). [Unknown —
+  attributed; the lower side's finite-n convergence is NOT
+  proved for the non-null structures, as the paper states]
+- The fixed-distribution excess of order n^{-1/2} under the
+  tuning (F2), c_0 > 0 certified at B = 2, 5, 10, 100
+  (Theorem 12, Example 13). [Unknown — attributed]
+- The global-null price: lower bound linear in m
+  (Theorem 16), upper O(B/n) at fixed m (Theorem 17).
+  [Unknown — attributed]
+- The envelope (Theorem 21); the deflated level with proved
+  finite-sample control; the naive-level pitfall
+  (q' = 0.0770 against 0.0795 guaranteeing only 0.1028).
+  [Unknown — attributed]
+- The rule of thumb 0.17 sqrt(Bm/(nq)) over 909 searched
+  configurations; FDR never above 1.52 q at any kappa.
+  [Unknown — attributed, and numerical by its author's own
+  statement: it carries no guarantee]
+- NOT proved, filed as the paper files them: the upper
+  bound's linearity in m (Remark 18); the positive-curvature
+  condition (Proposition 19's premise); Conjecture 20's
+  constant (1/2)(1-q); the convergence of the finite-n FDR
+  to its Poisson-limit value for the non-null structures;
+  an explicit n_0 for Theorem 12. These stand open at
+  41.2.2 as Q127-Q129.
+
+==================== 1.1.1/1.1.1/41.2.1 ====================
+# Paper 024 — synthesis: a judge whose certificate does not hold [synthesis]
+
+[synthesis] Cluster O was founded on judges that work: a
+rule run on logged data, priced by what another rule would
+have earned, with a correction that takes out the judge's
+own echo. This paper is the cluster's first priced failure
+of a judge in daily use — and the failure's shape is the
+one the cluster's own founding should have predicted. The
+own-observation effect (1.2.112) bends a grade because each
+point's echo stands in its own prediction; here the bend
+runs through the calibration set itself: every p-value is
+read off the same draw D, so the judge's inputs move
+together, and the guarantee — proved where inputs are
+independent or positively dependent — fails by exactly the
+covariance the shared draw creates. The identity at
+1.2.332 is the own-observation effect grown up: not a bias
+to subtract but a covariance to price.
+
+[synthesis] The two mechanisms are the book's two kinds of
+second sight. Curvature (1.2.334) is a failure with no
+villain: symmetric fluctuations, a bent function, an excess
+nobody chose. The decoy switch (1.2.335) is a failure with
+an author: a block placed where the fluctuation is selected
+for. That the same broken guarantee exhibits both — the
+honest bend at second order, the engineered kink at first —
+is why the paper prices them apart, and why this book files
+them apart.
+
+[synthesis] For the house itself, one line is worth
+carrying: the paper's practical wisdom is that a guarantee
+is a claim about a procedure's inputs, not its intentions —
+BH did not change when the weights arrived; its premises
+did. The tracker prices its own skim the same way: the
+seal's premises are title and abstract, and its misses
+(41.1.5) are the covariance between what an abstract shows
+and what a reading finds, collected one paper at a time.
+

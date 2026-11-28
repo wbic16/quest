@@ -1,0 +1,20 @@
+Concept: LoopCD. Paper 038's method:
+contrastive decoding (1.2.525) whose weak
+and strong predictors are two states of
+one looped Transformer (1.2.523) on one
+prefix — the first recurrent state h_1 as
+the weak reference, the final state h_R as
+the strong prediction — the pair the
+recurrence supplies aligned, for no extra
+model and no training. The guided
+prediction continues the change recurrence
+itself made from the first state to the
+last. Two forms, by where the contrast is
+applied: in logit space (1.2.527) and in
+hidden space (1.2.528); one strength, set
+two ways (1.2.529). Reported across four
+families (Ouro, Huginn, Parcae,
+Looped-Qwen3): gains at full depth on
+reasoning, code and scoring suites, and
+accuracy held at half the iterations
+(1.2.533). Source: Paper 038.

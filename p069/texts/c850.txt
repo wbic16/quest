@@ -1,0 +1,45 @@
+# 1.2.850 — self-conditioning
+
+The denoiser given a memory of its
+own last answer. In a standard
+trajectory the clean-sample estimate
+formed at each step is spent on the
+transition and discarded; here the
+denoiser takes the previous estimate
+as an extra input beside the current
+state — f(x_t, x̃_0, t), the estimate
+simply concatenated — so each step
+denoises in the light of what the
+model last believed the sample to
+be. Training buys the habit cheaply:
+on half of steps the extra input is
+zeroed, which is the fallback the
+sampler starts from, and on the
+other half it is the model's own
+first estimate at that state, taken
+with no gradient through it — the
+work prices the second pass at
+under a quarter more training time.
+At sampling the carried estimate
+costs nothing extra at all. The
+gain is large and, on the work's
+own evidence, not a property of the
+bit encoding: it improves the
+categorical and ordinal bit models,
+and it improves continuous-pixel
+DDPM as well — under DPM-Solver it
+improves all four cells of the
+work's Table 8, for both noise and
+clean-sample prediction. The book
+files it as the denoising
+trajectory's first memory: every
+earlier resident of the country
+walked its path statelessly, each
+step a function of the current
+state and the time alone; this one
+carries its last belief forward,
+and the path improves for being
+reminded. What the network reads in
+the carried estimate that the state
+does not already hold is Q313.
+(Paper 069, Chapter 87.)

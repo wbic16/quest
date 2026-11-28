@@ -1,0 +1,30 @@
+Paper 039: Thinking by Subtraction —
+Lexiang Tang and six co-authors at
+Peking University and Edinburgh, the
+first paper the book has taken in by
+reference traversal: it stood in the
+bibliography of Paper 038, and the
+network queue Will directed built
+brought it to the head of the fetchable
+frontier. Its method, CCD, watches the
+model's own confidence as a reasoning
+trace unfolds and intervenes only at
+the few low-confidence tokens where
+errors concentrate — subtracting, at
+those positions, a reference built by
+replacing the context's high-confidence
+anchor tokens with placeholders, a
+deliberately confused version of the
+same model. The gains over standard
+decoding hold in all twelve cells of
+its main table, and its responses on
+the AIME sets grow shorter as they grow
+righter. The house checked the paper's
+arithmetic against its own tables and
+found it exact, bar two sentences that
+say slightly more than their tables do.
+Filed as Chapter 57, extending cluster
+AT: the reference not found in the
+trajectory but made, and the contrast
+not constant but gated. Author check:
+no evidence.

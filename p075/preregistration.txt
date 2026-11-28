@@ -1,0 +1,58 @@
+Paper 075 — PRE-REGISTERED SPLIT (written before Phase A,
+before integration; the classifier's own terms, itemized per
+scroll, the summary recomputed from the itemization).
+
+The work: Keisuke Sakaguchi, Ronan Le Bras, Chandra
+Bhagavatula & Yejin Choi, 'WinoGrande: An Adversarial
+Winograd Schema Challenge at Scale', arXiv:1907.10641v2
+(version of record; v1 submitted 2019-07-24, v2 2019-11-21;
+AAAI 2020). Queue rank 39, cited by Chapter 56. NETWORK
+stratum, NON-SAMPLE, no seal. Filed as Chapter 93.
+
+ADDITIONS (16):
+  Unknown / attributed (13):
+    1.2.889 the twin schema
+    1.2.890 the trigger word
+    1.2.891 the broken twin
+    1.2.892 the residue release
+    1.2.893 the wrong-reasons score
+    1.2.894 the seeded topic
+    1.2.895 the polarity pattern
+    93.1.1 (the delta)
+    93.1.2 (state machines)
+    93.1.4 (caveats)
+    93.2.1 (synthesis)
+    93.2.2 (cluster placement)
+    93.3.1 (references)
+  Unknown / open (1):
+    93.1.5 (open questions, novelty)
+  True / verified (2):
+    93.1.3 (the house check — override)
+    93.1.6 (author check #83 — override)
+
+REVISION (1, no addition, no status transition predicted):
+  1.2.884 the adversarial filter — revised in place, dated
+  and attributed to Paper 075: the filter founded here as
+  AfLite, its general form and measured effect entered in
+  the scroll. Standing unchanged (Unknown / attributed).
+
+SUMMARY (recomputed from the itemization):
+  additions 16 = attributed 13 + open 1 + verified 2
+  entries: 2,043 + 16 = 2,059
+  True: 624 + 2 = 626 (stipulation 454, verified 170 + 2 = 172)
+  Unknown: 1,410 + 14 = 1,424 (attributed 1,284 + 13 = 1,297,
+    open 64 + 1 = 65, synthesis 60, estimate 2)
+  False: 2 (unchanged)
+  Fiction: 7 (unchanged)
+  concepts: 888 + 7 = 895
+  NI = (7 + 0.5 x 1 revised) / 895 = 7.5 / 895 = 0.0084
+  machines: 278 + 4 stated = 282 (245 stated, 37 inferred)
+
+House check (already run, before drafting): 48 declarations
+through the house pre-processor's harness, 48 PASS; 23 hand
+checks (verify_tables.py), 23 PASS; two designed negatives
+(the collected 77k questions against the 38k twins' derived
+76k; the DPR split's 1,322 against its stated 1,332).
+Author check #83: NO EVIDENCE on all four legs (two authors
+returning from Paper 074 — Le Bras, Choi; two new —
+Sakaguchi, Bhagavatula).

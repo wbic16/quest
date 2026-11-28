@@ -1,0 +1,3118 @@
+Publ. RIMS Kyoto Univ. 48 (2012), 419–473
+DOI 10.2977/PRIMS/75
+
+
+
+
+   Generalized Jacquet Modules of Parabolically
+             Induced Representations
+
+                                             by
+
+                                      Noriyuki Abe
+
+
+                                        Abstract
+
+In this paper we study a generalization of the Jacquet module of a parabolically induced
+representation and construct a filtration on it. The successive quotients of the filtration
+are written by using the twisting functor.
+
+2010 Mathematics Subject Classification: Primary 22E46, Secondary 11F70.
+Keywords: Jacquet module, parabolically induced representation, Bruhat filtration, twist-
+ing functor, Fréchet representation, Whittaker vector.
+
+
+                                   §1. Introduction
+
+The Jacquet module of a representation of a semisimple (or reductive) Lie group
+was introduced by Casselman [Cas80]. One of the motivations of considering the
+Jacquet module is to investigate homomorphisms to principal series representa-
+tions. The space of homomorphisms to principal series representations is an im-
+portant invariant of a representation.
+     One of the powerful tools to study the Jacquet module of a parabolically
+induced representation is the Bruhat filtration [CHM00]. This is a filtration on
+the Jacquet module defined by the Bruhat decomposition. Casselman–Hecht–
+Miličić [CHM00] used the Bruhat filtration to determine the dimension of the
+(moderate-growth) Whittaker model of a principal series representation (another
+proof of Kostant’s result [Kos78, Theorem I, Theorem J]). In this paper, we study
+the Bruhat filtration and show that its successive quotients are described by the
+twisting functor defined by Arkhipov [Ark04]. The successive quotients become
+
+Communicated by M. Kashiwara. Received April 10, 2010. Revised October 7, 2010, and June
+17, 2011.
+N. Abe: Graduate School of Mathematical Sciences, University of Tokyo,
+8-1 Komaba, Meguro-ku, Tokyo 153-8914, Japan;
+e-mail: abenori@ms.u-tokyo.ac.jp
+
+
+   c 2012 Research Institute for Mathematical Sciences, Kyoto University. All rights reserved.
+420                                             N. Abe
+
+
+“twisted” inductions, which have the same character as that of an induced repre-
+sentation but a different module structure.
+      Moreover, we investigate its generalization, which is related to the Whittaker
+model. In [Cas80], Casselman suggested generalizing the notion of the Jacquet
+module. For this generalized Jacquet module, we can also define a Bruhat filtra-
+tion and the successive quotients of the filtration are described in terms of the
+generalized twisting functor.
+      This result gives a strategy to determine all Whittaker models of a parabolically
+induced representation. To determine it, it suffices to study the successive quotients
+and extensions of the filtration. In a special case, we can carry out these steps.
+      Now we state our results precisely. Let G be a connected semisimple linear
+Lie group, G = KA0 N0 an Iwasawa decomposition and P0 = M0 A0 N0 a minimal
+parabolic subgroup and its Langlands decomposition. As usual, the complexifi-
+cations of the Lie algebras is denoted by the corresponding German letter (for
+example, g = Lie(G) ⊗R C). Fix a character η of N0 and denote its differential also
+by η. Then for a representation V of G, the generalized Jacquet modules Jη0 (V ) and
+Jη∗ (V ) are defined as follows. Let VK-finite be the space of K-finite vectors in V .
+
+Definition 1.1. Let V be a finite-length moderate growth Fréchet representation
+of G (see Casselman [Cas89, p. 391]). We define g-modules Jη0 (V ) and Jη∗ (V ) by
+                                                                     
+                                      for some k and for all X ∈ n0 ,
+           Jη0 (V ) =       v ∈V0                                       ,
+                                      (X − η(X))k v = 0
+                                                                               
+                                                for some k and for all X ∈ n0 ,
+           Jη∗ (V ) =       v ∈ (VK-finite )∗                                     ,
+                                                (X − η(X))k v = 0
+
+where V 0 is the continuous dual space of V and (VK-finite )∗ is the full dual space
+HomC (VK-finite , C). If η is the trivial representation, Jη0 (resp. Jη∗ ) is denoted by J 0
+(resp. J ∗ ). The module J ∗ (V ) is called the Jacquet module of V .
+     (We will use the notation Y ∗ = HomC (Y, C) for any C-vector space Y through-
+out this paper.)
+
+     In this paper, we consider Jη0 (V ) and Jη∗ (V ) when V is a parabolically induced
+representation. Let P be a parabolic subgroup containing P0 and take a Langlands
+decomposition P = M AN such that A0 ⊃ A. For λ ∈ a∗ and an irreducible
+representation σ of M , we define I(σ, λ) = IndG      P (σ ⊗ e
+                                                               λ+ρ
+                                                                   ) where ρ ∈ a∗ is the
+half sum of positive roots. In this paper, we deal with Jη0 (I(σ, λ)) and Jη∗ (I(σ, λ)).
+     First we discuss Jη0 (I(σ, λ)). By definition, I(σ, λ) is realized as the space of
+  ∞
+C -sections of a certain vector bundle on G/P . Hence an element of its continuous
+dual space is regarded as a distribution on G/P . Using the Bruhat decomposition
+                               Generalized Jacquet Modules                                421
+
+
+on G/P , we can get a filtration {Ii } of Jη0 (I(σ, λ)), which is called the Bruhat
+filtration. The first aim of this paper is to understand the structure of Ii /Ii−1 .
+      We give a precise definition of Ii . Let W (resp. WM ) be the little Weyl group
+of G (resp. M ). Then N0 -orbits on G/P are parameterized by W/WM . Let W (M )
+be a subset of W consisting of w such that w(α) is positive for any positive re-
+                                      ∼
+stricted root α of M . Then W (M ) −  → W/WM . Enumerate W (M ) = {w1 , . . . , wr }
+          S
+so that j≤i N0 wj P/P is a closed subset of G/P . Now we define a submodule
+Ii ⊂ Jη0 (I(σ, λ)) by
+                         n                             [         o
+                    Ii = x ∈ Jη0 (I(σ, λ)) supp x ⊂      N0 w j P .
+                                                            j≤i
+
+       To describe Ii /Ii−1 , we need a functor Twi ,η which is a generalization of
+the twisting functor [Ark04]. The generalized twisting functor Tw,η is defined as
+follows. Let n0 be the nilradical of the parabolic subalgebra opposite to p0 and
+{e1 , . . . , el } a basis of Ad(w)n0 ∩ n0 such that each ei is a root vector with respect
+to h, where h is a Cartan subalgebra of g which contains a0 . Moreover, we choose ei
+                 L                          L
+such that i≤j−1 Cei is an ideal of i≤j Cei for all j. Let U (g) be the universal
+enveloping algebra of g and U (g)ei −η(ei ) the localization of U (g) with respect to
+the multiplicative set {(ei − η(ei ))n | n ∈ Z>0 }. Put
+
+          Sw,η = (U (g)e1 −η(e1 ) /U (g)) ⊗U (g) · · · ⊗U (g) (U (g)el −η(el ) /U (g)).
+
+Then Sw,η is a U (g)-bimodule and its U (g)-bimodule structure is independent of
+the choice of {e1 , . . . , el }. The twisting functor Tw,η is an end-functor of the cate-
+gory of g-modules, defined by Tw,η V = Sw,η ⊗U (g) (wV ) for a g-module V , where
+wV is the representation twisted by w (i.e., Xv = Ad(w)−1 (X) · v for X ∈ g and
+v ∈ wV , where the dot means the original action). If η is the trivial representa-
+tion, then Tw,η is equal to the twisting functor defined by Arkhipov [Ark04]. In
+this case, we denote it by Tw .
+     Now we give the theorem.
+
+Theorem 1.2 (Theorems 4.7 and 6.1). The filtration {Ii } has the following prop-
+erties.
+(1) If the character η is not unitary, then Jη0 (Ii /Ii−1 ) = 0 for each i = 1, . . . , r.
+    Therefore, Jη0 (I(σ, λ)) = 0.
+(2) Assume that η is unitary. The module Ii /Ii−1 is nonzero if and only if η is
+    trivial on wi N wi−1 ∩ N0 and Jw0 −1 η (σ ⊗ eλ+ρ ) 6= 0.
+                                          i
+
+(3) If Ii /Ii−1 6= 0 then Ii /Ii−1 ≃ Twi ,η (U (g) ⊗U (p) Jw0 −1 η (σ ⊗ eλ+ρ )) where n acts
+                                                                i
+    on Jw0 −1 η (σ ⊗ eλ+ρ ) trivially.
+           i
+422                                      N. Abe
+
+
+     Here are some remarks on notation. As wi ∈ W (M ), we have Ad(wi )(m ∩ n0 )
+⊂ n0 . Hence we can define a character wi−1 η of m∩n0 by (wi−1 η)(X) = η(Ad(wi )X).
+Using this character, we can define an m ⊕ a-module Jw0 −1 η (σ ⊗ eλ+ρ ).
+                                                          i
+     Under the assumptions that P is a minimal parabolic subgroup, and that σ
+is the trivial representation, I(σ, λ) has the unique Langlands quotient and η is
+the trivial representation, this theorem is proved in [Abe08]. The proof we gave
+in [Abe08] was algebraic, while we give an analytic and geometric proof in this
+paper.
+     Next we consider Jη∗ (I(σ, λ)). For a U (g)-module V , put Γη (V ) = {v ∈ V |
+for some k and for all X ∈ n0 , (X − η(X))k v = 0} and C(V ) = ((V ∗ )h-finite )∗ . We
+prove the following theorem.
+
+Theorem 1.3 (Theorem 7.5). There exists a filtration 0 = Ie0 ⊂ Ie1 ⊂ · · · ⊂ Ier =
+Jη∗ (I(σ, λ)) such that Iei /Ig                              ∗
+                              i−1 ≃ Γη (C(Twi (U (g) ⊗U (p) J (σ ⊗ e
+                                                                     λ+ρ
+                                                                         )))) where n acts
+      ∗       λ+ρ
+on J (σ ⊗ e       ) trivially.
+
+     Let us discuss an application. The space Whη (D) of Whittaker vectors for
+a U (g)-module D is defined by Whη (D) = {x ∈ D | (X − η(X))x = 0 for
+all X ∈ n0 }. If V is a moderate growth Fréchet representation of G, an ele-
+ment of Whη (V 0 ) corresponds to a moderate growth homomorphism V → IndG          N0 η
+and an element of Whη ((VK-finite )∗ ) corresponds to an algebraic homomorphism
+VK-finite → IndG  N0 η. In particular, when η is the trivial representation, these
+correspond to homomorphisms to principal series representations. Obviously, we
+have Whη (V 0 ) = Whη (Jη0 (V )) and Whη ((VK-finite )∗ ) = Whη (Jη∗ (V )). Hence us-
+ing the above theorems, we can determine the dimension of Whη (I(σ, λ)0 ) and
+Whη ((I(σ, λ)K-finite )∗ ) if λ satisfies some (generic) condition.
+     Let us give such a formula. Let Σ (resp. ΣM ) be the restricted root system
+for (G, A0 ) (resp. (M, M ∩ A0 )), Σ+ the positive system of Σ corresponding to N0 ,
+and Π ⊂ Σ the set of simple roots determined by Σ+ . For α ∈ Σ, the coroot of
+α is denoted by α̌. Put Σ+                    +
+                               M = ΣM ∩ Σ . Let W (resp. WM ) be the (complex)
+                                                       f         g
+                                                  ∗
+Weyl group of g (resp. m). Let µ      e ∈ (m ∩ h) be the infinitesimal character of σ.
+Using the decomposition h = a ⊕ (m ∩ h), we regard (m ∩ h)∗ ⊂ h∗ . Let ∆ be
+                                                                               ∗
+the root system for (g, h). Put Σ+                                +
+                                             P
+                                       η = (  η|g 6=0, β∈Π Zβ) ∩ Σ . Let ρ0 ∈ a0 be the
+                                               β
+half sum of positive roots counted with multiplicities. Recall that ν ∈ (m ∩ a0 )∗ is
+called an exponent of σ if ν + ρ0 |m∩a0 is an (m ∩ a0 )-weight of σ/(m ∩ n0 )σ. Using
+a0 = (m ∩ a0 ) ⊕ a, we regard ν as an element of a∗0 . We also have a∗ ⊂ a∗0 .
+
+Theorem 1.4 (Theorems 8.8 and 8.16). For λ ∈ a∗ and an irreducible represen-
+tation σ of M , the following formulas hold.
+                            Generalized Jacquet Modules                               423
+
+
+(1) Assume that for any w ∈ W such that η|wN w−1 ∩N0 = 1, the following two
+    conditions hold:
+    (a) hα̌, λ + νi 6∈ Z≤0 for each exponent ν of σ and α ∈ Σ+ \ w−1 (Σ+      +
+                                                                         M ∪ Ση ).
+    (b) λ − w(λ
+              e +µ        / Z≤0 ((Σ+ \ Σ+ ) ∩ w−1 Σ+ )|a \ {0} for all w
+                     e)|a ∈               M                            e∈W
+                                                                         f.
+
+    Then
+                                               X
+             dim Whη (I(σ, λ)0 ) =                              dim Whw−1 η (σ 0 ).
+                                     w∈W (M ), η|wN w−1 ∩N =1
+                                                         0
+
+
+                     e) − w(λ
+(2) Assume that (λ + µ    e +µ      e) 6∈ Z∆ for all w
+                                                     e∈W
+                                                       f\W    gM . Then
+                                           X
+        dim Whη ((I(σ, λ)K-finite )∗ ) =         dim Whw−1 η ((σM ∩ K-finite )∗ ).
+                                          w∈W (M )
+
+    For σ finite-dimensional, we have the following theorem announced by
+T. Oshima (a talk at National University of Singapore, January 11, 2006). Let
+∆M be the root system for (m ⊕ a, h) and take a positive system ∆+    M compatible
+with Σ+
+                           P
+       M . Put ρ
+               f M = (1/2)  α∈∆M+  α. For subsets Θ1 , Θ 2 of Π, put Σ Θi = ZΘi ∩ Σ,
+                              +
+W (Θi ) = {w ∈ W | w(Θi ) ⊂ Σ }, WΘi the Weyl group of ΣΘi and W (Θ1 , Θ2 ) =
+{w ∈ W (Θ1 ) ∩ W (Θ2 )−1 | w(ΣΘ1 ) ∩ ΣΘ2 = ∅}. The parabolic subgroup P defines
+a subset of Π, denoted by Θ. Let w0 ∈ W be the longest element.
+
+Theorem 1.5. Assume that σ is an irreducible finite-dimensional representation
+of M with highest weight νe. Let dimM0 (λ + νe) be the dimension of a finite-
+dimensional irreducible representation of M0 A0 with highest weight λ + νe.
+(1) Assume that for all w ∈ W such that η|wN0 w−1 ∩N0 = 1 the following two
+    conditions hold:
+    (a) hα̌, λ + w0 νei 6∈ Z≤0 for all α ∈ Σ+ \ w−1 (Σ+    +
+                                                      M ∪ Ση ).
+    (b) λ − w(λ
+            e + νe + ρf     / Z≤0 ((Σ+ \ Σ+
+                      M )|a ∈             M) ∩ w
+                                                 −1 +
+                                                   Σ )|a \ {0} for all w
+                                                                       e∈W
+                                                                         f.
+
+    Then
+              dim Whη (I(σ, λ)0 ) = #W (supp η, Θ) × dimM0 (λ + νe).
+(2) Assume that (λ + νe) − w(λ
+                           e + νe) 6∈ ∆ for all w
+                                                e∈Wf\W  gM . Then
+
+      dim Whη ((I(σ, λ)K-finite )∗ ) = #W (supp η, Θ) × #Wsupp η × dimM0 (λ + νe).
+
+      We summarize the content of this paper. In §2, we introduce the Bruhat
+filtration. From §2 to §6 we study the module Jη0 (I(σ, λ)). In §3 we prove that
+successive quotients of the Bruhat filtration are zero under some conditions. The
+structure of the successive quotients is investigated in §4. We give the definition
+and properties of the generalized twisting functor in §5, and in §6 we reveal the
+424                                    N. Abe
+
+
+relation between the twisting functor and the successive quotients. We complete
+the proof of Theorem 1.2 in that section. Theorem 1.3 is proved in §7. In §8, the
+dimension of the space of Whittaker vectors is determined, and Theorems 1.4 and
+1.5 are proved.
+                                 List of symbols
+suppG η = supp η       §2, 425                  I(σ, λ)               §2, 427
+L                      §2, 427                  W (M )                §2, 427
+r                      §2, 427                  Ii                    §2, 427
+Ui                     §2, 427                  Oi                    §2, 427
+Resi                   §2, 428                  δi                    §2, 428
+P(Oi )                 §2, 428                  ηi                    §2, 428
+Di (X)                 §2, 430                  Ri0 (X)               §3, 433
+R(X)                   §3, 434                  δi (E, f, u0 )        §3, 434
+L(X)                   §3, 435                  Whη (V )              §3, 438
+Φw,w0                  §4, 439                  H                     §4, 440
+Pη = M η A η N η       §4, 442                  pη = mη ⊕ aη ⊕ nη     §4, 442
+lη                     §4, 442                  Nη                    §4, 442
+                                                         −
+nη                     §4, 442                  Σ+η , Ση              §4, 442
+D(X, λ)                §4, 444                  ghα                   §5, 446
+u0                     §5, 446                  u0                    §5, 446
+u0,we                  §5, 446                  Sek −ψ(ek )           §5, 446
+Tw,ψ
+   e                   §5, 446                  Ji                    §6, 448
+J(V )                  §7, 450                  OP0 0                 §7, 450
+OP0                    §7, 450                  D0 (V )               §7, 450
+     0
+C(V )                  §7, 450                  Γη (V )               §7, 450
+Iei                    §7, 452                  γ1 , γ2 , γ3 , γ4     §8, 453
+W (Θ)                  §8, 465                  W (Θ1 , Θ2 )          §8, 465
+WΘ                     §8, 465                  D0 (U, L)             §A, 467
+T (M, L)               §A, 467
+                                     Notation
+Throughout this paper we use the following notation. As usual we denote the ring
+of integers, the set of non-negative integers, the set of positive integers, the real
+number field and the complex number field by Z, Z≥0 , Z>0 , R and C, respectively.
+Let G be a connected semisimple linear Lie group and g the complexification
+of its Lie algebra. Fix a Cartan involution θ of G and denote its derivation by
+the same letter θ. Let g = k ⊕ s be the decomposition of g into the +1 and
+−1 eigenspaces for θ. Set K = {g ∈ G | θ(g) = g}. Let P0 = M0 A0 N0 be a
+                            Generalized Jacquet Modules                             425
+
+
+minimal parabolic subgroup and its Langlands decomposition such that M0 ⊂ K
+and Lie(A0 ) ⊂ s. Denote the complexifications of the Lie algebras of P0 , M0 , A0 , N0
+by p0 , m0 , a0 , n0 , respectively. Take a parabolic subgroup P which contains P0 and
+denote its Langlands decomposition by P = M AN . Here we assume A ⊂ A0 . Let
+p, m, a, n be the complexifications of the Lie algebras of P, M, A, N . Put P0 = θ(P0 ),
+N0 = θ(N0 ), P = θ(P ), N = θ(N ), p0 = θ(p0 ), n0 = θ(n0 ), p = θ(p) and n = θ(n).
+     In general, we denote the dual space HomC (V, C) of a C-vector space V by V ∗ .
+Let Σ ⊂ a∗0 be the restricted root system for (g, a0 ) and gα the root space for α ∈ Σ.
+Then α∈Σ Rα is a real form of a∗0 . We denote the real part of λ ∈ a∗0 with re-
+        P
+
+spect to this real form by Re λ and the imaginary part by Im λ. Let Σ+ be the
+                                                          P
+positive system determined by n0 . Put ρ0 = α∈Σ+ (dim gα /2)α and ρ = ρ0 |a .
+The positive system Σ+ determines the set Π of simple roots. Fix a total order on
+P                                                                            P
+   α∈Σ Rα such that the following conditions hold: (1) If α > β and γ ∈         α∈Σ Rα
+then α + γ > β + γ. (2) If α > 0 and c is a positive real number then cα > 0.
+(3) For all α ∈ Σ+ we have α > 0. Write W for the little Weyl group for (g, a0 ), e
+for the unit element of W and w0 for the longest element of W . For w ∈ W , we fix
+a representative in NK (a) and denote it also by w. For α ∈ Σ, let α̌ be its coroot.
+     Let t0 be a Cartan subalgebra of m0 and T0 the corresponding Cartan sub-
+group of M0 . Then h = t0 ⊕a0 is a Cartan subalgebra of g. Let ∆ be the root system
+for (g, h) and take a positive system ∆+ compatible with Σ+ , i.e., if α ∈ ∆+ is such
+that α|a0 6= 0 then α|a0 ∈ Σ+ . Let ghα be the root space of α ∈ ∆ and W   f the Weyl
+group of ∆. Put ρe = (1/2) α∈∆+ α. By the decompositions (m ∩ a0 )∗ ⊕ a∗ = a∗0
+                                  P
+
+and t∗0 ⊕ a∗0 = h∗ , we always regard a∗ ⊂ a∗0 ⊂ h∗ .
+     We use the same notation for M , i.e., ΣM is the restricted root system of M ,
+Σ+M  =  ΣM ∩ Σ+ , WM is the little Weyl group of M , ∆M is the root system of M ,
+  +
+∆M = ∆M ∩ ∆+ , W          gM is the Weyl group of M and wM,0 is the longest element
+of WM .
+     We can define an anti-isomorphism of U (g) by X 7→ −X for X ∈ g. We denote
+this anti-isomorphism by u 7→ ǔ.
+     For a g-module V and g ∈ G, we define a g-module gV as follows: The
+representation space is V and the action of X ∈ g is X · v = (Ad(g)−1 X)v for
+v ∈ gV .
+     For ξ = (ξ1 , . . . , ξl ) ∈ Zl , put |ξ| = ξ1 + · · · + ξl .
+
+
+             §2. Parabolic induction and the Bruhat filtration
+
+Fix a character η of n0 and put suppG η = supp η = {α ∈ Π | η|gα 6= 0}. The
+character η is called non-degenerate if supp η = Π. We denote the character of N0
+whose differential is η by the same letter η.
+426                                     N. Abe
+
+
+Definition 2.1. Let V be a finite-length moderate growth Fréchet representation
+of G (see Casselman [Cas89, p. 391]). We define g-modules Jη0 (V ) and Jη∗ (V ) by
+                                                             
+            0              0 for some k and for all X ∈ n0 ,
+          Jη (V ) = v ∈ V                                       ,
+                             (X − η(X))k v = 0
+                                                                      
+                                       for some k and for all X ∈ n0 ,
+          Jη∗ (V ) = v ∈ (VK-finite )∗                                   ,
+                                       (X − η(X))k v = 0
+where V 0 is the continuous dual space of V .
+
+     Put J 0 (V ) = J00 (V ) and J ∗ (V ) = J0∗ (V ) where 0 is the trivial representa-
+tion of n0 . The module J ∗ (V ) is the (dual of the) Jacquet module defined by
+Casselman [Cas80]. By the automatic continuity theorem [Wal83, Theorem 4.8],
+we have J 0 (V ) = J ∗ (V ). The correspondences V 7→ Jη0 (V ) and V 7→ Jη∗ (V ) are
+functors from the category of G-modules to the category of g-modules.
+
+Remark 2.2. The character η : n0 → C gives a C-algebra homomorphism U (n0 )
+→ C. We denote this homomorphism again by η and let Ker η be its kernel. Then
+the following conditions are equivalent:
+(1) For some k and for all X ∈ n0 , (X − η(X))k v = 0.
+(2) For all X ∈ n0 there exists k such that (X − η(X))k v = 0.
+(3) For some k, (Ker η)k v = 0.
+In fact, this holds for any nilpotent Lie algebra. Obviously, (3) implies (1) and
+(1) implies (2). We prove that (2) implies (3) by induction on dim n0 . Replacing
+V with V ⊗ (−η), we may assume η = 0. Take a codimension 1 ideal c ⊂ n0 and
+X ∈ n0 \ c. Then ck v = 0 for some k by inductive hypothesis. Put V 0 = U (n0 )v.
+Then V 0 = U (c)U (CX)v. By (2), U (CX)v is finite-dimensional. Since c is an ideal,
+ck U (CX)v ⊂ U (n0 )ck v = 0. Hence V 0 is finite-dimensional. Since each finite-
+dimensional irreducible representation of a nilpotent algebra is a character, V 0
+is given by an extension of characters. By the assumption (2), each irreducible
+                                        0
+subquotient of V 0 is trivial. Hence nk0 v = 0 for some k 0 .
+
+    In this paper, we study the module Jη0 (V ) for a parabolically induced repre-
+sentation V . An element of a∗ is identified with a character of A. We denote the
+character of A corresponding to λ + ρ by eλ+ρ where λ ∈ a∗ . For an irreducible
+moderate growth Fréchet representation σ of M and λ ∈ a∗ , put
+
+                           I(σ, λ) = C ∞ - IndG
+                                              P (σ ⊗ e
+                                                       λ+ρ
+                                                           ).
+
+(For moderate growth Fréchet representations, see Casselman [Cas89].) The rep-
+resentation I(σ, λ) has a natural structure of a moderate growth Fréchet repre-
+                            Generalized Jacquet Modules                             427
+
+
+sentation. Denote its continuous dual space by I(σ, λ)0 . Let L be a vector bundle
+on G/P attached to the representation σ ⊗ eλ+ρ . Then I(σ, λ) is the space of
+C ∞ -sections of L.
+
+Remark 2.3. A C ∞ -section of L corresponds to a σ-valued C ∞ -function f on
+G such that f (gman) = σ(m)−1 e−(λ+ρ)(log a) f (g) for g ∈ G, m ∈ M , a ∈ A,
+n ∈ N . In particular a C ∞ -function on G/P corresponds to a right P -invariant
+C ∞ -function on G. We use this identification throughout this paper.
+
+     We use the notation of Appendix A. We can regard Jη0 (I(σ, λ)) as a subspace of
+D0 (G/P, L) as follows. Let G/P = γ Uγ be an open covering such that L is trivial
+                                    S
+
+on Uγ . For each γ, Cc∞ (Uγ , L) is identified with a subspace {ϕ ∈ C ∞ (G/P, L) |
+ϕ|(G/P )\Uγ = 0} of C ∞ (G/P, L) = I(σ, λ). Hence an element of I(σ, λ)0 gives
+an element of (Cc∞ (Uγ , L))0 . By the definition of D0 (G/P, L), the collection of
+these elements in (Cc∞ (Uγ , L))0 over γ’s patches together to give an element of
+D0 (G/P, L). Hence we get I(σ, λ)0 → D0 (G/P, L). It is easy to see that this is an
+injective g-module homomorphism.
+     Set W (M ) = {w ∈ W | w(Σ+            +
+                                  M ) ⊂ Σ }. Then it is known that the multiplica-
+tion map W (M ) × WM → W is bijective [Kos61, Proposition 5.13]. By the Bruhat
+decomposition, we have
+                                        G
+                             G/P =             N0 wP/P.
+                                      w∈W (M )
+
+(Recall that we fix a representative of w ∈ W , see Notation.) Enumerate W (M ) =
+                           S
+{w1 , . . . , wr } so that j≤i N0 wj P/P is a closed subset of G/P for each i. (For
+example, choose wi such that dim(N0 w1 P/P ) ≤ · · · ≤ dim(N0 wr P/P ).) Then we
+can define a submodule Ii of Jη0 (I(σ, λ)) by
+                          n                           [          o
+                      Ii = x ∈ Jη0 (I(σ, λ)) supp x ⊂   N0 wj P/P .
+                                                     j≤i
+
+The filtration {Ii } is called a Bruhat filtration [CHM00]. In the rest of this section,
+we study the modules Ii /Ii−1 . Put Ui = wi N P/P and Oi = N0 wi P/P . By the
+lemma below, Ui is an open subset of G/P containing Oi , and Ui ∩ Oj = ∅ if j < i.
+
+Lemma 2.4. Let w, w0 ∈ W and assume that wN0 P ∩ N0 w0 P 6= ∅. Then w0 ≥ w
+with respect to the Bruhat order.
+
+Proof. Take H ∈ Lie(A0 ) such that α(H) < 0 for all α ∈ Σ+ and put at = exp(tH)
+for t ∈ R>0 . Then limt→∞ at na−1
+                               t = 1 for all n ∈ N0 . By assumption, there exists
+n ∈ N0 such that wnP/P ∈ N0 w0 P/P ⊂ G/P . Since N0 w0 P/P ⊂ G/P is stable
+428                                               N. Abe
+
+
+under the action of A0 , we have (wat w−1 )wnP/P ∈ N0 w0 P/P . Since at ∈ A0 ⊂ P ,
+we have wat na−1                 0
+                t P/P ∈ N0 w P/P . Hence wP/P = limt→∞ wat nat P/P ∈
+                                                                        −1
+
+    0                 0                         0
+N0 w P/P where N0 w P/P is the closure of N0 w P/P in G/P , proving the lemma.
+
+
+      Hence, the restriction map Resi : Ii → D0 (Ui , L) induces an injective map
+
+                                   Resi : Ii /Ii−1 → D0 (Ui , L).
+
+Moreover, Im Resi ⊂ TOi (Ui , L) where TOi (Ui , L) is the space of tempered L-
+distributions on Ui with respect to G/P whose supports are contained in Oi .
+      The map n 7→ nwi P/P yields isomorphisms wi N wi−1 ≃ Ui and wi N wi−1 ∩ N0
+≃ Oi . Since the exponential map exp : Ad(wi )n → wi N wi−1 is a diffeomorphism,
+the space Ui is diffeomorphic to a Euclidean space and Oi is a subspace of Ui . More-
+over, since wi N wi−1 ≃ (wi N wi−1 ∩N0 )(wi N wi−1 ∩N0 ), a basis of Ad(wi )n∩n0 satis-
+fies the conditions of Appendix A.2. Hence TOi (Ui , L) ,→ U (Ad(wi )n∩n0 )D0 (Oi , L)
+≃ U (Ad(wi )n ∩ n0 ) ⊗C D0 (Oi , L) by Proposition A.3.
+      Fix a Haar measure on wi N wi−1 ∩ N0 . We define δi ∈ D0 (Oi , L) by
+                                     Z
+                          hδi , ϕi =              ϕ(nwi ) dn
+                                             wi N wi−1 ∩N0
+
+for ϕ ∈ Cc∞ (Oi , L). Recall that Ui has the structure of a vector space and Oi is a
+subspace. Let P(Oi ) be the ring of polynomials on Oi (cf. [CG90] or Appendix A.3).
+Define a C ∞ -function ηi on Oi by ηi (nwi P/P ) = η(n) for n ∈ wi N wi−1 ∩ N0 . For a
+C ∞ -function f on Oi and u0 ∈ σ 0 , we define f ⊗ u0 ∈ C ∞ (Oi , σ 0 ) by (f ⊗ u0 )(x) =
+f (x)u0 . Since wi ∈ W (M ), Ad(wi )(m ∩ n0 ) ⊂ n0 . Hence we can define a character
+wi−1 η of m ∩ n0 by (wi−1 η)(X) = η(Ad(wi )X). Using this character, we can define
+the Jacquet module Jw0 −1 η (σ ⊗ eλ+ρ ) of the M A-representation σ ⊗ eλ+ρ . It is an
+                        i
+m ⊕ a-module. Put
+               l
+                                                  Ek ∈ U (Ad(wi )n ∩ n0 ), fk ∈ P(Oi ),
+              X                                                                        
+      Ii0 =         Ek (((fk ηi−1 ) ⊗ u0k )δi )                                           .
+                                                  u0k ∈ Jw0 −1 η (σ ⊗ eλ+ρ )
+              k=1                                            i
+
+
+(Recall that Ad(wi )n ∩ n0 is a normal direction to Oi in Ui .) The space Ii0 is a
+U (g)-submodule of D0 (Ui , L). Our aim is to prove that if Ii /Ii−1 6= 0 then Resi
+gives an isomorphism Ii /Ii−1 ≃ Ii0 .
+
+Remark 2.5. Since wi ∈ W (M ), it follows that Ad(wi )(m ∩ n0 ) ⊂ n0 and
+Ad(wi )(m ∩ n0 ) ⊂ n0 . Hence
+
+  Ad(wi )m ∩ n0 = (Ad(wi )(m ∩ n0 ) ⊕ Ad(wi )(m ∩ n0 )) ∩ n0 = Ad(wi )(m ∩ n0 ).
+                                 Generalized Jacquet Modules                                            429
+
+
+By the same argument,
+
+                               Ad(wi )m ∩ p0 = Ad(wi )(m ∩ p0 ).
+
+We use these formulas frequently.
+
+Lemma 2.6. (1) Ad(wi )(n ⊕ (m ∩ n0 )) is a subalgebra.
+(2) Ad(wi )(n ⊕ (m ∩ n0 )) = (Ad(wi )n ∩ n0 ) ⊕ (Ad(wi )(n ⊕ m) ∩ n0 ) and both direct
+    summands are subalgebras.
+(3) Ad(wi )(m⊕n)∩n0 = (Ad(wi )n∩n0 )⊕(Ad(wi )m∩n0 ) and both direct summands
+    are subalgebras.
+
+Proof. (1) This subspace is the nilpotent radical of a minimal parabolic subalgebra.
+    (2) We have
+
+Ad(wi )(n ⊕ (m ∩ n0 )) = (Ad(wi )(n ⊕ (m ∩ n0 )) ∩ n0 ) ⊕ (Ad(wi )(n ⊕ (m ∩ n0 )) ∩ n0 ).
+
+By Remark 2.5, Ad(wi )(n⊕(m∩n0 ))∩n0 = (Ad(wi )n∩n0 )⊕(Ad(wi )(m∩n0 )∩n0 ) =
+Ad(wi )n ∩ n0 . We also have Ad(wi )(m ⊕ n) ∩ n0 = (Ad(wi )(n ⊕ (m ∩ n0 )) ∩ n0 ) ⊕
+(Ad(wi )(m ∩ n0 ) ∩ n0 ) = Ad(wi )(n ⊕ (m ∩ n0 )) ∩ n0 since Ad(wi )(m ∩ n0 ) ⊂ n0 .
+    (3) This is obvious.
+
+Lemma 2.7. Let E1 , . . . , En be a basis of Ad(wi )n ∩ n0 such that each Es is a
+restricted root vector for some root (say αs ) and F ∈ Ad(wi )(n ⊕ m) ∩ n0 . For
+ξ = (ξ1 , . . . , ξn ) ∈ Zn≥0 , set E ξ = E1ξ1 · · · Enξn . Then for all c ∈ C we have
+                            X             0
+                                             
+     [(F − c)k , E ξ ] ∈               CE ξ U (Ad(wi )(n ⊕ m) ∩ n0 )
+                           ξ 0 ∈A(ξ)
+                                                           ⊂ U (Ad(wi )(n ⊕ (m ∩ n0 )))
+
+where A(ξ) = {ξ 0 ∈ Zn≥0 | |ξ 0 | < |ξ|, or (|ξ 0 | = |ξ| and
+                                                              P 0        P
+                                                                 ξi αi >   ξi αi )}.
+
+Proof. Notice that αs is negative.
+    We may assume k = 1. We argue by induction on |ξ|. We have
+                                    s −1
+                                 n ξX
+                                                       ξ                             ξ
+                                 X
+              ξ
+   [F − c, E ] = [F, E ] = ξ
+                                            E1ξ1 · · · Es−1
+                                                         s−1
+                                                             Esl [F, Es ]Esξs −l−1 Es+1
+                                                                                     s+1
+                                                                                         · · · Enξn .
+                                 s=1 l=0
+
+Hence, it is sufficient to prove
+                  ξ                           ξ
+     E1ξ1 · · · Es−1
+                  s−1
+                      Esl [F, Es ]Esξs −l−1 Es+1
+                                              s+1
+                                                  · · · Enξn
+                                                X             0
+                                                                 
+                                             ∈             CE ξ U (Ad(wi )(n ⊕ m) ∩ n0 ).
+                                                  ξ 0 ∈A(ξ)
+
+We may assume that F is a restricted root vector. If [F, Es ] ∈ Ad(wi )n ∩ n0 then
+430                                                              N. Abe
+
+
+the left hand side is in U (Ad(wi )n ∩ n0 ) and its a0 -weight is greater than that
+                                                            0
+of E ξ . Hence it belongs to ξ0 ∈A(ξ) CE ξ .
+                                           P
+
+       Assume that [F, Es ] ∈ Ad(wi )(n ⊕ m) ∩ n0 . Define ξ (1) , ξ (2) ∈ Zn by ξ (1) =
+(ξ1 , . . . , ξs−1 , l, 0, . . . , 0) and ξ (2) = (0, . . . , 0, ξs −l−1, ξs+1 , . . . , ξn ). Using inductive
+hypothesis, we have
+                (1)                 (2)       (1)
+                                                     X               0
+                                                                        
+            E ξ [F, Es ], E ξ              ∈ Eξ                   CE ξ U (Ad(wi )(n ⊕ m) ∩ n0 )
+                                                              ξ 0 ∈A(ξ (2) )
+                                                             X                    0
+                                                                                     
+                                             ⊂                                 CE ξ U (Ad(wi )(n ⊕ m) ∩ n0 )
+                                                     ξ 0 ∈A(ξ (1) +ξ (2) )
+                                                  X                  0
+                                                                        
+                                             ⊂                    CE ξ U (Ad(wi )(n ⊕ m) ∩ n0 ).
+                                                     ξ 0 ∈A(ξ)
+
+On the other hand,
+           (1)        (2)
+                                                X                    0
+                                                                        
+      Eξ         Eξ         [F, Es ] ∈                            CE ξ [F, Es ]
+                                         |ξ 0 |≤|ξ (1) +ξ (2) |
+                                                                     X                    0
+                                                                                             
+                                                      ⊂                                CE ξ (Ad(wi )(n ⊕ m) ∩ n0 ).
+                                                              |ξ 0 |≤|ξ (1) +ξ (2) |
+
+Since |ξ (1) + ξ (2) | = |ξ| − 1 < |ξ|, we get the assertion.
+    Let X be an element of the normalizer of Ad(wi )n ∩ n0 in g. For f ∈ C ∞ (Oi )
+we define Di (X)f ∈ C ∞ (Oi ) by
+                                                          d
+                             (Di (X)f )(nwi ) =              f (exp(−tX)n exp(tX)wi )
+                                                          dt                          t=0
+
+where n ∈ wi N wi−1 ∩ N0 .
+Lemma 2.8. Fix f ∈ C ∞ (Oi ), u0 ∈ (σ ⊗ eλ+ρ )0 and X ∈ g.
+(1) If X ∈ a0 , then X normalizes Ad(wi )n ∩ n0 and
+                  X((f ⊗ u0 )δi ) = ((Di (X)f ) ⊗ u0 )δi + (f ⊗ ((Ad(wi )−1 X)u0 ))δi
+                                             + (wi ρ0 − ρ0 )(X)(f ⊗ u0 )δi .
+(2) If X ∈ Ad(wi )(m ∩ n0 ) or X ∈ m0 , then X normalizes Ad(wi )n ∩ n0 and
+                  X((f ⊗ u0 )δi ) = ((Di (X)f ) ⊗ u0 )δi + (f ⊗ ((Ad(wi )−1 X)u0 ))δi .
+Proof. First we prove that X normalizes Ad(wi )n ∩ n0 . If X ∈ m0 + a0 , then
+X normalizes each restricted root space. Hence, X normalizes Ad(wi )n ∩ n0 . If
+X ∈ Ad(wi )(m ∩ n0 ), then X ∈ n0 by Remark 2.5. Hence, X normalizes n0 . Since
+m normalizes n, X normalizes Ad(wi )n.
+                             Generalized Jacquet Modules                                431
+
+
+    Put gt = exp(tX) for t ∈ R. Set D(t) = |det(Ad(gt )−1 |Ad(wi )n∩n0 )|. Take
+ϕ ∈ Cc∞ (Ui , L) and regard ϕ as a σ-valued C ∞ -function on wi N P (Remark 2.3).
+In each case, wi−1 gt wi ∈ P . Hence ϕ(xwi−1 gt wi ) = (σ ⊗ eλ+ρ )(wi−1 gt wi )−1 ϕ(x).
+Then
+hX((f ⊗ u0 )δi ), ϕi = h(f ⊗ u0 )δi , −Xϕi
+           Z
+        d
+     =                    u0 (ϕ(gt nwi ))f (nwi ) dn
+       dt wi N wi−1 ∩N0                                t=0
+           Z
+        d
+     =                    u0 (ϕ((gt ngt−1 )wi (wi−1 gt wi )))f (nwi ) dn
+       dt wi N wi−1 ∩N0                                                  t=0
+           Z
+        d                  0          λ+ρ    −1         −1        −1
+     =                    u ((σ ⊗ e       )(wi gt wi ) ϕ((gt ngt )wi ))f (nwi ) dn
+       dt wi N wi−1 ∩N0                                                               t=0
+           Z
+        d
+     =                    u0 ((σ ⊗ eλ+ρ )(wi−1 gt wi )−1 ϕ(nwi ))f (gt−1 ngt wi )D(t) dn
+       dt wi N wi−1 ∩N0                                                                  t=0
+           Z
+        d
+     =                   ((wi−1 gt wi )u0 )(ϕ(nwi ))f (gt−1 ngt wi )D(t) dn      .
+       dt wi N wi−1 ∩N0                                                      t=0
+
+This implies
+          X((f ⊗ u0 )δi ) = ((Di (X)f ) ⊗ u0 )δi + (f ⊗ ((Ad(wi )−1 X)u0 ))δi
+                                d
+                            +      |det(Ad(gt )−1 |Ad(wi )n∩n0 )|     ((f ⊗ u0 )δi ).
+                                dt                                t=0
+
+     (1) Assume that X ∈ a0 . Since wi ∈ W (M ), we have wi N wi−1 ∩ N0 =
+wi N 0 wi−1 ∩ N0 . This implies that det(Ad(gt )−1 |Ad(wi )n∩n0 ) = et(wi ρ0 −ρ0 )(X) .
+     (2) First assume that X ∈ m0 . Since M0 3 g 7→ det(Ad(g)−1 |Ad(wi )n∩n0 ) is
+a 1-dimensional representation, it is unitary since M0 is compact. Hence we have
+|det(Ad(gt )−1 |Ad(wi )n∩n0 )| = 1. Next assume X ∈ Ad(wi )m ∩ n0 . Then ad(X) is
+nilpotent. Hence, Ad(gt ) − 1 is nilpotent. This implies det(Ad(gt )−1 |Ad(wi )n∩n0 )
+= 1.
+Lemma 2.9. Let x ∈ TOi (Ui , L). Assume that there exists a positive integer k
+such that (X − η(X))k x = 0 for all X ∈ Ad(wi )p ∩ n0 . Then x ∈ Ii0 . In particular
+Im Resi ⊂ Ii0 .
+Proof. Let Es and αs be as in Lemma 2.7. For ξ = (ξ1 , . . . , ξn ) ∈ Zn≥0 , set E ξ =
+E1ξ1 · · · Enξn . Since x ∈ TOi (Ui , L) ,→ U (Ad(wi )n ∩ n0 )D0 (Oi , L), there exist xξ ∈
+D0 (Oi , L) such that x = ξ E ξ xξ (finite sum).
+                             P
+
+      First we prove xξ ∈ (P(Oi )ηi−1 ⊗ (σ ⊗ eλ+ρ )0 )δi by backward induction on the
+                                  P
+lexicographic order of (|ξ|, − s ξs αs ). Fix a nonzero element F ∈ Ad(wi )n ∩ n0 .
+Then (F − η(F ))k x = ξ [(F − η(F ))k , E ξ ](xξ ) + ξ E ξ ((F − η(F ))k xξ ). Assume
+                           P                            P
+432                                                            N. Abe
+
+
+that (F − η(F ))k x = 0. Define the set A(ξ) as in Lemma 2.7. By that lemma,
+     X                             X
+        E ξ ((F − η(F ))k xξ ) = −   [(F − η(F ))k , E ξ ](xξ )
+           ξ                                            ξ
+                                                    X X                    0
+                                                                              
+                                                ∈                       CE ξ U (Ad(wi )(n ⊕ m) ∩ n0 )(xξ ).
+                                                    ξ       ξ 0 ∈A(ξ)
+
+    Put B(ξ) = {ξ 0 | |ξ 0 | > |ξ|, or (|ξ 0 | = |ξ| and
+                                                         P 0       P
+                                                           ξs αs < ξs αs )}. Notice that
+U (Ad(wi )(n⊕m)∩n0 )(xξ ) ⊂ D0 (Oi , L). Since we have U (Ad(wi )n∩n0 )D0 (Oi , L) ≃
+U (Ad(wi )n ∩ n0 ) ⊗ D0 (Oi , L), it follows that
+                                      X
+               (F − η(F ))k xξ ∈              U (Ad(wi )(n ⊕ m) ∩ n0 )(xξ0 ).
+                                                    ξ 0 ∈B(ξ)
+
+By inductive hypothesis, xξ0 ∈ (P(Oi )ηi−1 ⊗ (σ ⊗ eλ+ρ )0 )δi for all ξ 0 ∈ B(ξ).
+Hence we have (F − η(F ))k xξ ∈ (P(Oi )ηi−1 ⊗ (σ ⊗ eλ+ρ )0 )δi . Therefore xξ ∈
+(P(Oi )ηi−1 ⊗ (σ ⊗ eλ+ρ )0 )δi by Corollary A.5.
+      Hence, we can write x = ξ E ξ l (fξ,l ηi−1 ⊗ u0ξ,l )δi (finite sum), where fξ,l ∈
+                                   P     P
+
+P(Oi ) and u0ξ,l ∈ (σ ⊗ eλ+ρ )0 . Moreover, we may assume that fξ,l is an a0 -weight
+vector with respect to Di and {fξ,l }l is linearly independent for each ξ. We prove
+u0ξ,l ∈ Jw0 −1 η (σ ⊗ eλ+ρ ). Take F ∈ m ∩ n0 . By Lemma 2.8,
+                   i
+
+
+(Ad(wi )F − η(Ad(wi )F ))k x
+   X
+ =     [(Ad(wi )F − η(Ad(wi )F ))k , E ξ ]((fξ,l ηi−1 ⊗ u0ξ,l )δi )
+       ξ,l
+                             k  
+           X                 X  k
+       +               Eξ              (((Di (Ad(wi )F ))p (fξ,l )ηi−1 ) ⊗ (F − η(Ad(wi )F ))k−p (u0ξ,l ))δi
+                             p=1
+                                   p
+             ξ,l
+           X
+       +               E (fξ,l ηi−1 ⊗ (F − η(Ad(wi )F ))k u0ξ,l )δi .
+                         ξ
+
+             ξ,l
+
+Now we prove u0ξ,l ∈ Jw0 −1 η (σ ⊗ eλ+ρ ) by backward induction on the lexicographic
+                  P       i
+order of (|ξ|, − ξs αs , − wt fξ,l ) where wt fξ,l is the a0 -weight of fξ,l with respect
+to Di . Take k such that (Ad(wi )F − η(Ad(wi )F ))k x = 0. Then
+X
+    E ξ (fξ,l ηi−1 ⊗ (F − η(Ad(wi )F ))k u0ξ,l )δi
+ ξ,l
+               X
+       =−                [(Ad(wi )F − η(Ad(wi )F ))k , E ξ ]((fξ,l ηi−1 ⊗ u0ξ,l )δi )
+                   ξ,l
+                              k  
+               X              X  k
+           −             Eξ                (((Di (Ad(wi )F ))p (fξ,l )ηi−1 )(F − η(Ad(wi )F ))k−p (u0ξ,l ))δi .
+                              p=1
+                                       p
+                   ξ,l
+                                       Generalized Jacquet Modules                                         433
+
+
+Consequently,
+
+     (fξ,l ⊗ (F − η(Ad(wi )F ))k (u0ξ,l ))δi
+               X
+           ∈         U (Ad(wi )(n ⊕ m) ∩ n0 )((fξ0 ,l0 ηi−1 ⊗ u0ξ0 ,l0 )δi )
+             ξ 0 ∈B(ξ), l0
+                        X              X
+             +                              (((Di (Ad(wi )F ))p fξ0 ,l0 ηi−1 ) ⊗ (U (CF )u0ξ0 ,l0 ))δi .
+                 wt fξ0 ,l0 <wt fξ,l    p
+
+
+By inductive hypothesis, (F − η(Ad(wi )F ))k u0ξ,l ∈ Jw0 −1 η (σ ⊗ eλ+ρ ). This implies
+                                                                          i
+that u0ξ,l ∈ Jw0 −1 η (σ ⊗ eλ+ρ ).
+                 i
+
+
+     In fact, Im Resi = Ii0 if Im Resi 6= 0. This is proved in Section 4.
+
+
+                                         §3. Vanishing lemma
+In this section, we fix i ∈ {1, . . . , r} and a basis {e1 , . . . , el } of Ad(wi )n ∩ n0 .
+Here we assume that each es is a restricted root vector and denote its root by αs .
+                           L                            L
+Moreover, we assume that s≤t−1 Ces is an ideal of s≤t Ces for all t = 1, . . . , l.
+    By the decomposition (as groups)
+
+              N0 /[N0 , N0 ] ≃ ((wi P wi−1 ∩ N0 )/(wi P wi−1 ∩ [N0 , N0 ]))
+                                       × ((wi N wi−1 ∩ N0 )/(wi N wi−1 ∩ [N0 , N0 ]))
+
+where [·, ·] is the commutator group, we can define a character η 0 of N0 by η 0 (n) =
+η(n) for n ∈ wi P wi−1 ∩ N0 and η 0 (n) = 1 for n ∈ wi N wi−1 ∩ N0 . First, we prove
+the following lemma. This gives a necessary condition for Ii /Ii−1 6= 0.
+
+Lemma 3.1. Let X ∈ n0 . Then for all x ∈ Ii0 there exists a positive integer k
+such that (X − η 0 (X))k x = 0.
+
+     For the proof, we need some notation and lemmas. For X ∈ Ad(wi )n ∩ n0 , we
+define a differential operator Ri0 (X) on Oi by
+                                                       d
+                     (Ri0 (X)ϕ)(nwi P/P ) =               ϕ(n exp(tX)wi P/P )
+                                                       dt                     t=0
+
+where n ∈ wi N wi−1 ∩ N0 . (Recall that wi N wi−1 ∩ N0 ≃ Oi via the map n 7→
+nwi P/P .)
+    For X ∈ g, we define a differential operator R(X) on G by
+                                                      d
+                               (R(X)ϕ)(g) =              ϕ(g exp(tX))
+                                                      dt              t=0
+434                                                   N. Abe
+
+
+for a C ∞ -function ϕ on G. We define Ri0 (E) (E ∈ U (Ad(wi )n ∩ n0 )) and R(E)
+(E ∈ U (g)) in the usual way. For E ∈ U (g), f ∈ C ∞ (Oi ) and u0 ∈ (σ ⊗ eλ+ρ )0 , we
+define δi (E, f, u0 ) ∈ DO0
+                            i
+                              (Ui , L) by
+                               Z
+       hδi (E, f, u0 ), ϕi =              f (nwi )u0 ((R(Ad(wi )−1 E)ϕ)(nwi )) dn
+                                    wi N wi−1 ∩N0
+
+
+where ϕ ∈ Cc∞ (Ui , L) and we regard ϕ as a function on wi N P (Remark 2.3).
+
+Lemma 3.2. We have the following properties:
+
+(1) δi (XE, f, u0 ) = δi (E, Ri0 (−X)(f ), u0 ) for X ∈ Ad(wi )n ∩ n0 .
+(2) δi (EX, f, u0 ) = δi (E, f, Ad(wi )−1 Xu0 ) for X ∈ Ad(wi )p.
+(3) The map C ∞ (Oi ) ⊗U (Ad(wi )n∩n0 ) U (g) ⊗U (Ad(wi )p) wi (σ ⊗ eλ+ρ )0 → DO
+                                                                               0
+                                                                                 i
+                                                                                   (Ui , L)
+                        0                0
+    defined by f ⊗ E ⊗ u 7→ δi (E, f, u ) is injective.
+
+Proof. (1) and (2) are obvious. To prove (3), the same argument in the proof of
+Proposition A.3 can be applied.
+
+Lemma 3.3. Let E ∈ g, E 0 ∈ U (g), f ∈ C ∞ (Oi ) and u0 ∈ (σ ⊗ eλ+ρ )0 . Then
+                                                                                       l
+                                                                                          (−xs )ks 0
+                               X                                                     Y              
+  Eδi (E 0 , f, u0 ) =                        δi (ad(el )kl · · · ad(e1 )k1 E)E 0 , f             ,u ,
+                                                                                      s=1
+                                                                                            ks !
+                         (k1 ,...,kl )∈Zl≥0
+
+
+where xi is a polynomial on Oi given by exp(a1 e1 ) · · · exp(al el )wi P/P 7→ ai .
+(Notice that the right hand side is a finite sum since ad(ei ) is nilpotent.)
+
+Proof. We remark that (a1 , . . . , al ) 7→ exp(a1 e1 ) · · · exp(al el ) yields a diffeomor-
+phism Rl ≃ wi N wi−1 ∩ N0 , and a Haar measure of wi N wi−1 ∩ N0 corresponds
+to the Euclidean measure of Rl . Take ϕ ∈ Cc∞ (wi N P, σ ⊗ eλ+ρ ). Put n(a) =
+exp(a1 e1 ) · · · exp(al el ) for a = (a1 , . . . , al ). By the definition, the action of E ∈ g
+and Ri (E 0 ) (E 0 ∈ g) commute with each other. For E ∈ g, we have
+
+hEδi (E 0 , f, u0 ), ϕi
+       Z
+     =         u0 (((−E)R(Ad(wi )−1 E 0 )ϕ)(n(a)wi ))f (n(a)wi ) da
+           R l
+              Z
+         d
+     =             u0 (R(Ad(wi )−1 E 0 )ϕ)(exp(tE)n(a)wi ))f (n(a)wi ) da
+        dt Rl                                                             t=0
+              Z
+         d           0          −1 0                           −1
+     =             u (R(Ad(wi ) E )ϕ)(n(a) exp(t Ad(n(a)) E)wi ))f (n(a)wi ) da     .
+        dt Rl                                                                   t=0
+                                  Generalized Jacquet Modules                                    435
+
+
+The formula
+
+        Ad(n(a))−1 E = e− ad(al el ) · · · e− ad(a1 e1 ) E
+                            X              (−a1 )k1       (−al )kl
+                     =                               ···           ad(el )kl · · · ad(e1 )k1 E
+                                     l
+                                             k1 !           kl !
+                            (k1 ,...,kl )∈Z≥0
+
+
+gives the lemma.
+
+    For k = (k1 , . . . , kl ), we denote the operator ad(el )kl · · · ad(e1 )k1 on g by
+ad(e)k and the polynomial ((−x1 )k1 /k1 !) · · · ((−xl )kl /kl !) ∈ P(Oi ) by fk ; here the
+polynomial xi is defined in Lemma 3.3.
+
+Lemma 3.4. Let k = (k1 , . . . , kl ) ∈ Zl≥0 and X ∈ n0 . Assume that ad(e)k X ∈
+Ad(wi )n ∩ n0 . Then Ri0 (ad(e)k X)fk = 0.
+
+Proof. We may assume that X is a restricted root vector and denote its restricted
+root by α. We consider the a0 -weight with respect to Di . The polynomial fk is
+an a0 -weight vector of weight − s ks αs . This implies that Ri0 (ad(e)k X)fk is an
+                                 P
+
+a0 -weight vector of weight α. However, P(Oi ) has a decomposition into the direct
+                                                     P
+sum of a0 -weight spaces and its weight belongs to { β∈Σ+ bβ β | bβ ∈ Z≤0 } 63 α.
+Hence, Ri0 (ad(e)k X)fk = 0.
+
+       For f ∈ P(Oi ) and X ∈ n0 we define L(X)(f ) by
+                                                d
+                         L(X)(f )(nwi ) =          f (exp(−tX)nwi )     .
+                                                dt                  t=0
+
+    Recall that the C ∞ -function ηi on Oi is defined by ηi (nwi P/P ) = η(n) for
+n ∈ wi N wi−1 ∩ N0 , and the character η 0 of N0 is defined by η 0 (n) = η(n) for
+n ∈ wi P wi−1 ∩ N0 and η 0 (n) = 1 for n ∈ wi N wi−1 ∩ N0 .
+
+Lemma 3.5. Let X ∈ n0 be a restricted root vector. For f ∈ P(Oi ) and u0 ∈
+Jw0 −1 η (σ ⊗ eλ+ρ ), we have
+   i
+
+
+
+(X − η 0 (X))δi (1, f ηi−1 , u0 ) = δi (1, L(X)(f )ηi−1 , u0 )
+                  X
+      +                            δi (1, f fk ηi−1 , (Ad(wi )−1 (ad(e)k X) − η 0 (ad(e)k X))u0 ).
+           ad(e)k X∈Ad(wi )n0 ∩n0
+
+(Again the sum on the right hand side is finite.)
+    In particular, if X ∈ Ad(wi )n ∩ n0 , then
+
+                   (X − η 0 (X))δi (1, f ηi−1 , u0 ) = δi (1, L(X)(f )ηi−1 , u0 ).
+436                                               N. Abe
+
+
+Proof. We have
+                                                X
+                     Xδi (1, f ηi−1 , u0 ) =            δi (ad(e)k X, f fk ηi−1 , u0 ).
+                                               k∈Zl≥0
+
+by Lemma 3.3. Since ad(e)k X belongs to n0 and is a restricted root vector, we
+have either ad(e)k X ∈ Ad(wi )n0 ∩ n0 or ad(e)k X ∈ Ad(wi )n0 ∩ n0 . Recall that
+Ad(wi )n0 ∩ n0 = Ad(wi )n ∩ n0 since wi ∈ W (M ). Assume that ad(e)k X ∈
+Ad(wi )n ∩ n0 . By the definition of ηi and η 0 , we have Ri0 (− ad(e)k X)(ηi−1 ) =
+η(ad(e)k X)ηi−1 = η 0 (ad(e)k X)ηi−1 . Hence, using Lemma 3.4,
+               δi (ad(e)k X, f fk ηi−1 , u0 ) = δi (1, Ri0 (− ad(e)k X)(f fk ηi−1 ), u0 )
+                                               = δi (1, Ri0 (− ad(e)k X)(f )fk ηi−1 , u0 )
+                                                 + η 0 (ad(e)k X)δi (1, f fk ηi−1 , u0 ).
+
+Next assume that ad(e)k X ∈ Ad(wi )n0 ∩ n0 . For h ∈ P(Oi ), define e       h ∈ P(Ui )
+by eh(nn0 wi P ) = h(nwi P ) for n ∈ wi N wi−1 ∩ N0 and n0 ∈ wi N wi−1 ∩ N0 . Then
+(Ri0 (Y )h)∼ = R(Ad(wi )−1 Y )eh for all Y ∈ Ad(wi )n0 ∩ n0 . Since fe(pnwi ) = fe(pwi )
+for p ∈ wi N P wi and n ∈ wi N0 wi−1 ∩ N0 , we have R(Ad(wi )−1 (− ad(e)k X))(fe)
+                 −1
+
+= 0. By Lemma 3.2(2),
+      δi (ad(e)k X, f fk ηi−1 , u0 ) = δi (1, f fk ηi−1 , Ad(wi )−1 (ad(e)k X)u0 )
+                                    = δi (1, R(Ad(wi )−1 (− ad(e)k X))(fe)|Oi fk ηi−1 , u0 )
+                                       + δi (1, f fk ηi−1 , Ad(wi )−1 (ad(e)k X)u0 ).
+By the same calculation as in the proof of Lemma 3.3,
+                                   X
+         L(X)(f )∼ = L(X)(fe) =         R(Ad(wi )−1 (− ad(e)k X))(fe)ff
+                                                                      k.
+                                            k∈Zl≥0
+
+Hence
+        X
+               δi (1, R(Ad(wi )−1 (− ad(e)k X))(fe)|Oi fk ηi−1 , u0 )
+      k∈Zl≥0
+                             = δi (1, (L(X)(f ))∼ |Oi ηi−1 , u0 ) = δi (1, L(X)(f )ηi−1 , u0 ).
+These imply that
+
+(X − η 0 (X))δi (1, f ηi−1 , u0 ) = δi (1, L(X)(f )ηi−1 , u0 )
+                       X
+          +                            δi (1, f fk ηi−1 , Ad(wi )−1 (ad(e)k X)u0 )
+                ad(e)k X∈Ad(wi )n0 ∩n0
+                         X
+            +                          η 0 (ad(e)k X)δi (1, f fk ηi−1 , u0 ) − η 0 (X)δi (1, f ηi−1 , u0 ).
+                ad(e)k X∈Ad(wi )n∩n0
+                                    Generalized Jacquet Modules                                             437
+
+
+Since η 0 is a character, if k 6= (0, . . . , 0) then η 0 (ad(e)k X) = 0. Hence
+               X
+                    η 0 (ad(e)k X)δi (1, f fk ηi−1 , u0 ) = η 0 (X)δi (1, f ηi−1 , u0 ).
+                 k∈Zn
+                    ≥0
+
+
+
+This implies
+                  X                                                   
+                                  η 0 (ad(e)k X)δi (1, f fk ηi−1 , u0 ) − η 0 (X)δi (1, f ηi−1 , u0 )
+           ad(e)k X∈Ad(wi )n∩n0
+                                                 X
+                                  =−                            η 0 (ad(e)k X)δi (1, f fk ηi−1 , u0 ),
+                                       ad(e)k X∈Ad(wi )n0 ∩n0
+
+
+proving the lemma.
+
+Proof of Lemma 3.1. Since ad(n0 ) is nilpotent, the subspace
+
+                {x ∈ Ii0 | for some k and for all X ∈ n0 , (X − η 0 (X))k x = 0}
+
+is g-stable. Hence we may assume that x = ((f ηi−1 ) ⊗ u0 )δi = δi (1, f ηi−1 , u0 ) for
+some f ∈ P(Oi ) and u0 ∈ Jw0 −1 η (σ ⊗ eλ+ρ ).
+                                       i
+       Now define V = U (Ad(wi )−1 n0 ∩ n0 )u0 ⊂ Jw0 −1 η (σ ⊗ eλ+ρ ) where n acts on
+                                                                   i
+Jw0 −1 η (σ ⊗ eλ+ρ ) trivially. Then V is finite-dimensional. Since n acts on V trivially,
+   i
+X − (wi−1 η 0 )(X) acts on V as a nilpotent operator for X ∈ Ad(wi )−1 n0 ∩ n0 by the
+definition of η 0 . By applying Engel’s theorem for V ⊗(−wi−1 η 0 ), there exists a filtra-
+tion 0 = V0 ⊂ V1 ⊂ · · · ⊂ Vp = V such that (Vs /Vs−1 ) ⊗ (−wi−1 η 0 |Ad(wi )−1 n0 ∩n0 ) is
+the trivial representation of Ad(wi )−1 n0 ∩n0 . Then Vs /Vs−1 ≃ wi−1 η 0 |Ad(wi )−1 n0 ∩n0
+for all s = 1, . . . , p. We prove the lemma by induction on p = dim V .
+     We may assume that X is a restricted root vector. By Lemma 3.5,
+
+       (X − η 0 (X))δi (1, f ηi−1 , u0 ) ∈ δi (1, L(X)(f )ηi−1 , u0 )
+                                                                 X
+                                                     +                             Cδi (1, hηi−1 , v 0 ).
+                                                             h∈P(Oi ), v 0 ∈Vp−1
+
+
+Since f is a polynomial, (L(X))c (f ) = 0 for some positive integer c. Then we
+have (X −η 0 (X))c δi (1, f ηi−1 , u0 ) ∈ h∈P(Oi ), v0 ∈Vp−1 Cδi (1, hηi−1 , v 0 ). By inductive
+                                         P
+
+hypothesis, the lemma follows.
+
+     From the lemma, we get the following vanishing lemma. Recall that we define
+the character wi−1 η of m ∩ n0 by (wi−1 η)(X) = η(Ad(wi )X) and we have the
+injective homomorphism Resi : Ii /Ii−1 → Ii0 .
+438                                       N. Abe
+
+
+Lemma 3.6. Assume that Ii /Ii−1 6= 0. Then:
+
+(1) The character η is unitary.
+(2) The character η is zero on Ad(wi )n ∩ n0 . (This is equivalent to η = η 0 .)
+(3) The module Jw0 −1 η (σ ⊗ eλ+ρ ) is not zero.
+                      i
+
+
+Proof. (2) By Lemma 3.1 and the definition of Jη0 , if Ii /Ii−1 6= 0 then η = η 0 .
+     (3) This is clear from Lemma 2.9.
+     (1) It is sufficient to prove that if η is not unitary then Jη0 (V ) = 0 for all
+irreducible representations V of G. By Casselman’s subrepresentation theorem, V
+is a subrepresentation of a principal series representation. Since Jη0 is an exact
+functor, we may assume V is a principal series representation IndG    P0 (σ0 ⊗ e
+                                                                                λ0 +ρ0
+                                                                                       ).
+                                            0
+     Take the Bruhat filtration {Ii } of Jη (V ). We will prove Ii /Ii−1 = 0 for all i.
+By (2), if η is non-trivial on wi N0 wi−1 ∩N0 then Ii /Ii−1 = 0. Hence we may assume
+that η is not unitary on wi N0 wi−1 ∩ N0 . In this case, by the same argument as
+in the classical case (for example, see Schwartz’s book [Sch66, Ch. VII, §4]), a
+nonzero element of Ii0 is not tempered. Hence Ii /Ii−1 = 0.
+
+Remark 3.7. In the next section it is proved that the conditions of Lemma 3.6
+are also sufficient (Theorem 4.7).
+
+Remark 3.8. If Π = supp η, Lemma 3.6 follows from [CHM00, Theorem 5.12].
+
+Definition 3.9 (Whittaker vectors). Let V be a U (n0 )-module. We define a vec-
+tor space Whη (V ) by
+
+                    Whη (V ) = {v ∈ V | Xv = η(X)v for all X ∈ n0 }.
+
+An element of Whη (V ) is called a Whittaker vector.
+
+Lemma 3.10. Assume that η|Ad(wi )n∩n0 = 0. Then
+            nX                                                             o
+      Whη      (fs ηi−1 ⊗ u0s )δi | fs ∈ P(Oi ), u0s ∈ Jw0 −1 η (σ ⊗ eλ+ρ )
+                                                           i
+                s
+
+                                      = {(ηi−1 ⊗ u0 )δi | u0 ∈ Whw−1 η (σ ⊗ eλ+ρ )}.
+                                                                  i
+
+
+Proof. By assumption, we have η = η 0 . Hence the right hand side is a subspace of
+the left hand side by Lemma 3.5.
+                             −1                         −1
+                                ⊗ u0s ) =                    0           0
+                  P                       P
+      Take x =        s (fs ηi             s δi (1, fs ηi , us ) ∈ Whη (Ii ). We assume
+          0
+that {us } is linearly independent. Take X ∈ Ad(wi )n ∩ n0 . It then follows that
+P                      −1    0
+   s δi (1, L(X)(fs )ηi , us ) = 0 by Lemma 3.5. Hence L(X)(fs ) = 0. This implies
+fs ∈ C.
+                           Generalized Jacquet Modules                                          439
+
+
+    From the above argument, x = δi (1, ηi−1 , u0 ) for some u0 ∈ Jw0 −1 η (σ ⊗ eλ+ρ ).
+                                                                             i
+Take X ∈ Ad(wi )(m ∩ n0 ). By Lemma 3.5, we have
+                                             X
+  δi (1, ηi−1 , (Ad(wi )−1 X − η(X))u0 ) ∈                            Cδi (1, fk ηi−1 , uk ).
+                                         k6=0, uk ∈J 0 −1 (σ⊗eλ+ρ )
+                                                   w    η
+                                                    i
+
+
+If k 6= 0 then the degree of fk is greater than 0. So the left hand side must be 0.
+Hence (Ad(wi )−1 X − η(X))u0 = 0, proving the lemma.
+
+     The following lemma is well-known, but we give a proof for the reader’s con-
+venience (cf. Casselman–Hecht–Miličić [CHM00], Yamashita [Yam86]).
+
+Lemma 3.11. Assume that supp η = Π.
+(1) Whη (I(σ, λ)0 ) ,→ Whη (Ir0 ), where the homomorphism is induced by Resr .
+(2) For all x ∈ Whη (Ir0 ), there exists u0 ∈ Whwr−1 η ((σ ⊗ eλ+ρ )0 ) such that x =
+    (ηr−1 ⊗ u0 )δr .
+
+     Recall that r = #W (M ) = #(W/WM ) and wM,0 is the longest element of
+the little Weyl group of M .
+
+Proof. Assume that i < r. Then wi wM,0 is not the longest element of W . There
+exists a simple root α ∈ Π such that sα wi wM,0 > wi wM,0 . This means that
+wi wM,0 Σ+ ∩ Σ+ = sα (sα wi wM,0 Σ+ ∩ Σ+ ) ∪ {α}. The left hand side is wi (Σ+ \
+Σ+      +
+  M )∩Σ . Hence, η is not trivial on Ad(wi )n∩n0 . By Lemma 3.6, Ii /Ii−1 = 0. This
+implies that Jη0 (I(σ, λ)) ⊂ Ir0 . Since Ad(wr )n ∩ n0 = 0, there exists a polynomial
+fs ∈ P(Or ) and u0s ∈ Jw0 −1 η (σ ⊗ eλ+ρ ) such that x = s ((fs ηr−1 ) ⊗ u0s )δr . Now
+                                                           P
+                           r
+Lemma 3.10 yields the assertion.
+
+
+                           §4. Analytic continuation
+The aim of this section is to prove that Im Resi = Ii0 if Ii /Ii−1 6= 0. Namely, we
+extend an element of Ii0 (which is a distribution on Ui ) to G/P . An element of Ii0
+and ϕ ∈ Cc∞ (Ui ) is given by an integral. Formally, this integral is valid for any
+ϕ ∈ I(σ, λ). We prove the integral converges if λ is sufficiently dominant. Moreover,
+as a function of λ, we prove this integral has a meromorphic continuation to a∗ .
+(These are essentially known, but we give a proof for the sake of completeness.)
+The resulting distribution is a distribution on G/P with a parameter λ. If it has
+no pole, this is an extension we need. In general, we can modify the distribution
+and remove the pole. This is the outline of the proof.
+     For w ∈ W , there is an open dense subset wN P/P of G/P and it is diffeo-
+morphic to N . Then for w, w0 ∈ W , there exists a map Φw,w0 from some open
+440                                        N. Abe
+
+
+dense subset U ⊂ N to N such that wnP/P = w0 Φw,w0 (n)P/P for n ∈ U . The
+map Φw,w0 is a rational function.
+     Define H : G → Lie(A) by g ∈ KM exp(H(g))N via the Iwasawa decomposi-
+tion.
+
+Lemma 4.1. (1) The map N → R defined by n 7→ e8ρ(H(n)) is a polynomial.
+(2) For all n ∈ N we have e8ρ(H(n)) ≥ 1.
+(3) Take H0 ∈ Lie(A) such that α(H0 ) = −1 for all α ∈ Π \ ΣM . There exists a
+    continuous function Q(n) ≥ 0 on N such that the following conditions hold:
+      (a) The function Q vanishes only at the unit element.
+      (b) e8ρ(H(n)) ≥ Q(n).
+      (c) Q(exp(tH0 )n exp(−tH0 )) ≥ e8t Q(n) for t ∈ R>0 and n ∈ N .
+
+Proof. By Knapp [Kna01, Proposition 7.19], there exists an irreducible finite-
+dimensional representation V4ρ of G with highest weight 4ρ ∈ a∗0 ⊂ h∗ . Let
+                                             ∗         ∗
+v4ρ ∈ V4ρ be a highest weight vector and v−4ρ    ∈ V4ρ    a lowest weight vector of
+  ∗
+V4ρ . Take n ∈ N and decompose n = kan where k ∈ K, a ∈ A0 and n ∈ N0 . Then
+log(a) ∈ (m ∩ a0 ) + H(n). Hence ρ(log(a)) = ρ(H(n)).
+      First we prove (1). We have θ(n)−1 n = θ(n)−1 a2 n. Hence
+
+          hθ(n)−1 nv4ρ , v−4ρ
+                          ∗
+                              i = hθ(n)−1 a2 nv4ρ , v−4ρ
+                                                     ∗                       ∗
+                                                         i = ha2 nv4ρ , θ(n)v−4ρ i
+                                                    ∗
+                                = e8ρ(H(n)) hv4ρ , v−4ρ i.
+
+The left hand side is a polynomial.
+      Next we prove (2) and (3). Fix a compact real form of g containing Lie(K) and
+take an inner product on V4ρ which is invariant under the action of this compact
+real form. We normalize an inner product k · k so that kv4ρ k = 1. Then knv4ρ k =
+kkanv4ρ k = kav4ρ k = e4ρ(H(n)) kv4ρ k = e4ρ(H(n)) . For ν ∈ h∗ let Qν (n) ∈ V4ρ be
+a vector of weight ν such that nv4ρ = ν Qν (n). Then e8ρ(H(n)) = ν kQν (n)k2 .
+                                         P                            P
+
+Since Q4ρ (n) = v4ρ , we have e8ρ(H(n)) ≥ 1.
+      Put Q(n) = w∈W (M )\{e} kQ4wρ (n)k2 . Assume that n 6= e. Then there exist
+                  P
+
+w ∈ W (M ) \ {e}, m0 ∈ M , a0 ∈ A, n0 ∈ N and n0 ∈ N such that n = wn0 m0 a0 n0 .
+      ∗         ∗
+Let v−4wρ   ∈ V4ρ be a weight vector with h-weight −4wρ such that for all v ∈ V4wρ ,
+      ∗
+|hv, v−4wρ i| = kvk. Then
+                                ∗
+         kQ4wρ (n)k = |hnv4ρ , v−4wρ i| = |hwn0 m0 a0 n0 v4ρ , v−4wρ
+                                                                ∗
+                                                                     i|
+                                                             0
+                     = |ha0 v4ρ , w−1 v−4wρ
+                                       ∗
+                                            i| = e4ρ(log a ) |hv4ρ , w−1 v−4wρ
+                                                                          ∗
+                                                                               i| =
+                                                                                  6 0.
+
+Hence, if n ∈ N \ {e} then Q(n) 6= 0.
+                               Generalized Jacquet Modules                            441
+
+
+      Let t > 0. Using Qν (exp(tH0 )n exp(−tH0 )) = et(ν−4ρ)(H0 ) Qν (n), we have
+                                          X
+         Q(exp(tH0 )n exp(−tH0 )) =               e8t(wρ−ρ)(H0 ) kQ4wρ (n)k2 .
+                                          w∈W (M )\{e}
+
+Since (wρ − ρ)(H0 ) ≥ 1 for w ∈ W (M ) \ {e}, we get the lemma.
+
+Remark 4.2. The conditions in Lemma 4.1(3) imply that limn→∞ Q(n) = ∞.
+Indeed, take H0 as in Lemma 4.1. Let {e1 , . . . , el } be a basis of n. We assume that
+each es is a restricted root vector and denote its root by αs . Any n ∈ N can be
+                        Pl
+written as n = exp( s=1 as es ) where as ∈ R. We have αs (H0 ) > 0 for all s =
+                        Pl
+1, . . . , l. Put r(n) = s=1 |as |1/αs (H0 ) . Set C = minr(n)=1 Q(n). Since Q(n) > 0 if n
+is not the unit element, C > 0. Put t = log r(n) and set n0 = exp(−tH0 )n exp(tH0 ).
+                     Pl                                         Pl
+Then n0 = exp( s=1 as e−tαs (H0 ) es ). Therefore, r(n0 ) = s=1 |as |1/αs (H0 ) e−t = 1.
+Hence, if r(n) > 1, then Q(n) = Q(exp(tH0 )n0 exp(−tH0 )) ≥ Ce8t = Cr(n)8 by
+Lemma 4.1(3). If n → ∞ then r(n) → ∞. Hence, Q(n) → ∞.
+
+Lemma 4.3. Let f be a polynomial on N . There exists a positive integer k such
+that a C ∞ -function h on wi N P/P defined by h(wi nP/P ) = e−kρ(H(n)) f (n) can
+be extended to a C ∞ -function on G/P .
+
+Proof. By Lemma 4.1 and Remark 4.2, we can choose a positive integer k such that
+limn→∞ e−8kρ(H(n)) f (n) = 0. Let h be a function on Ui defined by h(wi nP/P ) =
+e−8kρ(H(n)) f (n) for n ∈ N . We prove that h can be extended to G/P as a C ∞ -
+function. Take w ∈ W (M ). Then h is defined on a subset of wN P/P . Using a
+diffeomorphism N ≃ wN P/P , h defines a rational function h ◦ Φwi ,w defined on
+an open dense subset of N . By the condition on k, the function h◦Φwi ,w has no pole.
+Hence, h defines a C ∞ -function on wN P/P . Since w∈W (M ) wN P/P = G/P , the
+                                                     S
+
+lemma follows.
+
+    Recall that for a representation V of m, ν ∈ (m ∩ a0 )∗ ⊂ a∗0 is called an
+exponent of V if ν + ρ0 |m∩a0 is an a0 -weight of V /(m ∩ n0 )V .
+
+Proposition 4.4. Let ϕ be a σ-valued function on K which satisfies ϕ(km) =
+σ(m)−1 ϕ(k) for all k ∈ K and m ∈ M ∩ K. Define ϕλ ∈ I(σ, λ) by ϕλ (kman) =
+e−(λ+ρ)(log a) σ(m)−1 ϕ(k) for k ∈ K, m ∈ M , a ∈ A and n ∈ N . For u0 ∈
+Jw0 −1 η (σ ⊗ eλ+ρ ) and f ∈ P(Oi ), put
+  i
+                               Z
+               If,u0 (ϕλ ) =                   u0 (ϕλ (nwi ))η(n)−1 f (nwi ) dn.
+                               wi N wi−1 ∩N0
+
+(1) If hα̌, Re λi is sufficiently large for each α ∈ Σ+ \Σ+
+                                                          M then the integral If,u0 (ϕλ )
+    absolutely converges.
+442                                       N. Abe
+
+
+(2) As a function of λ, the integral If,u0 (ϕλ ) has a meromorphic continuation
+    to a∗ .
+(3) If supp η = Π and i = r then If,u0 (ϕλ ) is holomorphic at any λ ∈ a∗ .
+(4) Let u0 ∈ Whw−1 η ((σ ⊗ eλ+ρ )0 ). If hα̌, λ + νi 6∈ Z≤0 for all exponents ν of σ
+                    i
+      and α ∈ Σ+ \ wi−1 (Σ+ ∪ Σ−
+                               η ), then I1,u0 (ϕµ ) is holomorphic at µ = λ.
+
+
+     For a proof, we use the following notation. (It will also be used in Sections 7
+and 8.)
+     Let Pη ⊃ P0 be the parabolic subgroup corresponding to supp η ⊂ Π and
+Pη = Mη Aη Nη its Langlands decomposition such that Aη ⊂ A0 . Denote the com-
+plexifications of the Lie algebras of Pη , Mη , Aη , Nη by pη , mη , aη , nη , respectively.
+Put lη = mη ⊕ aη , Nη = θ(Nη ) and nη = θ(nη ). Set Σ+                                  +
+                                                                 P
+                                                          η = {      α∈supp η nα α ∈ Σ |
+                   −        +
+nα ∈ Z≥0 } and Ση = −Ση .
+
+Proof. First we prove (1). If f = 1 then this is a well-known result. (See, for
+example, Knapp’s book [Kna01, Theorem 7.22].) For a general f , extend f to a
+function on wi N P/P by f (nn0 wi ) = f (nwi ) for n ∈ wi N wi−1 ∩ N0 and n0 ∈
+wi N wi−1 ∩ N0 . Then by Lemma 4.3 there exists a positive integer C such that
+n 7→ e−Cρ(H(n)) f (wi n) extends to a C ∞ -function h on G/P . Define κ : G → K by
+g ∈ κ(g)A0 N0 . Since
+                   Z
+      If,u (ϕλ ) =
+          0                    u0 (ϕ(κ(nw)))e−(λ+ρ)(H(nwr )) f (nwr )η(n)−1 dn,
+                     wi N wi−1 ∩N0
+
+we have If,u0 (ϕλ ) = I1,u0 ((ϕh)λ−Cρ ).
+     We prove (3). By dualizing Casselman’s subrepresentation theorem, there ex-
+ist an irreducible representation σ0 of M0 and λ0 ∈ a∗0 such that σ is a quotient of
+IndM             λ0                         0    0        M             λ0
+    M ∩P0 (σ0 ⊗ e ). We may regard u ∈ Jwr−1 η (IndM ∩P0 (σ0 ⊗ e )). By the proof
+of Lemma 3.11, there exist a polynomial f0 on (M ∩ N0 )wM,0 (M ∩ P0 )/(M ∩ P0 )
+and u00 ∈ (σ0 ⊗ eλ0 )0 such that u0 is given by
+                      Z
+               ϕ0 7→           u00 (ϕ0 (n0 wM,0 ))f0 (n0 wM,0 )η(n0 )−1 dn0 .
+                        M ∩N0
+
+
+Let π : IndG
+           P0 (σ0 ⊗ e
+                     λ+λ0 +ρ
+                             ) → I(σ, λ) be the map induced from the quotient map
+   M             λ0
+IndM ∩P0 (σ0 ⊗ e ) → σ. Take ϕ    e : K → σ0 with ϕ(km)
+                                                    e     = σ0−1 (m)ϕ(k)
+                                                                     e     (k ∈ K,
+m ∈ M0 ) and π(ϕ  eλ+λ0 ) = ϕλ . Define a polynomial f ∈ P(wr wM,0 N0 P0 /P0 ) by
+                                                      e
+
+         fe(wr wM,0 nn0 P0 /P0 ) = f (wr nP/P )f0 (wM,0 n0 (M ∩ P0 )/(M ∩ P0 ))
+
+for n ∈ N and n0 ∈ M ∩ N0 . (Notice that wM,0 (M ∩ N0 ) = (M ∩ N0 )wM,0 , so f
+                               Generalized Jacquet Modules                                     443
+
+
+is a polynomial on wM,0 (M ∩ N0 )(M ∩ P0 )/(M ∩ P0 ).) We have
+                   Z
+     If,u0 (ϕλ ) =                     u00 (ϕ
+                                            eλ+λ0 (nwr wM,0 ))
+                    wr wM,0 N0 (wr wM,0 )−1 ∩N0
+
+                                                           × fe(wr wM,0 nP0 /P0 )η(n)−1 dn.
+
+Hence, we may assume that P is minimal. By the same argument as in the proof
+of (1), we may assume f = 1. If f = 1 then this integral is known as a Jacquet
+integral and its analytic continuation is known [Jac67].
+     We prove (2) and (4). By the same argument in the proof of (1), we may
+assume that f = 1. Using Casselman’s subrepresentation theorem, there exist
+an irreducible representation σ0 of M0 , ν ∈ a∗0 and a surjective homomorphism
+IndGP0 (σ0 ⊗ e
+               λ+ν+ρ0
+                      ) → I(σ, λ). Moreover, ν is an exponent of σ. By the same
+argument as in the proof of (3), we may assume P = P0 . (Hence each exponent
+of σ is 0.)
+     Take w0 ∈ WMη and w00 ∈ W (Mη )−1 such that wi = w0 w00 . Then we have
+wi N wi−1 ∩ N0 = wi N0 wi−1 ∩ N0 = (w0 N0 (w0 )−1 ∩ N0 )w0 (w00 N0 (w00 )−1 ∩ N0 )(w0 )−1 .
+The condition w0 ∈ WMη implies that w0 (Σ+ \Σ+           +    +
+                                                 η ) = Σ \Ση . Hence, supp η∩w Σ
+                                                                                      0 +
+
+= supp η ∩ w0 Σ+ η . This implies
+
+     supp η ∩ w0 (w00 Σ− ∩ Σ+ ) = supp η ∩ wi Σ− ∩ w0 Σ+
+                = supp η ∩ wi Σ− ∩ wi (w00 )−1 Σ+                −      +
+                                                η ⊂ supp η ∩ wi Σ ∩ wi Σ = ∅,
+
+i.e., η is trivial on w0 (w00 N0 (w00 )−1 ∩ N0 )(w0 )−1 . Hence
+                 Z                Z
+    I1,u0 (ϕ) =                                      u0 (ϕ(n1 w0 n2 w00 ))η(n1 )−1 dn2 dn1 .
+                 w0 N0 (w0 )−1 ∩N0   w00 N0 (w00 )−1 ∩N0
+                                                                                         00
+     Define a G-module homomorphism A(σ, λ) : I(σ, λ) → IndG    00
+                                                           P0 (w (σ)⊗e
+                                                                       w λ+ρ0
+                                                                              )
+by                                         Z
+                       (A(σ, λ)ψ)(x) =                            ψ(xnw00 ) dn.
+                                            w00 N0 (w00 )−1 ∩N0
+By a result of Knapp and Stein [KS80], this homomorphism has a meromorphic
+continuation. We have
+                        Z
+            I1,u0 (ψ) =             u0 ((A(σ, λ)ψ)(nw0 ))η(n)−1 dn.
+                             w0 N0 (w0 )−1 ∩N0
+
+Notice that w0 N0 (w0 )−1 ∩ N0 ⊂ Mη . Hence I1,u0 is given by the composition
+              A(σ,λ)       00                  00
+     I(σ, λ) −−−−→ IndG
+                      P0 (w (σ) ⊗ e
+                                    w λ+ρ0
+                                           )
+                                 restriction to Mη         M                      00
+                                −−−−−−−−−−−→ IndMηη ∩P0 (w00 (σ) ⊗ ew λ+ρ0 ) → C.
+444                                      N. Abe
+
+
+Here the last map is given by
+                          Z
+                    ψ 7→                      u0 (ψ(nw0 ))η(n)−1 dn.
+                             w0 N0 w0−1 ∩N0
+
+By (3), this integral is holomorphic. Hence we get (2).
+      To prove (4), we calculate (w00 )−1 Σ− ∩ Σ+ . Since (w00 )−1 ∈ W (Mη ), we have
+(w00 )−1 Σ−     −
+          η ⊂ Σ . Hence (w )
+                             00 −1 −
+                                  Ση ∩ Σ+ = ∅. Then
+
+      (w00 )−1 Σ− ∩ Σ+ = (w00 )−1 (Σ− \ Σ−      +    00 −1
+                                         η ) ∩ Σ = (w )    (w0 )−1 (Σ− \ Σ−
+                                                                          η)∩Σ
+                                                                               +
+
+                      = wi−1 (Σ− \ Σ−      +   +   −1  +   −
+                                    η ) ∩ Σ = Σ \ wi (Σ ∪ Ση ).
+
+Hence hα̌, λi 6∈ Z≥0 for all α ∈ (w00 )−1 Σ− ∩ Σ+ . By an argument of Knapp and
+Stein [KS80], A(σ, µ) is holomorphic at µ = λ if λ satisfies the conditions of (4).
+Hence we get (4).
+
+     In the rest of this section, we denote the Bruhat filtration Ii ⊂ Jη0 (I(σ, λ))
+by Ii (λ). The following result is a corollary of Proposition 4.4.
+
+Lemma 4.5. Let x ∈ Ii0 . Then there exists a distribution xt ∈ Ii (λ + tρ) with
+a meromorphic parameter t such that xt |Ui is a distribution with a holomorphic
+parameter t and (xt |Ui )|t=0 = x. Moreover, for E ∈ U (g), Ex = 0 implies Ext = 0.
+
+Proof. By the definition of Ii0 , we may assume x = E((f ηi−1 ⊗ u0 )δi ) for some
+E ∈ U (Ad(wi )n ∩ n0 ), f ∈ P(Oi ) and u0 ∈ Jw0 −1 η (σ ⊗ eλ+ρ ). By (1) and (2)
+                                                        i
+of the above proposition, ϕ 7→ If,u0 (ϕλ+tρ ) is a distribution with a meromorphic
+parameter t. Moreover, it does not have a pole near t = 0 by (4) of the proposition.
+Let x0t be this distribution. Put xt = Ex0t . By construction, xt is as desired.
+
+    Let C ∞ (K, σ) be the space of σ-valued C ∞ -functions on K. For X ∈ g and
+λ ∈ a∗ , we define an operator D(X, λ) on C ∞ (K, σ) by
+
+                      d
+  (D(X, λ)ϕ)(k) =        (σ ⊗ eλ+ρ )(exp(−H(exp(−tX)k)))ϕ(κ(exp(−tX)k))
+                      dt                                                t=0
+
+for ϕ ∈ C ∞ (K, σ). If we regard I(σ, λ) as a subspace of C ∞ (K, σ), then (Xϕ)(k) =
+(D(X, λ)ϕ)(k) for ϕ ∈ I(σ, λ). It is easy to see that there exist differential operators
+D1 , D2 on ϕ such that D(X, λ+tρ) = D1 +tD2 for all t ∈ C. (The operators D1 , D2
+may depend on X and λ, but do not depend on t.)
+
+Lemma 4.6. Assume that the following conditions hold.
+
+(1) The character η is unitary.
+                            Generalized Jacquet Modules                              445
+
+
+(2) The character η is zero on Ad(wi )n ∩ n0 .
+(3) The module Jw0 −1 η (σ ⊗ eλ+ρ ) is not zero.
+                    i
+
+
+(See Lemma 3.6.) For x ∈ Ii0 there exists a distribution xt ∈ Ii (λ + tρ) with a
+holomorphic parameter t defined near t = 0 such that x0 = x on Ui .
+
+Proof. First we remark that η = η 0 by (2).
+     We argue by induction on i. If i = 1, then x ∈ I10 . Take a distribution
+xt ∈ I1 (λ + tρ) as in Lemma 4.5. Then xt |U1 is holomorphic with respect to t.
+Since supp xt ⊂ O1 , xt |(G/P )\O1 is holomorphic with respect to t. Hence xt is
+holomorphic with respect to t on U1 ∪ ((G/P ) \ O1 ) = G/P as desired.
+     Assume that i > 1. First we prove the following claim: for y ∈ Ii−1 (λ), there
+exists a distribution yt ∈ Ii−1 (λ + tρ) with a holomorphic parameter t defined
+near t = 0 such that y0 = y. Applying the inductive hypothesis to y|Ui−1 , there
+                       (i−1)
+exists a distribution yt     ∈ Ii−1 (λ + tρ) with a holomorphic parameter t de-
+                             (i−1)
+fined near t = 0 such that y0      = y on Ui−1 . Since the supports of both sides
+                 S                            (i−1)        S
+are contained in j≤i−1 N0 wj P/P , we have y0       = y on j≥i−1 N0 wj P/P . Ap-
+                                              (i−1)
+plying the inductive hypothesis to (y − y0        )|Ui−2 , there exists a distribution
+ (i−2)
+yt      ∈ Ii−2 (λ + tρ) with a holomorphic parameter t defined near t = 0 such
+       (i−2)         (i−1)
+that y0      = y − y0      on Ui−2 . Since the supports of both sides are contained
+   S                             (i−1)     (i−2)          S
+in j≤i−2 N0 wj P/P , we have y0        + y0      = y on j≥i−2 N0 wj P/P . Iterating
+                                                                   (j)
+this argument, for j = 1, . . . , i − 1 there exists a distribution yt ∈ Ij (λ + tρ) with
+                                                                      (1)        (i−1)
+a holomorphic parameter t defined near t = 0 such that y = y0 + · · · + y0             on
+G/P . Hence we get the claim.
+       Now we prove the lemma. By Lemma 4.5, there exists a distribution x0t ∈
+Ii (λ + tρ) with a meromorphic parameter t such that x0t |Ui is holomorphic and
+                              P∞
+(x0t |Ui )|t=0 = x. Let x0t = s=−p x(s) ts be the Laurent series of x0t . Now we prove
+                                                               P∞
+the following claim: if there exists a distribution x0t = s=−p x(s) ts ∈ Ii (λ + tρ)
+with a meromorphic parameter t defined near t = 0 such that x0t |Ui is holomorphic
+and (x0t |Ui )|t=0 = x, then there exists xt ∈ Ii (λ + tρ) with a holomorphic param-
+eter t defined near t = 0 such that x0 |Ui = x. We prove the claim by induction
+on p.
+       If p = 0, we have nothing to prove. Assume p > 0. Take E ∈ n0 and define dif-
+ferential operators E0 and E1 by D(E, λ + tρ) = E0 + tE1 . There exists a positive
+integer k such that (E0 + tE1 − η(E))k x0t = 0. Hence (E0 − η(E))k x(−p) = 0. Since
+xt |Ui is holomorphic, supp x(−p) ⊂ j<i N0 wj P/P . Hence x(−p) ∈ Ii−1 (λ). By the
+                                         S
+
+claim in the third paragraph of this proof, there exists x00t ∈ Ii−1 (λ+tρ) with a holo-
+morphic parameter t defined near t = 0 such that x000 = x(−p) . Using the inductive
+hypothesis for x0t − t−p x00t , we get the claim and the assertion of the lemma.
+446                                          N. Abe
+
+
+Theorem 4.7. (1) The module Ii /Ii−1 is non-zero if and only if the following
+   conditions hold:
+      (a) The character η is unitary.
+      (b) The character η is zero on Ad(wi )n ∩ n0 .
+      (c) The module Jw0 −1 η (σ ⊗ eλ+ρ ) is not zero.
+                            i
+
+(2) If Ii /Ii−1 6= 0 then Ii /Ii−1 ≃ Ii0 .
+
+Proof. Assume that conditions (a)–(c) hold. We prove that the homomorphism
+Resi : Ii → Ii0 defined in Section 2 is surjective. Indeed, for x ∈ Ii0 , take xt ∈
+Ii (λ + tρ) as in Lemma 4.6. Then Resi (x0 ) = (x0 )|Ui = x.
+
+
+                                 §5. Twisting functors
+Arkhipov defined the twisting functor for w    e∈W  f [Ark04]. In this section, we define
+a modification of the twisting functor.
+     Let ghα be the root space of α ∈ ∆. Set u0 = α∈∆+ ghα , u0 = α∈∆+ gh−α
+                                                           L                    L
+
+and u0,we = Ad(w)ue 0 ∩ u0 . Let ψ be a character of u0,we . Let {e1 , . . . , el } be a basis
+                                                   L                                L
+of u0,we such that each ei is a root vector and s≤t−1 Ces is an ideal of s≤t Ces
+for each t = 1, . . . , l. Notice that the multiplicative set {(ek − ψ(ek ))n | n ∈ Z≥0 }
+satisfies the Ore condition for k = 1, . . . , l. Then we can consider the localization
+of U (g) with respect to {(ek − ψ(ek ))n | n ∈ Z≥0 }. We denote the resulting algebra
+by U (g)ek −ψ(ek ) . Put Sek −ψ(ek ) = U (g)ek −ψ(ek ) /U (g). Then Sek −ψ(ek ) is a U (g)-
+bimodule.
+
+Proposition 5.1. The U (g)-bimodule structure on
+
+                            Se1 −ψ(e1 ) ⊗U (g) · · · ⊗U (g) Sel −ψ(el )
+
+is independent of the choice of e1 , . . . , el .
+
+     We denote this module by Sw,ψ    e .
+     The proof of this proposition is similar to that of [Ark04, Theorem 2.1.6]. We
+omit it. Every element of Sw,ψ  e    can be written as a sum of elements of the form
+              −(k1 +1)
+(e1 − ψ(e1 ))          ⊗ · · · ⊗ (el − ψ(el ))−(kl +1) E for E ∈ U (g). We denote this
+element by (e1 − ψ(e1 ))−(k1 +1) · · · (el − ψ(el ))−(kl +1) E for short.
+     For any U (g)-module V , we now define a U (g)-module Tw,ψ        e V by Tw,ψe V =
+Sw,ψ
+  e   ⊗U (g) (wV
+              e ). (Recall that wV   e is a g-module twisted by w,      e see Notation.)
+This gives the twisting functor Tw,ψ   e . This is an endo-functor of the category of
+g-modules. If ψ is the trivial representation, Tw,ψ   e   is the twisting functor defined
+by Arkhipov. We put Twe = Tw,0    e where 0 is the trivial representation of u0,w  e.
+                           Generalized Jacquet Modules                               447
+
+
+Remark 5.2. Arkhipov [Ark04] denotes the twisting functor by Θw . We follow
+the notation of Andersen–Lauritzen [AL03].
+
+    We have a natural homomorphism NK (h)/ZK (h) → NK (a0 )/ZK (a0 ) = W .
+
+Lemma 5.3. Let w ∈ W . Then there exists ι(w) ∈ NK (h) such that Ad(ι(w))|a0
+= w and Ad(ι(w))(∆+          +                    0
+                     M0 ) = ∆M0 . If ι(w) and ι(w) both satisfy these conditions,
+                0
+then ι(w) ∈ ι(w) ZK (h).
+
+Proof. Since W = NK (a0 )/ZK (a0 ), there is k ∈ NK (a0 ) such that Ad(k)|a0 = w.
+Then k normalizes M0 . Hence there exists m ∈ M0 such that km normalizes T0 .
+This implies km ∈ NK (A0 T0 ). Take w0 ∈ NM0 (t0 ) such that Ad(kmw0 )(∆+      M0 ) =
+∆+
+ M0  and  put  ι(w) = kmw  0
+                             . Then ι(w) satisfies the conditions of the lemma.
+    Assume that ι(w) ∈ NK (h) and ι(w)0 ∈ NK (h) satisfy these conditions. Put
+w1 = ι(w)−1 ι(w)0 ∈ NK (h). Then Ad(w1 )|a0 = id, so w1 ∈ NK (a0 ) = M0 . Hence
+w1 gives an element of the Weyl group of M0 . Consequently, Ad(w1 )(∆+            +
+                                                                         M0 ) = ∆M0 .
+                                                 0
+Hence w1 centralizes h. Therefore, ι(w) ∈ ι(w) ZK (h).
+
+     The correspondence w 7→ ι(w) gives a map ι : W → NK (h)/ZK (h). By the
+characterization of ι(w), this map is injective. Since the group NK (h)/ZK (h) is
+a subgroup of W f , we can regard W as a subgroup of W   f . Hence we can define
+the twisting functor Tι(w),ψ for w ∈ W and the character ψ of Ad(w)n0 ∩ n0 . For
+simplicity, we write w instead of ι(w). (We regard W as a subgroup of Wf via ι.)
+
+Lemma 5.4. Let e be a nilpotent element of g, X ∈ g and k ∈ Z≥0 . For c ∈ C
+we have the following equation in U (g)e−c :
+                               ∞        
+                    −(k+1)
+                              X    n+k
+           X(e − c)        =                (e − c)−(n+k+1) ad(e)n (X).
+                              n=0
+                                      k
+
+Proof. We prove the lemma by induction on k. If k = 0, the statement is well-
+known. Assume that k > 0. Then
+                   ∞
+                   X
+X(e − c)−(k+1) =       (e − c)−(k0 +1) ad(e)k0 (X)(e − c)−k
+                   k0 =0
+                    ∞ X  ∞                
+                   X            k1 + k − 1
+                =                            (e − c)−(k0 +k1 +k+1) ad(e)k0 +k1 (X)
+                                   k−1
+                  k0 =0 k1 =0
+                   ∞ X   n  0          
+                  X           l +k−1
+                =                         (e − c)−(n+k+1) ad(e)n (X)
+                  n=0 l0 =0
+                                 k − 1
+                   ∞           
+                  X      n+k
+                =                 (e − c)−(n+k+1) ad(e)n (X).
+                  n=0
+                            k
+448                                            N. Abe
+
+
+                                  §6. The module Ii /Ii−1
+Put Ji = U (g) ⊗U (p) Jw0 −1 η (σ ⊗ eλ+ρ ), where n acts on Jw0 −1 η (σ ⊗ eλ+ρ ) trivially.
+                          i                                     i
+In this section, we prove the following theorem.
+
+Theorem 6.1. Assume that Ii /Ii−1 6= 0. Then Ii /Ii−1 ≃ Twi ,η Ji .
+
+     Notice that u0,wi = Ad(wi )n ∩ n0 since wi (∆+                     +
+                                                               M ) ⊂ ∆ . In this section we
+fix i ∈ {1, . . . , l} and a basis {e1 , . . . , el } of u0,wi such that each vector es is a
+                       L                                L
+root vector and          s≤t−1 Ces is an ideal of          s≤t Ces . Let αs be the restricted
+root corresponding to es . As in Section 3, for k = (k1 , . . . , kl ) ∈ Zl≥0 we denote
+ad(el )kl · · · ad(e1 )k1 by ad(e)k and ((−x1 )k1 /k1 !) · · · ((−xl )kl /kl !) by fk .
+
+Lemma 6.2. We have
+                t
+                                         Es ∈ U (g), fs ∈ P(Oi ),
+               X                                                   
+           0                    −1   0
+          Ii =     δi (Es , fs ηi , us )                              .
+                                         u0s ∈ Jw0 −1 η (σ ⊗ eλ+ρ )
+                          s=1                                   i
+
+Proof. By Lemma 3.3,
+                                               X
+                          E((f ⊗ u0 )δi ) =            δi (ad(e)k E, f fk , u0 )
+                                              k∈Zl≥0
+
+for E ∈ U (g), f ∈ P(Oi )ηi−1 and u0 ∈ σ 0 . Hence, the left hand side in the statement
+is a subset of the right hand side. Define fk0 ∈ P(Oi ) by fk0 = (xk11 /k1 !) · · · (xkl l /kl !).
+By a similar calculation to the proof of Lemma 3.3, we have
+                                     X
+                    δi (E, f, u0 ) =    (ad(e)k E)(((f fk0 ) ⊗ u0 )δi ).
+                                      k∈Zl≥0
+
+This implies that the right hand side is contained in the left hand side.
+
+     By the definition of the twisting functor and the Poincaré–Birkhoff–Witt the-
+orem, we have the lemma below. For k = (k1 , . . . , kl ) ∈ Zl put (e − η(e))k = (e1 −
+η(e1 ))k1 · · · (el − η(el ))kl ∈ Swi ,η . Set 1 = (1, . . . , 1) ∈ Zl . By multiplication from
+the right, the subspace k∈Zl C(e − η(e))−(k+1) ⊂ Swi ,η is a U (Ad(wi )n ∩ n0 )-
+                               P
+                                    ≥0
+submodule.
+
+Lemma 6.3. Let V be a p-module. Then
+    X                   
+        C(e − η(e))−(k+1) ⊗ U (Ad(wi )n ∩ n0 ) ⊗ wi V
+       k∈Zl≥0
+                 X                        
+            ≃             C(e − η(e))−(k+1) ⊗U (Ad(wi )n∩n0 ) U (g) ⊗U (Ad(wi )p) wi V
+                 k∈Zl≥0
+
+            ≃ Twi ,η (U (g) ⊗U (p) V ).
+                                Generalized Jacquet Modules                             449
+
+
+The second isomorphism is given by E ⊗ F ⊗ v 7→ EF ⊗ (1 ⊗ v). (Notice that
+EF ∈ Swi ,η .)
+
+Proof of Theorem 6.1. By Lemmas 6.2 and 3.2, we have an isomorphism of vector
+spaces
+
+           Ii0 ≃ P(Oi ) ⊗U (Ad(wi )n∩n0 ) U (g) ⊗U (Ad(wi )p) wi Jw0 −1 η (σ ⊗ eλ+ρ )
+                                                                     i
+
+                     0                  0
+given by δi (E, f, u ) 7→ f ⊗ E ⊗ u .
+     Notice that u0,wi = Ad(wi )n ∩ n0 since wi ∈ W (M ). By Lemma 6.3,
+                            X                   
+            Twi ,η (Ji ) ≃      C(e − η(e))−(k+1) ⊗U (Ad(wi )n∩n0 ) U (g)
+                             k∈Zl≥0
+
+                            ⊗U (Ad(wi )p) wi Jw0 −1 η (σ ⊗ eλ+ρ ).
+                                                i
+
+                             −(k+1)
+       P
+Here     k∈Zl≥0 C(e−η(e))              is an Ad(wi )n∩n0 -stable subspace of Swi ,η . Hence,
+we can define a C-vector space isomorphism Φ : Twi ,η (Ji ) → Ii0 by
+
+                   Φ((e − η(e))−(k+1) ⊗ E ⊗ u0 ) = δi (E, fk ηi−1 , u0 ).
+
+We now prove that Φ is a g-homomorphism. Fix X ∈ g. We will prove that
+
+        Φ(X((e − η(e))−(k+1) ⊗ E ⊗ u0 )) = XΦ((e − η(e))−(k+1) ⊗ E ⊗ u0 ).
+
+By Lemma 5.4,
+
+     X((e − η(e))−(k+1) ⊗ E ⊗ u0 )
+         X p1 + k1  pl + kl 
+      =                 ···        (e − η(e))−(k+p+1) ⊗ (ad(e)p X)E ⊗ u0 .
+                 k1           kl
+           ps ≥0
+
+where p = (p1 , . . . , pl ). Hence,
+
+     Φ(X((e − η(e))−(k+1) ⊗ E ⊗ u0 ))
+                 X                     (−x1 )k1 +p1     (−xl )kl +pl −1 0
+                                                                           
+              =      δi (ad(e)p X)E,                 ···               ηi , u .
+                                          k1 !p1 !         kl !pl !
+                    ps ≥0
+
+By Lemma 3.3,
+
+       XΦ((e − η(e))−(k+1) ⊗ E ⊗ u0 ) = Xδi (E, fk ηi−1 , u0 )
+                                         X
+                                      =       δi ((ad(e)p X)E, fk fp ηi−1 , u0 ).
+                                                p∈Zl≥0
+
+Hence the conclusion follows.
+450                                           N. Abe
+
+
+                               §7. The module Jη∗ (I(σ, λ))
+Now we investigate the module Jη∗ (I(σ, λ)). For a finite-length moderate growth
+Fréchet representation V of G, define a g-module J(V ) by
+
+                        J(V ) = ( lim (VK-finite /nk0 VK-finite ))a-finite .
+                                  ←−
+                                   k→∞
+
+This is also called the Jacquet module of V [Cas80]. Define OP0 0 to be the full
+subcategory of finitely generated g-modules V satisfying the following conditions:
+
+(1) The action of p0 is locally finite. (In particular, the action of n0 is locally
+    nilpotent.)
+(2) The module V is Z(g)-finite.
+(3) The group M0 acts on V and its differential coincides with the action of m0 ⊂ g.
+(4) For ν ∈ a∗0 let Vν be the generalized a0 -weight space with weight ν. Then
+        L
+    V = ν∈a∗ Vν and dim Vν < ∞.
+                0
+
+We define OP0 similarly. We write OP0 0 ,G to emphasize the group G. Then for a
+               0
+finite-length Fréchet representation V of G we have J(V ) ∈ OP0 and J ∗ (V ) ∈ OP0 0 .
+                                                                 0
+For a U (g)-module V , put D0 (V ) = (V ∗ )h-finite and C(V ) = (D0 (V ))∗ . The char-
+acter η : n0 → C defines an algebra homomorphism U (n0 ) → C by the univer-
+sality of the universal enveloping algebra. Let Ker η be the kernel of this algebra
+homomorphism and put Γη (V ) = {v ∈ V | (Ker η)k v = 0 for some k}. Then
+Jη∗ (V ) = Γη ((VK−finite )∗ ) by Remark 2.2. We will prove the following proposition.
+
+Proposition 7.1. Let V be a finite-length moderate growth Fréchet representation
+of G. Then Jη∗ (V ) ≃ Γη (J(V )∗ ) ≃ Γη (C(J ∗ (V ))).
+
+    From this proposition, Theorem 6.1 and the automatic continuity theo-
+rem [Wal83, Theorem 4.8], we get the structure of Jη∗ (I(σ, λ)).
+    Proposition 7.1 was proved by Matumoto [Mat90, Theorem 4.9.2] when supp η
+= Π. We deduce the general case from his theorem. To do this, we need some
+lemmas. We use the following well-known properties (see Wallach’s book [Wal88]):
+
+Proposition 7.2. Let V be a finite-length moderate growth Fréchet representation
+of G.
+
+(1) D0 (J ∗ (V )) ≃ J(V ).
+(2) V /nk0 V ≃ J(V )/nk0 J(V ).
+(3) The functor Γη ◦ C from OP0 0 or OP0 to the category of g-modules is exact.
+                                                 0
+
+(4) D0 (OP0 0 ) ⊂ OP0 and D0 (OP0 ) ⊂ OP0 0 . If V ∈ OP0 0 or V ∈ OP0 , then D0 D0 V ≃ V .
+                    0                0                                     0
+                              Generalized Jacquet Modules                                 451
+
+
+Lemma 7.3. Let c be a nilpotent Lie algebra and ψ its character. Denote the
+corresponding C-algebra homomorphism U (c) → C again by ψ, and its kernel by
+Ker ψ. Let V be a c-module and c1 , c2 subalgebras such that c = c1 ⊕ c2 and c2 is
+an ideal of c. Set ψi = ψ|U (ci ) . Then
+    [                                 [
+       {v ∈ V | (Ker ψ)k v = 0} = {v ∈ V | (Ker ψ1 )k v = 0, (Ker ψ2 )l v = 0}.
+     k                                k,l
+
+Proof. Replacing V with V ⊗ (−ψ), we may assume ψ is trivial. By the same proof
+                                                                               0
+as in Remark 2.2, if ck1 v0 = 0, cl2 v0 = 0, then there exists k 0 such that ck v0 = 0.
+Apply this to v0 = 1 ∈ V0 = U (c)/(U (c)ck1 + U (c)cl2 ). Then there exists k 0 such
+       0
+that ck v0 = 0.
+     Take v such that ck1 v = 0, cl2 v = 0. Then there exists a homomorphism
+                                        0
+V0 → V such that v0 7→ v. Hence ck v = 0. Therefore,
+                                                                 0
+                    {v ∈ V | ck1 v = 0, cl2 v = 0} ⊂ {v ∈ V | ck v = 0}.
+On the other hand,
+                    {v ∈ V | ck v = 0} ⊂ {v ∈ V | ck1 v = 0, ck2 v = 0}.
+This implies the lemma.
+
+     From the above lemma, we get the lemma below. Recall that pη = mη ⊕aη ⊕nη
+is the complexification of the Lie algebra of the parabolic subgroup corresponding
+to supp η (Section 4).
+
+Lemma 7.4. Denote the C-algebra homomorphism U (n0 ) → C corresponding to
+η again by η. Put η0 = η|U (mη ∩n0 ) . Then for any g-module V , we have
+                           [
+                 Γη (V ) = {v ∈ V | nlη v = 0, (Ker η0 )k v = 0}.
+                               k,l
+
+Proof of Proposition 7.1. The second isomorphism follows from the definition of
+C, D0 and Proposition 7.2(1).
+     We will prove Jη∗ (V ) ≃ Γη (J(V )∗ ). If supp η = Π, this was proved by Matu-
+moto [Mat90, Theorem 4.9.2].
+     Put I = VK-finite . Then I is a Harish-Chandra module. For a U (g)-module V0 ,
+put Q(V0 ) = (limk V0 /nk0 V0 )a0 -finite . For a U (mη ⊕ aη )-module V1 , put QMη (V1 ) =
+               ←−
+(limk V1 /(mη ∩ n0 )k V1 )(m ∩ a0 )-finite . Let η0 : U (mη ∩ n0 ) → C be the restriction of η
+ ←−
+to U (mη ∩ n0 ). Since I/nlη I is a Harish-Chandra module of mη ⊕ aη , by the result
+of Matumoto we have Γη0 ((I/nlη I)∗ ) = Γη0 (QMη (I/nlη I)∗ ). Therefore,
+
+      {v ∈ (I/nlη I)∗ | (Ker η0 )k v = 0} = {v ∈ QMη (I/nlη I)∗ | (Ker η0 )k v = 0}
+
+for all k ∈ Z≥0 .
+452                                         N. Abe
+
+
+     We will prove QMη (I/nlη I) ≃ Q(I)/nlη Q(I). It is sufficient to show that
+D0 (QMη (I/nlη I)) ≃ D0 (Q(I)/nlη Q(I)). By Proposition 7.2(1),
+
+          D0 (QMη (I/nlη I)) ≃ {v ∈ (I/nlη I)∗ | (mη ∩ n0 )k v = 0 for some k}
+                              ≃ {v ∈ I ∗ | nlη v = 0, (mη ∩ n0 )k v = 0 for some k}
+                              = {v ∈ I ∗ | nlη v = 0, nk0 v = 0 for some k}.
+
+Using Proposition 7.2(1) again, we obtain
+
+                        {v ∈ I ∗ | nk0 v = 0 for some k} ≃ D0 (Q(I)).
+
+Hence
+                      D0 (QMη (I/nlη I)) ≃ {v ∈ D0 (Q(I)) | nlη v = 0}.
+By its definition, D0 is left exact. Hence we have an exact sequence
+
+                   0 → D0 (Q(I)/nlη Q(I)) → D0 (Q(I)) → D0 (nlη Q(I)).
+
+Therefore, {v ∈ D0 (Q(I)) | nlη v = 0} ≃ D0 (Q(I)/nlη Q(I)). Hence QMη (I/nlη I) ≃
+Q(I)/nlη Q(I). This implies
+
+      {v ∈ (I/nlη I)∗ | (Ker η0 )k v = 0} ≃ {v ∈ (Q(I)/nlη Q(I))∗ | (Ker η0 )k v = 0}.
+
+Hence
+
+      {v ∈ I ∗ | nlη v = 0, (Ker η0 )k v = 0} ≃ {v ∈ Q(I)∗ | nlη v = 0, (Ker η0 )k v = 0}.
+
+Therefore, by the previous lemma, we have
+
+                                    Γη (I ∗ ) ≃ Γη (Q(I)∗ ).
+
+By the definition and Remark 2.2, Q(I) = J(V ) and Γη (I ∗ ) = Jη∗ (I).
+
+      Combining Theorem 6.1, Proposition 7.1 and the automatic continuity theo-
+rem [Wal83, Theorem 4.8], we have the following theorem. Let Ii be the Bruhat
+filtration of J 0 (I(σ, λ)) ≃ J ∗ (I(σ, λ)). Put Iei = Γη (C(Ii )) ⊂ Γη (C(J ∗ (I(σ, λ)))) ≃
+Jη∗ (I(σ, λ)).
+
+Theorem 7.5. The filtration 0 = Ie1 ⊂ · · · ⊂ Ier = Jη∗ (I(σ, λ)) satisfies Iei /Ig
+                                                                                  i−1 ≃
+Γη (C(Twi (U (g) ⊗U (p) J ∗ (σ ⊗ eλ+ρ )))).
+
+Proof. This follows from Theorem 6.1 and Propositions 7.2 and 7.1.
+                              Generalized Jacquet Modules                            453
+
+
+                                §8. Whittaker vectors
+We now study the space of Whittaker vectors of I(σ, λ)0 and (I(σ, λ)K-finite )∗
+(Definition 3.9) using the Bruhat filtration.
+     First, we consider Whη (I(σ, λ)0 ). To calculate its dimension, we calculate
+dim Whη (Ii /Ii−1 ). The idea is to use the Harish-Chandra isomorphism. To ex-
+plain the idea, recall a proof of the following fact: the Verma module has a unique
+highest weight if its infinitesimal character is generic. (Here, for a g-module V , we
+     e ∈ h∗ a highest weight of V if λ
+call λ                                 e is the weight of a vector in V killed by the
+nilpotent radical of the Borel subalgebra.) The proof is the following. Let λ e be the
+infinitesimal character of the Verma module and assume that the set of weights
+of the Verma module is λ    e + Z≤0 ∆. Then by the Harish-Chandra isomorphism,
+each highest weight of the Verma module has the form w(      eλe + ρe) − ρe. Therefore,
+weλ − λ ∈ Z∆. Since λ is generic, w
+  e    e               e             e = 1. We use an analogous proof. To do it, we
+decompose the Harish-Chandra homomorphism, using the following lemma.
+
+Lemma 8.1. If Ii /Ii−1 6= 0, then lη ∩ Ad(wi )n ⊂ n0 .
+
+Proof. By Lemma 3.6, the restriction of η to Ad(wi )n ∩ n0 is trivial. This is equiv-
+                                                                             −
+alent to supp η ∩ wi (Σ+ \ Σ+      +                        −           −
+                            M ) ∩ Σ = ∅. Thus, (− supp η ∩ Σ ) ∩ wi (Σ \ ΣM ) = ∅,
+so (lη ∩ n0 ) ∩ Ad(wi )n = 0.
+
+    For i such that Ii /Ii−1 6= 0, we define γ1 to γ4 to be the first projections with
+respect to the corresponding decompositions below:
+
+γ1 : U (g) = U (lη ) ⊕ (nη U (g) + U (g)nη ) → U (lη ),
+γ2 : U (lη ) = U (lη ∩ Ad(wi )p) ⊕ U (lη ) Ker η|lη ∩Ad(wi )n → U (lη ∩ Ad(wi )p),
+γ3 : U (lη ∩ Ad(wi )p) = U (lη ∩ Ad(wi )l) ⊕ (lη ∩ Ad(wi )n)U (lη ∩ Ad(wi )p)
+                                                                     → U (lη ∩ Ad(wi )l),
+γ4 : U (lη ∩ Ad(wi )l) = U (h) ⊕ ((u0 ∩ lη ∩ Ad(wi )l)U (lη ∩ Ad(wi )l)
+                                       → U (lη ∩ Ad(wi )l)(lη ∩ Ad(wi )l ∩ u0 )) → U (h).
+
+To define γ2 , we must check lη ∩ Ad(wi )n ⊂ n0 . This follows from Ii /Ii−1 6= 0
+and the previous lemma. Then the restriction of γ4 ◦ γ3 ◦ γ2 ◦ γ1 to Z(g) is the
+(non-shifted) Harish-Chandra homomorphism. If x ∈ Whη (Ii /Ii−1 ) then Ex =
+γ2 γ1 (E)x for E ∈ Z(g).
+
+Lemma 8.2. Let V be a U (g)-module with infinitesimal character λ,   e and χ a
+character of Z(g) such that z ∈ Z(g) acts by χ(z) on V . Let v ∈ V \ {0} and
+µ ∈ a∗ be such that (γ3 γ2 γ1 (z) − χ(z))v = 0 and Hv = (wi µ + ρ0 )(H)v for all
+z ∈ Z(g) and H ∈ Ad(wi )a. Then there exists w e∈W f such that w
+                                                               eλ|
+                                                                 e a = µ.
+454                                            N. Abe
+
+
+Proof. Put Z = γ3 γ2 γ1 (Z(g))U (Ad(wi )a). By assumption, there exists a character
+χ0 of Z such that zv = χ0 (z)v for all z ∈ Z. By a theorem of Harish-Chandra,
+γ4 |Z is injective and finite. Hence there exists λf1 ∈ h∗ such that λ f1 ◦ γ4 = χ0 where
+we denote the algebra homomorphism U (h) → C corresponding to λ            f1 again by λ f1 .
+Since V has infinitesimal character λ, we have λ1 ∈ W λ + ρe. Since γ4 is trivial on
+                                        e           f     f  e
+U (Ad(wi )a), λ f1 |Ad(w )a = (wi µ+ρ0 )|Ad(w )a . The restriction of ρe to a0 is ρ0 . Hence
+                         i                   i
+
+ρe|Ad(wi )a = ρ0 |Ad(wi )a . Then for some w
+                                           e∈W   f we have wi µ|Ad(w )a = w
+                                                                         i
+                                                                                eλ|
+                                                                                  e Ad(w )a ,
+                                                                                         i
+
+proving the lemma.
+
+Lemma 8.3. Let X1 , . . . , Xn ∈ g, f1 ∈ C ∞ (Oi ), f2 ∈ C ∞ (Ui ), u0 ∈ (σ ⊗ eλ+ρ )0 .
+Assume that R(Ad(wi )−1 Xs )(f2 ) = 0 for all s = 1, . . . , n. Then
+
+                    δi (X1 · · · Xn , f1 f2 , u0 ) = δi (X1 · · · Xn , f1 , u0 )f2 .
+
+Proof. Put E = X1 · · · Xn . By assumption and Leibniz’s rule, we have
+
+          f2 (nwi )(R(Ad(wi )−1 E)ϕ)(nwi ) = (R(Ad(wi )−1 E)(ϕf2 ))(nwi ).
+
+Hence, by definition, for ϕ ∈ Cc∞ (Ui , L), we have
+                           Z
+                  0
+ hδi (E, f1 f2 , u ), ϕi =         f1 (nwi )f2 (nwi )(u0 (R(Ad(wi )−1 E)ϕ)(nwi )) dn
+                           wi N wi−1 ∩N0
+                          Z
+                      =                    f1 (nwi )(u0 (R(Ad(wi )−1 E)(ϕf2 ))(nwi )) dn
+                           wi N wi−1 ∩N0
+
+                      = hδi (E, f1 , u0 ), f2 ϕi = hδi (E, f1 , u0 )f2 , ϕi,
+
+and the lemma follows.
+
+    Recall that the C ∞ -function ηi on Oi is defined by ηi (nwi P/P ) = η(n) for
+n ∈ wi N wi−1 ∩ N0 . For ν ∈ a∗ put
+                                                                               
+                
+                X                        Fs ∈ U (Ad(wi )n ∩ n0 ), hs ∈ P(Oi ), 
+                                                                                
+       V (ν) =        δi (Fs , hs , vs0 ) vs0 ∈ Jw0 −1 η (σ ⊗ eλ+ρ ),             .
+                                                    i
+                                              −1
+                
+                 s                                                             
+                                          (wi (wt hs + wt Fs ))|a = ν
+                                                                                
+
+Here, wt hs is the a0 -weight of hs with respect to Di (see page 430) and wt Fs
+is the a0 -weight of Fs with respect to the adjoint action. We have no weight in
+Ii /Ii−1 . The spaces V (ν) play the role of weight spaces.
+
+Remark 8.4. By Lemma 3.2(1), we have
+                                                                     
+              
+              X                      Fs ∈ U (Ad(wi )n), hs ∈ P(Oi ), 
+                                                                      
+      V (ν) =     δi (Fs , hs , vs0 ) vs0 ∈ Jw0 −1 η (σ ⊗ eλ+ρ ),       .
+                                                i
+                                          −1
+              
+               s                                                     
+                                      (wi (wt hs + wt Fs ))|a = ν
+                                                                      
+                                   Generalized Jacquet Modules                                     455
+
+
+Lemma 8.5. Let X ∈ U (g) be an a0 -weight vector. Then
+                                 XV (ν) ⊂ V (ν + wi−1 wt(X)|a ).
+Proof. We may assume X ∈ g. Let δi (E, f, u0 ) ∈ V (ν). By Lemma 3.3, we have
+                                  X
+                Xδi (E, f, u0 ) =    δi ((ad(e)k X)E, f fk , u0 ).
+                                             k∈Zl≥0
+
+Assume ad(e)k X ∈ Ad(wi )p. Then
+                δi ((ad(e)k X)E, f fk , u0 ) = δi (E, f fk , Ad(wi )−1 ((ad(e)k X))u0 ).
+If ad(e)k (X) ∈ Ad(wi )n, then this is 0. If ad(e)k (X) ∈ Ad(wi )l, then we
+have wi−1 wt(ad(e)k X)|a = 0. Hence wi−1 wt(X)|a = wi−1 wt(fk )|a . Therefore,
+wi−1 (wt(E) + wt(f fk ))|a = ν + wi−1 wt(X)|a .
+     If ad(e)k (X) ∈ Ad(wi )n, then (ad(e)k X)E ∈ Ad(wi )n. We have
+                 wi−1 (wt(ad(e)k X)E + wt f fk ) = wi−1 (wt E + wt f + wt X).
+This implies the lemma.
+Lemma 8.6. Define ηei ∈ C ∞ (Ui ) by ηei (nn0 wi P/P ) = ηi (n) for n ∈ wi N wi−1 ∩N0
+and n0 ∈ wi N wi−1 ∩ N0 . Let X ∈ U (g). Assume that X is an a0 -weight vector.
+For δi (E, f, u0 ) ∈ V (ν), we have
+      Xδi (E, f ηi−1 , u0 ) − (Xδi (E, f, u0 ))ηei −1 ∈   V (ν 0 + wi−1 wt X|a )ηei −1 .
+                                                        X
+
+                                                             ν 0 >ν
+
+Here, wt X is the a0 -weight of X with respect to the adjoint action.
+Proof. Fix a basis {e1 , . . . , el } of u0,wi such that each es is a root vector and
+L                                  L
+  s≤t−1 Ces is an ideal of             s≤t Ces . Let αs be the restricted root of es . As in
+Section 3, for k = (k1 , . . . , kl ) ∈ Zl≥0 we denote ad(el )kl · · · ad(e1 )k1 by ad(e)k and
+((−x1 )k1 /k1 !) · · · ((−xl )kl /kl !) by fk . By Lemma 3.3,
+                                            X
+                 Xδi (E, f ηi−1 , u0 ) =          δi ((ad(e)k X)E, f fk ηi−1 , u0 ).
+                                             k∈Zl≥0
+
+          (p)                                (p)                                (p)
+Take ak ∈ U (Ad(wi )n ∩ n0 ), bk ∈ U (Ad(wi )n ∩ n0 ) and ck ∈ U (Ad(wi )p)
+                       P (p) (p) (p)                          (p)    (p)
+such that (ad(e)k X)E = p ak bk ck and wt((ad(e)k X)E) = wt ak + wt bk +
+    (p)
+wt ck . Then
+                                                   (p) (p) (p)
+                                         X
+δi ((ad(e)k X)E, f fk ηi−1 , u0 ) =           δi (ak bk ck , f fk ηi−1 , u0 )
+                                         p
+                                                   (p)       (p)                             (p)
+                                         X
+                                     =        δi (bk , Ri0 ((ak )∨ )(f fk ηi−1 ), Ad(wi )−1 (ck )u0 ).
+                                         p
+456                                                             N. Abe
+
+                                                                             (p)
+By the Leibniz rule, there is a finite subset Ak ⊂ {(a0 , a00 ) ∈ U (Ad(wi )n ∩ n0 )2 |
+                     (p)
+wt a0 + wt a00 = wt ak , a00 6∈ C} such that
+             (p)               (p)                                   (p)                                        (p)
+       δi (bk , Ri0 ((ak )∨ )(f fk ηi−1 ) − Ri0 ((ak )∨ )(f fk )ηi−1 , Ad(wi )−1 ck u0 )
+                                          (p)                                               (p)
+                           X
+                      =              δi (bk , Ri0 (a0 )(f fk )Ri0 (a00 )(ηi−1 ), Ad(wi )−1 ck u0 )
+                                             (p)
+                                (a0 ,a00 )∈Ak
+                                                                    (p)                                               (p)
+                                     X
+                           =                       −η(a00 )δi (bk , Ri0 (a0 )(f fk )ηi−1 , Ad(wi )−1 ck u0 ).
+                                             (p)
+                                (a0 ,a00 )∈Ak
+
+By the definition of ηei , we have R(Ad(wi )−1 X 0 )ηei = 0 for X 0 ∈ Ad(wi )n ∩ n0 .
+Hence by Lemma 8.3,
+                   (p)                                    (p)                (p)                          (p)
+            δi (bk , f 0 ηi−1 , Ad(wi )−1 (ck )u0 ) = δi (bk , f 0 , Ad(wi )−1 (ck )u0 )ηei −1
+
+for all f 0 ∈ P(Oi ). Thus
+             (p)               (p)                                         (p)
+       δi (bk , Ri0 ((ak )∨ )(f fk ηi−1 ), Ad(wi )−1 ck u0 )
+                                       (p)                (p)                                (p)
+                             − δi (bk , Ri0 ((ak )∨ )(f fk ), Ad(wi )−1 ck u0 )ηei −1
+                                                       (p)                              (p)
+                                          −η(a00 )δi (bk , Ri0 (a0 )(f fk ), Ad(wi )−1 ck u0 )ηei −1 .
+                                 X
+                           =
+                                             (p)
+                                (a0 ,a00 )∈Ak
+
+    By the Poincaré–Birkhoff–Witt theorem, we have a decomposition U (Ad(wi )p)
+                                                                             (p)
+= U (Ad(wi )p)(Ad(wi )n) ⊕ U (Ad(wi )l). Hence we may assume that ck ∈
+                           (p)                   (p)
+U (Ad(wi )p)(Ad(wi )n) or ck ∈ U (Ad(wi )l). If ck ∈ U (Ad(wi )p)(Ad(wi )n) then
+       −1 (p) 0                     0          λ+ρ                  (p)
+Ad(wi ) ck u = 0 since n acts on Jw−1 (σ ⊗ e       ) trivially. If ck ∈ U (Ad(wi )l)
+                                                                i
+                         (p)
+then wi−1 wt ck |a = 0. Hence
+                         (p)
+       wi−1 (wt bk + wt(Ri0 (a0 )(f fk )))|a
+                                                    (p)             (p)
+                                = wi−1 (wt ck + wt bk + wt a0 + wt f + wt fk )|a
+                                                    (p)             (p)            (p)
+                                = wi−1 (wt ak + wt bk + wt ck + wt f + wt fk − wt a00 )|a
+                                = wi−1 (wt((ad(e)k X)E) + wt f + wt fk − wt a00 )|a
+                                = wi−1 (wt X + wt E + wt f − wt a00 )|a
+                                = ν + wi−1 (wt X − wt a00 )|a > ν + wi−1 wt X|a .
+So we have
+      (p)            (p)                                            (p)
+δi (bk , Ri0 ((ak )∨ )(f fk ηi−1 ), Ad(wi )−1 ck u0 )
+             (p)               (p)                                   (p)
+  − δi (bk , Ri0 ((ak )∨ )(f fk ), Ad(wi )−1 ck u0 )ηei −1 ∈                                      V (ν 0 + wi−1 wt X|a )ηei −1 .
+                                                                                         X
+
+                                                                                         ν 0 >ν
+                                  Generalized Jacquet Modules                                                     457
+
+
+Therefore,
+
+                                        V (ν 0 + wi−1 wt X|a )ηei −1
+                                  X
+     Xδi (E, f ηi−1 , u0 ) +
+                               ν 0 >ν
+                            (p)            (p)                                      (p)
+                        δi (bk , Ri0 ((ak )∨ )(f fk ), Ad(wi )−1 (ck )u0 )ηei −1
+                  X
+              ∈
+                  k,p
+                            (p) (p) (p)
+                        δi (ak bk ck , f fk , u0 )ηei −1 +                      V (ν 0 + wi−1 wt X|a )ηei −1
+                  X                                                     X
+              =
+                  k,p                                                  ν 0 >ν
+                                                                 −1
+                                                                                   V (ν 0 + wi−1 wt X|a )ηei −1
+                  X                                                       X
+                                  k                       0
+              =         δi (ad(e) (X)E, f fk , u )ηei                 +
+                   k                                                      ν 0 >ν
+                                           −1
+                                                              V (ν + wi−1 wt X|a )ηei −1 .
+                                                     X
+                                   0                              0
+              = (Xδi (E, f, u ))ηei              +
+                                                     ν 0 >ν
+
+Proposition 8.7. Let µ    e ∈ (h ∩ m)∗ be the infinitesimal character of σ. Assume
+that Ii /Ii−1 6= 0 and for all w
+                               e∈Wf,
+                                                     −1 +
+                  λ − w(λ
+                      e +µe)|a 6∈ Z≤0 ((Σ+ \ Σ+
+                                              M ) ∩ wi Σ )|a \ {0}.
+
+Then
+               Whη (Ii0 ) = {(ηi−1 ⊗ u0 )δi | u0 ∈ Whw−1 η ((σ ⊗ eλ+ρ )0 )}.
+                                                         i
+                   P                 −1   0           0
+Proof. Let x =        s δi (Es , fs ηi , us ) ∈ Whη (Ii ) where Es ∈ U (Ad(wi )n ∩ n0 ),
+fs ∈ P(Oi ) and u0s ∈ Jw0 −1 η (σ ⊗ eλ+ρ ). By Lemma 3.5, we have (X − η(X))x =
+                             i
+P                       −1     0
+  s δi (Es , L(X)(fs )ηi , us ) for X ∈ Ad(wi )n ∩ n0 . Hence, we may assume fs = 1.
+     Let z ∈ Z(g). Since Jη0 (I(σ, λ)) has infinitesimal character −(λ+ µ    e), Ii0 has the
+same character. Let χ(z) be a complex number such that z acts by χ(z) on Ii0 . Take
+Es and u0s such that Es are a0 -weight vectors and {Es } is linearly independent.
+Let ν = min{wi−1 wt Es |a }s .
+     Since γ2 γ1 (z) − γ3 γ2 γ1 (z) ∈ (Ad(wi )n)U (Ad(wi )p), we have
+
+                                                           V (ν 0 )ηei −1
+                                                     X
+                        γ2 γ1 (z)x − γ3 γ2 γ1 (z)x ∈
+                                                                      ν 0 >ν
+
+by Lemmas 8.5 and 8.6. By Lemma 8.6,
+                                                     
+                                     δi (Es , 1, u0s ) ηei −1 +   V (ν 0 )ηei −1 .
+                                 X                              X
+    γ3 γ2 γ1 (z)x ∈ γ3 γ2 γ1 (z)
+                                         wi−1 wt Es |a =ν                                    ν 0 >ν
+
+Therefore,
+
+     χ(z)x = zx = γ2 γ1 (z)x
+                                                                              
+                                                              δi (Es , 1, u0s ) ηei −1 +   V (ν 0 )ηei −1 .
+                                                 X                                       X
+               ∈ γ3 γ2 γ1 (z)
+                                        wi−1 wt Es |a =ν                                    ν 0 >ν
+458                                               N. Abe
+
+
+By Lemma 8.6 (X = 1), we have
+
+                            δi (Es , 1, u0s )ηei −1 +   V (ν 0 )ηei −1 .
+                     X                                X
+             x∈
+                      wi−1 wt Es |a =ν                                 ν 0 >ν
+
+
+Hence
+                                                                         
+                                                                                ηei −1 ∈            V (ν 0 )ηei −1 .
+                                         X                                                 X
+        (χ(z) − γ3 γ2 γ1 (z))                          δi (Es , 1, u0s )
+                                    wi−1 wt Es |a =ν                                       ν 0 >ν
+
+
+By Lemma 8.5, the left hand side is in V (ν)ηei −1 . Hence
+
+                           (χ(z) − γ3 γ2 γ1 (z))δi (Es , 1, u0s ) = 0
+
+for all s such that wi−1 wt Es |a = ν. By the same calculation as in the proof of
+Lemma 2.8, Hδi (Es , 1, u0s ) = (−wi λ+wt Es +ρ0 )(H)δi (Es , 1, u0s ) for H ∈ Ad(wi )a.
+By Lemma 8.2, there exists w      e ∈ W f such that −w(λ      e +µ   e)|Ad(wi )a = −wi λ +
+                      −1
+wt Es . Then λ − wi w(λ   e +µ e)|a = wi−1 wt Es |a ∈ Z≤0 ((Σ+ \ Σ+             −1 +
+                                                                        M ) ∩ wi Σ )|a . By
+                −1
+assumption, wi wt Es |a = 0, i.e., Es ∈ C. Hence, we may assume that x has the
+form x = δi (1, ηi−1 , u0 ) + s≥2 δi (Es , ηi−1 , u0s ) where Es 6∈ C for all s ≥ 2.
+                             P
+
+     Take X ∈ n0 ∩ Ad(wi )m. Then by Lemmas 3.5 and 8.6,
+
+    0 = (X − η(X))x ∈ δi (1, 1, (Ad(wi )−1 X − η(X))u0 )ηei −1 +             V (ν 0 )ηei −1 .
+                                                                        X
+
+                                                                                             ν 0 >0
+
+Therefore, δi (1, 1, (Ad(wi )−1 X − η(X))u0 ) = 0. Hence u0 ∈ Whw−1 η ((σ ⊗ eλ+ρ )0 ).
+                                                                                                i
+This implies that x − δi (1, ηi−1 , u0 ) ∈ Whη (Ii0 ). If x − δi (1, ηi−1 , u0 ) 6= 0, then
+min{wi−1 wt Es |a }s≥2 = 0 by the above argument. This is a contradiction.
+
+Theorem 8.8. Assume that for all w ∈ W (M ) with w(Σ+ \ Σ+
+                                                         M ) ∩ supp η = ∅,
+the following two conditions hold:
+
+(a) hα̌, λ + νi 6∈ Z≤0 for each exponent ν of σ and α ∈ Σ+ \ w−1 (Σ+ ∪ Σ−
+                                                                        η ).
+                               +    +     −1 +
+(b) λ − w(λ
+          e +µ   e)|a ∈
+                      / Z≤0 ((Σ \ Σ ) ∩ w Σ )|a \ {0} for all w
+                                             M                e ∈ W , where µ
+                                                                   f         e is
+      the infinitesimal character of σ.
+
+Moreover, assume that η is unitary. Then
+                                    X
+  dim Whη (I(σ, λ)0 ) =                                                    dim Whw−1 η ((σ ⊗ eλ+ρ )0 ).
+                            w∈W (M ), w(Σ+ \Σ+
+                                             M )∩supp η=∅
+
+
+
+Remark 8.9. We have w(Σ+ \ Σ+  M ) ∩ supp η = ∅ if and only if η is trivial on
+    −1
+wN w ∩ N0 . About this condition, see Theorem 4.7.
+                                   Generalized Jacquet Modules                                           459
+
+
+Proof of Theorem 8.8. By the exact sequence 0 → Ii−1 → Ii → Ii /Ii−1 → 0,
+we have 0 → Whη (Ii−1 ) → Whη (Ii ) → Whη (Ii /Ii−1 ). By Proposition 8.7, it is
+sufficient to prove that the last map Whη (Ii ) → Whη (Ii /Ii−1 ) is surjective.
+     Take x ∈ Whη (Ii0 ) ≃ Whη (Ii /Ii−1 ). Then x is (ηi−1 ⊗ u0 )δi for some u0 ∈
+Whw−1 η (σ ⊗ eλ+ρ ) by Proposition 8.7. By Lemma 4.5, there exists a distribution
+      i
+xt ∈ Ii (λ + tρ) with a meromorphic parameter t such that xt |Ui is holomorphic
+and (xt |Ui )|t=0 = x. Moreover, (X − η(X))xt = 0 for X ∈ n0 . By Proposition 4.4
+and (a), the distribution xt is holomorphic at t = 0. (See the proof of Lemma 4.5.)
+Hence x0 |Ui = x, so Whη (Ii ) → Whη (Ii /Ii−1 ) is surjective.
+
+     Next we consider the module Whη ((I(σ, λ)K-finite )∗ ).
+
+Lemma 8.10. Let V be an object of the category OP0 0 . Then C(H 0 (nη , V )) =
+H 0 (nη , C(V )) where H 0 (nη , V ) = {v ∈ V | nη v = 0} is the 0-th nη -cohomology.
+
+Proof. This follows from (we use Proposition 7.2(4))
+
+      H 0 (nη , C(V )) = H 0 (nη , D0 (V )∗ ) = (D0 (V )/nη D0 (V ))∗
+                        = CD0 (D0 (V )/nη D0 (V )) = C(H 0 (nη , D0 (V )∗ )h-finite )
+                        = C(H 0 (nη , D0 D0 (V ))) = C(H 0 (nη , V )).
+
+     By Proposition 7.1, we have
+
+                     Whη ((I(σ, λ)K-finite )∗ ) = Whη (C(J ∗ (I(σ, λ)))).
+
+By the above lemma,
+
+             Whη (C(J ∗ (I(σ, λ)))) = Whη|lη ∩n0 (H 0 (nη , C(J ∗ (I(σ, λ)))))
+                                          = Whη|lη ∩n0 (C(H 0 (nη , J ∗ (I(σ, λ))))).
+
+Since η|lη ∩n0 is nondegenerate, a theorem of Lynch [Lyn79] shows that the dimen-
+sion of the above space is determined by the character of H 0 (nη , J ∗ (I(σ, λ))). To
+calculate H 0 (nη , J ∗ (I(σ, λ))), we use the following lemma.
+
+Lemma 8.11. Let e1 , . . . , el be a basis of Ad(wi )n ∩ n0 such that each es is a root
+            L                             L
+vector and    s≤t−1 Ces is an ideal of       s≤t Ces . In Swi ,0 , where 0 is the trivial
+representation of Ad(wi )n ∩ n0 , we have the following formulas:
+(1) For all t = 1, . . . , l,
+                                −(kt +1) −(kt+1 +1)        −(k +1)
+          et (e−1       −1
+               1 · · · et−1 et          et+1        · · · el l )
+                                                           −1 −kt    −(k     +1)          −(kl +1)
+                                               = e−1
+                                                  1 · · · et−1 et et+1 t+1         · · · el          .
+460                                                   N. Abe
+
+
+(2) Fix t ∈ {1, . . . , l} such that et ∈ nη . Assume that ks = 0 for all s < t such that
+    es ∈ nη . Then
+               −(k1 +1)          −(kl +1)        −(k1 +1)        −(k         +1) −kt −(kt +1)        −(k +1)
+        et (e1            · · · el          ) = e1          . . . et−1 t−1      et et+1       . . . el l .
+
+(3) X(e−1       −1      −1       −1
+       1 · · · el ) = (e1 · · · el )X for X ∈ Ad(wi )m ∩ n0 .
+
+Proof. Let αs be the restricted root corresponding to es .
+    (1) It is sufficient to prove the equality et (e−1           −1
+                                                        1 · · · eL
+                                                                              −1     −1
+                                                                 t−1 ) = (e1 · · · et−1 )et in
+                                      Lt−1                          t
+Se1 ⊗U (g) · · · ⊗U (g) Set−1 . Since s=1 Ces is an ideal of s=1 Ces , we have
+                                                          −(p +1)          −(p   +1)
+                                                      M
+         et (e−1         −1        −1       −1
+                1 · · · et−1 ) − (e1 · · · et−1 )et ∈   Ce1 1       · · · et−1t−1 .
+                                                               ps ≥0
+
+The a0 -weight of the left hand side is −α1 − · · · − αt−1 + αt . However, the set of
+a0 -weights of the right hand side is {−(p1 + 1)α1 − · · · − (pt−1 + 1)αt−1 | ps ∈ Z≥0 }.
+Hence each a0 -weight appearing in the right hand side is less than that of the left
+hand side. This implies et (e−1       −1        −1       −1
+                             1 . . . et−1 ) − (e1 . . . et−1 )et = 0.
+                                       −(k +1)         −(k       +1)             −(k +1)        −(k         +1)
+    (2) We will prove et (e1 1           · · · et−1 t−1 ) = (e1 1                          . . . et−1 t−1         )et in
+Se1 ⊗U (g) · · · ⊗U (g) Set−1 . As in the proof of (1), we have
+          −(k1 +1)           −(k      +1)         −(k1 +1)         −(k        +1)
+      et (e1         · · · et−1 t−1         ) − (e1          · · · et−1 t−1 )et
+                                                                             −(p +1)        −(p   +1)
+                                                                      M
+                                                                    ∈      Ce1 1     · · · et−1t−1 .
+                                                                       ps ≥0
+                                             P
+The aη -weight of the left hand side is es ∈nη , s<t −αs + αt . However, the set of
+                                           P
+aη -weights of the right hand side is { es ∈nη , s<t −(ps + 1)αs | ps ∈ Z≥0 }. Hence
+each aη -weight appearing in the right hand side is less than that of the left hand
+side. This implies the assertion.
+     (3) We may assume X is a restricted root vector. Let α be the restricted root
+corresponding to X. Since X normalizes Ad(wi )n ∩ n0 , we have
+                                                       −(p +1)        −(p +1)
+                                                 M
+           X(e−1         −1      −1       −1
+                1 · · · el ) − (e1 · · · el )X ∈    Ce1 1      · · · el l .
+                                                                ps ≥0
+
+Then X(e−1           −1         −1      −1
+            1 · · · el ) − (e1 · · · el )X has the a0 -weight −(α1 + · · · + αs ) + α.
+             −(p1 +1)        −(pl +1)
+However, e1           · · · el        has the a0 -weight −((p1 + 1)α1 + · · · + (pl + 1)αl ).
+If −((p1 + 1)α1 + · · · + (pl + 1)αl ) = −(α1 + · · · + αs ) + α, then ((p1 + 1)α1 + · · · +
+(pl + 1)αl )|Ad(wi )a = (α1 + · · · + αl )|Ad(wi )a . Hence p1 = · · · = pl = 0. Therefore,
+α = 0, a contradiction. Hence X(e−1                −1      −1       −1
+                                          1 · · · el ) − (e1 · · · el )X = 0.
+
+Lemma 8.12. Let e1 , . . . , el be a basis of Ad(wi )n ∩ n0 such that each es is a
+                 L                             L
+root vector and    s≤t−1 Ces is an ideal of      s≤t Ces . Let V be a U (m ⊕ a)-
+representation. Regard V as a p-representation by nV = 0. By Lemma 6.3,
+                                 Generalized Jacquet Modules                                461
+
+                        L          −(k +1)        −(k +1)
+Twi (U (g)⊗U (p) V ) ≃ ( ks ≥0 Ce1 1       · · · el l )⊗U (Ad(wi )n∩n0 )⊗wi V . Then
+{v ∈ e−1        −1                             −1      −1     0
+       1 · · · el ⊗ 1 ⊗ wi V | nη v = 0} = e1 · · · el ⊗ 1 ⊗ H (Ad(wi )m ∩ nη , wi V ).
+
+Proof. Take v = e−1        −1            0
+                  1 · · · el ⊗ 1 ⊗ v0 ∈ H (nη , Twi (U (g) ⊗U (p) V )). Then for X ∈
+                              −1    −1
+Ad(wi )m ∩ nη we have X(e1 · · · el ⊗ 1 ⊗ v0 ) = 0. By Lemma 8.11, we have
+e−1       −1
+ 1 · · · el ⊗ 1 ⊗ Xv0 = 0. Hence Xv0 = 0.
+
+      By the definition of the Harish-Chandra homomorphism, we get the following.
+Lemma 8.13. Let q be a parabolic subalgebra of g containing h ⊕ u0 . Take the
+Levi decomposition lq ⊕ uq of q such that h ⊂ lq . Let W          g  lq ⊂ W be the Weyl
+                                                                            f
+group of lq , and V a g-module with infinitesimal character µ      e. Put V 0 = H 0 (uq , V )
+                                                                0                       0
+and ρfuq (H) = (1/2) Tr ad(H)|uq for H ∈ h. Then V is lq -stable and V                     =
+                0                      0
+L
+   w∈
+   e Wgl \W
+          f  (V   )  eµ−ρg
+                    [we  uq ]
+                              where (V   ) eµ−ρg
+                                          [we  uq ]
+                                                    is the maximal l q -submodule whose   in-
+         q
+                                                                                 00
+finitesimal character is weeµ − ρf uq . In particular, for every lq -submodule V    of V 0 ,
+all highest weights of V 0 /V 00 belong to {weeµ − ρe | w
+                                                        e∈W f }.
+
+      The following lemma is well-known.
+Lemma 8.14. Let V ∈ OP0 0 . Assume that V has infinitesimal character λ e ∈ h∗ .
+Then all h-weights appearing in V belong to {w
+                                             eλe − ρe − α | w f , α ∈ Z≥0 ∆+ }.
+                                                            e∈W
+    Take a filtration Iei ⊂ Jη∗ (I(σ, λ)) as in Theorem 7.5. Now we determine the
+dimension of the space of Whittaker vectors of Iei /Igi−1 under some conditions.
+
+Lemma 8.15. Let µ                                                        e) −
+                 e be the infinitesimal character of σ. Assume that (λ + µ
+w(λ
+e +µe) 6∈ Z∆ for all w
+                     e ∈ W \ WM . Then
+                         f    g
+
+      dim Whη (Twi (U (g) ⊗U (p) J ∗ (σ ⊗ eλ+ρ ))) = dim Whw−1 η ((σM ∩ K-finite )∗ ).
+                                                                  i
+
+                                        ∗       λ+ρ
+Proof. Put V = Twi (U (g) ⊗U (p) J (σ ⊗ e       )). Let e1 , . . . , el be a basis of Ad(wi )n
+                      L                        L
+∩ n0 such that s≤t−1 Ces is an ideal of s≤t Ces . Moreover, assume that each
+es is a root vector. For k = (k1 , . . . , kl ) ∈ Zl , put ek = ek11 · · · ekl l . Set 1 =
+(1, . . . , 1) ∈ Zl . Then
+                       M
+                V =        Ce−(k+1) ⊗ U (Ad(wi )n ∩ n0 ) ⊗ wi J ∗ (σ ⊗ eλ+ρ ).
+                      k∈Zl≥0
+
+Put
+             M
+   V0 =            Ce−(k+1) ⊗ U (Ad(wi )n ∩ n0 ∩ mη ) ⊗ H 0 (m ∩ nη , wi J ∗ (σ ⊗ eλ+ρ ))
+             k∈A
+
+where A = {(k1 , . . . , kl ) ∈ Zl≥0 | if es ∈ nη then ki = 0}. It is easy to see that V 0
+is mη ⊕ aη -stable. By Lemma 8.11, V 0 ⊂ H 0 (nη , V ). We first prove that V 0 =
+H 0 (nη , V ).
+462                                      N. Abe
+
+
+     It is sufficient to prove that there exists no highest weight vector in
+H (nη , V )/V 0 . Let v ∈ H 0 (nη , V ) be such that (mη ∩ u)v ∈ V 0 .
+  0
+
+     First, we prove that v ∈ e−1 ⊗ U (Ad(wi )n ∩ n0 ) ⊗ wi J ∗ (σ ⊗ eλ+ρ ) + V 0 . Take
+yk ∈ U (Ad(wi )n ∩ n0 ) ⊗ wi J ∗ (σ ⊗ eλ+ρ ) such that v = k e−(k+1) ⊗ yk . We prove
+                                                            P
+
+that if kt 6= 0 and et ∈ nη then yk = 0 by induction on t where k = (k1 , . . . , kl ).
+Put 1t = (δst )1≤s≤l ∈ Zl (δst is Kronecker’s delta). By inductive hypothesis, for
+s < t such that es ∈ nη , if yk 6= 0 then ks = 0. By Lemma 8.11(2), we have
+et v = k∈Zl e−(k+1)+1t ⊗ yk . Since v ∈ H 0 (nη , V ), we have et v = 0. Hence if
+       P
+             ≥0
+
+e−(k+1)+1t 6= 0 then yk = 0. Since e−(k+1)+1t = 0 is equivalent to kt = 0, kt 6= 0
+implies yk = 0.
+      We now prove that if kt 6= 0 then e−(k+1) ⊗ yk ∈ V 0 by induction on t. If
+et ∈ nη then this claim is already proved. We may assume that et ∈ mη . Hence
+et V 0 ⊂ V 0 . By inductive hypothesis, if ks 6= 0 for some s < t then e−(k+1) ⊗yk ∈ V 0 .
+Then et v ∈ k∈Zl e−(k+1)+1t ⊗ yk + V 0 by Lemma 8.11(1). Since et v ∈ V 0 , we
+                P
+                     ≥0
+
+have k∈Zl e−(k+1)+1t ⊗ yk ∈ V 0 . By the definition of V 0 , if e−(k+1)+1t 6= 0 then
+       P
+            ≥0
+
+e−(k+1) ⊗ yk ∈ V 0 . Notice that e−(k+1)+1t 6= 0 if and only if kt 6= 0. Hence we get
+the claim.
+      We now prove v ∈ V 0 . We may assume that v is a weight vector with re-
+spect to h. We can take w   e ∈ Wf such that −w(λe +µ     e) − ρe is the h-weight of v
+                                                       ∗
+                                                            ⊗ eλ+ρ ) has infinitesimal
+                               P
+by Lemma 8.13. Put ρf   M  =     α∈∆M+ (1/2)α. Since J   (σ
+character −(e µ + λ + ρ), all h-weights appearing in J ∗ (σ ⊗ eλ+ρ ) are contained in
+                                                                                    ∗
+{−w(ee µ + λ + ρ) − ρfM +α | w e∈W  g M , α ∈ Z∆M } by Lemma 8.14. Since ρ ∈ a ,
+we have wρ  e = ρ for we ∈ WM . Hence −wρ
+                            g              e − ρf M = −ρ − ρf    M = −e ρ. Notice that
+wi ρe − ρe ∈ Z∆. Therefore all h-weights appearing in V belong to
+
+− wi W
+     g    µ + λ) − wi ρe + wi Z∆M + Z≥0 (wi ∆− ∩ ∆− ) − Z≥1 (wi ∆− ∩ ∆+ )
+       M (e
+
+                                                          ⊂ −wi W
+                                                                g    µ + λ) − ρe + Z∆
+                                                                  M (e
+
+                                         f0 ∈ W
+by Lemma 6.3. This implies that for some w       gM , we have w(e
+                                                                           f0 (λ+e
+                                                                e µ +λ)−wi w      µ)
+∈ Z∆. By assumption we have w     e ∈ wi Wg M  .  This  implies  (wt v)(Ad(wi )H) =
+             −1
+−(λ(H) + wi ρe(H)) for all H ∈ a where wt v is the h-weight of v.
+    Take Ep ∈ U (Ad(wi )n ∩ n0 ) and xp ∈ wi J ∗ (σ ⊗ eλ+ρ ) such that v ∈ p e−1 ⊗
+                                                                           P
+
+Ep ⊗xp +V 0 . We may assume that Ep and xp are h-weight vectors. We denote their
+h-weights by wt Ep and wt xp . Fix H ∈ a. Then α(H) = 0 for all α ∈ ∆M . Since
+wt xp ∈ −wi (Wg M (e
+                   µ+λ+ρ)−ρf M +Z∆M ), (wt xp )(Ad(wi )H) = −(λ+ρ)(H). Hence
+
+   (wt v)(Ad(wi )H) = (wt(e−1 ) + wt(Ep ) + wt(xp ))(Ad(wi )(H))
+                      = (wt(e−1 )(Ad(wi )H) + (wt Ep )(Ad(wi )H) − (λ + ρ)(H).
+                                 Generalized Jacquet Modules                                                 463
+
+
+We calculate wt(e−1 )(Ad(wi )H). By definition,
+
+                 wt(e−1 )(Ad(wi )H) = − Tr ad(Ad(wi )H)|Ad(wi )n∩n0 .
+
+Since Ad(wi )n ∩ n0 = Ad(wi )n0 ∩ n0 , we have
+
+    Tr ad(Ad(wi )H)|Ad(wi )n∩n0 = Tr ad(Ad(wi )H)|Ad(wi )n0 ∩n0
+                                                                        ρ + wi−1 ρe)(H).
+                                        = Tr ad(H)|Ad(wi )−1 n0 ∩n0 = (−e
+
+Since H ∈ a, ρe(H) = ρ(H). Hence
+
+              (wt v)(Ad(wi )H) = (wt Ep )(Ad(wi )H) − (λ + wi−1 ρe)(H).
+
+We have already proved that (wt v)(Ad(wi )H) = −(λ + wi−1 ρe)(H). Therefore we
+get (wt Ep )(Ad(wi )H) = 0 for all H ∈ a. Since Ep ∈ U (Ad(wi )n), this implies
+Ep ∈ C, i.e., there exist v 0 ∈ e−1 ⊗ 1 ⊗ wi J ∗ (σ ⊗ eλ+ρ ) and v 00 ∈ V 0 such that
+v = v 0 + v 00 . Therefore nη (v 0 ) = nη (v − v 00 ) = 0. Hence v 0 ∈ V 0 by Lemma 8.12.
+Therefore H 0 (nη , V ) = V 0 .
+     We now prove the lemma. For an m0 ⊕ a0 -module τ and a subalgebra c of g
+containing m0 ⊕ a0 , put Mc (τ ) = U (c) ⊗U (c∩p0 ) (τ ⊗ ρ0 ) where c ∩ n0 acts on τ ⊗ ρ0
+trivially and ρ0 (H) = (1/2)(Tr(ad(H)|c∩n0 )) for H ∈ a0 .
+     We give some notation and facts about OP0 0 . All facts are well-known. For
+e ∈ h∗ such that λ|
+λ                   e m ∩h is a regular dominant integral, let σ             e be the finite-
+                        0                                             M0 A0 ,λ
+dimensional representation of M0 A0 with infinitesimal character λ. Let L0 be a Levi
+                                                                         e
+sugbgoup of a parabolic subgroup such that M0 A0 ⊂ L0 . Let ch V0 be the character
+of V0 ∈ OP0 0 ∩L0 ,L0 and K0 (OP0 0 ∩L0 ,L0 ) the Grothendieck group of OP0 0 ∩L0 ,L0 . Then
+we can define ch V0 for V0 ∈ K0 (OP0 0 ∩L0 ,L0 ) (namely, ch is additive) and ch V0 =
+ch V1 if and only if V0 = V1 for V0 , V1 ∈ K0 (OP0 0 ∩L0 ,L0 ). A basis of K0 (OP0 ∩L0 ,L0 ) is
+                                                                                  0
+given by {Ml (σM0 A0 ,λe )}. Let P 00 be a parabolic subgroup of L0 containing P0 ∩ L0 ,
+L00 its Levi subgroup and n00 the nilpotent radical of the Lie algebra of P 00 . Then
+for V0 ∈ OP0 0 ∩L0 ,L0 , we have H 0 (n00 , V0 ) ∈ OP0 0 ∩L00 ,L00 .
+     By Remark 2.5, Ad(wi )(m ∩ p0 ) = Ad(wi )m ∩ p0 ⊂ Ad(wi )m ∩ pη . There-
+fore, m ∩ p0 ⊂ m ∩ Ad(wi )−1 pη . Hence m ∩ Ad(wi )−1 pη is a parabolic subalgebra
+of m. Therefore, H 0 (Ad(wi )−1 nη ∩m, J ∗ (σ⊗eλ+ρ )) ∈ OP0 ∩M ∩w−1 M w ,M ∩w−1 M w .
+                                                                 0           i       η   i           i   η    i
+Recall that we have a functor wi . (It twists the action of g by wi .) Since
+wi (P0 ∩ M ∩ wi−1 Mη wi )wi−1 = P0 ∩ wi M wi−1 ∩ Mη (Remark 2.5), we deduce
+that wi (OP0 ∩M ∩w−1 M w ,M ∩w−1 M w ) = OP0 ∩w M w−1 ∩M ,w M w−1 ∩M . (This fol-
+             0       i   η   i      i     η   i      0   i   i       η   i       i           η
+lows from the definition.) Therefore,
+
+        H 0 (nη ∩ Ad(wi )m, wi J ∗ (σ ⊗ eλ+ρ )) ∈ OP0 ∩w M w−1 ∩M ,w M w−1 ∩M .
+                                                         0   i   i       η       i       i       η
+464                                          N. Abe
+
+
+Hence we can take cλe such that
+                                                     X
+ch D0 H 0 (nη ∩ Ad(wi )m, wi J ∗ (σ ⊗ eλ+ρ )) =            cλe ch M(mη ∩Ad(wi )m)+a0 (σM0 A0 ,λe ).
+                                                       λ
+                                                       e
+
+Then it is straightforward to prove ch D0 V 0 =
+                                                 P
+                                                   e cλ
+                                                   λ  e ch Mmη ⊕aη (σM0 A0 ,λ
+                                                                            e ). By
+                                                            ∗
+a result of Lynch [Lyn79], the functor X 7→ Whη|mη ∩n0 (X ) from the category
+OP0 ∩M ,M to the category of vector spaces is exact. Therefore,
+      0    η   η
+
+                                        X
+           dim Whη|mη ∩n0 (C(V 0 )) =       cλe dim Whη|mη ∩n0 (Mmη ⊕aη (σM0 A0 ,λe )∗ ).
+                                        λ
+                                        e
+
+Lynch also proved dim Whη|mη ∩n0 (Mmη (σM0 A0 ,λe )∗ ) = dim σM0 A0 ,λe . Therefore, by
+Lemma 8.10 and V 0 = H 0 (nη , V ),
+                                                                       0
+          dim Whη (Iei /Ig
+                         i−1 ) = dim Whη (C(V )) = dim Whη|mη ∩n0 (H (nη , C(V )))
+                                                            X
+                               = dim Whη|mη ∩n0 (C(V 0 )) =   cλe dim σM0 A0 ,λe .
+                                                                 λ
+                                                                 e
+
+By the same argument,
+X                       X
+   cλe dim σM0 A0 ,λe =   cλe dim Whη|mη ∩Ad(wi )m∩n0 (M(mη ∩Ad(wi )m)+a0 (σM0 A0 ,λe )∗ )
+ λ
+ e                         λ
+                           e
+
+                      = dim Whη|mη ∩Ad(wi )m∩n0 (CH 0 (nη ∩ Ad(wi )m, wi J ∗ (σ ⊗ eλ+ρ )))
+                      = dim Whη|Ad(wi )m∩n0 (C(wi J ∗ (σ ⊗ eλ+ρ )))
+                      = dim Whw−1 η (C(J ∗ (σ ⊗ eλ+ρ )))
+                                  i
+
+                      = dim Whw−1 η ((σM ∩ K-finite )∗ ).
+                                  i
+
+
+This implies the conclusion.
+
+Theorem 8.16. Let µ  e be an infinitesimal character of σ. Assume that (λ + µ  e) −
+w(λ
+e +µ e) 6∈ Z∆ for all w
+                      e∈W  f\W   g M . Then
+                                        X
+                                ∗
+     dim Whη ((I(σ, λ)K-finite ) ) =         dim Whw−1 η ((σM ∩ K-finite )∗ ).
+                                            w∈W (M )
+
+Proof. Let Ii be the Bruhat filtration of J 0 (I(σ, λ)) = J ∗ (I(σ, λ)). Since all
+h-weights appearing in Ii /Ii−1 ≃ Twi (U (g) ⊗U (p) J ∗ (σ ⊗ eλ+ρ )) belong to
+{−wi w(λ
+      e +µ e) − ρe + α | w
+                         e∈Wg M , α ∈ ∆}, we have
+
+                          wt(Ii /Ii−1 ) ∩ (wt(Ij /Ij−1 ) + Z∆) = ∅
+
+if i 6= j, where wt(Ii /Ii−1 ) is the set of h-weights in Ii /Ii−1 . Therefore, the ex-
+act sequence 0 → Ii−1 → Ii → Ii /Ii−1 → 0 splits by the block decomposition
+                              Generalized Jacquet Modules                                465
+
+
+of OP0 0 . Hence Jη∗ (I(σ, λ)) = i Γη (C(Twi (U (g) ⊗U (p) J ∗ (σ ⊗ eλ+ρ )))). Therefore,
+                                L
+
+the conclusion follows from Lemma 8.15.
+    Finally we study the case where σ is finite-dimensional. Then m ∩ n0 acts on σ
+as nilpotent operators. Therefore, Whw−1 η (σ ∗ ) 6= 0 if and only if wi−1 η = 0 on
+                                        i
+m ∩ n0 .
+Definition 8.17. Let Θ, Θ1 , Θ2 be subsets of Π.
+(1) Put W (Θ) = {w ∈ W | w(Θ) ⊂ Σ+ } and ΣΘ = ZΘ ∩ Σ.
+(2) Put W (Θ1 , Θ2 ) = {w ∈ W (Θ1 ) ∩ W (Θ2 )−1 | w(ΣΘ1 ) ∩ ΣΘ2 = ∅}.
+(3) Let WΘ be the Weyl group of ΣΘ .
+Lemma 8.18. Let Θ be the subset of Π corresponding to P .
+(1) #W (supp η, Θ) = #{w ∈ W (M ) | w(Σ+ ) ∩ Σ+
+                                              η = ∅}.
+(2) #W (supp η, Θ) × #Wsupp η = #{w ∈ W (M ) | supp η ∩ w(Σ+
+                                                           M ) = ∅}.
+
+Proof. (1) Put W = {w ∈ W (M ) | w(Σ+ ) ∩ Σ+               η = ∅}. Let wη,0 be the longest
+Weyl element of WMη . We will prove that the map W → W (supp η, Θ) defined by
+w 7→ (wη,0 w)−1 is well-defined and bijective.
+     To prove that the map is well-defined, let w ∈ W. The equality w(Σ+ )∩Σ+           η =∅
+                 −1     +        −1      +        +                  −1
+implies (wη,0 w) (Ση ) = w (−Ση ) ⊂ Σ . Hence (wη,0 w) ∈ W (supp η). More-
+over, w(Σ+           +             +       +                         +
+            M ) ⊂ Σ and w(Σ ) ∩ Ση = ∅ imply that w(ΣM ) ⊂ Σ ∩ (Σ \ Ση ) =
+                                                                             +           +
+                                 +                                            −1
+Σ+ \ Σ+                                   +      +      +
+        η . Hence (wη,0 w)(ΣM ) ⊂ Σ \ Ση ⊂ Σ . We have (wη,0 w)                   ∈ W (Θ)−1 .
+              +        +      +                            +            +
+Finally w(ΣM ) ⊂ Σ \ Ση implies w(ΣM ) = w(ΣM ) ∪ (−w(ΣM )) ⊂ Σ \ Ση . Hence
+(wη,0 w)−1 Ση ∩ ΣM = w−1 Ση ∩ ΣM = ∅.
+     Assume that (wη,0 w)−1 ∈ W (supp η, Θ). From (wη,0 w)−1 (Σ+                        +
+                                                                               η ) ⊂ Σ , we
+        −1    −                               −                       −
+have w (Ση ) ⊂ Σ . Hence Ση = −Ση ⊂ −w(Σ ) = w(Σ ). Thus w(Σ ) ∩ Σ+
+                       +             +                      +                         +
+                                                                                            η
+= ∅. Since (wη,0 w)−1 Ση ∩ ΣM = ∅ we have w(ΣM ) ∩ Ση = ∅. As (wη,0 w)(Σ+                  M)
+                                                             +        −1                −
+⊂ Σ+ and w(Σ+ ) ∩ Σ+                                                       +
+                           η = ∅, it follows that w(ΣM ) ⊂ wη,0 (Σ ) ∩ (Σ \ Ση ) =
+    +     +       −             −         +     +
+((Σ \ Ση ) ∪ Ση ) ∩ (Σ \ Ση ) = (Σ \ Ση ). Consequently, w ∈ W (M ).
+     (2) Put W = {w ∈ W (M ) | supp η ∩ w(Σ+                    M ) = ∅}. Define a map
+W (supp η, Θ) × Wsupp η → W by (w1 , w2 ) 7→ w2 w1−1 . This map is injective
+since W (supp η, Θ) ⊂ W (supp η). We prove that it is well-defined and surjec-
+tive. Since w1 ∈ W (supp η, Θ) ⊂ W (M )−1 , w1−1 (Σ+                      −1    +
+                                                               M ) = w1 (ΣM ) ∩ Σ . As
+                                                                                        +
+                                    −1    +        +                   +     +      +
+w1 (Ση ) ∩ ΣM = ∅, we have w1 (ΣM ) ∩ Σ ⊂ (Σ \ Ση ) ∩ Σ = Σ \ Ση . There-
+fore w2 w1−1 (Σ+           +      +
+                M ) ⊂ Σ \ Ση , so the map is well-defined. Next let w ∈ W. Let
+w1 ∈ W (supp η)−1 and w2 ∈ Wsupp η be such that w = w2 w1−1 . Then w1−1 (Σ+             M) =
+w2−1 w(Σ+ M ) ⊂  w −1
+                   2  (Σ +
+                            \ Σ +
+                                η ) =  Σ +
+                                           \ Σ +
+                                               η  ⊂  Σ +
+                                                         . Hence w 1 ∈  W (M  )−1
+                                                                                  . Moreover,
+w1−1 (Σ+         +       +              −1
+       M ) ⊂ Σ \ Ση implies w1 (ΣM ) ⊂ Σ \ Ση . Hence Ση ∩ w1 (ΣM ) = ∅.
+                                                                                −1
+
+Therefore, w1 Ση ∩ ΣM = ∅. This implies w1 ∈ W (supp η, Θ).
+466                                      N. Abe
+
+
+Lemma 8.19. Assume that σ is irreducible and finite-dimensional. Let µ      e be the
+highest weight of σ and V the irreducible finite-dimensional representation of M0 A0
+with highest weight λ + µe. Then Wh0 (σ ∗ ) ≃ V ∗ as M0 A0 -modules. In particular,
+           0
+dim Wh0 (σ ) = dim V .
+
+Proof. Let w
+           eM,0 be the longest element of W  g M . Then both sides have highest
+weight −weM,0 (e
+               µ + λ) and the spaces of highest weight vectors are 1-dimensional.
+
+
+    As a corollary to Theorems 8.8 and 8.16, we have the following theorem an-
+                                     ∗
+                                                     P
+                              M ∈ h by ρf
+nounced by T. Oshima. Define ρf            M = (1/2)   α∈∆+ α.       M
+
+
+Theorem 8.20. Assume that σ is the irreducible finite-dimensional representa-
+tion of M with highest weight νe. Let dimM0 (λ + νe) be the dimension of the finite-
+dimensional irreducible representation of M0 A0 with highest weight λ + νe.
+(1) Assume that for all w ∈ W such that w(Σ+ \ Σ+
+                                                M ) ∩ supp η = ∅ the following
+    two conditions hold:
+      (a) hα̌, λ + w0 νei 6∈ Z≤0 for all α ∈ Σ+ \ w−1 (Σ+    +
+                                                        M ∪ Ση ).
+      (b) λ − w(λ
+              e + νe + ρf     / Z≤0 ((Σ+ \ Σ+
+                        M )|a ∈             M) ∩ w
+                                                   −1 +
+                                                     Σ )|a \ {0} for all w
+                                                                         e∈W
+                                                                           f.
+
+      Then
+             dim Whη (I(σ, λ)0 ) = #W (supp η, Θ) × (dimM0 (λ + νe)).
+(2) Assume that (λ + νe) − w(λ
+                           e + νe) 6∈ ∆ for all w
+                                                e∈Wf\W  gM . Then
+
+       dim Whη ((I(σ, λ)K-finite )∗ ) = #W (supp η, Θ) × #Wsupp η × dimM0 (λ + νe).
+
+Proof. Recall that Whw−1 η (σ ∗ ) 6= 0 if and only if w−1 η = 0 on m ∩ n0 . This is
+equivalent to supp η ∩ w(Σ+
+                          M ) = ∅.
+    (1) By Theorem 8.8, we have
+                                    X
+      Whη (I(σ, λ)0 ) =                            dim Whw−1 η ((σ ⊗ eλ+ρ )0 ).
+                         w∈W (M ), w(Σ+ \Σ+
+                                          M )∩supp η=∅
+
+
+Since σ is finite-dimensional, (σ ⊗eλ+ρ )0 = (σ ⊗eλ+ρ )∗ . Then by the above remark,
+Whw−1 η ((σ ⊗ eλ+ρ )∗ ) 6= 0 if and only if supp η ∩ wi (Σ+M ) = ∅. Moreover, if supp η ∩
+wi (Σ+
+     M ) =   ∅, then dim Wh  η ((σ ⊗ e λ+ρ ∗
+                                          )  ) = dim Wh  0 ((σ ⊗ eλ+ρ )∗ ) = dimM0 (λ + νe)
+by Lemma 8.19. Hence we get
+
+      dim Whη (I(σ, λ)0 ) × dimM0 (λ + νe)
+             = #{w ∈ W (M ) | w(Σ \ Σ+                    +
+                                     M ) ∩ supp η = ∅, w(ΣM ) ∩ supp η = ∅}
+             = #{w ∈ W (M ) | w(Σ+ ) ∩ supp η = ∅} × dimM0 (λ + νe).
+                           Generalized Jacquet Modules                          467
+
+
+By the definition of Σ+              +                               +   +
+                      η , we have w(Σ )∩supp η = ∅ if and only if w(Σ )∩Ση = ∅.
+Hence we get (1) by Lemma 8.18(1).
+    (2) By the above argument, we have
+
+  dim Whη (I(σ, λ)0 ) = #{w ∈ W (M ) | w(Σ+
+                                          M ) ∩ supp η = ∅} × dimM0 (λ + ν
+                                                                         e).
+
+Hence we get (2) by Lemma 8.18(2).
+
+
+        Appendix A. C ∞ -functions with values in Fréchet spaces
+     Appendix A.1. L-distributions and tempered L-distributions
+Let M be a C ∞ -manifold, V a Fréchet space and L a vector bundle on M with
+fibers V . We define the sheaf of L-distributions as follows.
+     First we assume that L is trivial on M . Then the definition of L-distributions
+is found in Kolk–Varadarajan [KV96]. (It is the continuous dual space of the space
+of C ∞ -functions G → V with compact support.) It is easy to see that the spaces
+of L-distributions form a sheaf on M .
+                          S
+     In general, let M = λ∈Λ Uλ be an open covering of M such that the vector
+bundle L is trivial on each Uλ . For an arbitrary open subset U of M , put
+                     n         Y                                        o
+          D0 (U, L) = (xλ ) ∈     D0 (U ∩ Uλ , L) xλ = xλ0 on Uλ ∩ Uλ0 .
+                             λ∈Λ
+
+This is independent of the choice of an open covering {Uλ } and defines the sheaf
+of L-distributions on M .
+    Let X be a compact C ∞ -manifold such that M is an open dense submanifold
+of X. Assume that there exists a vector bundle on X whose restriction to M is L.
+(We denote this vector bundle again by L.) In this case, we define a subspace
+T (M, L) of D0 (M, L) by
+
+          T (M, L) = {x ∈ D0 (M, L) | x = z|M for some z ∈ D0 (X, L)}.
+
+An element of T (M, L) is called a tempered L-distribution (cf. [Sch66]).
+
+Remark A.1. The author does not know whether this space depends on the
+choice of X or not. Hence, in this paper, we specify X when we use the notion of a
+tempered L-distribution. For example, in the main part of this paper, we consider
+the space of tempered distributions on Ui (Section 2). In this case, we take G/P
+as X.
+                                 0
+    For a subset M0 ⊂ M , put DM   0
+                                     (U, L) = {x ∈ D0 (U, L) | supp x ⊂ M0 }
+and TM0 (M, L) = {x ∈ T (M, L) | supp x ⊂ M0 }. Assume that M0 is a closed
+468                                          N. Abe
+
+
+submanifold of M . Then dualizing the restriction map Cc∞ (M, L) → Cc∞ (M0 , L),
+we have an injective map D0 (M0 , L) → DM   0
+                                              0
+                                                (M, L). Via this map, we regard
+  0                          0
+D (M0 , L) as a subspace of DM0 (M, L).
+
+        Appendix A.2. L-distributions with support in a subspace
+
+Let M be the Euclidean space Rn = {(x1 , . . . , xn ) ∈ Rn } and M0 the subspace
+Rn−m of M defined by x1 = · · · = xm = 0. Assume that there exists a com-
+pact C ∞ -manifold X which satisfies the condition of the previous section. Let
+E1 , . . . , Em be vector fields on M such that:
+                   ∂
+(1) (Ei ϕ)|M0 = ( ∂x ϕ)|M0 for all ϕ ∈ C ∞ (M ) .
+               Pm i
+(2) The space i=1 CEi is a Lie algebra.
+
+     Set Di = ∂/∂xi . Condition (1) implies that Di T = Ei T for all T ∈ D0 (M0 , L).
+We define Un (E1 , . . . , Em ) = k1 +···+km ≤n CE1k1 · · · Em      km
+                                     P
+                                                                        and U (E1 , . . . , Em ) =
+P
+   n Un (E1 , . . . , Em ). Then
+                               Pm
+                                 the algebra U (E1 , . . . , Em ) is isomorphic to the univer-
+sal enveloping algebra of i=1 CEi . For α = (α1 , . . . , αm ), put E α = E1α1 · · · Em         αm
+         0
+where Ei = 1.
+
+Lemma A.2. Let E10 , . . . , Em   0
+                                    be vector fields on M which satisfy the same con-
+ditions as E1 , . . . , Em . Then
+
+                    E α T ∈ (E 0 )α T + U|α|−1 (E10 , . . . , Em
+                                                               0
+                                                                 )D0 (M0 , L)
+
+for T ∈ D0 (M0 , L) and α ∈ Zm
+                             ≥0 .
+
+Proof. First we remark that if the order of a differential operator P is at most k,
+then P (D0 (M0 , L)) ⊂ Uk (D1 , . . . , Dm )D0 (M0 , L). Take P ∈ Uk−1 (E1 , . . . , Em ).
+Then
+
+      Ei P T = P Ei T + [Ei , P ]T = P Di T + [Ei , P ]T = Di P T + [Ei − Di , P ]T
+                                            ∈ Di P T + Uk−1 (D1 , . . . , Dm )D0 (M0 , L)
+
+since the order of [Ei − Di , P ] is less than or equal to k − 1. Hence, using induction
+on |α|, we have E α T ∈ Dα T + U|α|−1 (D1 , . . . , Dm )D0 (M0 , L).
+     Hence Uk (E1 , . . . , Em )D0 (M0 , L) ⊂ Uk (D1 , . . . , Dm )D0 (M0 , L). Therefore,
+
+ E α T + U|α|−1 (E1 , . . . , Em )D0 (M0 , L) ⊂ Dα T + U|α|−1 (D1 , . . . , Dm )D0 (M0 , L).
+
+By the same argument,
+
+ E α T + U|α|−1 (E1 , . . . , Em )D0 (M0 , L) ⊃ Dα T + U|α|−1 (D1 , . . . , Dm )D0 (M0 , L).
+                                  Generalized Jacquet Modules                                    469
+
+
+Hence
+
+ E α T + U|α|−1 (E1 , . . . , Em )D0 (M0 , L) = Dα T + U|α|−1 (D1 , . . . , Dm )D0 (M0 , L).
+
+The same formulas hold for E10 , . . . , Em
+                                          0
+                                            . Consequently,
+
+    E α T ∈ Dα T + U|α|−1 (D1 , . . . , Dm )D0 (M0 , L)
+                                      = (E 0 )α T + U|α|−1 (D1 , . . . , Dm )D0 (M0 , L)
+                                      = (E 0 )α T + U|α|−1 (E10 , . . . , Em
+                                                                           0
+                                                                             )D0 (M0 , L).
+
+Proposition A.3. (1) The map Φ : U (E1 , . . . , Em ) ⊗ D0 (M0 , L) → DM
+                                                                       0
+                                                                         0
+                                                                           (M, L)
+   defined by P ⊗ T 7→ P T is injective.
+(2) TM0 (M, L) ⊂ Im Φ. Hence we have an injective homomorphism
+
+        TM0 (M, L) ,→ U (E1 , . . . , Em )D0 (M0 , L) ≃ U (E1 , . . . , Em ) ⊗ D0 (M0 , L).
+
+Proof. (1) Let α∈Zm E α ⊗ Tα be an element of U (E1 , . . . , Em ) ⊗ D0 (M0 , L). Set
+              P
+                  ≥0
+               α
+     P
+T =     α∈Zm E Tα and assume that T = 0. Put k = max{|α| | Tα 6= 0}. We
+            ≥0
+will prove that k = −∞. Assume that k ≥ 0. By Lemma A.2, if |α| = k then
+E α Tα ∈ Dα Tα + Uk−1 (D1 , . . . , Dm )D0 (M0 , L). There exist Tα0 (|α| < k) such that
+          α                           α 0                      α                 m
+P                P                           P
+  α∈Zm E Tα =
+      ≥0
+                   α∈Zm , |α|<k D Tα +
+                             ≥0
+                                                 α∈Zm , |α|=k D Tα . Fix β ∈ Z≥0 such
+                                                               ≥0
+that |β| = k and f ∈ Cc∞ (M0 , L). Define a function ϕβ,f on M by
+
+              ϕβ,f (x1 , . . . , xn ) = xβ1 1 · · · xβmm f (0, . . . , 0, xm+1 , . . . , xn ).
+
+Then 0 = hT, ϕi = β1 ! · · · βm !hTβ , f i. Since f is arbitrary, we have Tβ = 0 for all
+β such that |β| = k. This is a contradiction.
+     (2) For a differential operator P , let ord(P ) be its order. Let S ∈ TM0 (M, L).
+By [KV96, (2.8)], for any p ∈ M0 there exist an open subset Up 3 p and Tα,p ∈
+D0 (Up ∩ M0 , L) such that S|Up = α∈Zm E α Tα,p (finite sum). Let Se ∈ D0 (M, L)
+                                      P
+                                              ≥0
+
+be such that S|e M = S. Since the support of Se is compact, there exists r ∈ Z≥0
+such that if ϕ ∈ Cc∞ (X, L) satisfies P ϕ|supp Se = 0 for each differential operator P
+with ord(P ) ≤ r, then hS,e ϕi = 0. (When L = C, this is [Sch66, Ch. 3, §7, Th.
+XXVIII]. The same proof applies.) Then S has the same property. Fix p ∈ M0 .
+Set k = max{|α| | Tα,p 6= 0}. Assume that k > r. Then for β ∈ Zm       ≥0 such that
+|β| = k, P ϕβ,f |M0 = 0 for each differential operator P with ord(P ) ≤ r. However,
+by the proof of (1), we have hS, ϕβ,f i = 6 0 for some f . This is a contradiction.
+Hence k ≤ r for each p ∈ M0 . By the proof of (1), Tα,p = Tα,p0 on Up ∩ Up0 . Hence
+{Tα,p }p defines a distribution Tα on M0 and S = Φ( |α|≤r E α ⊗ Tα ).
+                                                       P
+470                                    N. Abe
+
+
+           Appendix A.3. Distributions on a nilpotent Lie group
+
+Let N be a connected, simply connected nilpotent Lie group. Put n = Lie(N )C .
+Then the exponential map exp : Lie(N ) → N is a diffeomorphism. It induces the
+structure of a vector space on N . Let P(N ) be the ring of polynomials with respect
+to this vector space structure (cf. Corwin and Greenleaf [CG90, §1.2]).
+     Let L be a vector bundle on N whose fiber is V . Since N is simply connected,
+L is trivial, i.e., L = N ×V . Fix a Haar measure dn on N . Let V 0 be the continuous
+dual space of V . For F ∈ C ∞ (N, V 0 ), we define a distribution F δ by hF δ, ϕi =
+    F (n)(ϕ(n)) dn where ϕ ∈ Cc∞ (N, L). Thus we can regard C ∞ (N, V 0 ) as a
+R
+  N
+subspace of D0 (N, L). Let Pk (N ) be the space of polynomials of degree less than
+                                P
+or equal to k. Then P(N ) = k Pk (N ).
+     Let η be a character of N and denote its differential n → C again by η. Then
+η can be extended to a C-algebra homomorphism U (n) → C where U (n) is the
+universal enveloping algebra of n. We denote this C-algebra homomorphism again
+by η. Let Ker η be its kernel. For X ∈ Lie(N ) and a C ∞ -function ψ on N , put
+               d
+(Xψ)(n) = dt     ψ(exp(−tX)n)|t=0 .
+     The algebraic tensor product Cc∞ (N ) ⊗ V is canonically identified with a
+linear subspace of Cc∞ (N, L) via ϕ ⊗ v 7→ (x 7→ ϕ(x)v). This subspace is dense
+[KV96, (2.1)].
+
+Proposition A.4. For all k ∈ Z>0 , there exists a positive integer l such that if
+T ∈ D0 (N, L) satisfies (Ker η)k T = 0 then T ∈ (Pl (N )η −1 ⊗ V 0 )δ. Conversely, for
+all l ∈ Z>0 there exists k > 0 such that (Ker η)k (Pl (N )η −1 ⊗ V 0 )δ = 0.
+
+      As a corollary, we get the following.
+
+Corollary A.5. Let T ∈ D0 (N, L). Assume that there exists a positive integer k
+such that (Ker η)k T ∈ (P(N )η −1 ⊗ V 0 )δ. Then T ∈ (P(N )η −1 ⊗ V 0 )δ.
+
+Proof. By the second part of Proposition A.4, there exists k 0 > 0 such that
+        0
+(Ker η)k T = 0. Hence T ∈ (P(N )η −1 ⊗ V 0 )δ by the first part.
+
+Proof of Proposition A.4. For T ∈ D0 (N, L), it is easy to see that nk (T η) = 0 if
+and only if (Ker η)k T = 0. Therefore, we may assume that η is trivial.
+     First assume that V = C. We argue by induction on dim N . Take an element Z
+of the center of Lie(N ) and a subspace n0,R such that Lie(N ) = RZ ⊕ n0,R . Put
+n0 = n0,R ⊗R C, n0 = n/CZ and N 0 = N/exp(RZ). Then the projection n → n0
+gives an isomorphism Φ : n0 → n0 of vector spaces. Set Ψ = Φ−1 . We have an
+isomorphism τ : R × N 0 ≃ R × Lie(N 0 ) ≃ R × n0,R ≃ RZ ⊕ n0,R = Lie(N ) ≃ N .
+An element of n gives a vector field on N . We consider the corresponding vector
+                                   Generalized Jacquet Modules                           471
+
+
+field on R × N 0 . Define a differential operator D0 on R × N 0 by (D0 f )(z, n0 ) =
+(∂f /∂z)(z, n0 ).
+     The action of Z is given by −D0 . Let DY0 be the differential operator on N 0
+given by Y ∈ n0 . For Y0 , Y ∈ n0,R and z, t ∈ R, by the Campbell–Hausdorff formula,
+there exists a polynomial Pt (Y0 , Y 0 ) on R × (n0,R )2 such that
+
+    exp(−tY0 ) exp(zZ + Y ) = exp((z + Pt (Y0 , Y ))Z + Ψ(Y 0 (Φ(−tY0 ), Φ(Y ))),
+
+where Y 0 : Lie(N 0 ) × Lie(N 0 ) → Lie(N 0 ) is given by
+
+                            exp(Y0 ) exp(Y ) = exp(Y 0 (Y0 , Y )).
+
+Hence the action of Y0 is given by P (Y0 , n0 )D0 + DΦ(Y    0
+                                                               0)
+                                                                   for a polynomial P .
+     Now we prove the first part of the proposition when V = C. Since (−D0 )l T
+                                      Pl
+= 0 for some l, we have T (z, n0 ) = p=0 z p Tp (n0 ) for some distributions Tp on N 0 .
+By inductive hypothesis and Remark 2.2, it is sufficient to prove that for all Y ∈ n0
+                                                      0
+there exists a positive integer k 0 such that Y k Tp is a polynomial. (See also the
+proof of Corollary A.5.) We prove this by induction on p. Set Y0 = Ψ(Y ). Since
+the action of Y0 is given by P (Y0 , n0 )D0 + DY0 , we have
+                             X
+             Y0k (z s Ts ) ∈   z s0 C ∞ (N 0 ) + z s (DY0 )k (Ts )     (s ≤ p),
+                              s0 <s
+                                   X
+                 Y0k (z s Ts ) ∈           z s0 P(N 0 ) + z s (DY0 )k (Ts )   (s > p),
+                                   s0 <s
+
+since Ts is a polynomial if s > p (inductive hypothesis). Take k such that Y0k T = 0.
+Then
+                          X                    l
+                                               X
+              0 = Y0k T ∈     z s C ∞ (N 0 ) +   z s P(N 0 ) + z p (DY0 )k (Ts ).
+                            s<p                        s=0
+
+Therefore, (DY0 )k (Ts ) ∈ P(N 0 ). The second part follows from [Goo76, 2.3, Corol-
+lary 2].
+      Fix a basis {e1 , . . . , en } of Lie(N ). The map Rn → N defined by (x1 , . . . , xn )
+7→ exp(x1 e1 + · · · + xn en ) is an isomorphism. Using this map, we introduce a
+ coordinate (x1 , . . . , xn ) of N .
+      Fix v ∈ V and consider an ordinary distribution Tv : ϕ 7→ hT, ϕ ⊗ vi
+ for ϕ ∈ Cc∞ (N ). If nk T = 0, then nk Tv = 0. Hence for some l, we have
+       P                      α1      αn
+Tv =      α1 +···+αn ≤l (x1 · · · xn ⊗ cv,α1 ,...,αn )δ, where cv,α1 ,...,αn ∈ C. The map
+v 7→ cv,α1 ,...,αn is continuous linear. Hence it defines an element of V 0 ; de-
+note it by vα0 1 ,...,αn . Then for ϕ ∈ Cc∞ (N ) and v ∈ V we have hT, ϕ ⊗ vi =
+h( α1 +···+αn ≤l xα            αn
+                                   ⊗ vα0 1 ,...,αn )δ, ϕ ⊗ vi. Since Cc∞ (N ) ⊗ V is dense in
+   P
+                     1 · · · xn P
+                       1
+
+
+ Cc∞ (N, L), we have T = ( α1 +···+αn ≤l xα                     αn   0
+                                                       1 · · · xn ⊗ vα1 ,...,αn )δ.
+                                                        1
+472                                         N. Abe
+
+
+    We now prove the second part of the proposition. For X ∈ n, f ∈ Pl (N )
+and v 0 ∈ V 0 , we have X((f ⊗ v 0 )δ) = ((Xf ) ⊗ v 0 )δ. Hence we may assume that
+V = C.
+
+                                   Acknowledgments
+
+The author is grateful to his advisor Hisayosi Matumoto for his advice and support.
+This research was supported by the Japan Society for the Promotion of Science
+Research Fellowships for Young Scientists.
+
+
+                                        References
+
+[Abe08]   N. Abe, Jacquet modules of principal series generated by the trivial K-type, Publ.
+          RIMS Kyoto Univ. 44 (2008), 1169–1197. Zbl 1168.22013 MR 2477908
+[AL03]    H. H. Andersen and N. Lauritzen, Twisted Verma modules, in Studies in memory of
+          Issai Schur (Chevaleret/Rehovot, 2000), Progr. Math. 210, Birkhäuser Boston, Boston,
+          MA, 2003, 1–26. Zbl 1079.17002 MR 1985191
+[Ark04]   S. Arkhipov, Algebraic construction of contragradient quasi-Verma modules in posi-
+          tive characteristic, in Representation theory of algebraic groups and quantum groups,
+          Adv. Stud. Pure Math. 40, Math. Soc. Japan, Tokyo, 2004, 27–68. Zbl 1096.17003
+          MR 2074588
+[Cas80]   W. Casselman, Jacquet modules for real reductive groups, in Proceedings of the Inter-
+          national Congress of Mathematicians (Helsinki, 1978), Acad. Sci. Fennica, Helsinki,
+          1980, 557–563. Zbl 0425.22019 MR 0562655
+[Cas89]         , Canonical extensions of Harish-Chandra modules to representations of G,
+          Canad. J. Math. 41 (1989), 385–438. Zbl 0702.22016 MR 1013462
+[CHM00] W. Casselman, H. Hecht, and D. Miličić, Bruhat filtrations and Whittaker vectors for
+        real groups, in The mathematical legacy of Harish-Chandra (Baltimore, MD, 1998),
+        Proc. Sympos. Pure Math. 68, Amer. Math. Soc., Providence, RI, 2000, 151–190.
+        Zbl 0959.22010 MR 1767896
+[CG90]    L. J. Corwin and F. P. Greenleaf, Representations of nilpotent Lie groups and their
+          applications. Part I, Cambridge Stud. Adv. Math. 18, Cambridge Univ. Press, Cam-
+          bridge, 1990. Zbl 0704.22007 MR 1070979
+[Goo76]   R. W. Goodman, Nilpotent Lie groups: structure and applications to analysis, Lecture
+          Notes in Math. 562, Springer, Berlin, 1976. Zbl 0347.22001 MR 0442149
+[Jac67]   H. Jacquet, Fonctions de Whittaker associées aux groupes de Chevalley, Bull. Soc.
+          Math. France 95 (1967), 243–309. Zbl 0155.05901 MR 0271275
+[Kna01]   A. W. Knapp, Representation theory of semisimple groups, Princeton Landmarks in
+          Math., Princeton Univ. Press, Princeton, NJ, 2001. Zbl 0993.22001 MR 1880691
+[KS80]    A. W. Knapp and E. M. Stein, Intertwining operators for semisimple groups. II, Invent.
+          Math. 60 (1980), 9–84. Zbl 0454.22010 MR 0582703
+[KV96]    J. A. C. Kolk and V. S. Varadarajan, On the transverse symbol of vectorial distri-
+          butions and some applications to harmonic analysis, Indag. Math. (N.S.) 7 (1996),
+          67–96. Zbl 0892.22010 MR 1621372
+[Kos61]   B. Kostant, Lie algebra cohomology and the generalized Borel–Weil theorem, Ann. of
+          Math. (2) 74 (1961), 329–387. Zbl 0134.03501 MR 0142696
+                              Generalized Jacquet Modules                                473
+
+
+[Kos78]         , On Whittaker vectors and representation theory, Invent. Math. 48 (1978),
+          101–184. Zbl 0405.22013 MR 0507800
+[Lyn79]   T. E. Lynch, Generalized Whittaker vectors and representation theory, Ph.D. thesis,
+          Massachusetts Institute of Technology, 1979.
+[Mat90]   H. Matumoto, Whittaker modules associated with highest weight modules, Duke Math.
+          J. 60 (1990), 59–113. Zbl 0716.17007 MR 1084467
+[Sch66]   L. Schwartz, Théorie des distributions, Hermann, Paris, 1966.      Zbl 0149.09501
+          MR 0209834
+[Wal83]   N. R. Wallach, Asymptotic expansions of generalized matrix entries of represen-
+          tations of real reductive groups, in: Lie group representations, I (College Park,
+          MD, 1982/1983), Lecture Notes in Math. 1024, Springer, Berlin, 1983, 287–369.
+          Zbl 0553.22005 MR 0727854
+[Wal88]         , Real reductive groups. I, Pure Appl. Math. 132, Academic Press, Boston, MA,
+          1988. Zbl 0666.22002 MR 0929683
+[Yam86]   H. Yamashita, On Whittaker vectors for generalized Gel’fand–Graev representations
+          of semisimple Lie groups, J. Math. Kyoto Univ. 26 (1986), 263–298. Zbl 0613.22002
+          MR 0849220
+

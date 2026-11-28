@@ -1,0 +1,92 @@
+# 71.1.3 — The house check
+
+THE HOUSE CHECK — the report's printed
+arithmetic recomputed from the held
+text, by script (check_tables.py, kept
+with this taking-in; run record
+check_run.txt): twenty-five checks,
+twenty-five exact as recomputed. The
+prose's win-count claims first, each
+counted cell by cell from the tables
+themselves: the flagship base beats
+DeepSeek-V3-Base on 14 of 15 and
+Qwen2.5-72B-Base on all 15 (Table 3);
+the 32B base beats Qwen2.5-72B-Base on
+10 of 15 (Table 4); the 14B base beats
+both Gemma-3-12B and Qwen2.5-14B on all
+15, and the 30B-A3B base beats
+Qwen2.5-14B on all 15 (Table 5); the
+flagship thinking model beats
+DeepSeek-R1 on 17 of 23 (Table 11),
+its non-thinking mode beats GPT-4o on
+18 of 23 (Table 12), and the 32B
+thinking model beats QwQ-32B on 17 of
+23 (Table 13) — every count as the
+prose claims. The averages: Table 23's
+RULER averages recompute as the mean
+of their six length scores on all
+sixteen rows; the per-language
+averages of Tables 24-35 recompute on
+243 of 252 rows exactly, the remaining
+nine differing by exactly 0.1 in both
+directions — the grain of components
+printed already rounded (71.1.4).
+Table 22's stage-delta annotations
+recompute exactly on twenty-nine of
+thirty (the one exception at 71.1.4),
+and its ThinkFollow row parses as
+printed: no Stage 2 value, 88.7 at
+Stage 3, 98.9 at Stage 4 annotated
++10.2, the difference exact. The
+counts: Table 10's six language counts
+equal the listed tags (8, 44, 14, 55,
+18, 10); Table 36's per-family counts
+sum to the text's 80 supported
+languages, and 122 − 80 = 42, the
+text's unoptimized remainder. The
+ratios: 235 of 671 is 35%; 22 of 37 is
+60%; 1,800 of 17,920 GPU hours is the
+printed tenth; 32B is eleven times the
+small MoE's 3B activated parameters at
+the printed grain. Table 21's
+pass@64 directions verify by reading:
+RL from the off-policy checkpoint
+leaves both AIME pass@64 figures flat
+(90.0, 83.3) while on-policy
+distillation raises both (93.3, 86.7).
+Cross-consistencies: the abstract's
+flagship figures (85.7, 81.5, 70.7,
+2,056, 70.8) are Table 11's cells;
+Table 22's Stage 4 thinking cells are
+Table 13's final model (81.4, 74.9,
+90.9); the stage token counts sum to
+the printed thirty-six trillion at
+prose grain; and the context
+arithmetic closes — 32,768 extended
+fourfold by YARN is the printed 128K.
+
+The script's first run passed thirteen
+of twenty-three — every failure
+triaged against the held text before
+anything was filed. Four were the
+script's own: a number pattern that
+admitted only one decimal place, so
+two-decimal cells (the AlignBench and
+WritingBench rows) were silently
+skipped and one row consumed the next
+row's numbers; a RULER parse misaligned
+on continuation rows; a ThinkFollow
+expectation the parse in fact confirms;
+and MATH-500's empty third cell, which
+the held HTML shows is the Grok
+column's blank, the row's five values
+running 96.4, 97.3, blank, 98.8, 98.0.
+Each was corrected and the run re-made
+clean; the failures stand in this
+record. The remaining first-run
+failures were the report's own
+tensions, verified in exact shape and
+filed at 71.1.4. What the check cannot
+reach stands attributed there: the
+check recomputes the report's
+arithmetic, not its evaluations.

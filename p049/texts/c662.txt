@@ -1,0 +1,19 @@
+Concept: discrete latent tokens. The
+token-wise family's symbolic half:
+special markers — pause tokens,
+planning tokens, memory and reasoning
+tokens, filler tokens — inserted into
+the sequence as control cues for
+computation that stays inside the
+model's ordinary forward pass. The
+survey's sharpest finding here is Pfau
+et al.'s: for filler tokens, the
+structural organization carries the
+benefit, not the semantic content —
+the tokens work as scaffolding, not as
+words. Filed apart from 1.2.627 (the
+thinking token as control signal),
+which is one framework's trained
+device; this concept is the family the
+survey draws around all such markers.
+Source: Paper 049 (Chapter 67).

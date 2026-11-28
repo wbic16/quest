@@ -1,0 +1,59 @@
+# 90.1.2 — State machines
+
+M1, the verifier-training machine:
+the work's Section 4 and Appendix
+E. FINETUNE the generator on the
+worked examination's training
+split for two epochs; SAMPLE one
+hundred completions per training
+problem; LABEL each by whether
+its final answer matches the
+key's; TRAIN the verifier one
+epoch on the joint objective —
+the judge's loss and the
+language-model loss together.
+NAMED GAPS: the labels judge only
+the final answer, so flawed
+reasoning with a right answer
+trains as correct (1.2.872); and
+no state regenerates the training
+solutions as the verifier
+improves — the judge is trained
+once, on a fixed generator's
+output.
+M2, the rank-and-select machine:
+the work's Sections 4 and 5.
+SAMPLE one hundred completions
+of the problem at temperature
+0.7; SCORE each with the
+verifier; RETURN the completion
+the judge ranks first — or, in
+the voting variant, the final
+answer the top-ranked solutions
+agree on. NAMED GAPS: no state
+bounds the search — past roughly
+four hundred completions the
+output worsens as adversarial
+solutions fool the judge, and the
+machine cannot tell it has
+crossed; and the verdict is spent
+only after every candidate is
+finished — no state prunes a
+partial solution, though the
+judge can read one (1.2.871).
+M3, the calculator-override
+machine: the work's Section 4 and
+Appendix C. WATCH the generator's
+output for a <<...>> annotation;
+at the equals sign, OVERRIDE the
+tokens that follow with the
+evaluated result; CONTINUE
+sampling. NAMED GAPS: the
+annotation habit is learned from
+imperfect annotations, so lines
+that could be computed are
+silently generated instead; and
+the original instrument carried
+disclosed bugs, so every score it
+produced is a slight
+underestimate (90.1.4).

@@ -1,0 +1,48 @@
+# 1.2.849 — analog bits
+
+The paper's whole invention, and it
+is a representation, not a process.
+A discrete variable from an alphabet
+of size K is written in
+n = ceil(log2 K) bits; the bits are
+cast to real numbers — shifted and
+scaled from 0, 1 to -b, b — and an
+ordinary continuous-state,
+continuous-time diffusion model is
+trained on the reals exactly as it
+would be on pixels, with the same
+regression loss and no reformulated
+state space. The reals are the
+analog bits: they are asked to learn
+the bits' bimodal values while
+remaining free to take any value,
+and nothing in the machine forces
+them to the poles — the work's
+standing conjecture is that a strong
+continuous model, pressed by its
+prediction loss, concentrates them
+there itself, which its histograms
+confirm (the concentration is
+weighed as a question at Q311). To
+sample, the trajectory runs as
+usual and at the end each analog
+bit is read by thresholding — the
+sign of the number is the bit — and
+the bits are converted back to the
+discrete variable. The one-hot
+variant spends K reals per variable
+instead of log2 K and reads by
+argmax; the work's own ablation
+prices it an order of magnitude
+worse (FID 46.32 against 3.48 on
+unconditional CIFAR-10), so the
+base-2 code is the device and the
+one-hot a footnote. Held apart from
+the discrete-state constructions it
+replaces (D3PM and its kin, in the
+work's bibliography): those rebuild
+the diffusion process around the
+discrete support; this one declines
+to touch the process and changes
+only what the process carries.
+(Paper 069, Chapter 87.)

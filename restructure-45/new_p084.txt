@@ -1,0 +1,297 @@
+===== 1.1.1/1.1.1/1.2.947 =====
+# 1.2.947 — Casselman's comparison theorem at the minimal parabolic
+
+Theorem 5.2 of the work, with Theorem
+5.1 as its principal-series case. Let P
+be a minimal parabolic subgroup of a
+real linear reductive group G, n its
+nilradical, and V an admissible finitely
+generated moderate growth smooth
+Frechet representation of G. Then the
+inclusion V_K -> V induces isomorphisms
+H_i(n, V_K) = H_i(n, V) for every i >=
+0, and the inclusion V' -> V_K^*
+induces isomorphisms H^i(n, V') =
+H^i(n, V_K^*) for every i >= 0: the
+nilradical homology of the smooth
+representation is already computed by
+its Harish-Chandra module, with no
+completion taken on either side. This
+is the minimal-parabolic case of the
+comparison (1.2.495) — the case 1.2.495's
+own closing clause names as the field's
+prior held result, '(Hecht-Taylor;
+Li-Liu-Yu)' — filed here at its source,
+five years before the general case. Its
+proof is the filing's spine: duality
+identifies the homological and
+cohomological forms ([8, Lemma 5.11]);
+Hecht-Taylor's reduction ([12,
+Proposition 3]) and a resolution by
+principal series bring the general V
+down to I(sigma); and there the
+two-filtration descent (1.2.952),
+the Jacquet module's exactness
+(1.2.950) and its regular-density form
+(1.2.951) reduce the theorem to the
+scalar comparison on a nilpotent
+homogeneous space (1.2.953). The proof
+uses distribution theory alone — none
+of the D-module machinery of the
+minimal-globalization proofs ([11],
+[5], [4]) — and the authors say so:
+'more elementary and much easier'.
+(Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.948 =====
+# 1.2.948 — The closedness theorem: n^k V is closed
+
+Theorem 5.4 of the work, with Corollary
+5.3. For V as in 1.2.947 and every k >=
+0, the subspace n^k V — the span of
+k-fold n-actions inside V, taken without
+closure — is already a closed subspace
+of V, and the inclusion induces an
+isomorphism V_K / n^k V_K = V / n^k V.
+Casselman's automatic continuity
+theorem had stated the equality with
+the closure taken on the right,
+V_K / n^k V_K = V / closure(n^k V); this
+work removes the closure bar, and says
+of the removal that it is new: 'The
+closedness of n^k V and the isomorphism
+... shown in this paper are new.' The
+mechanism is finite codimension: the
+comparison (1.2.947) makes n^k V finite-
+codimensional in V, and a continuous
+linear map of Frechet spaces with
+finite-codimensional image has closed
+image ([8, Lemma A.1]). Corollary 5.3
+carries the same closedness into the
+Koszul complexes: every boundary image
+in the chain complex of V is a closed
+NF subspace, and dually DNF for the
+cochain complex of V'. Filed apart from
+1.2.504 — Paper 036's closedness of
+u^k M inside the (co)chain spaces at a
+general parabolic: this is closedness
+inside the representation itself, at
+the minimal parabolic, and it is the
+form the automatic continuity theorem
+always wanted. (Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.949 =====
+# 1.2.949 — The Casselman-Jacquet module: the locally nilpotent part
+
+Section 3 of the work, following Abe
+(the work's reference [1]). For a
+nilpotent complex Lie algebra n' and a
+U(n')-module U, the Casselman-Jacquet
+module of U is its locally nilpotent
+part U^[n'] = {v in U : n'^k . v = 0
+for some k >= 1} — the space the work
+calls, in its Section 3 head, 'the
+space of nilpotent elements in U'. For
+a U(p)-module V the same construction
+gives V^[n], still a U(p)-module (and a
+U(g)-module when V is one), on which n
+acts locally nilpotently: every cyclic
+submodule U(n).v is finite-dimensional.
+Lemma 3.1 gives the equivalent form —
+v is annihilated by a power of the
+augmentation kernel ker eta — and Lemma
+3.2 its tensor behaviour: the nilpotent
+part of a tensor product is computed
+factor by factor when one factor is
+wholly nilpotent. The functor V |-> V^[n]
+is left exact, and not right exact in
+general; the work's Section 3 is the
+proof that it is exact where its
+argument needs it (1.2.950). Filed
+apart from the quotient-side functors
+the book already holds — 1.2.507's
+completion lim<- V / u^k V and the
+smooth pair of 1.2.931, both defined by
+dividing out: this construction divides
+nothing out. It takes the part of a
+dual module that the nilradical already
+kills at finite order, and it is the
+object Paper 036's orbit comparison
+(1.2.508) spends under the notation
+D^[u] without pausing to define.
+(Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.950 =====
+# 1.2.950 — Exactness of the Casselman-Jacquet functor on the Bruhat sequences
+
+Lemmas 3.5-3.10 of the work. The
+Casselman-Jacquet functor (1.2.949) is
+only left exact in general; on the
+short exact sequences the comparison
+proof is built from, this work proves
+it exact, by computing the nilpotent
+part at every graded piece. Lemma 3.5:
+T(C(w), E(sigma))^[n] = J_{w,sigma} —
+the span of the derivatives, under the
+left action of U(n^{ww_0} cap n-bar),
+of the regular densities (1.2.951).
+Lemma 3.6: the transversal filtration
+is respected degree by degree,
+F_p T(C(w), E(sigma))^[n] = J_{p,w,sigma}.
+Lemma 3.7: the graded pieces commute
+with the functor, Gr^p T(C(w),
+E(sigma))^[n] = J_{p,w,sigma} /
+J_{p-1,w,sigma} — so Lemma 3.8's
+sequence 0 -> F_{p-1}^[n] -> F_p^[n] ->
+(Gr^p)^[n] -> 0 is exact, and Lemma 3.9
+lifts the exactness up the Bruhat
+filtration, 0 -> I_{k-1,sigma}^[n] ->
+I_{k,sigma}^[n] -> (I_k/I_{k-1})^[n] ->
+0. Lemma 3.10 closes the coefficient
+direction: a short exact sequence
+0 -> sigma_1 -> sigma_2 -> sigma_3 -> 0
+of coefficient modules induces a short
+exact sequence of the induced
+representations' Jacquet modules
+0 -> I(sigma_1)'^[n] -> I(sigma_2)'^[n]
+-> I(sigma_3)'^[n] -> 0. The proofs run
+on the H-grading where Abe's ran on
+backward induction, and use only the
+left action of U(g) by differential
+operators where Abe defined a right
+action as well — the work names both
+simplifications itself. (Paper 084,
+Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.951 =====
+# 1.2.951 — The regular-density form of the cell's Jacquet module
+
+Lemmas 3.3 and 3.4 of the work. The
+Casselman-Jacquet module (1.2.949) of
+the distributions on a Bruhat cell is
+not an analytic object at all: it is
+the regular functions on the cell,
+times the invariant measure. Lemma 3.4:
+S(C(w), E(sigma))'^[n] = (R(C(w)) tensor
+V_sigma^*) delta_{C(w)} — every
+n-nilpotent tempered
+E(sigma)-distribution on the cell is a
+regular function on the cell tensored
+with a dual coefficient, against the
+N-invariant volume density delta_{C(w)}.
+The scalar heart is Lemma 3.3, on a
+nilpotent homogeneous space N/U: a
+distribution killed by n^k is a regular
+function of bounded degree times
+delta_{N/U}, and every such density is
+killed by some n^k — on N/U the notions
+'polynomial' and 'regular function'
+coincide, and S(N/U)'^[n] = R(N/U)
+delta_{N/U}. The general coefficient
+case is reached by a composition series
+of V_sigma: N acts trivially on each
+graded piece, each piece contributes
+its regular densities, and nilpotence
+at finite order survives the finite
+assembly. This identity is the bottom
+of the whole proof: it is what the
+exactness (1.2.950) is computed from,
+and what the scalar comparison
+(1.2.953) is stated about. (Paper 084,
+Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.952 =====
+# 1.2.952 — The transversal degree filtration and the Bruhat filtration of I(sigma)
+
+Sections 1 and 2 of the work, reviewing
+and refining Casselman-Hecht-Milicic
+(the work's reference [8]). On the
+flag variety X = G/P of a minimal
+parabolic, the Bruhat cells C(w) =
+N w-dot P/P are subanalytic submanifolds;
+T(C(w), E(sigma)) is the space of
+tempered E(sigma)-distributions on a
+subanalytic neighbourhood of the cell
+with support in the cell — independent
+of the neighbourhood chosen (Lemma
+1.2). The transversal degree filtration
+F_p T(C(w), E(sigma)) is the annihilator
+of the sections vanishing to order p+1
+along the cell: distributions of
+transverse order at most p. Its graded
+form is algebraic (Lemma 2.5): Gr^p
+T(C(w), E(sigma)) is isomorphic, as a
+U(p)-module, to L_p(w) tensor_{R(C(w))}
+S(C(w), E(sigma))', where L_p(w) is the
+dual of the p-th graded piece of the
+cell's defining ideal; and L_p(w) in
+turn carries a finite filtration whose
+graded pieces are R(C(w)) itself
+(Lemma 2.6), so each Gr^p admits a
+finite filtration with graded pieces
+S(C(w), E(sigma))' (Corollary 2.7).
+Above the cells, the Bruhat filtration
+of I(sigma) — sections vanishing with
+all derivatives along the closed unions
+Z_k of the k smallest cells — has the
+cell spaces as its graded pieces on the
+dual side, I_{k,sigma} / I_{k-1,sigma} =
+T(C(w_k), E(sigma)) (Lemma 2.1). The
+work refines [8] twice and says so: the
+stratification is ordered one cell at a
+time by dimension, where [8]'s was
+coarser, and the coefficient module
+V_sigma is allowed a nontrivial N-action,
+where [8] assumed it trivial. The two
+filtrations together — Bruhat across
+cells, transversal within a cell — are
+the descent the comparison (1.2.947) is
+proved by. (Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.953 =====
+# 1.2.953 — The scalar comparison on a nilpotent homogeneous space
+
+Proposition 4.3 of the work, its
+Section 4 entire. For every Zariski
+closed linear subgroup U of the
+unipotent group N, the inclusion
+R(N/U) delta_{N/U} -> S(N/U)' — the
+regular densities (1.2.951) inside all
+tempered distributions on the affine
+variety N/U — induces isomorphisms
+H^i(n, R(N/U) delta_{N/U}) = H^i(n,
+S(N/U)') for every i >= 0: on a
+nilpotent homogeneous space, Lie
+algebra cohomology cannot tell the
+regular distributions from all of them.
+The proof is induction on dim N, in
+the manner of [8, Section 5]: a
+one-dimensional central subgroup C of
+N is split off; Lemma 4.1 computes the
+c-cohomology of both sides (the
+distributions on the smaller quotient
+N/V, V = CU, in degree 0 and nothing
+above, and the same with R in place of
+S); Lemma 4.2 settles the abelian case,
+where both cohomologies collapse to
+C delta_D in degree 0; and the
+Hochschild-Serre spectral sequences
+for the two sides degenerate in
+parallel, so the five lemma carries
+the isomorphism up each dimension.
+This is the scalar case the whole
+comparison (1.2.947) is reduced to —
+the bottom of the two-filtration
+descent (1.2.952), where the bundle
+E(sigma) has shrunk to a point's worth
+of coefficients and the flag variety
+to one cell's homogeneous model.
+(Paper 084, Chapter 102.)
+
+

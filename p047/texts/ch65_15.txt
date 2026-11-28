@@ -1,0 +1,65 @@
+QUESTIONS. Q222, the credit-truth
+question: RLTT credits every loop of a
+rewarded rollout alike, up to the
+weights — the trajectory is believed
+whole, including a trajectory that
+reached its right answer by degenerate
+loops. Does trajectory-level credit
+systematically reinforce such paths,
+and could a per-loop signal — Chapter
+62's probe read as a weight rather
+than a selector — sharpen the credit
+without becoming the consulted
+reference Q215 asks about? Q223, the
+weighting question: three very
+different weightings tie within noise
+on seven benchmarks and split on two.
+Is the insensitivity a property of the
+trajectory (its loops already near the
+answer, so any apportionment works) or
+of the benchmarks (too coarse to see
+the difference)? What measurement
+would show a weighting mattering —
+and on MBPP, where the spread exceeds
+the method's own margin, which
+weighting is right? Q224, the halting
+question: the filing trains at fixed
+loop depth and spends the exit head
+only as a weighting, while the
+architecture's native gift is adaptive
+halting. Can trajectory-level credit
+be composed with learned halting — the
+trajectory's length itself trained —
+without the exit-probability weighting
+teaching the head to halt where the
+credit is, rather than where the
+thought is done? Q225, the transfer
+question: gains earned on mathematics
+alone appear on logic, recall,
+multi-domain questions and code. Is
+what transfers the trajectory
+discipline — early internal
+convergence, portable across domains —
+or general computation the math
+training happened to build? A
+non-math-trained RLTT run would
+separate the two; none stands.
+
+NOVELTY BY AUTHOR. The filing's
+increments, per author — each author
+of the work is credited alike; the
+split of credit among them is not the
+instrument's to make. Jonathan
+Williams: True +1, False +0, Unknown
++16, Fiction +0. Esin Tureci: True +1,
+False +0, Unknown +16, Fiction +0.
+(True: the verified internal
+arithmetic, 65.1.3. Unknown: the
+twelve new concepts standing
+attributed, 1.2.635-1.2.646, and the
+four questions, Q222-Q225.) The work's
+third name in the queue record, Olga
+Russakovsky, is not an author of the
+version filed and carries no line
+here; her position is recorded at
+65.1.4 (vi) and 65.1.6.

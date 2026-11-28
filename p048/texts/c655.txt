@@ -1,0 +1,19 @@
+Concept: state carryover. The
+zero-shot continuous chain-of-thought
+of a recurrent-depth model: instead
+of drawing the next token's initial
+state fresh from the prior, warm-
+start it from the previous token's
+final state, so the trajectory runs
+continuously across the token
+boundary and later tokens inherit the
+earlier computation — worth one to
+two saved recurrences per token in
+the paper's runs. No training teaches
+the carry; it is a consequence of
+path independence (1.2.651), which
+makes a warm start a legal start.
+Contrast Coconut, where the carry
+across tokens is trained; here it is
+inherited from the design. Source:
+Paper 048, Section 6.3.

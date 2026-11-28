@@ -1,0 +1,26 @@
+# 1.2.772 — the zero-padded key
+
+The key's answer strings are fixed
+at the contract's full width, three
+digits, leading zeros kept: '025',
+'073', '023', '045', '033', '080',
+'055' — seven of the thirty. The
+integer answer contract (1.2.698)
+fixes what an answer's value may be;
+this key also fixes what its string
+must look like. Under the exact-match
+verdict (1.2.700) the two are
+different disciplines: a response's
+extracted '25' is not the key's
+'025', and a scorer comparing raw
+strings fails those seven rows for
+every model alike — a uniform
+handicap that cancels in comparisons
+and taxes every absolute reading by
+seven rows in thirty (Q267). Chapter
+70's key broke its form once, by
+carrying a unit in one string; this
+key's form is perfectly regular, and
+breaks the naive comparison seven
+times by the design of its width.
+(Paper 058, Chapter 76.)

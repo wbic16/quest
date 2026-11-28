@@ -1,0 +1,42 @@
+# 1.2.977 — The restricted topology
+
+The topology the theory is forced to
+live in, taken from Delfs and
+Knebusch's work on locally
+semi-algebraic spaces (Section 3.2).
+On a Nash manifold M the open sets
+of the restricted topology are the
+open semi-algebraic subsets of M,
+and they are closed under finite
+unions and finite intersections
+only — an arbitrary union of open
+semi-algebraic sets need not be
+semi-algebraic, so covers in this
+topology are finite by design. A
+sheaf, resp. cosheaf, over M is a
+sheaf, resp. cosheaf, over this
+restricted topology (Definition
+3.2.1); the tempered and generalized
+functions form sheaves over it and
+the Schwartz sections a cosheaf
+(Sections 5.3-5.4, Appendix A.4),
+the cosheaf property being exactly
+what the tempered partition of unity
+(1.2.981) buys. The finiteness is
+load-bearing, not a defect: Nash
+geometry admits no infinite
+semi-algebraic partitions, and the
+theory is built to need none. One
+price is recorded in the work
+itself: a subset of M has no
+closure in general in this topology
+(Remark 3.2.1) — though an open set
+of the restricted topology does have
+one, its closure being the smallest
+Zariski closed set containing it
+(Proposition A.2.6). Supports,
+filtrations and devissage in this
+theory are therefore always taken
+at a chosen closed set, never at a
+closure the space does not provide.
+(Paper 087, Chapter 105.)

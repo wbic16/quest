@@ -1,0 +1,26 @@
+Concept: Ephyra. A property-based
+testing library in Rust, built at
+Datadog Systems Research and designed
+from scratch for agentic use (1.3.370):
+the testing loop is not fixed but
+composed by the user from four building
+blocks — generate, mutate, shrink, run —
+inherited from the programmable-PBT line
+(Keles et al., Programmable
+Property-Based Testing, 2026);
+observability is a first-class
+primitive, coverage and input statistics
+emitted in the OpenPBTStats form for the
+agent that steers; and the components
+are meant to be synthesized and checked,
+not only written (1.2.565). It ships
+with a command-line tool (ephyra check,
+ephyra test), a regression memory — a
+failure is remembered by seed and
+replayed first on the next run — and
+case studies against real systems.
+Experimental, and not a supported
+Datadog product, by its authors' own
+statement. Source: Paper 041 (the blog
+post; the companion paper, Sections
+1-3).

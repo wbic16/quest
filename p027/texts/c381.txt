@@ -1,0 +1,36 @@
+
+Concept: Theorem 1.2 — the space of low-entropy
+links retracts onto the equatorial spheres
+The paper's second theorem. Let L(epsilon) be the
+space of links of regular cones of entropy below
+1 + epsilon, in the C^{2,alpha} topology, and E the
+equatorial spheres inside it, homeomorphic to
+RP^n. For epsilon small there is a retraction
+Psi : L(epsilon) x [0,1] -> L(epsilon) onto E, and
+the inclusion of pairs (L(epsilon), E) into (H, E)
+— H the space of the cones themselves — induces
+the zero map on every relative homotopy group
+pi_N, N >= 1. The construction: for each link, take
+the unique expander (1.2.374), translate it so its
+squared-distance minimum (1.2.376) sits at the
+origin, and let Psi(L, t) be its sphere-section at
+radius r/(1-t), with Psi(L, 1) = L; the flat cone's
+expander is the hyperplane, whose sections are
+equators at every radius, so E is fixed throughout
+— a retraction, proved continuous at interior times
+by compactness and the entropy coincidence
+(1.2.378) and at t = 1 by the asymptotic
+graphicality and the trace theory (1.2.379,
+1.2.380). The method is the cited analogy of Gromov
+and of Li-Yau: do not shrink the link; shrink a
+canonical resolution of it. The vanishing of the
+relative homotopy maps is the retraction's own
+corollary — the inclusion factors through the
+homotopy — and is filed inside this concept, never
+used apart in the paper: a filing choice, recorded
+in the delta (44.1.5). Whether Psi is a deformation
+retraction — whether its intermediate values stay
+inside L(epsilon) — the paper raises and leaves
+open (Q138). Filed as the paper's claim, on an
+attributed basis.
+Source: Paper 027. NEW in Paper 027.

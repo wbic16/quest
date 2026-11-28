@@ -1,0 +1,2238 @@
+Skip to main content
+
+Report GitHub Issue
+
+×
+
+Title:
+
+Content selection saved. Describe the issue below:
+
+Description:
+
+Submit without GitHub
+Submit in GitHub
+
+Why HTML?
+
+Report Issue
+
+Back to Abstract
+
+Download PDF
+
+Contents
+
+Reading mode
+
+Colour theme
+
+License: CC Zero
+
+arXiv:2606.06243v2 [math.RT] 06 Aug 2026
+
+Stability of the smooth Casselman-Jacquet functor
+
+Kei Yuen Chan
+
+Address: (Chan) Department of Mathematics, The University of Hong Kong, HK.
+
+Email address: kychan1@hku.hk
+
+,
+Kaidi Wu
+
+Address: (Wu) Department of Mathematics and New Cornerstone Science Laboratory, The University of Hong Kong, HK.
+
+Email address: kaidiwu24@connect.hku.hk
+
+,
+Jun Yu
+
+Address: (Yu) School of Mathematical Sciences and Beijing International Center for Mathematical Research, Peking, 100871, China
+
+Email address: junyu@bicmr.pku.edu.cn
+
+and
+Hongfeng Zhang
+
+Address: (Zhang) School of Mathematics and Statistics, Huazhong University of Science and Technology, Wuhan, 430074, China
+
+Email address: zhanghongf@pku.edu.cn
+
+Abstract.
+
+We establish and prove several results for the smooth Casselman-Jacquet submodule and quotient functors for real reductive groups. In addition to exactness, surjectivity, transitivity and globalization results, we establish a stability property for the intersection of Jacquet subspaces. Our approach is based on a family of seminorms on the Casselman-Jacquet quotient module. As an application, we establish a full version of the real Bernstein-Zelevinsky filtrations for smooth Fréchet representations of moderate growth.
+
+1. Introduction
+
+1.1. Motivations
+
+The Casselman–Jacquet functor is a systematic tool for studying the restriction of representations of a reductive group to its parabolic subgroups. It was developed in the foundational work of Casselman, building on Harish-Chandra’s suggestive parallels between the real and $p$ -adic worlds—an idea often referred to as the Lefschetz principle [Ca78]. However, the significant topological differences between real and $p$ -adic groups introduce extra difficulties when studying the Casselman–Jacquet functor in the real setting.
+
+A main goal of this article is to establish several fundamental properties of the smooth Casselman–Jacquet functor. Classical treatments of this functor have focused predominantly on the algebraic side, namely Harish-Chandra modules. For instance, an application appears in the Casselman embedding theorem [CM82, SW82]; computations on principal series representations can be found in [Ab08]; and various functorial aspects are studied in [CGYD19]. Nevertheless, Casselman-Jacquet modules have also been investigated on the analytic side—i.e., for smooth representations—in earlier work [AGS15a, AGS15b].
+
+The smooth Casselman–Jacquet functor is particularly important in problems such as distinction, where non-admissible representations naturally arise. In such settings, the algebraic and analytic perspectives do not always perfectly coincide. A central contribution of this article is to overcome several topological obstacles in establishing these desired properties.
+
+Our methodology on the study of Casselman-Jacquet functors makes extensive use of seminorms, which are fundamental to the theory of representations of moderate growth (see [Ca89, Wa92, BK14]). Indeed, the articles [BK14, BGKKS25+] have extensively studied norms on Harish-Chandra modules, for example by proving the Sobolev equivalence of continuous norms on these modules.
+
+This work is part of a broader project [Ch23, CW26] to establish a comprehensive mathematical proof of branching laws for real general linear groups, following the blueprint previously laid out for the $p$ -adic case [Ch21, CS21, Ch23+, CP25+]. Since the Bernstein-Zelevinsky theory is essential to the entire $p$ -adic framework, it is therefore desirable to develop a parallel theory for the real case. The development of the smooth Casselman-Jacquet functor is designed for this.
+
+A main result of this article provides a resolution to the problem of establishing the real Bernstein–Zelevinsky filtration. Our results on this filtration complement those in [AGS15a, AGS15b], with a particular focus on representations of moderate growth. Beyond the Casselman–Jacquet functor, our approach relies on the analogy between Hecke algebras on the $p$ -adic side (see [BZ76]) and Schwartz algebras on the real side (see [dCl91]). The primary insight of our study builds on the basic cases treated in [Ch23], with further modifications discussed in [WZ25+]. Related problems, such as Duflo’s conjecture, are studied in [LOY23].
+
+1.2. Main results
+
+Let $G$ be a reductive Lie group and let $P$ be a parabolic subgroup of $G$ with its unipotent radical $N_{P}$ . Let $\mathfrak{n}=\mathrm{Lie}(N_{P})$ . Let $\mathrm{Rep}^{\infty,F}(G)$ (resp. $\mathrm{Rep}^{\infty,F}(P)$ ) be the category of smooth Fréchet representations of $G$ (resp. $P$ ) with moderate growth. A primary source of such representations of $G$ or $P$ comes from Casselman-Wallach representations [Ca89, Wa92], possibly from a larger reductive group that contains $G$ . For other examples, see e.g. [dCl91, BK14, CSu21]. Main examples in this article are those restricted from general linear groups to their mirabolic subgroups.
+
+Define two functors:
+
+$\mathbf{CJ}^{\infty}_{P}:\mathrm{Rep}^{\infty,F}(G)\rightarrow\mathrm{Rep}^{\infty,F}(P),\quad\mathbf{CJ}^{\infty}_{P}(\pi):=\varprojlim_{k}\pi/\overline{\mathfrak{n}^{k}.\pi},$
+
+and
+
+$\mathbf{CJ}^{\infty}_{s,P}:\mathrm{Rep}^{\infty,F}(G)\rightarrow\mathrm{Rep}^{\infty,F}(P),\quad\mathbf{CJ}^{\infty}_{s,P}(\pi):=\bigcap_{k=0}^{\infty}\overline{\mathfrak{n}^{k}.\pi}.$
+
+We may sometimes use $\mathbf{CJ}^{\infty}_{N_{P}}$ for $\mathbf{CJ}^{\infty}_{P}$ , and use $\mathbf{CJ}^{\infty}_{s,N_{P}}$ for $\mathbf{CJ}^{\infty}_{s,P}$ .
+
+We emphasize that our Casselman-Jacquet functors are defined with closure. In other words, the quotients are automatically Hausdorff. The definition suffices for representation-theoretic applications as long as they are computable; and the obvious merit is that our results are unconditional.
+
+A starting observation of the entire article is the following:
+
+Proposition 1.1.
+
+(=Corollary 4.4)
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(G)$ . Let $P$ be a parabolic subgroup of $G$ and let $\mathfrak{n}=\mathrm{Lie}(N_{P})$ . For each $k\in\mathbb{Z}_{\geq 1}$ , let $x_{k}$ be in $\overline{\mathfrak{n}^{k}.\pi}/\mathbf{CJ}_{s}^{\infty}(\pi)$ . Then $(x_{k})$ is a sequence converging to $0$ in
+$\pi/\mathbf{CJ}_{s}^{\infty}(\pi)$ .
+
+This leads to the following properties:
+
+Theorem 1.2.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(G)$ . Let $P$ be a parabolic subgroup of $G$ and let $\mathfrak{n}=\mathrm{Lie}(N_{P})$ . Then the following statements hold:
+
+(1)
+
+(=Corollary 5.2) $\overline{\mathfrak{n}.\mathbf{CJ}_{s,P}^{\infty}(\pi)}=\mathbf{CJ}_{s,P}^{\infty}(\pi)$ .
+
+(2)
+
+(=Proposition 6.1) The map from $\pi$ to $\mathbf{CJ}_{P}^{\infty}(\pi)$ is surjective, and hence we have the following strict short exact sequence:
+
+$0\rightarrow\mathbf{CJ}^{\infty}_{s,P}(\pi)\rightarrow\pi\rightarrow\mathbf{CJ}_{P}^{\infty}(\pi)\rightarrow 0.$
+
+(3)
+
+(=Propositions 7.1 and 7.2) For any epi morphism $f:\pi_{1}\rightarrow\pi_{2}$ , the maps $\mathbf{CJ}_{P}^{\infty}(f)$ and $\mathbf{CJ}_{s,P}^{\infty}(f)$ are also epi. For any surjective morphism from $\pi_{1}$ to $\pi_{2}$ , $\mathbf{CJ}^{\infty}_{P}(f)$ is also surjective.
+
+(4)
+
+(=Proposition 8.2) Let $Q$ be a parabolic subgroup of $G$ with $Q\subset P$ . Then $\mathbf{CJ}^{\infty}_{Q}\circ\mathbf{CJ}^{\infty}_{P}(\pi)\cong\mathbf{CJ}^{\infty}_{Q}(\pi)$ .
+
+Remark 1.3.
+
+The map from $\pi$ to $\mathbf{CJ}^{\infty}_{P}(\pi)$ behaves quite different between the $(\mathfrak{g},K)$ -modules and representations in $\mathrm{Rep}^{\infty,F}(G)$ . In the $(\mathfrak{g},K)$ -module case, the corresponding map is injective [CM82, Corollary 8.19], rather than surjective. This difference arises from some analytic behaviors due to completeness.
+
+Remark 1.4.
+
+We shall refer to Theorem 1.2(1) for the stability of the Casselman-Jacquet submodule. This property is useful for describing the Casselman-Jacquet submodule functor in terms of Schwartz algebra actions (see Corollary 9.2).
+
+Remark 1.5.
+
+In the theory of finitely generated modules over a Noetherian commutative ring, a proof of the stabilization analogue of Theorem 1.2(1) relies on the Artin-Rees lemma (see, e.g., the proof of [Ei95, Corollary 5.4]). However, we currently lack a version of the Artin-Rees lemma for smooth Fréchet representations of moderate growth (cf. Lemma 14.2).
+
+It is also known that stabilization fails for non-finitely generated modules (without a topology) over a Noetherian commutative ring.
+
+Our next result is the exactness of the Casselman-Jacquet functors for the category of Casselman-Wallach representations:
+
+Theorem 1.6.
+
+(= Theorem 14.3 + Corollary 14.4)
+Let $\mathcal{CW}(G)$ be the category of Casselman-Wallach representations of $G$ . Let $\iota:\mathcal{CW}(G)\rightarrow\mathrm{Rep}^{\infty,F}(G)$ be the embedding of $\mathcal{CW}(G)$ into $\mathrm{Rep}^{\infty,F}(G)$ . Then $\mathbf{CJ}_{s,P}^{\infty}\circ\iota$ and $\mathbf{CJ}_{P}^{\infty}\circ\iota$ send a short exact sequence to a strict short exact sequence.
+
+Remark 1.7.
+
+For $p$ -adic groups, the Jacquet functor can be realized as a Jacquet integral (see [BZ76, Lemma 2.33]), and this is important for establishing its exactness. It is well-known that the Jacquet functor for real groups, in the sense of Definition 12.2, is not exact.
+
+The exactness of the Casselman-Jacquet functor $\mathbf{CJ}^{\infty}$ cannot be deduced immediately from the Harish-Chandra setting of [Ca78], since the relevant functors may map representations outside the class of admissible ones. To circumvent this difficulty and prove exactness, we rely on a suitable variant of the Artin-Rees lemma (see Lemma 14.2).
+
+In contrast, in terms of computational aspects, it is more possible to transport from some known results of Casselman–Jacquet quotients of Harish-Chandra modules, and so this adds value to the study of those smooth functors. A transfer result in this direction is the following, and we direct the reader to the body of the article for unexplained terminologies:
+
+Theorem 1.8.
+
+(=Theorem 13.1)
+Let $\pi$ be a Casselman–Wallach representation of $G$ , and let $\pi_{K}$ be the associated Harish-Chandra module of $\pi$ i.e. the subspace of $K$ -finite vectors in $\pi$ , where $K$ is a maximal compact subgroup of $G$ . Then the partial Casselman–Jacquet functor (in the sense of Definition 12.2) of $\pi$ is the Casselman–Wallach globalization of the corresponding partial Casselman–Jacquet functor (in the sense of Definition 12.5) of $\pi_{K}$ .
+
+1.3. Application to real BZ filtrations
+
+The $p$ -adic Bernstein-Zelevinsky (BZ) theory is developed in [BZ76, BZ77] with application to the classification of irreducible smooth representations. One sees e.g. [Ch23+] for some recent developments on the subject. Roughly speaking, the BZ theory is to study a smooth $\mathrm{GL}_{n}$ -representation restricted to its mirabolic subgroup.
+
+To incorporate the smooth Casselman-Jacquet theory in our study of a BZ filtration, we need more notation. Let $\mathbb{K}\in\{\mathbb{R},\mathbb{C}\}$ and let:
+
+$G_{n}=\mathrm{GL}_{n}(\mathbb{K}),\quad V=V_{n-1}=\left\{\begin{pmatrix}I_{n-1}&v\\
+&1\end{pmatrix}:v\in\mathbb{K}^{n-1}\right\},\quad\mathfrak{v}_{n-1}:=\mathrm{Lie}(V_{n-1}).$
+
+Let $M_{n}$ be the mirabolic subgroup of $G_{n}$ . Let $\mathfrak{v}_{n-1}^{*}$ be the linear dual of $\mathfrak{v}_{n-1}$ . According to Theorem 1.2(2),
+one has a short exact sequence: for $\pi$ in $\mathrm{Rep}^{\infty,F}(M_{n})$ ,
+
+$0\rightarrow\mathbf{CJ}^{\infty}_{s,V}(\pi)\rightarrow\pi\rightarrow\mathbf{CJ}_{V}^{\infty}(\pi)\rightarrow 0.$
+
+A key issue in the BZ filtration is to provide an alternate description of $\mathbf{CJ}_{s,V}^{\infty}(\pi)$ , which is Proposition 1.9 below. The geometric origin of the description is based on the two $M_{n}$ -orbits in $\mathfrak{v}_{n-1}^{*}$ :
+
+$\mathfrak{v}_{n-1}^{*}\setminus\left\{0\right\}\hookrightarrow\mathfrak{v}_{n-1}^{*}\hookleftarrow\left\{0\right\}.$
+
+One may view that $\mathbf{CJ}^{\infty}_{s,V}(\pi)$ comes from the open orbit $\mathfrak{v}_{n-1}^{*}\setminus\left\{0\right\}$ while $\mathbf{CJ}_{V}^{\infty}(\pi)$ comes from the closed orbit $\left\{0\right\}$ . Proposition 1.9(1) below shall make the meaning of the sentence clearer.
+
+We now need more ingredients to complete our story. Let $\phi$ be a twisted character on $V_{n-1}$ defined as in Section 18.1. Define $\Phi^{-}:\mathrm{Rep}^{\infty,F}(M_{n})\rightarrow\mathrm{Rep}^{\infty,F}(M_{n-1})$ given by
+
+$\Phi^{-}(\pi):=\delta^{-1/2}\cdot\pi/\mathfrak{v}_{n-1}.(\pi\otimes\phi^{-1}),$
+
+where $\delta$ is a normalized character of $M_{n-1}$ , and $\phi$ is a non-degenerate unitary character of $V_{n-1}$ . The well-definedness of $\Phi^{-}$ is Proposition 1.9(2). It may be remarkable to point out that $\Phi^{-}$ admits a natural right adjoint functor via the Frobenius reciprocity, while admitting a left adjoint functor is an interesting property in BZ theory. We shall denote the left adjoint functor of $\Phi^{-}$ by $\Phi^{+}$ , which is in the form of a Schwartz induction (see Section 16.4 for details).
+
+The moderate growth condition allows one to define an action of the Schwartz algebra $\mathcal{S}(\mathfrak{v}_{n-1})$ on $\pi$ i.e. there exists a continuous map:
+
+$a:\mathcal{S}(\mathfrak{v}_{n-1})\widehat{\otimes}\pi\rightarrow\pi.$
+
+Let $\mathcal{S}(\mathfrak{v}_{n-1}^{*}\setminus\left\{0\right\})$ be the subspace of all functions in $\mathcal{S}(\mathfrak{v}_{n-1}^{*})$ with all derivatives vanishing at $0$ . Let $\mathcal{C}_{k}(\mathfrak{v}_{n-1})$ be the space spanned by the $k$ -th derivatives of functions in $\mathcal{S}(\mathfrak{v}_{n-1})$ (see (3.5)). Under the Fourier transform in Section 2.4, it takes $\mathcal{S}(\mathfrak{v}_{n-1}^{*}\setminus\left\{0\right\})$ to $\bigcap_{k=1}^{\infty}\mathcal{C}_{k}(\mathfrak{v}_{n-1})$ . The space $\mathcal{S}(\mathfrak{v}_{n-1}^{*}\setminus\left\{0\right\}).\pi$ is defined to be the image of $(\bigcap_{k=1}^{\infty}\mathcal{C}_{k}(\mathfrak{v}_{n-1}))\widehat{\otimes}\pi$ under the map $a$ above.
+
+The role of the Fourier transform is to help transform the space $\mathcal{S}(\mathfrak{v}_{n-1}^{*}\setminus\left\{0\right\}).\pi$ into the mirabolic induction in Section 16. This will then allow one to apply the imprimitivity theorem in Section 17 to obtain several desired properties, summarized as follows:
+
+Proposition 1.9.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(M_{n})$ . Then the following statements hold:
+
+(1)
+
+(cf. Corollary 9.2) $\mathbf{CJ}_{s,V}^{\infty}(\pi)=\overline{\mathcal{S}(\mathfrak{v}_{n-1}^{*}\setminus\left\{0\right\}).\pi}$ .
+
+(2)
+
+(=Lemma 18.2(2)) $\Phi^{-}(\pi)$ is Hausdorff.
+
+(3)
+
+(=Corollary 18.4) There exists a continuous bijective $M_{n}$ -equivariant map from $\Phi^{+}\circ\Phi^{-}(\pi)$ to $\mathcal{S}(\mathfrak{v}_{n-1}^{*}\setminus\left\{0\right\}).\pi$ .
+
+The upshot of Proposition 1.9 is that it enables one to obtain the real BZ filtration in Theorem 19.4 through repeated applications; see Definition 19.1 for further details.
+
+To understand the successive subquotients of the Bernstein-Zelevinsky filtrations, the problem naturally reduces to two tasks: (i) studying the module $\mathbf{CJ}^{\infty}_{V_{n-k}}\circ(\Phi^{-})^{k-1}(\pi)$ , and (ii) describing the closure of these modules in the sense of Proposition 1.9. With regard to these, we further offer two additional remarks.
+
+Remark 1.10.
+
+For (i) above, there are much progress for $p$ -adic group case (see [Ch23+] and references therein). For real group case, we expect that certain structural features (e.g. simple quotients) of the associated Casselman-Jacquet functors can be computed via the tools developed in [CW26, CP25+], in addition to Theorem 1.8. Moreover, a strengthened result foreshadowed in [CW26, Section 12.2] is anticipated in the forthcoming work [CW26+]; this development should further facilitate the computation of higher structures of Casselman-Jacquet functors using tools from the theory of $p$ -adic groups.
+
+Remark 1.11.
+
+For (ii) , the space $\mathcal{S}(\mathfrak{v}_{n-1}^{*}\setminus\left\{0\right\}).\pi$ is not necessarily complete and so the bijection in Proposition 1.9(3) is not necessarily a homeomorphism. One sees a nuclearity conjecture and discussions in Section 19.4.
+
+1.4. Guiding examples
+
+We finally provide examples to illustrate the above results and guide towards proofs of the results.
+
+Example 1.12.
+
+(Finite-dimensional representations)
+Let $G$ be a reductive Lie group, let $P$ be any parabolic subgroup of $G$ and let $\mathfrak{n}=\mathrm{Lie}(N_{P})$ . Let $\pi$ be a finite-dimensional representation of $G$ . As $\mathfrak{n}^{k}$ acts trivially on $\pi$ for sufficiently large $k$ ,
+
+$\mathbf{CJ}^{\infty}_{P}(\pi)=\pi,\quad\mathbf{CJ}^{\infty}_{s,P}(\pi)=0.$
+
+Example 1.13.
+
+(Schwartz functions on $\mathbb{R}^{\times}$ )
+Let $M_{2}$ be the mirabolic subgroup of $\mathrm{GL}_{2}(\mathbb{R})$ i.e. containing all matrices of the form $\begin{pmatrix}t&a\\
+0&1\end{pmatrix}$ with $t\in\mathbb{R}^{\times},a\in\mathbb{R}$ . Let $\pi=\mathcal{S}(\mathbb{R}^{\times})$ be the space of Schwartz functions from $\mathbb{R}^{\times}$ to $\mathbb{C}$ , equipped with the standard topology. See the beginning of Section 2.5 for details.
+
+We equip $\pi$ with the $M_{2}$ -action given by:
+
+$\left(\begin{pmatrix}1&a\\
+0&1\end{pmatrix}.f\right)(x)=e^{-2\pi\sqrt{-1}xa}f(x),\quad\left(\begin{pmatrix}t&\\
+&1\end{pmatrix}.f\right)(x)=f(tx).$
+
+For $N=\left\{\begin{pmatrix}1&a\\
+&1\end{pmatrix}:a\in\mathbb{R}\right\}$ and $\mathfrak{n}=\mathrm{Lie}(N)$ , $\pi$ satisfies the stability property in Theorem 1.2(1). In other words, $\mathbf{CJ}^{\infty}_{N}(\pi)=0$ and $\mathbf{CJ}^{\infty}_{s,N}(\pi)=\pi$ .
+
+Example 1.14.
+
+(Principal series for $\mathrm{GL}_{2}$ )
+Let $G=\mathrm{GL}_{2}(\mathbb{R})$ and let $B$ be the subgroup of upper triangular matrices in $G$ . For $s\in\mathbb{C}$ , let $\chi_{s}:\mathbb{R}^{\times}\rightarrow\mathbb{C}^{\times}$ given by $\chi(t)=|t|^{s}$ . We consider the following normalized parabolically induced module: for $s_{1},s_{2}\in\mathbb{C}$
+
+$\mathrm{Ps}(s_{1},s_{2}):=\mathrm{Ind}_{B}^{\mathrm{GL}_{2}(\mathbb{R})}(\chi_{s_{1}}\boxtimes\chi_{s_{2}}).$
+
+Then $\mathbf{CJ}_{B}^{\infty}(\mathrm{Ps}(s_{1},s_{2}))$ admits a decreasing Hausdorff filtration
+
+$\ldots\subset F_{2}\subset F_{1}\subset F_{0}=\mathbf{CJ}_{B}^{\infty}(\mathrm{Ps}(s_{1},s_{2}))$
+
+such that the successive subquotients $F_{\ell}/F_{\ell+1}$ are $2$ -dimensional $M_{2}$ -representation such that
+
+(1)
+
+the unipotent subgroup of $B$ acts trivially; and
+
+(2)
+
+the subgroup $\left\{\begin{pmatrix}t&\\
+&1\end{pmatrix}:t\in\mathbb{R}^{\times}\right\}$ acts by the eigenvalues $|t|^{s_{1}+\frac{1}{2}}t^{\ell}$ and $|t|^{s_{2}+\frac{1}{2}}t^{\ell}$ ; and
+
+(3)
+
+$\mathbf{CJ}_{B}^{\infty}(\mathrm{Ps}(s_{1},s_{2}))\cong\varprojlim_{k}F_{0}/F_{k}$ .
+
+Moreover, $\mathbf{CJ}_{s,B}^{\infty}(\pi)\cong\mathcal{S}(\mathbb{R}^{\times})$ , where $\mathcal{S}(\mathbb{R}^{\times})$ is described in Example 1.13. Detailed computations can be found in [Ch23, Section 5].
+
+Example 1.15.
+
+(Discrete series for $\mathrm{GL}_{2}$ )
+We use notations in Example 1.13. Assume $s_{1}=\frac{2m-1}{2}$ and $s_{2}=\frac{-2m+1}{2}$ for some $m\in\mathbb{Z}_{\geq 1}$ . Then $\mathrm{Ps}(s_{1},s_{2})$ is reducible with two irreducible composition factors. The unique irreducible submodule of $\mathrm{Ps}(s_{1},s_{2})$ is an essentially discrete series, denoted by $DS_{2m}$ . By Theorem 1.6 and Examples 1.12 and 1.14, one may deduce that $\mathbf{CJ}^{\infty}_{s,B}(DS_{2m})\cong\mathcal{S}(\mathbb{R}^{\times})$ , and $\mathbf{CJ}^{\infty}_{B}(DS_{2m})$ admits a decreasing Hausdorff filtration $\ldots\subset F_{2}\subset F_{1}\subset F_{0}$ whose successive subquotients $F_{\ell}/F_{\ell+1}$ satisfy that the subgroup $\left\{\begin{pmatrix}t&\\
+&1\end{pmatrix}:t\in\mathbb{R}^{\times}\right\}$ acts by the eigenvalues $|t|^{m+\ell}$ and $\mathrm{sgn}(t)|t|^{m+\ell}$ . See [Ch23, Section 5] for more details.
+
+1.5. Relations of key results
+
+—
+
+SmnCJ: Property of seminorms on Casselman–Jacquet quotients (Proposition 4.3)
+
+—
+
+StabCJs: Stability of Casselman–Jacquet submodules (Corollary 5.2)
+
+—
+
+Surj: Surjectivity from $\pi$ to $\mathbf{CJ}^{\infty}(\pi)$ (Proposition 6.1)
+
+—
+
+EpCJ: Preserving epiness/surjectivity for Casselman-Jacquet submodule and quotient functors (Propositions 7.1 and 7.2)
+
+—
+
+TrnCJ: Transitivity of Casselman-Jacquet quotient functors (Proposition 8.2)
+
+—
+
+CJSw : Description of Casselman-Jacquet submodules in terms of Schwartz algebra actions (Corollary 9.2)
+
+—
+
+AbCatP: The abelian categorical property for the Casselman-Wallach category of a parabolic subgroup (Corollary 11.5)
+
+—
+
+GbCJ: Globalization of partial Casselman-Jacquet quotient functors (Theorem 13.1)
+
+—
+
+ARL: Artin-Rees lemma for the Casselman-Wallach category (Lemma 14.2)
+
+—
+
+ExtCJ: Exactness of Casselman-Jacquet functors in the Casselman-Wallach category (Theorem 14.3)
+
+—
+
+HsfDer: Hausdorffness of the functor $\Phi^{-}$ (Lemma 18.2(2))
+
+—
+
+RlBZ: Real Bernstein-Zelevinsky filtrations (Theorem 19.4)
+
+SmnCJAbCatPStabCJsSurjGbCJCJSwEpCJTranCJARLHsfDerRlBZExtCJ
+
+The solid arrows above mean logical implications in our development, and the two dotted arrows mean tools for computational aspects of BZ filtrations. More discussion of the proof strategy or ideas for the proof of each individual result can be found in the corresponding sections of the results.
+
+1.6. Organization of the article
+
+Part I is devoted to the properties of Casselman-Jacquet functors. Section 2 sets up basic notations, and particularly reviews the quotient topology and Fourier transform. Section 3 studies the Schwartz algebra action from a unipotent subgroup. Section 4 discusses a seminorm on Casselman-Jacquet modules, which is used to show a stability result in Section 5, and a surjectivity result in Section 6. Then we deduce some functorial properties in Section 7, and a transitivity result in Section 8, and a Schwartz algebra description in Section 9.
+
+Part II specializes the functors to the category of Casselman-Wallach representations. In Sections 10 and 11, we define some categories for representations of parabolic subgroups and study their globalization. Section 12 studies some adjointness property of Jacquet functors, and then to establish a globalization result in Section 13. Section 14, we prove an Artin-Rees lemma and an exactness result.
+
+Part III studies a full version of real Bernstein-Zelevinsky filtrations. Section 15 defines the mirabolic induction and Section 17 shows the imprimitivity theorem. Sections 16, 18 and 19 establish real Bernstein-Zelevinsky filtrations and related properties.
+
+1.7. Acknowledgements
+
+The first-named author would like to thank Dragan Miličić and Gordan Savin for fruitful discussions during his visit at the University of Utah in March 2026. He would also like to thank Dmitry Gourevitch, Henryk Hecht, Peter Trapa, Daniel Wong and Chengbo Zhu for helpful conversations or discussions during different stages of this project. The first-named author and the second-named author are grateful to Binyong Sun for inspiring discussions. The second-named author thanks Xuhua He for his continuous support and encouragement.
+
+This project is supported in part by the Research Grants Council of the Hong Kong Special Administrative Region, China (Project No: 17305223, 17308324) and the National Natural Science Foundation of China (Project No. 12322120). The second-named author is partially supported by the New Cornerstone Science Foundation through the New Cornerstone Investigator Program awarded to Professor Xuhua He. He is also supported by the National Natural Science Foundation of China (Grant No. 123B1004).
+
+Part I Basic properties of smooth Casselman-Jacquet functors
+
+2. Preliminaries
+
+2.1. General notions
+
+Let $G$ be a Lie group. A representation $\pi$ of $G$ is said to be continuous if $\pi$ is a topological vector space over $\mathbb{C}$ such that the map
+
+$G\times\pi\rightarrow\pi$
+
+is continuous.
+
+Let $\pi$ be a continuous representation of $G$ . A vector $v\in\pi$ is said to be smooth if the map $G\to\pi$ given by $g\mapsto\pi(g)v=g.v$ is a smooth map. We say that $\pi$ is smooth if each vector in $\pi$ is smooth. We say that $\pi$ is Fréchet if the underlying topology is Fréchet, i.e. the topology is defined by a metric and the space is Hausdorff, locally convex and complete under the topology.
+
+For a reductive Lie group $G$ (see [BW00, Chapter 0, Sec. 3.1]), we fix an algebraic scale $||\cdot||_{G}$ on $G$ as in [BK14, 2.1.2] (also see [Wa88, Section 2.A.2]). A smooth representation $\pi$ of $G$ is of moderate growth if for every continuous seminorm $p_{1}$ of $\pi$ , there exists an integer $r\in\mathbb{Z}_{\geq 0}$ and a continuous seminorm $p_{2}$ of $\pi$ such that, for all $v\in\pi$ and all $g\in G$ ,
+
+$p_{1}(\pi(g)v)\leq||g||^{r}_{G}\cdot p_{2}(v).$
+
+Let $\mathrm{Rep}^{\infty,F}(G)$ be the category of smooth Fréchet representations of $G$ of moderate growth, whose morphisms are continuous $G$ -equivariant linear maps. A representation $\pi$ in $\mathrm{Rep}^{\infty,F}(G)$ is said to be (topologically) irreducible if there is no proper non-zero closed $G$ -invariant subspace of $\pi$ . We remark that the category $\mathrm{Rep}^{\infty,F}(G)$ is not abelian, but it is quasi-abelian, see, for example, [Ka93, Section 2] for more discussions. Nevertheless, for $\pi$ in $\mathrm{Rep}^{\infty,F}(G)$ , any closed $G$ -invariant subspace of $\pi$ is still in $\mathrm{Rep}^{\infty,F}(G)$ and any Hausdorff $G$ -invariant quotient of $\pi$ is also in $\mathrm{Rep}^{\infty,F}(G)$ , see [Wa92, Lemma 11.5.2] or [BK14, Lemma 2.9].
+
+For a parabolic subgroup $P$ of $G$ , write $N_{P}$ to be the unipotent radical of $P$ and $M_{P}$ to be the Levi subgroup of $P$ .
+
+2.2. Quotient topology
+
+Let $\pi$ be a Fréchet space. Let $\left\{p_{i}\right\}_{i\in\mathbb{Z}_{\geq 1}}$ be a countable family of seminorms defining the topology on a vector space $\pi$ . One has a metric on $\pi$ defining the topology of $\pi$ given by:
+
+$d(v,v^{\prime})=\sum_{i=1}^{\infty}\frac{1}{2^{i}}\frac{p_{i}(v-v^{\prime})}{1+p_{i}(v-v^{\prime})}.$
+
+The Hausdorffness for $\pi$ is equivalent to:
+
+$p_{i}(v)=0\mbox{ for all $i\in\mathbb{Z}_{\geq 1}$}\quad\Longleftrightarrow\quad v=0.$
+
+By summing or maximizing the seminorms if necessary, we may always assume the seminorms are increasing, i.e. $p_{1}\leq p_{2}\leq p_{3}\leq\ldots$ .
+
+Now let $\kappa$ be a closed subspace of $\pi$ , equipped with the subspace topology. Define a metric on $\pi/\kappa$ by
+
+$\widetilde{d}([v],[v^{\prime}]):=\mathrm{inf}\left\{d(\widetilde{v},\widetilde{v}^{\prime}):\widetilde{v}\in[v],\widetilde{v}^{\prime}\in[v^{\prime}]\right\}.$
+
+It is a classical result that the topology determined by the metric $\widetilde{d}$ agrees with the quotient topology.
+
+Alternatively, one can define a family of seminorms as:
+
+$\widetilde{p}_{n}([v]):=\mathrm{inf}\left\{p_{n}(\widetilde{v}):\widetilde{v}\in[v]\right\}.$
+
+This family $\left\{\widetilde{p}_{n}\right\}$ of seminorms defines the topology on $\pi/\kappa$ . This defines another metric
+
+$\overline{d}([v],[v^{\prime}]):=\sum_{i=1}^{\infty}\frac{1}{2^{i}}\frac{\widetilde{p}_{i}([v]-[v^{\prime}])}{1+\widetilde{p}_{i}([v]-[v^{\prime}])}.$
+
+One observes that, for any $[v],[v^{\prime}]$ in $\pi/\kappa$ , $\overline{d}([v],[v^{\prime}])\leq\widetilde{d}([v],[v^{\prime}])$ . Hence, the topology defined by $\overline{d}$ is a priori weaker than the topology defined by $\widetilde{d}$ . By the open mapping theorem, the two topologies indeed agree.
+
+2.3. Projective tensor products
+
+Let $\pi_{1}$ and $\pi_{2}$ be two Fréchet spaces. Let $\left\{p_{i}\right\}_{i\in\mathbb{Z}_{\geq 1}}$ and $\left\{q_{i}\right\}_{i\in\mathbb{Z}_{\geq 1}}$ be families of seminorms defining the topology of $\pi_{1}$ and $\pi_{2}$ respectively. Define the projective seminorms $\left\{p_{i}\otimes q_{j}\right\}_{i,j\in\mathbb{Z}_{\geq 1}}$ as: for any $v\in\pi_{1}\otimes\pi_{2}$ as ([Tr06, Chapter 43]):
+
+$(p_{i}\otimes q_{j})(v)=\mathrm{inf}\left\{r>0:v\in r\omega\right\},$
+
+where $\omega$ is the balanced convex hull of the set $\left\{v_{1}\otimes v_{2}\in\pi_{1}\otimes\pi_{2}:p_{i}(v_{1})\leq 1,q_{j}(v_{2})\leq 1\right\}$ . According to [Tr06, Proposition 43.1], for any $v\in\pi_{1}\otimes\pi_{2}$ ,
+
+$(p_{i}\otimes q_{j})(v)=\inf\left\{\sum_{k}p_{i}(v_{1}^{k})\cdot q_{j}(v_{2}^{k})\right\},$
+
+where $v_{1}^{k}$ and $v_{2}^{k}$ run for all the finite sums such that $v=\sum_{k}v_{1}^{k}\otimes v_{2}^{k}$ .
+
+The family $\left\{p_{i}\otimes q_{j}\right\}_{i,j}$ of seminorms defines a metrizable locally convex topology on the (algebraic) tensor product $\pi_{1}\otimes\pi_{2}$ . The projective tensor product $\pi_{1}\widehat{\otimes}\pi_{2}$ is the completion of $\pi_{1}\otimes\pi_{2}$ under the metric.
+
+2.4. Fourier transform on $\mathcal{S}(\mathbb{R}^{n},\pi)$
+
+Let $\pi$ be a Fréchet space (over $\mathbb{C}$ ) with the associated seminorms $q_{j}$ , $j\in\mathbb{Z}_{\geq 1}$ . We shall write the variable vector $x$ in $\mathbb{R}^{n}$ as $(x_{1},\ldots,x_{n})$ and the corresponding partial derivatives by $\partial_{1},\ldots,\partial_{n}$ . Let $\mathcal{S}(\mathbb{R}^{n},\pi)$ be the space of $\pi$ -valued Schwartz functions on $\mathbb{R}^{n}$ , that is, the space of smooth function $f:\mathbb{R}^{n}\rightarrow\pi$ such that for any $k,k_{1},\ldots,k_{n}\in\mathbb{Z}_{\geq 0}$ , and any $j\in\mathbb{Z}_{\geq 1}$ ,
+
+$\mathrm{sup}_{(x_{1},\ldots,x_{n})\in\mathbb{R}^{n}}\left\{(1+|x_{1}|^{2}+\ldots+|x_{n}|^{2})^{k}\cdot q_{j}(\partial_{1}^{k_{1}}\ldots\partial_{n}^{k_{n}}f(x_{1},\ldots,x_{n}))\right\}<\infty.$
+
+Define a family of seminorms on $\mathcal{S}(\mathbb{R}^{n},\pi)$ : for $k,k_{1},\ldots,k_{n}\in\mathbb{Z}_{\geq 0}$ , and $j\in\mathbb{Z}_{\geq 1}$
+
+$p_{k,k_{1},\ldots,k_{n}}^{j}(f)=\mathrm{sup}_{(x_{1},\ldots,x_{n})\in\mathbb{R}^{n}}\left\{(1+|x_{1}|^{2}+\ldots+|x_{n}|^{2})^{k}\cdot q_{j}(\partial_{1}^{k_{1}}\ldots\partial_{n}^{k_{n}}f(x_{1},\ldots,x_{n}))\right\}.$
+
+We shall equip $\mathcal{S}(\mathbb{R}^{n},\pi)$ with the topology induced by the family of seminorms $\left\{p_{k,k_{1},\ldots,k_{n}}^{j}\right\}$ .
+
+Let $(\mathbb{R}^{n})^{*}$ be the linear dual of $\mathbb{R}^{n}$ . Let $\langle\cdot,\cdot\rangle$ be the non-degenerate pairing of $(\mathbb{R}^{n})^{*}\times\mathbb{R}^{n}\rightarrow\mathbb{R}$ given by $\langle y,x\rangle:=y(x)$ . The pairing $\langle\cdot,\cdot\rangle$ identifies $(\mathbb{R}^{n})^{*}$ with $\mathbb{R}^{n}$ , and let $(y_{1},\ldots,y_{n})$ be the dual vector of $(\mathbb{R}^{n})^{*}$ i.e. $\langle(y_{1},\ldots,y_{n}),(x_{1},\ldots,x_{n})\rangle=x_{1}y_{1}+\ldots+x_{n}y_{n}$ .
+
+The Fourier transform defines a homeomorphism from $\mathcal{S}(\mathbb{R}^{n},\pi)$ onto $\mathcal{S}((\mathbb{R}^{n})^{*},\pi)$ : for $f\in\mathcal{S}(\mathbb{R}^{n},\pi)$ and for $y\in(\mathbb{R}^{n})^{*}$ ,
+
+$\widehat{f}(y)=\int_{\mathbb{R}^{n}}e^{2\sqrt{-1}\pi\langle y,x\rangle}f(x)\penalty\ dx,$
+
+with the standard Euclidean measure $dx$ and so
+
+$\widehat{\partial_{i}f}(y)=-2\sqrt{-1}\pi y_{i}\widehat{f}(y),\mbox{ and }\quad\widehat{x_{i}\cdot f}(y)=\frac{1}{2\sqrt{-1}\pi}\partial_{y_{i}}(\widehat{f})(y).$
+
+Suppose further that there exists a linear group action of a Lie group $G$ on $\mathbb{R}^{n}$ . This induces a continuous group action $G$ on $\mathcal{S}(\mathbb{R}^{n},\pi)$ given by $(g.f)(x)=f(g^{-1}.x)$ . Under the Fourier transform, for $f\in\mathcal{S}((\mathbb{R}^{n})^{*},\pi)$ and $g\in G$ ,
+
+$\widehat{g.f}(y)=|\mathrm{det}(g)|\cdot(\widehat{f}(g^{-1}.y)),$
+
+where $\det(g)$ is the determinant of the action of $g$ on $\mathbb{R}^{n}$ .
+
+Let $\mathcal{S}((\mathbb{R}^{n})^{*}\setminus\left\{0\right\},\pi)$ be the space of smooth functions in $\mathcal{S}((\mathbb{R}^{n})^{*},\pi)$ , all of whose derivatives vanish at $0$ , equipped with the subspace topology from $\mathcal{S}((\mathbb{R}^{n})^{*}.\pi)$ . Then the Fourier transform restricts to a topological isomorphism between the two spaces $\mathcal{S}((\mathbb{R}^{n})^{*}\setminus\left\{0\right\},\pi)$ and
+
+$\bigcap_{i=0}^{\infty}\mathrm{Span}_{\mathbb{C}}\left\{\partial_{n}^{m_{n}}\ldots\partial_{1}^{m_{1}}f:f\in\mathcal{S}(\mathbb{R}^{n},\pi),m_{1},\ldots,m_{n}\in\mathbb{Z}_{\geq 0}\ \text{s.t.}\ \sum_{j=1}^{n}m_{j}=i\right\}.$
+
+2.5. Power series $\mathbb{C}[[x_{1},\ldots,x_{n}]]$
+
+Let $\mathbb{C}[[x_{1},\ldots,x_{n}]]$ be the space of formal power series of $n$ -variables at $0$ . Define a countable family $\left\{\widetilde{p}_{k_{1},\ldots,k_{n}}\right\}_{k_{1},\ldots,k_{n}\in\mathbb{Z}_{\geq 0}}$ of seminorms on $\mathbb{C}[[x_{1},\ldots,x_{n}]]$ given by:
+
+$\widetilde{p}_{k_{1},\ldots,k_{n}}(Q):=|(\partial_{1}^{k_{1}}\ldots\partial_{n}^{k_{n}}Q)(0)|.$
+
+This family determines the topology on $\mathbb{C}[[x_{1},\ldots,x_{n}]]$ and turns it into a Fréchet space.
+
+As topological vector spaces, the classical Borel’s lemma asserts that:
+
+(2.1)
+
+$\displaystyle 0\rightarrow\mathcal{S}(\mathbb{R}^{n}\setminus\left\{0\right\})\stackrel{{\scriptstyle\iota}}{{\rightarrow}}\mathcal{S}(\mathbb{R}^{n})\stackrel{{\scriptstyle\mathrm{pr}}}{{\rightarrow}}\mathbb{C}[[x_{1},\ldots,x_{n}]]\rightarrow 0,$
+
+where $\iota$ is the inclusion map, and $\mathrm{pr}(f)$ is given by the Taylor series expansion of $f$ at $0$ . One may see [CHM00, Section 2] for more related discussions.
+
+Note that
+
+(2.2)
+
+$\displaystyle x_{1}\mathcal{S}(\mathbb{R}^{n}\setminus\left\{0\right\})+\ldots+x_{n}\mathcal{S}(\mathbb{R}^{n}\setminus\left\{0\right\})=\mathcal{S}(\mathbb{R}^{n}\setminus\left\{0\right\}).$
+
+Indeed, for any $f\in\mathcal{S}(\mathbb{R}^{n}\setminus\left\{0\right\})$ ,
+
+$f=x_{1}\left(\frac{x_{1}f}{x_{1}^{2}+\ldots+x_{n}^{2}}\right)+\ldots+x_{n}\left(\frac{x_{n}f}{x_{1}^{2}+\ldots+x_{n}^{2}}\right)\in x_{1}\mathcal{S}(\mathbb{R}^{n}\setminus\left\{0\right\})+\ldots+x_{n}\mathcal{S}(\mathbb{R}^{n}\setminus\left\{0\right\}).$
+
+Combining (2.1) and (2.2), one also sees that $x_{1}\mathcal{S}(\mathbb{R}^{n})+\ldots+x_{n}\mathcal{S}(\mathbb{R}^{n})$ is the subspace of functions in $\mathcal{S}(\mathbb{R}^{n})$ vanishing at $0$ .
+
+3. Schwartz algebra actions
+
+In this section, we discuss actions from Schwartz algebras, see e.g. [dCl91] for more discussions. We shall consider $G$ to be a reductive Lie group in the remaining of Part I.
+
+3.1. Schwartz algebra modules
+
+Let $N$ be the unipotent radical of a parabolic subgroup $P$ of $G$ . Let $\mathfrak{n}=\mathrm{Lie}(N)$ . As $N$ is simply-connected, the exponential map $\mathrm{exp}$ defines a diffeomorphism from $\mathfrak{n}$ to $N$ . We shall usually identify $\mathfrak{n}\cong\mathbb{R}^{n}$ for some $n$ , and so we have the space $\mathcal{S}(\mathfrak{n})$ of Schwartz functions from $\mathfrak{n}$ to $\mathbb{C}$ , discussed in Sections 2.4 and 2.5.
+
+With a fixed scale $||\cdot||_{G}$ on $G$ as in [BK14, 2.1.2], one can deduce that $||\mathrm{exp}(x)||_{G}$ ( $x\in\mathfrak{n}$ ) is bounded by a polynomial function on $\mathfrak{n}$ . Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(N)$ . With the moderate growth condition, we obtain a well-defined continuous map [Wa92, Section 11.8]:
+
+(3.3)
+
+$\displaystyle a:\mathcal{S}(\mathfrak{n})\widehat{\otimes}\pi\rightarrow\pi$
+
+defined by
+
+(3.4)
+
+$\displaystyle f\otimes v\mapsto\pi(f)v:=\int_{\mathfrak{n}}f(x)\cdot\mathrm{exp}(x).v\penalty\ dx,$
+
+where $dx$ is the Euclidean measure on $\mathfrak{n}$ . Indeed $dx$ is the Haar measure of $N$ . We shall say that the above map is the $\mathcal{S}(\mathfrak{n})$ -action on $\pi$ .
+
+It follows from the Dixmier-Malliavin Theorem that:
+
+Proposition 3.1.
+
+(see [BK14, Proposition 2.20])
+The $\mathcal{S}(\mathfrak{n})$ -action on $\pi$ is non-degenerate, i.e. the map in (3.3) is surjective.
+
+3.2. Some module structure of $\mathcal{S}(\mathfrak{n})$
+
+One considers $\mathcal{S}(\mathfrak{n})$ as an $N$ -representation, via the following action: for $f\in\mathcal{S}(\mathfrak{n})$ , and for $g\in N$ and $X\in\mathfrak{n}$ ,
+
+$(g.f)(X)=f(\mathrm{log}(g^{-1}\mathrm{exp}(X))).$
+
+This induces an $N$ -action on $\mathcal{S}(\mathfrak{n})$ , and so induces an $N$ -action on $\mathcal{S}(\mathfrak{n})\widehat{\otimes}\pi$ determined by: for $f\in\mathcal{S}(\mathfrak{n})$ and $v\in\pi$ , and for $g\in N$ ,
+
+$g.(f\otimes v)=(g.f)\otimes v.$
+
+Then, with $dx$ to be a Haar measure, the map in (3.4) is also $N$ -equivariant. We can extend $\mathcal{S}(\mathfrak{n})\widehat{\otimes}\pi$ to a $P$ -representation determined by: for $f\in\mathcal{S}(\mathfrak{n})$ and $v\in\pi$ , and for $g\in M_{P}$ ,
+
+$g.(f\otimes v)=(g.f)\otimes(g.v).$
+
+The map in (3.4) is also $P$ -equivariant. The space $\mathcal{S}(\mathfrak{n})$ is in $\mathrm{Rep}^{\infty,F}(P)$ (see [BK14, Remark 2.19 and Proposition 2.20]).
+
+Let $\mathrm{Diff}_{k}(\mathfrak{n})$ be the space of homogeneous differential operators on $\mathfrak{n}$ of degree $k$ . For a fixed $k\in\mathbb{Z}_{\geq 0}$ , let
+
+(3.5)
+
+$\displaystyle\mathcal{C}_{k}(\mathfrak{n})=\mathcal{C}_{k}:=\left\{\sum_{j=1}^{r}D_{j}f_{j}:f_{j}\in\mathcal{S}(\mathfrak{n}),D_{j}\in\mathrm{Diff}_{k}(\mathfrak{n}),r\in\mathbb{Z}_{\geq 1}\right\}.$
+
+The proof of Lemma 3.2 in the following is based on an inductive analysis of the multiplication of the corresponding unipotent radical. In the abelian case, the lemma could be simpler by simply applying the Fourier transform.
+
+Lemma 3.2.
+
+We use the above notation. Then the space $\bigcap_{k=0}^{\infty}\mathcal{C}_{k}$ is invariant under the $\mathfrak{n}$ -action.
+
+Proof.
+
+Let $n=\mathrm{dim}\penalty\ \mathfrak{n}$ . Let $\mathfrak{n}_{0}=\mathfrak{n}$ . For $i\geq 1$ , inductively define $\mathfrak{n}_{i}=[\mathfrak{n}_{i-1},\mathfrak{n}]$ . The nilpotency of $\mathfrak{n}$ implies that $\mathfrak{n}_{i}=0$ for $i\geq n$ . Let $r^{*}$ be the largest non-negative integer such that $\mathfrak{n}_{i^{*}}\neq 0$ . Now, we fix a basis $X_{1},\ldots,X_{i_{1}}$ for $\mathfrak{n}_{r^{*}}$ , and then extend to a basis $X_{1},\ldots,X_{i_{2}}$ ( $i_{2}>i_{1}$ ) for $\mathfrak{n}_{r^{*}-1}$ . Repeat the same process and then obtain a basis $X_{1},\ldots,X_{n}$ for $\mathfrak{n}$ . We write $\partial_{X_{i}}$ for the corresponding partial differentiation with respect to $X_{i}$ on functions in $\mathcal{S}(\mathfrak{n})$ . For $f\in\mathcal{S}(\mathfrak{n})$ , we shall write $f(a_{1},\ldots,a_{n})$ to represent $f(a_{1}X_{1}+\ldots+a_{n}X_{n})$ .
+
+Let $f\in\bigcap_{k=0}^{\infty}\mathcal{C}_{k}$ . It follows from the Baker-Campbell-Hausdorff formula that: for $Y\in\mathfrak{n}$ and $f\in\mathcal{S}(\mathfrak{n})$ , and a variable $t$ ,
+
+$(\mathrm{exp}(tY).f)(X)=f(X-tY-\frac{t}{2}[Y,X]+\frac{t^{2}}{12}[Y,[Y,X]]+\ldots).$
+
+For $1\leq i\leq i_{1}$ , taking $Y=X_{i}$ and taking differentiation, we have:
+
+$\displaystyle(X_{i}f)(a_{1},\ldots,a_{n})$
+$\displaystyle=-(\partial_{X_{i}}f)(a_{1},\ldots,a_{n}).$
+
+Hence, $X_{i}f\in\bigcap_{k=0}^{\infty}\mathcal{C}_{k}$ .
+
+Note that, by the nilpotency on $\mathfrak{n}$ and our choice of a basis, for $i_{1}+1\leq i\leq i_{2}$ ,
+
+$-\frac{1}{2}[X_{i},\sum_{j=1}^{n}a_{j}X_{j}]=\sum_{j=1}^{i_{1}}\ell_{j}(a_{i_{1}+1},\ldots,a_{n})X_{j}$
+
+for a linear function $\ell_{j}$ on $a_{n_{1}+1},\ldots,a_{n}$ . Note that other terms in the Baker-Campell-Hausdorff formula are zero. Consequently,
+
+(3.6)
+
+$\displaystyle(X_{i}f)(a_{1},\ldots,a_{n})$
+$\displaystyle=-(\partial_{X_{i}}f)(a_{1},\ldots,a_{n})+\sum_{j=1}^{i_{1}}\ell_{j}(a_{i_{1}+1},\ldots,a_{n})\cdot(\partial_{X_{j}}f)(a_{1},\ldots,a_{n}).$
+
+Inductively, we see that the terms, for $j=1,\ldots,i_{1}$ , $\partial_{X_{j}}f$
+is in $\bigcap_{k=0}^{\infty}\mathcal{C}_{k}$ . Then we also have $\ell_{j}\cdot\partial_{X_{j}}f$ is also in $\bigcap_{k=0}^{\infty}\mathcal{C}_{k}$ . (To see this, one may apply the Fourier transform on $\ell_{j}\cdot\partial_{X_{j}}f$ , see Section 2.4. Since $\widehat{\ell_{j}\cdot\partial_{X_{j}}f}$ is equal to a derivative on $\widehat{\partial_{X_{j}}f}$ , $\widehat{\ell_{j}\cdot\partial_{X_{j}}f}$ is in $\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})$ , where $\mathfrak{n}^{*}$ is the linear dual of $\mathfrak{n}$ . Then, by taking the inverse Fourier transform, $\ell_{j}\cdot\partial_{X_{j}}f$ is also in $\bigcap_{k=0}^{\infty}\mathcal{C}_{k}$ .)
+
+Thus, with (3.6),
+
+(3.7)
+
+$\displaystyle\partial_{X_{i}}f\in\bigcap_{k=0}^{\infty}\mathcal{C}_{k}.$
+
+For the general case, one has to replace (3.6) with a more general formula: for $i_{s}+1\leq i\leq i_{s+1}$ ,
+
+(3.8)
+
+$\displaystyle(X_{i}f)(a_{1},\ldots,a_{n})=-(\partial_{X_{i}}f)(a_{1},\ldots,a_{n})+\sum_{t=0}^{s-1}\sum_{j=i_{t}+1}^{i_{t+1}}\ell_{j}(a_{i_{t+1}+1},\ldots,a_{n})\cdot(\partial_{X_{j}}f)(a_{1},\ldots,a_{n}),$
+
+where $\ell_{j}$ (for $i_{t}+1\leq j\leq i_{t+1}$ ) is a polynomial in variables $a_{i_{t+1}+1},\ldots,a_{n}$ , and is of degree at most $r^{*}-1$ . Thus one now proceeds inductively with similar argument above to show that other derivatives of the form (3.7) (but now $i$ to be arbitrary in $\left\{1,\ldots,n\right\}$ ) are in $\bigcap_{k=0}^{\infty}\mathcal{C}_{k}$ .
+∎
+
+Lemma 3.3.
+
+For each $k\in\mathbb{Z}_{\geq 1}$ , there exists a sufficiently large positive integer $p$ such that
+
+$\mathfrak{n}^{p}.\mathcal{S}(\mathfrak{n})\subset\mathcal{C}_{k}.$
+
+In particular, $\bigcap_{k=0}^{\infty}\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n})\subset\bigcap_{k=0}^{\infty}\mathcal{C}_{k}$ .
+
+Proof.
+
+We shall use the notations in the proof of Lemma 3.2. We pick $p=k(r^{*})^{r^{*}}$ . Let $j_{1},\ldots,j_{p}\in\left\{1,\ldots,n\right\}$ and let $f\in\mathcal{S}(\mathfrak{n})$ . Our goal is to show that
+
+$X_{j_{p}}\ldots X_{j_{1}}f\in\mathcal{C}_{k}.$
+
+Using the expression (3.8), it suffices to show that
+
+$D_{j^{\prime}_{p}}\ldots D_{j^{\prime}_{1}}f\in\mathcal{C}_{k},$
+
+where each $D_{j_{a}^{\prime}}$ ( $j_{a}^{\prime}\in\left\{1,\ldots,n\right\}$ ) takes the form $\ell_{a}\cdot\partial_{X_{j^{\prime}_{a}}}$ with certain polynomial function $\ell_{a}$ of degree at most $r^{*}-1$ .
+
+For $s=0,1,\ldots r^{*}-1$ , let
+
+$x_{s}=\mathrm{card}\left\{j_{c}^{\prime}\in\left\{i_{s}+1,\ldots,i_{s+1}\right\}:c=1,\ldots p\right\}$
+
+i.e. the number of times of $j_{c}$ ’s appearing in $\left\{i_{s}+1,\ldots,i_{s+1}\right\}$ .
+
+Suppose $x_{0}\geq k$ . Note that from (3.8), $\ell_{a}$ is independent of $X_{1},\ldots X_{i_{1}}$ . Thus, we can rearrange the term $D_{j_{p}^{\prime}}\ldots D_{j_{1}^{\prime}}f$ into the form:
+
+$\partial_{X_{i_{1}}}^{m_{i_{1}}}\ldots\partial_{X_{1}}^{m_{1}}\widetilde{f}$
+
+for some $\widetilde{f}\in\mathcal{S}(\mathfrak{n})$ and some $m_{1},\ldots,m_{i_{1}}$ with $m_{1}+\ldots+m_{i_{1}}\geq k$ . This implies the expression is in $\mathcal{C}_{k}$ and so we are done.
+
+We consider the product of the polynomial functions
+
+$\ell_{p}\cdot\ldots\cdot\ell_{1}$
+
+and let the sum of the degrees of $a_{i_{1}+1},\ldots a_{i_{2}}$ of the polynomial function is $S$ . Note that
+
+$S<k(r^{*}-1),$
+
+because the contributions from $a_{i_{1}+1},\ldots,a_{i_{2}}$ have to come from $D_{j_{s}^{\prime}}$ with $j_{s}^{\prime}\in\left\{1,\ldots,i_{1}\right\}$ , but the condition $x_{0}$ imposes a constraint on $S$ .
+
+Suppose $x_{0}<k$ and $x_{1}\geq kr^{*}$ . By applying the product formula, $D_{j_{p}^{\prime}}\ldots D_{j_{1}^{\prime}}f$ can be expressed into the form:
+
+(3.9)
+
+$\displaystyle\sum_{m_{1}^{\prime}+\ldots+m_{n}^{\prime}\leq p}\ell^{\prime}_{(m_{1}^{\prime},\ldots,m_{n}^{\prime})}\cdot(\partial_{X_{n}}^{m_{n}^{\prime}}\ldots\partial_{X_{1}}^{m_{1}^{\prime}}f)$
+
+for some polynomial function $\ell^{\prime}_{m_{1}^{\prime},\ldots,m_{n}^{\prime}}$ (possibly zero).
+
+Note from the product formula that, if $\ell^{\prime}_{m_{1}^{\prime},\ldots,m_{p}^{\prime}}$ is non-zero, then we must have that $m_{i_{1}+1}^{\prime}+\ldots+m_{i_{2}}^{\prime}$ is greater than or equal to $k$ plus the sum of degrees of $a_{i_{1}+1},\ldots,a_{i_{2}}$ of $\ell^{\prime}_{(m_{1}^{\prime},\ldots,m_{p}^{\prime})}$ .
+
+To produce the terms in (3.9), one considers the expression
+
+(3.10)
+
+$\displaystyle\sum_{m_{1}^{\prime}+\ldots+m_{n}^{\prime}\leq p}\partial_{X_{n}}^{m_{n}^{\prime}}\ldots\partial_{X_{1}}^{m_{1}^{\prime}}(\ell^{\prime}_{(m_{1}^{\prime},\ldots,m_{n}^{\prime})}\cdot f).$
+
+Note that the above discussion guarantees that $m_{i_{1}+1}^{\prime}+\ldots+m_{i_{2}}^{\prime}\geq k$ , and so is in $\mathcal{C}_{k}$ .
+
+The expression (3.10) after the product formula produces more terms than (3.9), but those terms are of smaller degree and still satisfies above discussions. Now one repeats the same consideration as above, and then eventually one can show that $D_{j_{p}^{\prime}}\cdots D_{j_{1}^{\prime}}f$ is in $\mathcal{C}_{k}$ .
+
+To consider more general case, we suppose
+
+(3.11)
+
+$\displaystyle x_{0}<k,x_{1}<kr^{*},\ldots,x_{s}<k(r^{*})^{s},\mbox{ and }x_{s+1}\geq k(r^{*})^{s+1}$
+
+for some $s$ . A similar argument could show that $D_{j_{p}^{\prime}}\ldots D_{j_{1}^{\prime}}f\in\mathcal{C}_{k}$ .
+
+With our choice on $p$ , the inequalities (3.11) must be satisfied for some $s$ . Thus we are done.
+∎
+
+We shall use other method (to avoid technical and not so insightful computations) to discuss the reverse inclusion in Lemma 3.3, and one sees Corollary 9.4.
+
+3.3. Some module structure of $\mathcal{S}(\mathfrak{n}^{*})$
+
+Let $\mathfrak{n}^{*}$ be the linear dual of $\mathfrak{n}$ .
+
+Lemma 3.4.
+
+The space $\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})$ is invariant under the action of $\mathfrak{n}$ .
+
+Proof.
+
+This follows from taking the Fourier transform in Section 2.4 and Lemma 3.2.
+∎
+
+Indeed, we have the following stronger invariance result (cf. Corollary 5.2 below):
+
+Lemma 3.5.
+
+We have $\mathfrak{n}.\bigcap_{k=0}^{\infty}\mathcal{C}_{k}(\mathfrak{n})=\bigcap_{k=0}^{\infty}\mathcal{C}_{k}(\mathfrak{n})$ , and $\mathfrak{n}.\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})=\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})$ .
+
+Proof.
+
+The two statements are equivalent by taking the Fourier transform and we shall show the second one.
+
+Indeed, from the equation (3.8), one inductively shows that for $f\in\bigcap_{k=0}^{\infty}\mathcal{C}_{k}$ , and any $j=1,\ldots n$ , the derivatives of $f$ are in $\mathfrak{n}.\bigcap_{k=0}^{\infty}\mathcal{C}_{k}$ . Fix a basis $\left\{X_{1},\ldots,X_{n}\right\}$ for $\mathfrak{n}^{*}$ . For $f\in\mathcal{S}(\mathfrak{n}^{*})$ , we write $f(b_{1},\ldots,b_{n})$ for $f(b_{1}X_{1}+\ldots+b_{n}X_{n})$ . By taking the Fourier transform, we have: for $f\in\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})$ , and any $j=1,\ldots,n$ , $b_{j}f\in\mathfrak{n}.\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})$ . Then, following from (2.2), $\mathfrak{n}.\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})=\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})$ .
+∎
+
+4. seminorms on Casselman-Jacquet modules
+
+Let $P$ be a parabolic subgroup of $G$ . Let $\mathfrak{n}=\mathrm{Lie}(N_{P})$ and simply write $N$ for $N_{P}$ . In this section, we show the topology on the Casselman-Jacquet module has some nice properties from the seminorms, that is Proposition 4.3. We outline the main idea of the proof. Firstly, the condition of moderate growth allows one to define a continuous action of the Schwartz algebra $\mathcal{S}(\mathfrak{n})$ on $\pi$ , and so defines a continuous map $\mathcal{S}(\mathfrak{n})\widehat{\otimes}\pi\rightarrow\pi$ . With the help from the classical Dixmier-Malliavin theorem forces, we have that the action is surjective (see Lemma 4.2). Now, by the open mapping theorem, one deduces the topology on $\pi$ from the quotient topology and the tensor product topology of $\mathcal{S}(\mathfrak{n})\widehat{\otimes}\pi$ .
+
+4.1. Two functors
+
+Recall that $\mathrm{Rep}^{\infty,F}(P)$ is not abelian because for a given morphism $f:\pi_{1}\rightarrow\pi_{2}$ , the space $\pi_{1}/f^{-1}(0)$ is not necessarily homeomorphic to $f(\pi_{1})$ . Note that any monic in $\mathrm{Rep}^{\infty,F}(P)$ is injective while any epi $f:\pi_{1}\rightarrow\pi_{2}$ in $\mathrm{Rep}^{\infty,F}(P)$ has dense set-theoretic image in the codomain, i.e. $\overline{f(\pi_{1})}=\pi_{2}$ .
+
+Define the Casselman-Jacquet submodule functor from $\mathrm{Rep}^{\infty,F}(G)$ to $\mathrm{Rep}^{\infty,F}(P)$ :
+
+$\mathbf{CJ}_{s,P}^{\infty}(\pi)=\mathbf{CJ}_{s,N}^{\infty}(\pi):=\bigcap_{k=0}^{\infty}\overline{\mathfrak{n}^{k}.\pi},$
+
+equipped with the subspace topology from $\pi$ . Note that the space is invariant under the action of $P$ and so is well-defined.
+
+Define the Casselman-Jacquet (quotient) functor from $\mathrm{Rep}^{\infty,F}(G)$ to $\mathrm{Rep}^{\infty,F}(P)$ :
+
+$\mathbf{CJ}_{P}^{\infty}(\pi)=\mathbf{CJ}_{N}^{\infty}(\pi):=\varprojlim_{k}\pi/\overline{\mathfrak{n}^{k}.\pi}.$
+
+Recall that the inverse limit of Fréchet spaces is still Fréchet, and so this gives the topology on $\mathbf{CJ}_{P}^{\infty}(\pi)$ . We shall regard $\mathbf{CJ}_{P}^{\infty}(\pi)$ as a $P$ -representation.
+
+We occasionally omit the subscript $N$ or $P$ from the preceding notation. More generally, one may replace $G$ with other Lie groups that contain $N$ as a subgroup - for instance, $N$ itself. The functor remains well-defined in these contexts except that the modules $\mathbf{CJ}^{\infty}_{s,P}(\pi)$ and $\mathbf{CJ}^{\infty}_{P}(\pi)$ are equipped with different group actions, and we shall occasionally make use of such variants.
+
+4.2. Seminorms on the Casselman-Jacquet functor
+
+In the action map (3.3), we shall express
+
+$\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\}).\pi:=a(\bigcap_{k=0}^{\infty}\mathcal{C}_{k}(\mathfrak{n})\widehat{\otimes}\pi).$
+
+This notion is more convenient if one later compares with the $\mathbb{C}[[\mathfrak{n}^{*}]]$ -action on the Casselman-Jacquet quotients.
+
+Lemma 4.1.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(N)$ . Then $\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\}).\pi\subset\mathbf{CJ}^{\infty}_{s}(\pi)$ .
+
+Proof.
+
+Let $a$ be the action map given in (3.3). The lemma then follows from:
+
+$\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\}).\pi\subset a(\left(\bigcap_{k=0}^{\infty}\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n})\right)\widehat{\otimes}\pi)\subset\bigcap_{k=0}^{\infty}(\mathfrak{n}^{k}.\pi)\subset\mathbf{CJ}^{\infty}_{s}(\pi),$
+
+where the first equality follows from $\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})\subset\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n}^{*})$ for all $k\in\mathbb{Z}_{\geq 0}$ by Lemma 3.5, and the middle inclusion follows from
+
+$a\left(\bigcap_{k=0}^{\infty}\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n})\widehat{\otimes}\pi\right)\subset a\left(\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n})\widehat{\otimes}\pi\right)=\mathfrak{n}^{k}.a\left(\mathcal{S}(\mathfrak{n})\widehat{\otimes}\pi\right)\quad\mbox{ for all $k\in\mathbb{Z}_{\geq 0}$}$
+
+and $a(\mathcal{S}(\mathfrak{n})\widehat{\otimes}\pi)=\pi$ (see Proposition 3.1).
+∎
+
+Lemma 4.2.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(N)$ . Then there exists a non-degenerate continuous action of $\mathbb{C}[[\mathfrak{n}^{*}]]$ on $\pi/\mathbf{CJ}_{s}^{\infty}(\pi)$ i.e. a surjective continuous morphism from $\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}(\pi/\mathbf{CJ}_{s}^{\infty}(\pi))$ to $\pi/\mathbf{CJ}_{s}^{\infty}(\pi)$ .
+
+Proof.
+
+Let $\lambda=\pi/\mathbf{CJ}^{\infty}_{s}(\pi)$ . It follows from Proposition 3.1 that the action map:
+
+$\mathcal{S}(\mathfrak{n})\widehat{\otimes}\lambda\rightarrow\lambda$
+
+is continuous and non-degenerate. We shall consider the action after applying the Fourier transform discussed in Section 2.4, and so we have a continuous map $s$ from $\mathcal{S}(\mathfrak{n}^{*})\widehat{\otimes}\lambda$ to $\lambda$ .
+
+Now $\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\}).\lambda$ is zero by Lemma 4.1. Then one has a well-defined map $s_{0}$ from $\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\lambda$ to $\lambda$ given by:
+
+$f\otimes x\stackrel{{\scriptstyle s_{0}}}{{\mapsto}}\pi(\widetilde{f})x,$
+
+where $\widetilde{f}$ is a lift of $f$ in $\mathcal{S}(\mathfrak{n}^{*})$ . It again follows from Lemma 4.1 that the action is well-defined, i.e. independent of a choice of $\widetilde{f}$ .
+
+Now, by [Tr06, Proposition 43.9], the natural map $\mathrm{pr}$ from $\mathcal{S}(\mathfrak{n}^{*})\widehat{\otimes}\pi$ to $\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\pi$ is surjective. Since $s_{0}\circ\mathrm{pr}=s$ and $s$ is also surjective, we must have $s_{0}:\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\lambda\rightarrow\lambda$ is again also surjective, as desired.
+∎
+
+Proposition 4.3.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(N)$ . There exists a countable family $\left\{q_{j}\right\}$ of seminorms defining the topology on $\pi/\mathbf{CJ}_{s}^{\infty}(\pi)$ such that for each fixed $q_{j}$ , there exists a sufficiently large integer $k_{j}>0$ such that the seminorm $q_{j}$ vanishes on $\overline{\mathfrak{n}^{k}.\pi}/\mathbf{CJ}_{s}^{\infty}(\pi)$ for all $k>k_{j}$ . In particular, for any $r>k>k_{j}$ , the induced seminorm $\widetilde{q}_{k}$ on $\overline{\mathfrak{n}^{k}.\pi}/\overline{\mathfrak{n}^{r}.\pi}$ vanishes.
+
+Proof.
+
+It follows from discussions in Section 2.5 that the seminorms $\left\{p_{i}\right\}_{i\in\mathbb{Z}_{\geq 0}}$ defining the Fréchet topology of $\mathbb{C}[[\mathfrak{n}^{*}]]$ can be chosen as
+
+$p_{i}(\sum_{i_{1},\ldots,i_{n}\geq 0}c_{i_{1},\ldots,i_{r}}X_{1}^{i_{1}}\ldots X_{n}^{i_{n}}):=\mathrm{max}_{i_{1}+\ldots+i_{n}\leq i}\left\{|c_{i_{1},\ldots,i_{n}}|\right\},$
+
+where $X_{1},\ldots,X_{r}$ is a fixed basis for $\mathfrak{n}^{*}$ . Thus the projective seminorm $\left\{p_{i}\otimes q_{j}\right\}_{i,j\in\mathbb{Z}_{\geq 1}}$ defines the topology on $\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\lambda$ .
+
+Let $\lambda=\pi/\mathbf{CJ}_{s}^{\infty}(\pi)$ . By Lemma 4.2, we have a continuous surjection:
+
+$\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\lambda\rightarrow\lambda.$
+
+Then, by the open mapping theorem, $\lambda$ can be realized as a Hausdorff quotient of $\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\lambda$ . Recall that the quotient seminorms $\widetilde{p_{i}\otimes q_{j}}$ define the topology of $\lambda$ in Section 2.2. For fixed $i$ (and $j$ ), by Lemma 3.3, we can choose a sufficiently large integer $k$ such that $\mathfrak{n}^{k}.\mathbb{C}[[\mathfrak{n}^{*}]]$ vanishes on $p_{i}$ . Note that $\mathfrak{n}^{k}.(\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\lambda)$ surjects onto $\mathfrak{n}^{k}.\lambda/\mathbf{CJ}_{s}^{\infty}(\pi)$ . Then, for $x\in\mathfrak{n}^{k}.\lambda$ , we can choose a representative $\widetilde{x}$ such that $(p_{i}\otimes q_{j})(\widetilde{x})=0$ and so $\widetilde{p_{i}\otimes q_{j}}(\widetilde{x})=0$ . Now, taking the continuity on the closure, we have that $\widetilde{p_{i}\otimes q_{j}}$ vanishes on $\overline{\mathfrak{n}^{k}.\lambda}=\overline{\mathfrak{n}^{k}.\pi}/\mathbf{CJ}_{s}^{\infty}(\pi)$ , as desired.
+∎
+
+Corollary 4.4.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(N)$ . Let $(x_{k})_{k=1}^{\infty}$ be a sequence in $\pi/\mathbf{CJ}_{s}^{\infty}(\pi)$ such that $x_{k}\in\overline{\mathfrak{n}^{k}.\pi}/\mathbf{CJ}^{\infty}_{s}(\pi)$ for each positive integer $k$ . Then the sequence $(x_{k})$ converges to $0$ .
+
+Proof.
+
+Let $\left\{q_{i}\right\}_{i\in\mathbb{Z}_{\geq 1}}$ be a family of seminorms defining the topology of $\mathbf{CJ}^{\infty}(\pi)$ in Proposition 4.3. It follows from Section 2.2 that the topology of $\mathbf{CJ}^{\infty}(\pi)$ is also defined by the metric: for $v,v^{\prime}\in\pi/\mathbf{CJ}_{s}^{\infty}(\pi)$ ,
+
+$d(v,v^{\prime})=\sum_{j=1}^{\infty}\frac{1}{2^{j}}\frac{q_{j}(v-v^{\prime})}{1+q_{j}(v-v^{\prime})}.$
+
+Now, from the previous proposition, we have that $d(x_{k},0)\rightarrow 0$ and so $x_{k}\rightarrow 0$ as desired.
+∎
+
+5. Stability Theorem
+
+Let $N$ be the unipotent radical of a parabolic subgroup of $G$ , and let $\mathfrak{n}=\mathrm{Lie}(N)$ .
+
+Definition 5.1.
+
+For $\pi$ in $\mathrm{Rep}^{\infty,F}(N)$ , $\pi$ is said to be $\mathfrak{n}$ -stable if $\overline{\mathfrak{n}.\pi}=\pi$ .
+
+We sketch the intuitive idea on the stability result of Corollary 5.2 below. A main idea is to “glue” non-trivially $\mathbf{CJ}^{\infty}(\pi)$ with a module $\omega$ with the trivial $\mathfrak{n}$ -action. The way to glue modules to form a module $\pi^{\prime}$ is in the sense that $\mathbf{CJ}_{s}^{\infty}(\pi^{\prime})$ is $\omega$ . The module $\omega$ also has to be the submodule of $\overline{\mathfrak{n}^{k}.\pi^{\prime}}$ . Now one picks an element $v$ in $\omega$ and constructs a sequence converging to $v$ , and finally shows from Proposition 4.3 that this sequence also has to converge to $0$ .
+
+Corollary 5.2.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(N)$ . Then $\mathbf{CJ}_{s}^{\infty}(\pi)$ is $\mathfrak{n}$ -stable.
+
+Proof.
+
+Let $\lambda=\bigcap_{k=0}^{\infty}\overline{\mathfrak{n}^{k}.\pi}=\mathbf{CJ}_{s}^{\infty}(\pi)$ . Let
+
+$\pi^{\prime}=\pi/\overline{\mathfrak{n}.\lambda}.$
+
+Let $\mathrm{pr}:\pi\rightarrow\pi^{\prime}$ be the projection map. Let $v$ be an arbitrary element in $\mathrm{pr}(\lambda)$ . We proceed to show that $v=0$ .
+
+Claim 1: We fix a basis $\left\{X_{1},\ldots,X_{n}\right\}$ for $\mathfrak{n}$ . Then, for each $k\in\mathbb{Z}_{\geq 1}$ , there exists a sequence of sets $\left\{x^{k}_{1},\ldots,x^{k}_{n}\right\}$ of vectors in $\mathrm{pr}(\overline{\mathfrak{n}^{k}.\pi})$ such that
+
+$X_{1}x^{k}_{1}+\ldots+X_{n}x^{k}_{n}\longrightarrow v.$
+
+Proof of Claim 1:
+We fix a non-negative integer $k$ . By the definition and closedness of $\lambda$ , we have:
+
+$\overline{\mathfrak{n}.\lambda}\subset\lambda\subset\overline{\mathfrak{n}^{k+1}.\pi}.$
+
+It is clear that
+
+$\mathfrak{n}.\mathrm{pr}(\overline{\mathfrak{n}^{k}.\pi})\subset\overline{\mathrm{pr}(\mathfrak{n}^{k+1}.\pi)}\quad\Longrightarrow\quad\overline{\mathfrak{n}.\mathrm{pr}(\overline{\mathfrak{n}^{k}.\pi})}\subset\overline{\mathrm{pr}(\mathfrak{n}^{k+1}.\pi)}.$
+
+We also have
+
+$\mathrm{pr}(\mathfrak{n}^{k+1}.\pi)\subset\mathfrak{n}.\mathrm{pr}(\overline{\mathfrak{n}^{k}.\pi})\quad\Longrightarrow\quad\overline{\mathrm{pr}(\mathfrak{n}^{k+1}.\pi)}\subset\overline{\mathfrak{n}.\mathrm{pr}(\overline{\mathfrak{n}^{k}.\pi})}.$
+
+Combining with $\overline{\mathrm{pr}(\overline{\mathfrak{n}^{k+1}.\pi})}=\overline{\mathrm{pr}(\mathfrak{n}^{k+1}.\pi)}$ , this implies that $\overline{\mathrm{pr}(\overline{\mathfrak{n}^{k+1}.\pi})}=\overline{\mathfrak{n}.\mathrm{pr}(\overline{\mathfrak{n}^{k}.\pi})}$ and so
+
+$\mathrm{pr}(\lambda)\subset\overline{\mathfrak{n}.\mathrm{pr}(\overline{\mathfrak{n}^{k}.\pi})}.$
+
+This implies that, for each $k$ , there exists a sequence of sets $\left\{x_{1}^{k},\ldots,x_{n}^{k}\right\}$ in $\mathrm{pr}(\overline{\mathfrak{n}^{k}.\pi})$ such that $d(X_{1}x^{k}_{1}+\ldots+X_{n}x^{k}_{n},v)<\frac{1}{2^{k}}$ . This provides the desired sequence.
+
+Claim 1 above provides a sequence of vectors in $\mathrm{pr}(\overline{\mathfrak{n}^{k}.\pi})$ converging to $v$ . However, we need to make some good choices, for which we shall need Claim 2 below.
+
+Claim 2: Let $(x_{1}^{k},\ldots,x_{n}^{k})_{k\in\mathbb{Z}_{\geq 1}}$ be a sequence of the vectors in the previous claim. Suppose $(y^{k}_{1},\ldots,y^{k}_{n})_{k\in\mathbb{Z}_{\geq 1}}$ form another sequence of vectors such that, for each $k$ and $i$ , $x_{i}^{k}$ and $y_{i}^{k}$ have the same image in the quotient $\pi/\lambda$ . Then
+
+$X_{1}y_{1}^{k}+\ldots+X_{n}y_{n}^{k}\longrightarrow v.$
+
+Proof of Claim 2: Note that
+
+$(X_{1}x_{1}^{k}+\ldots+X_{n}x_{n}^{k})-(X_{1}y_{1}^{k}+\ldots+X_{n}y_{n}^{k})=X_{1}(x_{1}^{k}-y_{1}^{k})+\ldots+X_{n}(x_{n}^{k}-y_{n}^{k})$
+
+is zero because $x_{1}^{k}-y_{1}^{k},\ldots,x_{n}^{k}-y_{n}^{k}$ are in $\lambda$ and so the above expression is in $\mathfrak{n}.\lambda\subset\overline{\mathfrak{n}.\lambda}$ . In other words, $(X_{1}x_{1}^{k}+\ldots+X_{n}x_{n}^{k})-(X_{1}y_{1}^{k}+\ldots+X_{n}y_{n}^{k})=0$ and so this gives the claim.
+
+Now back to the proof, from Claim 1, we can find a sequence of $x_{1}^{k},\ldots,x_{n}^{k}\in\mathrm{pr}(\overline{\mathfrak{n}^{k}.\pi})$ such that $X_{1}x_{1}^{k}+\ldots+X_{n}x_{n}^{k}$ converges to $v$ .
+
+On the other hand, let $\mathrm{pr}^{\prime}:\pi^{\prime}\rightarrow\pi/\lambda$ be the projection. We now consider the projections of $x_{1}^{k},\ldots,x_{n}^{k}$
+
+$\mathrm{pr}^{\prime}(x_{1}^{k}),\ldots,\mathrm{pr}^{\prime}(x_{n}^{k})$
+
+to $\pi/\mathbf{CJ}_{s}^{\infty}(\pi)$ . By Corollary 4.4,
+
+$\mathrm{pr}^{\prime}(x_{1}^{k}),\ldots,\mathrm{pr}^{\prime}(x_{n}^{k})$
+
+converge to $0$ . Hence, from the quotient topology, we can find representatives $y_{1}^{k},\ldots,y_{n}^{k}$ in $\pi^{\prime}$ of respective $\mathrm{pr}^{\prime}(x_{1}^{k}),\ldots,\mathrm{pr}^{\prime}(x_{n}^{k})$ so that each sequence $(y_{i}^{k})_{k}$ converges to $0$ . In particular, we also have:
+
+$X_{1}y_{1}^{k}+\ldots+X_{n}y_{n}^{k}\rightarrow 0$
+
+Now by Claim 2, such the sequence also converges to $v$ . Hence, $v=0$ .
+∎
+
+As a consequence of the $\mathfrak{n}$ -stability, we also have the stability of the Casselman-Jacquet submodule functor.
+
+Corollary 5.3.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(N)$ . Then $\mathbf{CJ}^{\infty}_{s,P}\circ\mathbf{CJ}^{\infty}_{s,P}(\pi)=\mathbf{CJ}^{\infty}_{s,P}(\pi)$ .
+
+Proof.
+
+Corollary 5.2 implies that $\overline{\mathfrak{n}^{k}.\mathbf{CJ}_{s}^{\infty}(\pi)}=\mathbf{CJ}^{\infty}_{s}(\pi)$ for any $k\in\mathbb{Z}_{\geq 0}$ , and this implies the corollary.
+∎
+
+6. Surjection onto the Casselman-Jacquet quotient
+
+We now consider the natural map from $\pi$ to $\mathbf{CJ}^{\infty}(\pi)$ . We remark that such map is continuous by the universal property of the projective tensor product and the continuity of projections $\pi\rightarrow\pi/\overline{\mathfrak{n}^{k}.\pi}$ ( $k\in\mathbb{Z}_{\geq 1}$ ). The key idea of proving such the natural map is surjective is that for the given element $(x_{1},x_{2},\ldots)$ in $\mathbf{CJ}^{\infty}_{s}(\pi)$ , we choose suitable representatives $\widetilde{x}_{i}$ in $\pi$ with the property that the projection of $\widetilde{x}_{i}$ onto $\pi/\overline{\mathfrak{n}^{i}.\pi}$ is $x_{i}$ . The good choices are determined by the seminorms in Proposition 4.3 and allow one to show that the sequence converges.
+
+Proposition 6.1.
+
+Let $P$ be a parabolic subgroup of $G$ and let $\pi$ be in $\mathrm{Rep}^{\infty,F}(P)$ .
+
+(1)
+
+The functor $\mathbf{CJ}^{\infty}$ is well-defined i.e. $\mathbf{CJ}^{\infty}(\pi)$ is of moderate growth.
+
+(2)
+
+The natural map from $\pi$ to $\mathbf{CJ}^{\infty}(\pi)$ is surjective.
+
+(3)
+
+As representations in $\mathrm{Rep}^{\infty,F}(P)$ , $\pi/\mathbf{CJ}_{s}^{\infty}(\pi)\cong\mathbf{CJ}^{\infty}(\pi)$ .
+
+Proof.
+
+Note that (1) and (3) follow from (2) and the open mapping theorem, and the fact that $\mathbf{CJ}^{\infty}_{s}(\pi)$ is the kernel of the natural map from $\pi$ to $\mathbf{CJ}^{\infty}(\pi)$ .
+
+We now prove (2). Let $(x_{1},x_{2},\ldots)$ be in $\varprojlim_{k}\pi/\overline{\mathfrak{n}^{k}.\pi}$ . We shall construct a convergent sequence $(y_{n})$ in $\pi$ such that the limit of $y_{n}$ is projected to $(x_{1},x_{2},\ldots)$ .
+
+Let $\left\{p_{i}\right\}_{i\in\mathbb{Z}_{\geq 0}}$ be a countable family of seminorms defining the topology of $\pi$ satisfying:
+
+$p_{1}\leq p_{2}\leq\ldots$
+
+By Proposition 4.3, for each $i\in\mathbb{Z}_{\geq 0}$ , there exists an integer $k_{i}$ such that the seminorm induced from $p_{i}$ vanishes on $\overline{\mathfrak{n}^{k_{i}}.\pi}/\overline{\mathfrak{n}^{r}.\pi}$ for any $r>k_{i}$ . We may and shall further assume that $k_{1}<k_{2}<k_{3}<\ldots$ .
+
+Let $\iota_{k_{2}}:\pi\rightarrow\pi/\overline{\mathfrak{n}^{k_{2}}.\pi}$ . Let $y_{1}$ be an element in $\pi$ such that the projection of $y_{1}$ from $\pi$ to $\pi/\overline{\mathfrak{n}^{k_{1}}.\pi}$ is $x_{k_{1}}$ . Then the element $x_{k_{2}}-\iota_{k_{2}}(y_{1})$ is in $\overline{\mathfrak{n}^{k_{1}}.\pi}/\overline{\mathfrak{n}^{k_{2}}.\pi}$ . Since the induced seminorm of $p_{1}$ vanishes on $\overline{\mathfrak{n}^{k_{1}}.\pi}/\overline{\mathfrak{n}^{k_{2}}.\pi}$ , we can find an element $y_{2}$ in $\overline{\mathfrak{n}^{k_{2}}.\pi}$ such that the following hold: $p_{1}(y_{2})\leq\frac{1}{2}$ and; the projection of $y_{2}$ from $\pi$ to $\pi/\overline{\mathfrak{n}^{k_{2}}.\pi}$ is $x_{k_{2}}-\iota_{k_{2}}(y_{1})$ .
+
+We similarly and inductively construct elements $y_{s}$ such that the following conditions hold:
+
+(1)
+
+$p_{s}(y_{s+1})\leq\frac{1}{2^{s}}$
+
+(2)
+
+the projection of $y_{s+1}$ from $\pi$ to $\pi/\overline{\mathfrak{n}^{k_{s}+1}.\pi}$ is $x_{k_{s+1}}-\iota_{k_{s+1}}(y_{1}-\ldots-y_{s})$ .
+
+In
+
+$d(y_{s+1})=\sum_{i=1}^{s}\frac{1}{2^{i}}\cdot\frac{p_{i}(y_{s+1})}{1+p_{i}(y_{s+1})}+\sum_{i=s+1}^{\infty}\frac{1}{2^{i}}\cdot\frac{p_{i}(y_{s+1})}{1+p_{i}(y_{s+1})},$
+
+the first summation is bounded by $\frac{1}{2^{s-1}}$ and the second summation is also bounded by $\frac{1}{2^{s}}$ . Thus, $\{\sum_{i=1}^{s}y_{i}\}$ forms a Cauchy sequence and so converges in $\pi$ . It remains to observe that the element $\sum_{i=1}^{\infty}y_{i}$ under the map from $\pi$ to $\mathbf{CJ}_{P}^{\infty}(\pi)$ is $(x_{1},x_{2},\ldots)$ .
+∎
+
+7. Epiness or surjectivity under Casselman-Jacquet functors
+
+7.1. Epiness for Casselman-Jacquet submodules
+
+Let $N$ be a unipotent radical of a parabolic subgroup of $G$ . Note that, in $\mathrm{Rep}^{\infty,F}(N)$ , a morphism $f:\pi_{1}\rightarrow\pi_{2}$ is epi if and only if the image of $f$ is dense in $\pi_{2}$ ; and $f$ is monic if and only if $f$ is injective.
+
+Proposition 7.1.
+
+Let $\pi_{1},\pi_{2}$ be in $\mathrm{Rep}^{\infty,F}(N)$ .
+
+(1)
+
+If $f:\pi_{1}\rightarrow\pi_{2}$ is monic (and so injective), then $\mathbf{CJ}^{\infty}_{s}(f)$ is also monic (and so injective).
+
+(2)
+
+If $f:\pi_{1}\rightarrow\pi_{2}$ is epi, then $\mathbf{CJ}_{s}^{\infty}(f)$ is also epi.
+
+Proof.
+
+(1) is clear as the induced map is simply restricted to $\mathbf{CJ}_{s}^{\infty}(\pi_{1})$ and so is still injective.
+
+We now consider (2). Let $f:\pi_{1}\rightarrow\pi_{2}$ be an epimorphism in $\mathrm{Rep}^{\infty,F}(N)$ . Let
+
+$\lambda_{1}=\bigcap_{k=0}^{\infty}\overline{\mathfrak{n}^{k}.\pi_{1}},\quad\lambda_{2}=\bigcap_{k=0}^{\infty}\overline{\mathfrak{n}^{k}.\pi_{2}}.$
+
+Since $f(\overline{\mathfrak{n}^{k}.\pi_{1}})\subset\overline{\mathfrak{n}^{k}.\pi_{2}}$ for all $k$ , we have:
+
+$f(\lambda_{1})\subset\lambda_{2}.$
+
+In order to show that $\mathbf{CJ}_{s}^{\infty}(f)$ is epi, it suffices to show that $\overline{f(\lambda_{1})}=\lambda_{2}$ or equivalently $\lambda_{2}/\overline{f(\lambda_{1})}=0$ .
+
+We consider an induced map $\widetilde{f}$ from $\pi_{1}/\lambda_{1}$ to $\pi_{2}/\overline{f(\lambda_{1})}$ . Let $x\in\lambda_{2}/\overline{f(\lambda_{1})}\subset\pi_{2}/\overline{f(\lambda_{1})}$ . We want to show that $x=0$ .
+
+Claim: For any $k\in\mathbb{Z}_{\geq 0}$ , there exists $\widetilde{x}_{k}\in\overline{\mathfrak{n}^{k}.\pi_{1}}/\lambda_{1}$ such that $d(f(\widetilde{x}_{k}),x)<\frac{1}{2^{k}}$ , where $d$ is the function defining the metric on $\pi_{2}/\overline{f(\lambda_{1})}$ .
+
+Proof of Claim: By the $\mathfrak{n}$ -stable property on $\lambda_{2}$ (Corollary 5.2), for any $k\geq 0$ ,
+
+$x\in\overline{\mathfrak{n}^{k}.\lambda_{2}}/\overline{f(\lambda_{1})}.$
+
+Thus, there exists $x_{k}$ in $(\mathfrak{n}^{k}.\lambda_{2})/\overline{f(\lambda_{1})}$ such that
+
+$d(x_{k},x)<\frac{1}{2^{k}}.$
+
+Then, one takes $\widetilde{x}_{k}$ to be any lift of $x_{k}$ in $\overline{\mathfrak{n}^{k}.\pi_{1}}/\lambda_{1}$ and so satisfies the required property of the claim.
+
+We go back to the proof of the proposition. It follows from Proposition 4.3 that the sequence $(\widetilde{x}_{k})$ in the Claim converges to $0$ . Hence, $x=\lim_{k}f(\widetilde{x}_{k})=0$ , as desired.
+∎
+
+7.2. Surjectivity and epiness under Casselman-Jacquet quotient functor
+
+We now show a preservation of surjectivity under the Casselman-Jacquet quotient functor. The key is to deduce from the surjectivity result in Proposition 6.1.
+
+Proposition 7.2.
+
+Let $f:\pi_{1}\rightarrow\pi_{2}$ be a surjective (resp. epi) morphism in $\mathrm{Rep}^{\infty,F}(G)$ . Let $P$ be a parabolic subgroup of $G$ . Then $\mathbf{CJ}_{P}^{\infty}(f)$ is also surjective (resp. epi).
+
+Proof.
+
+We only prove the statement for the surjectivity part, and the epiness part is quite similar by taking the closure. Let $f:\pi_{1}\rightarrow\pi_{2}$ be surjective. Let $y\in\mathbf{CJ}^{\infty}(\pi_{2})$ . Proposition 6.1 implies that there exists $x\in\pi_{2}$ such that
+
+$y=(x,x,\ldots)\in\varprojlim_{k}\pi_{2}/\overline{\mathfrak{n}^{k}.\pi_{2}}.$
+
+Here each $x$ is considered as the projection of $x$ from $\pi_{2}$ to the corresponding $\pi_{2}/\overline{\mathfrak{n}^{k}.\pi_{2}}$ .
+
+The surjectivity of $f$ implies that there exists $\widetilde{x}\in\pi_{1}$ such that $f(\widetilde{x})=x$ . The element $(\widetilde{x},\widetilde{x},\ldots)$ in $\mathbf{CJ}_{P}^{\infty}(\pi_{1})$ is then mapped to $y$ under the map $\mathbf{CJ}_{P}^{\infty}(f)$ , as desired.
+∎
+
+7.3. Non-injectivity of Casselman-Jacquet quotient functor
+
+Example 7.3.
+
+(Failure of preserving injectivity of $\mathbf{CJ}^{\infty}$ )
+Let $C^{\infty}(\mathbb{R}^{\times})$ be the space of smooth functions from $\mathbb{R}^{\times}$ to $\mathbb{C}$ . We equip the space with the topology induced from the family of seminorms given by: for $r,s\in\mathbb{Z}_{\geq 0}$ , and for $f\in C^{\infty}(\mathbb{R}^{\times})$ ,
+
+$p_{r,s}(f):=\mathrm{sup}_{x\in\mathbb{R}^{\times}}\left\{x^{r+s}\frac{d^{s}f}{dx^{s}}(x)\right\}.$
+
+Let $\pi_{1}$ be the subspace of $C^{\infty}(\mathbb{R}^{\times})$ such that for any $r,s\in\mathbb{Z}_{\geq 0}$ , $p_{r,s}(f)<\infty$ and
+
+$\lim_{x\rightarrow 0^{+}}x^{r+s}\frac{d^{s}f}{dx^{s}}=\lim_{x\rightarrow 0^{-}}x^{r+s}\frac{d^{s}f}{dx^{s}}\quad\mbox{exists}.$
+
+The conditions on the limit at $0$ imply that for $f\in\pi_{1}$ , $x^{r+s}\frac{d^{s}f}{dx^{s}}$ has to be uniformly continuous in a neighborhood of $0$ . Using the standard fact that the limit of any uniform convergent sequence of uniformly continuous functions on an open interval in $\mathbb{R}^{\times}$ is still uniformly continuous, we have that the space $\pi_{1}$ is complete under the seminorms $p_{r,s}$ .
+
+Let $M_{2}$ be the mirabolic subgroup of $\mathrm{GL}_{2}(\mathbb{R})$ . We equip $\pi_{1}$ with the $M_{2}$ -action given by:
+
+$\left(\begin{pmatrix}1&a\\
+0&1\end{pmatrix}.f\right)(x)=e^{-2\pi\sqrt{-1}xa}f(x),\quad\left(\begin{pmatrix}t&\\
+&1\end{pmatrix}.f\right)(x)=f(tx).$
+
+It follows from definitions that the $M_{2}$ -representation $\pi_{1}$ is smooth and of moderate growth.
+
+Let $\pi_{2}=\mathcal{S}(\mathbb{R})$ be as in Example 1.13. Note that $\pi_{2}$ naturally sits inside $\pi_{1}$ , and the inclusion is continuous.
+
+Let $N=\left\{\begin{pmatrix}1&x\\
+0&1\end{pmatrix}:x\in\mathbb{R}\right\}$ and let $\mathfrak{n}=\mathrm{Lie}(N)$ . Then $\bigcap_{k=1}^{\infty}\mathfrak{n}^{k}.\pi_{1}$ is the space $\mathcal{S}(\mathbb{R}^{\times})$ , as vector spaces. However, $\mathcal{S}(\mathbb{R}^{\times})$ does not form a complete subspace in $\pi_{1}$ under the topology defined by seminorms $p_{r,s}$ . Indeed, we can consider the following example:
+
+$f_{n}(x)=\left\{\begin{array}[]{cc}xe^{-(x^{\frac{-1}{n}}+(1-x)^{-1})}&\mbox{ if $0<x<1$}\\
+0&\mbox{if $x\geq 1$ or $x<0$ }\end{array}\right.$
+
+Note that the sequence $(f_{n})$ converges to
+
+$f(x)=\left\{\begin{array}[]{cc}xe^{-(1+(1-x)^{-1})}&\mbox{ if $0<x<1$}\\
+0&\mbox{ if $x\geq 1$ or $x<0$ }\end{array}\right.$
+
+under the seminorm $\left\{p_{r,s}\right\}$ . Each $f_{n}$ is in $\mathcal{S}(\mathbb{R}^{\times})$ , but their limit $f$ is not in $\mathcal{S}(\mathbb{R}^{\times})$ . This explains why the space $\mathcal{S}(\mathbb{R}^{\times})$ is not complete in $\pi_{1}$ under the topology from $\left\{p_{r,s}\right\}$ .
+
+Now the restriction map to $\mathbb{R}^{\times}$ , $\iota:\pi_{2}\rightarrow\pi_{1}$ , is well-defined and continuous. The image of $f\in\mathcal{S}(\mathbb{R^{\times}})$ in $\mathbf{CJ}_{N}^{\infty}(\pi_{1})$ is zero, but the image of $f$ (extended to $0$ ) in $\mathbf{CJ}_{N}^{\infty}(\pi_{2})$ is non-zero. Hence, $\mathbf{CJ}_{N}^{\infty}(\iota)$ is not injective.
+
+8. Transitivity of Casselman-Jacquet functors
+
+Lemma 8.1.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(G)$ . Let $Q\subset P\subset G$ be parabolic subgroups of $G$ . Let $\mathfrak{n}_{P}=\mathrm{Lie}(N_{P})$ and let $\mathfrak{n}_{Q}=\mathrm{Lie}(N_{Q})$ . Let $\sigma=\mathbf{CJ}^{\infty}_{P}(\pi)$ . Let $\mathrm{pr}:\pi\rightarrow\sigma$ be the projection map. Then, for any $k\in\mathbb{Z}_{\geq 0}$ ,
+
+$\mathrm{pr}(\overline{\mathfrak{n}_{Q}^{k}.\pi})=\overline{\mathfrak{n}_{Q}^{k}.\sigma},\quad\mbox{ and }\quad\pi/(\overline{\mathfrak{n}_{Q}^{k}.\pi})\cong\sigma/(\overline{\mathfrak{n}_{Q}^{k}.\sigma}).$
+
+Proof.
+
+We first show the former equality. Since $\mathrm{pr}$ is surjective (Proposition 6.1), we also have $\mathrm{pr}(\mathfrak{n}_{Q}^{k}.\pi)=\mathfrak{n}_{Q}^{k}.\sigma$ for any $k\in\mathbb{Z}_{\geq 0}$ . Since $\mathbf{CJ}_{s,P}^{\infty}(\pi)\subset\overline{\mathfrak{n}_{Q}^{k}.\pi}$ , we have that $\mathrm{pr}(\overline{\mathfrak{n}_{Q}^{k}.\pi})$ is also closed. Thus, we have the former equality.
+
+We now show the latter isomorphism. Since $\mathbf{CJ}^{\infty}_{s,P}(\pi)\subset\overline{\mathfrak{n}_{P}^{k}.\pi}\subset\overline{\mathfrak{n}_{Q}^{k}.\pi}$ ,
+
+$\frac{\pi}{\overline{\mathfrak{n}_{Q}^{k}.\pi}}\cong\frac{\pi/\mathbf{CJ}^{\infty}_{s,P}(\pi)}{\overline{\mathfrak{n}_{Q}^{k}.\pi}/\mathbf{CJ}^{\infty}_{s,P}(\pi)}.$
+
+The latter isomorphism follows from $\sigma=\pi/\mathbf{CJ}^{\infty}_{s,P}(\pi)$ and the first equality.
+∎
+
+Proposition 8.2.
+
+(Transitivity of CJ functor)
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(G)$ . Let $Q\subset P\subset G$ be parabolic subgroups of $G$ . Then
+
+$\mathbf{CJ}_{Q}^{\infty}\circ\mathbf{CJ}_{P}^{\infty}(\pi)\cong\mathbf{CJ}_{Q}^{\infty}(\pi).$
+
+Proof.
+
+This follows from the second assertion in Lemma 8.1.
+∎
+
+9. Alternate descriptions of Casselman-Jacquet submodule functor
+
+9.1. Nakayama lemma for $\mathrm{Rep}^{\infty,F}(N)$
+
+One may regard the following proposition as an analogue of the Nakayama lemma for smooth representations over the local ring $\mathbb{C}[[\mathfrak{n}^{*}]]$ .
+
+Proposition 9.1.
+
+Let $N$ be the unipotent radical of a parabolic subgroup of $G$ and let $\mathfrak{n}=\mathrm{Lie}(N)$ . Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(N)$ . Suppose the following two conditions hold:
+
+(1)
+
+$\pi$ is $\mathfrak{n}$ -stable; and
+
+(2)
+
+$\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\}).\pi=0$ .
+
+Then $\pi=0$ .
+
+Proof.
+
+By the same argument in the proof of Lemma 4.2, the condition (2) implies that there exists a continuous surjective map:
+
+$\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\pi\rightarrow\pi.$
+
+Let $\left\{q_{j}\right\}$ be a countable family of seminorms defining the topology of $\pi$ . Also, the topology on $\mathbb{C}[[\mathfrak{n}^{*}]]$ is determined by a family of the seminorms $\left\{p_{i}\right\}$ as discussed in the proof of Proposition 4.3.
+
+Recall that the topology on $\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\pi$ is defined in Section 2.3. Let $x\in\pi$ . It suffices to show that $p_{i}\otimes q_{j}(x)=0$ for all $i$ and $j$ . By Lemma 3.3, we can now choose sufficiently large $k$ such that $p_{i}$ vanishes on $\mathfrak{n}^{k}.\mathbb{C}[[\mathfrak{n}^{*}]]$ . By the given assumption, there exists a sequence $(x_{n})$ in $\mathfrak{n}^{k}.\pi$ converging to $x$ . Now, it suffices to show that $p_{i}\otimes q_{j}(x_{n})=0$ for each $n$ . By the $\mathfrak{n}$ -stable condition that $\mathbf{CJ}^{\infty}_{s}(\pi)=\pi$ , there exist monomials $P_{1},\ldots,P_{r}$ in $\mathbb{C}[\mathfrak{n}^{*}]$ with degree $k$ and elements $y_{1},\ldots,y_{r}$ in $\pi$ such that
+
+$x_{n}=P_{1}.y_{1}+\ldots+P_{r}.y_{r}.$
+
+Note that
+
+$(p_{i}\otimes q_{j})(\sum_{t=1}^{r}P_{t}\otimes y_{t})=0.$
+
+Recall that, by the open mapping theorem, we can identify $\pi$ with the quotient
+
+$(\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\pi)/\kappa,$
+
+where $\kappa$ is the kernel of the quotient map from $\mathbb{C}[[\mathfrak{n}^{*}]]\widehat{\otimes}\pi$ to $\pi$ . Since $P_{1}\otimes y_{1}+\ldots+P_{r}\otimes y_{r}$ projects to $x_{n}$ by the above action map, the quotient seminorm $\widetilde{p_{i}\otimes q_{j}}$ on $x_{n}$ is zero. Since our choices of $i$ and $j$ are arbitrary, this implies that $x_{n}$ vanishes for all the seminorms $\widetilde{p_{i}\otimes q_{j}}$ defining the topology on $\pi$ . Thus, $x_{n}=0$ and so $x=0$ .
+∎
+
+9.2. Casselman-Jacquet submodules and Schwartz algebra actions
+
+Corollary 9.2.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(N)$ . Then
+
+$\mathbf{CJ}_{s,N}^{\infty}(\pi)=\overline{\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\}).\pi}=\overline{\bigcap_{k=0}^{\infty}\mathfrak{n}^{k}.\pi}.$
+
+Proof.
+
+The inclusion $\overline{\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\}).\pi}\subset\mathbf{CJ}^{\infty}_{s}(\pi)$ follows from Lemma 4.1. For another inclusion, one first considers the quotient $\lambda:=\mathbf{CJ}^{\infty}_{s}(\pi)/\overline{\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\}).\pi}$ . Note that $\lambda$ satisfies the assumption (1) in Proposition 9.1 by Corollary 5.2, and $\lambda$ satisfies the assumption (2) in Proposition 9.1 from the definition of $\lambda$ . Thus Proposition 9.1 now implies the first equality in the corollary.
+
+We now prove the second equality. Let $\omega=\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\}).\pi$ . Note that, by Lemma 3.5, $\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})=\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\})$ and so $\mathfrak{n}^{k}.\omega=\omega$ . Thus
+
+$\omega=\mathfrak{n}^{k}.\omega\subset\bigcap_{k=1}^{\infty}\mathfrak{n}^{k}.\pi\subset\bigcap_{k=1}^{\infty}\overline{\mathfrak{n}^{k}.\pi}.$
+
+Now one takes the closure, and the first equality forces all inclusions after taking closures to be equal. This shows the second equality of the corollary.
+∎
+
+Corollary 9.3.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(N)$ . Then $\mathbf{CJ}^{\infty}_{s,P}(\pi)$ is the maximal $\mathfrak{n}$ -stable closed subpsace of $\pi$ .
+
+Proof.
+
+Let $\pi^{\prime}$ be the maximal $\mathfrak{n}$ -stable closed subspace in $\pi$ . Now one proceeds with the same proof as in Corollary 9.2 to obtain that $\pi^{\prime}=\overline{\mathcal{S}(\mathfrak{n}^{*}\setminus\left\{0\right\}).\pi}$ . Now the corollary follows from the first equation in Corollary 9.2.
+∎
+
+Corollary 9.4.
+
+We have
+
+$\bigcap_{k=1}^{\infty}\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n})=\bigcap_{k=1}^{\infty}\mathcal{C}_{k}(\mathfrak{n}).$
+
+Proof.
+
+The inclusion $\subset$ follows from Lemma 3.3. It follows from Lemma 3.5 that $\bigcap_{k=1}^{\infty}\mathcal{C}_{k}(\mathfrak{n})$ is $\mathfrak{n}$ -stable. Thus, by Corollaries 9.2 and 9.3, $\bigcap_{k=1}^{\infty}\mathcal{C}_{k}(\mathfrak{n})\subset\overline{\bigcap_{k=1}^{\infty}\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n})}$ . The inclusion $\overline{\bigcap_{k=1}^{\infty}\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n})}\subset\bigcap_{k=1}^{\infty}\mathcal{C}_{k}(\mathfrak{n})$ follows from Lemma 3.3 and the space $\bigcap_{k=1}^{\infty}\mathcal{C}_{k}(\mathfrak{n})$ is closed. It remains to show that $\bigcap_{k=1}^{\infty}\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n})$ is closed. Suppose not. Let $\lambda:=\overline{\bigcap_{k=1}^{\infty}\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n})}$ . Then we must have $\bigcap_{k=1}^{\infty}\mathfrak{n}^{k}.\lambda\subsetneq\lambda$ , and so $\mathfrak{n}^{k}.\lambda\subsetneq\lambda$ for some $k$ . However, this contradicts Lemma 3.5. Thus $\lambda=\bigcap_{k=1}^{\infty}\mathfrak{n}^{k}.\mathcal{S}(\mathfrak{n})$ .
+∎
+
+Part II Globalization and comparison with Harish-Chandra modules
+
+Let $G$ be a reductive Lie group and let $P$ be a parabolic subgroup of $G$ . Let $K$ be a maximal compact subgroup of $G$ . By conjugating $K$ with an element in $G$ if necessary, we assume that all parabolic subgroups we consider below are chosen such that $K\cap P$ is still a maximal compact subgroup of $P$ . Let $\mathfrak{g}=\mathrm{Lie}(G)$ , $\mathfrak{n}=\mathrm{Lie}(N_{P})$ , $\mathfrak{m}=\mathrm{Lie}(M_{P})$ , $\mathfrak{p}=\mathrm{Lie}(P)$ , and let $K_{P}=K\cap P$ . We shall keep using all these notation for the entire Part II.
+
+10. Representations of parabolic subgroups
+
+10.1. Admissibility
+
+A $(\mathfrak{m},K_{P})$ -module $\pi$ is said to be admissible if for any irreducible finite-dimensional representation $\tau$ of $K_{P}$ , $\mathrm{dim}\penalty\ \mathrm{Hom}_{K_{P}}(\tau,\pi)<\infty$ . A representation $\pi$ in $\mathrm{Rep}^{\infty,F}(M_{P})$ is said to be admissible if the space of $K_{P}$ -finite vectors of $\pi$ forms an admissible $(\mathfrak{m},K_{P})$ -module.
+
+10.2. Categories for parabolic subgroups
+
+Definition 10.1.
+
+For $k\in\mathbb{Z}_{\geq 1}$ , let $\mathcal{HC}_{k}(P)$ be the category of $\mathfrak{p}$ -modules $\pi$ satisfying the following properties:
+
+(1)
+
+$\pi$ is an admissible $(\mathfrak{m},K_{P})$ -module of finite length; and
+
+(2)
+
+$\mathfrak{n}^{k}$ acts trivially on $\pi$ .
+
+The morphisms are $\mathfrak{p}$ -equivariant and $K_{P}$ -equivariant maps.
+
+We remark that some classical contents use the condition of "finitely-generated" over the universal enveloping algebra $U(\mathfrak{m})$ of $\mathfrak{m}$ , and it is indeed equivalent to the condition of "finite-length" (see e.g. [Ca89, Page 394], [Wa88, Chapter 4], [AGS15a, Theorem 2.2.2]). We shall write $\mathcal{HC}(G)$ for $\mathcal{HC}_{1}(G)$ , and the modules in $\mathcal{HC}(G)$ are sometimes called Harish-Chandra modules.
+
+Definition 10.2.
+
+For $k\in\mathbb{Z}_{\geq 1}$ , let $\mathcal{CW}_{k}(P)$ be the category of smooth Fréchet representations $\pi$ of $P$ such that the space of $K_{P}$ -finite vectors of $\pi$ forms a $\mathfrak{p}$ -module in $\mathcal{HC}_{k}(P)$ .
+The morphisms are $P$ -equivariant continuous maps.
+
+We shall also write $\mathcal{CW}(G)$ for $\mathcal{CW}_{1}(G)$ . This category $\mathcal{CW}(G)$ is sometimes referred to as the Casselman-Wallach category, and representations in $\mathcal{CW}(G)$ are sometimes called Casselman-Wallach representations.
+
+For a Casselman-Wallach representation $\pi$ of $G$ , denote by $\pi_{K}$ the space of $K$ -finite vectors in $\pi$ , regarded as a $(\mathfrak{g},K)$ -module. For a Harish-Chandra $(\mathfrak{g},K)$ module, denote by $\pi^{\infty}$ to be the Casselman-Wallach globalization of $\pi$ . The functors determine the Casselman-Wallach equivalence of the two categories:
+
+Theorem 10.3.
+
+[Ca89, Wa92, BK14]
+There is a categorical equivalence between $\mathcal{CW}(G)$ and $\mathcal{HC}(G)$ .
+
+11. Extended Casselman-Wallach globalization
+
+In this section, we generalize Theorem 10.3 to the categories of parabolic subgroups in Section 10. A somewhat subtle point in the generalization is the extension of the continuous action of the nilpotent algebras, which also relies on the functoriality of the Casselman-Wallach globalization. A key result in this section is the abelian structure in Corollary 11.5.
+
+11.1. Continuity under nilpotent actions
+
+Lemma 11.1.
+
+Let $\pi$ be in $\mathcal{HC}_{k}(P)$ . Regarding $\pi$ as a $(\mathfrak{m},K_{P})$ -representation, let $\pi^{\infty}$ be its Casselman-Wallach globalization of $\pi$ as a $M_{P}$ -representation.
+
+(1)
+
+Let $X\in\mathfrak{n}$ . Then the map from $\pi^{\infty}$ to $\pi^{\infty}$ given by $v\mapsto X.v$ is continuous.
+
+(2)
+
+For any $m\in M_{P}$ and for any $X\in\mathfrak{n}$ , and for all $v\in\pi^{\infty}$ ,
+
+$m.(X.v)=\mathrm{Ad}(m)(X).(m.v).$
+
+Proof.
+
+We shall also regard $\mathfrak{n}$ as a $M_{P}$ -representation via the adjoint action. Then $\pi\otimes\mathfrak{n}$ is also a $(\mathfrak{m},K_{P})$ -module as a tensor product of two $(\mathfrak{m},K_{P})$ -modules. Let $T:\pi\otimes\mathfrak{n}\to\pi$ be the action $v\otimes X\mapsto Xv$ . From the Casselman-Wallach globalization, we have the following commutative diagram:
+
+$\lx@xy@svg{\hbox{\raise 2.5pt\hbox{\kern 21.75293pt\hbox{\ignorespaces\ignorespaces\ignorespaces\hbox{\vtop{\halign{\entry@#!@&&\entry@@#!@\cr&\cr&\crcr}}}\ignorespaces{\hbox{\kern-13.6279pt\raise 0.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{\pi\otimes\mathfrak{n}\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$}}}}}}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces\ignorespaces\ignorespaces{\hbox{\kern 22.01976pt\raise 5.39168pt\hbox{{}\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\hbox{\hbox{\kern 0.0pt\raise-2.39168pt\hbox{$\scriptstyle{T}$}}}\kern 3.0pt}}}}}}\ignorespaces{\hbox{\kern 49.98906pt\raise 0.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 0.0pt\raise-23.16666pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}{\hbox{\kern 49.98906pt\raise 0.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{\pi\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$}}}}}}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 55.83919pt\raise-24.02385pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}{\hbox{\kern-21.75293pt\raise-31.16666pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{(\pi\otimes\mathfrak{n})^{\infty}\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$}}}}}}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces\ignorespaces\ignorespaces{\hbox{\kern 22.1418pt\raise-24.55554pt\hbox{{}\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\hbox{\hbox{\kern 0.0pt\raise-3.61111pt\hbox{$\scriptstyle{\widetilde{T}}$}}}\kern 3.0pt}}}}}}\ignorespaces{\hbox{\kern 45.75293pt\raise-31.16666pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}{\hbox{\kern 45.75293pt\raise-31.16666pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{\pi^{\infty}}$}}}}}}}\ignorespaces}}}}\ignorespaces,$
+
+with the vertical maps to be the map from the Casselman-Wallach globalization, and $\widetilde{T}$ is the morphism from the Casselman-Wallach globalization of $T$ (see [Wa92, Theorem 11.6.7] and [BK14, Proposition 11.2]).
+
+We also naturally have $(\pi\otimes\mathfrak{n})^{\infty}\cong\pi^{\infty}\otimes\mathfrak{n}$ by the uniqueness of the Casselman-Wallach globalization again, and the morphism agrees on $K$ -finite vectors. Note that, for a convergent sequence $v_{n}$ on $\pi^{\infty}$ , $v_{n}\otimes X$ also forms a convergent sequence in $\pi^{\infty}\otimes\mathfrak{n}$ . Under the continuous morphism $\widetilde{T}$ , the sequence $\widetilde{T}(X\otimes v_{i})=X.v_{i}$ is also convergent. This proves (1).
+
+We now prove (2). We again identify $\pi^{\infty}\otimes\mathfrak{n}$ with $(\pi\otimes\mathfrak{n})^{\infty}$ . Thus, $\widetilde{T}$ commutes with the $M_{P}$ -action and so this gives (2).
+∎
+
+11.2. Exponentiating the Lie algebra action of $\mathfrak{n}$
+
+Let $\pi$ be in $\mathcal{CW}_{k}(P)$ . We now exponentiate the action of $\mathfrak{n}$ for $\pi$ . For $v\in\pi$ , define $\pi_{v}$ to be the space spanned by $\mathfrak{n}^{r}.v$ for $r\in\mathbb{Z}_{\geq 0}$ . It follows from definitions that $\pi_{v}$ is finite-dimensional. Let $n_{v}=\mathrm{dim}_{\mathbb{C}}(\pi_{v})$ . Then we have a map:
+
+$\psi_{v}:\mathfrak{n}\rightarrow\mathfrak{gl}(\pi_{v})\cong\mathfrak{gl}(n_{v},\mathbb{C}).$
+
+Since $N_{P}$ is simply-connected, the classical Lie theorem provides a map:
+
+$\Psi_{v}:N_{P}\rightarrow\mathrm{GL}(\pi_{v}).$
+
+The map is well-defined, i.e. for all $n\in N_{P}$ , $\Psi_{v_{1}}(n)|_{\pi_{v_{1}}\cap\pi_{v_{2}}}=\Psi_{v_{2}}(n)|_{\pi_{v_{1}}\cap\pi_{v_{2}}}$ for any $v_{1},v_{2}\in\pi$ , by the uniqueness of lifting.
+
+Lemma 11.2.
+
+Let $\pi$ be as above. The map $\Psi:N_{P}\times\pi\rightarrow\pi$ given by $(n,v)\mapsto n.v$ defines a continuous map.
+
+Proof.
+
+Fix $v_{0}\in\pi$ . Then
+
+(11.12)
+
+$\displaystyle X\stackrel{{\scriptstyle\Psi_{v_{0}}}}{{\mapsto}}\mathrm{exp}(X).v_{0}=(\mathrm{Id}+\psi_{v_{0}}(X)+\frac{\psi_{v_{0}}(X)^{2}}{2}+\ldots+\frac{\psi_{v_{0}}(X)^{k-1}}{(k-1)!}).v_{0}$
+
+is continuous since each $X^{i}$ is continuous by Lemma 11.1. Since $N$ and $\mathfrak{n}$ are diffeomorphic (in particular homeomorphic), we then have the map $n\in N\mapsto n.v_{0}$ is continuous. Thus, by the Banach-Steinhaus Theorem, the set of operators
+
+$\left\{\Psi_{v_{0}}(n):n\in\Lambda\right\},$
+
+for any compact subset $\Lambda$ in $N$ , is equicontinuous, and so $\Psi$ is continuous by [Wa72, Page 219].
+∎
+
+Corollary 11.3.
+
+We use the notation in Lemma 11.2. Define $\psi:P\times\pi^{\infty}\rightarrow\pi^{\infty}$ given by: for $p=mn$ with $m\in M_{P}$ and $n\in N_{P}$ , $(p,v)\mapsto m.(\psi(n).v)$ , where the action of $m$ is the action from $\pi^{\infty}$ and the action of $\psi(n)$ is defined in Lemma 11.2. Then $\psi$ is continuous.
+
+Proof.
+
+The map $\psi$ coincides with the following natural composition:
+
+$P\times\pi^{\infty}\rightarrow M_{P}\times N_{P}\times\pi^{\infty}\rightarrow\pi^{\infty},$
+
+where the first map comes from the diffeomorphism of $P$ and $M_{P}\times N_{P}$ , and the second map comes from the action maps for $M_{P}$ and $N_{P}$ . Since both maps in the composition are continuous, $\psi$ is continuous. The well-definedness for the $P$ -action follows from (11.12) and Lemma 11.1(2).
+∎
+
+11.3. Categorical equivalences
+
+We now have the following enhancement of the Casselman-Wallach equivalence:
+
+Theorem 11.4.
+
+There is a categorical equivalence between $\mathcal{CW}_{k}(P)$ and $\mathcal{HC}_{k}(P)$ .
+
+Proof.
+
+Define $\Lambda:\mathcal{CW}_{k}(P)\rightarrow\mathcal{HC}_{k}(P)$ given by $\pi\mapsto\pi_{K_{P}}$ . Define $\Omega:\mathcal{HC}_{k}(P)\rightarrow\mathcal{CW}_{k}(P)$ given by $\pi\mapsto\pi^{\infty}$ , where $\pi^{\infty}$ is the Casselman-Wallach globalization for $\pi$ as a $M_{P}$ -representation. One has to check the functors are well-defined. The less trivial point is the continuity action of $N_{P}$ after globalization, which follows from Corollary 11.3. Checking the two functors are inverse to each other is straightforward.
+∎
+
+A morphism $f:\pi_{1}\rightarrow\pi_{2}$ in $\mathrm{Rep}^{\infty,F}(P)$ is said to be strict if $f(\pi_{1})$ is closed in $\pi_{2}$ (cf. [Sc99, Definition 1.1.1]).
+
+Corollary 11.5.
+
+(1)
+
+The categories $\mathcal{CW}_{k}(P)$ and $\mathcal{HC}_{k}(P)$ are abelian.
+
+(2)
+
+In $\mathcal{CW}_{k}(P)$ , any monic morphism is injective and any epi morphism is surjective.
+
+(3)
+
+In $\mathcal{CW}_{k}(P)$ , any morphism is strict.
+
+Proof.
+
+It is clear that $\mathcal{HC}_{k}(P)$ is abelian and so $\mathcal{CW}_{k}(P)$ is also abelian by Theorem 11.4. The assertion (2) follows from [Ca89, Proposition 7.12], and the uniqueness of the Casselman-Wallach globalization. The assertion (3) follows from [Ca89, Lemma 7.15] and the uniqueness of the Casselman-Wallach globalization.
+∎
+
+12. Adjointness of (generalized) parabolic induction and Jacquet functor
+
+The abelian categorical structure provides a nice control on the topology of Casselman-Wallach representations. In this section, we explicitly extract information for Casselman-Jacquet modules. Along the way, we show some results needed to prove the globalization in Section 13.
+
+12.1. Parabolic inductions for Casselman-Wallach representations
+
+Let $\sigma$ be in $\mathcal{CW}_{k}(P)$ . Define the unnormalized induction $\mathrm{Ind}_{P}^{G,\infty}\sigma$ to be the space of smooth functions $f:G\rightarrow\sigma$ satisfying
+
+(12.13)
+
+$\displaystyle f(pg)=p.(f(g))\quad\mbox{for $p\in P$ and $g\in G$ }.$
+
+We shall equip $\mathrm{Ind}_{P}^{G,\infty}\sigma$ with the $C^{\infty}$ -topology. The induced module $\mathrm{Ind}_{P}^{G,\infty}\sigma$ is a smooth Fréchet representation of $G$ (see [Wa92, Lemma 10.1.1] 11
+1
+
+The primary concern in [Wa92, Section 10.1.1] is on $\mathcal{CW}_{1}(P)$ , but the induced space is constructed from a compact model and so [Wa92, Lemma 10.1.1] is still valid in our setting.). It follows from [Ca89, Proposition 4.1] that $\mathrm{Ind}_{P}^{G,\infty}:\mathcal{CW}_{k}(P)\rightarrow\mathcal{CW}(G)$ is a well-defined functor. Moreover, the functor is exact (see [dCl91, Proposition 2.2.7]). The way of the functor defined depends on $k$ , but we shall suppress the index and it should be clear from the context.
+
+12.2. Parabolic inductions for Harish-Chandra modules
+
+We now also discuss the parabolic induction for Harish-Chandra modules.
+
+It is defined as follows. Let $\sigma$ be in $\mathcal{HC}_{k}(P)$ and let $\sigma^{\infty}$ be the associated globalization in Theorem 11.4. Define, following [BW00, Chapter III, Section 2.3] (cf. [KV95, Proposition 11.47]),
+
+$I_{0}^{HC}(\sigma)=\mathrm{Hom}_{U(\mathfrak{p})}(U(\mathfrak{g}),\sigma)=\left\{f:U(\mathfrak{g})\rightarrow\sigma:f(pg)=p.f(g)\mbox{ for all $p\in U(\mathfrak{p})$, $g\in U(\mathfrak{g})$}\right\},$
+
+where $U(\mathfrak{g})$ (resp. $U(\mathfrak{p})$ ) is the universal enveloping algebra of $\mathfrak{g}$ (resp. $\mathfrak{p}$ ).
+
+The action is determined by $(X.f)(Y)=f(YX)$ (for $X\in\mathfrak{g}$ and $Y\in U(\mathfrak{g})$ , $f\in I_{0}^{HC}(\sigma)$ ). Let $I_{1}^{HC}(\sigma)$ be the space of $\mathfrak{k}$ -finite vectors $f$ in $I_{0}^{HC}(\sigma)$ such that $U(\mathfrak{k}).f$ is semisimple as $\mathfrak{k}$ -module. Let $\widetilde{K}_{P}$ be the universal covering group of $K_{P}$ with the covering map denoted by $\mathrm{pr}$ and let $Z_{P}$ be the kernel of the covering map $\mathrm{pr}$ . Since $I_{1}^{HC}(\sigma)$ is a semisimple $\mathfrak{k}$ -module and $\widetilde{K}_{P}$ is simply connected, one lifts the $\mathfrak{k}$ -action to $\widetilde{K}_{P}$ -action. To add the compatibility of the $K_{P}$ -action, we define $\mathrm{Ind}_{\mathfrak{p},K_{P}}^{\mathfrak{g},K}(\sigma)$ to be precisely the subspace of $I_{1}^{HC}(\sigma)$ consisting of functions satisfying: for $k\in K_{P}$ and $X\in U(\mathfrak{g})$ ,
+
+$(k.f)(X)=k.f(\mathrm{Ad}(k)(X)).$
+
+One sees that $Z_{P}$ acts by an identity on the above space, and so the $\widetilde{K}_{P}$ -action descends to a $K_{P}$ -action on the space $\sigma$ .
+
+Proposition 12.1.
+
+[BW00, Chapter III, Proposition 2.4] (cf. [KV95, Proposition 11.47])
+For $\sigma$ in $\mathcal{HC}_{k}(P)$ , there is a natural isomorphism $\mathrm{Ind}_{\mathfrak{p},K_{P}}^{\mathfrak{g},K}(\sigma)\cong(\mathrm{Ind}_{P}^{G,\infty}\sigma^{\infty})_{K}$ .
+
+Proof.
+
+This follows by the same argument in [BW00, Chapter III, Proposition 2.4].
+∎
+
+12.3. Jacquet functor for Casselman-Wallach representations
+
+Definition 12.2.
+
+For $k\in\mathbb{Z}_{\geq 1}$ , define the $k$ -th Casselman-Jacquet functor
+
+$\mathbf{CJ}^{\infty}_{P,k}:\mathcal{CW}(G)\rightarrow\mathcal{CW}_{k}(P),\quad\mathbf{CJ}^{\infty}_{P,k}(\pi)=\pi/\overline{\mathfrak{n}^{k}.\pi}.$
+
+The well-definedness of $\mathbf{CJ}^{\infty}_{P,k}$ follows from:
+
+Lemma 12.3.
+
+(see e.g. [Wa92, Page 86])
+Let $\pi$ be in $\mathcal{CW}(G)$ . Then, for any $k\in\mathbb{Z}_{\geq 1}$ , $\pi/\overline{\mathfrak{n}^{k}.\pi}$ is a Casselman-Wallach representation of $M_{P}$ , and so is in $\mathcal{CW}_{k}(P)$ .
+
+We also have a quite standard Frobenius reciprocity (cf. [Ca78, Page 559]) and we omit the standard proof.
+
+Proposition 12.4.
+
+Let $k\in\mathbb{Z}_{\geq 1}$ . For any $\pi$ in $\mathcal{CW}(G)$ and any $\sigma$ in $\mathcal{CW}_{k}(P)$ , there is a natural isomorphism:
+
+$\mathrm{Hom}_{G}(\pi,\mathrm{Ind}^{G,\infty}_{P}\sigma)\cong\mathrm{Hom}_{P}(\mathbf{CJ}^{\infty}_{P,k}(\pi),\sigma).$
+
+12.4. Jacquet functor for Harish-Chandra modules
+
+Definition 12.5.
+
+For $k\in\mathbb{Z}_{\geq 1}$ , define the $k$ -th Casselman-Jacquet functor:
+
+$\mathbf{CJ}^{HC}_{P,k}:\mathcal{HC}(G)\rightarrow\mathcal{HC}_{k}(P),\quad\mathbf{CJ}^{HC}_{P,k}(\pi)=\pi/(\mathfrak{n}^{k}.\pi).$
+
+We again have a Frobenius reciprocity, and the proof is also quite standard, see [HS83, Theorem 4.9] or [BW00, Chapter III, Proposition 2.5].
+
+Proposition 12.6.
+
+[Ca78] Let $k\in\mathbb{Z}_{\geq 1}$ . For any $\pi$ in $\mathcal{HC}(G)$ and $\sigma$ in $\mathcal{HC}_{k}(P)$ , there is a natural isomorphism:
+
+$\mathrm{Hom}_{\mathfrak{g},K}(\pi,\mathrm{Ind}_{\mathfrak{p},K_{P}}^{\mathfrak{g},K}\sigma)\cong\mathrm{Hom}_{\mathfrak{p},K_{P}}(\mathbf{CJ}^{HC}_{P,k}(\pi),\sigma).$
+
+12.5. A topological consequence
+
+Lemma 12.7.
+
+For any $k\in\mathbb{Z}_{k\geq 1}$ , the functor $\mathbf{CJ}_{P,k}^{\infty}$ is right exact.
+
+Proof.
+
+This follows from Proposition 12.4, which asserts that $\mathbf{CJ}_{P,k}^{\infty}$ is left adjoint to $\mathrm{Ind}_{P}^{G,\infty}$ , and the standard fact in homological algebra (for an abelian category) that any left adjoint functor is right exact.
+∎
+
+Corollary 12.8.
+
+Let $\pi,\pi^{\prime}$ be in $\mathcal{CW}(G)$ with a surjective morphism $f$ from $\pi$ to $\pi^{\prime}$ . Then, for any $k\in\mathbb{Z}_{\geq 1}$ ,
+
+$f(\overline{\mathfrak{n}^{k}.\pi})=\overline{\mathfrak{n}^{k}.\pi^{\prime}}.$
+
+Proof.
+
+It is clear that $f(\overline{\mathfrak{n}^{k}.\pi})\subset\overline{\mathfrak{n}^{k}.\pi^{\prime}}$ . We consider the short exact sequence in $\mathcal{CW}(G)$ :
+
+$0\rightarrow\omega\stackrel{{\scriptstyle\iota}}{{\rightarrow}}\pi\stackrel{{\scriptstyle f}}{{\rightarrow}}\pi^{\prime}\rightarrow 0,$
+
+where $\omega$ is the kernel of $f$ . Then, by Lemma 12.7, this induces a right exact sequence in $\mathcal{CW}_{k}(P)$ :
+
+$\omega/\overline{\mathfrak{n}^{k}.\omega}\stackrel{{\scriptstyle\widetilde{\iota}}}{{\rightarrow}}\pi/\overline{\mathfrak{n}^{k}.\pi}\stackrel{{\scriptstyle\widetilde{f}}}{{\rightarrow}}\pi^{\prime}/\overline{\mathfrak{n}^{k}.\pi^{\prime}}\rightarrow 0.$
+
+Then, Corollary 11.5(3) implies $\widetilde{\iota}(\omega/\overline{\mathfrak{n}^{k}.\omega})=\widetilde{f}^{-1}(0)$ . This forces that the inclusion $f(\overline{\mathfrak{n}^{k}.\pi})\subset\overline{\mathfrak{n}^{k}.\pi^{\prime}}$ is an equality.
+∎
+
+Corollary 12.8 strengthens the surjectivity onto the Casselman-Jacquet quotient in Proposition 6.1 (also see Corollary 14.4 below). This demonstrates a nicer topological behaviour for the Casselman-Wallach category. On the other hand, it is believed that $\mathfrak{n}^{k}.\pi$ is closed in $\pi$ while a general proof seems not to be known. Corollary 12.8 also reduces the folklore conjecture to the principal series case through the (dual of the) Casselman embedding.
+
+13. Globalization of Casselman-Jacquet modules
+
+In this section, we supply the globalization of the partial Casselman-Jacquet modules. Our strategy to show the globalization is to use the globalization of parabolic inductions and then transfer to Casselman-Jacquet functors from uniqueness of adjoint functors.
+
+Theorem 13.1.
+
+Let $\pi$ be in $\mathcal{CW}(G)$ . For any $k\in\mathbb{Z}_{\geq 1}$ , $\mathbf{CJ}_{P,k}^{\infty}(\pi)$ is naturally isomorphic to the Casselman-Wallach globalization of $\mathbf{CJ}_{P,k}^{HC}(\pi_{K})$ .
+
+Proof.
+
+By Proposition 12.4,
+
+(13.14)
+
+$\displaystyle\mathrm{Hom}_{G}(\pi,\mathrm{Ind}_{P}^{G,\infty}\sigma)\cong\mathrm{Hom}_{P}(\mathbf{CJ}^{\infty}_{P,k}(\pi),\sigma).$
+
+On the other hand, we have:
+
+$\displaystyle\mathrm{Hom}_{G}(\pi,\mathrm{Ind}_{P}^{G,\infty}\sigma)$
+$\displaystyle\cong\mathrm{Hom}_{(\mathfrak{g},K)}(\pi_{K},(\mathrm{Ind}_{P}^{G,\infty}\sigma)_{K})$
+
+$\displaystyle\cong\mathrm{Hom}_{(\mathfrak{g},K)}(\pi_{K},\mathrm{Ind}_{(\mathfrak{p},K_{P})}^{(\mathfrak{g},K)}(\sigma_{K_{P}}))$
+
+$\displaystyle\cong\mathrm{Hom}_{(\mathfrak{p},K_{P})}(\mathbf{CJ}^{HC}_{P,k}(\pi_{K}),\sigma_{K_{P}})$
+
+$\displaystyle\cong\mathrm{Hom}_{P}((\mathbf{CJ}^{HC}_{P,k}(\pi_{K}))^{\infty},\sigma)$
+
+where the first and last isomorphisms follow from Theorem 11.4, the second isomorphism follows from Proposition 12.1, and the third isomorphism follows from Proposition 12.6.
+
+The uniqueness of the adjoint functors in abelian categories (see Corollary 11.5(1)) then implies that $\mathbf{CJ}^{\infty}_{P,k}(\pi)$ is naturally isomorphic to $(\mathbf{CJ}_{P,k}^{HC}(\pi_{K}))^{\infty}$ . This shows the theorem.
+∎
+
+Remark 13.2.
+
+We shall describe the natural isomorphism in Theorem 13.1. To do so, we shall recall some generality for abelian categories. Let $\mathcal{A}$ and $\mathcal{B}$ be abelian categories. Let $F:\mathcal{A}\rightarrow\mathcal{B}$ be an additive functor. Suppose $G$ and $G^{\prime}$ are functors left adjoint to $F$ . Then we have the following sequence of natural isomorphisms:
+
+$\mathrm{Hom}_{\mathcal{B}}(G(X),G(X))\cong\mathrm{Hom}_{\mathcal{A}}(X,F\circ G(X))\cong\mathrm{Hom}_{\mathcal{B}}(G^{\prime}(X),G(X)).$
+
+One starts with the identity morphism $\mathrm{Id}_{G(X)}$ on the leftmost spot, and then one results with a natural morphism $\Phi_{X}:G^{\prime}(X)\rightarrow G(X)$ in $\mathrm{Hom}_{\mathcal{B}}(G^{\prime}(X),G(X))$ .
+
+With above, one deduces that the natural isomorphism from $(\mathbf{CJ}^{HC}_{P,k}(\pi_{K}))^{\infty}$ to $\mathbf{CJ}^{\infty}_{P,k}(\pi)$ arises from the projection $\pi_{K}/(\mathfrak{n}^{k}.\pi_{K})\rightarrow\pi/\overline{\mathfrak{n}^{k}.\pi}$ .
+
+14. Artin-Rees lemma for Casselman-Wallach representations
+
+In this section, we prove the exactness of the Casselman-Jacquet functors in the Casselman-Wallach category. We have to establish a version of the Artin-Rees lemma, and a technical difficulty, compared with the Harish-Chandra case, is lack of some finite-generation. Our strategy is to use Theorem 13.1 to pass from Harish-Chandra modules to Casselman-Wallach representations.
+
+14.1. Artin-Rees lemmas
+
+We first recall the Artin-Rees lemma for $(\mathfrak{g},K)$ -modules:
+
+Lemma 14.1.
+
+(see [McC67, Ca78, CO78, SW82])
+Let $\pi$ be in $\mathcal{HC}(G)$ and let $\sigma$ be a $(\mathfrak{g},K)$ -submodule of $\pi$ . Then there exists a sufficiently large positive integer $k$ such that, for any $n>k$ ,
+
+$\mathfrak{n}^{n-k}.(\mathfrak{n}^{k}.\pi\cap\sigma)=(\mathfrak{n}^{n}.\pi)\cap\sigma.$
+
+As a consequence, $(\mathfrak{n}^{n}.\pi)\cap\sigma\subset\mathfrak{n}^{n-k}.\sigma$ .
+
+Since Lemma 14.1 is quite important, we provide the proof for the convenience of the reader.
+
+Proof.
+
+Let $B$ be a minimal parabolic subgroup contained in $P$ . Let $\mathfrak{n}_{B}=\mathrm{Lie}(N_{B})$ . It follows from [CO78, Corollary 1.2] that $\pi$ is finitely generated as a $U(\mathfrak{n}_{B})$ -module.
+
+Let $I=\mathfrak{n}U(\mathfrak{n}_{B})$ . It follows from [McC67, Theorem 4.2] (also see [SW82, Theorem 2.1]) that the Artin-Rees property of the ideal $I$ in $U(\mathfrak{n}_{B})$ is satisfied, i.e. there exists a sufficiently large positive integer $k$ such that for any $n>k$ ,
+
+$I^{n-k}.(I^{k}.\pi\cap\sigma)=(I^{n}.\pi)\cap\sigma.$
+
+This can then be rewritten as $\mathfrak{n}^{n-k}.(\mathfrak{n}^{k}.\pi\cap\sigma)=(\mathfrak{n}^{n}.\pi)\cap\sigma$ .
+∎
+
+Recall that $\overline{\mathfrak{n}^{n}.\pi\cap\sigma}\subset\overline{\mathfrak{n}^{n}.\pi}\cap\overline{\sigma}$ , and so the proof of Lemma 14.2 does not simply follow from taking the closure in Lemma 14.1.
+
+Lemma 14.2.
+
+(Artin-Rees lemma for Casselman-Wallach category)
+Let $\pi$ be in $\mathcal{CW}(G)$ and let $\sigma$ be a Casselman-Wallach subrepresentation of $\pi$ . Then, there exists a sufficiently large positive integer $k$ such that for any $n>k$ ,
+
+$\overline{\mathfrak{n}^{n}.\pi}\cap\sigma\subset\overline{\mathfrak{n}^{n-k}.\sigma}.$
+
+Proof.
+
+The Casselman-Wallach equivalence of categories then provides an embedding for $(\mathfrak{g},K)$ -modules
+
+$\sigma_{K}\hookrightarrow\pi_{K}.$
+
+This then induces a $(\mathfrak{p},K_{P})$ -morphism:
+
+$\sigma_{K}/(\mathfrak{n}^{n}.\sigma_{K})\rightarrow\pi_{K}/(\mathfrak{n}^{n}.\pi_{K}).$
+
+We consider the following commutative diagram such that the two horizontal lines are left-exact sequences:
+
+$\lx@xy@svg{\hbox{\raise 2.5pt\hbox{\kern 5.5pt\hbox{\ignorespaces\ignorespaces\ignorespaces\hbox{\vtop{\halign{\entry@#!@&&\entry@@#!@\cr&&&\cr&&&\crcr}}}\ignorespaces{\hbox{\kern-5.5pt\raise 0.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{0\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$}}}}}}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 29.5pt\raise 0.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}{\hbox{\kern 29.5pt\raise 0.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{(\sigma_{K}\cap(\mathfrak{n}^{n}.\pi_{K}))/(\mathfrak{n}^{n}.\sigma_{K})\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$}}}}}}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 172.31104pt\raise 0.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 88.90552pt\raise-24.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}{\hbox{\kern 172.31104pt\raise 0.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{\sigma_{K}/(\mathfrak{n}^{n}.\sigma_{K})\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$}}}}}}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 259.60211pt\raise 0.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 203.95657pt\raise-24.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}{\hbox{\kern 259.60211pt\raise 0.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{\pi_{K}/(\mathfrak{n}^{n}.\pi_{K})\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$}}}}}}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 291.2338pt\raise-24.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}{\hbox{\kern-5.5pt\raise-32.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{0\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$}}}}}}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 61.10403pt\raise-32.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}{\hbox{\kern 61.10403pt\raise-32.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{(\sigma\cap\overline{\mathfrak{n}^{n}.\pi})/(\overline{\mathfrak{n}^{n}.\sigma})\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$}}}}}}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 191.98842pt\raise-32.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}{\hbox{\kern 191.98842pt\raise-32.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{\sigma/\overline{\mathfrak{n}^{n}.\sigma}\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$}}}}}}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces{}{\hbox{\lx@xy@droprule}}\ignorespaces{\hbox{\kern 279.27257pt\raise-32.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\lx@xy@tip{1}\lx@xy@tip{-1}}}}}}{\hbox{\lx@xy@droprule}}{\hbox{\lx@xy@droprule}}{\hbox{\kern 279.27257pt\raise-32.0pt\hbox{\hbox{\kern 0.0pt\raise 0.0pt\hbox{\hbox{\kern 3.0pt\raise-2.5pt\hbox{$\textstyle{\pi/\overline{\mathfrak{n}^{n}.\pi}}$}}}}}}}\ignorespaces}}}}\ignorespaces.$
+
+The last two vertical maps are induced from the embedding $\sigma_{K}$ to $\sigma$ , and $\pi_{K}$ to $\pi$ . It follows from Proposition 13.1 (see Remark 13.2) that the two maps are injective maps determining the Casselman-Wallach globalization. Since the Casselman-Wallach globalization functor is exact, the image of the first map is dense. In other words, the projection of $(\sigma_{K}\cap(\mathfrak{n}^{n}.\pi_{K}))/(\overline{\mathfrak{n}^{n}.\sigma})$ into $(\sigma\cap\overline{\mathfrak{n}^{n}.\pi})/(\overline{\mathfrak{n}^{n}.\sigma})$ is dense.
+
+We choose the index $k$ as the one in the Artin-Rees lemma for Harish-Chandra modules in Lemma 14.1 and consider the morphism induced from the embedding $\sigma\cap\overline{\mathfrak{n}^{n}.\pi}\hookrightarrow\sigma$ :
+
+$F:(\sigma\cap\overline{\mathfrak{n}^{n}.\pi})/\overline{\mathfrak{n}^{n}.\sigma}\rightarrow\sigma/(\overline{\mathfrak{n}^{n-k}.\sigma}).$
+
+By the Artin-Rees lemma for Harish-Chandra modules (see Lemma 14.1), we then have a dense set in $(\sigma\cap\overline{\mathfrak{n}^{n}.\pi})/\overline{\mathfrak{n}^{n}.\sigma}$ mapping to zero under the above map $F$ . Hence, by continuity, the projection is zero. This implies that
+
+$\sigma\cap\overline{\mathfrak{n}^{n}.\pi}\subset\overline{\mathfrak{n}^{n-k}.\sigma}$
+
+as desired.
+∎
+
+14.2. Exactness of the Casselman-Jacquet functors
+
+Recall that $\mathbf{CJ}^{\infty}_{P}$ is defined in Section 4.1. The following proof of Theorem 14.3 is inspired by the exactness of the localization functor in commutative algebra, and a main ingredient is a version of Artin-Rees lemma (Lemma 14.2).
+
+A short exact sequence $0\rightarrow\pi_{1}\stackrel{{\scriptstyle f_{1}}}{{\rightarrow}}\pi_{2}\stackrel{{\scriptstyle f_{2}}}{{\rightarrow}}\pi_{3}\rightarrow 0$ in $\mathrm{Rep}^{\infty,F}(P)$ is said to be strict if all morphisms in the sequence are strict. Hence, $f_{1}$ is injective and $f_{2}$ is surjective, and so $\pi_{2}/\pi_{1}\cong\pi_{3}$ .
+
+Theorem 14.3.
+
+Let $\iota:\mathcal{CW}(G)\rightarrow\mathrm{Rep}^{\infty,F}(G)$ be the natural embedding. Then the Casselman-Jacquet quotient functor $\mathbf{CJ}^{\infty}_{P}\circ\iota$ sends a short exact sequence to a strict short exact sequence i.e. exact in the sense of [Sc99, Definition 1.1.18].
+
+Proof.
+
+Let $0\rightarrow\pi_{1}\rightarrow\pi_{2}\rightarrow\pi_{3}\rightarrow 0$ be an exact sequence of Casselman-Wallach representations of $G$ . The surjection part follows from a more general result in Proposition 7.2.
+
+We now sketch the proof for the middle exactness and the injectivity for the convenience of the reader. We have the following short exact sequence:
+
+$0\rightarrow\varprojlim\penalty\ \pi_{1}/(\pi_{1}\cap\overline{\mathfrak{n}^{k}.\pi_{2}})\rightarrow\varprojlim\penalty\ \pi_{2}/\overline{\mathfrak{n}^{k}.\pi_{2}}\rightarrow\varprojlim\penalty\ \pi_{3}/\overline{\mathfrak{n}^{k}.\pi_{3}}\rightarrow 0,$
+
+where the above surjectivity follows from Proposition 7.2, and the injectivity and the middle exactness follows from the definition of the induced maps in the inverse limit. Note that the natural map from $\mathbf{CJ}^{\infty}_{P}(\pi_{1})$ to $\mathbf{CJ}^{\infty}_{P}(\pi_{2})$ factors through the natural projection $\mathrm{pr}$ from $\varprojlim\penalty\ \pi_{1}/\overline{\mathfrak{n}^{k}.\pi_{1}}$ to $\varprojlim\penalty\ \pi_{1}/(\pi_{1}\cap\overline{\mathfrak{n}^{k}.\pi_{2}})$ . Thus, it suffices to show that $\mathrm{pr}$ is an isomorphism. This follows from Lemma 14.2 that one can find an increasing sequence $k_{1}<k_{2}<k_{3}<\ldots$ to define a natural map
+
+$\varprojlim_{i}\pi_{1}/(\pi_{1}\cap\overline{\mathfrak{n}^{k_{i}}.\pi_{2}})\rightarrow\varprojlim_{k}\pi_{1}/\overline{\mathfrak{n}^{k}.\pi_{1}}.$
+
+With the fact that $\varprojlim_{i}\pi_{1}/(\pi_{1}\cap\overline{\mathfrak{n}^{k_{i}}.\pi_{2}})\cong\varprojlim_{k}\pi_{1}/(\pi_{1}\cap\overline{\mathfrak{n}^{k}.\pi_{2}})$ , one defines the inverse of $\mathrm{pr}$ and shows that $\mathrm{pr}$ is an isomorphism.
+∎
+
+Corollary 14.4.
+
+The Casselman-Jacquet submodule functor $\mathbf{CJ}_{s,P}^{\infty}$ restricted to the Casselman-Wallach category $\mathcal{CW}(G)$ sends a short exact sequence to a strict short exact sequence.
+
+Proof.
+
+By Proposition 6.1, we have a short exact sequence:
+
+$0\rightarrow\mathbf{CJ}^{\infty}_{s,P}(\pi)\rightarrow\pi\rightarrow\mathbf{CJ}_{P}^{\infty}(\pi)\rightarrow 0.$
+
+The exactness of $\mathbf{CJ}^{\infty}_{s,P}(\pi)$ then follows from the exactness of $\mathbf{CJ}_{P}^{\infty}(\pi)$ and a standard argument of tracing commutative diagrams.
+∎
+
+Part III Bernstein-Zelevinsky filtrations
+
+We begin with notation that will be used throughout the remaining sections for real general linear groups. Let $\mathbb{K}=\mathbb{R}$ or $\mathbb{C}$ . Let $G_{n}=\mathrm{GL}_{n}(\mathbb{K})$ . Let $B_{n}$ be the subgroup of upper triangular matrices in $\mathrm{GL}_{n}(\mathbb{K})$ . For $t\in\mathbb{K}$ , let $|t|$ be the absolute value of $t$ .
+
+15. Schwartz and mirabolic inductions
+
+In this section, we shall provide an alternate self-contained definition of Schwartz inductions for mirabolic subgroups, which is more algebraic in nature. The reader who is familiar with [dCl91] can adapt the definition of Schwartz induction in [dCl91, 2.1.2 DÉFINITION] and skip some details in the definition. The advantage of our presentation is to realize the mirabolic inductions as a concrete subspace of some functions.
+
+15.1. Mirabolic subgroups
+
+The mirabolic subgroup $M_{n}$ of $\mathrm{GL}_{n}(\mathbb{K})$ is defined as:
+
+$M_{n}=\left\{\begin{pmatrix}g&v\\
+0&1\end{pmatrix}:g\in\mathrm{GL}_{n-1}(\mathbb{K})\mbox{ and }v\in\mathbb{K}^{n-1}\right\}.$
+
+Let
+
+$V_{n-1}=\left\{\begin{pmatrix}I_{n-1}&v\\
+0&1\end{pmatrix}:v\in\mathbb{K}^{n-1}\right\},\quad\mathfrak{v}=\mathfrak{v}_{n-1}=\mathrm{Lie}(V_{n-1}).$
+
+We shall regard $M_{n}$ and $G_{n}$ as subgroups of $M_{n+1}$ via the embedding $m\mapsto\begin{pmatrix}m&\\
+&1\end{pmatrix}$ .
+
+15.2. Compact realizations
+
+Define
+
+$K_{n}=\left\{\begin{array}[]{ll}O(n)&\mbox{ if $\mathbb{K}=\mathbb{R}$}\\
+U(n)&\mbox{ if $\mathbb{K}=\mathbb{C}$ }\end{array}\right.,$
+
+the orthogonal and unitary subgroups in $G_{n}$ respectively. Define $\mathrm{Ind}_{K_{n-1}}^{K_{n}}\sigma$ to be the space of smooth functions from $K_{n}$ to $\sigma$ such that for all $k\in K_{n-1}$ , $f(kg)=k.f(g)$ for all $g\in K_{n}$ . For $\sigma$ in $\mathrm{Rep}^{\infty,F}(K_{n-1})$ , define $\mathrm{SInd}_{K_{n-1}}^{K_{n}\times\mathbb{R}_{>0}}\sigma:=\mathrm{SInd}_{1}^{\mathbb{R}_{>0}}(\mathrm{Ind}_{K_{n-1}}^{K_{n}}\sigma)$ to be the space of smooth functions from $K_{n}\times\mathbb{R}_{>0}$ to $\sigma$ satisfying: for any $k\in K_{n-1}$ and $(k^{\prime},r)\in K_{n}\times\mathbb{R}_{>0}$ ,
+
+$f((k,1)(k^{\prime},r))=k.f(k^{\prime},r)$
+
+and furthermore $r^{s}\frac{d^{l}}{dr^{l}}f(k,r)$ , $s\in\mathbb{Z}_{\geq 0},l\in\mathbb{Z}_{\geq 0}$ , vanish for $r$ tending to $0$ or infinity.
+
+15.3. Mirabolic inductions
+
+Note that we can embed $K_{n-1}$ to $M_{n}$ via $k\mapsto\mathrm{diag}(k,1)$ , and $K_{n}\cap M_{n}=K_{n-1}$ . With this, one has that, as Nash manifolds,
+
+$(M_{n}V_{n})\backslash M_{n+1}\cong M_{n}\setminus G_{n}\cong K_{n-1}\backslash K_{n}\times\mathbb{R}_{>0}$
+
+and so the space $\mathrm{SInd}_{K_{n-1}}^{K_{n}\times\mathbb{R}_{>0}}\sigma$ defined in Section 15.2 will suitably define the mirabolic induction.
+We now explicitly define the functor:
+
+$\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}:\mathrm{Rep}^{\infty,F}(M_{n}V_{n})\rightarrow\mathrm{Rep}^{\infty,F}(M_{n+1}),$
+
+For $\pi\in\mathrm{Rep}^{\infty,F}(M_{n}V_{n})$ , the underlying space of $\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}\pi$ is $\mathrm{SInd}_{K_{n-1}}^{K_{n}\times\mathbb{R}_{>0}}(\pi|_{K_{n-1}})$ . We have to describe the $M_{n+1}$ -action on $\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}\pi$ .
+
+We have the following continuous surjection:
+
+(15.15)
+
+$\displaystyle V_{n}\times G_{n}\simeq V_{n}\times(B_{n}\cap M_{n})\times K_{n}\times\mathbb{R}_{>0}\twoheadrightarrow M_{n+1},$
+
+via the map
+
+$V_{n}\times(B_{n}\cap M_{n})\times K_{n}\times\mathbb{R}_{>0}\ni(w,b,k,r)\mapsto w\cdot\mathrm{diag}(b,1)\cdot\mathrm{diag}(k,1)\cdot\mathrm{diag}(r,\ldots,r,1).$
+
+For each $f\in\mathrm{SInd}_{K_{n-1}}^{K_{n}\times\mathbb{R}_{>0}}\pi$ , we define $\widetilde{f}:M_{n+1}\rightarrow\pi$ as follows. For an element $g\in M_{n+1}$ , we express according to (15.15)
+
+$g=w\begin{pmatrix}b&\\
+&1\end{pmatrix}\begin{pmatrix}k&\\
+&1\end{pmatrix}\mathrm{diag}(r,\ldots,r,1)$
+
+with $w\in V_{n}$ , $k\in K_{n}$ , $r\in\mathbb{R}_{>0}$ , $b\in B_{n}\cap M_{n}$ . We define:
+
+$\widetilde{f}(g)=w\begin{pmatrix}b&\\
+&1\end{pmatrix}.(f(k,r)).$
+
+Such the assignment is injective, and we denote the image by $\mathcal{M}$ . The $M_{n+1}$ -action on $\widetilde{f}\in\mathcal{M}$ is via the right translation, i.e. for $m,g\in M_{n+1}$ , $(m.\widetilde{f})(g)=\widetilde{f}(gm)$ . Note that, for $f\in\mathcal{M}$ and $m\in M_{n+1}$ , $m.\widetilde{f}$ is still in $\mathcal{M}$ , and this defines a $M_{n+1}$ -action on $\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}\pi$ .
+
+The space $\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}\pi$ coincides with the Schwartz induction in the sense of [dCl91].
+
+Example 15.1.
+
+We consider $\mathbb{K}=\mathbb{R}$ and the mirabolic subgroup $M_{2}$ . Let $\pi$ be a one dimensional $V_{1}$ -representation such that $\begin{pmatrix}1&a\\
+&1\end{pmatrix}\in V_{1}$ acts on $\pi$ via multiplying the scalar $e^{-2\pi\sqrt{-1}a}$ . Then $\mathrm{SInd}_{M_{1}V_{1}}^{M_{2}}\pi=\mathrm{SInd}_{V_{1}}^{M_{2}}\pi$ is isomorphic to $\mathcal{S}(\mathbb{R}^{\times})$ in Example 1.13.
+
+16. Links the Casselman-Jacquet submodule functor to mirabolic inductions
+
+We shall usually identify $\mathfrak{v}_{n}$ with $\mathbb{K}^{n}$ by the map $\begin{pmatrix}0_{n}&v\\
+&0\end{pmatrix}\mapsto v$ . Let $e_{n}$ denote the vector $(0,\dots,0,1)^{T}\in\mathbb{K}^{n}$ . Let $\phi:V_{n}\rightarrow\mathbb{C}$ be the character given by: for $v\in\mathfrak{v}_{n}$ ,
+
+$\phi(\mathrm{exp}(v))=e^{-2\sqrt{-1}\pi\mathrm{Re}(\langle e_{n}^{T},v\rangle)}.$
+
+Let $\pi\in\mathrm{Rep}^{\infty,F}(M_{n+1})$ . We can then form the $M_{n+1}$ -representation $\mathcal{S}(\mathfrak{n})\widehat{\otimes}\pi$ as in Section 3.2. We shall consider the $M_{n+1}$ -subspace
+
+$(\bigcap_{k=0}^{\infty}\mathcal{C}_{k}(\mathfrak{v}_{n}))\widehat{\otimes}\pi\subset\mathcal{S}(\mathfrak{v}_{n})\widehat{\otimes}\pi.$
+
+Our first goal is to transform the above subspace into mirabolic inductions via the following three identifications. Example 15.1 illustrates the identifications for $n=1$ .
+
+16.1. First identification
+
+The Fourier transform in Section 2.4 provides an isomorphism of $M_{n+1}$ -representations:
+
+$\Theta_{1}:(\bigcap_{k=0}^{\infty}\mathcal{C}_{k}(\mathfrak{v}_{n}))\widehat{\otimes}\pi\stackrel{{\scriptstyle\sim}}{{\rightarrow}}\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\})\widehat{\otimes}\pi.$
+
+We shall identify $\mathfrak{v}_{n}^{*}$ with the space of row vectors over $\mathbb{K}$ with $n$ -entries, and fix the pairing $\mathfrak{v}_{n}^{*}\times\mathfrak{v}_{n}$ given by: $\langle y,x\rangle=yx$ , the matrix multiplication between a row vector and a column vector. The $M_{n+1}$ -structure on $\mathcal{S}(\mathfrak{v}_{n}^{*})\widehat{\otimes}\pi$ can be described explicitly. The subgroup $V_{n}$ acts on $f\in\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\})$ as follows: for $y\in\mathfrak{v}_{n}^{*}\setminus\left\{0\right\}$ , and $v\in\mathfrak{v}_{n}$ ,
+
+$\left(\mathrm{exp}(v).f\right)(y)=\left(\begin{pmatrix}I_{n}&v\\
+&1\end{pmatrix}.f\right)(y)=e^{-2\pi\sqrt{-1}\mathrm{Re}\langle y,v\rangle}f(y),$
+
+and the action of $V_{n}$ on $\pi$ is trivial. The subgroup $G_{n}$ acts on $\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\})$ by: $(g.f)(y)=\mathrm{det}(g)\cdot f(yg)$ , and acts on $\pi$ from the $M_{n+1}$ -action on $\pi$ .
+
+Recall that the action map $a:\mathcal{S}(\mathfrak{v}_{n})\widehat{\otimes}\pi\rightarrow\pi$ in (3.3) is given by:
+
+$f\otimes v\in(\bigcap_{k=0}^{\infty}\mathcal{C}_{k}(\mathfrak{v}_{n}))\widehat{\otimes}\pi\stackrel{{\scriptstyle a}}{{\mapsto}}\int_{\mathfrak{v}_{n}}f(y)\mathrm{exp}(y).v\penalty\ dy.$
+
+For $f\in\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\})$ , we now have:
+
+(16.16)
+
+$\displaystyle f\otimes v\stackrel{{\scriptstyle\Theta_{1}^{-1}}}{{\mapsto}}\widehat{f}\otimes v\stackrel{{\scriptstyle a}}{{\mapsto}}\int_{\mathfrak{v}_{n}}\int_{\mathfrak{v}_{n}^{*}\setminus\left\{0\right\}}e^{2{\sqrt{-1}\pi\mathrm{Re}\langle x,y\rangle}}f(x)\penalty\ dx\penalty\ \mathrm{exp}(y).v\penalty\ dy.$
+
+16.2. Second identification
+
+We have isomorphisms of manifolds:
+
+$(M_{n}V_{n})\backslash M_{n+1}\cong M_{n}\setminus G_{n}\simeq\mathfrak{v}_{n}^{*}\setminus\left\{0\right\}\simeq(\mathbb{K}^{n})^{*}\setminus\left\{0\right\}$
+
+and it is explicitly determined by:
+for $m\in G_{n}\subset M_{n+1}$ ,
+
+$m\mapsto e_{n}^{T}\cdot m.$
+
+This induces the following identification, which can be directly checked from the explicit description in Section 15.3:
+
+$\Theta_{2}:\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\})\widehat{\otimes}\pi\stackrel{{\scriptstyle\sim}}{{\rightarrow}}\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\mathbb{C}_{\mathrm{triv}}\boxtimes\phi)\widehat{\otimes}\pi.$
+
+For $h\in\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\mathbb{C}_{\mathrm{triv}})$ and $v\in\pi$ , we can rewrite the map in the first identification as:
+
+$h\otimes v\stackrel{{\scriptstyle a\circ\Theta_{1}^{-1}\circ\Theta_{2}^{-1}}}{{\longmapsto}}\int_{\mathfrak{v}_{n}}\left(\int_{(M_{n}V_{n})\setminus M_{n+1}}e^{2\sqrt{-1}\pi\mathrm{Re}\langle e_{n}^{T}\cdot m,y\rangle}h(m)\penalty\ dm\right)\penalty\ \mathrm{exp}(y).v\penalty\ dy,$
+
+where $dm$ is the measure on $(M_{n}V_{n})\backslash M_{n+1}$ from the change of variables from $dx$ in (16.16).
+
+16.3. Third identification
+
+The last isomorphism (cf. [Tr06, Theorem 44.1])
+
+$\Theta_{3}:\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\mathbb{C}_{\mathrm{triv}}\boxtimes\phi)\widehat{\otimes}\pi\stackrel{{\scriptstyle\sim}}{{\rightarrow}}\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\pi|_{M_{n}}\boxtimes\phi)$
+
+is determined by:
+
+$f\otimes v\mapsto(m\in G_{n}\mapsto f(m)m.v).$
+
+Let $\Theta=\Theta_{3}\circ\Theta_{2}\circ\Theta_{1}$ . For $h\in\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}\pi$ , we finally have:
+
+$\displaystyle h$
+$\displaystyle\stackrel{{\scriptstyle a\circ\Theta^{-1}}}{{\longmapsto}}\int_{\mathfrak{v}_{n}}\int_{M_{n}V_{n}\backslash M_{n+1}}e^{2\sqrt{-1}\pi\mathrm{Re}\langle e_{n}^{T}\cdot m,y\rangle}(\mathrm{exp}(y)m^{-1}).h(m)\penalty\ dm\penalty\ dy$
+
+$\displaystyle=\int_{\mathfrak{v}_{n}}\int_{M_{n}V_{n}\backslash M_{n+1}}e^{2\sqrt{-1}\pi\mathrm{Re}\langle e_{n}^{T}\cdot m,y\rangle}(m^{-1}\cdot\mathrm{exp}(my)).h(m)\penalty\ dm\penalty\ dy,$
+
+where the equation follows from $m\cdot\mathrm{exp}(y)\cdot m^{-1}=\mathrm{exp}(my)$ .
+
+16.4. The functor $\Phi^{+}$
+
+The action of $M_{n}$ on $\phi$ is given by $(m.\phi)(v)=\phi(m^{-1}v)$ . The stabilizer subgroup of $\phi$ in $G_{n}$ is $M_{n}$ (see Section 15.1).
+Define
+
+$\Phi^{+}:\mathrm{Rep}^{\infty,F}(M_{n})\rightarrow\mathrm{Rep}^{\infty,F}(M_{n+1})$
+
+given by:
+
+(16.17)
+
+$\Phi^{+}(\pi):=\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}\delta^{1/2}(\pi\boxtimes\phi),$
+
+where $\delta$ is the character of $M_{n}V_{n}$ given by $g\mapsto|\mathrm{det}(g)|$ .
+
+Lemma 16.1.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(M_{n+1})$ . Let
+
+$\kappa=\overline{\mathfrak{v}_{n}.(\pi\otimes\phi^{-1})}\subset\pi.$
+
+Then $\Phi^{+}(\kappa|_{M_{n}})$ lies in the kernel of the map
+
+$a\circ\Theta^{-1}:\Phi^{+}(\pi|_{M_{n}})=\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\pi|_{M_{n}}\boxtimes\phi)\rightarrow\pi.$
+
+Proof.
+
+Let $h$ be in $\Phi^{+}(\kappa)$ . We have to show $h\in\mathrm{ker}(a\circ\Theta^{-1})$ .
+
+We fix a compactly-supported open cover $\left\{U_{\alpha}\right\}_{\alpha}$ on $(M_{n}V_{n})\backslash M_{n+1}$ such that a smooth local section from $U_{\alpha}$ to $M_{n+1}$ exists on each $U_{\alpha}$ .
+We fix a continuous section $\zeta=\zeta_{\alpha}$ from $U_{\alpha}$ to $M_{n+1}$ for each index $\alpha$ . Using partition of unity on the cover $\left\{U_{\alpha}\right\}$ , we can then reduce to consider $h$ with $\mathrm{supp}(h)\subset U_{\alpha^{*}}$ for some $\alpha^{*}$ . Further taking linearity and completion, it suffices to consider $h$ satisfying that for any $m\in U_{\alpha^{*}}$ ,
+
+$h(\zeta(m))=\widetilde{h}(\zeta(m))\cdot(\mathrm{exp}(v_{0}).q_{0}-\phi(\mathrm{exp}(v_{0}))q_{0})$
+
+for a fixed $q_{0}\in\pi$ and fixed $v_{0}\in\mathfrak{v}_{n}$ and $\widetilde{h}$ is a complex-valued smooth functions on $M_{n+1}$ with $\mathrm{supp}(\widetilde{h})\subset U_{\alpha^{*}}$ .
+
+To this end, we first compute
+
+$\int_{\mathfrak{v}_{n}}\int_{M_{n}V_{n}\backslash M_{n+1}}e^{2\sqrt{-1}\pi\mathrm{Re}\langle e_{n}^{T}\cdot\zeta(m),y\rangle}\zeta(m)^{-1}\cdot(\mathrm{exp}(\zeta(m)y)\mathrm{exp}(v_{0})).\widetilde{h}(m)q_{0}\penalty\ dm\penalty\ dy$
+
+Then by combining $\zeta(m)y$ with $v_{0}$ (in $\mathfrak{v}_{n}$ ) and then changing variables, we have the expression
+
+$e^{-2\sqrt{-1}\pi\mathrm{Re}\langle e_{n}^{T},v_{0}\rangle}\int_{\mathfrak{v}_{n}}\int_{M_{n}V_{n}\backslash M_{n+1}}e^{2\sqrt{-1}\pi\mathrm{Re}\langle e_{n}^{T}\cdot\zeta(m),y\rangle}\zeta(m)^{-1}(\mathrm{exp}(\zeta(m)y)).\widetilde{h}(\zeta(m))q_{0}\penalty\ dm\penalty\ dy$
+
+and so is equal to
+
+$\phi(\mathrm{exp}(v_{0}))\int_{\mathfrak{v}_{n}}\int_{M_{n}V_{n}\backslash M_{n+1}}e^{2\sqrt{-1}\pi\mathrm{Re}\langle e_{n}^{T}\cdot\zeta(m),y\rangle}\zeta(m)^{-1}\cdot(\mathrm{exp}(\zeta(m)y)).\widetilde{h}(\zeta(m))q_{0}\penalty\ dm\penalty\ dy.$
+
+Now, differentiation is applied to obtain $\Phi^{+}(\kappa)$ is in $\mathrm{ker}(a\circ\Theta^{-1})$ .
+∎
+
+17. Imprimitivity Theorem
+
+17.1. Imprimitivity theorem
+
+In order to further describe the Schwartz induction in Section 16, we need an imprimitivity theorem. We first explain the setup.
+
+Let $\sigma$ be in $\mathrm{Rep}^{\infty,F}(M_{n})$ . Note that $\mathrm{SInd}_{M_{n}}^{G_{n}}$ can be defined in the same way as $\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}$ . For $f_{1}\in\mathrm{SInd}_{M_{n}}^{G_{n}}\mathbb{C}_{\mathrm{triv}}$ and $f_{2}\in\mathrm{SInd}_{M_{n}}^{G_{n}}\sigma$ , we can regard the action of $f_{1}$ on $f_{2}$ via the multiplication $f_{1}f_{2}$ to be an element in $\mathrm{SInd}_{M_{n}}^{G_{n}}\sigma$ . The space $\mathrm{SInd}_{M_{n}}^{G_{n}}\sigma$ also possess the $G_{n}$ -action by right translation.
+
+Theorem 17.1.
+
+[dCl91, 2.5.8. THÉORM̀E(iii)]
+
+(1)
+
+Let $\sigma$ be in $\mathrm{Rep}^{\infty,F}(M_{n})$ . Let $\lambda$ be any closed subspace of $\mathrm{SInd}_{M_{n}}^{G_{n}}\sigma$ invariant under the action of $\mathrm{SInd}^{G_{n}}_{M_{n}}\mathbb{C}_{\mathrm{triv}}$ and the right translation $G_{n}$ . Then $\lambda$ is isomorphic to $\mathrm{SInd}_{M_{n}}^{G_{n}}\sigma^{\prime}$ for some smooth closed $M_{n}$ -subrepresentation $\sigma^{\prime}$ of $\sigma$ .
+
+(2)
+
+Let $\sigma$ be an irreducible representation in $\mathrm{Rep}^{\infty,F}(M_{n})$ . Then the only closed subspace of $\mathrm{SInd}_{M_{n}}^{G_{n}}\sigma$ invariant under the action of $\mathrm{SInd}_{M_{n}}^{G_{n}}\mathbb{C}_{\mathrm{triv}}$ and the right translation of $G_{n}$ is either $0$ or the whole space.
+
+We provide a heuristic proof of the imprimitivity theorem on a special case, which provides a basic idea on the above theorem. One considers $\sigma$ to be the trivial representation. In such case, we consider
+
+$M_{n}\backslash G_{n}\cong(\mathbb{K}^{n})^{*}\setminus\left\{0\right\},$
+
+where the isomorphism is given by $g\mapsto e_{n}^{T}\cdot g$ .
+
+Hence, we can view $\mathrm{SInd}_{M_{n}}^{G_{n}}\mathbb{C}_{\mathrm{triv}}$ as the space $\mathcal{S}((\mathbb{K}^{n})^{*}\setminus\left\{0\right\})$ of Schwartz functions on $(\mathbb{K}^{n})^{*}\setminus\left\{0\right\}$ . One now proves that for any maximal ideal $I$ of $\mathcal{S}((\mathbb{K}^{n})^{*}\setminus\left\{0\right\})$ ,
+
+$I=\left\{f\in\mathcal{S}((\mathbb{K}^{n})^{*}\setminus\left\{0\right\}):f(x_{0})=0\right\}$
+
+for some $x_{0}$ in $(\mathbb{K}^{n})^{*}\setminus\left\{0\right\}$ . Then one applies the transitive action $G_{n}$ on $(\mathbb{K}^{n})^{*}\setminus\left\{0\right\}$ , and then one has that any proper subspace satisfying the required invariance properties must lie in
+
+$\bigcap_{x_{0}\in(\mathbb{K}^{n})^{*}\setminus\left\{0\right\}}\left\{f\in\mathcal{S}((\mathbb{K}^{n})^{*}\setminus\left\{0\right\}):f(x_{0})=0\right\}$
+
+and hence must be zero, as desired.
+
+17.2. Alternate form
+
+Corollary 17.2.
+
+Let $\pi\in\mathrm{Rep}^{\infty,F}(M_{n})$ . Then any closed $M_{n+1}$ -subrepresentation of $\Phi^{+}(\pi)$ takes the form $\Phi^{+}(\sigma)$ for some closed $M_{n}$ -subrepresentation $\sigma$ of $\pi$ .
+
+Proof.
+
+From the $V_{n}$ -action on $\Phi^{+}(\sigma)$ , the composition of the Fourier transform and the corresponding action map of $V_{n}$ for $\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\})$ is given by: for $f\in\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\})$ and $h\in\Phi^{+}(\sigma)$ ,
+
+$f\otimes v\mapsto\widehat{f}v\quad\mbox{(multiplication of two functions)}.$
+
+Now, the corollary follows from Theorem 17.1. The details boil down to the identifications in Section 16 (one takes $\pi$ to be trivial), and so we omit that.
+∎
+
+18. Hausdorffness of the functor $\Phi^{-}$
+
+18.1. The functor $\Phi^{-}$
+
+Define the functor
+
+$\Phi^{-}:\mathrm{Rep}^{\infty,F}(M_{n+1})\rightarrow\mathrm{Rep}^{\infty,F}(M_{n})$
+
+given by:
+
+$\Phi^{-}(\pi):=\delta^{-1/2}\cdot\pi/(\mathfrak{v}.(\pi\otimes\phi^{-1})),$
+
+where $\delta$ is the character of $M_{n}$ given by $m\mapsto|\mathrm{det}(m)|$ .
+
+We shall prove the Hausdorffness of $\Phi^{-}(\pi)$ . A main idea is to apply for the du Cloux imprimitivity theorem so that we have rather explicit description on how the part contributing $\Phi^{-}$ looks like. The computation for the corresponding $\Phi^{-}$ is done in Lemma 18.1. Going back to compute $\Phi^{-}(\pi)$ is slightly technical, see Lemma 18.2. We also remark that [AGS15a, AGS15b, WZ25+] establish Hausdorffness in Proposition 1.9 for Casselman-Wallach representations by different methods.
+
+18.2. Evaluation map
+
+Lemma 18.1.
+
+Let $\omega$ be in $\mathrm{Rep}^{\infty,F}(M_{n})$ . Then $\Phi^{-}\circ\Phi^{+}(\omega)\cong\omega$ as representations in $\mathrm{Rep}^{\infty,F}(M_{n})$ . Moreover, using the realization in (16.17), the isomorphism is given by evaluating at the identity in the space $\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\omega\boxtimes\phi)$ .
+
+Proof.
+
+We have to compute the action $\Phi^{-}$ on $\Phi^{+}(\omega)\cong\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\omega\boxtimes\phi)$ . We shall extend $\omega$ to a trivial $V_{n}$ -representation. Note that as $V_{n}$ -representations, we have:
+
+$\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\omega\boxtimes\phi)\cong\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\mathbb{C}_{\mathrm{triv}}\boxtimes\phi)\widehat{\otimes}\omega\cong\mathcal{S}(\mathfrak{v}^{*}\setminus\left\{0\right\})\widehat{\otimes}\omega\cong\mathcal{S}(\mathfrak{v}^{*}\setminus\left\{0\right\},\omega),$
+
+where the first isomorphism is similar to the one $\Theta_{3}$ in Section 16.3; the second isomorphism is similar to the one $\Theta_{2}$ in Section 16.2; and the last isomorphism is determined by $f\otimes v\mapsto(m\mapsto f(m)v$ ), where $f\in\mathcal{S}(\mathfrak{v}^{*}\setminus\left\{0\right\})$ and $v\in\omega$ .
+
+Then it is direct to show that $\mathfrak{v}.\left(\mathcal{S}(\mathfrak{v}^{*}\setminus\left\{0\right\},\omega)\otimes\phi^{-1}\right)$ is the space of functions vanishing at $e_{n}^{T}$ . Translating under above isomorphisms, we obtain $\mathfrak{v}.\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\omega\boxtimes\phi)$ to be the space of all functions that vanish at the identity. This implies the lemma.
+∎
+
+18.3. Hausdorffness
+
+Lemma 18.2.
+
+(cf. [dCl91, 2.5.7 LEMME])
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(M_{n+1})$ . We use the notation in Section 16. Let $\kappa^{\prime}$ be the maximal closed $M_{n}$ -subspace of $\pi|_{M_{n}}$ such that $a\circ\Theta^{-1}(\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\kappa^{\prime}\boxtimes\phi)=0$ . Then
+
+(1)
+
+$\kappa^{\prime}=\mathfrak{v}.(\pi\otimes\phi^{-1})=\overline{\mathfrak{v}.(\pi\otimes\phi^{-1})}$ ;
+
+(2)
+
+$\Phi^{-}(\pi)$ is Hausdorff;
+
+(3)
+
+$\Phi^{-}(\mathrm{SInd}^{M_{n+1}}_{M_{n}V_{n}}(\pi/\kappa^{\prime}))\cong\Phi^{-}(\pi)$ ,
+where the isomorphism is induced from map $a\circ\Theta^{-1}$ in Section 16.
+
+Proof.
+
+The induced map $a\circ\Theta^{-1}$ from $\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\pi|_{M_{n}}\boxtimes\phi)$ to $\pi$ descends to a map from $\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\pi/\kappa^{\prime})$ to $\pi$ by Lemma 16.1. Let $\pi^{\prime}$ be the image of the map in $\pi$ . Then the induced map from $a\circ\Theta^{-1}$
+
+$\Phi^{-}(\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\pi/\kappa^{\prime}))\rightarrow\Phi^{-}(\pi^{\prime})$
+
+is still surjective.
+
+Moreover, for $x\in\pi/\kappa^{\prime}$ , we construct a map $f$ in $\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\pi/\kappa^{\prime})$ such that:
+
+$f(m)=\widetilde{f}(m)\cdot(m.x)$
+
+for some $\widetilde{f}\in\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\mathbb{C}_{\mathrm{triv}}\boxtimes\phi)$ . By Lemma 18.1, any element in $\Phi^{-}(\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\pi/\kappa^{\prime}))$ can be represented by such $f$ . Then the action map $a$ gives that $a\circ\Theta^{-1}(f)$ is a scalar multiple of $v$ . In particular, the induced maps
+
+(18.18)
+
+$\displaystyle\Phi^{-}(\mathrm{SInd}_{M_{n}V_{n}}^{M_{n+1}}(\pi/\kappa^{\prime}))\cong\pi/\kappa^{\prime}\rightarrow\Phi^{-}(\pi^{\prime})\rightarrow\Phi^{-}(\pi)$
+
+forces that
+
+$\kappa^{\prime}\subset\mathfrak{v}.(\pi^{\prime}\otimes\phi^{-1})\subset\mathfrak{v}.(\pi\otimes\phi^{-1}).$
+
+Combining with Lemma 16.1, the above inclusions are equalities, i.e.
+
+$\kappa^{\prime}=\mathfrak{v}.(\pi\otimes\phi^{-1}).$
+
+This proves (1) as $\kappa^{\prime}$ itself is closed. Note that (2) then follows from (1).
+
+For (3), again the above composition (18.18) of maps has to be a bijection from (1). This then implies (3).
+∎
+
+18.4. Canonical embeddings
+
+Lemma 18.3.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(M_{n+1})$ . Then there exists a Hausdorff $M_{n}$ -quotient $\omega$ of $\pi|_{M_{n}}$ such that the map $a\circ\Theta^{-1}$ in Section 16 induces a continuous $M_{n+1}$ -equivariant bijection of from $\Phi^{+}(\omega)$ to $\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\}).\pi$ .
+
+Proof.
+
+From Section 16, we have a continuous surjective map $a\circ\Theta^{-1}:\Phi^{+}(\pi|_{M_{n}})\rightarrow\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\}).\pi$ . The lemma now follows from Corollary 17.2. ∎
+
+Corollary 18.4.
+
+(cf. [dCl91, Theorem 2.5.8])
+Let $\pi\in\mathrm{Rep}^{\infty,F}(M_{n+1})$ . Then there exists a continuous $M_{n+1}$ -equivariant bijection from $\Phi^{+}\circ\Phi^{-}(\pi)$ to $\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\}).\pi$ .
+
+Proof.
+
+This follows from Lemmas 18.2(1) and 18.3.
+∎
+
+19. Bernstein-Zelevinsky filtrations
+
+19.1. Bernstein-Zelevinsky filtrations
+
+Definition 19.1.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(M_{n+1})$ .
+
+(1)
+
+The induced map from $\Phi^{+}\circ\Phi^{-}(\pi)$ to $\mathcal{S}(\mathfrak{v}_{n}^{*}\setminus\left\{0\right\}).\pi$ in Corollary 18.4 is called the canonical embedding from $\Phi^{+}\circ\Phi^{-}(\pi)$ to $\pi$ .
+
+(2)
+
+By Lemma 18.2 several times, for any $k=,1\ldots,n$ , $(\Phi^{-})^{k}(\pi)$ is Hausdorff and so is in $\mathrm{Rep}^{\infty,F}(M_{n+1-k})$ . Thus we also have the canonical embedding:
+
+$\Phi^{+}\circ\Phi^{-}((\Phi^{-})^{k}(\pi))\hookrightarrow(\Phi^{-})^{k}(\pi).$
+
+However, inductively, we also have the canonical embedding
+
+$\Phi^{+}\circ(\Phi^{-})^{k}(\pi)=\Phi^{+}\circ\Phi^{-}((\Phi^{-})^{k-1}(\pi))\hookrightarrow(\Phi^{-})^{k-1}(\pi).$
+
+Repeating the process, we then obtain a sequence of embeddings in $\mathrm{Rep}^{\infty,F}(M_{n+1})$ :
+
+$(\Phi^{+})^{k}\circ(\Phi^{-})^{k}(\pi)\hookrightarrow\ldots\hookrightarrow\Phi^{+}\circ\Phi^{-}(\pi)\hookrightarrow\pi.$
+
+The composition of such the embeddings is called the $k$ -th canonical embedding, or simply the canonical embedding again.
+
+(3)
+
+For $k=0$ , define $\Lambda_{0}(\pi)=\pi$ and for $k=1,\ldots,n$ , define $\Lambda_{k}(\pi)$ as the closure of the image of the $k$ -th canonical embedding.
+
+(4)
+
+We shall call
+
+$0=\Lambda_{n+1}(\pi)\subset\Lambda_{n}(\pi)\subset\ldots\subset\Lambda_{1}(\pi)\subset\Lambda_{0}(\pi)=\pi$
+
+to be the (real) Bernstein-Zelevinsky filtration for $\pi$ .
+
+Example 19.2.
+
+Examples are those in Section 1.4. Let $N$ be the unipotent radical of $B_{2}$ . In such cases, $G=\mathrm{GL}_{2}(\mathbb{R})$ and $n+1=2$ , and so
+
+$\Lambda_{2}(\pi)=0,\quad\Lambda_{1}(\pi)\cong\mathbf{CJ}^{\infty}_{s,N}(\pi),\quad\Lambda_{0}(\pi)=\pi,\quad\pi/\Lambda_{1}(\pi)\cong\mathbf{CJ}^{\infty}_{N}(\pi).$
+
+19.2. Adjointness of BZ-functors
+
+We first have the following adjointness of $\Phi^{+}$ and $\Phi^{-}$ (cf. [BZ76, Section 5.11]):
+
+Proposition 19.3.
+
+(1)
+
+$\Phi^{+}$ is left adjoint to $\Phi^{-}$ i.e. for $\pi_{1}$ in $\mathrm{Rep}^{\infty,F}(M_{n})$ and $\pi_{2}$ in $\mathrm{Rep}^{\infty,F}(M_{n+1})$ ,
+
+$\mathrm{Hom}_{M_{n}}(\pi_{1},\Phi^{-}(\pi_{2}))\cong\mathrm{Hom}_{M_{n+1}}(\Phi^{+}(\pi_{1}),\pi_{2}).$
+
+(2)
+
+Let $\pi\in\mathrm{Rep}^{\infty,F}(M_{n+1})$ . Under the adjointness $\mathrm{Hom}_{M_{n}}(\Phi^{-}(\pi),\Phi^{-}(\pi))\cong\mathrm{Hom}_{M_{n+1}}(\Phi^{+}\circ\Phi^{-}(\pi),\pi)$ , the identity map in $\mathrm{Hom}_{M_{n}}(\Phi^{-}(\pi),\Phi^{-}(\pi))$ corresponds to the canonical embedding from $\Phi^{+}\circ\Phi^{-}(\pi)$ to $\pi$ .
+
+(3)
+
+$\Phi^{-}\circ\Phi^{+}\cong\mathrm{Id}$ .
+
+(4)
+
+Let $\pi\in\mathrm{Rep}^{\infty,F}(M_{n})$ . Then $\Phi^{+}(\pi)$ is $\mathfrak{v}_{n}$ -stable, and so $\mathbf{CJ}^{\infty}_{V_{n}}\circ\Phi^{+}(\pi)=0$ .
+
+(5)
+
+The functors $\Phi^{-}$ and $\Phi^{+}$ send a strict short exact sequence to a strict short exact sequence.
+
+Proof.
+
+(3) follows from Lemma 18.2. For (4), one may proceed with a similar argument in the proof of Lemma 18.1. One has the identification $\Phi^{+}(\omega)$ with $\mathcal{S}(\mathfrak{v}^{*}\setminus\left\{0\right\})\widehat{\otimes}\omega$ . Now it follows from Lemma 3.5 that $\mathfrak{v}.\mathcal{S}(\mathfrak{v}^{*}\setminus\left\{0\right\})\widehat{\otimes}\omega=\mathcal{S}(\mathfrak{v}^{*}\setminus\left\{0\right\})\widehat{\otimes}\omega$ . Thus, $\mathfrak{v}.\Phi^{+}(\pi)=\Phi^{+}(\pi)$ and so this gives (4).
+
+The $\Phi^{+}$ -part in (5) follows from the definition of (5) and the exactness of the Schwartz induction. We now prove the exactness of the $\Phi^{-}$ -part in (5). A contravariant functor is right exact and so it remains to show the injectivity of $\Phi^{-}$ . Suppose we have an injection $0\rightarrow\pi_{1}\rightarrow\pi_{2}$ . We have the following commutative diagram:
+
+$\textstyle{\Phi^{+}\circ\Phi^{-}(\pi_{1})\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$ $\textstyle{\Phi^{+}\circ\Phi^{-}(\pi_{2})\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$ $\textstyle{0\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$ $\textstyle{\pi_{1}\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$ $\textstyle{\pi_{2}}$
+
+As the above diagram commutes, we must have that the upper row is also injective, but then $\Phi^{-}(\pi_{1})$ has to inject to $\Phi^{-}(\pi_{2})$ as well by the exactness of $\Phi^{+}$ .
+
+We now consider (1). Let $f\in\mathrm{Hom}_{M_{n}}(\pi_{1},\Phi^{-}(\pi_{2}))$ . Recall that we have the canonical embedding $\Phi^{+}\circ\Phi^{-}(\pi_{2})\hookrightarrow\pi_{2}$ . Composing with the map
+
+$\Phi^{+}(\pi_{1})\stackrel{{\scriptstyle\Phi^{+}(f)}}{{\rightarrow}}\Phi^{+}\circ\Phi^{-}(\pi_{2}),$
+
+we obtain a map from $\Phi^{+}(\pi_{1})$ to $\pi_{2}$ , defining a map in $\mathrm{Hom}_{M_{n+1}}(\Phi^{+}(\pi_{1}),\pi_{2})$ . We denote such the assignment by $F:\mathrm{Hom}_{M_{n}}(\pi_{1},\Phi^{-}(\pi_{2}))\rightarrow\mathrm{Hom}_{M_{n+1}}(\Phi^{+}(\pi_{1}),\pi_{2})$ .
+
+On the other hand, for $h\in\mathrm{Hom}_{M_{n+1}}(\Phi^{+}(\pi_{1}),\pi_{2})$ , we then obtain a map by applying the functor $\Phi^{-}$ :
+
+$\Phi^{-}\circ\Phi^{+}(\pi_{1})\rightarrow\Phi^{-}(\pi_{2}).$
+
+From (3), this defines a map from $\pi_{1}$ to $\Phi^{-}(\pi_{2})$ . Then, we also obtain a map, denoted by $G:\mathrm{Hom}_{M_{n+1}}(\Phi^{+}(\pi_{1}),\pi_{2})\rightarrow\mathrm{Hom}_{M_{n}}(\pi_{1},\Phi^{-}(\pi_{2}))$ .
+
+Now, it is straightforward to check that $G\circ F=\mathrm{Id}$ by using (3) and Lemma 18.2(2). To show $F\circ G=\mathrm{Id}$ , we have the following commutative diagram: for $f\in\mathrm{Hom}_{M_{n+1}}(\Phi^{+}(\pi_{1}),\pi_{2})$ ,
+
+$\textstyle{\Phi^{+}\circ\Phi^{-}(\Phi^{+}(\pi_{1}))\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$ $\textstyle{\Phi^{+}\circ\Phi^{-}(\pi_{2})\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$ $\textstyle{\Phi^{+}(\pi_{1})\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$ $\scriptstyle{f}$ $\textstyle{\pi_{2}.}$
+
+But the left vertical map is a natural isomorphism and so one obtains from the diagram that $F\circ G(f)=f$ , as desired.
+
+(2) follows from the description of the adjointness above.
+∎
+
+19.3. Properties of Bernstein-Zelevinsky filtrations
+
+Theorem 19.4.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(M_{n+1})$ . For $k=0,\ldots,n$ , let $\pi_{k}=\Lambda_{k}(\pi)$ , and let $\tau_{k}=\Lambda_{1}((\Phi^{-})^{k}(\pi))$ i.e. the closure of the canonical embedding from $\Phi^{+}\circ\Phi^{-}\circ(\Phi^{-})^{k}(\pi)$ to $(\Phi^{-})^{k}(\pi)$ . The Bernstein-Zelevinsky filtration of $\pi$ satisfies the following properties: for $k=0,\ldots,n$ ,
+
+(1)
+
+$(\Phi^{-})^{k}(\pi)=(\Phi^{-})^{k}(\pi_{k})$ ;
+
+(2)
+
+$(\Phi^{-})^{k}(\pi)$ is Hausdorff;
+
+(3)
+
+$\tau_{k}$ is the maximal $\mathfrak{v}_{n-k}$ -stable closed submodule in $(\Phi^{-})^{k}(\pi_{k})$ ;
+
+(4)
+
+$(\Phi^{-})^{k}(\pi)/\tau_{k}$ is isomorphic to $\mathbf{CJ}_{V_{n-k}}^{\infty}((\Phi^{-})^{k}(\pi))$ in $\mathrm{Rep}^{\infty,F}(M_{n-k+1})$ ;
+
+(5)
+
+there exists a continuous epimorphism from $(\Phi^{+})^{k}\circ\mathbf{CJ}_{V_{n-k}}^{\infty}\circ(\Phi^{-})^{k}(\pi))$ to $\pi_{k}/\pi_{k+1}$ .
+
+Proof.
+
+(2) follows from Lemma 18.2. (3) follows from Lemma 18.3, and Corollaries 18.4 and 9.3. (4) follows from (3) and Proposition 6.1. (5) follows from the continuous epimorphism from $(\Phi^{+})^{k}((\Phi^{-})^{k}(\pi)/\tau_{k})$ to $\pi_{k}/\pi_{k+1}$ , and (4).
+
+For (1), we have the following continuous embeddings:
+
+$(\Phi^{+})^{k}\circ(\Phi^{-})^{k}(\pi)\hookrightarrow\Lambda_{k}(\pi)\hookrightarrow\pi.$
+
+It follows from Proposition 19.3(3) (multiple times) that in the composition
+
+$(\Phi^{-})^{k}\circ(\Phi^{+})^{k}\circ(\Phi^{-})^{k}(\pi)\hookrightarrow(\Phi^{-})^{k}(\Lambda_{k}(\pi))\hookrightarrow(\Phi^{-})^{k}(\pi),$
+
+the first term is naturally isomorphic to $(\Phi^{-})^{k}(\pi)$ . This forces $(\Phi^{-})^{k}(\Lambda_{k}(\pi))\cong(\Phi^{-})^{k}(\pi)$ .
+∎
+
+19.4. Nuclearity conjecture
+
+In general, the image of the canonical embedding may not be closed.
+
+Example 19.5.
+
+We consider the topology on $\pi_{1}$ as the one defined by the seminorms $p_{r,s}$ in Example 7.3. In this case, $\mathcal{S}(\mathfrak{v}_{1}^{*}\setminus\left\{0\right\}).\pi_{1}=\mathcal{S}(\mathbb{R}^{\times})\subsetneq\mathbf{CJ}_{s}^{\infty}(\pi_{1})$ , as we have seen that $\mathcal{S}(\mathbb{R}^{\times})$ is not complete in $\pi_{1}$ .
+
+We state the following nuclearity conjecture, that guarantees the closedness of the canonical image:
+
+Conjecture 19.6.
+
+Let $\pi$ be in $\mathrm{Rep}^{\infty,F}(M_{n+1})$ . Suppose $\pi$ is nuclear. Then, for any $k=1,\ldots,n$ ,
+
+$(\Phi^{+})^{k}\circ(\Phi^{-})^{k}(\pi)\cong\Lambda_{k}(\pi).$
+
+The conjecture is motivated by that the nuclearity of a Fréchet space has stronger control on the topology. One expects that the topological vector space in Example 7.3 is not nuclear because there are no "enough" seminorms; for more non-nuclear examples whose image of the canonical embedding is not closed, see [WY26+, Section 3.6]. It is known that Casselman-Wallach representations are nuclear [CHM00, BK14], and we comment on this situation based on a study in [WZ25+]:
+
+Remark 19.7.
+
+Let $\mathrm{Ind}_{B_{n}}^{\mathrm{GL}_{n}(\mathbb{K})}\chi$ be the normalized parabolically induced representation from a character $\chi$ of $B_{n}$ . We identify $T=\mathbb{K}^{\times}\times\ldots\times\mathbb{K}^{\times}$ . We write
+
+$\chi=\chi_{1}\boxtimes\ldots\boxtimes\chi_{n}.$
+
+Let $\chi^{\prime}=\chi_{1}\boxtimes\ldots\boxtimes\chi_{n-1}$ . Let $\pi^{\prime}=\mathrm{Ind}_{B_{n-1}}^{\mathrm{GL}_{n-1}(\mathbb{K})}\chi^{\prime}$ . Then, by inductive argument, Mackey theory [CSu21] and Fourier transform on nilradicals; roughly speaking, $\pi^{\prime}$ admits a filtration whose successive subquotients are isomorphic to
+
+$(\Phi^{+})^{k}\circ\Psi^{+}(\omega),$
+
+where $\omega$ is a $\mathrm{GL}_{n-k}$ -representation and $\Psi^{+}(\omega)$ inflates $\omega$ to a $M_{n-k+1}$ -representation. Here we use "roughly speaking" as one has to consider an infinite filtration with an inverse limit such that each successive subquotients still admit an infinite filtration. The key point is that the successive subquotients provide good topologies and so one deduces that the image of the canonical embedding in Theorem 19.4 is closed. The general Casselman-Wallach case follows from the celebrated Casselman embedding trick along with the principal series case and the du Cloux imprimitivity theorem; for precise theorem, see [WY26+, Theorem 1.7].
+
+References
+
+[Ab08]
+N. Abe, Jacquet modules of principal series generated by the trivial K-type, Publ. Res. Inst. Math. Sci. 44 (2008), no. 4, pp. 1169-1197.
+
+[AGS15a]
+A. Aizenbud, D. Gourevitch and S. Sahi, Derivatives for representations of $GL(n,\mathbb{R})$ and $GL(n,\mathbb{C})$ , Israel Journal of Math. 206 (2015), 1-38.
+
+[AGS15b]
+A. Aizenbud, D. Gourevitch and S. Sahi, Twisted homology of the mirabolic nilradical, Israel Journal of Mathematics 206 (2015), 39-88.
+
+[BK14]
+J. Bernstein, B. Krötz, Smooth Fréchet globalizations of Harish-Chandra modules. Israel Journal of Mathematics 199, 45-111 (2014). https://doi.org/10.1007/s11856-013-0056-1.
+
+[BGKKS25+]
+J. Bernstein, P. Ganguly, B. Krötz, J.J. Kuit, E. Sayag, On norms on Harish-Chandra modules, arXiv:2510.09370v1.
+
+[BW00]
+A. Borel and N. Wallach, Continuous cohomology, discrete subgroups and representations of reductive groups, 2nd Edition (2000).
+
+[BZ76]
+I. N. Bernstein and A. V. Zelevinsky, Representations of the group $\mathrm{GL}(n,F)$ , where $F$ is a non-archimedean local field, Russian Math. Surveys 31:3 (1976), 1-68.
+
+[BZ77]
+I. N. Bernstein and A. V. Zelevinsky, Induced representations of reductive p-adic groups I, Ann. Sci. Ecole Norm. Sup. 10 (1977), 441-472.
+
+[Ca89]
+W. Casselman, Canonical Extensions of Harish-Chandra Modules to Representations of G, Canadian Journal of Mathematics. 1989;41(3):385-438. doi:10.4153/CJM-1989-019-5.
+
+[CO78]
+W. Casselman and M.S. Osborne, The restriction of admissible representations to $\mathfrak{n}$ , Math. Ann. 233 (1978), 193-198.
+
+[Ca78]
+W. Casselman, Jacquet modules for real reductive groups, ICM proceedings (1978).
+
+[CHM00]
+W. Casselman, H. Hecht, D. Milicic, Bruhat filtrations and Whittaker vectors for real groups. The mathematical legacy of Harish-Chandra (Baltimore, MD, 1998). In: Proc. Sympos. Pure Math., vol. 68. Amer. Math. Soc., Providence,151-190 (2000).
+
+[CM82]
+W. Casselman and D. Milicic, Asymptotic behavior of matrix coefficients of admissible representations, Duke Math. Journal, 49 (1982), 869-930.
+
+[Ch21]
+K.Y. Chan, Homological branching law for $(\mathrm{GL}_{n+1}(F),\mathrm{GL}_{n}(F))$ : projectivity and indecomposability, Invent. math. 225 (2021), 299-345. https://doi.org/10.1007/s00222-021-01033-5.
+
+[CS21]
+K.Y. Chan and G. Savin, A vanishing Ext-branching theorem for $(\mathrm{GL}_{n+1}(F),\mathrm{GL}_{n}(F))$ , Duke Math Journal, 2021, 170 (10), 2237-2261. https://doi.org/10.1215/00127094-2021-0028.
+
+[Ch23]
+K.Y. Chan, Ext-multiplicity theorem for standard representations of $(\mathrm{GL}_{n+1},\mathrm{GL}_{n})$ , Math. Z. 303, 45 (2023). https://doi.org/10.1007/s00209-022-03198-y.
+
+[Ch23+]
+K.Y. Chan, Quotient branching law for $p$ -adic $(\mathrm{GL}_{n+1},\mathrm{GL}_{n})$ I: generalized Gan-Gross-Prasad relevant pairs, ArXiv:2212.05919.
+
+[CW26]
+K.Y. Chan and D. Wong, On the Lefschetz Principle for $\mathrm{GL}(n,\mathbb{C})$ and $\mathrm{GL}(m,\mathbb{Q}_{p})$ , to appear in Israel Journal of Mathematics.
+
+[CW26+]
+K.Y. Chan and D. Wong, in preparation.
+
+[CP25+]
+K.Y. Chan and B. Pattanayak, Algorithms for parabolic inductions and Jacquet modules in $\mathrm{GL}_{n}$ , arXiv:2503.00886.
+
+[CGYD19]
+T.-H. Chen, D. Gaitsgory and A. Yom Din, On the Casselman-Jacquet functor, Proc. Sympos. Pure Math., 101 (2019), 73-112.
+
+[CSu21]
+Y. Chen, B. Sun, Schwartz homologies of representations of almost linear Nash groups, Journal of Functional Analysis, Volume 280, Issue 7, 2021.
+
+[dCl91]
+F. Du Cloux, Sur les représentations différentiables des groupes de Lie algébriques, Annales scientifiques de l’É.N.S. 4e série, tome 24, no 3 (1991), p. 257-318.
+
+[Ei95]
+D. Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry, Graduate Text in Mathematics (1995).
+
+[HS83]
+H. Hecht, W. Schmid, Characters, asymptotics and ν-homology of Harish-Chandra modules, Acta. Math. 151, (1983), 49–151. https://doi.org/10.1007/BF02393204.
+
+[McC67]
+J. McConnell, The intersection theorem for a class of noncommutative rings, Proc. London. Math. Soc. 17 (1967), 487-498.
+
+[Ka93]
+M. Kashiwara, Equivariant derived category and
+representation of real semisimple Lie groups, Ann. Inst. Fourier, Grenoble
+43, 5 (1994), 1597-1618.
+
+[KV95]
+A.W. Knapp and D. Vogan, Cohomological induction and unitary representations, Princeton Univ. Press, Princeton, N.J., 1995.
+
+[LOY23]
+G. Liu, Y. Oshima, J. Yu, Restriction of irreducible unitary representations of $Spin(N,1)$ to parabolic subgroups, Represent. Theory 27 (2023), 887–932.
+
+[Sc99]
+J.-P. Schneiders, Quasi-abelian categories and sheaves, Mémoires de la Société Mathématique de France 76 (1999): III1-VI140.
+
+[SW82]
+J.T. Stafford and N. Wallach, The Restriction of Admissible Modules to Parabolic Subalgebras, Transactions of the AMS, Volume 272, Number 1, July 1982.
+
+[Tr06]
+F. Tréves, Topological Vector Spaces, Distributions and Kernels. Mineola, N.Y.: Dover Publications (2006).
+
+[Wa88]
+N. Wallach, Real Reductive Groups I, Pure and Applied Math. 132, Academic Press, Boston, MA (1988).
+
+[Wa92]
+N. Wallach, Real Reductive Groups II, Pure and Applied Math. 132, Academic Press,
+Boston, MA (1992).
+
+[Wa72]
+G. Warner, Harmonic Analysis on Semi-simple Lie Groups I, Springer-Verlag, New York, 1972.
+
+[WZ25+]
+K. Wu and H. Zhang, Archimedean Bernstein-Zelevinsky theory and homological branching law, ArXiv:2509.08719v2.
+
+[WY26+]
+Kaidi Wu and Jun Yu: Canonical Bernstein-Zelevinsky Filtration and Casselman’s Comparison Conjecture. Preprint, arXiv: 2606.12288v1.
+
+Experimental support, please
+view the build logs
+for errors. Generated by
+
+L
+A
+T
+E
+
+xml
+
+.
+
+Instructions for reporting errors
+
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+
+Click the "Report Issue" (
+
+) button, located in the page header.
+
+Tip: You can select the relevant text first, to include it in your report.
+
+Our team has already identified the following issues. We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion, and welcome developer contributions.
+
+We gratefully acknowledge support from our major funders,
+member institutions, ,
+and all contributors.

@@ -1,0 +1,338 @@
+===== 1.1.1/1.1.1/1.2.947 =====
+# 1.2.947 — Casselman's comparison theorem at the minimal parabolic
+
+Theorem 5.2 of the work, with Theorem
+5.1 as its principal-series case. Let P
+be a minimal parabolic subgroup of a
+real linear reductive group G, n its
+nilradical, and V an admissible finitely
+generated moderate growth smooth
+Frechet representation of G. Then the
+inclusion V_K -> V induces isomorphisms
+H_i(n, V_K) = H_i(n, V) for every i >=
+0, and the inclusion V' -> V_K^*
+induces isomorphisms H^i(n, V') =
+H^i(n, V_K^*) for every i >= 0: the
+nilradical homology of the smooth
+representation is already computed by
+its Harish-Chandra module, with no
+completion taken on either side. This
+is the minimal-parabolic case of the
+comparison (1.2.495) — the case 1.2.495's
+own closing clause names as the field's
+prior held result, '(Hecht-Taylor;
+Li-Liu-Yu)' — filed here at its source,
+five years before the general case. Its
+proof is the filing's spine: duality
+identifies the homological and
+cohomological forms ([8, Lemma 5.11]);
+Hecht-Taylor's reduction ([12,
+Proposition 3]) and a resolution by
+principal series bring the general V
+down to I(sigma); and there the
+two-filtration descent (1.2.952),
+the Jacquet module's exactness
+(1.2.950) and its regular-density form
+(1.2.951) reduce the theorem to the
+scalar comparison on a nilpotent
+homogeneous space (1.2.953). The proof
+uses distribution theory alone — none
+of the D-module machinery of the
+minimal-globalization proofs ([11],
+[5], [4]) — and the authors say so:
+'more elementary and much easier'.
+(Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.985 =====
+# 1.2.985 — The four canonical globalizations
+
+The theory's frame (Theorem 1.5,
+summarizing Casselman, Wallach and
+Schmid). Let V_K be an irreducible
+admissible Harish-Chandra module. It
+carries four canonical completions,
+nested: the analytic or minimal
+globalization V^omega, the smooth
+globalization V^infty, a Hilbert space
+globalization V, the distribution
+globalization V^-infty, and the
+hyperfunction or maximal globalization
+V^-omega, each depending only on the
+infinitesimal equivalence class of
+V_K, never on the Hilbert space chosen
+to build it. The chain's engine is the
+theorem's last clause: an invariant
+Hermitian form on V_K extends uniquely
+to continuous forms on V^omega and on
+V^infty, and — unless V_K is
+finite-dimensional — admits no
+continuous extension to V^-infty or to
+V^-omega. Which globalization a
+representation is realized on is
+therefore not a bookkeeping choice:
+the forms the unitarity problem
+(1.2.986) asks for live at the chain's
+small end, and the work's whole
+apparatus is built to construct
+representations at the ends where
+forms can and cannot reach. The
+assertions about forms are proved as
+Theorem 9.16 (1.2.996). (Paper 088,
+Chapter 106.)
+
+
+===== 1.1.1/1.1.1/1.2.1009 =====
+Concept: the two canonical
+globalizations — the frame of Paper
+090 (its first page). Among the many
+globalizations of a Harish-Chandra
+module M, two are canonical and
+functorial. The minimal globalization:
+the space of analytic vectors in any
+Banach space globalization of M,
+constructed and investigated by Schmid
+(the work's references [7] and [5]).
+The smooth globalization: the space of
+smooth vectors in any Banach
+globalization, defined and studied by
+Casselman and Wallach (references [2]
+and [8]). Both correspondences are
+exact functors from the category of
+Harish-Chandra modules to the
+appropriate categories of group
+modules. Paper 036's held pair (the
+smooth globalization, the minimal
+globalization) is stated there as its
+own constructions; the pair as one
+frame, with the exactness the
+reduction runs on, is filed here from
+the work that first set them side by
+side for the comparison.
+Source: Paper 090. NEW in Paper 090.
+
+
+===== 1.1.1/1.1.1/1.2.1010 =====
+Concept: the minimal-globalization
+comparison — Proposition 2 of Paper
+090. For each p, the map on u-homology
+from a Harish-Chandra module M to its
+minimal globalization (1.2.1009) is an
+isomorphism, at a minimal parabolic.
+The paper does not prove it here: the
+result 'can be easily deduced from
+the main result of [4]', the authors'
+own comparison theorem for n-homology
+of 1993. And it is not the strongest
+form standing: Proposition 2 is a
+special case of a much more general
+comparison theorem proved by Bratten
+(reference [1]), and was also recently
+obtained by Bunke and Olbrich by
+applying results of Schmid and
+Kashiwara (reference [5]). The minimal
+side of the comparison thus stood on
+three warrants when the remark was
+written; this scroll files the
+proposition in the remark's own
+numbering, as the premise its
+reduction consumes.
+Source: Paper 090. NEW in Paper 090.
+
+
+===== 1.1.1/1.1.1/1.2.1017 =====
+Concept: the Casselman-Wallach
+theorem as proved in the book — the
+main theorem of Paper 091 (its
+Chapter 11, 'the proof of the main
+theorem' at its section 11.7). For a
+real reductive group G in the
+Borel-Wallach class, the functor
+V → V_K from the category HF^mod(G)
+of smooth Frechet representations of
+moderate growth (1.2.1022) to the
+category of admissible finitely
+generated (g,K)-modules is an
+equivalence of categories: every
+such module has a completion in
+HF^mod(G), unique up to isomorphism,
+and every morphism between
+completions comes from a morphism of
+modules, extending continuously with
+closed image a direct summand. The
+book's proof builds the completion
+twice — maximally (1.2.1018) and
+minimally (1.2.1019) — and shows the
+two agree on every module (1.2.1020).
+The theorem is the guarantee the
+founding chapter spends (1.2.496,
+1.2.500) and the unique reference for
+the general, nonlinear case
+(1.2.1023). Filed from the author's
+own exposition of the book's proof;
+the statement as the book's own is
+attributed to that account.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1018 =====
+Concept: the maximal globalization,
+the book's form — the left exact
+functor of Paper 091 (its Chapter 11,
+sections 11.5-11.6). For an admissible
+(g,K)-module V and a maximal
+parabolic P with Levi decomposition,
+form the algebraic globalization
+Ind_P(V/n^k V) for large k; the
+maximal globalization V^max is the
+closure of the image of T_{k0}(V) —
+the K-finite vectors, embedded by
+the canonical map — in that induced
+globalization, with the induced
+Frechet topology. Its existence as an
+object of HF^mod(G) with V^max_K = V
+rests on the automatic continuity
+theorem (1.2.1021): every
+(g,K)-homomorphism into V from a
+module with its canonical topology is
+continuous for it. Left exactness is
+its character: submodules complete
+to subrepresentations. One of the
+book's two completions whose
+agreement is the theorem (1.2.1017);
+filed beside the frame of 1.2.1009,
+from the author's exposition of the
+book's construction.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1019 =====
+Concept: the minimal globalization,
+the book's form — the right exact
+functor of Paper 091 (its Chapter 11,
+sections 11.5-11.7). For an admissible
+(g,K)-module V, let V*_mod be the
+continuous linear functionals on a
+completion satisfying the moderate-
+growth bound (the exposition's
+Theorem 2 condition), and let V^,
+the conjugate dual module, be the
+(g,K)-module built from them; the
+minimal globalization V^min is the
+completion whose conjugate dual
+recovers V — V^min_K is isomorphic
+to the double conjugate dual of V.
+Right exactness is its character:
+quotients of V complete to quotients.
+The book's argument for it is the
+one its author later called 'rather
+convoluted', with 'misprints in
+unfortunate places' (Q409); the
+exposition rebuilds it through the
+conjugate-dual construction and an
+elementary proof of its key lemma,
+which it locates at the book's
+pp. 91-93. One of the book's two
+completions whose agreement is the
+theorem (1.2.1017); filed beside the
+frame of 1.2.1009, from the author's
+exposition.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1020 =====
+Concept: goodness — the property of
+Paper 091 on which its main theorem
+turns (its Chapter 11, section 11.7).
+An admissible (g,K)-module V is good
+if its maximal and minimal
+globalizations (1.2.1018, 1.2.1019)
+are isomorphic in HF^mod(G) — the two
+completions, built from opposite
+ends, agree. Goodness is functorial:
+the conjugate dual of a good module
+is good, summands and subquotients
+of good modules are good (the book's
+11.7.2), modules parabolically
+induced from good Levi modules are
+good (11.7.3), and square-integrable
+modules are good (11.7.4), hence the
+tempered spectrum is good. The
+proof's third step — every V is good
+— closes by induction on the
+module's length through the Langlands
+quotient theorem and Casselman's
+deformation argument, the endgame
+the exposition defers to Casselman's
+cleaner version. With goodness
+universal, the common completion is
+the Casselman-Wallach globalization
+and the theorem (1.2.1017) is proved.
+Filed from the author's exposition
+of the book's section 11.7.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1021 =====
+Concept: the automatic continuity
+theorem — the keystone lemma of
+Paper 091 (its Chapter 11, section
+11.4; the book's Theorem 11.4.1). If
+V is an admissible (g,K)-module and
+(π, H) a smooth Frechet representation
+of moderate growth, then every
+(g,K)-homomorphism from V to the
+K-finite vectors of H is automatically
+continuous when V carries its
+canonical topology — continuity is
+not a hypothesis to check but a
+consequence of admissibility. Its
+proof runs through representations
+with small K-types and prescribed
+central character (the book's 11.8.2
+result) and a lemma of Kostant (the
+book's Lemma 11.4.5). The exposition
+credits the argument to Casselman,
+unpublished. In the book's proof it
+is what makes the maximal
+globalization exist (1.2.1018): the
+canonical map from a module into its
+induced globalization is continuous
+because every such map is. Filed
+from the author's exposition, which
+states it as the book's theorem.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1022 =====
+Concept: moderate growth and the
+category HF^mod(G) — the analytic
+side of Paper 091's equivalence
+(1.2.1017). A smooth Frechet
+representation (π, H) of a real
+reductive group G is of moderate
+growth if there is an exponent d and
+for each x in U(g) a constant with
+the seminorm estimate ||π(g)xv||
+bounded by C||g||^d|v| across G —
+polynomial growth of the action
+against the group's own norm.
+HF^mod(G) is the category of such
+representations whose K-finite
+vectors are admissible and finitely
+generated, with continuous
+G-morphisms; it is the smallest
+analytic category in which the
+Harish-Chandra modules can be
+completed, and the growth condition
+is what the completion's uniqueness
+runs on. The condition is the one
+the citing chapters spend (Paper 082
+cites this book for the seminorms
+'fundamental to the theory of
+representations of moderate growth').
+Filed from the author's exposition
+of the book's framework.
+Source: Paper 091. NEW in Paper 091.
+
+

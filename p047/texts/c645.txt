@@ -1,0 +1,19 @@
+Concept: decode-budget robustness.
+Paper 047's robustness finding on the
+token axis: the trajectory-trained
+policy's advantage over terminal-only
+training persists across decode budgets
+from a quarter of the training horizon
+to twice it — at the tightest budget
+the terminal-only policies degrade
+sharply under truncation while the
+trajectory-trained one retains most of
+its accuracy. The paper reads this as
+the signature of decisive early
+progress: a policy that converges
+internally before it speaks does not
+need the budget it was trained under.
+The token-axis companion of early-loop
+competence (1.2.644). Builds on
+1.2.641. Source: Paper 047, Appendix
+A.1.

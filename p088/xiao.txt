@@ -1,0 +1,1847 @@
+Skip to main content
+
+Report GitHub Issue
+
+×
+
+Title:
+
+Content selection saved. Describe the issue below:
+
+Description:
+
+Submit without GitHub
+Submit in GitHub
+
+Why HTML?
+
+Report Issue
+
+Back to Abstract
+
+Download PDF
+
+Contents
+
+Reading mode
+
+Colour theme
+
+License: arXiv.org perpetual non-exclusive license
+
+arXiv:2611.27202v1 [math.RT] 20 Nov 2026
+
+Equivariant extension of $I_{N}$ -finite tempered distributions on real flag varieties
+
+Junyan Xiao
+
+Address: School of Mathematical Sciences, Peking University, No. 5 Yiheyuan Road, Beijing 100871, P.R. China
+
+Email address: jyxiao25@stu.pku.edu.cn
+
+Abstract.
+
+Let $G$ be a real linear reductive group and let $P=L_{P}U_{P}$ and $Q=LN$ be parabolic subgroups. For a Casselman–Wallach representation $F$ of $L_{P}$ , let $\mathcal{E}_{F}$ be the unnormalized homogeneous tempered bundle on $G/P$ induced from $F$ . We prove that every $I_{N}$ -finite tempered distribution on a $Q$ -stable Nash open subset of $G/P$ extends to an $I_{N}$ -finite tempered distribution on $G/P$ .
+
+Key words and phrases: 
+Tempered distributions, equivariant extension, real flag varieties,
+Nash manifolds, meromorphic continuation
+
+2020 Mathematics Subject Classification
+Primary 22E45; Secondary 46F05, 14P20
+
+1. Introduction
+
+1.1. Main results
+
+Let $G$ be a real reductive group as in Section 2, and let $P=L_{P}U_{P}$ and $Q=LN$ be parabolic subgroups, with $\mathfrak{n}=\operatorname{Lie}N$ . For a Casselman–Wallach representation $F$ of $L_{P}$ , inflated trivially across $U_{P}$ , let
+
+$X=G/P,\qquad\mathcal{E}_{F}=G\times^{P}F$
+
+be the unnormalized homogeneous tempered Fréchet bundle. Let $I_{N}\subset\mathcal{U}(\mathfrak{n}_{\mathbb{C}})$ be the augmentation ideal. For a $Q$ -stable Nash open subset $W\subset X$ , write $\mathcal{S}^{\prime}(W,\mathcal{E}_{F})=\mathcal{S}(W,\mathcal{E}_{F})^{\prime}_{b}$ for the space of tempered distributions and set
+
+$\mathcal{S}^{\prime}(W,\mathcal{E}_{F})^{[\mathfrak{n}]}:=\{T\in\mathcal{S}^{\prime}(W,\mathcal{E}_{F}):I_{N}^{k}T=0\text{ for some }k\geq 1\}.$
+
+These are the $I_{N}$ -finite tempered distributions, or generalized $\mathfrak{n}$ -invariants.
+
+Theorem A.
+
+Let $W\subset X$ be a $Q$ -stable Nash open subset.
+
+(i)
+
+For every Casselman–Wallach representation $F$ of $L_{P}$ , restriction
+
+$\mathcal{S}^{\prime}(X,\mathcal{E}_{F})^{[\mathfrak{n}]}\longrightarrow\mathcal{S}^{\prime}(W,\mathcal{E}_{F}|_{W})^{[\mathfrak{n}]}$
+
+is surjective.
+
+(ii)
+
+The functor
+
+$F\longmapsto\mathcal{S}^{\prime}(W,\mathcal{E}_{F}|_{W})^{[\mathfrak{n}]}$
+
+from $\mathrm{CW}(L_{P})$ to complex vector spaces is contravariantly exact.
+
+We also prove lifting with support (Proposition 9.1). If $F_{1}\hookrightarrow F_{2}$ is an embedding in $\mathrm{CW}(L_{P})$ and $O$ is a $Q$ -orbit closed in a Nash open subset $U\subset X$ , then
+
+$\mathcal{S}^{\prime}_{O}(U,\mathcal{E}_{F_{2}})^{[\mathfrak{n}]}\longrightarrow\mathcal{S}^{\prime}_{O}(U,\mathcal{E}_{F_{1}})^{[\mathfrak{n}]}$
+
+is surjective. Here subscripts denote support conditions.
+
+This lifting result and Casselman’s subrepresentation theorem reduce Theorem A(i) to $P$ minimal. Fix a minimal parabolic $P_{0}=M_{0}A_{0}N_{0}$ and a standard parabolic $Q=MAN\supset P_{0}$ . For a finite-dimensional representation $\sigma$ of $M_{0}$ and $\lambda\in\mathfrak{a}_{0,\mathbb{C}}^{*}$ , put
+
+$X_{0}=G/P_{0},\qquad\mathcal{E}_{\lambda}=G\times^{P_{0}}V_{\sigma,\lambda},$
+
+where $V_{\sigma,\lambda}=\sigma\otimes e^{\lambda}$ and $N_{0}$ acts trivially. We first prove the following special case:
+
+Theorem B.
+
+Let $V\subset X_{0}$ be a $Q$ -stable Nash open subset. For every $\lambda\in\mathfrak{a}_{0,\mathbb{C}}^{*}$ , restriction
+
+$\mathcal{S}^{\prime}(X_{0},\mathcal{E}_{\lambda})^{[\mathfrak{n}]}\longrightarrow\mathcal{S}^{\prime}(V,\mathcal{E}_{\lambda}|_{V})^{[\mathfrak{n}]}$
+
+is surjective.
+
+Every tempered distribution on $V$ is the restriction of one on $X_{0}$ (see [2, Theorem 5.4.1]). The content of Theorem B is that the extension can be chosen $I_{N}$ -finite.
+An alternative, cohomological proof of
+Theorem B
+is given in [16].
+
+Casselman–Hecht–Miličić developed the Bruhat filtration for Schwartz sections and tempered distributions and applied it to Whittaker functionals and the holomorphic continuation of Jacquet integrals [8]. Abe used the Bruhat filtration to study generalized Jacquet modules of parabolically induced representations [1], i.e., the case $Q$ is minimal. His orbitwise description uses normal derivatives of polynomial densities, and the trivialization of equivariant bundles is given by a unipotent parametrization of each Bruhat cell. The analytic input in [1, Proposition 4.4] includes the meromorphic continuation of Knapp–Stein intertwining operators. Deformation and pole removal then give the required extensions [1, Lemmas 4.5–4.6].
+
+We first reduce Theorem B to the following statement by an induction over the finitely many $Q$ -orbits on $X_{0}$ .
+
+Theorem C.
+
+Let $O_{w}\subset X_{0}$ be a $Q$ -orbit and $U_{w}\subset X_{0}$ a Nash open subset in which $O_{w}$ is closed. For every $\lambda\in\mathfrak{a}_{0,\mathbb{C}}^{*}$ , restriction
+
+$\mathcal{S}^{\prime}_{\overline{O_{w}}}(X_{0},\mathcal{E}_{\lambda})^{[\mathfrak{n}]}\longrightarrow\mathcal{S}^{\prime}_{O_{w}}(U_{w},\mathcal{E}_{\lambda})^{[\mathfrak{n}]}$
+
+is surjective. Here $\overline{O_{w}}$ is the (analytic) closure of $O_{w}$ in $X_{0}$ .
+
+Proof of Theorem B (assuming Theorem C).
+
+We induct on the finite number of $Q$ -orbits in $V$ (Proposition 2.1). The case $V=\varnothing$ is immediate. Otherwise choose an orbit $O_{w}\subset V$ of minimal dimension. Its analytic boundary $\overline{O_{w}}\setminus O_{w}$ is a union of lower-dimensional $Q$ -orbits, so it is disjoint from the $Q$ -stable set $V$ . Thus $\overline{O_{w}}\cap V=O_{w}$ , and $V^{\prime}=V\setminus O_{w}$ is again a $Q$ -stable Nash open subset. For $T\in\mathcal{S}^{\prime}(V,\mathcal{E}_{\lambda})^{[\mathfrak{n}]}$ , induction gives $T_{1}\in\mathcal{S}^{\prime}(X_{0},\mathcal{E}_{\lambda})^{[\mathfrak{n}]}$ extending $T|_{V^{\prime}}$ . The difference $T-T_{1}|_{V}$ is $I_{N}$ -finite and supported in $O_{w}$ , so Theorem C with $U_{w}=V$ gives $T_{2}\in\mathcal{S}^{\prime}_{\overline{O_{w}}}(X_{0},\mathcal{E}_{\lambda})^{[\mathfrak{n}]}$ extending it. Then $T_{1}+T_{2}$ extends $T$ .
+∎
+
+1.2. Method and organization
+
+We explain the idea behind the proof of Theorem C. Distributions with support can be locally separated into normal derivatives and distributions along the support, where the derivative part is essentially global vector fields, of global nature.
+To extend a distribution from a non-closed orbit $O_{w}$ to $X_{0}$ , a natural first idea is to extend it to the closure $\overline{O_{w}}$ and then push it forward along the proper inclusion $\overline{O_{w}}\hookrightarrow X_{0}$ . Formally, we would pair the distribution with test sections on $\overline{O_{w}}$ , leaving boundary singularities. Two difficulties immediately arise: the orbit closure need not be smooth, so Schwartz functions and temperd distributions are not defined, and the boundary itself may be highly singular. Resolution of singularities addresses both geometric difficulties by replacing the closure with a smooth space whose boundary is a simple normal crossings divisor. The boundary is then locally a union of coordinate hyperplanes, suggesting a geometric approach to regularize the singular distributions by these coordinates, compared to Abe’s approach, where continuation is in the inducing representation parameter $\lambda$ , obtained through Knapp–Stein intertwining operators [1, Proposition 4.4].
+
+For non-minimal $Q$ , however, $O_{w}$ need not be a single $N$ -orbit. Rather, it has the form $O_{w}\simeq L\times^{R_{w}}F_{w}$ , with $F_{w}=N/N_{w}$ , and generalized $N$ -invariance gives regularity only along the fibres. We therefore carry out this construction along the fibres: resolve the closure of $F_{w}$ , then form the associated bundle to obtain a resolution of the orbit closure.
+
+A further difficulty is that the resulting description by polynomial fibre densities uses specific $N$ -invariant local frames. In these local frames, $I_{N}$ -finite distributions on $O_{w}$ have polynomial density coefficients along the fibres, and distribution coefficients on the base (Proposition 4.2). A general tempered change of frame need not preserve polynomial coefficients along the fibre, and these orbit frames do not extend across the boundary. Comparing them with frames defined across the boundary introduces parameter-dependent tempered factors, which must be included in the analytic continuation step. The local extensions must also be glued compatibly with the bundle transitions.
+
+Section 2 fixes notation. Section 3 establishes the normal presentation for general $P$ and Casselman–Wallach coefficients. Sections 4–8 treat $P=P_{0}$ , starting with the polynomial description of orbit distributions in Section 4. Section 5 resolves the fibre closure equivariantly and compares the orbit frames with frames extending across the boundary. The resulting transition factors involve complex powers of algebraic functions and Nash coefficients. Section 6 continues the local integrals meromorphically, using the resolution method of Atiyah [3] and the idea of rectilinearization of Bierstone–Milman [4] and Parusiński [13]. Away from a locally finite union of parameter hyperplanes, Section 7 glues the regularized values into an $\mathfrak{n}$ -equivariant tempered extension. Section 8 handles the remaining parameters by deformation and pole removal, following [1, Lemmas 4.5–4.6].
+Section 9 proves coefficient lifting with support and deduces both assertions of Theorem A.
+
+Acknowledgements
+
+This work is originally part of a research program initiated by the author’s advisor. A complete proof was first obtained in June 2026, and the first draft of the manuscript was completed in July 2026.
+The author is grateful to his advisor, Professor Jun Yu, for his guidance and valuable suggestions throughout the development of this work and the subsequent revisions of the manuscript. The author also thanks Kaidi Wu, Hongfeng Zhang, Cheng Chen for helpful discussions and suggestions.
+The author acknowledges the assistance of GPT-6 Astra in improving the exposition and critically reviewing the proofs. The author takes full responsibility for the mathematical content and any remaining errors.
+
+2. Notation and conventions
+
+Algebraic groups and varieties are understood as schemes over $\mathbb{R}$ and are denoted by bold letters; their real points carry the analytic topology. By a variety we mean a geometrically integral separated scheme of finite type over $\mathbb{R}$ . A variety with a smooth real point has Zariski-dense real points. Unless stated otherwise, closures of algebraic subvarieties are scheme-theoretic, whereas closures of subsets of real manifolds are analytic. When explicitly taking the Zariski closure of a subset of $\mathbb{A}^{N}_{\mathbb{R}}(\mathbb{R})$ , we mean the reduced closed subscheme defined by its ideal of vanishing polynomials.
+
+2.1. Groups
+
+Let $\mathbf{G}$ be a connected reductive algebraic group over $\mathbb{R}$ , with Lie algebra $\mathfrak{g}$ , and put $\mathfrak{g}_{\mathbb{C}}=\mathfrak{g}\otimes_{\mathbb{R}}\mathbb{C}$ . Fix a finite-index subgroup $G\subset\mathbf{G}(\mathbb{R})$ containing $\mathbf{G}(\mathbb{R})^{\circ}$ and an algebraic Cartan involution $\boldsymbol{\Theta}$ preserving $G$ . Write $\Theta=\boldsymbol{\Theta}|_{G}$ and $K=G^{\Theta}$ . Parabolic subgroups of $G$ are understood to be $P=G\cap\mathbf{P}(\mathbb{R})$ for parabolic $\mathbb{R}$ -subgroups $\mathbf{P}\subset\mathbf{G}$ .
+
+Fix a maximal $\mathbb{R}$ -split torus $\mathbf{S}$ on which $\boldsymbol{\Theta}$ acts by inversion and a minimal parabolic $\mathbf{P}_{0}\supset\mathbf{S}$ . Put $A_{0}=\mathbf{S}(\mathbb{R})^{\circ}$ and $\mathfrak{a}_{0}=\operatorname{Lie}\mathbf{S}$ . Identify $\Phi=\Phi(\mathbf{G},\mathbf{S})$ with the restricted root system, with positive system $\Phi^{+}$ and simple roots $\Delta$ determined by $\mathbf{P}_{0}$ . For $I\subset\Delta$ , write
+
+$\mathbf{P}_{I}=\mathbf{L}_{I}\ltimes\mathbf{U}_{I},\qquad P_{I}=L_{I}N_{I}=M_{I}A_{I}N_{I}$
+
+for the standard parabolic with its $\boldsymbol{\Theta}$ -stable Levi subgroup and Langlands decomposition, where $L_{I}=G\cap\mathbf{L}_{I}(\mathbb{R})$ and $N_{I}=\mathbf{U}_{I}(\mathbb{R})$ . Put $\Phi_{I}=\Phi(\mathbf{L}_{I},\mathbf{S})$ . A superscript $-$ denotes the opposite parabolic or unipotent radical with respect to the chosen Levi subgroup.
+
+Let $W=N_{G}(A_{0})/Z_{G}(A_{0})$ be the relative Weyl group, choose representatives $\dot{w}\in N_{G}(A_{0})$ , and put $W_{I}=\langle s_{\alpha}:\alpha\in I\rangle$ . Write ${}_{I}W_{J}$ for the minimal-length representatives of $W_{I}\backslash W/W_{J}$ , and ${}_{I}W={}_{I}W_{\emptyset}$ .
+
+2.2. Flag varieties and the Bruhat decomposition
+
+Fix standard parabolics $\mathbf{P}=\mathbf{P}_{J}=\mathbf{L}_{P}\mathbf{U}_{P}$ and $\mathbf{Q}=\mathbf{P}_{I}=\mathbf{L}\mathbf{U}$ , with real groups $P=L_{P}U_{P}$ and $Q=LN=MAN$ . Put $\mathbf{X}=\mathbf{G}/\mathbf{P}$ , $X=G/P$ , $\mathfrak{n}=\operatorname{Lie}N$ , and $I_{N}=\ker(\mathcal{U}(\mathfrak{n}_{\mathbb{C}})\to\mathbb{C})$ .
+
+Proposition 2.1 (real flag varieties and Bruhat decomposition).
+
+The natural maps
+
+$G/P\longrightarrow\mathbf{G}(\mathbb{R})/\mathbf{P}(\mathbb{R})\longrightarrow\mathbf{X}(\mathbb{R})$
+
+are Nash diffeomorphisms of connected manifolds. For $w\in{}_{I}W_{J}$ , put $\mathbf{O}_{w}=\mathbf{Q}\dot{w}\mathbf{P}/\mathbf{P}$ . Then
+
+(2.1)
+
+$X=\bigsqcup_{w\in{}_{I}W_{J}}O_{w},\qquad O_{w}=\mathbf{O}_{w}(\mathbb{R})=Q\dot{w}P/P,$
+
+and $\overline{O_{w}}\setminus O_{w}$ is a union of lower-dimensional $Q$ -orbits. The translated big cells $\dot{v}U_{P}^{-}P/P$ , indexed by $v\in W/W_{J}$ , cover $X$ .
+
+Proof.
+
+The relative Bruhat decomposition gives these assertions for $\mathbf{G}(\mathbb{R})$ ; see [6, §3.2, Theorem 3.13, Corollary 3.15 and Proposition 3.16]. The real Bruhat cells have connected closures containing the base point, so $\mathbf{X}(\mathbb{R})$ is connected. Since $\mathbf{G}(\mathbb{R})^{\circ}$ has open orbits, it acts transitively. Applying this argument to the minimal flag variety of $\mathbf{L}$ gives $\mathbf{Q}(\mathbb{R})=\mathbf{Q}(\mathbb{R})^{\circ}Z_{\mathbf{G}}(\mathbf{S})(\mathbb{R})$ . The second factor fixes $\dot{w}\mathbf{P}$ , and $\mathbf{Q}(\mathbb{R})^{\circ}\subset Q$ , so the $\mathbf{Q}(\mathbb{R})$ -orbit equals the $Q$ -orbit.
+∎
+
+For $x_{w}=\dot{w}\mathbf{P}\in\mathbf{X}(\mathbb{R})$ , multiplication gives the root-subgroup factorization
+
+(2.2)
+
+$(\mathbf{U}\cap\dot{w}\mathbf{U}_{P}^{-}\dot{w}^{-1})\times(\mathbf{U}\cap\dot{w}\mathbf{P}\dot{w}^{-1})\xrightarrow{\ \sim\ }\mathbf{U}$
+
+as $\mathbb{R}$ -varieties. The orbit map identifies the first factor with $\mathbf{U}\cdot x_{w}$ , hence
+
+(2.3)
+
+$(\mathbf{U}\cdot x_{w})(\mathbb{R})=N\cdot x_{w}.$
+
+2.3. Bundles and tempered distributions
+
+For a real reductive group $H$ , let $\mathrm{CW}(H)$ denote its Casselman–Wallach category. Fix $F\in\mathrm{CW}(L_{P})$ , extend it trivially across $U_{P}$ , and put
+
+$\mathcal{E}_{F}=G\times^{P}F,\qquad[gp,v]=[g,pv].$
+
+This is the unnormalized homogeneous bundle on $X$ , with its canonical tempered Fréchet structure [9, Section 3.3]. For a Nash open subset $Y\subset X$ , write $\mathcal{S}(Y,\mathcal{E}_{F})$ for its Schwartz sections and $\mathcal{S}^{\prime}(Y,\mathcal{E}_{F})=\mathcal{S}(Y,\mathcal{E}_{F})^{\prime}_{b}$ for the strong dual. In a tempered trivialization, for example when $G\to X$ is trivial on $Y$ , we have
+
+$\mathcal{S}(Y,\mathcal{E}_{F})\simeq\mathcal{S}(Y)\widehat{\otimes}F,$
+
+where $\widehat{\otimes}$ denotes the completed projective tensor product. The test-section spaces are nuclear Fréchet spaces. Multiplication by a tempered function is continuous on them. A short exact sequence of Casselman–Wallach coefficients induces a strict short exact sequence of test-section spaces.
+
+For $P=P_{0}$ , a finite-dimensional representation $\sigma$ of $M_{0}$ and $\lambda\in\mathfrak{a}_{0,\mathbb{C}}^{*}$ , write $V_{\sigma,\lambda}$ for $V_{\sigma}$ with the $P_{0}$ -action
+
+$\rho_{\sigma,\lambda}(man)v=e^{\lambda(\log a)}\sigma(m)v,\qquad\mathcal{E}_{\lambda}=G\times^{P_{0}}V_{\sigma,\lambda}.$
+
+Since $M_{0}$ is compact, $\sigma$ is Nash [14, Theorem 1.1(2)].
+
+The differential of the $G$ -action makes $\mathcal{U}(\mathfrak{g}_{\mathbb{C}})$ act by differential operators on sections of $\mathcal{E}_{F}$ over any open subset $Y$ , continuously on $\mathcal{S}(Y,\mathcal{E}_{F})$ , and hence, through the transposes below, on $\mathcal{S}^{\prime}(Y,\mathcal{E}_{F})$ . Restriction to smaller open subsets commutes with this action. We fix the transpose convention
+
+(2.4)
+
+$\xi^{t}=-\xi\quad(\xi\in\mathfrak{g}_{\mathbb{C}}),\qquad(D_{1}D_{2})^{t}=D_{2}^{t}D_{1}^{t},\qquad\langle DT,\phi\rangle=\langle T,D^{t}\phi\rangle.$
+
+On scalar functions, $(\xi\phi)(x)=\frac{\mathrm{d}}{\mathrm{d}t}\big|_{t=0}\phi(\exp(-t\xi)x)$ for $\xi\in\mathfrak{g}$ .
+
+For a $\mathcal{U}(\mathfrak{n}_{\mathbb{C}})$ -module $E$ and $k\geq 0$ we put
+
+$E^{I_{N}^{k}}=\{e\in E:I_{N}^{k}e=0\},\qquad E^{[\mathfrak{n}]}=\bigcup_{k\geq 1}E^{I_{N}^{k}}.$
+
+Support conditions are indicated by a subscript: $\mathcal{S}^{\prime}_{Z}(Y,\mathcal{E}_{F})$ consists of the elements of $\mathcal{S}^{\prime}(Y,\mathcal{E}_{F})$ supported in the closed subset $Z\subset Y$ .
+
+Lemma 2.2 (independence of the neighbourhood).
+
+Let $U^{\prime}\subset U$ be Nash open subsets of $X$ with $O_{w}\subset U^{\prime}$ and $O_{w}$ closed in $U$ . Then restriction
+
+$\mathcal{S}^{\prime}_{O_{w}}(U,\mathcal{E}_{F})\longrightarrow\mathcal{S}^{\prime}_{O_{w}}(U^{\prime},\mathcal{E}_{F})$
+
+is a $\mathcal{U}(\mathfrak{g}_{\mathbb{C}})$ -module isomorphism.
+
+Proof.
+
+A tempered partition of unity for $\{U^{\prime},U\setminus O_{w}\}$ [2, Theorem 5.2.1] provides a tempered function $a$ on $U$ , equal to one near $O_{w}$ and supported in $U^{\prime}$ , such that $\phi\mapsto(a\phi)|_{U^{\prime}}$ is continuous on Schwartz sections. The inverse of restriction is $\langle T_{U},\phi\rangle=\langle T_{U^{\prime}},(a\phi)|_{U^{\prime}}\rangle$ .
+∎
+
+We write $\mathcal{S}^{\prime}_{O_{w}}(X,\mathcal{E}_{F})$ for the distributions supported on $O_{w}$ in $X\setminus(\overline{O_{w}}\setminus O_{w})$ . The lemma identifies this space canonically with $\mathcal{S}^{\prime}_{O_{w}}(U,\mathcal{E}_{F})$ for any Nash open subset $U\subset X$ in which $O_{w}$ is closed. For a closed embedding $i:O_{w}\hookrightarrow U$ , the order-zero pushforward is defined by
+
+$\langle i_{*}u,\phi\rangle=\langle u,i^{*}\phi\rangle\qquad(u\in\mathcal{S}^{\prime}(O_{w},\mathcal{E}_{F})).$
+
+The following estimate follows from Kolchin’s theorem (see [14, Lemma 5.3 and Proposition 7.5]).
+
+Lemma 2.3.
+
+(a)
+
+Let $E_{1}$ and $E_{2}$ be $\mathfrak{n}_{\mathbb{C}}$ -modules, and let $\mathfrak{n}_{\mathbb{C}}$ act on $\operatorname{Hom}_{\mathbb{C}}(E_{1},E_{2})$ by $\xi\cdot A=\xi A-A\xi$ . If $I_{N}^{a}A=0$ and $I_{N}^{k}e=0$ , where $a,k\geq 1$ , then
+
+$I_{N}^{a+k-1}(Ae)=0.$
+
+(b)
+
+Every finite-dimensional rational representation of $N$ (that is, of $\mathbf{U}$ ) is annihilated by a power of $I_{N}$ . In particular, for each $r\geq 0$ there is $b_{r}\geq 1$ such that $I_{N}^{b_{r}}$ annihilates $\mathcal{U}_{\leq r}(\mathfrak{g}_{\mathbb{C}})$ under the adjoint action, and then, for every $\mathfrak{g}_{\mathbb{C}}$ -module $E$ , $D\in\mathcal{U}_{\leq r}(\mathfrak{g}_{\mathbb{C}})$ and $k\geq 1$ ,
+
+$I_{N}^{k}u=0\quad\Longrightarrow\quad I_{N}^{k+b_{r}-1}(Du)=0.$
+
+3. Normal presentation along an orbit
+
+Fix a $Q$ -orbit $O_{w}\subset X=G/P$ and $F\in\mathrm{CW}(L_{P})$ . We construct local normal decompositions and a global normal presentation for distributions supported on $O_{w}$ , and deduce a reduction of supported extension to normal order zero.
+
+3.1. The normal-jet filtration
+
+The following form of Borel’s lemma is [9, Proposition 8.2 and Proposition 8.3].
+
+Lemma 3.1 (Borel lemma).
+
+Let a linear Nash group $H$ act on a Nash manifold $Y$ , let $Z\subset Y$ be a closed $H$ -stable Nash submanifold, and let $\mathcal{E}$ be an $H$ -equivariant tempered vector bundle with nuclear Fréchet fibres on $Y$ . Let
+
+$J^{\infty}_{Z}(Y,\mathcal{E})=\mathcal{S}(Y,\mathcal{E})/\mathcal{S}(Y\setminus Z,\mathcal{E}|_{Y\setminus Z})$
+
+be the space of formal normal jets along $Z$ , and put
+
+$\displaystyle K_{r}$
+$\displaystyle=\{\phi\in\mathcal{S}(Y,\mathcal{E}):\text{all derivatives of }\phi\text{ of order}<r\text{ vanish along }Z\},$
+
+$\displaystyle K_{\infty}$
+$\displaystyle=\bigcap_{r\geq 0}K_{r}.$
+
+Derivatives are taken in local tempered trivializations of $\mathcal{E}$ . Then
+
+$J^{\infty}_{Z}(Y,\mathcal{E})=K_{0}/K_{\infty}\supset K_{1}/K_{\infty}\supset\cdots$
+
+is a complete decreasing filtration by closed $H$ -submodules, and
+
+$J^{\infty}_{Z}(Y,\mathcal{E})\xrightarrow{\ \sim\ }\varprojlim_{r}\mathcal{S}(Y,\mathcal{E})/K_{r}.$
+
+Consequently the spaces $F_{r}\mathcal{S}^{\prime}_{Z}(Y,\mathcal{E})=\{u\in\mathcal{S}^{\prime}(Y,\mathcal{E}):u|_{K_{r+1}}=0\}$ of distributions of normal order at most $r$ form an increasing filtration
+
+$F_{0}\mathcal{S}^{\prime}_{Z}(Y,\mathcal{E})\subset F_{1}\mathcal{S}^{\prime}_{Z}(Y,\mathcal{E})\subset\cdots,\qquad\mathcal{S}^{\prime}_{Z}(Y,\mathcal{E})=\bigcup_{r\geq 0}F_{r}\mathcal{S}^{\prime}_{Z}(Y,\mathcal{E}).$
+
+Put $\mathcal{N}_{Z/Y}=(TY|_{Z}/TZ)_{\mathbb{C}}$ and $F_{-1}=0$ . The normal Taylor map gives the canonical identification
+
+(3.1)
+
+$\frac{F_{r}\mathcal{S}^{\prime}_{Z}(Y,\mathcal{E})}{F_{r-1}\mathcal{S}^{\prime}_{Z}(Y,\mathcal{E})}\simeq\mathcal{S}^{\prime}\bigl(Z,\operatorname{Sym}^{r}\mathcal{N}_{Z/Y}^{\vee}\otimes\mathcal{E}|_{Z}\bigr),$
+
+see [9, Proposition 8.3] and, for Nash bundles, [2, Lemma 5.5.3 and Corollary 5.5.4]. We write $\sigma_{r}$ for the resulting normal-symbol map. It is equivariant for the natural actions on the bundles.
+
+The following is a product form of Schwartz’s structure theorem for distributions supported on a submanifold, in the Nash setting; cf. the proof of [15, Lemma 3.1].
+
+Lemma 3.2 (local normal form).
+
+Let $Z$ be a Nash manifold, $Y=Z\times\mathbb{R}^{d}$ with normal coordinate $t\in\mathbb{R}^{d}$ , and $E$ a trivial tempered bundle on $Y$ with nuclear Fréchet fibre. Every $T\in F_{r}\mathcal{S}^{\prime}_{Z}(Y,E)$ has a unique expression
+
+$T=\sum_{|\alpha|\leq r}\partial_{t}^{\alpha}T_{\alpha},\qquad T_{\alpha}\in\mathcal{S}^{\prime}(Z,E|_{Z}),$
+
+and the coefficient maps $T\mapsto T_{\alpha}$ are continuous.
+
+For a fixed $\chi\in C_{c}^{\infty}(\mathbb{R}^{d})$ equal to $1$ near $0$ , the coefficients are given by
+
+$\langle T_{\alpha},\varphi\rangle=\frac{(-1)^{|\alpha|}}{\alpha!}\langle T,\chi(t)t^{\alpha}\varphi(z)\rangle,\qquad\varphi\in\mathcal{S}(Z,E|_{Z}).$
+
+3.2. The geometry of an orbit
+
+We construct a neighbourhood $\mathcal{U}_{w}$ of $O_{w}$ covered by charts separating tangential and normal coordinates.
+
+We take $w\in{}_{I}W_{J}$ (Section 2.2). Put
+
+$\begin{gathered}x_{w}=\dot{w}P/P,\qquad H_{w}=Q\cap\dot{w}P\dot{w}^{-1}=R_{w}\ltimes N_{w},\\
+R_{w}=L\cap\dot{w}P\dot{w}^{-1},\qquad N_{w}=N\cap\dot{w}P\dot{w}^{-1},\end{gathered}$
+
+with algebraic $\mathbf{R}_{w}=\mathbf{L}\cap\dot{w}\mathbf{P}\dot{w}^{-1}$ and $\mathbf{U}_{w}=\mathbf{U}\cap\dot{w}\mathbf{P}\dot{w}^{-1}$ . The group $R_{w}$ is a standard parabolic of $L$ . Then
+
+$O_{w}\cong Q/H_{w}\cong L\times^{R_{w}}F_{w},\qquad F_{w}:=N\cdot x_{w}\cong N/N_{w},$
+
+where $R_{w}$ acts on $F_{w}$ by conjugation. Thus $O_{w}$ fibres over the real flag variety $L/R_{w}$ with fibre $F_{w}$ . We write $\pi_{w}:O_{w}\to L/R_{w}$ for this map.
+
+Let $P^{-}=L_{P}U_{P}^{-}$ and $Q^{-}=LN^{-}$ be the opposite parabolic subgroups. Put $\mathfrak{u}_{P}^{-}=\operatorname{Lie}U_{P}^{-}$ , $\mathfrak{p}_{P}=\operatorname{Lie}P$ , $\mathfrak{n}^{-}=\operatorname{Lie}N^{-}$ , and
+
+$\mathfrak{c}_{w}=\operatorname{Ad}(\dot{w})\mathfrak{u}_{P}^{-}\cap\mathfrak{n}^{-}.$
+
+The relative root-space decomposition gives
+
+(3.2)
+
+$\mathfrak{q}=(\mathfrak{q}\cap\operatorname{Ad}(\dot{w})\mathfrak{u}_{P}^{-})\oplus(\mathfrak{q}\cap\operatorname{Ad}(\dot{w})\mathfrak{p}_{P}),\qquad\operatorname{Ad}(\dot{w})\mathfrak{u}_{P}^{-}=(\operatorname{Ad}(\dot{w})\mathfrak{u}_{P}^{-}\cap\mathfrak{q})\oplus\mathfrak{c}_{w}.$
+
+Lemma 3.3.
+
+The tangent space $T_{x_{w}}O_{w}$ and the normal space $N_{x_{w}}(O_{w}|X)$ are canonically identified with $\mathfrak{q}\cap\operatorname{Ad}(\dot{w})\mathfrak{u}_{P}^{-}$ and $\mathfrak{c}_{w}$ , respectively.
+
+Let $\{B_{\gamma}\}_{\gamma\in W_{L}/W_{R_{w}}}$ be the cover of $L/R_{w}$ by translated big cells given by Proposition 2.1 for $L$ , with fixed representatives $\dot{\gamma}\in L$ . Write
+
+$\begin{gathered}\mathbf{B}_{\gamma}=\dot{\gamma}(\mathbf{L}\cap\dot{w}\mathbf{U}_{P}^{-}\dot{w}^{-1})\mathbf{R}_{w}/\mathbf{R}_{w},\\
+B_{\gamma}=\mathbf{B}_{\gamma}(\mathbb{R})=\dot{\gamma}(L\cap\dot{w}U_{P}^{-}\dot{w}^{-1})R_{w}/R_{w}.\end{gathered}$
+
+The algebraic sections
+
+$s_{\gamma}:\mathbf{B}_{\gamma}\to\mathbf{L},\qquad\dot{\gamma}l\mathbf{R}_{w}\mapsto\dot{\gamma}l\qquad(l\in\mathbf{L}\cap\dot{w}\mathbf{U}_{P}^{-}\dot{w}^{-1})$
+
+take real points to $L$ .
+The sets $\Omega_{\gamma}=\pi_{w}^{-1}(B_{\gamma})$ form an open cover of $O_{w}$ , and
+
+(3.3)
+
+$\Omega_{\gamma}\xrightarrow{\ \sim\ }(L\cap\dot{w}U_{P}^{-}\dot{w}^{-1})\times F_{w},\qquad[\dot{\gamma}nr,f]\mapsto(n,\operatorname{Ad}(r)f)\qquad(r\in R_{w},\ f\in F_{w}).$
+
+Next we extend each $\Omega_{\gamma}$ to an (affine) open subset $V_{\gamma}$ of $X$ , in which we can separate tangential and normal data.
+
+Lemma 3.4 (normal charts).
+
+Put
+
+$V_{\gamma}=\dot{\gamma}\dot{w}U_{P}^{-}P/P=\operatorname{Ad}(\dot{\gamma}\dot{w})U_{P}^{-}\cdot\dot{\gamma}\dot{w}P/P,$
+
+an open subset of $X$ , and
+
+$\mathfrak{c}_{w,\gamma}=\operatorname{Ad}(\dot{\gamma})\mathfrak{c}_{w},\qquad\mathfrak{l}_{w,\gamma}=\operatorname{Ad}(\dot{\gamma})(\operatorname{Ad}(\dot{w})\mathfrak{u}_{P}^{-}\cap\mathfrak{l}),\qquad\mathfrak{u}_{w,\gamma}=\operatorname{Ad}(\dot{\gamma})(\operatorname{Ad}(\dot{w})\mathfrak{u}_{P}^{-}\cap\mathfrak{n}).$
+
+Then
+
+(3.4)
+
+$\Phi_{w,\gamma}:\mathfrak{c}_{w,\gamma}\oplus\mathfrak{l}_{w,\gamma}\oplus\mathfrak{u}_{w,\gamma}\to V_{\gamma},\qquad(C,Y)\mapsto\exp(C+Y)\,\dot{\gamma}\dot{w}P/P,$
+
+where $\exp$ is the exponential map of the unipotent group $\operatorname{Ad}(\dot{\gamma}\dot{w})U_{P}^{-}$ , $C\in\mathfrak{c}_{w,\gamma}$ and $Y\in\mathfrak{l}_{w,\gamma}\oplus\mathfrak{u}_{w,\gamma}$ , is an isomorphism of affine varieties, and
+
+$V_{\gamma}\cap O_{w}=\Omega_{\gamma}=\Phi_{w,\gamma}(\{0\}\oplus\mathfrak{l}_{w,\gamma}\oplus\mathfrak{u}_{w,\gamma}).$
+
+In particular, $O_{w}$ is closed in $\bigcup_{\gamma}V_{\gamma}$ , and in each $V_{\gamma}$ it is cut out by the $\mathfrak{c}_{w,\gamma}$ -coordinates.
+
+Proof.
+
+By (3.2), $\mathfrak{c}_{w,\gamma}\oplus\mathfrak{l}_{w,\gamma}\oplus\mathfrak{u}_{w,\gamma}=\operatorname{Ad}(\dot{\gamma}\dot{w})\mathfrak{u}_{P}^{-}$ . The first assertion holds because the exponential map of a unipotent group, and the orbit map of $\operatorname{Ad}(\dot{\gamma}\dot{w})U_{P}^{-}$ through $\dot{\gamma}\dot{w}P$ , are isomorphisms.
+
+The rest relies on two factorizations:
+
+(3.5)
+
+$\displaystyle Q\cap(\dot{w}U_{P}^{-}\dot{w}^{-1})(\dot{w}P\dot{w}^{-1})$
+$\displaystyle=(Q\cap\dot{w}U_{P}^{-}\dot{w}^{-1})(Q\cap\dot{w}P\dot{w}^{-1}),$
+
+(3.6)
+
+$\displaystyle N$
+$\displaystyle=(N\cap\dot{w}U_{P}^{-}\dot{w}^{-1})(N\cap\dot{w}P\dot{w}^{-1}).$
+
+For (3.5): multiplication $m:\dot{w}\mathbf{U}_{P}^{-}\dot{w}^{-1}\times\dot{w}\mathbf{P}\dot{w}^{-1}\to(\dot{w}\mathbf{U}_{P}^{-}\dot{w}^{-1})(\dot{w}\mathbf{P}\dot{w}^{-1})$ is an isomorphism onto an open subset of $\mathbf{G}$ . Hence $\mathbf{Q}\cap(\dot{w}\mathbf{U}_{P}^{-}\dot{w}^{-1})(\dot{w}\mathbf{P}\dot{w}^{-1})$ is smooth and geometrically integral, of dimension $\dim\mathfrak{q}$ . It contains the image $m\bigl((\mathbf{Q}\cap\dot{w}\mathbf{U}_{P}^{-}\dot{w}^{-1})\times(\mathbf{Q}\cap\dot{w}\mathbf{P}\dot{w}^{-1})\bigr)$ as a closed subscheme of dimension $\dim(\mathfrak{q}\cap\operatorname{Ad}(\dot{w})\mathfrak{u}_{P}^{-})+\dim(\mathfrak{q}\cap\operatorname{Ad}(\dot{w})\mathfrak{p}_{P})$ , which is $\dim\mathfrak{q}$ by (3.2). So the two coincide, and taking real points and intersecting with $G$ gives (3.5).
+Factorization (3.6) is the real-point version of (2.2).
+
+Now let $\dot{\gamma}n\dot{w}P\in V_{\gamma}\cap O_{w}$ with $n\in\dot{w}U_{P}^{-}\dot{w}^{-1}$ . Since $\dot{\gamma}\in L\subset Q$ , we have $n\in Q\cdot\dot{w}P\dot{w}^{-1}$ ; write $n=qp^{-1}$ with $q\in Q$ and $p\in\dot{w}P\dot{w}^{-1}$ . By (3.5),
+
+$q=np\in Q\cap(\dot{w}U_{P}^{-}\dot{w}^{-1})(\dot{w}P\dot{w}^{-1})=(Q\cap\dot{w}U_{P}^{-}\dot{w}^{-1})(Q\cap\dot{w}P\dot{w}^{-1}),$
+
+say $q=q_{1}q_{2}$ . Then $n=q_{1}\cdot(q_{2}p^{-1})$ is a second factorization of $n$ in the open cell, besides $n=n\cdot 1$ . Uniqueness gives $n=q_{1}\in Q\cap\dot{w}U_{P}^{-}\dot{w}^{-1}$ , and hence $\dot{\gamma}n\dot{w}P=(\operatorname{Ad}(\dot{\gamma})n)\,\dot{\gamma}\dot{w}P\in\Phi_{w,\gamma}(\{0\}\oplus\mathfrak{l}_{w,\gamma}\oplus\mathfrak{u}_{w,\gamma})$ . Conversely, $\dot{\gamma}n\dot{w}P\in V_{\gamma}\cap O_{w}$ for every $n\in Q\cap\dot{w}U_{P}^{-}\dot{w}^{-1}$ . Therefore
+
+$V_{\gamma}\cap O_{w}=\Phi_{w,\gamma}(\{0\}\oplus\mathfrak{l}_{w,\gamma}\oplus\mathfrak{u}_{w,\gamma})=\dot{\gamma}(Q\cap\dot{w}U_{P}^{-}\dot{w}^{-1})\dot{w}P/P.$
+
+It remains to identify this set with $\Omega_{\gamma}$ . Under $O_{w}\cong Q/H_{w}$ , $q\dot{w}P\mapsto qH_{w}$ , the map $\pi_{w}$ is the projection to the Levi factor, and $\operatorname{pr}_{L}(Q\cap\dot{w}U_{P}^{-}\dot{w}^{-1})=L\cap\dot{w}U_{P}^{-}\dot{w}^{-1}$ . Hence $\pi_{w}(\dot{\gamma}n\dot{w}P)=\dot{\gamma}\operatorname{pr}_{L}(n)R_{w}\in B_{\gamma}$ for $n\in Q\cap\dot{w}U_{P}^{-}\dot{w}^{-1}$ , that is, $V_{\gamma}\cap O_{w}\subset\Omega_{\gamma}$ . Conversely, let $lu\dot{w}P\in\Omega_{\gamma}$ with $l\in L$ and $u\in N$ . Since $\pi_{w}(lu\dot{w}P)=lR_{w}\in B_{\gamma}$ , we can write $l=\dot{\gamma}nr$ with $n\in L\cap\dot{w}U_{P}^{-}\dot{w}^{-1}$ and $r\in R_{w}$ , and then
+
+$lu\dot{w}P=\dot{\gamma}n(rur^{-1})\dot{w}(\dot{w}^{-1}r\dot{w})P=\dot{\gamma}n(rur^{-1})\dot{w}P.$
+
+By (3.6), $rur^{-1}=u^{w}u_{w}$ with $u^{w}\in N\cap\dot{w}U_{P}^{-}\dot{w}^{-1}$ and $u_{w}\in N\cap\dot{w}P\dot{w}^{-1}$ . Hence $lu\dot{w}P=\dot{\gamma}(nu^{w})\dot{w}P$ with $nu^{w}\in Q\cap\dot{w}U_{P}^{-}\dot{w}^{-1}$ , which proves $\Omega_{\gamma}\subset V_{\gamma}\cap O_{w}$ .
+∎
+
+Remark 3.5.
+
+The algebraic factorization underlying (3.6) shows that multiplication $(\mathbf{U}\cap\dot{w}\mathbf{U}_{P}^{-}\dot{w}^{-1})\times\mathbf{U}_{w}\to\mathbf{U}$ is an isomorphism. Let $\mathbf{F}_{w}=\mathbf{U}\dot{w}\mathbf{P}/\mathbf{P}\cong\mathbf{U}/\mathbf{U}_{w}$ . We obtain an isomorphism
+
+$c_{w}:\mathbf{F}_{w}\xrightarrow{\ \sim\ }\mathbf{U}\cap\dot{w}\mathbf{U}_{P}^{-}\dot{w}^{-1},\qquad c_{w}(y)\dot{w}\mathbf{P}=y.$
+
+By (2.3), $\mathbf{F}_{w}(\mathbb{R})=N\cdot x_{w}=F_{w}$ .
+
+3.3. Normal presentation and reduction to order zero
+
+We first state the local decomposition and global presentation, then deduce the reduction to normal order zero. The local and global results are proved in Sections 3.4 and 3.5, respectively.
+
+Definition 3.6.
+
+Put $\mathcal{U}_{w}=\bigcup_{\gamma\in W_{L}/W_{R_{w}}}V_{\gamma}$ ; by Lemma 3.4, $O_{w}$ is closed in $\mathcal{U}_{w}$ . Put
+
+$\displaystyle F_{r}\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F})^{[\mathfrak{n}]}$
+$\displaystyle=\bigcup_{k\geq 0}F_{r}\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F})^{I_{N}^{k+1}},$
+
+$\displaystyle\mathcal{S}^{\prime}(O_{w},\mathcal{E}_{F})^{[\mathfrak{n}]}$
+$\displaystyle=\bigcup_{k\geq 0}\mathcal{S}^{\prime}(O_{w},\mathcal{E}_{F})^{I_{N}^{k+1}}.$
+
+Proposition 3.7 (local normal decomposition).
+
+For every $r\geq 0$ , the map
+
+$\Theta_{\gamma,r}:\mathcal{U}_{\leq r}((\mathfrak{c}_{w,\gamma})_{\mathbb{C}})\otimes\mathcal{S}^{\prime}(\Omega_{\gamma},\mathcal{E}_{F})\longrightarrow F_{r}\mathcal{S}^{\prime}_{\Omega_{\gamma}}(V_{\gamma},\mathcal{E}_{F}),\qquad D\otimes u\mapsto Du,$
+
+where $\langle Du,\phi\rangle=\langle u,(D^{t}\phi)|_{\Omega_{\gamma}}\rangle$ , is a topological isomorphism (LHS carries the finite direct-sum topology). Fix an ordered basis of $\mathfrak{c}_{w,\gamma}$ , with associated PBW basis $\{D_{i}\}$ of $\mathcal{U}_{\leq r}((\mathfrak{c}_{w,\gamma})_{\mathbb{C}})$ , and write $T=\sum_{i}D_{i}u_{i}$ . If $\operatorname{supp}T\subset C_{\gamma}$ for a closed subset $C_{\gamma}\subset\Omega_{\gamma}$ , then $\operatorname{supp}u_{i}\subset C_{\gamma}$ for every $i$ .
+
+Lemma 3.8 (preservation of $I_{N}$ -finiteness).
+
+For every $r\geq 0$ , the map $\Theta_{\gamma,r}$ of Proposition 3.7 restricts to an isomorphism
+
+$\mathcal{U}_{\leq r}((\mathfrak{c}_{w,\gamma})_{\mathbb{C}})\otimes\mathcal{S}^{\prime}(\Omega_{\gamma},\mathcal{E}_{F})^{[\mathfrak{n}]}\xrightarrow{\ \sim\ }F_{r}\mathcal{S}^{\prime}_{\Omega_{\gamma}}(V_{\gamma},\mathcal{E}_{F})^{[\mathfrak{n}]}.$
+
+Moreover, for fixed $r\geq 0$ and $m\geq 1$ , a common power of $I_{N}$ , independent of $T$ and $F$ , annihilates all the coefficients $u_{i}$ in a fixed PBW expansion $T=\sum_{i}D_{i}u_{i}$ whenever $I_{N}^{m}T=0$ .
+
+The local decompositions yield the following global presentation.
+
+Theorem 3.9 (global normal presentation).
+
+The map
+
+$\begin{gathered}\Pi_{r}:\bigoplus_{\gamma}\mathcal{U}_{\leq r}((\mathfrak{c}_{w,\gamma})_{\mathbb{C}})\otimes\mathcal{S}^{\prime}(O_{w},\mathcal{E}_{F})^{[\mathfrak{n}]}\longrightarrow F_{r}\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F})^{[\mathfrak{n}]},\\
+D\otimes u\longmapsto\bigl[\phi\mapsto\langle u,(D^{t}\phi)|_{O_{w}}\rangle\bigr]\qquad(\phi\in\mathcal{S}(\mathcal{U}_{w},\mathcal{E}_{F})),\end{gathered}$
+
+is surjective. Moreover, the maps $\Pi_{r}$ admit compatible linear sections $s_{r}$ satisfying
+
+$\Pi_{r}s_{r}=\mathrm{id},\qquad s_{r+1}|_{F_{r}}=s_{r}.$
+
+The coefficients in the $\gamma$ -summand of $s_{r}(T)$ are supported in $C_{\gamma}=\pi_{w}^{-1}(K_{\gamma})$ , for fixed compact subsets $K_{\gamma}\subset B_{\gamma}$ independent of $F$ .
+
+The global presentation reduces supported extension to normal order zero. Let $r^{X}_{w}:\mathcal{S}^{\prime}(X,\mathcal{E}_{F})\to\mathcal{S}^{\prime}(\mathcal{U}_{w},\mathcal{E}_{F})$ be the restriction and $i:O_{w}\hookrightarrow\mathcal{U}_{w}$ the closed embedding.
+
+Proposition 3.10 (reduction to order zero).
+
+Let
+
+$\mathsf{E}_{0}:\mathcal{S}^{\prime}(O_{w},\mathcal{E}_{F})^{[\mathfrak{n}]}\longrightarrow\mathcal{S}^{\prime}_{\overline{O_{w}}}(X,\mathcal{E}_{F})^{[\mathfrak{n}]}$
+
+be a linear map with $r^{X}_{w}\circ\mathsf{E}_{0}=i_{*}$ . For $r\geq 0$ define
+
+$\widetilde{\mathsf{E}}_{r}:\bigoplus_{\gamma}\mathcal{U}_{\leq r}((\mathfrak{c}_{w,\gamma})_{\mathbb{C}})\otimes\mathcal{S}^{\prime}(O_{w},\mathcal{E}_{F})^{[\mathfrak{n}]}\to\mathcal{S}^{\prime}_{\overline{O_{w}}}(X,\mathcal{E}_{F})^{[\mathfrak{n}]},\qquad D\otimes u\mapsto D\cdot\mathsf{E}_{0}(u),$
+
+and $\mathsf{E}_{r}=\widetilde{\mathsf{E}}_{r}\circ s_{r}$ on $F_{r}\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F})^{[\mathfrak{n}]}$ . Then $\mathsf{E}_{r+1}$ extends $\mathsf{E}_{r}$ , and their union
+
+$\mathsf{E}_{w,F}:\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F})^{[\mathfrak{n}]}\longrightarrow\mathcal{S}^{\prime}_{\overline{O_{w}}}(X,\mathcal{E}_{F})^{[\mathfrak{n}]}$
+
+satisfies $r^{X}_{w}\circ\mathsf{E}_{w,F}=\mathrm{id}$ .
+
+Proof.
+
+The image of $\widetilde{\mathsf{E}}_{r}$ is $I_{N}$ -finite by Lemma 2.3(b), and it is supported in $\overline{O_{w}}$ . Restriction commutes with $D$ , so $(D\mathsf{E}_{0}(u))|_{\mathcal{U}_{w}}=Di_{*}u$ ; summing over the presentation $\Pi_{r}s_{r}(T)=T$ gives $r^{X}_{w}\circ\mathsf{E}_{r}=\mathrm{id}$ on $F_{r}\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F})^{[\mathfrak{n}]}$ . Since $s_{r+1}|_{F_{r}}=s_{r}$ , the maps $\mathsf{E}_{r}$ are compatible, and every element of $\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F})$ has finite normal order (Lemma 3.1). Thus $\mathsf{E}_{w,F}$ is the required section. The same conclusion holds in any Nash open neighbourhood in which $O_{w}$ is closed, by Lemma 2.2.
+∎
+
+3.4. Proof of the local normal decomposition
+
+We prove Proposition 3.7 and Lemma 3.8. First we compare Lie algebra derivatives with coordinate normal derivatives.
+
+Lemma 3.11.
+
+The map
+
+$\Psi_{\gamma}:V_{\gamma}\times F\to\mathcal{E}_{F}|_{V_{\gamma}},\qquad(\dot{\gamma}\dot{w}nP,v)\mapsto[\dot{\gamma}\dot{w}n,v]\qquad(n\in U_{P}^{-},\ v\in F),$
+
+is a tempered trivialization of $\mathcal{E}_{F}$ over $V_{\gamma}$ . Under the resulting isomorphism $\mathcal{S}(V_{\gamma},\mathcal{E}_{F}|_{V_{\gamma}})\cong\mathcal{S}(V_{\gamma})\widehat{\otimes}F$ , each $\xi\in\mathfrak{c}_{w,\gamma}$ acts by its natural action on the first factor and trivially on the second.
+
+Proof.
+
+The trivialization comes from a Nash section, so it is tempered by [9, Section 3.3]. For $x=\dot{\gamma}\dot{w}nP$ the chosen lift is $g_{x}=\dot{\gamma}\dot{w}n$ . If $\xi\in\mathfrak{c}_{w,\gamma}\subset\operatorname{Ad}(\dot{\gamma}\dot{w})\mathfrak{u}_{P}^{-}$ , then $\exp(-t\xi)g_{x}\in\dot{\gamma}\dot{w}U_{P}^{-}$ , so it is the chosen lift of $\exp(-t\xi)x$ . Hence the induced action differentiates along the flow $\exp(-t\xi)$ and does not act on $F$ .
+∎
+
+Fix $\gamma$ and put $\mathfrak{c}=\operatorname{Ad}(\dot{w})\mathfrak{u}_{P}^{-}$ . Conjugate the coordinates of (3.4) by $\operatorname{Ad}(\dot{\gamma})^{-1}$ and write them as $(C,Y)\in\mathfrak{c}_{w}\oplus(\mathfrak{c}\cap\mathfrak{q})$ , so that $\Omega_{\gamma}=\{C=0\}$ .
+For $Z=C+Y$ and function $f$ on $V_{\gamma}$ , put
+
+$x_{Z}=\dot{\gamma}\exp(Z)\dot{w}P,\qquad\widetilde{f}(Z)=\widetilde{f}(C,Y)=f(x_{Z}).$
+
+We first choose a normal frame and compare its PBW derivatives with coordinate normal derivatives.
+
+Lemma 3.12 (triangular normal frame).
+
+There is an ordered root-space basis $e_{1},\dots,e_{s}$ of $\mathfrak{c}$ whose first $d=\dim\mathfrak{c}_{w}$ vectors span $\mathfrak{c}_{w}=\mathfrak{c}\cap\mathfrak{n}^{-}$ , such that, for $E_{i}=\operatorname{Ad}(\dot{\gamma})e_{i}$ ,
+
+(3.7)
+
+$\widetilde{E_{i}f}=-\Bigl(\partial_{e_{i}}+\sum_{j>i}a_{ij}(C,Y)\,\partial_{e_{j}}\Bigr)\widetilde{f},\qquad 1\leq i\leq d,$
+
+where $a_{ij}$ are polynomials. All $E_{i}$ , $1\leq i\leq s$ , have polynomial coefficients. The normal classes of $E_{1},\dots,E_{d}$ along $\Omega_{\gamma}$ form an algebraic frame.
+
+Proof.
+
+Put $h_{w}(\alpha)=\operatorname{ht}(-w^{-1}\alpha)>0$ for $\alpha\in w(\Phi^{-}\setminus\Phi_{J})$ . Choose $e_{i}\in\mathfrak{g}_{\alpha_{i}}$ such that
+
+$\begin{gathered}\mathfrak{c}_{w}=\operatorname{Span}\{e_{1},\dots,e_{d}\},\qquad\mathfrak{c}\cap\mathfrak{q}=\operatorname{Span}\{e_{d+1},\dots,e_{s}\},\\
+h_{w}(\alpha_{i})\leq h_{w}(\alpha_{j})\quad\text{if }1\leq i<j\leq d\text{ or }d<i<j\leq s.\end{gathered}$
+
+We have $(\operatorname{ad}Z)^{\nu}e_{i}\in\operatorname{Span}\{e_{j}:j>i\}\quad(Z\in\mathfrak{c},\ \nu\geq 1,\ 1\leq i\leq d)$ .
+
+For $Z=C+Y$ , direct computation gives
+
+(3.8)
+
+$\displaystyle(E_{i}f)(x_{Z})$
+$\displaystyle=\frac{\mathrm{d}}{\mathrm{d}t}\Big|_{t=0}f\bigl(\exp(-tE_{i})\dot{\gamma}\exp(Z)\dot{w}P\bigr)$
+
+$\displaystyle=\frac{\mathrm{d}}{\mathrm{d}t}\Big|_{t=0}f\bigl(\dot{\gamma}\exp(-te_{i})\exp(Z)\dot{w}P\bigr)$
+
+$\displaystyle=\frac{\mathrm{d}}{\mathrm{d}t}\Big|_{t=0}\widetilde{f}\bigl(\log(\exp(-te_{i})\exp(Z))\bigr)$
+
+$\displaystyle=\mathrm{d}\widetilde{f}_{Z}\Bigl(\frac{\mathrm{d}}{\mathrm{d}t}\Big|_{t=0}\log(\exp(-te_{i})\exp(Z))\Bigr)$
+
+$\displaystyle=-\mathrm{d}\widetilde{f}_{Z}\Bigl(\sum_{\nu\geq 0}\frac{B_{\nu}}{\nu!}(\operatorname{ad}Z)^{\nu}e_{i}\Bigr),$
+
+where $z/(e^{z}-1)=\sum_{\nu\geq 0}B_{\nu}z^{\nu}/\nu!$ . Nilpotence makes the sum finite, and each $(\operatorname{ad}Z)^{\nu}e_{i}$ has polynomial coordinates in $Z$ . Thus every $E_{i}$ has polynomial coefficients on the whole chart.
+
+Let $\overline{E}_{i}$ and $\overline{\partial_{C_{i}}}$ denote the normal classes along $\Omega_{\gamma}$ . Setting $C=0$ and discarding tangential derivatives gives
+
+$\overline{E}_{i}=-\overline{\partial_{C_{i}}}-\sum_{i<j\leq d}a_{ij}(0,Y)\overline{\partial_{C_{j}}},\qquad 1\leq i\leq d.$
+
+The transition matrix between $\{\bar{E_{i}},1\leq i\leq d\}$ and coordinate derivatives is an upper triangular matrix with diagonal $-1$ , which has polynomial inverse matrix.
+∎
+
+Lemma 3.13.
+
+Use the basis of Lemma 3.12 and put $D_{\alpha}=E_{1}^{\alpha_{1}}\cdots E_{d}^{\alpha_{d}}$ for $\alpha\in\mathbb{N}^{d}$ (Expand $D_{\alpha}$ into sequence of basis ordered by $E_{1}<\cdots<E_{d}$ . Then order multi-indices lexicographically). Then
+
+(3.9)
+
+$\displaystyle(D_{\alpha}^{t}f)|_{\Omega_{\gamma}}$
+$\displaystyle=\partial_{C}^{\alpha}\widetilde{f}(0,Y)+\sum_{\begin{subarray}{c}|\beta|=|\alpha|\\
+\beta>\alpha\end{subarray}}a_{\alpha\beta}(Y)\,\partial_{C}^{\beta}\widetilde{f}(0,Y)$
+
+$\displaystyle+\sum_{|\beta|<|\alpha|}A_{\alpha\beta}(Y,\partial_{Y})\bigl(\partial_{C}^{\beta}\widetilde{f}(0,Y)\bigr),$
+
+where the $a_{\alpha\beta}$ are polynomials and the $A_{\alpha\beta}$ are tangential differential operators with polynomial coefficients.
+
+Proof.
+
+The principal symbol of a product is the product of the principal symbols. By (3.7) at $C=0$ , its terms consisting only of normal derivatives give $\partial_{C}^{\alpha}$ or a later multi-index of the same degree. A term containing a tangential derivative, or arising when a coefficient is differentiated, has lower normal degree. All coefficients remain polynomial, giving (3.9).
+∎
+
+Proof of Proposition 3.7.
+
+Use the trivialization of Lemma 3.11. The scalar Taylor maps and polynomial differential operators above act continuously after completed tensor product with $F$ .
+
+By Lemma 3.2, the map $T\mapsto(v_{\alpha})_{|\alpha|\leq r}$ defined by
+
+$\langle T,f\rangle=\sum_{|\alpha|\leq r}\langle v_{\alpha},\partial_{C}^{\alpha}\widetilde{f}(0,\cdot)\rangle$
+
+is a topological isomorphism. Lemma 3.13 gives the inverse
+
+$\Theta_{\gamma,r}^{-1}:T\longmapsto\sum_{|\alpha|\leq r}D_{\alpha}\otimes u_{\alpha},$
+
+where the $u_{\beta}$ are determined recursively, by decreasing degree and then by the order, from
+
+$u_{\beta}=v_{\beta}-\sum_{\begin{subarray}{c}|\alpha|=|\beta|\\
+\alpha<\beta\end{subarray}}a_{\alpha\beta}u_{\alpha}-\sum_{|\alpha|>|\beta|}A_{\alpha\beta}^{\prime}u_{\alpha}.$
+
+Here $\langle A_{\alpha\beta}^{\prime}u,\psi\rangle=\langle u,A_{\alpha\beta}\psi\rangle$ . Polynomial-coefficient differential operators act continuously on Schwartz distributions, so both $\Theta_{\gamma,r}$ and this inverse are continuous.
+
+The coefficient formula following Lemma 3.2 gives $\operatorname{supp}v_{\alpha}\subset C_{\gamma}$ if $\operatorname{supp}T\subset C_{\gamma}$ . Since differential operators do not enlarge support, the same recursion gives $\operatorname{supp}u_{\alpha}\subset C_{\gamma}$ .
+∎
+
+Proof of Lemma 3.8.
+
+We first extract coefficients from an arbitrary homogeneous normal symbol. Put $\mathcal{N}_{\gamma}=(TX|_{\Omega_{\gamma}}/T\Omega_{\gamma})_{\mathbb{C}}$ , and let
+
+$q\in\mathcal{S}^{\prime}\bigl(\Omega_{\gamma},\operatorname{Sym}^{r}\mathcal{N}_{\gamma}^{\vee}\otimes\mathcal{E}_{F}\bigr),\qquad I_{N}^{m}q=0.$
+
+By Lemma 3.12, the transposed normal symbols of the PBW monomials $D_{i}$ with $\deg D_{i}=r$ form an algebraic frame of $\operatorname{Sym}^{r}\mathcal{N}_{\gamma}$ . Let $\eta_{i}$ be the dual frame, with the Taylor normalization of Lemma 3.13, and define the coefficients $u_{i}\in\mathcal{S}^{\prime}(\Omega_{\gamma},\mathcal{E}_{F})$ by
+
+$\langle u_{i},\varphi\rangle=\langle q,\eta_{i}\otimes\varphi\rangle,\qquad\varphi\in\mathcal{S}(\Omega_{\gamma},\mathcal{E}_{F}).$
+
+Multiplication by $\eta_{i}$ is continuous on Schwartz sections, so these coefficient maps are continuous and preserve support. The $\eta_{i}$ are regular sections on the $\mathbf{U}$ -stable affine algebraic chart underlying $\Omega_{\gamma}$ . Since $\mathcal{N}_{\gamma}$ is an algebraic $\mathbf{U}$ -equivariant bundle, they lie in a common finite-dimensional rational $\mathbf{U}$ -module. By Lemma 2.3(b), there is $b\geq 1$ , depending only on $r$ and the fixed geometric data, such that $I_{N}^{b}\eta_{i}=0$ for all $i$ .
+
+For $X\in\mathfrak{n}_{\mathbb{C}}$ , the tensor-product action gives
+
+$\displaystyle\langle Xu_{i},\varphi\rangle$
+$\displaystyle=-\langle q,\eta_{i}\otimes X\varphi\rangle$
+
+$\displaystyle=\langle Xq,\eta_{i}\otimes\varphi\rangle+\langle q,(X\eta_{i})\otimes\varphi\rangle.$
+
+Iterating this identity gives $I_{N}^{m+b-1}u_{i}=0$ .
+
+Now write $T=\sum_{\deg D_{i}\leq r}D_{i}u_{i}$ with $I_{N}^{m}T=0$ . By (3.1), $I_{N}^{m}\sigma_{r}(T)=0$ , and its coefficients above are precisely the $u_{i}$ with $\deg D_{i}=r$ . Lemma 2.3(b) therefore makes the highest-degree terms $D_{i}u_{i}$ $I_{N}$ -finite, and
+
+$T-\sum_{\deg D_{i}=r}D_{i}u_{i}\in F_{r-1}\mathcal{S}^{\prime}_{\Omega_{\gamma}}(V_{\gamma},\mathcal{E}_{F})$
+
+is $I_{N}$ -finite. The bounds for the dual frames and for the adjoint action on $\mathcal{U}_{\leq r}(\mathfrak{g}_{\mathbb{C}})$ are independent of $T$ and $F$ . Induction on $r$ , starting with $F_{-1}=0$ , proves the uniform assertion. Conversely, if all the $u_{i}$ are $I_{N}$ -finite, Lemma 2.3(b) shows that each $D_{i}u_{i}$ is $I_{N}$ -finite.
+∎
+
+3.5. Proof of the global normal presentation
+
+We localize the highest normal symbol on the base and then induct on normal order. Since $L/R_{w}$ is compact, choose a smooth partition of unity $\sum_{\gamma}\beta_{\gamma}=1$ with
+
+$\operatorname{supp}\beta_{\gamma}\subset K_{\gamma}\Subset B_{\gamma},\qquad C_{\gamma}=\pi_{w}^{-1}(K_{\gamma}),$
+
+where the $K_{\gamma}$ are fixed compact subsets. The functions $\beta_{\gamma}\circ\pi_{w}$ are tempered and $N$ -invariant on $O_{w}$ . These choices are independent of $r$ and $F$ .
+
+The following is an immediate consequence of Schwartz localization with an $N$ -invariant cutoff.
+
+Lemma 3.14 (extension of supported coefficients).
+
+Let $K\subset B_{\gamma}$ be compact and put $C=\pi_{w}^{-1}(K)$ . Choose $\eta_{\gamma}\in C_{c}^{\infty}(B_{\gamma})$ equal to one near $K$ , extend it by zero to $L/R_{w}$ , and put $\theta_{\gamma}=\eta_{\gamma}\circ\pi_{w}$ . The formula
+
+$\langle\widetilde{u},\phi\rangle=\langle u,(\theta_{\gamma}\phi)|_{\Omega_{\gamma}}\rangle,\qquad\phi\in\mathcal{S}(O_{w},\mathcal{E}_{F})$
+
+defines a continuous $N$ -equivariant extension map
+
+$\mathcal{S}^{\prime}_{C}(\Omega_{\gamma},\mathcal{E}_{F})\longrightarrow\mathcal{S}^{\prime}_{C}(O_{w},\mathcal{E}_{F}),\qquad u\mapsto\widetilde{u}.$
+
+The functions $\eta_{\gamma}$ and $\theta_{\gamma}$ can be fixed independently of $r$ and $F$ .
+
+Proof of Theorem 3.9.
+
+Let $T\in F_{r}\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F})$ satisfy $I_{N}^{k}T=0$ , and put $\mathcal{N}_{w}=(TX|_{O_{w}}/TO_{w})_{\mathbb{C}}$ . By (3.1), its highest normal symbol lies in $\mathcal{S}^{\prime}(O_{w},\operatorname{Sym}^{r}\mathcal{N}_{w}^{\vee}\otimes\mathcal{E}_{F})$ . Set
+
+$q_{\gamma}=\bigl((\beta_{\gamma}\circ\pi_{w})\sigma_{r}(T)\bigr)|_{\Omega_{\gamma}}.$
+
+Since $N$ fixes the base, $I_{N}^{k}q_{\gamma}=0$ . Using the dual frame $\eta_{\gamma i}$ from the proof of Lemma 3.8, define $u_{\gamma i}\in\mathcal{S}^{\prime}(\Omega_{\gamma},\mathcal{E}_{F})$ , for $\deg D_{\gamma i}=r$ , by
+
+$\langle u_{\gamma i},\varphi\rangle=\langle q_{\gamma},\eta_{\gamma i}\otimes\varphi\rangle,\qquad\varphi\in\mathcal{S}(\Omega_{\gamma},\mathcal{E}_{F}).$
+
+Equivalently, if
+
+$T|_{V_{\gamma}}=\sum_{\deg D_{\gamma i}\leq r}D_{\gamma i}v_{\gamma i}$
+
+is the local PBW decomposition, then
+
+$u_{\gamma i}=(\beta_{\gamma}\circ\pi_{w})v_{\gamma i},\qquad\deg D_{\gamma i}=r.$
+
+The normal-symbol calculation in that proof shows that the $u_{\gamma i}$ are $I_{N}$ -finite, and their support lies in $C_{\gamma}$ . Extend them by Lemma 3.14 and put
+
+$a_{r}(T)=\sum_{\gamma,\,\deg D_{\gamma i}=r}D_{\gamma i}\otimes\widetilde{u}_{\gamma i},\qquad T_{r}=\Pi_{r}a_{r}(T).$
+
+Lemma 2.3(b) makes $T_{r}$ $I_{N}$ -finite. Its normal symbol is the sum of the localized symbols, so
+
+$\sigma_{r}(T_{r})=\sigma_{r}(T),\qquad T-T_{r}\in F_{r-1}\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F})^{[\mathfrak{n}]}.$
+
+Induction on $r$ proves surjectivity. Compatible linear sections are obtained by the recursion below.
+∎
+
+Remark 3.15 (the linear section $s_{r}$ ).
+
+Fix the base partition above, the cutoffs of Lemma 3.14, and the ordered PBW bases of Lemma 3.12, independently of $r$ and $F$ . With $a_{r}$ as in the proof, define
+
+$s_{-1}=0,\qquad s_{r}(T)=a_{r}(T)+s_{r-1}\bigl(T-\Pi_{r}a_{r}(T)\bigr).$
+
+Then $\Pi_{r}s_{r}=\mathrm{id}$ . If $T\in F_{r-1}$ , then $a_{r}(T)=0$ , so $s_{r}|_{F_{r-1}}=s_{r-1}$ . The coefficients in the $\gamma$ -summand are supported in $C_{\gamma}$ , and the construction is continuous on each $F_{r}\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F})^{I_{N}^{k}}$ . Iterating the bounds in Lemmas 3.8 and 2.3 gives a common exponent $K(w,r,k)\geq k$ , independent of $T$ and $F$ , annihilating every coefficient of $s_{r}(T)$ .
+
+4. $I_{N}$ -finite distributions on an orbit
+
+Throughout Sections 4–8, we take $P=P_{0}$ and $F=V_{\sigma,\lambda}$ , so that $\mathcal{E}_{F}=\mathcal{E}_{\lambda}$ , and abbreviate $X_{0}$ to $X$ .
+
+This section describes normal order zero distributions $\mathcal{S}^{\prime}(O_{w},\mathcal{E}_{\lambda})^{[\mathfrak{n}]}$ . Under $N$ -invariant frames over $\Omega_{\gamma}$ described below, an $I_{N}$ -finite distribution is a distribution on the base tensored with a polynomial density along the fibre $F_{w}$ (Proposition 4.2).
+
+4.1. Orbit frames
+
+Fix a basis $e_{1},\dots,e_{d}$ of $V_{\sigma}$ , which is the underlying space of $V_{\sigma,\lambda}$ for every $\lambda$ , and let $e^{1},\dots,e^{d}$ be the dual basis. Put $\mathbf{e}=(e_{1},\dots,e_{d})$ and $\mathbf{e}^{\vee}=(e^{1},\dots,e^{d})$ . The notation $[g,\mathbf{e}]$ denotes the row with entries $[g,e_{j}]$ , and similarly for $[g,\mathbf{e}^{\vee}]$ . Throughout, frames and dual frames are row vectors, coefficient vectors are columns, and $A^{-t}=(A^{-1})^{t}$ denotes the inverse transpose.
+
+Using (3.3), we write points of $\Omega_{\gamma}$ as pairs $(b,f)\in B_{\gamma}\times F_{w}$ , the pair $(b,uN_{w})$ corresponding to $s_{\gamma}(b)u\dot{w}P_{0}$ . The section $s_{\gamma}$ and the map $c_{w}$ of Remark 3.5 define the orbit lift
+
+$g_{\gamma}:\mathbf{B}_{\gamma}\times\mathbf{F}_{w}\to\mathbf{G},\qquad(b,f)\mapsto s_{\gamma}(b)c_{w}(f)\dot{w}.$
+
+Define
+
+(4.1)
+
+$\tau_{\gamma}(b,f)=[g_{\gamma}(b,f),\mathbf{e}].$
+
+For any representative $u\in N$ of $f=uN_{w}$ , we also have $\tau_{\gamma}(b,f)=[s_{\gamma}(b)u\dot{w},\mathbf{e}]$ , since $\dot{w}^{-1}\mathbf{U}_{w}\dot{w}\subset\mathbf{U}_{0}$ acts trivially on $V_{\sigma,\lambda}$ .
+Write $\tau_{\gamma}=(\tau_{\gamma,1},\dots,\tau_{\gamma,d})$ and let $\tau_{\gamma}^{\vee}=(\tau_{\gamma}^{1},\dots,\tau_{\gamma}^{d})$ be the tempered dual frame, characterized by $\langle\tau_{\gamma}^{i},\tau_{\gamma,j}\rangle=\delta^{i}_{j}$ . Every $\phi\in\mathcal{S}(\Omega_{\gamma},\mathcal{E}_{\lambda})$ has a unique expression
+
+$\phi=\tau_{\gamma}\boldsymbol{\phi}_{\gamma},\qquad\boldsymbol{\phi}_{\gamma}=(\phi_{\gamma,1},\dots,\phi_{\gamma,d})^{t}\in\mathcal{S}(\Omega_{\gamma})^{d}.$
+
+For $\mathbf{u}_{\gamma}=(u_{\gamma,1},\dots,u_{\gamma,d})^{t}\in\mathcal{S}^{\prime}(\Omega_{\gamma})^{d}$ , the notation $u=\tau_{\gamma}^{\vee}\mathbf{u}_{\gamma}$ denotes the functional
+
+$\langle u,\phi\rangle=\langle\mathbf{u}_{\gamma},\boldsymbol{\phi}_{\gamma}\rangle:=\sum_{i=1}^{d}\langle u_{\gamma,i},\phi_{\gamma,i}\rangle.$
+
+Every $u\in\mathcal{S}^{\prime}(\Omega_{\gamma},\mathcal{E}_{\lambda})$ is represented uniquely in this way. We call $\tau_{\gamma}$ the canonical local frame, or orbit frame, of $\mathcal{E}_{\lambda}|_{\Omega_{\gamma}}$ .
+
+The $F_{w}$ -coordinate of $\Omega_{\gamma}\cong B_{\gamma}\times F_{w}$ depends on $\gamma$ . At a point of $\Omega_{\gamma}\cap\Omega_{\gamma^{\prime}}$ , the coordinates $(b,f)$ and $(b,f^{\prime})$ satisfy $f^{\prime}=\operatorname{Ad}_{s_{\gamma^{\prime}}(b)^{-1}s_{\gamma}(b)}f$ . Define the transition between the orbit lifts and the corresponding tempered bundle transition matrix by
+
+$T_{\gamma}^{\gamma^{\prime}}(b,f)=g_{\gamma^{\prime}}(b,f^{\prime})^{-1}g_{\gamma}(b,f)\in P_{0},\qquad A_{\gamma}^{\gamma^{\prime}}=\rho_{\sigma,\lambda}(T_{\gamma}^{\gamma^{\prime}}).$
+
+Thus, on the overlap,
+
+(4.2)
+
+$\tau_{\gamma}=\tau_{\gamma^{\prime}}A_{\gamma}^{\gamma^{\prime}},\qquad\tau_{\gamma}^{\vee}=\tau_{\gamma^{\prime}}^{\vee}(A_{\gamma}^{\gamma^{\prime}})^{-t}.$
+
+The coefficient columns of the same section or distribution consequently satisfy
+
+$\boldsymbol{\phi}_{\gamma^{\prime}}=A_{\gamma}^{\gamma^{\prime}}\boldsymbol{\phi}_{\gamma},\qquad\mathbf{u}_{\gamma^{\prime}}=(A_{\gamma}^{\gamma^{\prime}})^{-t}\mathbf{u}_{\gamma}.$
+
+These equalities are at the same point of the overlap in the respective coordinates.
+
+Lemma 4.1 ( $N$ -invariance of the orbit frames).
+
+The frame $\tau_{\gamma}$ is $N$ -invariant. Under $\mathcal{S}(\Omega_{\gamma},\mathcal{E}_{\lambda})\cong\mathcal{S}(B_{\gamma}\times F_{w})\otimes V_{\sigma,\lambda}$ , the group $N$ acts by the twisted geometric action $n\star(b,f)=(b,\operatorname{Ad}_{s_{\gamma}(b)^{-1}}(n)f)$ on the first factor and trivially on the second. Dually, $\xi\in\mathfrak{n}$ acts on $\mathcal{S}^{\prime}(\Omega_{\gamma},\mathcal{E}_{\lambda})\cong\mathcal{S}^{\prime}(B_{\gamma}\times F_{w})\otimes V_{\sigma}^{*}$ through
+
+$(\xi^{\star}\phi)(b,y)=\frac{\mathrm{d}}{\mathrm{d}t}\Big|_{t=0}\phi\bigl(b,\exp(-t\operatorname{Ad}(s_{\gamma}(b)^{-1})\xi)\,y\bigr)\qquad(\phi\in\mathcal{S}(B_{\gamma}\times F_{w}))$
+
+and trivially on $V_{\sigma}^{*}$ . (The trivialization itself does not depend on the choice of basis.)
+
+Proof.
+
+For $n\in N$ and $x=s_{\gamma}(b)u\dot{w}P_{0}$ we have $n^{-1}x=s_{\gamma}(b)\operatorname{Ad}_{s_{\gamma}(b)^{-1}}(n^{-1})u\dot{w}P_{0}$ , where $\operatorname{Ad}_{s_{\gamma}(b)^{-1}}(n^{-1})u\in N$ because $s_{\gamma}(b)\in L$ normalizes $N$ . Hence
+
+$(n\cdot\tau_{\gamma})(x)=[ns_{\gamma}(b)\operatorname{Ad}_{s_{\gamma}(b)^{-1}}(n^{-1})u\dot{w},\mathbf{e}]=[s_{\gamma}(b)u\dot{w},\mathbf{e}]=\tau_{\gamma}(x).$
+
+So in these frames $N$ acts only on the coefficient columns, componentwise through its action on $\Omega_{\gamma}$ , which in the coordinates $(b,f)$ is $n\star(b,f)$ .
+∎
+
+4.2. Polynomial densities on the fibre
+
+Let $\Omega$ be a nonzero $\mathbf{U}$ -invariant algebraic top form on $\mathbf{F}_{w}=\mathbf{U}/\mathbf{U}_{w}$ and $\mu=|\Omega|$ be the associated $N$ -invariant analytic density on $F_{w}$ , and put
+
+$\mathcal{P}(F_{w})=\mathcal{O}(\mathbf{F}_{w})_{\mathbb{C}}\,\mu,\qquad\mathcal{P}_{k}(F_{w})=\{\omega\in\mathcal{P}(F_{w}):I_{N}^{k}\omega=0\}.$
+
+Proposition 4.2 (regularity along the fibre).
+
+For every $k\geq 1$ , $\mathcal{S}^{\prime}(F_{w})^{I_{N}^{k}}=\mathcal{P}_{k}(F_{w})$ is finite dimensional,
+and $\mathcal{S}^{\prime}(F_{w})^{[\mathfrak{n}]}=\mathcal{P}(F_{w})$ . In the product chart $\Omega_{\gamma}\cong B_{\gamma}\times F_{w}$ , with the twisted action of Lemma 4.1,
+
+$\mathcal{S}^{\prime}(B_{\gamma}\times F_{w})^{I_{N}^{k}}=\mathcal{S}^{\prime}(B_{\gamma})\otimes\mathcal{P}_{k}(F_{w}).$
+
+Thus in the orbit frames, $\mathcal{S}^{\prime}(\Omega_{\gamma},\mathcal{E}_{\lambda})^{I_{N}^{k}}=\mathcal{S}^{\prime}(B_{\gamma})\otimes\mathcal{P}_{k}(F_{w})\otimes V_{\sigma}^{*}$ .
+
+Proof.
+
+Set $H=N\cap\dot{w}N_{0}^{-}\dot{w}^{-1}$ , which is identified with $F_{w}$ by $c_{w}$ from Remark 3.5. By [1, Proposition A.4], $I_{N}^{k}T=0$ implies $T=f\mu$ , where $f$ is polynomial in exponential coordinates of $H$ , of degree bounded in terms of $k$ . These coordinates and $c_{w}$ are algebraic, so $f\in\mathcal{O}(\mathbf{F}_{w})_{\mathbb{C}}$ .
+$\mathcal{P}(F_{w})$ is a locally finite rational $\mathbf{U}$ -module, so every element is $I_{N}$ -finite by Lemma 2.3(b). Hence $\mathcal{S}^{\prime}(F_{w})^{[\mathfrak{n}]}=\mathcal{P}(F_{w})$ .
+
+The product version is immediate since the twisted action differentiates only in the fibre variable, and the twisted $I_{N}^{k}$ -annihilation is equivalent to ordinary fibrewise $I_{N}^{k}$ -annihilation.
+∎
+
+5. An equivariant resolution of the fibre closure
+
+This section prepares the extension of polynomial densities across the boundary of the closure of $F_{w}$ . It produces three things: the proper $Q$ -equivariant map $p_{Z}:\tilde{Z}_{w}\to X$ with image $\overline{O_{w}}$ , which is an isomorphism over $O_{w}$ (Lemma 5.3); frames $\epsilon_{\gamma,v}$ of $p_{Z}^{*}\mathcal{E}_{\lambda}$ that extend across the boundary (Lemma 5.5); and the comparison $\epsilon_{\gamma,v}=\tau_{\gamma}A_{v}$ with the orbit frames, together with the formula for $A_{v}$ (5.6) (Lemma 5.7), which is the input for the pole analysis of Section 6.
+
+5.1. Resolution
+
+We use simple normal crossings (SNC) in the sense of [12, Definition 24]. A reduced divisor $D$ on a smooth variety $Z$ over a field $k$ is SNC if its irreducible components are smooth over $k$ and, at each point $x\in Z$ , the local equations of the components through $x$ form part of a regular system of parameters of $\mathcal{O}_{Z,x}$ . In particular, at a real point of a smooth $\mathbb{R}$ -variety these equations can be completed to an étale coordinate map defined over $\mathbb{R}$ .
+
+Recall $\mathbf{F}_{w}=\mathbf{U}\dot{w}\mathbf{P}_{0}/\mathbf{P}_{0},\ \mathbf{R}_{w}=\mathbf{L}\cap\dot{w}\mathbf{P}_{0}\dot{w}^{-1}$ . By (2.3), $\mathbf{F}_{w}(\mathbb{R})=N\dot{w}P_{0}/P_{0}=F_{w}\cong N/N_{w}$ . Let $\mathbf{Y}_{w}\subset\mathbf{X}$ be the scheme-theoretic closure of $\mathbf{F}_{w}$ in $\mathbf{X}$ ; it is a projective variety over $\mathbb{R}$ . Since $\mathbf{F}_{w}$ is stable under $\mathbf{R}_{w}\ltimes\mathbf{U}$ , so is $\mathbf{Y}_{w}$ . The following theorem is obtained by applying functorial resolution to $\mathbf{Y}_{w}$ and then principalizing the boundary ideal on the resolved variety [12, Theorems 35–36]. The $\mathbf{R}_{w}\ltimes\mathbf{U}$ -action lifts by smooth functoriality; see [12, Proposition 9.1].
+
+Theorem 5.1 (resolution of singularities).
+
+There is an $\mathbf{R}_{w}\ltimes\mathbf{U}$ -equivariant resolution $\pi_{Y}:\widetilde{\mathbf{Y}_{w}}\to\mathbf{Y}_{w}$ such that
+
+(i)
+
+$\widetilde{\mathbf{Y}_{w}}$ is a smooth projective variety over $\mathbb{R}$ with an action of $\mathbf{R}_{w}\ltimes\mathbf{U}$ ;
+
+(ii)
+
+$\pi_{Y}$ is $\mathbf{R}_{w}\ltimes\mathbf{U}$ -equivariant, projective and birational, and an isomorphism over $\mathbf{F}_{w}$ ;
+
+(iii)
+
+$\mathbf{D}_{w}:=(\widetilde{\mathbf{Y}_{w}}\setminus\mathbf{F}_{w})_{\rm red}$ is an $\mathbf{R}_{w}\ltimes\mathbf{U}$ -stable SNC divisor over $\mathbb{R}$ .
+
+Since $\mathbf{O}_{w}\cong\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{F}_{w}$ , we put
+
+$\mathbf{Z}_{w}=\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{Y}_{w},\qquad\tilde{\mathbf{Z}}_{w}=\mathbf{L}\times^{\mathbf{R}_{w}}\widetilde{\mathbf{Y}_{w}},\qquad\boldsymbol{\Delta}_{w}=(\tilde{\mathbf{Z}}_{w}\setminus\mathbf{O}_{w})_{\rm red}\cong\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{D}_{w}.$
+
+These are projective varieties over $\mathbb{R}$ , and $\tilde{\mathbf{Z}}_{w}$ is smooth; $\boldsymbol{\Delta}_{w}$ is an SNC divisor over $\mathbb{R}$ , as seen in the local charts of the associated bundle. Since $\mathbf{R}_{w}\ltimes\mathbf{U}$ is connected, it preserves each component of $\mathbf{D}_{w}$ ; similarly, $\mathbf{Q}$ preserves each component of $\boldsymbol{\Delta}_{w}$ .
+We have the diagram
+
+(5.1)
+
+${\lx@inpgf@ignorespaces\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{F}_{w}}$ ${\lx@inpgf@ignorespaces\tilde{\mathbf{Z}}_{w}=\mathbf{L}\times^{\mathbf{R}_{w}}\widetilde{\mathbf{Y}_{w}}}$ ${\lx@inpgf@ignorespaces\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{F}_{w}}$ ${\lx@inpgf@ignorespaces\mathbf{Z}_{w}=\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{Y}_{w}}$ ${\lx@inpgf@ignorespaces\mathbf{O}_{w}}$ ${\lx@inpgf@ignorespaces\overline{\mathbf{O}_{w}}}$ ${\lx@inpgf@ignorespaces\mathbf{X}}$ $\scriptstyle{\lx@inpgf@ignorespaces\simeq}$ $\scriptstyle{\lx@inpgf@ignorespaces\pi_{Z}}$ $\scriptstyle{\lx@inpgf@ignorespaces p_{Z}}$ $\scriptstyle{\lx@inpgf@ignorespaces\simeq}$ $\scriptstyle{\lx@inpgf@ignorespaces m_{Z}}$
+
+where $\pi_{Z}$ is induced by $\pi_{Y}$ , the action map $\mathbf{L}\times\mathbf{Y}_{w}\to\overline{\mathbf{O}_{w}}$ factors through $m_{Z}$ , which is proper, surjective and birational, and $p_{Z}=m_{Z}\circ\pi_{Z}$ is proper. The maps $\pi_{Z}$ , $m_{Z}$ and $p_{Z}$ are $\mathbf{Q}$ -equivariant.
+
+Lemma 5.2.
+
+On real points,
+
+$\displaystyle(\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{F}_{w})(\mathbb{R})$
+$\displaystyle\cong\mathbf{L}(\mathbb{R})\times^{\mathbf{R}_{w}(\mathbb{R})}\mathbf{F}_{w}(\mathbb{R})\cong L\times^{R_{w}}F_{w}\cong O_{w},$
+
+$\displaystyle(\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{Y}_{w})(\mathbb{R})$
+$\displaystyle\cong\mathbf{L}(\mathbb{R})\times^{\mathbf{R}_{w}(\mathbb{R})}\mathbf{Y}_{w}(\mathbb{R})\cong L\times^{R_{w}}Y_{w}=:Z_{w},$
+
+$\displaystyle(\mathbf{L}\times^{\mathbf{R}_{w}}\widetilde{\mathbf{Y}_{w}})(\mathbb{R})$
+$\displaystyle\cong\mathbf{L}(\mathbb{R})\times^{\mathbf{R}_{w}(\mathbb{R})}\widetilde{\mathbf{Y}_{w}}(\mathbb{R})\cong L\times^{R_{w}}\widetilde{Y_{w}}=:\tilde{Z}_{w},$
+
+where $Y_{w}:=\mathbf{Y}_{w}(\mathbb{R})\subset X$ is a closed semialgebraic subset and $\widetilde{Y_{w}}:=\widetilde{\mathbf{Y}_{w}}(\mathbb{R})$ is a connected projective Nash manifold.
+
+Proof.
+
+For $\mathbf{S}\in\{\mathbf{F}_{w},\mathbf{Y}_{w},\widetilde{\mathbf{Y}_{w}}\}$ , let
+$p:\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{S}\longrightarrow\mathbf{L}/\mathbf{R}_{w}$
+be the projection. Take $x\in(\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{S})(\mathbb{R})$ and put $b=p(x)$ . By Proposition 2.1 applied to $\mathbf{L}$ , choose $l\in L$ representing $b$ . Since $l$ is a real point, the map
+$\mathbf{S}\xrightarrow{\sim}p^{-1}(b),\ s\longmapsto[l,s]$
+is an isomorphism over $\mathbb{R}$ . Thus $x=[l,s]$ for some $s\in\mathbf{S}(\mathbb{R})$ , proving surjectivity of the natural map
+$L\times^{R_{w}}\mathbf{S}(\mathbb{R})\longrightarrow(\mathbf{L}\times^{\mathbf{R}_{w}}\mathbf{S})(\mathbb{R})$ .
+
+If $[l,s]=[l^{\prime},s^{\prime}]$ with $l,l^{\prime}\in L$ and $s,s^{\prime}\in\mathbf{S}(\mathbb{R})$ , then
+$r=l^{-1}l^{\prime}\in L\cap\mathbf{R}_{w}(\mathbb{R})=R_{w},\ s^{\prime}=r^{-1}s$ ,
+so the map is also injective.
+By Theorem 5.1, $\widetilde{\mathbf{Y}_{w}}(\mathbb{R})$ is a projective Nash manifold. It is connected because $F_{w}$ is dense and connected.
+∎
+
+Lemma 5.3.
+
+We have $\mathbf{Y}_{w}(\mathbb{R})=\overline{F_{w}}$ . Consequently,
+
+(5.2)
+
+$p_{Z}(\tilde{Z}_{w})=\overline{O_{w}},\qquad p_{Z}^{-1}(O_{w})=L\times^{R_{w}}F_{w},$
+
+and $p_{Z}$ is an isomorphism over $O_{w}$ .
+
+Proof.
+
+Since $w\in{}_{I}W$ , we have $\mathbf{F}_{w}=\mathbf{P}_{0}\dot{w}\mathbf{P}_{0}/\mathbf{P}_{0}$ . The relative Bruhat closure theorem [6, Theorem 3.13 and Corollary 3.15], passed to the flag variety, gives $Y_{w}=\overline{F_{w}}=\bigsqcup_{v\leq w}P_{0}\dot{v}P_{0}/P_{0}$ .
+As $w$ is minimal in $W_{I}w$ , this implies $Y_{w}\cap O_{w}=F_{w}$ .
+Since $\pi_{Y}$ is an isomorphism over $F_{w}$ , we obtain $p_{Z}^{-1}(O_{w})=L\times^{R_{w}}F_{w}$ , on which $p_{Z}$ is the isomorphism $[l,f]\mapsto lf$ . Finally, properness of $p_{Z}$ and density of $L\times^{R_{w}}F_{w}$ in $\tilde{Z}_{w}$ give $p_{Z}(\tilde{Z}_{w})=\overline{O_{w}}$ .
+∎
+
+Taking real points in (5.1) and using the preceding lemmas, we obtain
+
+${\lx@inpgf@ignorespaces L\times^{R_{w}}F_{w}}$ ${\lx@inpgf@ignorespaces\tilde{Z}_{w}=L\times^{R_{w}}\widetilde{Y_{w}}}$ ${\lx@inpgf@ignorespaces L\times^{R_{w}}F_{w}}$ ${\lx@inpgf@ignorespaces Z_{w}=L\times^{R_{w}}Y_{w}}$ ${\lx@inpgf@ignorespaces O_{w}}$ ${\lx@inpgf@ignorespaces\overline{O_{w}}}$ ${\lx@inpgf@ignorespaces X}$ $\scriptstyle{\lx@inpgf@ignorespaces\simeq}$ $\scriptstyle{\lx@inpgf@ignorespaces\pi_{Z}}$ $\scriptstyle{\lx@inpgf@ignorespaces p_{Z}}$ $\scriptstyle{\lx@inpgf@ignorespaces\simeq}$ $\scriptstyle{\lx@inpgf@ignorespaces m_{Z}}$
+
+and $p_{Z}$ is a $Q$ -equivariant proper Nash map between the projective Nash manifolds $\tilde{Z}_{w}$ and $X$ .
+
+5.2. Adapted charts and frames
+
+In this section, we trivialize the pullback bundle on $\tilde{Z}_{w}$ , and define the local chart in which we define local extensions and meromorphic continuation.
+
+Put $D_{w}=\widetilde{Y_{w}}\setminus F_{w}\cong\mathbf{D}_{w}(\mathbb{R})$ and $\Delta_{w}=\tilde{Z}_{w}\setminus O_{w}\cong\boldsymbol{\Delta}_{w}(\mathbb{R})\cong L\times^{R_{w}}D_{w}$ . By the SNC convention of Section 5.1, every real point $x\in\widetilde{Y_{w}}$ has an affine open neighbourhood $\mathbf{V}_{x}$ with an étale morphism
+
+$\boldsymbol{\phi}_{x}=(\phi_{1},\dots,\phi_{n}):\mathbf{V}_{x}\to\mathbb{A}^{n},\qquad\boldsymbol{\phi}_{x}^{-1}(\{t_{i}=0\})=\mathbf{D}_{w,i}\cap\mathbf{V}_{x}\quad(1\leq i\leq r),$
+
+where $t_{1},\dots,t_{n}$ are the standard coordinates on $\mathbb{A}^{n}$ and $\mathbf{D}_{w,1},\dots,\mathbf{D}_{w,r}$ are the irreducible components of $\mathbf{D}_{w}$ through $x$ . Since $\boldsymbol{\phi}_{x}$ is étale, $\Omega^{1}_{\mathbf{V}_{x}/\mathbb{R}}$ is free on $\mathrm{d}\phi_{1},\dots,\mathrm{d}\phi_{n}$ . By the Nash inverse function theorem, after shrinking, there is a Nash open neighbourhood $V_{x}\subset\mathbf{V}_{x}(\mathbb{R})$ of $x$ on which $\boldsymbol{\phi}_{x}$ restricts to a Nash open immersion $V_{x}\to\mathbb{R}^{n}$ with $\boldsymbol{\phi}_{x}(x)=0$ and
+
+$\boldsymbol{\phi}_{x}(D_{w,i}\cap V_{x})=\{t\in\boldsymbol{\phi}_{x}(V_{x}):t_{i}=0\}\qquad(D_{w,i}=\mathbf{D}_{w,i}(\mathbb{R}),\ 1\leq i\leq r).$
+
+Such Nash open sets $V_{x}$ form a basis of neighbourhoods of $x$ in the analytic topology.
+
+To trivialize $p_{Z}^{*}\mathcal{E}_{\lambda}$ , let $p_{Y}:\widetilde{\mathbf{Y}_{w}}\to\mathbf{X}$ be $\pi_{Y}$ composed with the closed immersion $\mathbf{Y}_{w}\subset\mathbf{X}$ , and put
+
+$\mathbf{C}_{v}=p_{Y}^{-1}(\dot{v}\mathbf{U}_{0}^{-}\mathbf{P}_{0}/\mathbf{P}_{0}),\qquad C_{v}=\mathbf{C}_{v}(\mathbb{R})=p_{Y}^{-1}(\dot{v}N_{0}^{-}P_{0}/P_{0})\qquad(v\in W).$
+
+By Proposition 2.1, the sets $C_{v}$ cover $\widetilde{Y_{w}}$ .
+The following is immediate:
+
+Lemma 5.4.
+
+The section $s_{\gamma}:\mathbf{B}_{\gamma}\to\mathbf{L}$ gives algebraic trivializations of the associated bundles $\tilde{\mathbf{Z}}_{w}\to\mathbf{L}/\mathbf{R}_{w}$ and $\mathbf{Z}_{w}\to\mathbf{L}/\mathbf{R}_{w}$ over $\mathbf{B}_{\gamma}$ . Namely, the map
+
+$\mathbf{B}_{\gamma}\times\widetilde{\mathbf{Y}_{w}}\to\tilde{\mathbf{Z}}_{w}|_{\mathbf{B}_{\gamma}},\qquad(b,y)\mapsto[s_{\gamma}(b),y],$
+
+is an isomorphism of varieties, with inverse $[l,y]\mapsto\bigl(l\mathbf{R}_{w},(s_{\gamma}(l\mathbf{R}_{w})^{-1}l)\cdot y\bigr)$ , and similarly for $\mathbf{Z}_{w}|_{\mathbf{B}_{\gamma}}$ .
+
+Let $\boldsymbol{\Omega}_{\gamma,v}=\mathbf{B}_{\gamma}\times\mathbf{C}_{v}$ , regarded as a Zariski open subset of $\tilde{\mathbf{Z}}_{w}|_{\mathbf{B}_{\gamma}}$ via Lemma 5.4, and let $\Omega_{\gamma,v}=\boldsymbol{\Omega}_{\gamma,v}(\mathbb{R})$ , a Nash open subset of $\tilde{Z}_{w}|_{B_{\gamma}}$ .
+
+Lemma 5.5 (trivialization of $p_{Z}^{*}\mathcal{E}_{\lambda}$ ).
+
+Let $q_{v}:\mathbf{C}_{v}\to\dot{v}\mathbf{U}_{0}^{-}$ be $p_{Y}|_{\mathbf{C}_{v}}$ followed by $\dot{v}\mathbf{U}_{0}^{-}\mathbf{P}_{0}/\mathbf{P}_{0}\cong\dot{v}\mathbf{U}_{0}^{-}$ , so that $q_{v}(y)\mathbf{P}_{0}=p_{Y}(y)$ . Define the resolution lift
+
+$q_{\gamma,v}:\mathbf{B}_{\gamma}\times\mathbf{C}_{v}\to\mathbf{G},\qquad(b,y)\mapsto s_{\gamma}(b)\,q_{v}(y).$
+
+It satisfies $q_{\gamma,v}(b,y)\mathbf{P}_{0}=p_{Z}(b,y)$ . Its restriction $q_{\gamma,v}:B_{\gamma}\times C_{v}\to G$ defines an isomorphism of tempered bundles
+
+$T_{\gamma,v}:\Omega_{\gamma,v}\times V_{\sigma,\lambda}\to(p_{Z}^{*}\mathcal{E}_{\lambda})|_{\Omega_{\gamma,v}},\qquad\bigl((b,y),e\bigr)\mapsto\bigl((b,y),[q_{\gamma,v}(b,y),e]\bigr),$
+
+with inverse $(z,[g,e])\mapsto(z,\rho_{\sigma,\lambda}(q_{\gamma,v}(z)^{-1}g)e)$ .
+
+Proof.
+
+The representatives $\dot{\gamma}$ and $\dot{v}$ were chosen in $G$ , and all real points of unipotent groups lie in $G$ , hence $q_{\gamma,v}(B_{\gamma}\times C_{v})\subset G$ . The lifts are Nash, and the trivialization is tempered by [9, Section 6.1].
+∎
+
+With the basis of Section 4.1, the resolution lift defines the row frame
+
+$\epsilon_{\gamma,v}=(\epsilon_{\gamma,v,1},\dots,\epsilon_{\gamma,v,d}),\qquad\epsilon_{\gamma,v,j}(b,y)=\bigl((b,y),[q_{\gamma,v}(b,y),e_{j}]\bigr).$
+
+Every $\Phi\in\mathcal{S}(\Omega_{\gamma,v},p_{Z}^{*}\mathcal{E}_{\lambda})$ has a unique expression $\Phi=\epsilon_{\gamma,v}\boldsymbol{\Phi}$ , where $\boldsymbol{\Phi}=(\Phi_{1},\dots,\Phi_{d})^{t}\in\mathcal{S}(\Omega_{\gamma,v})^{d}$ . We call $\epsilon_{\gamma,v}$ the canonical local frame, or resolution frame, on $\Omega_{\gamma,v}$ and write $\epsilon_{\gamma,v}^{\vee}$ for its dual row frame. At a point of $\Omega_{\gamma,v}\cap\Omega_{\gamma^{\prime},v^{\prime}}$ , put $y^{\prime}=s_{\gamma^{\prime}}(b)^{-1}s_{\gamma}(b)y$ and define the transition between the resolution lifts
+
+$R^{\gamma^{\prime},v^{\prime}}_{\gamma,v}(b,y)=q_{\gamma^{\prime},v^{\prime}}(b,y^{\prime})^{-1}q_{\gamma,v}(b,y)\in P_{0}.$
+
+Its image under $\rho_{\sigma,\lambda}$ is the bundle transition matrix. Thus, writing $\boldsymbol{\Phi}^{\prime}$ for the coefficient column in the frame $\epsilon_{\gamma^{\prime},v^{\prime}}$ , we have
+
+(5.3)
+
+$\epsilon_{\gamma,v}=\epsilon_{\gamma^{\prime},v^{\prime}}\rho_{\sigma,\lambda}(R^{\gamma^{\prime},v^{\prime}}_{\gamma,v}),\qquad\boldsymbol{\Phi}^{\prime}=\rho_{\sigma,\lambda}(R^{\gamma^{\prime},v^{\prime}}_{\gamma,v})\boldsymbol{\Phi}.$
+
+Since the $C_{v}$ cover $\widetilde{Y_{w}}$ , every real point $x\in\widetilde{Y_{w}}$ has an affine open neighbourhood $\mathbf{V}_{x}$ as above contained in some $\mathbf{C}_{v}$ , together with a Nash open $V_{x}\subset\mathbf{V}_{x}(\mathbb{R})$ as above. We call the quadruple $(\mathbf{C}_{v},\mathbf{V}_{x},V_{x},\boldsymbol{\phi}_{x})$ an adapted chart at $x$ , with respect to the SNC divisor $\mathbf{D}_{w}$ .
+
+5.3. The comparison factor
+
+We emphasize that the polynomial density description along the fibres uses the orbit frames $\tau_{\gamma}$ , which need not extend across the boundary. We therefore compare them with the frames $\epsilon_{\gamma,v}$ defined across the boundary of $\tilde{Z}_{w}$ . On their common domain, the two frames differ by a tempered transition depending on $\lambda$ . This matrix enters the local regularized pairings and requires careful consideration in meromorphic continuation, so we describe it explicitly below.
+
+Definition 5.6 (comparison factor).
+
+Let $\mathbf{C}_{v}^{\circ}=\mathbf{C}_{v}\setminus\mathbf{D}_{w}\subset\mathbf{F}_{w}$ and $C_{v}^{\circ}=\mathbf{C}_{v}^{\circ}(\mathbb{R})=C_{v}\setminus D_{w}\subset F_{w}$ . On $\mathbf{B}_{\gamma}\times\mathbf{C}_{v}^{\circ}$ , the orbit lift $g_{\gamma}$ and the resolution lift $q_{\gamma,v}$ have the same projection to $\mathbf{X}$ , namely $p_{Z}$ . Define
+
+$\boldsymbol{\Lambda}^{\gamma}_{v}:\mathbf{B}_{\gamma}\times\mathbf{C}_{v}^{\circ}\to\mathbf{P}_{0},\qquad\boldsymbol{\Lambda}^{\gamma}_{v}=g_{\gamma}^{-1}q_{\gamma,v},$
+
+let $\overline{\boldsymbol{\Lambda}^{\gamma}_{v}}=\operatorname{pr}_{\mathbf{L}_{0}}\circ\boldsymbol{\Lambda}^{\gamma}_{v}$ be its Levi component, and let $\Lambda^{\gamma}_{v}:B_{\gamma}\times C_{v}^{\circ}\to P_{0}$ and $\overline{\Lambda^{\gamma}_{v}}:B_{\gamma}\times C_{v}^{\circ}\to L_{0}$ be the maps on real points. Put
+
+$A^{\gamma}_{v}=\rho_{\sigma,\lambda}(\Lambda^{\gamma}_{v})=\rho_{\sigma,\lambda}(\overline{\Lambda^{\gamma}_{v}}),$
+
+an invertible $d\times d$ matrix of tempered functions on $B_{\gamma}\times C_{v}^{\circ}$ , with respect to the basis $e_{1},\dots,e_{d}$ .
+
+Expanding the two lifts shows that their common base factor $s_{\gamma}(b)$ cancels:
+
+(5.4)
+
+$\displaystyle\Lambda^{\gamma}_{v}(b,y)=\bigl(s_{\gamma}(b)c_{w}(y)\dot{w}\bigr)^{-1}s_{\gamma}(b)q_{v}(y)=(c_{w}(y)\dot{w})^{-1}q_{v}(y).$
+
+Thus $\Lambda^{\gamma}_{v}$ , its Levi component and $A^{\gamma}_{v}$ do not depend on $b$ or $\gamma$ in these product charts, and we write $\Lambda_{v}$ , $\overline{\Lambda}_{v}$ and $A_{v}$ . On $B_{\gamma}\times C_{v}^{\circ}$ , identifying the orbit frame $\tau_{\gamma}$ with its pullback by $p_{Z}$ we obtain
+
+(5.5)
+
+$\epsilon_{\gamma,v}=\tau_{\gamma}A_{v},\qquad\epsilon_{\gamma,v}^{\vee}=\tau_{\gamma}^{\vee}A_{v}^{-t}.$
+
+The following lemma separates the dependence of $A_{v}$ on $\lambda$ into powers of real characters, and shows that one of these characters vanishes on the whole boundary.
+
+Lemma 5.7 (the comparison factor).
+
+Put $\Delta_{0}(p)=\det(\operatorname{Ad}(p)|_{\operatorname{Lie}\mathbf{U}_{0}})$ for $p\in\mathbf{P}_{0}$ . Choose real algebraic characters $\chi_{1},\dots,\chi_{n_{0}}$ of $\mathbf{L}_{0}$ , where $n_{0}=\dim\mathfrak{a}_{0}$ , with $\chi_{1}=\Delta_{0}|_{\mathbf{L}_{0}}$ , whose differentials on $\mathfrak{a}_{0}$ form a real basis of $\mathfrak{a}_{0}^{*}$ , and write $\lambda=\sum_{k}\lambda_{k}\,\mathrm{d}\chi_{k}|_{\mathfrak{a}_{0}},\ \lambda_{k}\in\mathbb{C}$ . Then
+
+$A_{v}=\left(\prod_{k=1}^{n_{0}}|\chi_{k}\circ\overline{\Lambda}_{v}|^{\lambda_{k}}\right)m_{v},$
+
+where $m_{v}$ is a bounded Nash matrix, independent of the base variable and of $\lambda$ . Moreover, every boundary component $D$ meeting $C_{v}$ satisfies
+
+(5.6)
+
+$\operatorname{ord}_{D}(\Delta_{0}\circ\overline{\Lambda}_{v})>0.$
+
+Proof.
+
+Write $\overline{\Lambda}_{v}(y)=m(y)a(y)$ with $m(y)\in M_{0}$ and $a(y)\in A_{0}$ . Compactness of $M_{0}$ gives $|\chi_{k}(m(y))|=1$ , while $\log|\chi_{k}(a(y))|=\mathrm{d}\chi_{k}(\log a(y))$ . Hence
+
+$\rho_{\sigma,\lambda}(\overline{\Lambda}_{v}(y))=e^{\lambda(\log a(y))}\sigma(m(y))=\prod_{k}|\chi_{k}(\overline{\Lambda}_{v}(y))|^{\lambda_{k}}\,\sigma(m(y)),$
+
+which is the formula with $m_{v}=\sigma(m(y))$ . The Langlands projections are Nash and $\sigma$ is Nash, so $m_{v}$ is a Nash matrix; compactness of $M_{0}$ gives boundedness.
+
+Set $\mathcal{L}=p_{Y}^{*}(\det T_{\mathbf{X}})$ line bundle on $\widetilde{\mathbf{Y}_{w}}$ . Choose a basis $E_{1},\dots,E_{m}$ of $\operatorname{Lie}\mathbf{U}_{0}^{-}$ , $m=\dim\mathbf{X}$ , and let $\bar{E}_{i}$ be its image in $T_{o}\mathbf{X}=\mathfrak{g}/\mathfrak{p}_{0}$ , with $o=e\mathbf{P}_{0}$ . We have
+$\det T_{\mathbf{X}}\simeq\mathbf{G}\times^{\mathbf{P}_{0}}\mathbb{A}^{1}_{\Delta_{0}^{-1}}$ , and fix $\bar{E}_{1}\wedge\cdots\wedge\bar{E}_{m}\mapsto[e,1]$ at base point $o$ .
+Since $q_{v}(y)\mathbf{P}_{0}=p_{Y}(y)$ , the algebraic trivialization
+
+$\mathbf{C}_{v}\times\mathbb{A}^{1}\xrightarrow{\sim}\mathcal{L}|_{\mathbf{C}_{v}},\qquad(y,t)\longmapsto(y,[q_{v}(y),t])$
+
+defines the nowhere-vanishing frame $e_{v}(y)=(y,[q_{v}(y),1])=(y,q_{v}(y)\cdot[e,1])$ on all of $\mathbf{C}_{v}$ .
+
+Put $\xi_{i}=\operatorname{Ad}(\dot{w})E_{i}$ and $s_{w}=\xi_{1,\mathbf{X}}\wedge\cdots\wedge\xi_{m,\mathbf{X}}$ , where $\xi_{\mathbf{X}}(x)=\frac{\mathrm{d}}{\mathrm{d}t}|_{t=0}\exp(t\xi)x$ . Write $p_{Y}^{*}s_{w}=f_{v}e_{v}$ , with $f_{v}\in\mathcal{O}(\mathbf{C}_{v})$ . Translating tangent vectors at $q_{v}(y)\mathbf{P}_{0}$ back to $o$ gives
+
+$f_{v}(y)\,\bar{E}_{1}\wedge\cdots\wedge\bar{E}_{m}=\bigwedge_{i=1}^{m}\overline{\operatorname{Ad}(q_{v}(y)^{-1})\xi_{i}}.$
+
+On $\mathbf{C}_{v}^{\circ}$ , let $\boldsymbol{\Lambda}_{v}=(c_{w}\dot{w})^{-1}q_{v}$ be the algebraic comparison map. With $u=c_{w}(y)$ , we have
+
+$q_{v}(y)=u\dot{w}\,\boldsymbol{\Lambda}_{v}(y),\qquad\operatorname{Ad}(q_{v}(y)^{-1})\xi_{i}=\operatorname{Ad}(\boldsymbol{\Lambda}_{v}(y)^{-1})\operatorname{Ad}(\dot{w}^{-1}u^{-1}\dot{w})E_{i}.$
+
+The second factor acts on $\operatorname{Lie}\mathbf{U}_{0}^{-}$ with determinant one, since $\dot{w}^{-1}u^{-1}\dot{w}\in\mathbf{U}_{0}^{-}$ . The first factor induces an operator on $\mathfrak{g}/\mathfrak{p}_{0}$ with determinant $\Delta_{0}^{-1}(\boldsymbol{\Lambda}_{v}(y)^{-1})=\Delta_{0}(\boldsymbol{\Lambda}_{v}(y))$ . Thus
+
+$f_{v}|_{\mathbf{C}_{v}^{\circ}}=\Delta_{0}\circ\boldsymbol{\Lambda}_{v}=\Delta_{0}\circ\overline{\boldsymbol{\Lambda}_{v}}.$
+
+Finally, $s_{w}$ is nonzero precisely on the unique open $\dot{w}\mathbf{U}_{0}^{-}\dot{w}^{-1}$ -orbit $\dot{w}\mathbf{U}_{0}^{-}\mathbf{P}_{0}/\mathbf{P}_{0}$ , since its factors span the orbit tangent space. As $\mathbf{Y}_{w}\cap(\dot{w}\mathbf{U}_{0}^{-}\mathbf{P}_{0}/\mathbf{P}_{0})=\mathbf{F}_{w}$ , the section $p_{Y}^{*}s_{w}$ vanishes precisely on $\mathbf{D}_{w}$ , so $f_{v}$ has positive order along every boundary component meeting $\mathbf{C}_{v}$ .
+∎
+
+6. Meromorphic continuation of Nash integrals
+
+This section gives a continuation theorem for Mellin integrals with bounded Nash coefficients. We then apply it to the local regularized pairings and obtain a common set of good parameters for all polynomial densities. The proof of the continuation theorem is deferred to Section 6.3.
+
+The continuation is obtained by subtracting boundary Taylor polynomials and integrating their monomials explicitly, following the resolution approach of Atiyah [3] and the rectilinearization methods of Bierstone–Milman [4] and Parusiński [13]. A bounded Nash coefficient need not extend smoothly to the boundary. We therefore resolve the Zariski closure of its graph and principalize the boundary data, obtaining smooth amplitudes and monomial powers on closed coordinate orthants.
+
+6.1. Mellin continuation with Nash coefficients
+
+Put $C=(0,1)^{n}$ , fix $0\leq r\leq n$ , and let $m:C\to\mathbb{C}$ be a bounded Nash function, meaning that its real and imaginary parts are Nash. For a Nash manifold $B$ and $s=(s_{1},\ldots,s_{r})\in\mathbb{C}^{r}$ with $\Re s_{i}>-1$ , define
+
+(6.1)
+
+$(T(s)\Phi)(b)=\int_{C}m(x)\Phi(b,x)\prod_{i=1}^{r}x_{i}^{s_{i}}\,\mathrm{d}x,\qquad\Phi\in\mathcal{S}(B\times\mathbb{R}^{n}).$
+
+Here $x_{i}^{s_{i}}=\exp(s_{i}\log x_{i})$ . Boundedness of $m$ gives absolute convergence and a holomorphic family of continuous maps to $\mathcal{S}(B)$ .
+
+Theorem 6.1 (Mellin continuation with Nash coefficients).
+
+The operators $T(s):\mathcal{S}(B\times\mathbb{R}^{n})\to\mathcal{S}(B)$ extend meromorphically to $\mathbb{C}^{r}$ . There are finitely many vectors $a_{\nu}\in\mathbb{Z}_{\geq 0}^{r}\setminus\{0\}$ , depending only on $m$ and $r$ , such that all poles are contained in the locally finite collection of hyperplanes
+
+(6.2)
+
+$\langle a_{\nu},s\rangle+j+1=0,\qquad j\in\mathbb{Z}_{\geq 0}.$
+
+For every compact $K\subset\mathbb{C}^{r}$ , there is a polynomial $H_{K}$ , a finite product of the affine-linear functions $\langle a_{\nu},s\rangle+j+1$ , for which the maps
+
+$s\longmapsto H_{K}(s)T(s)\Phi,\qquad\Phi\in\mathcal{S}(B\times\mathbb{R}^{n}),$
+
+are holomorphic with values in $\mathcal{S}(B)$ on a common open neighbourhood of $K$ . For every continuous seminorm $p$ on $\mathcal{S}(B)$ there are a continuous seminorm $q$ on $\mathcal{S}(B\times\mathbb{R}^{n})$ and a constant $C_{K}$ such that
+
+(6.3)
+
+$\sup_{s\in K}p\bigl(H_{K}(s)T(s)\Phi\bigr)\leq C_{K}q(\Phi)\qquad\bigl(\Phi\in\mathcal{S}(B\times\mathbb{R}^{n})\bigr).$
+
+The same continuation holds for holomorphic $\mathcal{S}(B\times\mathbb{R}^{n})$ -valued amplitudes $\Phi(s)$ , with same candidate poles. By (6.3), for every fixed $u\in\mathcal{S}^{\prime}(B)$ , the functionals $\Phi\mapsto\langle u,T(s)\Phi\rangle$ form a meromorphic family in $\mathcal{S}^{\prime}(B\times\mathbb{R}^{n})$ , equipped with its strong dual topology.
+
+Let $V:\mathbb{C}^{p}\to\mathbb{C}^{r}$ be a complex-linear map defined over $\mathbb{R}$ , and suppose there is $v\in\mathbb{R}^{p}$ such that every coordinate of $Vv$ is positive. Put
+
+$\ell_{\nu}(\lambda)=\langle a_{\nu},V\lambda\rangle,\qquad\mathcal{H}_{V}=\bigcup_{\nu}\ \bigcup_{N\in\mathbb{Z}}\{\lambda\in\mathbb{C}^{p}:\ell_{\nu}(\lambda)=N\}.$
+
+When there are no candidate poles, this union is empty.
+Note that $\ell_{\nu}(v)=\langle a_{\nu},Vv\rangle>0$ , so each hyperplane is proper and transverse to $v$ .
+The following is an easy consequence of Theorem 6.1:
+
+Lemma 6.2.
+
+The set $\mathcal{H}_{V}$ is a locally finite union of proper affine hyperplanes, all transverse to $v$ . For every $d\in\mathbb{Z}^{r}$ and every $\lambda\notin\mathcal{H}_{V}$ , the meromorphic family
+
+$T(d+z+V\lambda),\qquad z\in\mathbb{C}^{r},$
+
+is holomorphic at $z=0$ , and defines a continuous map $\mathcal{S}(B\times\mathbb{R}^{n})\to\mathcal{S}(B)$ . The same assertion holds for holomorphic family $\Phi(z)$ .
+
+6.2. Application to the local regularized pairings
+
+Cover $\widetilde{Y_{w}}$ by finitely many adapted charts $(\mathbf{C}_{v},\mathbf{V}_{x},V_{x},\boldsymbol{\phi}_{x})$ , with $\boldsymbol{\phi}_{x}=(\phi_{1},\ldots,\phi_{n})$ and $\mathbf{D}_{w}\cap\mathbf{V}_{x}=\{\phi_{1}\cdots\phi_{r}=0\}$ . Take $V_{x}=(-\delta,\delta)^{n}$ in these coordinates, with closure contained in a larger adapted coordinate neighbourhood. In the canonical local frame $\epsilon_{\gamma,v}$ we identify test sections with coefficient columns $\boldsymbol{\Phi}\in\mathcal{S}(B_{\gamma}\times V_{x})^{d}$ .
+
+The input polynomial densities are expressed in the orbit frame $\tau_{\gamma}$ , while the test sections use the resolution frame $\epsilon_{\gamma,v}$ , which extends across the boundary. Thus the comparison matrix $A_{v}$ in (5.5) enters the fibre integral. For a polynomial density $\omega\in\mathcal{P}(F_{w})$ , initially put
+
+(6.4)
+
+$J_{\omega}(z,\lambda;\boldsymbol{\Phi})(b)=\int_{V_{x}^{\circ}}A_{v}(y)\boldsymbol{\Phi}(b,y)\,\omega(y)\prod_{l=1}^{r}|\phi_{l}(y)|^{z_{l}},\qquad V_{x}^{\circ}=V_{x}\cap F_{w},$
+
+for $\Re z_{l}$ sufficiently large. We apply the general theorem to this integral before taking its value at $z=0$ .
+
+The exponents and the smooth amplitude.
+For $\omega=f\mu\neq 0$ , write on $\mathbf{V}_{x}$
+
+(6.5)
+
+$\Omega=h\prod_{l=1}^{r}\phi_{l}^{e_{l}}\,\mathrm{d}\phi_{1}\wedge\cdots\wedge\mathrm{d}\phi_{n},\qquad f=f_{0}\prod_{l=1}^{r}\phi_{l}^{b_{l}},\qquad d_{\omega,l}=e_{l}+b_{l}\in\mathbb{Z}.$
+
+Here $e_{l}$ and $b_{l}$ are the divisor orders, positive for zeros and negative for poles. After extracting these powers, normality gives a regular function $f_{0}$ and a regular unit $h$ on $\mathbf{V}_{x}$ ; $f_{0}$ may vanish and may be complex-valued. On an orthant with $\operatorname{sgn}\phi_{l}=\varepsilon_{l}$ , the density is
+
+$\omega=f_{\varepsilon}\prod_{l=1}^{r}|\phi_{l}|^{d_{\omega,l}}\,|\mathrm{d}\phi|,\qquad f_{\varepsilon}=f_{0}|h|\prod_{l=1}^{r}\varepsilon_{l}^{b_{l}}.$
+
+Likewise,
+
+(6.6)
+
+$\chi_{k}\circ\overline{\Lambda}_{v}=g_{k}\prod_{l=1}^{r}\phi_{l}^{\nu_{kl}},\qquad\nu_{kl}\in\mathbb{Z},$
+
+where the $g_{k}$ are regular units on $\mathbf{V}_{x}$ . Lemma 5.7 gives $\nu_{1l}>0$ for every boundary index $l$ .
+
+Fix an orthant and reflect its coordinates to $C=(0,\delta)^{n}$ . By Lemma 5.7, each scalar term of (6.4) has the form
+
+(6.7)
+
+$\int_{C}m(y)\,\Psi_{b,\lambda}(y)\prod_{l=1}^{r}y_{l}^{s_{l}}\,\mathrm{d}y,\qquad s_{l}=z_{l}+d_{\omega,l}+\sum_{k}\nu_{kl}\lambda_{k},$
+
+where $m$ is a scalar entry of the bounded Nash matrix $m_{v}$ , and, before reflection,
+
+$\Psi_{b,\lambda}(y)=\Phi_{j}(b,y)\,f_{\varepsilon}(y)\prod_{k}|g_{k}(y)|^{\lambda_{k}}.$
+
+This multiplier is smooth on a neighbourhood of the closed coordinate cube, with all derivatives bounded locally uniformly in $\lambda$ . Thus it gives a holomorphic continuous multiplier on $\mathcal{S}(B_{\gamma}\times V_{x})$ . First extend $\Psi$ by zero from the full cube $V_{x}$ to $\mathbb{R}^{n}$ , using [2, Theorem 5.4.1], and then reflect and restrict to $C$ .
+
+Under $y=\delta t$ , formula (6.7) becomes (6.1) with coefficient $m_{\delta}(t)=m(\delta t)$ and amplitude $\Psi_{\delta}(b,t;\lambda)=\Psi_{b,\lambda}(\delta t)$ , multiplied by $\delta^{n+\sum_{l=1}^{r}s_{l}}$ , a scalar factor nowhere-zero and entire in $s$ . Applying Theorem 6.1 gives the meromorphic continuation and Schwartz estimates. The candidate pole directions depend only on the chart, the orthant and the entries of $m_{v}$ . All dependence on $\omega$ occurs in the integer vector $d_{\omega}$ and in the smooth amplitude, so the same candidate pole directions work for every polynomial density.
+
+A common set of good parameters.
+In each chart set $(V\lambda)_{l}=\sum_{k}\nu_{kl}\lambda_{k}$ . For each vector $a_{\nu}$ supplied by Theorem 6.1, put
+
+$\ell_{\nu}(\lambda)=\langle a_{\nu},V\lambda\rangle=\sum_{k}\left(\sum_{l}a_{\nu,l}\nu_{kl}\right)\lambda_{k}.$
+
+Let $\mathcal{L}_{w}$ be the finite list of these linear functions given by the fixed charts, orthants and matrix entries, and define
+
+$\mathcal{H}_{w}=\bigcup_{\ell\in\mathcal{L}_{w}}\ \bigcup_{N\in\mathbb{Z}}\{\lambda\in\mathfrak{a}_{0,\mathbb{C}}^{*}:\ell(\lambda)=N\}.$
+
+Note that for $\nu_{0}=\mathrm{d}\Delta_{0}|_{\mathfrak{a}_{0}}$ , we have $\lambda_{1}=1,\lambda_{k}=0$ for $k>1$ , and every coordinate of $V\nu_{0}$ is $\nu_{1l}>0$ . Apply Lemma 6.2 to the finitely many scalar integrals above gives the following:
+
+Theorem 6.3 (good parameters).
+
+The set $\mathcal{H}_{w}$ is a locally finite union of proper affine hyperplanes. If
+
+(6.8)
+
+$\lambda\notin\mathcal{H}_{w},$
+
+then, for every polynomial density $\omega$ , the family $J_{\omega}(z,\lambda;\boldsymbol{\Phi})$ is holomorphic at $z=0$ , and $\boldsymbol{\Phi}\mapsto J_{\omega}(0,\lambda;\boldsymbol{\Phi})$ is a continuous map to $\mathcal{S}(B_{\gamma})^{d}$ . Such $\lambda$ are called good parameters; the remaining parameters are called bad.
+
+Remark 6.4 (a transverse direction).
+
+The good parameters form an open set, and the same direction $\nu_{0}$ is transverse to every hyperplane of $\mathcal{H}_{w}$ , since
+$\ell_{\nu}(\nu_{0})=\sum_{l}a_{\nu,l}\nu_{1l}>0$ .
+By local finiteness, for every $\lambda_{0}$ there is $\epsilon>0$ such that $\lambda_{0}+\tau\nu_{0}$ is good for $0<|\tau|<\epsilon$ . Since $\nu_{0}$ is independent of $w$ , the same holds simultaneously for the finitely many $Q$ -orbits.
+
+Definition 6.5 (local regularized pairing).
+
+Let $\lambda$ be good and let $u\in\mathcal{S}^{\prime}(O_{w},\mathcal{E}_{\lambda})^{I_{N}^{k}}$ . Localize using the fixed base partition chosen in Section 3.5:
+$u=\sum_{\gamma}u_{\gamma}$ , where $u_{\gamma}=(\beta_{\gamma}\circ\pi_{w})u$ is supported in $C_{\gamma}=\pi_{w}^{-1}(K_{\gamma})$ . Choose a basis $(\omega_{p})$ of $\mathcal{P}_{k}(F_{w})$ . Proposition 4.2 gives
+
+$u_{\gamma}=\tau_{\gamma}^{\vee}\sum_{p}(\mathbf{u}_{p}\otimes\omega_{p}),\qquad\mathbf{u}_{p}\in\mathcal{S}^{\prime}(B_{\gamma})^{d},\qquad\operatorname{supp}\mathbf{u}_{p}\subset K_{\gamma}.$
+
+For $\Phi=\epsilon_{\gamma,v}\boldsymbol{\Phi}\in\mathcal{S}(B_{\gamma}\times V_{x},p_{Z}^{*}\mathcal{E}_{\lambda})$ , define
+
+(6.9)
+
+$\Bigl\langle\int^{\lambda,\gamma,v}u_{\gamma},\Phi\Bigr\rangle=\sum_{p}\bigl\langle\mathbf{u}_{p},J_{\omega_{p}}(0,\lambda;\boldsymbol{\Phi})\bigr\rangle.$
+
+Theorem 6.3 makes this a (continuous) tempered distribution. For fixed coefficient distributions $\mathbf{u}_{p}$ , the same formula is meromorphic in $\lambda$ by Theorem 6.1. Compatibility of these local pairings is proved in Section 7.
+
+6.3. Proof of Theorem 6.1
+
+Lemma 6.6 (Mellin continuation).
+
+Let $\Omega\subset\mathbb{C}^{p}$ be connected and open, and let $A:\Omega\to C^{\infty}([0,1]^{n})$ be holomorphic. Let $L_{1},\ldots,L_{n}$ be linear functions on $\mathbb{C}^{p}$ such that
+
+$\Omega_{+}=\{s\in\Omega:\Re L_{q}(s)>-1,\ q=1,\ldots,n\}$
+
+is nonempty. Then
+
+$M(s)=\int_{(0,1)^{n}}A(t;s)\prod_{q}t_{q}^{L_{q}(s)}\,\mathrm{d}t,\qquad s\in\Omega_{+},$
+
+continues meromorphically to $\Omega$ with possible poles on $L_{q}+j+1=0$ , $j\geq 0$ . For every compact $K\subset\Omega$ , a finite product $H_{K}$ of these $L_{q}+j+1$ , independent of $A$ , makes $H_{K}M$ holomorphic on a neighbourhood of $K$ and bounded by finitely many $t$ -derivative seminorms of $A$ .
+
+Proof.
+
+Fix $J=(J_{1},\ldots,J_{n})\in\mathbb{Z}_{>0}^{n}$ . The multivariable Taylor formula with remainders gives
+
+$A(t;s)=\sum_{I\subseteq\{1,\ldots,n\}}\;\sum_{\begin{subarray}{c}0\leq\alpha_{i}<J_{i}\\
+i\in I\end{subarray}}\left(\prod_{i\in I}t_{i}^{\alpha_{i}}\right)\left(\prod_{q\in I^{c}}t_{q}^{J_{q}}\right)B_{I,\alpha}(t_{I^{c}};s),$
+
+where $I^{c}=\{1,\ldots,n\}\setminus I$ . If $I^{c}=\varnothing$ , then $B_{I,\alpha}(s)=\partial^{\alpha}A(0;s)/\alpha!$ . $B_{I,\alpha}(s)\in C^{\infty}([0,1]^{I^{c}})$ is given by integral remainder, hence depends holomorphically on $s$ and bounded by a constant depending only on $J$ and $\|A(s)\|_{C^{J_{1}+\cdots+J_{n}}}$ .
+
+Integrating the Taylor monomials gives, initially on $\Omega_{+}$ ,
+
+$M(s)=\sum_{I,\alpha}\frac{\displaystyle\int_{(0,1)^{I^{c}}}B_{I,\alpha}(t_{I^{c}};s)\prod_{q\notin I}t_{q}^{L_{q}(s)+J_{q}}\,\mathrm{d}t_{I^{c}}}{\displaystyle\prod_{i\in I}(L_{i}(s)+\alpha_{i}+1)}.$
+
+For $I^{c}=\varnothing$ , the numerator means $B_{I,\alpha}(s)$ . All numerator integrals are holomorphic on the region in $\Omega$ where $\Re L_{q}(s)+J_{q}>-1$ for every $q$ . Increasing $J_{q}$ iteratively does not change the expression on its previous domain, giving the required meromorphic continuation.
+∎
+
+Proof of Theorem 6.1.
+
+We first continue the compactly supported distributions
+
+$\langle K_{s},\varphi\rangle=\int_{C}m(x)\varphi(x)\prod_{i=1}^{r}x_{i}^{s_{i}}\,\mathrm{d}x,\qquad\varphi\in C^{\infty}(\mathbb{R}^{n}),\quad\Re s_{i}>-1.$
+
+The operator in the theorem is then recovered from
+$(T(s)\Phi)(b)=\langle K_{s},\Phi(b,\cdot)\rangle$ .
+To apply boundary Taylor expansion, we first change variables so that the coefficient is smooth up to the boundary and the complex powers are monomials.
+
+The graph and its algebraic model.
+Let $\Gamma\subset\mathbb{R}^{n+2}$ be the graph of $(\Re m,\Im m)$ over $C$ , and define
+
+$I(\Gamma)=\{f\in\mathbb{R}[x_{1},\ldots,x_{n},u,v]:f|_{\Gamma}=0\},\qquad A=\mathbb{R}[x_{1},\ldots,x_{n},u,v]/I(\Gamma).$
+
+We take the Zariski closure of $\Gamma$ to mean the reduced closed subscheme
+$\mathbf{Z}=\operatorname{Spec}A\subset\mathbb{A}^{n+2}_{\mathbb{R}}$ .
+Embeds $A\otimes_{\mathbb{R}}\mathbb{C}$ into the ring of complex-valued real analytic functions on $C$ . Since $C$ is connected, this ring is an integral domain. Thus $\mathbf{Z}$ is geometrically integral. Moreover, $\dim A=n$ by [5, Proposition 8.4.1(i)], applied to the connected Nash manifold $\Gamma$ . Hence $\mathbf{Z}$ is an affine $\mathbb{R}$ -variety of dimension $n$ .
+The coordinates $x_{i},u,v$ are regular on $\mathbf{Z}$ , and $u+iv$ restricts to $m$ on $\Gamma$ .
+
+Take a projective resolution $p:\mathbf{Y}\to\mathbf{Z}$ which is an isomorphism over the scheme-theoretic smooth locus $\mathbf{Z}_{\rm sm}$ , using [12, Theorem 36]. Put
+
+$\Gamma^{\circ}=\Gamma\cap\mathbf{Z}_{\rm sm}(\mathbb{R}),\qquad U=p(\mathbb{R})^{-1}(\Gamma^{\circ}),\qquad C^{\circ}=\operatorname{pr}_{x}(\Gamma^{\circ})\subset C,$
+
+where $\operatorname{pr}_{x}:\mathbf{Z}\to\mathbb{A}^{n}_{\mathbb{R}}$ is the coordinate projection.
+The set $\Gamma^{\circ}$ is open in $\mathbf{Z}_{\rm sm}(\mathbb{R})$ , and its complement in $\Gamma$ has dimension less than $n$ . Consequently, $U$ is open semialgebraic, and $\operatorname{pr}_{x}\circ p$ identifies it Nash diffeomorphically with the full-measure open subset $C^{\circ}$ of $C$ .
+$\Gamma$ is bounded, so its Euclidean closure $\overline{\Gamma}$ is compact. Properness of $p$ then gives
+
+$\overline{U}\subset p(\mathbb{R})^{-1}(\overline{\Gamma}),\qquad\overline{U}\ \text{compact}.$
+
+As usual, closures and boundaries of real subsets are taken in the analytic topology.
+
+The boundary.
+Write $x_{i}$ also for the pulled-back coordinates on $\mathbf{Y}$ , and put
+
+$h=\prod_{i=1}^{n}x_{i}(1-x_{i}),\qquad\boldsymbol{\Sigma}=\mathbf{Z}\setminus\mathbf{Z}_{\rm sm}\quad\text{with its reduced closed subscheme structure}.$
+
+The factors of $h$ record all faces of $C$ . We have
+
+$\partial U\subset p(\mathbb{R})^{-1}(\boldsymbol{\Sigma}(\mathbb{R}))\cup\{h=0\}.$
+
+Indeed, let $y\in\overline{U}$ lie outside the right-hand side and put $z=p(\mathbb{R})(y)$ . Continuity gives $z\in\overline{\Gamma}$ and $\operatorname{pr}_{x}(z)\in\overline{C}=[0,1]^{n}$ ; since $h(y)\neq 0$ , in fact $\operatorname{pr}_{x}(z)\in C$ . The graph is closed over $C$ , so $z\in\Gamma$ ; as $z\notin\boldsymbol{\Sigma}(\mathbb{R})$ , we obtain $z\in\Gamma^{\circ}$ and hence $y\in U$ . Since $U$ is open, $y\notin\partial U$ .
+
+Principalize $(h)(\mathcal{I}_{\boldsymbol{\Sigma}}\mathcal{O}_{\mathbf{Y}})$ by [12, Theorem 35], obtaining a projective morphism $q:\widetilde{\mathbf{Y}}\to\mathbf{Y}$ with smooth source and SNC reduced total-transform support $\mathbf{D}$ . The ideal being principalized is unit along $U$ , so $q$ is an isomorphism over $U$ . For $\widetilde{U}=q(\mathbb{R})^{-1}(U)$ , properness and the preceding boundary inclusion give
+
+$\overline{\widetilde{U}}\ \text{compact},\qquad\widetilde{U}\cap\mathbf{D}(\mathbb{R})=\varnothing,\qquad\partial\widetilde{U}\subset\mathbf{D}(\mathbb{R}).$
+
+The selected real branches and the ambient maps fit into the commutative diagram
+
+${\lx@inpgf@ignorespaces\widetilde{U}}$ ${\lx@inpgf@ignorespaces U}$ ${\lx@inpgf@ignorespaces\Gamma^{\circ}}$ ${\lx@inpgf@ignorespaces C^{\circ}}$ ${\lx@inpgf@ignorespaces\widetilde{\mathbf{Y}}(\mathbb{R})}$ ${\lx@inpgf@ignorespaces\mathbf{Y}(\mathbb{R})}$ ${\lx@inpgf@ignorespaces\mathbf{Z}(\mathbb{R})}$ ${\lx@inpgf@ignorespaces\mathbb{R}^{n}.}$ $\scriptstyle{\lx@inpgf@ignorespaces q|_{\widetilde{U}}}$ $\scriptstyle{\lx@inpgf@ignorespaces\sim}$ $\scriptstyle{\lx@inpgf@ignorespaces p|_{U}}$ $\scriptstyle{\lx@inpgf@ignorespaces\sim}$ $\scriptstyle{\lx@inpgf@ignorespaces\operatorname{pr}_{x}|_{\Gamma^{\circ}}}$ $\scriptstyle{\lx@inpgf@ignorespaces\sim}$ $\scriptstyle{\lx@inpgf@ignorespaces q(\mathbb{R})}$ $\scriptstyle{\lx@inpgf@ignorespaces p(\mathbb{R})}$ $\scriptstyle{\lx@inpgf@ignorespaces\operatorname{pr}_{x}(\mathbb{R})}$
+
+The top arrows are Nash diffeomorphisms; the bottom arrows are induced by morphisms of $\mathbb{R}$ -schemes. Thus integration over $C$ can be replaced by integration over $\widetilde{U}$ .
+
+Monomial integrals.
+Choose finitely many SNC coordinate boxes $V_{j}$ , relatively compact in larger coordinate charts and covering $\overline{\widetilde{U}}$ , and a smooth partition of unity $\zeta_{j}\in C_{c}^{\infty}(V_{j})$ near $\overline{\widetilde{U}}$ . In each chart $\mathbf{D}(\mathbb{R})$ is a union of coordinate hyperplanes. Since $\partial\widetilde{U}\subset\mathbf{D}(\mathbb{R})$ , the intersection of $\widetilde{U}$ with each open coordinate orthant is both open and closed. Thus each orthant is either contained in $\widetilde{U}$ or disjoint from it. Retain the former and index them by $\alpha$ . After reflection and rescaling, write $t=(t_{1},\ldots,t_{n})\in(0,1)^{n}$ for these coordinates and $\zeta_{\alpha}(t)$ for restriction of $\zeta_{j}$ .
+
+Let $\rho_{\alpha}$ be the coordinate expression of $\operatorname{pr}_{x}\circ p\circ q$ on such an orthant. Since $x_{i}$ divides $h$ , the algebraic divisor of its pullback is supported on $\mathbf{D}$ . Factoring along the local equations of this SNC divisor gives
+
+(6.10)
+
+$\rho_{\alpha,i}(t)=u_{\alpha i}(t)\prod_{q}t_{q}^{a_{\alpha qi}},\qquad a_{\alpha qi}\in\mathbb{Z}_{\geq 0},\quad 1\leq i\leq r.$
+
+The units $u_{\alpha i}$ are smooth and nonvanishing on a neighbourhood of the closed cube, and positive there after shrinking that neighbourhood, since $\rho_{\alpha,i}>0$ on the open cube. Thus
+
+$\prod_{i=1}^{r}\rho_{\alpha,i}(t)^{s_{i}}=\prod_{i=1}^{r}u_{\alpha i}(t)^{s_{i}}\prod_{q}t_{q}^{\langle a_{\alpha q},s\rangle},\qquad a_{\alpha q}=(a_{\alpha q1},\ldots,a_{\alpha qr}).$
+
+The map $\rho_{\alpha}$ and the pullback $\widetilde{m}_{\alpha}$ of $u+iv$ are smooth on a neighbourhood of the closed cube. On the open cube $\rho_{\alpha}$ is a diffeomorphism onto its image, $|J_{\alpha}|=\varepsilon_{\alpha}J_{\alpha}$ , with $\varepsilon_{\alpha}\in\{\pm 1\},J_{\alpha}=\det D\rho_{\alpha}$ .
+
+Change of variables gives, initially for $\Re s_{i}>0$ ,
+
+(6.11)
+
+$\langle K_{s},\varphi\rangle=\sum_{\alpha}\int_{(0,1)^{n}}A_{\alpha}(t;s,\varphi)\prod_{q}t_{q}^{\langle a_{\alpha q},s\rangle}\,\mathrm{d}t,$
+
+where
+
+$A_{\alpha}(t;s,\varphi)=\zeta_{\alpha}(t)\widetilde{m}_{\alpha}(t)\varepsilon_{\alpha}J_{\alpha}(t)\prod_{i=1}^{r}u_{\alpha i}(t)^{s_{i}}\varphi(\rho_{\alpha}(t)),$
+
+which are smooth on the closed cube, entire in $s$ , continuous and linear in $\varphi\in C^{\infty}(\mathbb{R}^{n})$ .
+
+Continuation and Schwartz estimates.
+Lemma 6.6 applied to (6.11) gives the meromorphic continuation of $K_{s}$ , with the locally finite set of candidate poles (6.2) arising from the nonzero vectors $a_{\alpha q}$ . For each compact set $K$ of $s$ variable, it gives a common polynomial $H_{K}$ , independent of $\varphi$ , such that $U_{s}=H_{K}(s)K_{s}$ is holomorphic near $K$ . Also
+
+$\sup_{s\in K}|\langle U_{s},\varphi\rangle|\leq C_{K}\max_{|\eta|\leq M}\sup_{x\in[0,1]^{n}}|\partial_{x}^{\eta}\varphi(x)|,$
+
+with $M$ and $C_{K}$ independent of $\varphi$ .
+
+Define $(H_{K}(s)T(s)\Phi)(b)=\langle U_{s},\Phi(b,\cdot)\rangle$ . For affine $B$ , apply the preceding estimate to $P_{b}\Phi(b,\cdot)$ , where $P$ is any Nash differential operator on $B$ . Since $P_{b}$ commutes with $U_{s}$ , we obtain
+
+$\sup_{s\in K,\ b\in B}|P_{b}(H_{K}(s)T(s)\Phi)(b)|\leq C_{K}\max_{|\eta|\leq M}\sup_{b\in B,\ x\in[0,1]^{n}}|P_{b}\partial_{x}^{\eta}\Phi(b,x)|.$
+
+These seminorms give (6.3); a finite affine Nash cover and a tempered partition of unity [2, Theorem 5.2.1] give the estimate for general $B$ . The estimates, uniform on compact sets of $s$ variable, give Cauchy bounds for the power series coefficients in every Schwartz seminorm and hence $\mathcal{S}(B)$ -valued holomorphy.
+∎
+
+7. The zero-order extension at good parameters
+
+Throughout this section $\lambda$ is good. We glue the local regularized pairings into a distribution on $\tilde{Z}_{w}$ , push it forward to $X$ , and obtain $\mathsf{E}_{0,w,\lambda}$ (Section 7.1). Proposition 7.3 shows that $\mathsf{E}_{0,w,\lambda}$ is $\mathfrak{n}$ -equivariant, and Proposition 7.4 that it restricts to the pushforward from $O_{w}$ . With Proposition 3.10, these give Theorem C at good parameters (Theorem 7.5).
+
+7.1. Gluing
+
+Fix $\gamma$ and a localized input $u_{\gamma}$ as in Definition 6.5. Formula (6.9) defines a distribution in $\mathcal{S}^{\prime}(B_{\gamma}\times V_{x},p_{Z}^{*}\mathcal{E}_{\lambda})$ independent of the choice of basis of $\mathcal{P}_{k}(F_{w})$ . We first glue over the fibre.
+
+Lemma 7.1 (independence of the chart).
+
+Fix $\gamma$ and two adapted charts
+
+$(\mathbf{C}_{v},\mathbf{V}_{x},V_{x},\boldsymbol{\phi}_{x})\quad\text{and}\quad(\mathbf{C}_{v^{\prime}},\mathbf{V}_{x^{\prime}},V_{x^{\prime}},\boldsymbol{\phi}_{x^{\prime}}).$
+
+For every $\Phi\in\mathcal{S}(B_{\gamma}\times(V_{x}\cap V_{x^{\prime}}),p_{Z}^{*}\mathcal{E}_{\lambda})$ , we have
+
+$\Bigl\langle\int^{\lambda,\gamma,v}u_{\gamma},\Phi\Bigr\rangle=\Bigl\langle\int^{\lambda,\gamma,v^{\prime}}u_{\gamma},\Phi\Bigr\rangle.$
+
+Proof.
+
+Write $\rho=\rho_{\sigma,\lambda}$ . By (5.3) and (5.5),
+
+$\epsilon_{\gamma,v}=\epsilon_{\gamma,v^{\prime}}\rho(R^{\gamma,v^{\prime}}_{\gamma,v}),\qquad A_{v}=A_{v^{\prime}}\rho(R^{\gamma,v^{\prime}}_{\gamma,v}).$
+
+Thus, if $\Phi=\epsilon_{\gamma,v}\boldsymbol{\Phi}=\epsilon_{\gamma,v^{\prime}}\boldsymbol{\Phi}^{\prime}$ , then
+
+$\boldsymbol{\Phi}^{\prime}=\rho(R^{\gamma,v^{\prime}}_{\gamma,v})\boldsymbol{\Phi},\qquad A_{v^{\prime}}\boldsymbol{\Phi}^{\prime}=A_{v}\boldsymbol{\Phi}.$
+
+Hence the unregularized vector integrands agree. It remains to compare the regularizing factors. Locally on an overlap, the equations of the same components satisfy $\phi^{\prime}_{l}=a_{l}\phi_{l}$ with nowhere vanishing regular units $a_{l}$ . Near $z=0$ write
+
+$\prod_{l}|a_{l}|^{z_{l}}=1+\sum_{l}z_{l}\,h_{l}(z,y).$
+
+After localizing a test section inside the overlap, the functions $h_{l}$ are smooth up to the boundary and holomorphic in $z$ , with locally uniform bounds for their derivatives. Inserting them changes only the smooth amplitude in the monomial model, so the integrals below are holomorphic at $z=0$ , as $\lambda$ is good. For each $p$ , the difference between the two regularizations is therefore
+
+$\sum_{l}\Bigl\langle\mathbf{u}_{p},\Bigl[z_{l}\int_{V_{x}\cap V_{x^{\prime}}\cap F_{w}}A_{v}\boldsymbol{\Phi}\,h_{l}(z,y)\,\omega_{p}\prod_{l^{\prime}}|\phi_{l^{\prime}}|^{z_{l^{\prime}}}\Bigr]_{z=0}\Bigr\rangle=0.$
+
+∎
+
+Thus the local values $\int^{\lambda,\gamma,v}u_{\gamma}$ glue to
+$\int^{\lambda,\gamma}u_{\gamma}\in\mathcal{S}^{\prime}\bigl(\tilde{Z}_{w}|_{B_{\gamma}},p_{Z}^{*}\mathcal{E}_{\lambda}\bigr)$ ,
+supported over $K_{\gamma}$ .
+
+We now return to the full input $u=\sum_{\gamma}u_{\gamma}$ . Using the functions $\eta_{\gamma}$ of Lemma 3.14, which equal one near $K_{\gamma}$ , are supported in $B_{\gamma}$ , and are pulled back from the base of $\tilde{Z}_{w}$ , we define
+
+(7.1)
+
+$\Bigl\langle\int^{\lambda}u,\Psi\Bigr\rangle=\sum_{\gamma}\Bigl\langle\int^{\lambda,\gamma}u_{\gamma},(\eta_{\gamma}\Psi)|_{\tilde{Z}_{w}|_{B_{\gamma}}}\Bigr\rangle.$
+
+This defines a distribution $\int^{\lambda}u\in\mathcal{S}^{\prime}(\tilde{Z}_{w},p_{Z}^{*}\mathcal{E}_{\lambda})$ .
+
+To obtain a distribution on $X$ , we use the proper map $p_{Z}:\tilde{Z}_{w}\to X$ , whose image is $\overline{O_{w}}$ by (5.2). Proper pullback of Schwartz functions [11, Theorem 1.2.4(ii)], applied in local tempered frames, gives a continuous map
+
+$p_{Z}^{*}:\mathcal{S}(X,\mathcal{E}_{\lambda})\longrightarrow\mathcal{S}(\tilde{Z}_{w},p_{Z}^{*}\mathcal{E}_{\lambda}).$
+
+Its strong transpose defines the proper pushforward of tempered distributions, and we put
+
+(7.2)
+
+$\displaystyle\mathsf{E}_{0,w,\lambda}(u)$
+$\displaystyle=(p_{Z})_{*}\Bigl(\int^{\lambda}u\Bigr)\in\mathcal{S}^{\prime}_{\overline{O_{w}}}(X,\mathcal{E}_{\lambda}),$
+
+$\displaystyle\langle\mathsf{E}_{0,w,\lambda}(u),\phi\rangle$
+$\displaystyle=\Bigl\langle\int^{\lambda}u,p_{Z}^{*}\phi\Bigr\rangle.$
+
+7.2. Equivariance
+
+For $\xi\in\mathfrak{n}$ , recall from Lemma 4.1 the scalar action in the product chart,
+
+$(\xi^{\star}f)(b,y)=\frac{\mathrm{d}}{\mathrm{d}t}\Big|_{t=0}f\bigl(b,\exp(-t\operatorname{Ad}(s_{\gamma}(b)^{-1})\xi)\cdot y\bigr);$
+
+it differentiates only in the fibre variable. We first express the infinitesimal action in the frames $\epsilon_{\gamma,v}$ .
+
+Lemma 7.2 (action in the resolution frames).
+
+Let $\Phi=\epsilon_{\gamma,v}\boldsymbol{\Phi}$ , and write $[\Psi]_{\epsilon}$ for the coefficient column of a section $\Psi$ in this frame. On $B_{\gamma}\times C_{v}^{\circ}$ ,
+
+$[\xi\Phi]_{\epsilon}=A_{v}^{-1}\xi^{\star}(A_{v}\boldsymbol{\Phi}),\qquad[\xi^{t}\Phi]_{\epsilon}=-A_{v}^{-1}\xi^{\star}(A_{v}\boldsymbol{\Phi}),$
+
+where $\xi^{\star}$ acts componentwise on columns.
+
+Proof.
+
+The orbit frame is $N$ -invariant (Lemma 4.1) and $\epsilon_{\gamma,v}=\tau_{\gamma}A_{v}$ by (5.5). Hence
+
+$\xi\Phi=\xi(\tau_{\gamma}A_{v}\boldsymbol{\Phi})=\tau_{\gamma}\xi^{\star}(A_{v}\boldsymbol{\Phi})=\epsilon_{\gamma,v}A_{v}^{-1}\xi^{\star}(A_{v}\boldsymbol{\Phi}).$
+
+∎
+
+Proposition 7.3 (equivariance).
+
+For good $\lambda$ , the zero-order extension map $\mathsf{E}_{0,w,\lambda}$ is $\mathfrak{n}$ -equivariant and continuous on each fixed $I_{N}^{k}$ -stage. In particular, for every $k\geq 0$ it gives maps
+
+$\mathsf{E}^{k}_{0,w,\lambda}:\mathcal{S}^{\prime}(O_{w},\mathcal{E}_{\lambda})^{I_{N}^{k}}\to\mathcal{S}^{\prime}_{\overline{O_{w}}}(X,\mathcal{E}_{\lambda})^{I_{N}^{k}},$
+
+which are compatible as $k$ grows.
+
+Proof.
+
+For continuity on a fixed $I_{N}^{k}$ -stage: by (6.3), the regularized fibre operators at $z=0$ are continuous on test sections; and their strong transposes, the finite localizations and $(p_{Z})_{*}$ are continuous. Their composite is $\mathsf{E}_{0,w,\lambda}$ .
+
+We differentiate the regularizing factors. It suffices to consider one localized input $u_{\gamma}=\tau_{\gamma}^{\vee}\sum_{p}(\mathbf{u}_{p}\otimes\omega_{p})$ and a Schwartz test section $\Phi=\epsilon_{\gamma,v}\boldsymbol{\Phi}\in\mathcal{S}(B_{\gamma}\times V_{x},p_{Z}^{*}\mathcal{E}_{\lambda})$ in an adapted chart. Since $\mathbf{U}$ is connected, it preserves each boundary component, so its algebraic vector fields preserve the local ideals $(\phi_{l})$ . Hence
+$\frac{\xi^{\star}\phi_{l}}{\phi_{l}}$
+extends across $D_{l}$ as a regular function of the fibre coordinates, with Nash dependence on $b$ .
+
+Take $\Re z_{l}$ large enough to justify integration by parts, and then continue the resulting identity meromorphically. We compute
+
+(7.3)
+
+$\displaystyle\Bigl\langle\int^{\lambda,\gamma}(\xi u_{\gamma}),\Phi\Bigr\rangle$
+$\displaystyle=-\sum_{p}\Bigl\langle\mathbf{u}_{p},\Bigl[\int_{V_{x}\cap F_{w}}\xi^{\star}\Bigl(A_{v}\boldsymbol{\Phi}\prod_{l}|\phi_{l}|^{z_{l}}\Bigr)\omega_{p}\Bigr]_{z=0}\Bigr\rangle$
+
+$\displaystyle=-\sum_{p}\Bigl\langle\mathbf{u}_{p},\Bigl[\int_{V_{x}\cap F_{w}}\xi^{\star}(A_{v}\boldsymbol{\Phi})\,\omega_{p}\prod_{l}|\phi_{l}|^{z_{l}}\Bigr]_{z=0}\Bigr\rangle$
+
+$\displaystyle-\sum_{p,l}\Bigl\langle\mathbf{u}_{p},\Bigl[z_{l}\int_{V_{x}\cap F_{w}}A_{v}\boldsymbol{\Phi}\,\frac{\xi^{\star}\phi_{l}}{\phi_{l}}\,\omega_{p}\prod_{l^{\prime}}|\phi_{l^{\prime}}|^{z_{l^{\prime}}}\Bigr]_{z=0}\Bigr\rangle.$
+
+The last term is zero since $\lambda$ is good, the integral is holomorphic at $z=0$ , and it is multiplied by $z_{l}$ . Lemma 7.2 gives
+
+$A_{v}[\xi^{t}\Phi]_{\epsilon}=-\xi^{\star}(A_{v}\boldsymbol{\Phi}),$
+
+and hence
+
+$\Bigl\langle\int^{\lambda,\gamma}(\xi u_{\gamma}),\Phi\Bigr\rangle=\Bigl\langle\int^{\lambda,\gamma}u_{\gamma},\xi^{t}\Phi\Bigr\rangle.$
+
+The chartwise equalities give infinitesimal equivariance on $\tilde{Z}_{w}|_{B_{\gamma}}$ . Both the input partition $\beta_{\gamma}$ and the extension cutoff $\eta_{\gamma}$ depend only on the base, so they commute with $\xi$ . Summing over $\gamma$ and using the $N$ -equivariance of $p_{Z}$ , we obtain
+
+$\mathsf{E}_{0,w,\lambda}(\xi u)=\xi\,\mathsf{E}_{0,w,\lambda}(u).$
+
+∎
+
+7.3. Restriction to the orbit
+
+Proposition 7.4.
+
+Let $i:O_{w}\hookrightarrow\mathcal{U}_{w}$ be the closed embedding and $r^{X}_{w}$ the restriction from $X$ to $\mathcal{U}_{w}$ . Then
+
+$r^{X}_{w}\circ\mathsf{E}^{k}_{0,w,\lambda}=i_{*}\qquad\text{on }\ \mathcal{S}^{\prime}(O_{w},\mathcal{E}_{\lambda})^{I_{N}^{k}}.$
+
+Proof.
+
+Let $\phi\in\mathcal{S}(\mathcal{U}_{w},\mathcal{E}_{\lambda})$ and let $\widetilde{\phi}$ be its extension by zero to $X$ . By rapid decay of $i^{*}\phi$ , evaluation of the local regularized integrals at $z=0$ is ordinary integration. We obtain
+
+$\displaystyle\langle r_{w}^{X}\mathsf{E}_{0,w,\lambda}(u),\phi\rangle=\Bigl\langle\int^{\lambda}u,p_{Z}^{*}\widetilde{\phi}\Bigr\rangle=\sum_{\gamma}\langle u_{\gamma},i^{*}\phi\rangle=\langle i_{*}u,\phi\rangle.$
+
+∎
+
+7.4. Theorem C at good parameters
+
+Theorem 7.5.
+
+Let $\lambda$ be good. Then $\mathsf{E}_{0}=\mathsf{E}_{0,w,\lambda}$ satisfies the hypotheses of Proposition 3.10, and the resulting map $\mathsf{E}_{w,\lambda}:=\mathsf{E}_{w,V_{\sigma,\lambda}}$ is a linear section of the restriction map
+
+$\mathcal{S}^{\prime}_{\overline{O_{w}}}(X,\mathcal{E}_{\lambda})^{[\mathfrak{n}]}\to\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{\lambda})^{[\mathfrak{n}]}.$
+
+In particular, Theorem C holds for $O_{w}$ at $\lambda$ , for every Nash open subset $U_{w}$ in which $O_{w}$ is closed.
+
+Proof.
+
+By Propositions 7.3 and 7.4, $\mathsf{E}_{0,w,\lambda}$ maps $\mathcal{S}^{\prime}(O_{w},\mathcal{E}_{\lambda})^{[\mathfrak{n}]}$ to $\mathcal{S}^{\prime}_{\overline{O_{w}}}(X,\mathcal{E}_{\lambda})^{[\mathfrak{n}]}$ and satisfies $r^{X}_{w}\circ\mathsf{E}_{0,w,\lambda}=i_{*}$ . Proposition 3.10 gives the linear section. Since the image of $\mathsf{E}_{w,\lambda}$ is supported in $\overline{O_{w}}$ , Lemma 2.2 transfers the conclusion to any $U_{w}$ in which $O_{w}$ is closed.
+∎
+
+8. Bad parameters
+
+We complete the proof of Theorem C by the deformation and pole-removal argument of [1, Lemmas 4.5–4.6].
+
+8.1. Meromorphic deformation
+
+Fix $\lambda_{0}\in\mathfrak{a}_{0,\mathbb{C}}^{*}$ . By Remark 6.4, the line $\lambda(\tau)=\lambda_{0}+\tau\nu_{0}$ consists of good parameters for every $Q$ -orbit when $0<|\tau|<\epsilon$ , for some $\epsilon>0$ . Use the compact picture
+
+$C_{\lambda}:\mathcal{E}_{K}=K\times^{M_{0}}V_{\sigma}\xrightarrow{\sim}\mathcal{E}_{\lambda},\qquad[k,v]\longmapsto[k,v].$
+
+For any Nash open $U\subset X$ , holomorphy and Laurent expansions below are understood after transport by $C_{\lambda(\tau)}^{*}$ to the fixed strong dual $\mathcal{S}^{\prime}(U,\mathcal{E}_{K})$ ; finite pole order means that multiplication by some $\tau^{p}$ gives a holomorphic family. A family is uniformly $I_{N}$ -finite if one power of $I_{N}$ annihilates it for all parameters under consideration.
+
+We recall the parameter dependence in this picture. For the dual orbit frame of (4.1), with $g=g_{\gamma}(b,f)$ and $H(g)=\log a(g)$ ,
+
+(8.1)
+
+$C_{\lambda}^{*}\tau_{\gamma,\lambda}^{\vee}=e^{-\lambda(H(g))}[\kappa(g),\mathbf{e}^{\vee}]_{K}.$
+
+The frame changes in (8.1) act holomorphically on Schwartz spaces and their strong duals. The transported action $A_{D}(\tau)$ of $D\in\mathcal{U}(\mathfrak{g}_{\mathbb{C}})$ also depends holomorphically on $\tau$ , by the compact-picture calculation in [1, p. 444].
+
+Proposition 8.1 (meromorphic deformation).
+
+For every $u_{0}\in\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{\lambda_{0}})^{[\mathfrak{n}]}$ there is a holomorphic family $u(\tau)\in\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{\lambda(\tau)})$ with $u(0)=u_{0}$ and a meromorphic family $S(\tau)\in\mathcal{S}^{\prime}(X,\mathcal{E}_{\lambda(\tau)})$ of finite pole order at $0$ such that
+
+$S(\tau)|_{\mathcal{U}_{w}}=u(\tau),\qquad\operatorname{supp}S(\tau)\subset\overline{O_{w}}.$
+
+Both families are uniformly $I_{N}$ -finite.
+
+Proof.
+
+By Lemma 3.1, $u_{0}$ has finite normal order $r$ . Remark 3.15 and Proposition 4.2 give a finite presentation
+
+$u_{0}=\sum_{\gamma,i}D_{\gamma i}\widetilde{v_{\gamma i}(0)},\qquad v_{\gamma i}(0)=\tau_{\gamma,\lambda_{0}}^{\vee}\mathbf{v}_{\gamma i},\qquad\mathbf{v}_{\gamma i}\in\bigl(\mathcal{S}^{\prime}(B_{\gamma})\otimes\mathcal{P}_{k}(F_{w})\bigr)^{d},$
+
+where $D_{\gamma i}\in\mathcal{U}_{\leq r}(\mathfrak{g}_{\mathbb{C}})$ , the coefficient columns are supported in $C_{\gamma}$ , and the tilde denotes the fixed support extension of Lemma 3.14. Keep these columns fixed and put
+
+$v_{\gamma i}(\tau)=\tau_{\gamma,\lambda(\tau)}^{\vee}\mathbf{v}_{\gamma i},\qquad u(\tau)=\sum_{\gamma,i}D_{\gamma i}\widetilde{v_{\gamma i}(\tau)}.$
+
+For $0<|\tau|<\epsilon$ , define
+
+$S(\tau)=\sum_{\gamma,i}D_{\gamma i}\mathsf{E}_{0,w,\lambda(\tau)}\bigl(\widetilde{v_{\gamma i}(\tau)}\bigr).$
+
+The family $u(\tau)$ is holomorphic by (8.1). The orbit frames are $N$ -invariant (Lemma 4.1), and Proposition 7.3 preserves the annihilating power $I_{N}^{k}$ of the coefficients. Lemma 2.3 therefore annihilates both families by $I_{N}^{k+b_{r}-1}$ . Proposition 7.4 gives the restriction identity, and the extension construction gives the support assertion.
+
+It remains to prove that $S(\tau)$ has finite pole order. Localize each $\widetilde{v_{\gamma i}(\tau)}$ using the fixed cutoffs in Definition 6.5; write $\gamma^{\prime}$ for the chart index in this second localization. These localizations and the changes of orbit frame preserve $I_{N}^{k}$ -annihilation. By Proposition 4.2, the resulting coefficient columns lie in $\mathcal{S}^{\prime}(B_{\gamma^{\prime}})\otimes\mathcal{P}_{k}(F_{w})\otimes V_{\sigma}^{*}$ . In a fixed basis of $\mathcal{P}_{k}(F_{w})$ , (6.9) gives a finite sum
+
+$\bigl\langle C_{\lambda(\tau)}^{*}S(\tau),\Phi\bigr\rangle=\sum_{j}\bigl\langle\mathbf{b}_{j}(\tau),J_{\omega_{j}}\bigl(0,\lambda(\tau);L_{j}(\tau)\Phi\bigr)\bigr\rangle,\qquad\Phi\in\mathcal{S}(X,\mathcal{E}_{K}).$
+
+Here $j$ collects the chart, coefficient and differential-operator indices, with base-chart index $\gamma^{\prime}_{j}$ ; $\mathbf{b}_{j}(\tau)\in\mathcal{S}^{\prime}(B_{\gamma^{\prime}_{j}})^{d}$ is holomorphic and $\omega_{j}\in\mathcal{P}_{k}(F_{w})$ is fixed. For a term coming from $D_{\gamma i}$ , the test-section map has the form
+
+$L_{j}(\tau)\Phi=\Bigl[\chi_{j}\,p_{Z}^{*}\bigl(D_{\gamma i}^{t}(C_{\lambda(\tau)}\Phi)\bigr)\Bigr]_{\epsilon_{\gamma^{\prime}_{j},v_{j}}}.$
+
+Here $\chi_{j}$ collects the fixed cutoffs, and the brackets denote the coefficient column in the resolution frame at $\lambda(\tau)$ on $B_{\gamma^{\prime}_{j}}\times V_{x_{j}}$ . Thus $L_{j}(\tau):\mathcal{S}(X,\mathcal{E}_{K})\to\mathcal{S}(B_{\gamma^{\prime}_{j}}\times V_{x_{j}})^{d}$ is a holomorphic family of continuous maps.
+
+For each term, Theorem 6.1 supplies a finite product $H_{j}(z,\tau)$ of factors
+
+$\langle a_{\nu},z\rangle+\ell_{\nu}(\lambda(\tau))+N,\qquad N\in\mathbb{Z},$
+
+which clears its poles near $(z,\tau)=(0,0)$ , independently of $\Phi$ ; here $z$ is the regularizing variable for the corresponding chart. At $z=0$ , each factor is $\ell_{\nu}(\lambda_{0})+N+\tau\ell_{\nu}(\nu_{0})$ . By Remark 6.4, its coefficient of $\tau$ is nonzero. Consequently, after shrinking the parameter neighbourhood,
+
+$H(\tau):=\prod_{j}H_{j}(0,\tau)=\tau^{p}h(\tau),\qquad h(0)\neq 0.$
+
+This gives holomorphy of $\tau^{p}C_{\lambda(\tau)}^{*}S(\tau)$ .
+∎
+
+8.2. Pole removal and completion of the proof
+
+Proposition 8.2 (holomorphic extension).
+
+Put $X_{w}^{\circ}=X\setminus(\overline{O_{w}}\setminus O_{w})$ . For every $u_{0}\in\mathcal{S}^{\prime}_{O_{w}}(X_{w}^{\circ},\mathcal{E}_{\lambda_{0}})^{[\mathfrak{n}]}$ , there is, near $\tau=0$ , a holomorphic, uniformly $I_{N}$ -finite family
+
+$F(\tau)\in\mathcal{S}^{\prime}_{\overline{O_{w}}}(X,\mathcal{E}_{\lambda(\tau)}),\qquad F(0)|_{X_{w}^{\circ}}=u_{0}.$
+
+Proof.
+
+We follow the induction in the proof of [1, Lemma 4.6, p. 445]. Choose a filtration
+
+$\varnothing=Z_{0}\subset Z_{1}\subset\cdots\subset Z_{m}=\overline{O_{w}}$
+
+by closed unions of $Q$ -orbits, with $O_{j}=Z_{j}\setminus Z_{j-1}$ a single orbit and $O_{m}=O_{w}$ . Along this filtration we also prove that every $v_{0}\in\mathcal{S}^{\prime}_{Z_{j}}(X,\mathcal{E}_{\lambda_{0}})^{[\mathfrak{n}]}$ admits a holomorphic, uniformly $I_{N}$ -finite family $v(\tau)$ supported in $Z_{j}$ , with $v(0)=v_{0}$ . This assertion is trivial for $Z_{0}$ .
+
+Assume the assertion for $Z_{j-1}$ and put $V_{j}=X\setminus Z_{j-1}$ . For $u_{0}\in\mathcal{S}^{\prime}_{O_{j}}(V_{j},\mathcal{E}_{\lambda_{0}})^{[\mathfrak{n}]}$ , Proposition 8.1 and Lemma 2.2 give a uniformly $I_{N}$ -finite meromorphic family $S(\tau)$ supported in $Z_{j}$ , whose restriction to $V_{j}$ is holomorphic and takes the value $u_{0}$ at $0$ . If it has a pole, write in the fixed compact picture
+
+$C_{\lambda(\tau)}^{*}S(\tau)=\sum_{q=-p}^{\infty}\tau^{q}S_{q},\qquad p>0.$
+
+Holomorphy on $V_{j}$ gives $\operatorname{supp}S_{-p}\subset Z_{j-1}$ . If $I_{N}^{k}S(\tau)=0$ , the lowest Laurent coefficient of $A_{D}(\tau)C_{\lambda(\tau)}^{*}S(\tau)=0$ gives
+
+$A_{D}(0)S_{-p}=0\qquad(D\in I_{N}^{k}).$
+
+By the inductive hypothesis, there is a holomorphic, uniformly $I_{N}$ -finite family $L(\tau)$ supported in $Z_{j-1}$ , with $C_{\lambda_{0}}^{*}L(0)=S_{-p}$ . Thus
+
+$S(\tau)-\tau^{-p}L(\tau)$
+
+has smaller pole order and the same restriction to $V_{j}$ . Repeating finitely many times gives a holomorphic family $F(\tau)$ supported in $Z_{j}$ , with $F(0)|_{V_{j}}=u_{0}$ . At each subtraction, a common annihilating power of $I_{N}$ is obtained by taking the larger of the two exponents, so $F(\tau)$ remains uniformly $I_{N}$ -finite.
+
+To complete the induction, take $v_{0}\in\mathcal{S}^{\prime}_{Z_{j}}(X,\mathcal{E}_{\lambda_{0}})^{[\mathfrak{n}]}$ and apply this construction to $v_{0}|_{V_{j}}$ . The difference $v_{0}-F(0)$ is supported in $Z_{j-1}$ . By induction it has a holomorphic, uniformly $I_{N}$ -finite deformation supported there; adding this deformation to $F(\tau)$ proves the assertion for $Z_{j}$ .
+
+Taking $j=m$ gives the required family, since $V_{m}=X_{w}^{\circ}$ .
+∎
+
+Proof of Theorem C.
+
+Evaluation at $\tau=0$ in Proposition 8.2 gives an $I_{N}$ -finite extension supported in $\overline{O_{w}}$ . Lemma 2.2 transfers this conclusion to any neighbourhood in which $O_{w}$ is closed, proving Theorem C at $\lambda_{0}$ .
+∎
+
+9. General parabolic subgroups
+
+We now prove Theorem A. We may assume that $P=L_{P}U_{P}$ and $Q=LN$ are standard, and put $X=G/P$ . For $E\in\mathrm{CW}(G)$ , write
+
+$\mathrm{CJ}^{\infty}_{N}(E)=\varprojlim_{k}E/\overline{I_{N}^{k}E},$
+
+where the closures are taken in the Fréchet topology and the limit carries the projective limit topology. We use the same notation for Levi subgroups and their parabolic unipotent radicals.
+
+For $F\in\mathrm{CW}(L_{P})$ , denote its action by
+$\sigma_{F}$ . Put
+
+$J_{W}(F)=\mathcal{S}^{\prime}(W,\mathcal{E}_{F})^{[\mathfrak{n}]},\qquad\mathcal{E}_{F}=G\times^{P}F$
+
+for every $Q$ -stable Nash open subset $W\subset X$ .
+
+9.1. Reduction to coefficient lifting
+
+We reduce Theorem A(i) to coefficient lifting with support on an orbit. First, induction on the length of $F$ reduces the assertion to irreducible coefficients. For reducible $F$ , choose an irreducible subrepresentation $F_{1}\subset F$ . Exactness of parabolic induction and strict exactness of the smooth Casselman–Jacquet functor [10, Theorem 14.3] give, by continuous duality, the upper exact row in
+
+${\lx@inpgf@ignorespaces 0}$ ${\lx@inpgf@ignorespaces J_{X}(F/F_{1})}$ ${\lx@inpgf@ignorespaces J_{X}(F)}$ ${\lx@inpgf@ignorespaces J_{X}(F_{1})}$ ${\lx@inpgf@ignorespaces 0}$ ${\lx@inpgf@ignorespaces 0}$ ${\lx@inpgf@ignorespaces J_{W}(F/F_{1})}$ ${\lx@inpgf@ignorespaces J_{W}(F)}$ ${\lx@inpgf@ignorespaces J_{W}(F_{1}).}$ $\scriptstyle{\lx@inpgf@ignorespaces\mathrm{res}}$ $\scriptstyle{\lx@inpgf@ignorespaces\mathrm{res}}$ $\scriptstyle{\lx@inpgf@ignorespaces\mathrm{res}}$
+
+The lower row is left exact, and the outer vertical maps are surjective by induction, so the middle map is surjective.
+
+Now suppose that $F$ is irreducible. Put $P_{0,P}=P_{0}\cap L_{P}$ , $X_{0}=G/P_{0}$ , and let $p:X_{0}\to X$ be the projection. Casselman’s subrepresentation theorem gives a closed embedding
+
+$j:F\hookrightarrow\Pi_{\rho}:=\operatorname{Ind}_{P_{0,P}}^{L_{P}}\rho,\qquad\rho=\eta\otimes e^{\mu},$
+
+with $\eta$ a finite-dimensional representation of $M_{0}$ [7, Corollary 5.7]. Write $j_{W}^{\prime}:J_{W}(\Pi_{\rho})\to J_{W}(F)$ for the induced map, and put $\mathcal{F}_{\rho}=G\times^{P_{0}}\rho$ . All inductions are unnormalized. Induction in stages gives the topological isomorphism
+
+(9.1)
+
+$\mathcal{S}(W,\mathcal{E}_{\Pi_{\rho}})\simeq\mathcal{S}(p^{-1}W,\mathcal{F}_{\rho}).$
+
+It commutes with restriction and the $\mathfrak{n}$ -action, giving the diagram
+
+(9.2)
+
+${\lx@inpgf@ignorespaces\mathcal{S}^{\prime}(X_{0},\mathcal{F}_{\rho})^{[\mathfrak{n}]}}$ ${\lx@inpgf@ignorespaces J_{X}(\Pi_{\rho})}$ ${\lx@inpgf@ignorespaces J_{X}(F)}$ ${\lx@inpgf@ignorespaces\mathcal{S}^{\prime}(p^{-1}W,\mathcal{F}_{\rho})^{[\mathfrak{n}]}}$ ${\lx@inpgf@ignorespaces J_{W}(\Pi_{\rho})}$ ${\lx@inpgf@ignorespaces J_{W}(F).}$ $\scriptstyle{\lx@inpgf@ignorespaces\sim}$ $\scriptstyle{\lx@inpgf@ignorespaces\mathrm{res}}$ $\scriptstyle{\lx@inpgf@ignorespaces j_{X}^{\prime}}$ $\scriptstyle{\lx@inpgf@ignorespaces\mathrm{res}}$ $\scriptstyle{\lx@inpgf@ignorespaces\mathrm{res}}$ $\scriptstyle{\lx@inpgf@ignorespaces\sim}$ $\scriptstyle{\lx@inpgf@ignorespaces j_{W}^{\prime}}$
+
+The left vertical map is surjective by Theorem B, so $\Pi_{\rho}$ has the extension property for every $Q$ -stable Nash open subset of $X$ . It therefore suffices to prove that $j_{W}^{\prime}$ is surjective.
+
+Induct on the number of $Q$ -orbits in $W$ , the empty case being immediate. Choose an orbit $O$ closed in $W$ , put $W^{\prime}=W\setminus O$ , and consider
+
+${\lx@inpgf@ignorespaces J_{X}(\Pi_{\rho})}$ ${\lx@inpgf@ignorespaces J_{X}(F)}$ ${\lx@inpgf@ignorespaces J_{W}(\Pi_{\rho})}$ ${\lx@inpgf@ignorespaces J_{W}(F)}$ ${\lx@inpgf@ignorespaces J_{W^{\prime}}(\Pi_{\rho})}$ ${\lx@inpgf@ignorespaces J_{W^{\prime}}(F).}$ $\scriptstyle{\lx@inpgf@ignorespaces j_{X}^{\prime}}$ $\scriptstyle{\lx@inpgf@ignorespaces\mathrm{res}}$ $\scriptstyle{\lx@inpgf@ignorespaces\mathrm{res}}$ $\scriptstyle{\lx@inpgf@ignorespaces j_{W}^{\prime}}$ $\scriptstyle{\lx@inpgf@ignorespaces\mathrm{res}}$ $\scriptstyle{\lx@inpgf@ignorespaces\mathrm{res}}$ $\scriptstyle{\lx@inpgf@ignorespaces j_{W^{\prime}}^{\prime}}$
+
+For $T\in J_{W}(F)$ , lift $T|_{W^{\prime}}$ through the bottom map by induction and extend the lift to $S\in J_{X}(\Pi_{\rho})$ . The difference $T-j_{W}^{\prime}(S|_{W})$ is supported in $O$ . Lifting this difference and adding the lift to $S|_{W}$ completes the induction. Thus the remaining assertion is the following, and the proof is given in Section 9.2:
+
+Proposition 9.1 (coefficient lifting with support).
+
+Let $F_{1}\hookrightarrow F_{2}$ be a Casselman–Wallach embedding, and let $O$ be a $Q$ -orbit closed in a Nash open subset $U\subset X$ . Then
+
+$\mathcal{S}^{\prime}_{O}(U,\mathcal{E}_{F_{2}})^{[\mathfrak{n}]}\longrightarrow\mathcal{S}^{\prime}_{O}(U,\mathcal{E}_{F_{1}})^{[\mathfrak{n}]}$
+
+is surjective. A distribution of normal order at most $r$ has a lift of normal order at most $r$ .
+
+Assuming Proposition 9.1, the preceding argument proves Theorem A(i). For part (ii), let $F_{1}\hookrightarrow F_{2}$ be a Casselman–Wallach embedding and $T\in J_{W}(F_{1})$ . By part (i), extend $T$ to $\widetilde{T}\in J_{X}(F_{1})$ . Exactness of parabolic induction and strict exactness of the smooth Casselman–Jacquet functor give a lift $S\in J_{X}(F_{2})$ , whose restriction to $W$ lifts $T$ . Together with left exactness, this proves part (ii).
+
+9.2. Lifting along an orbit
+
+Fix a $Q$ -orbit $O_{w}\subset X$ . The subgroup
+
+$P_{w}=L_{P}\cap\dot{w}^{-1}Q\dot{w}$
+
+is parabolic in $L_{P}$ , with unipotent radical $V_{w}=L_{P}\cap\dot{w}^{-1}N\dot{w}$ . Put $\mathfrak{v}_{w}=\operatorname{Lie}V_{w}$ and $I_{V_{w}}=\ker(\mathcal{U}((\mathfrak{v}_{w})_{\mathbb{C}})\to\mathbb{C})$ .
+
+Next lemma is immediate by the strict exactness of $\mathrm{CJ}^{\infty}_{V_{w}}$ and nuclearity of $\mathcal{S}(B)$ .
+
+Lemma 9.2.
+
+Let $F_{1}\hookrightarrow F_{2}$ be an embedding in $\mathrm{CW}(L_{P})$ , and let $B$ be a Nash manifold on which $V_{w}$ acts trivially. Then restriction induces a surjection
+
+$\bigl(\mathcal{S}(B)\widehat{\otimes}F_{2}\bigr)^{\prime[\mathfrak{v}_{w}]}\longrightarrow\bigl(\mathcal{S}(B)\widehat{\otimes}F_{1}\bigr)^{\prime[\mathfrak{v}_{w}]}.$
+
+If $t$ is supported in a compact set $K\subset B$ , its lift may be chosen with support in any prescribed compact neighbourhood $K^{\prime}$ of $K$ in $B$ .
+
+Use the charts of Section 3.2. Recall that
+
+$N_{w}=N\cap\dot{w}P\dot{w}^{-1},\qquad V_{w}=L_{P}\cap\dot{w}^{-1}N\dot{w}.$
+
+As in Section 4.1, write points of $\Omega_{\gamma}$ as $(b,y)\in B_{\gamma}\times F_{w}$ , corresponding to $s_{\gamma}(b)y$ , and use the orbit lift
+
+$g_{\gamma}:\mathbf{B}_{\gamma}\times\mathbf{F}_{w}\longrightarrow\mathbf{G},\qquad g_{\gamma}(b,y)=s_{\gamma}(b)c_{w}(y)\dot{w}.$
+
+The map
+
+$\displaystyle\tau_{\gamma,F}:\Omega_{\gamma}\times F$
+$\displaystyle\xrightarrow{\sim}\mathcal{E}_{F}|_{\Omega_{\gamma}},$
+
+$\displaystyle((b,y),v)$
+$\displaystyle\longmapsto[g_{\gamma}(b,y),v]$
+
+is a tempered orbit trivialization [9, Section 3.3]. Writing
+$\phi(b,y)=\tau_{\gamma,F}((b,y),\boldsymbol{\phi}_{\gamma}(b,y))$ gives the topological identification
+
+$\mathcal{S}(\Omega_{\gamma},\mathcal{E}_{F})\simeq\mathcal{S}(B_{\gamma}\times F_{w})\widehat{\otimes}F,\qquad\phi\longmapsto\boldsymbol{\phi}_{\gamma}.$
+
+Let $\operatorname{pr}_{L_{P}}:P\to L_{P}$ be the Levi projection, and write
+
+$\theta:N_{w}\twoheadrightarrow V_{w},\qquad h\longmapsto\operatorname{pr}_{L_{P}}(\dot{w}^{-1}h\dot{w}).$
+
+For $n\in N$ , put $a_{b}(n)=s_{\gamma}(b)^{-1}ns_{\gamma}(b)$ and factor
+
+$a_{b}(n)^{-1}c_{w}(y)=c_{w}(y_{n}(b,y))h_{n}(b,y),\qquad y_{n}(b,y)\in F_{w},\quad h_{n}(b,y)\in N_{w}.$
+
+This factorization is regular by Remark 3.5, and $y_{n}(b,y)=a_{b}(n)^{-1}y$ . Put $c_{n}(b,y)=\theta(h_{n}(b,y))\in V_{w}$ . The natural action on the coefficient function $\boldsymbol{\phi}_{\gamma}$ is
+
+(9.3)
+
+$(n\cdot\boldsymbol{\phi}_{\gamma})(b,y)=\sigma_{F}(c_{n}(b,y))^{-1}\boldsymbol{\phi}_{\gamma}(b,y_{n}(b,y)).$
+
+Writing $\xi^{\star}$ for its differential, we obtain, for $\xi\in\mathfrak{n}$ ,
+
+$\displaystyle(\xi^{\star}\boldsymbol{\phi}_{\gamma})(b,y)$
+$\displaystyle=\frac{\mathrm{d}}{\mathrm{d}t}\Big|_{t=0}\left[\sigma_{F}(c_{\exp(t\xi)}(b,y))^{-1}\boldsymbol{\phi}_{\gamma}(b,y_{\exp(t\xi)}(b,y))\right]$
+
+$\displaystyle=(Y_{\xi}\boldsymbol{\phi}_{\gamma})(b,y)-\mathrm{d}\sigma_{F}(\dot{c}_{\xi}(b,y))\boldsymbol{\phi}_{\gamma}(b,y),$
+
+where
+
+$\displaystyle Y_{\xi}(b,y)$
+$\displaystyle=\frac{\mathrm{d}}{\mathrm{d}t}\Big|_{t=0}y_{\exp(t\xi)}(b,y)\in T_{y}F_{w},$
+
+$\displaystyle\dot{c}_{\xi}(b,y)$
+$\displaystyle=\frac{\mathrm{d}}{\mathrm{d}t}\Big|_{t=0}c_{\exp(t\xi)}(b,y)\in\mathfrak{v}_{w}.$
+
+Thus the action differentiates only in the fibre variable, with the additional coefficient action through $\sigma_{F}$ .
+
+As in Section 4.2, let $\Omega$ be a nonzero $\mathbf{U}$ -invariant algebraic top form on $\mathbf{F}_{w}$ , put $\mu=|\Omega|$ , and write $\mathcal{P}(F_{w})=\mathcal{O}(\mathbf{F}_{w})_{\mathbb{C}}\,\mu$ .
+
+Proposition 9.3 (regularity along the fibre).
+
+In the orbit trivialization $\tau_{\gamma,F}$ , there is a vector-space identification, natural in $F$ ,
+
+(9.4)
+
+$\mathcal{S}^{\prime}(\Omega_{\gamma},\mathcal{E}_{F})^{[\mathfrak{n}]}=\bigl(\mathcal{S}(B_{\gamma})\widehat{\otimes}F\bigr)^{\prime[\mathfrak{v}_{w}]}\otimes_{\mathbb{C}}\mathcal{P}(F_{w}).$
+
+Here $\otimes_{\mathbb{C}}$ is the algebraic tensor product, and the $V_{w}$ -action on the dual is induced from $F$ , with trivial action on $B_{\gamma}$ . This identification preserves support over the base.
+
+Proof.
+
+Set $H=N\cap\dot{w}U_{P}^{-}\dot{w}^{-1}$ , identified with $F_{w}$ by $c_{w}$ from Remark 3.5. For $X\in\mathfrak{n}$ , let $\mathscr{D}_{X}=(\operatorname{Ad}(s_{\gamma}(b))X)^{\star}$ . Since these operators do not differentiate $b$ , $I_{N}^{k}u=0$ if and only if all products of $k$ operators $\mathscr{D}_{X}$ annihilate $u$ .
+
+For $X\in\operatorname{Lie}H$ , substituting $n=s_{\gamma}(b)\exp(tX)s_{\gamma}(b)^{-1}$ in (9.3) gives $y_{n}=\exp(-tX)y$ and $h_{n}=1$ , since $\exp(-tX)c_{w}(y)\in H$ . Hence
+
+$\mathscr{D}_{X}\boldsymbol{\phi}_{\gamma}(b,y)=\left.\frac{\mathrm{d}}{\mathrm{d}t}\right|_{t=0}\boldsymbol{\phi}_{\gamma}(b,\exp(-tX)y)$
+
+is the natural translation action. Put $E=(\mathcal{S}(B_{\gamma})\widehat{\otimes}F)^{\prime}$ . By [1, Proposition A.4], $I_{N}^{k}u=0$ therefore gives
+
+$u\in E\otimes_{\mathbb{C}}\mathcal{P}(F_{w}).$
+
+Write $k_{v}\star$ for the action of $\operatorname{Ad}(s_{\gamma}(b))k_{v}\cdot$ in (9.3). The subgroup $\dot{w}V_{w}\dot{w}^{-1}\subset N_{w}$ normalizes $H$ and maps isomorphically onto $V_{w}$ under $\theta$ . For $k_{v}=\dot{w}v\dot{w}^{-1}$ , the factorization $k_{v}^{-1}h=(k_{v}^{-1}hk_{v})k_{v}^{-1}$ gives
+
+$k_{v}\star(\ell\otimes p\mu)=\sigma_{E}(v)\ell\otimes p(k_{v}^{-1}(\,\cdot\,)k_{v})\mu\qquad(\ell\in E,\ p\in\mathcal{O}(\mathbf{F}_{w})_{\mathbb{C}}).$
+
+Choose a finite-dimensional rational $V_{w}$ -submodule $M\subset\mathcal{P}(F_{w})$ with $u\in E\otimes M$ , and $a\geq 1$ with $I_{V_{w}}^{a}M^{*}=0$ . Since $I_{V_{w}}^{k}u=0$ for the diagonal action, Lemma 2.3(a) gives that every coefficient lies in $E^{[\mathfrak{v}_{w}]}$ . The converse inclusion is immediate.
+∎
+
+Combining Proposition 9.3 and Lemma 9.2 gives the following:
+
+Lemma 9.4.
+
+Let $F_{1}\hookrightarrow F_{2}$ be a Casselman–Wallach embedding of $L_{P}$ . Every $I_{N}$ -finite distribution on $\Omega_{\gamma}$ with coefficient $\mathcal{E}_{F_{1}}$ , supported over $K\Subset B_{\gamma}$ , has an $I_{N}$ -finite lift with coefficient $\mathcal{E}_{F_{2}}$ , supported over a compact neighbourhood of $K$ in $B_{\gamma}$ .
+
+Proof of Proposition 9.1.
+
+By Lemma 2.2, we may take $U=\mathcal{U}_{w}$ .
+
+For $T\in F_{r}\mathcal{S}^{\prime}_{O_{w}}(\mathcal{U}_{w},\mathcal{E}_{F_{1}})^{[\mathfrak{n}]}$ , Theorem 3.9 and Remark 3.15 give
+
+$T=\sum_{\gamma,i}D_{\gamma i}\widetilde{u}_{\gamma i},\qquad\deg D_{\gamma i}\leq r,$
+
+where $u_{\gamma i}\in\mathcal{S}^{\prime}(\Omega_{\gamma},\mathcal{E}_{F_{1}})^{[\mathfrak{n}]}$ has compact base support and $\widetilde{u}_{\gamma i}$ denotes extension to $O_{w}$ . Lift each $u_{\gamma i}$ by Lemma 9.4 and extend the lift to $O_{w}$ by Lemma 3.14. Applying the same $D_{\gamma i}$ and summing gives a lift of $T$ , of normal order at most $r$ . It is $I_{N}$ -finite by Lemma 2.3.
+∎
+
+References
+
+[1]
+
+N. Abe,
+Generalized Jacquet modules of parabolically induced representations,
+Publ. Res. Inst. Math. Sci. 48 (2012), no. 2, 419–473.
+
+[2]
+
+A. Aizenbud and D. Gourevitch,
+Schwartz functions on Nash manifolds,
+Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp.
+
+[3]
+
+M. F. Atiyah,
+Resolution of singularities and division of distributions,
+Comm. Pure Appl. Math. 23 (1970), no. 2, 145–150.
+
+[4]
+
+E. Bierstone and P. D. Milman,
+Semianalytic and subanalytic sets,
+Publ. Math. Inst. Hautes Études Sci. 67 (1988), 5–42.
+
+[5]
+
+J. Bochnak, M. Coste, and M.-F. Roy,
+Real Algebraic Geometry,
+Ergeb. Math. Grenzgeb. (3), vol. 36,
+Springer-Verlag, Berlin, 1998.
+
+[6]
+
+A. Borel and J. Tits,
+Compléments à l’article “Groupes réductifs”,
+Publ. Math. Inst. Hautes Études Sci. 41 (1972), 253–276.
+
+[7]
+
+W. Casselman,
+Canonical extensions of Harish–Chandra modules to representations of $G$ ,
+Canad. J. Math. 41 (1989), no. 3, 385–438.
+
+[8]
+
+W. Casselman, H. Hecht, and D. Miličić,
+Bruhat filtrations and Whittaker vectors for real groups,
+in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998),
+Proc. Sympos. Pure Math., vol. 68,
+American Mathematical Society, Providence, RI, 2000, pp. 151–190.
+
+[9]
+
+Y. Chen and B. Sun,
+Schwartz homologies of representations of almost linear Nash groups,
+J. Funct. Anal. 280 (2021), no. 7, Art. ID 108817, 50 pp.
+
+[10]
+
+K. Y. Chan, K. Wu, J. Yu, and H. Zhang,
+Stability of the smooth Casselman–Jacquet functor,
+arXiv:2606.06243v2, 2026.
+
+[11]
+
+F. du Cloux,
+Sur les représentations différentiables des groupes de Lie algébriques,
+Ann. Sci. Éc. Norm. Supér. (4) 24 (1991), no. 3, 257–318.
+
+[12]
+
+J. Kollár,
+Resolution of singularities—Seattle lecture,
+arXiv:math/0508332v3, 2007.
+
+[13]
+
+A. Parusiński,
+Subanalytic functions,
+Trans. Amer. Math. Soc. 344 (1994), no. 2, 583–595.
+
+[14]
+
+B. Sun,
+Almost linear Nash groups,
+Chinese Ann. Math. Ser. B 36 (2015), no. 3, 355–400.
+
+[15]
+
+B. Sun and C.-B. Zhu,
+Multiplicity one theorems: the Archimedean case,
+Ann. of Math. (2) 175 (2012), no. 1, 23–44.
+
+[16]
+
+J. Xiao and J. Yu,
+A proof of Casselman’s comparison conjecture,
+arXiv:2611.25367, 2026.
+
+Experimental support, please
+view the build logs
+for errors. Generated by
+
+L
+A
+T
+E
+
+xml
+
+.
+
+Instructions for reporting errors
+
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+
+Click the "Report Issue" (
+
+) button, located in the page header.
+
+Tip: You can select the relevant text first, to include it in your report.
+
+Our team has already identified the following issues. We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion, and welcome developer contributions.
+
+We gratefully acknowledge support from our major funders,
+member institutions, ,
+and all contributors.

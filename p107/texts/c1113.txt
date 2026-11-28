@@ -1,0 +1,26 @@
+Concept: the total statistical
+burden — Paper 102's unified
+criterion (Section 3.3.2,
+Proposition 3.1): a latent model
+pays two costs, its family
+approximation error E(M) — the
+best KL from the data distribution
+to any member of the family — and
+its variational inference gap
+G_infer, the expected KL from the
+encoder to the model's true
+posterior. The burden is their
+sum, R = E(M_ColaDLM) +
+inf G_infer (3.31), and at the
+population level the latent model
+outperforms a comparison model if
+and only if its burden is smaller
+(3.32) — against AR, whose risk is
+its approximation error alone.
+The criterion is stated as a
+tautology-grade yardstick: it
+prices the latent bottleneck's
+extra term openly instead of
+letting the factorization's
+elegance argue for free. Source:
+Paper 102. NEW in Paper 102.

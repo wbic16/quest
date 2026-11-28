@@ -1,0 +1,149 @@
+PRE-REGISTRATION — Paper 086 (leg 50 of the network walk)
+Written before Phase A, itemized per scroll, in the
+classifier's own terms; the summary is recomputed from the
+itemization. EE 715, 2026-11-25.
+
+The work: Noriyuki Abe, 'Generalized Jacquet modules of
+parabolically induced representations', Publ. Res. Inst.
+Math. Sci. 48 (2012), no. 2, 419-473, DOI 10.2977/PRIMS/75
+— the version of record is the published journal version
+itself (no arXiv form exists; the author's own publication
+list carries the work as a journal article only). MSC
+Primary 22E46, Secondary 11F70; communicated by
+M. Kashiwara; received April 10, 2010, revised October 7,
+2010 and June 17, 2011. Queue rank 56 — a work record, key
+w:abe|2012|generalized jacquet modules..., title carrying
+extraction noise ('...representations, Publ'), authors
+standing as 'N. Abe', cited by Chapter 54 alone. The
+citing chapter's bibliography carries it as [Abe12] in the
+journal form entire; Paper 083's text spends it as its
+reference [1] — 'Abe used the Bruhat filtration to study
+generalized Jacquet modules of parabolically induced
+representations [1], i.e., the case Q is minimal. ... The
+analytic input in [1, Proposition 4.4] includes the
+meromorphic continuation of Knapp-Stein intertwining
+operators. Deformation and pole removal then give the
+required extensions [1, Lemmas 4.5-4.6]' — and Proposition
+4.4 and Lemmas 4.5-4.6 stand in the held text at those
+numbers (104.1.3). Filed as Chapter 104, cluster AR
+(weighed). Held scope: ENTIRE — the publisher's PDF,
+fetched once from EMS Press (paper.pdf 656,753 bytes,
+sha256 2f973738...; extracted text paper.txt 175,385
+bytes, 3,117 lines, sha256 47d72889...).
+
+ITEMIZATION — 21 additions, 0 revisions, 0 transitions:
+
+Concepts (12, all Unknown/attributed):
+  1.2.962 the generalized Jacquet modules (Def 2.1,
+          first as Def 1.1: the (Ker eta)^k-annihilated
+          vectors of V' and of (V_{K-finite})*; at eta = 0,
+          Casselman's J*(V) by Wallach's automatic
+          continuity [Wal83, Thm 4.8])
+  1.2.963 the Bruhat filtration by support (Section 2:
+          I_i by support on the closed Bruhat cell unions
+          of G/P, Res_i injective into tempered
+          distributions on the open cell)
+  1.2.964 the orbitwise model (Section 2: I_i^0, normal
+          derivatives of polynomial densities on the cell
+          valued in J^{w_i^{-1} eta}_0 of the Levi side;
+          Lemma 2.9, Im Res_i inside I_i^0)
+  1.2.965 the pairing integral's meromorphic
+          continuation (Prop 4.4: convergence for Re lambda
+          large, meromorphic extension to a*, holomorphic
+          at the top cell under full support, poles priced
+          by Knapp-Stein [KS80])
+  1.2.966 the deformation and pole removal (Lemmas
+          4.5-4.6: the meromorphic deformation with
+          equations preserved; Laurent coefficients one
+          step down, themselves deformed, subtracted —
+          pole order drops by induction; the move 1.2.945
+          follows, filed at its source)
+  1.2.967 the nonvanishing criterion (Thm 4.7 = Thm
+          1.2(1)-(2), on Lemma 3.1's vanishing for the
+          modified character eta': the quotient is nonzero
+          iff eta unitary, eta zero on the cell
+          intersection, and the Levi side nonzero — and
+          then is the model; eta non-unitary kills
+          J^eta_0 entire)
+  1.2.968 the generalized twisting functor (Section 5:
+          localization of U(g) at the shifted root vectors
+          e_j - eta(e_j); S_{w, eta} basis-independent,
+          Prop 5.1; Arkhipov's T_w the eta-trivial case)
+  1.2.969 the successive-quotient theorem (Thm 6.1 =
+          Thm 1.2(3): I_i/I_{i-1} is the twisted induction
+          T_{w_i, eta}(U(g) tensor_{U(p)} J_i))
+  1.2.970 the dual transport (Prop 7.1, Thm 7.5 = Thm
+          1.3: J^eta_* = Gamma_eta(J(V)*) =
+          Gamma_eta(C(J*(V))), by reduction to Matumoto's
+          nondegenerate case [Mat90]; the transported
+          filtration's quotients are Gamma_eta o C of the
+          untwisted ones)
+  1.2.971 the Whittaker dimension formulas (Thms 8.8,
+          8.16 = Thm 1.4: cell-by-cell sums of the Levi
+          side's Whittaker dimensions, under exponent
+          avoidance and separation (8.8) and under
+          separation alone (8.16); Prop 8.7's pure tensors
+          on the model)
+  1.2.972 the finite-dimensional collapse (Thm 8.20 =
+          Thm 1.5: #W(supp eta, Theta) x dim_{M_0}(lambda +
+          nu-hat), the dual count with a further
+          #W_{supp eta}; stated as announced by T. Oshima,
+          proved as a corollary of 8.8 and 8.16)
+  1.2.973 the polynomial-density characterization
+          (App. A, Prop A.4 and Cor A.5: a distribution on
+          a nilpotent group annihilated by (Ker eta)^k is
+          a polynomial density, and membership descends
+          through the annihilation — the local fact
+          beneath 1.2.964)
+
+Chapter 104 scrolls (9):
+  104.1.1 Unknown/attributed (the delta)
+  104.1.2 Unknown/attributed (the formal core: six
+          stated machines)
+  104.1.3 True/verified (the house check)
+  104.1.4 Unknown/attributed (caveats)
+  104.1.5 Unknown/open (Q384-Q388)
+  104.1.6 True/verified (author check #94)
+  104.2.1 Unknown/synthesis
+  104.2.2 Unknown/attributed (AR extended; J weighed
+          33rd, not joined; no revision)
+  104.3.1 Unknown/attributed (references and the
+          frontier)
+
+No foundation. No revision in place (weighed: 1.2.505
+states Paper 036's smooth Bruhat filtration truly —
+sections flat along closed orbit unions with their
+closedness package; this work's filtration is its
+distribution-valued sibling on the induced representation,
+a different construction sharing the Bruhat order.
+1.2.945 states Paper 083's pole removal truly — and its
+scroll already names this work's Lemmas 4.5-4.6 as the
+input it follows: a citation standing in the held scroll,
+not a restatement of this work's construction as its own
+paper's. 1.2.941 states Paper 083's polynomial densities
+on the flag variety's fibres truly; this work's densities
+live on Bruhat cells of G/P, on the same local
+characterization in a different geometry. The Paper 080
+ground for revision — a held scroll stating another work's
+construction under the founder's name — is absent in all
+three).
+
+SUMMARY (recomputed from the itemization):
+  additions: 21 (12 concepts + 9 chapter scrolls)
+  True +2 (both verified) -> 648 (stipulated 454,
+    verified 194)
+  Unknown +19 -> 1,579 (attributed +17 -> 1,434;
+    open +1 -> 76; synthesis +1 -> 67; estimate 2
+    unchanged)
+  False 2, Fiction 7 (unchanged)
+  entries: 2,215 -> 2,236
+  concepts: 961 -> 973 — does NOT cross Pass #45's 980
+    line; the next restructuring trigger stands at
+    Paper 105 or 980 canonical concepts
+  NI = (12 + 0.5 x 0) / 973 = 0.0123
+  machines: 324 + 6 stated -> 330 (293 stated, 37
+    inferred)
+  researchers: 482 named (Noriyuki Abe new to the book
+    by full name); 453 + 1 -> 454 across 86 papers
+  novelty increments (the author, carried whole):
+    True +1, Unknown +17 (12 concepts + 5 questions)

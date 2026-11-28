@@ -1,0 +1,37 @@
+PASS  T12 beta=0 row sum: got 579.3, want 579.3
+PASS  T12 beta=0 mean vs printed 72.4: got 72.4125, want 72.4
+PASS  T12 beta=0.5 row sum: got 587.8, want 587.8
+DISAGREE  T12 beta=0.5 mean vs printed Avg: recomputed 73.475, printed 74.9
+PASS  T12 beta=1.0 row sum: got 584.6, want 584.6
+DISAGREE  T12 beta=1.0 mean vs printed Avg: recomputed 73.075, printed 74.5
+PASS  T12 HellaSwag at beta=1.0 (text: 88.0): got 88.0, want 88.0
+PASS  T6 7B greedy average: got 20.44, want 20.4
+PASS  T6 65B maj@20 average (MATH excluded): got 64.275, want 64.3
+PASS  T6 65B GSM8K delta (printed +5.8): got 5.799999999999997, want 5.8
+PASS  T6 30B AQuA delta (printed +6.0): got 6.0, want 6.0
+DISAGREE  T6 13B GSM8K delta vs printed: recomputed 5.3, printed 5.5
+DISAGREE  T6 30B GSM8K delta vs printed: recomputed 7.8, printed 8.1
+NOTE  T3 greedy GSM8K 13B 17.0 / 30B 35.2 vs T6 17.4 / 35.3 — separate runs, both printed; T30's greedy column follows T6 (17.4 / 35.3).
+PASS  T3 65B beta=1 collapse below greedy: got True, want True
+PASS  T3 65B beta=0.25 best (text: beats PaLM-540B 56.5): got True, want True
+PASS  T9 65B maj@20 greedy average: got 78.15, want 78.2
+PASS  T9 65B CD average: got 74.3, want 74.3
+PASS  T15 greedy error sum: got 54, want 54
+PASS  T15 CD error sum: got 52, want 52
+PASS  T18 sampled-correct gain: got 6.5, want 6.5
+PASS  T18 length near-parity (chars): got 2.0, want 2.0
+DISAGREE  T21 OBQA delta vs printed: recomputed -2.2, printed -2.4
+DISAGREE  T21 TriviaQA delta vs printed: recomputed -2.3, printed -2.1
+PASS  T24 65B harm: got -0.7999999999999972, want -0.8
+PASS  FLOP ratio 1.5B / 65.2B: got 0.023006134969325152, want 0.023
+NOTE  the printed 3.25% total is the paper's own estimate (Appendix C), carried attributed; the bare parameter ratio recomputes to 2.30%.
+PASS  T27 FLAN-T5 gain at beta=1.0: got 1.0, want 1.0
+PASS  T30 NP over greedy: got 1.0, want 1.0
+PASS  T30 CD+NP below CD alone: got 2.0999999999999943, want 2.1
+PASS  T33 fully-trained 7B amateur harm: got -1.1000000000000014, want -1.1
+PASS  T33 130B-token checkpoint gain: got 6.0, want 6.0
+
+FAILURES: none
+Recorded disagreements: T12 beta=0.5 Avg, T12 beta=1.0 Avg,
+T6 13B GSM8K delta, T6 30B GSM8K delta, T21 OBQA delta,
+T21 TriviaQA delta — all carried at 81.1.4.

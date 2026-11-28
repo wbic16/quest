@@ -1,0 +1,16 @@
+# Paper 071 house check (harness leg) — Austin et al.,
+# 'Program Synthesis with Large Language Models',
+# arXiv:2108.07732v1. Table shapes in the extraction (rows,
+# header included): the held HTML holds six tables; the
+# arm kept cells only in part and shifted them on this
+# dialect (backlog #5), so the declarations assert shapes
+# only, and the numeric census runs entire as named hand
+# work against the held text (verify_tables.py). The six
+# shapes agree with the held HTML's own row counts entire
+# (5, 7, 5, 6, 10, 5).
+tables-count paper.html.tables.json 0 == 5
+tables-count paper.html.tables.json 1 == 7
+tables-count paper.html.tables.json 2 == 5
+tables-count paper.html.tables.json 3 == 6
+tables-count paper.html.tables.json 4 == 10
+tables-count paper.html.tables.json 5 == 5

@@ -1,0 +1,79 @@
+CAVEATS ON THIS FILING. (i) Table 1's
+ablation row — LaDiR without stage 2 —
+prints an average of 32.6 over cells
+(30.7, 57.8, 24.7, 32.0, 32.8, 5.9,
+11.9) whose mean is 28.0. Every other
+row's average in the table recomputes
+from its cells; this one misses by 4.6
+points, the largest table-internal
+inconsistency the walk has recorded.
+Which figure is wrong — the average or
+a cell — the paper does not say, and the
+filing does not choose: the claim made
+on the row, that stage 2 improves every
+benchmark, holds in all seven cells
+against the full model, so nothing the
+chapter files rests on the disputed
+figure. (ii) The abstract and
+introduction claim 'over 30% absolute
+improvement in both Pass@1 and Pass@100'
+on Countdown, without naming the
+baseline. Against the same-backbone
+autoregressive baseline, LLaMA 8B SFT,
+the Pass@1 gains are +29.9 (CD-4) and
++29.6 (CD-5) — under the claim — while
+the Pass@100 gains (+31.1, +59.8) clear
+it; against Dream 7B Base all four gains
+clear it. Section 4.2's own claims are
+worded more carefully and recompute
+exact (63.1.3). (iii) Section 4.1's
+'improving the average pass@1 accuracy
+by 2% over the best prior latent
+approach': the margin over Discrete
+Latent's 40.8 is +1.0 point, +2.45%
+relative — the sentence is exact only
+under the relative reading. (iv) Section
+4.2's CD-4 diversity, 'over two points
+higher than any baseline': LaDiR's 7.3
+against the best baseline's 5.4 is +1.9.
+The CD-5 margin (+2.7) clears the same
+wording. (v) Section 4.4's
+adaptive-compute prose: 5 to 10 steps
+yields +11.7 points on average; 10 to 30
+'an additional +4.8' — an implied +16.5
+at 30 steps — yet 50 steps 'brings a
+total gain of +9.8 points'. The totals
+cannot all hold under the paragraph's
+own claim that more steps consistently
+improve accuracy; Figure 5's values are
+not printed numerically, so the house
+cannot recompute which total is wrong,
+and files the inconsistency without
+choosing. (vi) Two slips of apparatus:
+Section 4.3 cites 'Table 4' for the
+noise-and-diversity ablation that stands
+as Figure 4 (Table 4 is Appendix C's
+objective ablation); and Equation (3)
+prints its answer-token sum over w with
+the summand's index as t. No claim turns
+on either. (vii) Table 4's flow-matching
+objective posts 73.5 on CD-4 Pass@1
+against Table 2's 76.6 for the full
+method; the paper does not claim the
+ablation configuration is Table 2's, and
+the filing records the difference
+without treating it as a tension.
+(viii) All accuracies, diversities and
+AUC-style quantities are the paper's
+experiments, filed attributed: the house
+recomputed the printed arithmetic
+(63.1.3) and re-ran no training or
+evaluation. (ix) The filing reads
+version 1 of the paper (6 October 2025),
+per the house's precedent. A version 6
+stands (23 April 2026) and the work
+appears as a conference paper at ICLR
+2026; the filing does not read them —
+the code-generation benchmarks the later
+versions add are among what stands
+outside this chapter's evidence.

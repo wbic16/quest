@@ -1,0 +1,47 @@
+# Paper 065 house check -- Gao et al., 'A framework for
+# few-shot language model evaluation', the LM Evaluation
+# Harness, Zenodo deposit v0.4.0 (DOI
+# 10.5281/zenodo.10256836, 2023-12-04). The work is a software
+# deposit; its claims stand in its README (paper.txt, the
+# deposit's own text, sha256 76c67c94...) and in the artifact
+# itself. Declarations run against the held deposit: the
+# artifact census (p065/census_artifact.py) computed the tree
+# and library counts into the jsonl indexes the jsonl-rows
+# declarations read; the three code files are held beside the
+# checkfile under their hashes (model_api.py 53d3bac9...,
+# task_api.py 7969e0bf..., janitor.py be9ad3ab...).
+# --- the deposit's identity ---
+json zenodo_v040.json metadata.version == v0.4.0
+json zenodo_v040.json metadata.publication_date == 2023-12-04
+present paper.txt 10.5281/zenodo.5371628
+present CITATION.bib v0.0.1
+# --- the README's claims against the artifact ---
+present paper.txt Over 60 standard academic benchmarks
+present paper.txt hundreds of subtasks and variants
+jsonl-rows task_dirs.jsonl == 67
+arith 67 - 60 == 7 tol 0
+jsonl-rows task_names.jsonl == 1459
+ratio 1459 / 67 == 21.78 tol 0.01
+# --- the tree census ---
+jsonl-rows all_files.jsonl == 2442
+arith 1503 + 342 + 115 + 72 + 23 + 3 == 2058 tol 0
+arith 2442 - 2058 == 384 tol 0
+jsonl-rows tasks_index.jsonl == 1501
+arith 1503 - 1501 == 2 tol 0
+arith 1501 - 69 == 1432 tol 0
+jsonl-rows task_groups.jsonl == 65
+jsonl-rows backends.jsonl == 7
+# --- the interface in the code ---
+count model_api.py def loglikelihood == 2
+count model_api.py def generate_until == 1
+count task_api.py np.argmax(results / completion_len) == 1
+present janitor.py ngram_n: int = 13
+# --- the library against the book's queue ---
+count tasks_index.jsonl gsm8k == 6
+count tasks_index.jsonl aime == 0
+count tasks_index.jsonl humaneval == 0
+count tasks_index.jsonl mbpp == 0
+count tasks_index.jsonl olympiad == 0
+# --- the three citation forms ---
+arith 24 - 17 == 7 tol 0
+arith 30 - 24 == 6 tol 0

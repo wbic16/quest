@@ -1,0 +1,51 @@
+# 1.2.871 — the token-level judge
+
+The trained verifier (1.2.869)
+can be aimed at every token, not
+only the last: the same scalar
+head, read after each step of the
+solution, predicting from that
+prefix whether the finished
+solution will be right — a value
+function over the solution's
+course. The work trains it the
+same way, on the same labels
+(1.2.872), and reports three
+things. It learns more slowly
+than the solution-level judge and
+needs more training problems to
+reach the same standing. It
+resists overfitting better — the
+two-epoch recipe that the
+solution-level judge wants is not
+forced on it. And read as a map
+it is the work's most revealing
+artifact: plotted along a
+solution, its score climbs and
+falls at the solution's turns —
+dropping where a wrong step is
+taken, holding where the work is
+sound — an X-ray of the judge's
+reading, printed at Appendix F.
+Its delta is in what the work
+does not do with it. Every other
+judge in the book is spent
+somewhere; this one's running
+verdict is spent nowhere. The
+selection that uses the judge
+(1.2.870) reads only the finished
+solution's final score; no
+partial solution is pruned,
+steered or stopped by the verdict
+it carries along its length. A
+judge trained to read a verdict
+after every token, and a search
+that never asks it mid-solution:
+the instrument for verdicts
+inside a generation exists in
+this work, assembled and
+unspent. The question it leaves
+is Q323, and its bearing on the
+book's standing boundary is
+weighed at 90.2.2. (Paper 072,
+Chapter 90.)

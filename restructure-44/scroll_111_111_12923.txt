@@ -1,0 +1,35 @@
+# 1.2.923 — structured task reasoning
+
+The middle stage of the annotation
+protocol that produces the RL
+feasibility index (1.2.519), standing
+between the physical gate (1.2.922)
+and the dimension scores (1.2.921).
+Before scoring anything, the annotator
+must classify the task's type —
+generative, analytical, interactive,
+procedural, or hybrid — name its core
+output, identify its verification
+bottleneck, describe its tool
+requirements, and predict its binding
+constraint: the dimension it expects
+to score lowest. The prediction is
+the device's second half — an audit
+built into the annotation itself:
+where the predicted binding constraint
+does not match the dimension actually
+scored lowest, the reasoning is
+flagged as potentially inconsistent.
+Scoring then runs reason-then-score,
+a written justification before each
+integer, under an explicit instruction
+against central tendency. The founding
+work describes the audit and nowhere
+reports its yield (Q358): the one
+internal consistency check in the
+protocol has no published mismatch
+rate, so the annotations' coherence
+rests on the cross-model agreement at
+1.2.926 rather than on the instrument
+designed to measure it. (Paper 080,
+Chapter 98.)

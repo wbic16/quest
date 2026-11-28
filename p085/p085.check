@@ -1,0 +1,65 @@
+# House check for Paper 084 (Ning Li, Gang Liu & Jun Yu,
+# 'A proof of Casselman's comparison theorem',
+# arXiv:2102.03204v2), against the held text
+# (p085-paper.txt) and the citing chapter's held text
+# (p085-citing036.txt). Declared before integration.
+# HELD SCOPE: ENTIRE — the arXiv HTML of the version of
+# record (v2, revised 2021-08-25), fetched once and
+# extracted whole (93,953 bytes, 1,788 lines). The refs
+# leg WORKED on the numbered bibliography (22 references,
+# no fallback needed); the frontier was then
+# hand-verified entire against the queue — the tool's
+# own classification (0 in-queue, 3 probable, 19 new)
+# corrected to 9 in-queue, 0 already filed, 13 new.
+# -- Identity: the version of record stamps itself --
+present p085-paper.txt arXiv:2102.03204v2 [math.RT] 25 Aug 2021
+present p085-paper.txt A proof of Casselman’s comparison theorem
+present p085-paper.txt Ning Li
+present p085-paper.txt Gang Liu
+present p085-paper.txt Jun Yu
+present p085-paper.txt Beijing International Center for Mathematical Research, Peking University
+present p085-paper.txt Institut Elie Cartan de Lorraine
+present p085-paper.txt gang.liu@univ-lorraine.fr
+present p085-paper.txt 22E46
+present p085-paper.txt NSFC Grant 11971036
+# -- The citing record: Chapter 54 spends this work --
+present p085-citing036.txt arXiv:2611.25367v1 [math.RT] 19 Nov 2026
+present p085-citing036.txt Li–Liu–Yu [ LLY21 ] gave a direct proof
+present p085-citing036.txt Represent. Theory 25 (2021)
+present p085-citing036.txt 994–1020
+# -- The theorems and the machinery --
+present p085-paper.txt This is called Casselman’s comparison theorem
+present p085-paper.txt more elementary and much easier
+present p085-paper.txt shown in this paper are new
+present p085-paper.txt Theorem 5.1.
+present p085-paper.txt Theorem 5.2.
+present p085-paper.txt Corollary 5.3.
+present p085-paper.txt Theorem 5.4.
+present p085-paper.txt Proposition 4.3.
+present p085-paper.txt Casselman-Jacquet module of $V$
+present p085-paper.txt left exact
+present p085-paper.txt transversal degree
+present p085-paper.txt Bruhat filtration
+present p085-paper.txt Hochschild-Serre
+present p085-paper.txt Tempered $E$ -distributions supported in a subanalytic submanifold
+present p085-paper.txt A comparison result on nilpotent homogeneous affine variety
+present p085-paper.txt 3. Casselman-Jacquet modules
+present p085-paper.txt 5.2. Closedness
+# -- Designed items: the held text's own slips --
+present p085-paper.txt complexfied
+present p085-paper.txt Buhat filtration
+present p085-paper.txt nilpotnet
+present p085-paper.txt the fuctor
+present p085-paper.txt Schwarz distributions
+present p085-paper.txt follows form (5)
+present p085-paper.txt if follows that
+present p085-paper.txt In the following Theorem 5.2, we show that each
+# -- Filing arithmetic (the preregistration's sums) --
+arith 946 + 7 == 953 tol 0
+arith 2182 + 16 == 2198 tol 0
+arith 315 + 4 == 319 tol 0
+arith 9 + 0 + 13 == 22 tol 0
+arith 449 + 2 == 451 tol 0
+arith 477 + 2 == 479 tol 0
+# -- The queue stands preserved --
+jsonl-rows p085-queue.jsonl == 624

@@ -1,0 +1,19 @@
+# 1.2.713 — the query–verifier pair
+
+The unit of reasoning RL: a query
+bound, before training begins, to the
+means of checking its answer — a
+reference answer or a set of code test
+cases. The report's 3,995 pairs are
+selected on four criteria: unused in
+the cold start (1.2.712), learnable by
+the current policy, as challenging as
+possible, and spread broadly across
+sub-domains. The pair is what makes
+the reward a computation rather than
+an opinion: the verifier's verdict
+needs no judge. Where no verifier
+exists the report reaches for a judge
+instead (1.2.716) — the pair is the
+ground the judge stands in for, and
+the two are not the same device.

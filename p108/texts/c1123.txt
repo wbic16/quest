@@ -1,0 +1,28 @@
+Concept: the square-root barrier —
+the exponent 1/2 as the ceiling of
+the γ2-factorization and
+discrepancy methods for the
+log-rank conjecture. Lovett (STOC
+2014; JACM 2016) proved
+D^cc(M) ≤ O(√r log r) by Gaussian
+hyperplane rounding of the γ2
+factorization; Sudakov and Tomon
+(2023; Mathematical Programming
+2025) removed the logarithm by
+matrix discrepancy, D^cc(M) ≤
+O(√r). Both probe the factorization
+through degree-1 (linear) Gaussian
+test functions, and Paper 103's
+§1.2 prices that linearity exactly:
+per unit of Kullback–Leibler
+divergence spent, a linear tilt's
+shift is capped at (r′)^{−1/2} by
+the arithmetic–geometric mean
+inequality — the shift grows
+linearly in the tilt amplitude
+while its KL cost grows
+quadratically. The barrier is a
+property of the methods, and
+1.2.1124 shows it is tight for
+them. Source: Paper 103. NEW in
+Paper 103.

@@ -1,0 +1,31 @@
+# 1.2.813 — the amateur as a prompt state
+
+The amateur need not be a second
+model at all (O'Brien & Lewis,
+Paper 063, Section 4.2): prompt the
+expert with few-shot responses
+collected from its own family's
+failures — incorrect chains,
+gathered beforehand — and the
+incapacitated expert serves as its
+own amateur. Negative prompting
+alone beats greedy at 65B (52.0
+against 51.0), though it improves
+less than a small separate amateur;
+and the two contrasts interfere —
+CD with a negative-prompt amateur
+scores 54.7, below CD alone at
+56.8. The construction is a
+cousin, not a twin, of classifier-
+free guidance's negative prompt
+(1.2.802): there a chosen
+counter-prompt conditions the same
+model as the reference branch;
+here wrong exemplars hobble the
+expert itself into the amateur's
+chair. What an amateur is, this
+filing settles, is a state of
+relative ignorance — a model, a
+checkpoint (1.2.812), or a prompt
+can each supply it. (Paper 063,
+Chapter 81.)

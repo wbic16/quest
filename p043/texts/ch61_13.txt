@@ -1,0 +1,61 @@
+THE HOUSE CHECK (run by Emise
+2026-11-24; the paper's printed
+arithmetic recomputed from its printed
+tables by script; the check script and
+its run record are kept with the
+taking-in). Table 1 (the main results;
+twenty-four rows over three backbones,
+the Average column defined by its
+caption as the mean over the three
+out-of-domain datasets): all
+twenty-four printed averages are exact
+at printed precision under the
+caption's own rule. Section 4.2's
+deltas are exact: CODI + SIM-CoT level
+with explicit CoT at GPT-2 (42.6
+against 42.7) and 9.2 points behind at
+3B (71.5 - 62.3); LOTUS's in-domain
+distance to explicit CoT at the three
+scales is 1.4 (above), 1.1 and 1.5
+points, and LOTUS + CODI's at 3B is
+0.9; KaVa's widening gap, from Table
+13, is 1.9 points at 1B and 5.8 at 3B,
+as the text states. Table 2 (the
+latency decomposition): all four phase
+sums are exact (181.2, 384.2, 251.4,
+135.1), and the printed speedups follow
+from the printed phases — thought 2.5x
+(338.8/133.0 = 2.547), against SIM-CoT
+1.2x (162.7/133.0 = 1.223), total 2.1x
+(384.2/181.2 = 2.120). Table 4 (the
+supervision ablation) agrees with Table
+1 where they share cells (LOTUS
+post-loop 70.0; LOTUS-aux per-iteration
+69.9), and its no-supervision row,
+63.3, exceeds Table 1's CODI + SIM-CoT
+62.3, as Section 4.3.1 claims. Tables 7
+and 8: every Kc product is exact (6 to
+300), Table 8's prose deltas against
+the trained width stand at the rounding
+grain (recomputed -18.6, -10.6, -5.8;
+printed -19, -11, -6), and its
+thought-latency range is 30.3 ms
+against the printed about 30. Table 10:
+the ordering ground-truth << unseen <<
+random holds in all four readout rows.
+Table 13's rows shared with Table 1 are
+identical to them; Table 14's SVAMP
+lead (+1.47) and GSM-Hard gap (2.0) are
+as the prose states; Appendix D's
+GPT-2 prefix, 6 * 13 = 78 positions, is
+exact. The script's one failure is
+Table 3's printed 6.9x: the ratio of
+the printed thought latencies,
+963.6/140.8, is 6.84 (61.1.4). Of
+seventy-five scripted checks, seventy-
+four pass and one fails at the rounding
+grain. The representation analyses'
+plotted quantities (the readout
+examples of Appendix F) are read from
+the paper's text, not recomputed; the
+check covers the printed tables.

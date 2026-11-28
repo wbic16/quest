@@ -1,0 +1,24 @@
+
+
+Concept: serialisation by tree walking, and
+parsing a parse tree — the two directions
+between a parse tree and its text.
+Serialisation with the tree in hand is a
+depth-first walk: at a terminal, copy it to
+the output; at a non-terminal, recurse — the
+paper gives it as a five-line program. The
+hard direction is the general case, where
+only the XML serialisation survives: the tree
+must be re-created by parsing the
+serialisation itself with the original
+grammar. The matching rules are the paper's:
+a marked terminal must be present in the XML,
+as must a marked nonterminal, which is then
+treated as a nonterminal of the original
+parse; an unmarked terminal is assumed
+present; an unmarked nonterminal is treated
+as any nonterminal. The rebuilt tree then
+serialises by the walk. The paper notes, and
+leaves unpriced, that this second parse can
+itself be ambiguous (Q146). Source: Paper
+029. NEW in Paper 029.

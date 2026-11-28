@@ -1,0 +1,36 @@
+# 1.2.844 — conditioning dropout
+
+How the founding device buys its
+unconditional branch: not a second
+model, and not a marginal computed
+from the conditional one — a training
+habit. A single network is trained
+as both models at once by replacing
+the conditioning c with the null
+token ∅ on a random share of steps,
+the share named p_uncond and set as
+a hyperparameter (the founding
+paper's Algorithm 1); the same
+weights then answer as
+ε_θ(z, c) and as ε_θ(z, ∅), and the
+guided combination (1.2.800) spends
+the pair. The branch therefore costs
+a slice of every training run rather
+than a second training run, and the
+slice's size is a law of its own
+(1.2.848). The paper prices the road
+not taken: where the class set is
+small and known, the unconditional
+score can be had by marginalizing
+the conditional scores — at one
+forward pass per class, and no
+dropout at all. Held apart from the
+dropped prefix (1.2.803), the
+language-model port's way of owning
+the same branch: there the
+conditioning is a removable segment
+of the input, so the branch is free
+by construction and nothing is
+trained; here the branch exists
+because training put it there.
+(Paper 068, Chapter 86.)

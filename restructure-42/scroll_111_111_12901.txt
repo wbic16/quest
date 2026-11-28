@@ -1,0 +1,37 @@
+# 1.2.901 — the sharpening trajectory
+
+An observed property of Paper
+076's trained loops, reported in
+its Section 3.1 and exhibited in
+its Appendix F: across the depth
+steps, the self-attention
+distributions begin near-uniform
+over the story's facts and grow
+progressively sharper around the
+facts the question actually needs,
+step by step, until the answer is
+read off. The work reads the
+chain as reasoning: because each
+step's attention is conditioned
+on the states the previous steps
+produced, the revisions form an
+iterative attention process whose
+steps can be viewed as the hops
+of a multi-hop inference — the
+trajectory (1.2.524) made legible
+as a search narrowing on its
+evidence. Held apart from
+emergent convergence (1.2.679),
+where a loop's decoded output
+stabilizes after its solving
+step: there the output settles;
+here the attention concentrates,
+and it concentrates on the
+supporting facts specifically,
+not merely on fewer positions.
+The exhibits are the work's own
+visualizations of a handful of
+stories; no statistic over the
+test set prices the sharpening,
+which is part of Q342's ground.
+(Paper 076, Chapter 94.)

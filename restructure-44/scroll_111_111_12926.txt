@@ -1,0 +1,37 @@
+# 1.2.926 — rank stability with level shift
+
+The robustness shape of an
+LLM-annotated index, as the founding
+work of the RL feasibility index
+(1.2.519) establishes it by scoring
+the same 17,951 tasks under three
+annotator models. The occupation-level
+ordering barely moves: Pearson
+correlations between the three
+indices run 0.965 to 0.971, rank
+correlations 0.964 to 0.970, and the
+physical gate's decisions agree on
+93.6 to 95.3% of tasks. The levels
+move instead: occupation means of
+29.0 and 29.3 under two annotators
+against 33.1 under the third, whose
+gate-passing tasks average 59.6
+against 52.0 and 52.1 — one annotator
+systematically more generous among
+digital tasks, its generosity a level
+shift, not a reordering. So an index
+of this kind has two different
+reliabilities: its ranks are a
+property of the rubric (1.2.921) and
+survive the annotator; its levels are
+a property of the annotator and do
+not. The shape stands against the
+instability reported for
+capability-exposure labels under the
+same treatment (57 to 73% label
+agreement across models, in the work
+the founding paper answers): the
+reasoned, occupation-conditioned
+protocol is offered as the reason the
+ordering holds. (Paper 080, Chapter
+98.)

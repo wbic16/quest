@@ -1,0 +1,22 @@
+Concept: uncertainty-cost dominance
+(the optimal-length theorem). Paper
+047's theoretical device: price each
+objective by a per-token uncertainty
+cost — terminal-only training pays the
+terminal loop's uncertainty;
+trajectory-level training pays the
+loop-weighted average of all loops'
+uncertainties. Under the assumption
+that refinement decreases uncertainty
+loop by loop, the average dominates the
+terminal value (Lemma A.4); and under
+diminishing returns of extra decoded
+tokens, a larger per-token cost makes
+the optimal response length weakly
+smaller (Theorem A.5). The theorem is
+the paper's explanation of
+token-efficient reasoning (1.2.641):
+trajectory credit does not ask for
+brevity — it prices length higher.
+Builds on 1.2.636. Source: Paper 047,
+Appendix A.8.

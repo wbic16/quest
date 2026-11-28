@@ -1,0 +1,35 @@
+# 1.2.936 — Globalization of the partial Casselman-Jacquet functors
+
+Theorem 1.8 (Theorem 13.1): for a
+Casselman-Wallach representation pi
+with Harish-Chandra module pi_K
+(1.2.499), the partial smooth
+functor CJ^infty_{P,k}(pi) = pi /
+closure(n^k . pi) is the
+Casselman-Wallach globalization
+(1.2.500) of the partial algebraic
+functor CJ^HC_{P,k}(pi_K) = pi_K /
+n^k . pi_K — at every finite level,
+the smooth quotient is the
+algebraic quotient, globalized. The
+proof runs by uniqueness of
+adjoints: both sides stand left
+adjoint to the same induction, and
+the comparison map is the
+projection pi_K / (n^k . pi_K) ->
+pi / closure(n^k . pi). The ground
+it stands on is the extended
+Casselman-Wallach equivalence for
+parabolic subgroups (Theorem 11.4),
+under which the categories CW_k(P)
+and HC_k(P) are abelian and every
+morphism in them is strict
+(Corollary 11.5). This is the
+finite-level globalization theorem
+that Paper 036's comparison chain
+consumed from this work — cited
+there as [CWYZ26] — to identify a
+weight-by-weight globalization with
+CJ_U^infty(pi); it is filed here at
+its source. (Paper 082, Chapter
+100.)

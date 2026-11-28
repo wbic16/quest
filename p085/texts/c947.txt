@@ -1,0 +1,43 @@
+# 1.2.947 — Casselman's comparison theorem at the minimal parabolic
+
+Theorem 5.2 of the work, with Theorem
+5.1 as its principal-series case. Let P
+be a minimal parabolic subgroup of a
+real linear reductive group G, n its
+nilradical, and V an admissible finitely
+generated moderate growth smooth
+Frechet representation of G. Then the
+inclusion V_K -> V induces isomorphisms
+H_i(n, V_K) = H_i(n, V) for every i >=
+0, and the inclusion V' -> V_K^*
+induces isomorphisms H^i(n, V') =
+H^i(n, V_K^*) for every i >= 0: the
+nilradical homology of the smooth
+representation is already computed by
+its Harish-Chandra module, with no
+completion taken on either side. This
+is the minimal-parabolic case of the
+comparison (1.2.495) — the case 1.2.495's
+own closing clause names as the field's
+prior held result, '(Hecht-Taylor;
+Li-Liu-Yu)' — filed here at its source,
+five years before the general case. Its
+proof is the filing's spine: duality
+identifies the homological and
+cohomological forms ([8, Lemma 5.11]);
+Hecht-Taylor's reduction ([12,
+Proposition 3]) and a resolution by
+principal series bring the general V
+down to I(sigma); and there the
+two-filtration descent (1.2.952),
+the Jacquet module's exactness
+(1.2.950) and its regular-density form
+(1.2.951) reduce the theorem to the
+scalar comparison on a nilpotent
+homogeneous space (1.2.953). The proof
+uses distribution theory alone — none
+of the D-module machinery of the
+minimal-globalization proofs ([11],
+[5], [4]) — and the authors say so:
+'more elementary and much easier'.
+(Paper 084, Chapter 102.)

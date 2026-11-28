@@ -1,0 +1,28 @@
+
+
+Concept: agentic reasoning caching — the
+method of Paper 034. A reasoning trace of a
+strong model is converted, once, into code
+that runs on a CPU: a network of small
+functions (1.2.473) that together solve not
+the one problem that was reasoned through
+but the whole class of problems the same
+reasoning solves (1.2.472). At run time only
+small models are used, and only for the
+language-shaped steps — pulling a value out
+of text, sorting a case, judging likeness.
+The method stands on two beliefs, stated as
+its assumptions. A1: for every solvable
+problem there is a program, with a small
+model at its call, that answers every member
+of the problem's class. A2: a builder model
+can write that program from the one problem
+and the source's trace of solving it. The
+method is a hybrid of the two older kinds
+(1.2.470): the logic is broken into parts,
+as the modular kind does, and the parts
+compose into one whole entry that answers
+with no new generation, as the monolithic
+kind does — which is what lets an entry be
+checked whole, and read whole. Source: Paper
+034. NEW in Paper 034.

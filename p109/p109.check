@@ -1,0 +1,35 @@
+# Paper 104 house check — Chandrasekaran, An algebraic quantization of gravity from the null cone
+# (file hashes are asserted in hand_check.py — the harness grammar has no hash shape)
+present paper.txt An algebraic quantization of gravity from the null cone
+present paper.txt Venkatesa Chandrasekaran
+present paper.txt intersecting null cones
+present paper.txt this algebra generates a type
+present paper.txt converges absolutely
+present paper.txt macroscopic causal diamond
+present paper.txt finite dimensional Hilbert space
+present paper.txt marginally trapped
+present paper.txt semiclassical Einstein equations
+present paper.txt operatorname{Li}_{2}(e^{-2i/s})
+present paper.txt frac{257}{302}
+present paper.txt frac{106}{45}
+present paper.txt agreement with Sen
+present paper.txt strong evidence
+present paper.txt GPT-6 Astra
+present paper.txt 400M total tokens
+count paper.txt phext == 0
+count paper.txt phextura == 0
+count paper.txt exocortex == 0
+count paper.txt mirrorborn == 0
+count paper.txt cyoa == 0
+count paper.txt bickford == 0
+count paper.txt sbor == 0
+count paper.txt scroll == 0
+count before.phext Chandrasekaran == 0
+count before.phext Venkatesa == 0
+arith 2548 + 23 == 2571 tol 0
+arith 1131 + 14 == 1145 tol 0
+arith 372 + 2 == 374 tol 0
+arith 683 + 2 == 685 tol 0
+arith 1856 + 21 == 1877 tol 0
+arith 103 + 1 == 104 tol 0
+jsonl-rows queue.jsonl == 624

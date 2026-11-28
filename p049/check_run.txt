@@ -1,0 +1,39 @@
+PASS  bibliography entries (ltx_bibitem): got 98, want 98
+PASS  Saunshi et al. same work listed (title occurrences): got 3, want 3
+PASS  arXiv:2502.12134 (SoftCoT) occurrences: got 2, want 2
+PASS  paper's own id occurrences: got 1, want 1
+PASS  latest cited arXiv id (<= v1 month 2505): got True, want True
+     latest cited id: 2505.11484
+PASS  'llustration' present in paper HTML (Fig.3 caption): got True, want True
+PASS  perspective 1 token-wise strategies heading present: got True, want True
+PASS  perspective 2 internal mechanisms heading present: got True, want True
+PASS  perspective 3 analysis and interpretability heading present: got True, want True
+PASS  perspective 4 applications heading present: got True, want True
+PASS  discrete tokens section: got True, want True
+PASS  continuous tokens section: got True, want True
+PASS  intrinsic methods named (single-LLM pipeline): got True, want True
+PASS  auxiliary methods named (separate module): got True, want True
+PASS  structural CoT section: got True, want True
+PASS  representational CoT section: got True, want True
+PASS  analysis wing subsection 1: got True, want True
+PASS  analysis wing subsection 2: got True, want True
+PASS  analysis wing subsection 3: got True, want True
+PASS  challenge 1 training difficulties: got True, want True
+PASS  challenge 2 generalization issues: got True, want True
+PASS  challenge 3 interpretability concerns: got True, want True
+PASS  future direction 1 (Alternative Architectures): got True, want True
+PASS  future direction 2 (Interpretability and Verification): got True, want True
+PASS  future direction 3 (Training Approaches): got True, want True
+PASS  future direction 4 (LLM Agents): got True, want True
+PASS  future direction 5 (Social Intelligence): got True, want True
+PASS  intro challenges numbered (1)(2)(3): got True, want True
+PASS  contributions threefold: got True, want True
+PASS  cross-identity Geiping et al. 2025 (Ch 66) arXiv:2502.05171: got True, want True
+PASS  cross-identity Hao et al. Coconut arXiv:2412.06769: got True, want True
+PASS  cross-identity Shen et al. CODI (Ch 61 imports) arXiv:2502.21074: got True, want True
+PASS  cross-identity Cheng & Van Durme CCoT arXiv:2412.13171: got True, want True
+PASS  cross-identity Yu et al. RELAY arXiv:2502.08482: got True, want True
+PASS  S1 cites Xu et al. 2025b for alignment risks: got True, want True
+PASS  all ten authors in held text: got True, want True
+
+TOTAL: 36 / 36 PASS

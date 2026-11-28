@@ -1,0 +1,31 @@
+ok  S1 rows per sitting: computed=(15, 15) key=(15, 15)
+ok  S2 keys exactly {question, answer}: computed=True key=True
+ok  S3a bare-integer answers in [0,999]: computed=29 key=29
+ok  S4 distinct questions: computed=30 key=30
+ok  S5 repo inventory: computed=['.gitattributes', 'README.md', 'aime2025-I.jsonl', 'aime2025-II.jsonl'] key=['.gitattributes', 'README.md', 'aime2025-I.jsonl', 'aime2025-II.jsonl']
+ok  S6 card configs + license: computed=(['AIME2025-I', 'AIME2025-II'], 'mit') key=(['AIME2025-I', 'AIME2025-II'], 'mit')
+ok  S7 ch57 case-study answer 821 present in tracker: computed=True key=True
+ok  I-1 bases: computed=70 key=70
+ok  I-2 heptagon area (quad reads 288 first): computed=(288, 588) key=(288, 588)
+ok  I-3 flavor assignments mod 1000: computed=16 key=16
+ok  I-4 lattice pairs: computed=117 key=117
+ok  I-5 permutations /22: computed=279 key=279
+ok  I-6 trapezoid r^2+s^2: computed=504 key=504
+ok  I-7 last word holds G (m+n): computed=821 key=821
+ok  I-8 tangent k sum (m+n): computed=77 key=77
+ok  I-9 rotated parabola (a+b+c): computed=62 key=62
+ok  I-10 sudoku band factorization sum: computed=81 key=81
+ok  I-11 sawtooth sum (a+b+c+d): computed=259 key=259
+ok  I-15 cube triples mod 3^7: computed=735 key=735
+ok  II-1 area of BGE: computed=468 key=468
+ok  II-2 divisor sum: computed=49 key=49
+ok  II-3 grid colorings: computed=82 key=82
+ok  II-4 log product (m+n): computed=106 key=106
+ok  II-5 arcs DE + 2 HJ + 3 FG: computed=336.0 key=336.0
+ok  II-7 lcm subsets (m+n): computed=237 key=237
+ok  II-8 greedy succeeds: computed=610 key=610
+ok  II-9 zeros + tangencies: computed=149 key=149
+ok  II-10 chair subsets mod 1000: computed=907 key=907
+ok  II-11 equal-length matchings: computed=113 key=113
+
+TOTAL: 29 checks, 29 exact, 0 failed

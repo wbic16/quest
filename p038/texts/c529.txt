@@ -1,0 +1,22 @@
+Concept: the guidance strength. The
+coefficient w >= 0 of a LoopCD update
+(1.2.526): how far past the final
+prediction the contrast extrapolates.
+w = 0 is ordinary decoding; w < 0 walks
+back toward the weak reference and
+degrades accuracy everywhere the paper
+looks, reaching the reference's own
+accuracy at w = -1 — the symmetry that
+certifies the contrast vector as the
+direction of improvement. Two rules set
+it. Fixed: one constant per setting —
+about 0.5 for scoring, 0.2 to 0.3 for
+generation, whose window is narrower
+because early shifts compound across a
+generated prefix. Adaptive (logit form
+only): w = w_max [1 - (p_(1) - p_(2))],
+from the top-two probability margin of the
+unguided prediction — full strength on
+contested tokens, withheld as one
+candidate settles the question. Source:
+Paper 038.

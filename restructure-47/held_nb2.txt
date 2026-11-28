@@ -1,0 +1,317 @@
+===== 1.1.1/1.1.1/1.2.954 =====
+# 1.2.954 — Schwartz homology
+
+Section 5.3 of the work, with the
+Introduction's Section 1.4. For a
+representation V in the category
+Smod_G (1.2.956) of an almost linear
+Nash group G, take a strong projective
+resolution P. -> V -> 0 — relatively
+projective terms, strong arrows — and
+let V_G = V / I^ς(G).V be its
+coinvariants, the quotient by the
+augmentation ideal of the Schwartz
+density algebra D^ς(G) = S(G) d_r g
+acting by (10). The i-th Schwartz
+homology H^S_i(G; V) is the i-th
+homology of the complex (P.)_G; it is
+independent of the resolution, carries
+the subquotient topology, and may or
+may not be Hausdorff. In degree zero
+it is the coinvariants themselves
+(Proposition 5.13): H^S_0(G; V) = V_G.
+The theory is the Schwartz form of
+Blanc and Wigner's smooth homology:
+Theorem 1.8 identifies the two as
+topological vector spaces, and by
+Theorem 7.7 both are the relative Lie
+algebra homology, H^S_i(G; V) =
+H_i(g, K; V) — the homology the
+comparison theorems of this cluster
+(1.2.495, 1.2.498) are stated in,
+computed here from the analytic side.
+Finite-dimensional homology is
+Hausdorff (Proposition 1.9); in
+general Hausdorffness is not given,
+and the work's vanishing and
+finiteness criteria (1.2.960, 1.2.961)
+are its tools for buying it back case
+by case. (Paper 085, Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.958 =====
+# 1.2.958 — Tempered vector bundles and their Schwartz sections
+
+Sections 2.2–2.4, 3.3 and 6.1 of the
+work. A linear family φ: M × E_1 ->
+E_2 over a Nash manifold is of
+moderate growth when its seminorms
+are bounded by positive Nash
+functions, and tempered when it is
+smooth and every Nash derivative of
+it is still of moderate growth
+(Definitions 2.2–2.8); a tempered
+vector bundle is a Frechet bundle
+whose charts are glued by tempered
+bundle maps (Definitions 2.13–2.15).
+The homogeneous bundle G ×^H V_0 over
+G/H carries a canonical tempered
+structure, built from Nash sections
+of the quotient map (Section 3.3),
+and the action map of every
+representation in Smod_G is itself a
+tempered linear family (Lemma 3.1) —
+the category and the geometry are
+made of the same material. The
+Schwartz sections Γ^ς(M, E) are the
+image of the local Schwartz functions
+under extension by zero, with the
+quotient topology (Definition 6.1);
+for a tempered G-vector bundle they
+form a representation in Smod_G
+(Proposition 6.3), extension by zero
+from an open Nash submanifold is a
+closed embedding, and the sections
+over a finite open cover satisfy the
+exact sequence of Proposition 6.4.
+This is the geometric substrate the
+homology theory computes on: the
+bundle Xiao's extension theorem
+(1.2.939) is stated over is this
+chapter's object at work — here the
+bundle theory is built from the
+linear families up, at its source in
+this work's Sections 2–3. (Paper 085,
+Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.959 =====
+# 1.2.959 — Borel's lemma for Schwartz sections
+
+Propositions 8.2 and 8.3 of the work,
+its Section 8.1. Let U be an open
+Nash submanifold of M, Z = M ∖ U, and
+Γ^ς_Z(M, E) = Γ^ς(M, E) /
+Γ^ς(U, E|_U) the quotient of the
+Schwartz sections by extension by
+zero. Filter the quotient by order of
+vanishing along Z: Γ^ς_Z(M, E)_k is
+the image of the sections k-vanishing
+at every point of Z. Proposition 8.2:
+the natural map
+
+Γ^ς_Z(M, E) -> lim←_k Γ^ς_Z(M, E) /
+Γ^ς_Z(M, E)_k
+
+is a topological linear isomorphism —
+a section on the quotient is its
+compatible family of jets along Z,
+and a section vanishing to every
+order along Z is already supported in
+U: the filtration is exhaustive.
+Proposition 8.3: when Z is a closed
+Nash submanifold, the graded pieces
+are Schwartz sections over Z itself,
+
+Γ^ς_Z,k / Γ^ς_Z,k+1 ≅ Γ^ς(Z,
+Sym^k(N*_Z(M)) ⊗ E|_Z),
+
+the k-th jet across Z being a section
+of the k-th symmetric power of the
+conormal bundle. Both are Borel's
+lemma transported to tempered
+bundles, after Aizenbud–Gourevitch
+[2]; the general Z is reached by a
+semialgebraic stratification. THIS IS
+THE PIECE THE BOOK ALREADY SPENDS:
+Paper 036's Section 3 grounds the
+exhaustivity of its orbit filtration
+and its normal-symbol sequence on
+'Borel's lemma; see [CS21,
+Propositions 8.2–8.3]' — the citation
+verified against this text at 103.1.3,
+the propositions standing in v2
+exactly where the journal form's
+numbering puts them. (Paper 085,
+Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.960 =====
+# 1.2.960 — The automatic extension theorems
+
+Theorems 1.12, 1.13 and 1.15 of the
+work, proved in its Section 8. Let M
+be a G-Nash manifold, E a tempered
+G-vector bundle, U a G-stable open
+Nash submanifold, Z = M ∖ U with
+finitely many G-orbits, and
+Γ^ς_Z = Γ^ς(M, E) / Γ^ς(U, E|_U) the
+boundary quotient. Theorem 8.5 (the
+engine, stated as Theorem 1.12): if
+at every z in Z and every k ≥ 0 the
+stabilizer homology
+H^S_{i+1}(G_z; E_z ⊗ Sym^k(N*_z) ⊗
+δ_{G/G_z} ⊗ χ) is finite dimensional
+and H^S_i of the same vanishes, then
+H^S_i(G; Γ^ς_Z ⊗ χ) = 0 — the
+boundary contributes nothing in
+degree i. Theorem 1.13 reads it as
+extension: extension by zero induces
+an injective map on H^S_{i−1} and a
+surjective OPEN map on H^S_i from
+the open part to the whole (openness
+by Lemma 8.6, the work's own lemma:
+a surjective map on Frechet-complex
+homology is open), an isomorphism
+under the same vanishing one degree
+down. Theorem 1.15 is the finite-rank
+form: for finite-dimensional fibres
+the stabilizer conditions become a
+subquotient-avoidance test on the
+Levi factor's homology, through the
+vanishing criterion 1.2.961. The
+proof is the Borel filtration
+machine: Borel's lemma (1.2.959)
+filters the quotient by vanishing
+order, Shapiro's lemma (1.2.957)
+moves each graded piece to a
+stabilizer, and a Mittag-Leffler
+limit (Lemma 8.4) assembles the
+degrees. Its examples are Tate's
+thesis (Example 1.16) and the
+uniqueness of Whittaker models
+(Example 1.17). Filed as the homology
+theory's form of the cluster's
+recurring shape: extension across a
+stable open, priced at the boundary —
+Xiao's extension theorem (1.2.939) is
+the same shape for distributions
+themselves. Theorem 1.15 is one of
+the two results the version of
+record corrects against the
+published version (103.1.4).
+(Paper 085, Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.963 =====
+# 1.2.963 — The Bruhat filtration by support
+
+Section 2 of the work. Let
+I(sigma, lambda) = C^infinity-Ind
+from a parabolic P containing the
+minimal P_0, and enumerate the Weyl
+coset representatives W(M) = {w_1,
+..., w_r} so that the Bruhat cells
+O_i = N_0 w_i P/P of G/P ascend in
+dimension. With U_i the complement of
+the closed union Z_{i-1} of the
+smaller cells and Res_i the
+restriction of distributions to U_i,
+the Bruhat filtration is the chain of
+submodules I_i of I(sigma, lambda)
+whose elements are the distributions
+supported on the closed unions:
+Res_i maps I_i injectively into the
+tempered distributions on U_i
+supported on the closed cell O_i-bar.
+Each step isolates one cell; the
+quotient I_i/I_{i-1} is the cell's own
+contribution, and the filtration is
+the skeleton the whole description
+hangs on — the model of each step
+(1.2.964), its analytic construction
+(1.2.965, 1.2.966), its pricing
+(1.2.967) and its algebraic form
+(1.2.969). The filtration is the
+distribution-valued sibling of the
+smooth Bruhat filtration of Paper 036
+(1.2.505): the same Bruhat order, run
+on the induced representation itself
+rather than on the Jacquet functor's
+domain, and the construction Paper
+083's chapter cites this work for
+('Abe used the Bruhat filtration to
+study generalized Jacquet modules').
+(Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.964 =====
+# 1.2.964 — The orbitwise model
+
+Section 2 of the work. On the i-th
+Bruhat cell O_i, with N_i its
+unipotent parametrization and delta_i
+the cell's base distribution, the
+model space I_i^0 is the image under
+the normal-derivative operator E of
+the polynomial densities on the cell
+valued in the Levi side's own
+generalized Jacquet module:
+I_i^0 = E((P(N_i) eta_i^{-1} tensor
+J^{w_i^{-1} eta}_0(sigma tensor
+e^{lambda+rho})) delta_i), where
+eta_i is the character transported to
+the cell. Lemma 2.9 places the
+filtration inside the model: the
+restriction Res_i of every element of
+I_i is such a normal derivative —
+Im Res_i is contained in I_i^0. The
+description is recursive in the
+work's own sense: a Bruhat cell's
+content is not a function space but
+the smaller Levi group's generalized
+Jacquet module at the twisted
+character w_i^{-1} eta, spread over
+the cell as polynomial densities and
+lifted off it by normal derivatives.
+That the model exhausts the quotient
+is not Section 2's claim — it is
+Theorem 4.7's (1.2.967), reached by
+the analytic machinery of Section 4
+(1.2.965, 1.2.966). The local fact
+beneath the model — a distribution
+annihilated by a power of Ker eta is
+a polynomial density — is the
+appendix's characterization
+(1.2.973). (Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.965 =====
+# 1.2.965 — The pairing integral's meromorphic continuation
+
+Proposition 4.4 of the work, the
+analytic input of Section 4. For a
+model element x = E((f eta_i^{-1}
+tensor u^0) delta_i) of I_i^0
+(1.2.964), the pairing of x against
+the induced representation's sections
+over the cell is the integral
+I_{f, u^0}(phi_lambda), taken over
+N_i. It converges absolutely when
+<alpha-check, Re lambda> is large for
+every simple root outside the Levi,
+and it extends to a meromorphic
+function of lambda on all of a*. Two
+holomorphicity statements price the
+poles: at the top cell (i = r) the
+extension is holomorphic when the
+support of eta is all of Pi; and at a
+given lambda it is holomorphic when
+<alpha-check, lambda + nu> avoids the
+non-positive integers for every
+exponent nu of the Levi side's
+generalized Jacquet module — the
+poles that remain are those of the
+Knapp-Stein intertwining operators
+[KS80]. The integral is the bridge
+between the model, which is written
+at one lambda, and the module, which
+lives at every lambda: elements are
+reached from the region where the
+integral converges by continuation,
+and the deformation of Lemma 4.5
+(1.2.966) is this continuation read
+along the line lambda + t rho.
+(Paper 086, Chapter 104.)
+
+

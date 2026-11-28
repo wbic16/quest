@@ -1,0 +1,24 @@
+Concept: the snapshot/restore cache
+protocol. The bookkeeping that makes
+looping sound at decode time, where the
+loop body must read the past key-value
+cache without corrupting it: before each
+loop iteration, the cache length of
+every loop layer is snapshotted; the
+iteration attends to the past and writes
+its entries; the cache is then cropped
+back to the snapshot, annulling the
+iteration's writes; and only after the
+final iteration does one canonical entry
+per loop layer get written, taken from
+the loop's blended output (cache = last)
+or from the window's input state
+(cache = first). The invariant the
+protocol keeps: after the loop, the
+cache holds exactly what an unlooped
+pass would have left. Its absence is the
+paper's most catastrophic decode
+configuration — with cache handling
+disabled, a 4B model's MBPP score falls
+23.40 points (its Appendix G.2).
+Source: Paper 040 (Appendix C).

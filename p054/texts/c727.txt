@@ -1,0 +1,26 @@
+# 1.2.727 — the layer predictor
+
+A lightweight language model — a
+RoBERTa-base in the paper's best
+configuration — trained end to end as
+a classifier from a prompt to its
+optimal contrastive layer (1.2.724),
+over the classes the search can
+return: the first half of depth, plus
+the embedding layer, plus the
+no-contrast label (1.2.728) — eighteen
+classes for a thirty-two-layer model.
+Class frequencies are reweighted
+inversely, so rare layers are not
+swallowed by the common ones. The
+predictor reads the raw prompt only;
+it never sees the large model's
+states, and its forward pass runs
+beside the large model's, at a
+sixty-fourth of its size. Its measured
+accuracy — mostly above half, against
+eighteen classes — is the paper's
+evidence that the prompt-to-layer
+mapping is learnable at all; its
+errors are the method's ceiling in
+practice.

@@ -1,0 +1,17 @@
+# 1.2.755 — the repetition cost of contrast
+
+A failure the contrast itself causes:
+subtracting a premature layer's
+logits can demote the tokens that
+keep a generation coherent, and the
+output loops — the paper's own
+example repeats one sentence's tail
+until the length cap. DoLa pays for
+its factuality with a repetition
+penalty applied to tokens already
+generated, a patch the baseline does
+not need. The cost is recorded here
+because the method's accounting
+usually omits it: the contrast is
+not free even where it is right.
+(Paper 056, Chapter 74.)

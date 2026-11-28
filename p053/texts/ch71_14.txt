@@ -1,0 +1,95 @@
+# 71.1.4 — Caveats and the state of the text
+
+Three tensions between the report's
+prose and its own tables, each verified
+in exact shape at 71.1.3. First: the
+base-model prose claims Qwen3-32B-Base
+outperforms Llama-4-Scout on all 15
+benchmarks; its own Table 4 gives 14 —
+on INCLUDE the Scout prints 68.09
+against the 32B's 67.87, a margin of
+0.22. The claim fails on one of its
+fifteen, by the document's own numbers;
+the table stands, the sentence does
+not, and no sentence in the report
+notes the exception. Second: the same
+prose gives the flagship's activated
+parameters as '2/3' of DeepSeek-V3's —
+22 of 37 is 0.595, and the report
+itself states the same ratio
+accurately as 60% at Table 11; the
+fraction overstates by some seven
+points against the document's own
+counts. Third: one of Table 22's
+thirty delta annotations — LiveBench,
+Stage 4 non-thinking, printed +2.8 —
+where its own displayed cells give
+59.8 − 57.1 = +2.7; the other
+twenty-nine recompute exactly. All
+three are filed as caveats, not False
+filings: the registry's two False
+filings are load-bearing claims of a
+proof, refuted at the claim's own
+level, while these are summary prose
+against tables that print the true
+values beside the sentences — and the
+filing records each failure in full
+at the place a reader of the tables
+will meet it. The tables, which are what
+the book's other chapters consume,
+are internally consistent everywhere
+the house could recompute them.
+
+Rounding grain: nine of the 252
+per-language average rows of Tables
+24-35 differ from the mean of their
+printed components by exactly 0.1,
+in both directions — the expected
+noise of averages computed before
+their components were rounded for
+print, recorded as grain, not error.
+One RULER average (Table 23) is the
+same shape: the unrounded mean 90.05
+printed as 90.1.
+
+What stands attributed. Every
+benchmark score in the report: the
+house recomputed the arithmetic among
+printed numbers; it did not and
+cannot rerun the evaluations, and the
+scores stand on the team's harness —
+for AIME, thirty questions sampled 64
+times each, mean accuracy, by the
+report's own protocol. The reasoning
+RL curve — AIME'24 rising 70.1 to 85.1
+over 170 steps — is prose only, no
+table prints its points. The claim
+that the flagship's activated
+non-embedding parameters are one fifth
+of comparable dense models' cannot be
+recomputed: non-embedding counts are
+not printed. The summary's '1/10 of
+the activated parameters of the
+Qwen2.5 dense base model' for the
+small MoE has an ambiguous referent —
+3B is a tenth of the 32B at prose
+grain, a twenty-fourth of the 72B —
+and stands attributed as printed.
+Presentation: Table 6's caption names
+its subject 'Qwen8B-Base' for
+Qwen3-8B-Base, and its INCLUDE row is
+headed 'IINCLUDE'.
+
+The state of the text: a versioned
+preprint, arXiv:2505.09388v1,
+submitted 14 May 2025, held as the
+arXiv HTML rendering; the report's
+sixty named core contributors and its
+further contributor list stand as
+printed, and the models are released
+under Apache 2.0. The scores other
+chapters of this book report on
+Qwen3 models were computed by those
+chapters' own harnesses, not read
+from this report; this filing changes
+nothing in them.

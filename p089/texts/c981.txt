@@ -1,0 +1,40 @@
+# 1.2.981 — The tempered partition of unity
+
+The gluing engine (Sections 4.4 and
+5.2, Appendix A.3). Let U_1, ..., U_k
+be a finite cover of a Nash manifold
+M by open semi-algebraic sets. Then
+there are tempered functions
+alpha_1, ..., alpha_k on M with
+alpha_1 + ... + alpha_k = 1 and
+alpha_i phi in S(U_i) for every
+Schwartz phi on M: a partition of
+unity subordinate to the cover,
+tempered rather than merely smooth
+(Theorem 4.4.1 for affine M, Theorem
+5.2.1 in general). Temperedness is
+the point: an ordinary smooth
+partition would multiply a Schwartz
+function out of the Schwartz space;
+a tempered one multiplies inside it
+(1.2.975), so local Schwartz data
+can be cut, moved and reassembled
+without leaving the category. The
+construction runs through the basic
+collections of Appendix A.3 — a
+basic open is M_F, the locus where
+a finite set F of Nash functions is
+everywhere positive, and every
+finite semi-algebraic cover refines
+to a basic one carrying such a
+partition (Proposition A.3.4). This
+is the machine under the cosheaf
+property of S_M, under the passage
+from affine to abstract manifolds in
+the characterization 1.2.980, and
+under the localization step of the
+extension theorems 1.2.982. Whether
+the basic opens M_F form a basis of
+the topology for non-affine M the
+authors state they do not know
+(Q389). (Paper 087, Chapter 105.)

@@ -1,0 +1,136 @@
+# 82.1.5 — Open questions, novelty
+
+Q291, THE FIXED-POINT QUESTION.
+The dose is not monotone: the
+cycle pattern's third repetition
+falls below its second at op15
+(61.6 against 62.1) and at op21
+(32.0 against 35.4), and the
+paper's own Figure 3(c) shows an
+effective depth of 32 scoring
+below 16. Appendix I asks whether
+VLD has 'inherent fixed points
+beyond which performance no longer
+improves'. Sharpened: is the
+turning point a property of the
+pattern, of the base model's
+depth, or of the task's operation
+count — and can it be read off the
+base model before the sweep is
+spent, the way the contrast line's
+gap (1.2.811) still cannot be
+(Q287)? A dose–response census
+across bases at matched effective
+depths decides the first reading;
+nothing in the sixty-four papers
+filed predicts a turning point for
+any loop.
+
+Q292, THE PLACEMENT QUESTION.
+Table 7's ordering is the paper's
+quietest surprise: on the
+eight-layer cycle, repeating only
+the later layers (64.2) beats
+repeating all of them (62.0),
+which beats no repetition (60.5),
+which beats repeating only the
+early layers (54.2) — the one
+arrangement that harms. The
+country's other members spend
+their early states as references —
+LoopCD's first state (1.2.535),
+DoLa's premature layers — weak
+sides of a contrast. Here the
+early layers are not a reference
+but a site, and repeating them is
+worse than leaving the model
+alone. Is the split's reasoning
+gain (1.2.819) a property of depth
+as such, or of depth added late —
+computation spent near the
+readout? The paper runs the
+placement sweep on one backbone
+at one pattern; a second family
+decides whether placement is a law
+of the loop or a fact of this
+model.
+
+Q293, THE MEASURE QUESTION. The
+split's storage half (1.2.819)
+rests on one instrument: absorbed
+entropy over random tokens
+(1.2.820), reported as a figure
+without numbers (82.1.4). The
+measure's own source — Allen-Zhu &
+Li 2024 — prices capacity on
+structured material, biographies
+whose facts can be probed one by
+one. Do the two instruments agree
+that repetition leaves capacity
+flat? If a structured-knowledge
+measure moved under VLD while ΔH
+stayed flat, the split would be an
+artifact of its instrument — the
+loop buying a kind of storage the
+random corpus cannot see. The
+paper never runs a second
+instrument; the question is the
+filing's, and it is decidable with
+the paper's own setups.
+
+Q294, THE TRANSFER QUESTION. The
+synthetic laws are measured on
+GPT-2 models of 50M to 200M
+parameters trained from scratch;
+the real-world leg is one 3B
+model, one pattern (cycle), its
+repetition inserted before a LoRA
+fine-tune on a 2.3-billion-token
+corpus (2,404.68 million by its
+own table, 82.1.4). Are the two
+legs one phenomenon — depth bought
+by repetition — or is the 3B gain
+adaptation around a repeated
+block, a different mechanism
+wearing the scaling law's name?
+The legs share no model, no scale
+and no training regime, and the
+paper's generality claim (its
+third finding) rests on their
+being the same thing. A
+from-scratch run at the middle
+scale, or the synthetic protocol
+at a second family, decides.
+
+NOVELTY BY AUTHOR — Ruike Zhu:
+True +1 (the house check, 82.1.3),
+False +0, Unknown +8 (the four
+concepts 1.2.817-1.2.820, and
+Q291-Q294), Fiction +0.
+NOVELTY BY AUTHOR — Hanwen Zhang:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Kevin Li:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Tianyu Shi:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Yiqun Duan:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Chi Wang:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Tianyi Zhou:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Arindam
+Banerjee: True +1, False +0,
+Unknown +8, Fiction +0.
+NOVELTY BY AUTHOR — Zengyi Qin:
+True +1, False +0, Unknown +8,
+Fiction +0.
+All nine authors are new to the
+book and their vectors are drawn
+fresh at 1.5.6 (82.1.6).

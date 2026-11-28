@@ -1,0 +1,61 @@
+# The standoff — Paper 041 (Chapter 59) against the book
+
+Paper 041 founds cluster AU, and the
+standoff is first against the book's own
+verification country, Chapters 50-51
+(cluster AO). The Lean find (1.2.569)
+sits one layer away from the Riemann
+artifact's question and must not be
+merged with it. Chapter 50's criterion
+prices kernel soundness: whether the
+kernel accepts only what it should,
+checked by independent kernels on a
+post-fix toolchain. The Ephyra find
+prices agreement: the elaborator built a
+matcher that was wrong, and evaluator,
+compiled code and kernel — each faithful
+to the elaboration it was handed —
+agreed on the wrong answer, so decide
+certified a falsehood's negation. The
+same repository index that carries this
+bug carries its converse several times
+over: proofs the kernel rejects, built
+by grind — the kernel as backstop,
+working exactly where the defect is
+downstream of it, in material offered to
+it. The two shapes together draw the
+map this filing adds: a checker is
+protected by independent checking of its
+kernel against defects in the kernel,
+and by property-based differential
+testing against defects in what the
+kernel is fed. Neither instrument
+substitutes for the other, and the
+question the pair opens stands at Q198.
+Nothing here touches 1.2.460: the claim
+stands as the addendum at 50.1.7 left
+it, and this chapter's evidence is about
+a different layer of a different defect.
+
+Against cluster AC the standoff is the
+founding's own (59.1.1), sharpened by
+one held concept: the distribution bug
+(1.2.281) — a defect no single execution
+can reveal, visible only across a set of
+executions — is, stated plainly, a
+property over executions, and AC's
+fuzzer hunted such things with luck as
+the oracle's grain and a hand-built
+workload (1.2.284) as its knowledge.
+Cluster AU's founding claim is that the
+property can be stated instead of
+emerging, and the workload replaced by a
+generator that is itself rewritten
+against coverage — AC's search over
+executions, given a specification and a
+self-improving driver. The chapters link
+there and the countries stay apart: AC
+prices what search finds when the
+specification is partial; AU prices what
+changes when it is stated and the driver
+learns.

@@ -1,0 +1,85 @@
+
+
+CHAPTER 52 (Paper 034 — CPU-ARC: reasoning
+kept as code)
+
+M1 — the gated-use loop. States: REQUEST;
+CACHE TRIED; ANSWERED BY CACHE; FELL THROUGH
+(on either miss mark — no answer returned,
+or the run's error raised); ANSWERED BY THE
+MODEL. Moves: the cache is tried first,
+always; a returned answer is served; either
+miss mark passes the request untouched to
+the full model. The gap named for the
+machine: the gate tells answer from
+no-answer and nothing finer, so a wrong
+answer in good form passes as a right one —
+the correctness of all it serves is carried
+by the building machine entire. Home:
+52.1.2; concept 1.2.476. [stated]
+
+M2 — the building of an entry. States: the
+four opening phases in order (ISOLATED,
+BROKEN DOWN, PARAMETERS NAMED, PLANNED);
+the candidate loop — CANDIDATE, CHECKED,
+REGISTERED, or back to CANDIDATE with the
+failure written out; the root's two gates —
+RIGHT ON ITS OWN VALUES, RIGHT ON
+FRESH-PULLED VALUES; ENTRY POINTS
+REGISTERED; MERGED into the master cache.
+The gap named for the machine: every gate is
+kept by a judge of the same model's family
+that wrote the candidate — no state at which
+a non-model check decides. Home: 52.1.2;
+concept 1.2.475. [stated]
+
+M3 — the serving of a request. States:
+SEARCHED; BELOW THE LINE (the miss, handed
+to the gated-use loop); FOUND; VALUES
+PULLED; RUNNING; ANSWERED, the narration
+with the results. The gap named for the
+machine: its whole coverage hangs on the one
+likeness threshold at SEARCHED, set by the
+cache's keeper — no state sets it, checks
+it, or reports its cost in either direction.
+Home: 52.1.2; concepts 1.2.476, 1.2.474.
+[stated]
+
+M4 — the context stack. States: a stack of
+memory layers, each read by likeness; a call
+pushes a fresh layer holding its given
+values; reads search from the top down, the
+nearest scope winning; on return the layer
+is lifted and its results handed up as named
+values. The gap named for the machine:
+inside one layer, two values under near
+descriptions are separated only by the
+likeness search — scoping keeps siblings
+apart by construction and cannot keep
+meanings apart within a layer. Home: 52.1.2;
+concept 1.2.473. [stated]
+
+M5 — the making of the target. States: LOGS
+GATHERED (the run-time roles' records only);
+GROWN (made variants at about ten for one,
+their answers the source's); TRAINING;
+STOPPED (three epochs without gain, the
+best state kept); SERVING AS TARGET. The gap
+named for the machine: the grown set's
+answers pass into training with no judge
+state in this machine — a wrong answer in a
+seed grows about ten wrong lessons, and no
+state counts them. Home: 52.1.2; concept
+1.2.479. [stated]
+
+M6 — the threefold testing pipeline. States,
+per change of a problem: MADE; JUDGED
+(unanimity, or the candidate dies); RUN;
+MARKED — against the held answer where the
+values were held, against the maker's
+validated trace where they changed. The gap
+named for the machine: for changed values,
+maker, judges, and mark share one model's
+family, and no state can rule out a
+blindness all three hold in common. Home:
+52.1.2; concept 1.2.478. [stated]

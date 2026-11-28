@@ -1,0 +1,69 @@
+# House check for Paper 090 (H. Hecht and J. L. Taylor,
+# 'A remark on Casselman's comparison theorem', in
+# Geometry and Representation Theory of Real and
+# p-adic Groups (Cordoba, 1995), Progr. Math., vol.
+# 158, Birkhauser, Boston, MA, 1998, pp. 139-146; DOI
+# 10.1007/978-1-4612-4162-1_7), against the held text
+# (p092-paper.txt), the publisher's chapter record
+# (held at p092/springer-record.txt, checked by hand),
+# and the citing chapters' held texts
+# (p092-citing036.txt, p092-citing084.txt). Declared
+# before integration.
+# HELD SCOPE: PARTIAL — the publisher's preview PDF
+# (the work's pp. 139-140 entire: title page, opening,
+# Theorem 1, Proposition 2, the reduction (1),
+# Proposition 3 and the opening of its proof, the
+# Schmid footnote), fetched once from
+# page-one.springer.com and extracted with pdftotext
+# -layout (4,898 bytes, 91 lines). The body beyond
+# p. 140 is not publicly readable (location trail at
+# p092/location-trail.md). The refs leg yielded 0
+# (the held pages carry no bibliography; the
+# bibliography is the publisher's, held in the
+# chapter record); the frontier tool returned
+# 0/0/0, and the frontier was hand-verified entire
+# against the queue and the walk's would-be pool:
+# 1 in-queue, 5 already standing, 2 new.
+# -- Identity: the held pages stamp themselves --
+present p092-paper.txt A REMARK ON CASSELMAN'S
+present p092-paper.txt HENRYK HECHT AND JOSEPH L. TAYLOR
+present p092-paper.txt Geometry and Representation Theory of Real and p -adic groups
+present p092-paper.txt Birkhäuser Boston 1998
+# -- The citing records: Chapter 54's two spends, --
+# -- Paper 084's entry and its recall --
+present p092-citing036.txt deduced the smooth comparison theorem from the
+present p092-citing036.txt [ HT98 , Proposition
+present p092-citing036.txt Birkhäuser, Boston, MA, 1998
+present p092-citing036.txt Geometry and Representation Theory of Real and p p -adic Groups
+present p092-citing084.txt proof in [12]. By Casselman’s subrepresentation theorem there is a finite-dimensional
+present p092-citing084.txt comparison theorem for smooth
+# -- The theorems and the machinery --
+present p092-paper.txt 1. Theorem. (Casselman, unpublished) For each p, the map Hp(u , M) --+
+present p092-paper.txt it follows that the homology groups Hp(u, MOO) are finite
+present p092-paper.txt 2. Proposition. The map Hp(u, M) --+ Hp(u, if) is an isomorphism.
+present p092-paper.txt 3. Proposition. It is enough to prove (1) in the case of a principal series
+present p092-paper.txt obtained by induction from a finite dimensional representation of
+present p092-paper.txt the space of analytic vectors in any Banach space globalization
+present p092-paper.txt exact functors from the category of Harish-Chandra modules to the
+present p092-paper.txt Koszul complex
+present p092-paper.txt finite dimensional modules for the group
+present p092-paper.txt minimal and smooth globalization functors, we get resolutions
+present p092-paper.txt of a more general result of Casselman, which holds for arbitrary parabolic
+present p092-paper.txt general comparison theorem proved by Bratten ([1])
+present p092-paper.txt obtained by U. Bunke and M. Olbrich by applying results of W. Schmid and
+present p092-paper.txt W. Schmid informed us that Casselman's Theorem also follows from his joint work with
+# -- Designed items: the extraction's own artifacts --
+# -- and the text's spelling split --
+present p092-paper.txt This result can be easily deduced from the main result of [4J.
+present p092-paper.txt a generalised
+# -- Filing arithmetic (the preregistration's sums) --
+arith 1007 + 9 == 1016 tol 0
+arith 2297 + 18 == 2315 tol 0
+arith 346 + 3 == 349 tol 0
+arith 1 + 5 + 2 == 8 tol 0
+arith 458 + 1 == 459 tol 0
+arith 488 + 1 == 489 tol 0
+arith 146 - 139 + 1 == 8 tol 0
+arith 140 - 139 + 1 == 2 tol 0
+# -- The queue stands preserved --
+jsonl-rows p092-queue.jsonl == 624

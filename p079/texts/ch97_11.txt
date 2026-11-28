@@ -1,0 +1,82 @@
+# Chapter 97 — Paper 079: Parcae: Scaling Laws For Stable Looped Language Models (Prairie et al.)
+
+Hayden Prairie, Zachary Novack,
+Taylor Berg-Kirkpatrick and
+Daniel Y. Fu (University of
+California, San Diego; Prairie
+and Fu also Together AI),
+arXiv:2604.12946v1 — the only
+version, submitted 2026-04-14.
+A looped language model made
+stable by construction, and the
+scaling laws of looping as a
+compute axis: the middle-looped
+architecture of the
+recurrent-depth family is recast
+as a dynamical system over the
+residual stream; its instability
+is traced to the injection
+parameters' spectral norm; a
+negative-diagonal
+parameterization, discretized,
+holds that norm below one at
+every step of training; and with
+stability in hand, FLOP-optimal
+training is shown to grow
+recurrence and data in tandem
+under power laws, while
+test-time recurrence buys a
+saturating exponential approach
+to the trained depth's floor.
+
+THE DELTA. Cluster AT gains its
+twenty-first paper, and with it
+the country's stability theory
+and its price list. The work
+stands downstream of Huginn
+(Chapter 66), whose architecture
+it inherits and whose training
+algorithm it corrects in two
+places — the depth draw made
+per-sequence (1.2.916), and the
+sampler made faithful to the law
+it names (1.2.917) — and of Ouro
+(Chapter 73), whose scaling laws
+it succeeds with a different
+variable: not the maximum step of
+a gated family but the mean of a
+sampled depth, at stored
+parameters held fixed (1.2.918).
+Above the architecture it sets
+the lens the whole family can now
+be read through — the loop as a
+dynamical system (1.2.914), under
+which the field's two injection
+forms are a marginal and an
+unstable system — and the
+construction the lens prescribes,
+the negative diagonal (1.2.915),
+with the prelude norm (1.2.920)
+at the interface the forensics
+indicted. Its two laws join into
+one (1.2.919). Chapter 56, which
+cites this work, has spent its
+1.3B member as a measuring
+instrument — its coda attenuation
+stands at 1.2.534 — since before
+the book held the work itself;
+this chapter is that instrument's
+construction record, and it puts
+one of the citing chapter's
+characterizations in question
+(Q356).
+
+Seven concepts are coined at
+1.2.914-1.2.920; no held concept
+is revised. Five state machines
+are stated in the work. Five
+questions are filed (Q352-Q356).
+The concept count reaches 920 —
+Pass #42's restructuring trigger,
+met exactly; the walk stops here
+for the pass.

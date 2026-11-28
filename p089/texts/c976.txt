@@ -1,0 +1,39 @@
+# 1.2.976 — Generalized Schwartz functions
+
+The dual side of the theory. For a
+Nash manifold M and a Nash vector
+bundle E, write E-tilde for the
+twisted dual bundle E* tensor D_M,
+D_M the bundle of densities; the
+generalized Schwartz functions are
+the continuous dual of the Schwartz
+sections of the twist:
+G(M, E) = (S(M, E-tilde))* (Sections
+1.2 and 5.1) — distributions, but
+built on Schwartz sections rather
+than on compactly supported ones.
+The construction exists to repair a
+failure of the classical theory,
+the work's stated main motivation:
+for the circle and an open arc U in
+it, the quotient of the classical
+distributions on the circle by those
+supported off U is the dual of the
+Schwartz functions on U, not the
+distributions on U — the quotient
+property fails, and with it every
+devissage by support. For the
+generalized functions the quotient
+holds: G(M)/G(M)_Z is G(U) for U the
+complement of a closed Z (Corollary
+5.4.4, on the characterization
+1.2.980). As a sheaf over the
+restricted topology (1.2.977) G_M
+is flabby, where the Schwartz
+sections form a cosheaf; the
+supported spaces G(M, E)_Z carry
+the transversal filtration of
+1.2.983, the pair of statements
+Chapter 54 spends for its
+Borel-lemma facts. (Paper 087,
+Chapter 105.)

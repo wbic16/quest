@@ -1,0 +1,73 @@
+# 90.1.3 — House check: the arithmetic recomputed (Paper 072)
+
+The check recomputed what the
+work states in numbers, from the
+held text, the figures' captions
+and the appendix tables — seven
+declarations through the house
+harness and twenty-three hand
+checks against the held text,
+all passing.
+The counting closes entire: the
+examination's split sums (7,500
+training + 1,000 test = 8,500);
+the bibliography counts to
+twenty-nine references; the
+related-dataset census the work
+prints stands as printed
+(Dolphin18K 18K, AQuA-RAT 100K,
+Ape210K 210K, ASDiv 2.3K, MathQA
+some thirty percent
+inconsistencies). The size sweep
+closes: 175 problems to 6B
+parameters is the 29.2-fold the
+work calls approximately thirty.
+The no-reasoning ablation closes:
+removing solution steps costs
+15.4 points (20.6 to 5.2), the
+quarter-share the text claims.
+The error census closes and
+tightens: Appendix A bounds
+breaking errors below two percent
+of problems, and the body text
+stands inside the bound, at 1.7
+percent still producing
+disagreements. The learning-rate
+table closes: the four base rates
+fall strictly with size (1.6, 1.2,
+1.0 in units of 10^-5 for 3B, 6B,
+12B; 6.0 x 10^-6 at 175B), and
+the fifth 1.0 x 10^-5 in the
+table is the verifier's own rate,
+not a fifth model. The training
+recipe closes across the work:
+epochs (generator two, verifier
+one), dropout (twenty percent),
+the hundred-completion budget
+(five consistent statements), the
+batch-size factor of four between
+finetuning and verification —
+each stated twice, in body and
+appendix, and agreeing. Figure
+8(c)'s three hundred completions
+stand against the headline
+hundred, and the exception is
+declared in the table's own note.
+And the check's designed negative
+stands as the chapter's sharpest
+finding: no headline solve rate
+stands in the work's text at all.
+The body text's percentages are
+exactly four — 20.6 and 5.2 (the
+ablation pair), 20 (dropout), 30
+(the related-dataset census) —
+and the claim the work is known
+by, that a judged 6B matches a
+finetuned 175B, exists only as
+two curves in Figure 5. The work
+prints its evidence as figures
+and its numbers as ablations;
+the check can recompute
+everything the work numbers, and
+the work numbers almost nothing
+it is cited for.

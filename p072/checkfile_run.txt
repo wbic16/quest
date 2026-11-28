@@ -1,0 +1,15 @@
+p072.check transferred (attempt 1)
+paper.txt transferred (attempt 1)
+paper.html.tables.json transferred (attempt 1)
+f7467708229a4878b12a03f2988dbec18b0422be7a5a28cfb081ea05e96b7152  paper.txt
+9896eedf788cb29843ed9fe50adae84db371f2c1f0fb3c6bd2c2c8d0813ef809  paper.html.tables.json
+[PASS] tables-count paper.html.tables.json 0 == 23: table 0: 23 rows == 23
+[PASS] arith 7500 + 1000 == 8500 tol 0: 7500 + 1000 = 8500
+[PASS] ratio 175 / 6 == 29.1667 tol 0.001: 175 / 6 = 29.166666666666668
+[PASS] arith 20.6 - 5.2 == 15.4 tol 0.0001: 20.6 - 5.2 = 15.400000000000002
+[PASS] ratio 5.2 / 20.6 == 0.2524 tol 0.0005: 5.2 / 20.6 = 0.2524271844660194
+[PASS] present paper.txt less than 2 percent of problems contain breaking errors: found in paper.txt
+[PASS] present paper.txt 1.7% of problems still produce disagreements: found in paper.txt
+
+7 checks: 7 PASS, 0 TENSION, 0 FAIL
+check exit: 0

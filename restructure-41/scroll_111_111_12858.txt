@@ -1,0 +1,34 @@
+# 1.2.858 — the oracle-free choice
+
+Choosing one sample without the
+tests. The any-of-k measure
+(1.2.855) prices an oracle's pick;
+deployment has no oracle — an
+autocomplete must hand the user a
+single completion, and the tests
+that would judge it do not exist
+yet. The founding work prices the
+distance. Rank the samples by
+their own mean log-probability —
+the judged object's voice, scoring
+itself — and the pick passes for
+44.5% of problems where the
+oracle's pick passes for 77.5%:
+the thirty-three points between
+are the price of choosing without
+the verdict. Sum log-probability
+does worse than chance's pick; a
+second device, ranking by
+back-translation — the probability
+a docstring model assigns the true
+docstring given the sample — beats
+chance and loses to the mean, and
+overfits quickly. The concept is
+the examination country's standing
+gap: every selection signal
+available at the moment of choice
+is the object's own or a sibling
+model's, and none of them is the
+verdict; how much of the gap any
+such signal can close is Q315.
+(Paper 070, Chapter 88.)

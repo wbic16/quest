@@ -1,0 +1,18 @@
+Concept: terminal-only credit
+assignment (the credit bottleneck).
+The defect Paper 047 diagnoses in
+applying outcome-reward RL to looped
+models: a standard objective such as
+GRPO forms a direct relation between
+the reward and the final loop's
+distribution only, so the learning
+signal reaches the earlier loops solely
+by back-propagation through the
+terminal state — as if each token had
+been decided in a single step, when
+the architecture computed a whole
+trajectory to decide it. The paper
+takes the Ouro authors' report that
+RL brought no gains over SFT as this
+mismatch's symptom. Builds on 1.2.524.
+Source: Paper 047, Sections 1 and 3.2.

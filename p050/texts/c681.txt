@@ -1,0 +1,20 @@
+# 1.2.681 — the length-independent step
+
+The unit Paper 050's training aims to
+teach: one RASP-L operation — shift-and-
+XOR for parity, shift for copy, shifted
+XOR with an AND carry for addition —
+that nowhere mentions the input's
+length, so a block that has learned it
+has learned something true at every
+length at once. The paper's wager can be
+stated in this concept's terms: length
+generalization is what learning the
+step, rather than the answers, looks
+like from outside. A model that
+memorizes answers length by length has
+nothing to carry past the training
+range; a model that has the step has the
+whole task, and the step count is the
+only thing left for the length to
+decide.

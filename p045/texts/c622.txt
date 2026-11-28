@@ -1,0 +1,19 @@
+Concept: decodable latent blocks. A
+property of LaDiR's construction:
+because the thought space's decoder is
+the frozen backbone LLM, any latent
+block — finished or mid-formation — can
+be decoded to the text it encodes, and
+the paper's Tables 3, 5, 6 and 7 are
+exactly such decodes. Interpretability
+here is not an instrument applied after
+the fact but a consequence of the
+space's construction: the latent
+vocabulary was built to be read. It is
+also the property that makes
+self-correction along the path (1.2.616)
+observable at all — and the property
+Q214 presses, since what the decoder
+renders and what the latent holds are
+separable questions. Source: Paper 045,
+Sections 3.1 and 4.4, Appendix D.

@@ -1,0 +1,22 @@
+Concept: inductive generator rewriting.
+The repository's own distinction between
+its method and coverage-guided fuzzing:
+a fuzzer is deductive — it mutates
+promising inputs, deriving new cases
+from cases already seen. Ephyra is
+inductive — it rewrites the generator
+with a hypothesis about where promising
+inputs live, deriving the cases from a
+changed rule for making them. A mutation
+can only reach inputs near a seed; a
+rewrite can move the whole distribution
+— add a feature to the generator's
+vocabulary, change a weighting, construct
+a kind of state no seed resembled. The
+price is symmetric: a rewrite can also
+move the distribution away from where
+the bugs are, which is why the rewriting
+is steered by measurement (1.2.564) and
+can be gamed by it (1.2.573). Source:
+Paper 041 (the repository's README;
+companion paper, Section 1).

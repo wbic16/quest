@@ -1,0 +1,93 @@
+# 72.1.3 — The house check
+
+THE HOUSE CHECK — the paper's printed
+arithmetic recomputed from the held
+text, by declaration (p054.check, run
+through the moat-prep harness; run
+record check_run.txt): forty checks,
+thirty-eight PASS, two TENSION at the
+rounding grain, none FAIL. Table 1's
+averages first: the printed Average
+of every one of the table's eighteen
+rows — five models against greedy
+decoding, DoLa, two-model contrastive
+decoding and the method — recomputes
+as the mean of its eight benchmark
+cells, seventeen rows within the
+grain and one (the method's smallest-
+model row, 44.7 printed against
+44.775 from its rounded cells) at it.
+The headline gains: the arithmetic
+rise on the smallest model is 6.5
+points on 13.6, a ratio of 0.478 —
+the abstract's 48%; on the 30B model
+9.1 on 32.6, 0.279 — the text's 28%;
+on the 65B model 4.5 on 50.8, 0.089 —
+the text's 9%; and the 65B model's
+BBH rise is exactly the abstract's
+5.2 points (43.1 - 37.9). The latency
+ratios from Figure 4's printed
+milliseconds: the method at 1.068 of
+greedy, DoLa at 1.096, two-model
+contrast at 1.369 — the text's +10%
+and +37% for the baselines, and the
+method's own figure against its prose
+at 72.1.4. Table 9's error
+proportions sum to their printed
+totals on both sides of the contrast
+(86.4 before, 79.5 after). The
+ablation tables' delta annotations
+recompute exactly: Table 3's six
+(BERT-base and RoBERTa-large against
+the RoBERTa-base row the paper
+recommends), Table 6's five (the most
+frequent layer against the
+predictor), Table 8's four (a random
+layer against the predictor) — every
+printed difference equal to the
+difference of its cells. The transfer
+claim of Table 4: a predictor trained
+on MMLU alone scores 40.4 on BBH,
+0.969 of the in-domain 41.7 — the
+text's 96%. Appendix K's two prose
+averages verify from Table 14's
+cells: penguins_in_a_table at 82.6
+(+53.4) and snarks' rise at 13.1. The
+small counts: thirty-two layers plus
+the embedding are the text's
+thirty-three early exits; the
+classes [-1, 16] are eighteen; the
+proceedings run 8506-8524, nineteen
+pages; and RoBERTa-base's 110 million
+parameters stand at a sixty-fourth of
+the 7B model's, as the appendix
+claims. The predictor's own
+distribution (Table 11) sums to
+14,307 predictions, its no-contrast
+count the text's 5,621.
+
+Two of the harness's shapes could not
+be fed from this paper's text, and
+the fallbacks are recorded here as
+the instrument's backlog, not hidden:
+the reference list is author–year
+(ACL style), which the pre-processor's
+refs shape does not parse — the
+frontier classification (six of
+thirty-nine references already queue
+nodes: DoLa at rank 20, two-model
+contrastive decoding at rank 31, the
+GSM8K paper at rank 36, MMLU at rank
+37, PiQA at rank 38, ARC at rank 42)
+was classified by hand against the
+queue; and Table 1 reached the
+harness as a hand-built tables file,
+the paper having no HTML form for
+the extractor to read — its rows
+cross-verified between Table 1 and
+Table 7, which restates the greedy
+and method rows entire. What the
+check cannot reach stands attributed
+at 72.1.4: the check recomputes the
+paper's arithmetic, not its
+evaluations.

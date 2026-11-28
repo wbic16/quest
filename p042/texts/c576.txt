@@ -1,0 +1,22 @@
+Concept: the parallel loop Transformer
+(PLT). A looped Transformer (1.2.523)
+redesigned so that looping costs neither
+latency nor cache as the loop count
+grows (Wu et al. 2025, the paper's
+reference [16], as this work adopts it).
+Two mechanisms do the work: cross-loop
+parallelism (1.2.577) breaks the
+sequential dependency between loops, so
+execution is parallel in a single pass
+at latency near one block evaluation;
+and shared-KV gated sliding-window
+attention (1.2.578) freezes the first
+loop's cache, holding memory at
+O(L*S*d) independent of R, against
+sequential looping's O(R*L*S*d) cache
+and O(R) passes (the paper's Table 1).
+The efficiency is what turns the loop
+count into a deployment-time design
+choice — and what charges for it, at
+1.2.582. Source: Paper 042 (Sections
+2.2, 2.3).

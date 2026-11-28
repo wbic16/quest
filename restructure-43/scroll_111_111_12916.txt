@@ -1,0 +1,34 @@
+# 1.2.916 — per-sequence depth sampling
+
+The training device that changes the
+depth draw's unit. Sampled-depth
+training (1.2.648) as inherited draws
+one recurrence count for a whole
+micro-batch, so a batch estimates the
+depth law's expectation with a single
+draw; Parcae draws a count for each
+sequence instead, runs the batch to
+its maximum depth, and holds each
+sequence's state unchanged through a
+lead-in of T_max − T steps, so the
+sequences begin their recurrences
+staggered and the backward window
+still lands on every sequence's own
+final steps. The expectation is then
+estimated by as many draws as there
+are sequences. The work's record is
+the disappearance of the loss spikes
+the single-draw regime suffered —
+traced to oversized residual jumps at
+the final recurrence — at 1.8% of
+added wall-clock, and the low-depth
+quality the spikes were taxing:
+validation perplexity at one
+recurrence falls from 300.32 to 70.47
+at the 100M scale, per-batch against
+per-sequence. Distinct from the
+faithful depth sample (1.2.917): that
+device repairs which distribution the
+draw comes from; this one repairs how
+many draws a batch makes. (Paper 079,
+Chapter 97.)

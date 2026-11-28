@@ -1,0 +1,47 @@
+# 69.3.1 — References and imports
+
+Max Tegmark, 'Defining the
+mathematical family tree with a
+minimal programming language',
+tegmark.org/mathtree/mathtree.pdf,
+last updated 23 November 2026 — the
+held text (984,766 bytes, sha256
+a8e0885a…), read entire: Sections
+1-4, Appendix A, and the full
+reference list. The author is at the
+Massachusetts Institute of Technology,
+as his public record stands. The
+interactive version: tegmark.org/
+mathtree (the Math Tree Explorer),
+whose data files (data.js,
+models_src.js, atlas_src.js,
+families_src.js, families_auto.js,
+genealogy_src.js) were held and
+counted for the house check. Reference
+implementations held and executed:
+mlisp.py, mlisp7.py and mlisp.c from
+the same site. The work's code:
+github.com/mtegmark/mlisp9 (Lean
+proofs for the atlas, MLISP and
+mLISP) — named here as the work names
+it; not read, under the Lean exile
+recorded at 69.1.4. Imports: the
+paper's forty-one references are its
+import list — Tegmark 1998 (the
+ensemble-theory paper the tree
+extends) and 2014 (Our Mathematical
+Universe); Carnap & Bachmann 1936,
+via Schiemer 2020 (the definition of
+structure this filing carries at
+1.2.690); Post 1941, Hall via Cohn
+1965, Hodges 1993 (the clone, 1.2.691);
+Jablonskij 1958 and Slupecki 1939 (the
+saturation shortcuts, 1.2.694);
+Kearnes & Szendrei 2004 and Zádori
+1997 (the group boundary, Q239);
+Calkin & Wilf 2000 (the rational
+enumeration, 1.2.689); Bishop 1967
+(the constructivist ground); de Moura
+2026 (the Lean kernel postmortem the
+work itself cites, 69.1.4) — each read
+with the work.

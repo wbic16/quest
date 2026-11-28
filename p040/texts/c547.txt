@@ -1,0 +1,29 @@
+Concept: the training-free loop wrapper.
+Paper 040's central object: an
+inference-time wrapper that makes a
+looped Transformer (1.2.523) out of a
+checkpoint that was never trained to
+loop. A contiguous window of layers
+[a, b] in the middle of a frozen
+pretrained network is named the loop
+block g; the wrapped pass applies the
+layers before the window once, iterates
+g under a chosen strategy, and applies
+the layers after the window once — no
+fine-tuning, no continued training, no
+auxiliary parameters, no architectural
+change, the weights exactly as released.
+The cost is (b - a + 1)(K - 1) extra
+passes through the window for K
+iterations. Every prior member of the
+looped family the book holds was trained
+with its loop in place; the wrapper's
+claim is that the loop is a property a
+checkpoint can be given at test time,
+because what the loop needs — a
+mid-stack block that tolerates
+re-application — is already true of
+trained networks, the same layer
+redundancy the pruning literature prices
+from the other side. Source: Paper 040
+(Sections 1-2).

@@ -1,0 +1,36 @@
+# 1.2.988 — The sequence-space globalizations
+
+The four canonical globalizations read
+off a K-type expansion (Section 4).
+Fix a Hilbert globalization X with
+orthonormal basis of K-finite vectors
+indexed by K-types mu. Then (Theorem
+4.18, Definition 4.19) the smooth
+globalization X^infty is the space of
+rapidly decreasing sequences —
+coefficients decaying faster than
+every polynomial in |mu| — a nuclear
+Frechet space; (Theorem 4.20 (Schmid),
+Definition 4.21) the minimal or
+analytic globalization X^omega is the
+exponentially decreasing sequences;
+(Definition 4.22) the distribution
+globalization X^-infty is the slowly
+increasing sequences, polynomially
+bounded; (Definition 4.23) the maximal
+or hyperfunction globalization
+X^-omega allows subexponential growth.
+The full chain (4.24) runs X^K inside
+X^omega inside X^infty inside X^-infty
+inside X^-omega inside X^-K, six
+growth conditions on one sequence
+space. The worked example of Section 3
+is SL(2,R) on the disc, where the
+chain is read off Taylor coefficients
+directly: exponentially decaying,
+rapidly decreasing, square-summable,
+polynomially bounded, subexponential.
+Every later construction in the work —
+induction, cohomology, forms — is
+stated in these growth terms. (Paper
+088, Chapter 106.)

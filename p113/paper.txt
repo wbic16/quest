@@ -1,0 +1,1748 @@
+A Dimension-Free Bound on the FDR of the Benjamini–Hochberg Procedure under Slowly Decaying Gaussian Correlations
+Skip to main content
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Contents
+Reading mode
+Colour theme
+Abstract
+1
+Introduction
+2
+Multiple Testing and FDR
+2.1
+Worst-Case FDR under Decaying Correlations
+2.2
+Main Result
+2.3
+Proof Sketch
+2.4
+Scope of the Dependence Condition
+Models Covered.
+Models Not Covered.
+3
+Experiments
+Acknowledgment.
+4
+Appendix: Proofs
+4.1
+Notation and Reduction to a Centered Sequence
+4.2
+Gaussian and Hermite Facts
+4.3
+A Variance Bound
+4.4
+A Useful Inequality
+4.5
+Proofs of Theorem
+References
+License: CC BY 4.0
+arXiv:2611.32898v1 [math.ST] 24 Nov 2026
+A Dimension-Free Bound on the FDR of the Benjamini–Hochberg Procedure under Slowly Decaying Gaussian Correlations
+Zuofeng Shang
+Affiliation:
+Department of Mathematical Sciences, New Jersey Institute of Technology
+Wenge Guo
+Affiliation:
+Department of Mathematical Sciences, New Jersey Institute of Technology
+November 24, 2026
+Abstract
+The Benjamini–Hochberg (BH) procedure is proven to control the false discovery rate under independence and under positive dependence. Under arbitrary dependence, however, its guarantee deteriorates by a factor that grows logarithmically with the number of hypotheses. For Gaussian test statistics, it is unknown whether dependence can make the false discovery rate grow with the number of tests. We study this question when the correlation between two test statistics decays with the distance between their indices. We seek guarantees that hold uniformly over a wide class of correlation structures and over all configurations of the signals. We show that if the correlations decay at least as fast as a power of the inverse logarithm of the distance with exponent larger than one, then the false discovery rate of the original BH procedure is bounded by the nominal level times a factor that does not depend on the number of hypotheses. This factor grows only polylogarithmically as the level decreases. The result holds for both one- and two-sided tests, and the procedure uses no knowledge of the correlations. The class allows correlations of both signs. The required decay can be arbitrarily close to the inverse logarithm. The key technical tool is a truncated Hermite expansion of the exceedance indicators. It shows that their main fluctuations are common to all thresholds that BH may use. These fluctuations can be well controlled, while the remainder is too small to accumulate which leads to a bound that does not inflate with the dimension.
+Keywords:
+false discovery rate, Benjamini–Hochberg procedure, multiple testing, slowly decaying correlations, Gaussian test statistics, Hermite expansion.
+1
+Introduction
+Modern scientific studies routinely test thousands or millions of hypotheses at once, and the test statistics involved are rarely independent. For instance, expression levels of co-regulated genes move together, neighbouring loci along a genome and adjacent voxels in a brain image are spatially correlated, and statistics computed along a time series inherit its serial dependence. The BH procedure of
+Benjamini and Hochberg (1995)
+has become the standard tool for controlling the false discovery rate (FDR) in such studies. It is natural to seek guarantees when independence fails.
+The original analysis of
+Benjamini and Hochberg (1995)
+shows that, for independent test statistics, the FDR of the procedure equals the nominal level multiplied by the proportion of true null hypotheses.
+Benjamini and Yekutieli (2001)
+and
+Sarkar (2002)
+extended this guarantee to positive regression dependence, a condition that for one-sided Gaussian tests amounts to nonnegative correlations but is much harder to verify for two-sided tests
+(
+Karlin and Rinott, 1981
+)
+. Without any assumption on the dependence,
+Benjamini and Yekutieli (2001)
+showed that the FDR can exceed the nominal level only by a factor of the order of the logarithm of the number of hypotheses. This factor cannot be improved over all joint distributions, but the distributions that attain it are far from Gaussian, and in practice the procedure is rarely observed to behave so badly. A large body of work has therefore studied weak dependence, showing that under mixing or decay conditions the false discovery proportion behaves asymptotically as under independence
+(
+Farcomeni, 2007
+;
+Wu, 2008
+;
+Clarke and Hall, 2009
+;
+Delattre and Roquain, 2016
+;
+Datta and Dey, 2026
+)
+, and that dependence mainly affects its variability
+(
+Owen, 2005
+;
+Efron, 2007
+;
+Schwartzman and Lin, 2011
+)
+. These results describe the limit as the number of hypotheses grows for a fixed dependence structure.
+They do not provide bounds on the FDR that hold for every number of hypotheses and uniformly over the possible correlations and signals, which is precisely a guarantee under unknown dependence.
+Several recent works obtain bounds on the FDR of BH that do not grow with $m$ under conditions on the null $p$ -values only.
+Su (2018)
+considered positive regression dependence among the null $p$ -values, and
+Chi et al. (2025)
+considered weak negative dependence. For Gaussian test statistics, this question has been taken up from several directions. First, Gaussian dependence can inflate the FDR.
+Dobriban (2026)
+showed that BH can fail to control the FDR at the nominal level when two-sided Gaussian tests are correlated.
+Lei (2026)
+showed that the inflation can exceed any fixed multiple of the nominal level, and conjectured that the worst-case FDR does not grow with $m$ . Second, bounds free of $m$ have been obtained for special structures.
+Lei (2026)
+proved such bounds for common-factor models.
+Zhang (2026)
+established exact Simes inequalities for two-sided Gaussian tests, which control the FDR under the global null for several classes of covariance matrices.
+Lyu and Wang (2026)
+studied one-sided tests in fixed dimensions, and obtained bounds free of $m$ under the global null with nonpositive correlations and in rank-one models. Other recent work derived finite-sample bounds on the FDR of BH for a given covariance matrix
+(
+Ghosh and Sarkar, 2026
+)
+, proposed shifted procedures for two-sided tests
+(
+Sarkar, 2023
+;
+Ghosh and Sarkar, 2025
+)
+, and restored exact control when the dependence is known
+(
+Fithian and Lei, 2022
+;
+Nguyen and Fithian, 2025
+)
+.
+To our knowledge, it has remained open whether the logarithmic factor of
+Benjamini and Yekutieli (2001)
+is genuinely needed for the original BH procedure uniformly over a wide class of Gaussian correlation structures that allows correlations to change sign and to decay slowly, when the signal strengths and their locations are arbitrary.
+In this short note, we answer this question when the correlation between two test statistics decays with the distance between their indices. This includes stationary dependence, in which the correlation depends only on this distance. We show that if the absolute correlations decay at least as fast as a power of the inverse logarithm of this distance with exponent larger than one, then the FDR of the BH procedure is bounded by the nominal level times a factor that does not depend on the number of hypotheses. No condition is imposed on the signs of the correlations, which may change arbitrarily. The bound holds uniformly over all such correlation matrices and all configurations of the signals, for one- and two-sided tests, and the required decay is arbitrarily close to the inverse logarithm. A main challenge is that the threshold of BH is random, so the exceedances must be controlled at all possible thresholds. A truncated Hermite expansion shows that their main fluctuations are common to all thresholds and can be easily controlled, while the remainder of the Hermite expansion is too small to accumulate. This yields an FDR bound that does not inflate with the number of hypotheses.
+The rest of the paper is organized as follows. Section
+2
+introduces the model, defines the worst-case FDR, states the main result, discusses the dependence scope of our result, and sketches its proof. Section
+3
+compares the FDR of BH with the BY bound and our bound numerically. Section
+4
+contains the proofs of main and preliminary results.
+2
+Multiple Testing and FDR
+Suppose we observe a Gaussian vector $T=(T_{1},\ldots,T_{m})^{\top}\sim N(\mu,\Sigma)$ with unknown mean vector $\mu=(\mu_{1},\ldots,\mu_{m})^{\top}$ and unknown covariance matrix $\Sigma$ whose diagonal entries equal one. We test the null hypotheses
+$H_{i}^{0}:\mu_{i}=0,\qquad i=1,\ldots,m,$
+against either one-sided alternatives $H_{i}^{1,a}:\mu_{i}>0$ or two-sided alternatives $H_{i}^{2,a}:\mu_{i}\neq 0$ . Let $\mathcal{H}_{0}=\{i:\mu_{i}=0\}$ be the set of true null hypotheses, $m_{0}=|\mathcal{H}_{0}|$ be the number of true null hypotheses, and $\pi_{0}=m_{0}/m$ be the proportion of true null hypotheses.
+With $\Phi$ the standard normal cumulative distribution function, the one-sided and two-sided $p$ -values are
+$\displaystyle(\textrm{one-sided}):$
+$\displaystyle P_{i}^{1}=1-\Phi(T_{i}),$
+$\displaystyle(\textrm{two-sided}):$
+$\displaystyle P_{i}^{2}=2\big(1-\Phi(|T_{i}|)\big),$
+both uniformly distributed on $[0,1]$ under $H_{i}^{0}$ . Throughout, $P_{i}$ denotes either $P_{i}^{1}$ for all $i$ (one-sided case) or $P_{i}^{2}$ for all $i$ (two-sided case). Let $P_{(1)}\leq\cdots\leq P_{(m)}$ be the ordered $p$ -values. At level $\alpha\in(0,1)$ , BH rejects $H_{i}^{0}$ if and only if $P_{i}\leq\alpha R/m$ , where
+$R=\max\{1\leq i\leq m:P_{(i)}\leq\alpha i/m\}$
+is the number of rejections, with $R=0$ (no rejection) if the set is empty. Let $V$ be the number of rejected true null hypotheses. The FDR is
+$\mathrm{FDR}(\alpha;m,\mu,\Sigma)=\mathbb{E}\Big[\frac{V}{R\vee 1}\Big],$
+(1)
+where $a\vee b=\max\{a,b\}$ .
+The notation suppresses the dependence on whether one-sided or two-sided $p$ -values are used. All our results hold in both cases.
+2.1
+Worst-Case FDR under Decaying Correlations
+Let $\mathbb{N}_{0}=\{0,1,2,\ldots\}$ . For $\epsilon>0$ and $C>0$ , define the envelope $\rho_{\epsilon,C}\colon\mathbb{N}_{0}\to[0,1]$ by $\rho_{\epsilon,C}(0)=1$ and
+$\rho_{\epsilon,C}(k)=\min\big\{1,\ C\log^{-(1+\epsilon)}(k+e)\big\},\qquad k\geq 1.$
+Consider the class of correlation matrices
+$\mathcal{C}_{m}(\epsilon,C)=\big\{\Sigma\in\mathbb{R}^{m\times m}:\Sigma=\Sigma^{\top},\ \Sigma\succeq 0,\ \Sigma_{ii}=1,\ |\Sigma_{ij}|\leq\rho_{\epsilon,C}(|i-j|)\text{ for all }i\neq j\big\}.$
+Thus the correlation between two test statistics is bounded by the envelope evaluated at the distance between their indices.
+An important special case is stationary dependence, where $\Sigma_{ij}=\rho(|i-j|)$ for a correlation sequence $\rho$ . Then the condition reads $|\rho(k)|\leq\rho_{\epsilon,C}(k)$ for $1\leq k\leq m-1$ .
+Since $\rho_{\epsilon,C}(k)\log k\to 0$ , every such $\rho$ satisfies Berman’s condition $\rho(k)\log k\to 0$
+(
+Berman, 1964
+)
+.
+As $\epsilon$ approaches zero, the envelope approaches the critical rate $\log^{-1}k$ of
+Mittal and Ylvisaker (1975)
+. To study the FDR of BH under such slowly decaying correlations, we consider the worst-case FDR over this class:
+$U(\alpha;\epsilon,C)=\sup_{m\geq 1}\ \sup_{\Sigma\in\mathcal{C}_{m}(\epsilon,C)}\ \sup_{\mu\in\mathbb{R}^{m}}\ \mathrm{FDR}(\alpha;m,\mu,\Sigma).$
+For arbitrary $\mu$ and $\Sigma$ ,
+Benjamini and Yekutieli (2001)
+showed that
+$\mathrm{FDR}(\alpha;m,\mu,\Sigma)\leq\alpha\pi_{0}H_{m},$
+(2)
+where $H_{m}\triangleq\sum_{k=1}^{m}k^{-1}\sim\log m$ . This bound grows with $m$ and is sharp under arbitrary dependence among the $T_{i}$ , but the distributions known to attain it are non-Gaussian. It is unclear whether a bound free of $m$ holds when $\Sigma$ is restricted to $\mathcal{C}_{m}(\epsilon,C)$ , that is, whether $U(\alpha;\epsilon,C)
+2.2
+Main Result
+In this section, we establish an upper bound for the worst-case FDR over the mean vector $\mu$ and the class of correlation matrices $\mathcal{C}_{m}(\epsilon,C)$ , that does not depend on the number of hypotheses $m$ .
+Let $\mathcal{S}=\{1,2,3,\dots\}$ for one-sided $p$ -values and $\mathcal{S}=\{2,4,6,\dots\}$ for two-sided $p$ -values, and fix an element $k^{*}\in\mathcal{S}$ . Let $\phi$ be the standard normal density and $He_{k}$ the probabilists’ Hermite polynomials, defined by
+$He_{0}(x)\equiv 1$ ,   $\phi^{(k)}(x)=(-1)^{k}He_{k}(x)\phi(x)$ for $k=1,2,\ldots$ .
+For $w\in(0,1/2]$ , let
+$z_{w}=\left\{\begin{array}[]{ll}\Phi^{-1}(1-w),&\textrm{(one-sided)},\\[2.0pt]
+\Phi^{-1}(1-w/2),&\textrm{(two-sided)}.\end{array}\right.$
+Here $z_{w}$ is the upper $w$ -quantile of $\Phi$ in the one-sided case and the upper $w/2$ -quantile of $\Phi$ in the two-sided case.
+For $z\geq 0$ and $r\in[-1,1]$ , let
+$r_{z}=\min\{1/2,z^{-2}\}$ and $R(r,z)=\textrm{Cov}(\mathbf{1}\{X>z\},\mathbf{1}\{Y>z\})$ ,
+where $(X,Y)$ is the standard bivariate normal pair with correlation coefficient $r$ .
+Here $R(r,z)$ is the covariance of the two exceedance indicators $\mathbf{1}\{X>z\}$ and $\mathbf{1}\{Y>z\})$ . Let
+$\tau(r,z)=\begin{cases}2,&|r|>1/2,\\
+2\min\left\{1,\frac{R(|r|,z)}{1-\Phi(z)}\right\},&|r|\leq 1/2.\end{cases}$
+Let $J=\lceil\log_{2}m\rceil$ , $w_{j}=2^{-j}\alpha$ for $j=0,\ldots,J-1$ , and $z_{j}=z_{w_{j}}$ .
+For $k\geq 1$ , let
+$G_{\epsilon,C,k}(m)=\sum_{l=1}^{m-1}\rho_{\epsilon,C}(l)^{k},\,\,\,\,b_{k}=\sup_{0\leq z\leq z_{J-1}}\frac{\phi(z)|He_{k-1}(z)|}{k!\,(1-\Phi(z))}.$
+Here $G_{\epsilon,C,k}(m)$ is the sum of the $k$ -th powers of the envelope $\rho_{\epsilon,C}(l)$ over the lags $l=1,\ldots,m-1$ . It can be shown that the exceedance indicator $\mathbf{1}\{X>z\}$ has $k$ -th Hermite coefficient $\phi(z)He_{k-1}(z)/k!$ ; see Lemma
+4
+. Thus $b_{k}$ bounds this coefficient, relative to the mean $1-\Phi(z)$ of the indicator, uniformly over the thresholds $z_{0},\ldots,z_{J-1}$ .
+For $z\geq 0$ , let
+$\displaystyle\mathsf{A}(z)$
+$\displaystyle=$
+$\displaystyle\sum_{k\in\mathcal{S},\ k\geq k^{*}}\frac{|He_{k-1}(z)|^{2}}{k!}\,r_{z}^{\,k-k^{*}},\,\,\,\,e_{\epsilon,C,m}(z)=2\Big(\frac{\phi(z)}{1-\Phi(z)}\Big)^{2}\mathsf{A}(z)\,\frac{G_{\epsilon,C,k^{*}}(m)}{m}.$
+The function $\mathsf{A}(z)$ collects the squared Hermite coefficients of order $k\geq k^{*}$ of the exceedance indicator at the threshold $z$ , normalized by $\phi(z)^{2}$ and powers of $r_{z}$ . The function $e_{\epsilon,C,m}(z)$ combines it with the average $G_{\epsilon,C,k^{*}}(m)/m$ of the weak correlations over the lags, and bounds their contribution to the relative variance of the exceedance count at $z$ .
+Define
+$K_{\epsilon,C}=1+\sup_{z\geq 0}\sum_{k\geq 1:\,\rho_{\epsilon,C}(k)>r_{z}}\tau\big(\rho_{\epsilon,C}(k),z\big),$
+(3)
+and
+$\Lambda_{\epsilon,C,m}(\alpha)=\left\{\begin{array}[]{ll}\Big(\sum_{k\in\mathcal{S},\ k
+\min\mathcal{S},\\
+0,&k^{*}=\min\mathcal{S}.\end{array}\right.$
+(4)
+The constant $K_{\epsilon,C}$ collects the strongly correlated lags, and the constant $\Lambda_{\epsilon,C,m}(\alpha)$ involves the Hermite terms of order $k
+Throughout, we fix $\alpha\in(0,1/2]$ . For $K\geq 1$ , $E\geq 0$ and $\pi_{0}\in(0,1]$ , let
+$g(t;K,E,\pi_{0})=\frac{6\pi_{0}\sqrt{K}}{t-2\pi_{0}}+\frac{4\pi_{0}E}{(t-2\pi_{0})^{2}},\,\,\,t>2\pi_{0},$
+and
+$\Psi_{\pi_{0}}(K,E,\alpha)=2\pi_{0}+\int_{2\pi_{0}}^{1/\alpha}\min\{1,g(t;K,E,\pi_{0})\}\,dt.$
+(5)
+Since $\pi_{0}\leq 1$ and $\alpha\leq 1/2$ , we have $2\pi_{0}\leq 1/\alpha$ , so the above integral limits are valid.
+Letting $\pi_{0}\to 0$ in (
+5
+), we get $\Psi_{0}(K,E,\alpha)=0$ .
+For $m\geq 2$ , let
+$E_{\epsilon,C,m}(\alpha)=\sum_{j=0}^{J-1}e_{\epsilon,C,m}(z_{j}).$
+The quantity $E_{\epsilon,C,m}(\alpha)$ adds $e_{\epsilon,C,m}$ over the thresholds $z_{0},\ldots,z_{J-1}$ . Since the threshold of BH is random, the exceedance counts must be controlled at all of these thresholds simultaneously. Thus $E_{\epsilon,C,m}(\alpha)$ measures the total effect of the weakly correlated lags on the FDR. When $\epsilon k^{*}\geq 1$ , it stays bounded in $m$ . Define
+$F_{\epsilon,C,m}(\alpha;\pi_{0})=\inf_{\theta\in(0,1)}\Psi_{\pi_{0}}\Big(\frac{K_{\epsilon,C}}{(1-\theta)^{2}},\ \frac{\Lambda_{\epsilon,C,m}(\alpha)}{\theta^{2}}+\frac{E_{\epsilon,C,m}(\alpha)}{(1-\theta)^{2}},\ \alpha\Big).$
+(6)
+When $m=1$ , let $F_{\epsilon,C,1}(\alpha;\pi_{0})=\pi_{0}$ . If $k^{*}=\min\mathcal{S}$ , then $\Lambda_{\epsilon,C,m}(\alpha)=0$ , and hence, (
+6
+) becomes
+$F_{\epsilon,C,m}(\alpha;\pi_{0})=\Psi_{\pi_{0}}(K_{\epsilon,C},E_{\epsilon,C,m}(\alpha),\alpha).$
+(7)
+The following theorem establishes an upper bound for the FDR of HG procedure.
+Theorem 1
+.
+Let $\alpha\in(0,1/2]$ , $\pi_{0}\in[0,1]$ , $\epsilon>0$ , $C>0$ and $k^{*}\in\mathcal{S}$ .
+(i).
+For both one-sided and two-sided
+$p$
+-values, for any
+$m\geq 1$
+,
+$\mu\in\mathbb{R}^{m}$
+and
+$\Sigma\in\mathcal{C}_{m}(\epsilon,C)$
+,
+$\mathrm{FDR}(\alpha;m,\mu,\Sigma)\leq\alpha\min\Big\{\pi_{0}H_{m},\ F_{\epsilon,C,m}(\alpha;\pi_{0})\Big\}.$
+(8)
+(ii).
+Moreover, if
+$\epsilon k^{*}\geq 1$
+, then
+$\sup_{m\geq 2}F_{\epsilon,C,m}(\alpha;\pi_{0})\leq A(\epsilon,C,\pi_{0})+B(\epsilon,C,\pi_{0})\log^{\max\{1,k^{*}/2\}}(1/\alpha),$
+(9)
+where, for
+$\pi_{0}>0$
+,
+$\displaystyle A(\epsilon,C,\pi_{0})={}$
+$\displaystyle\pi_{0}\big(2+12\sqrt{\bar{K}_{C,k^{*}}}\big)+12\pi_{0}\sqrt{\bar{K}_{C,k^{*}}}\Big(1+\log_{+}\frac{1}{12\pi_{0}\sqrt{\bar{K}_{C,k^{*}}}}\Big)$
+$\displaystyle+4\max\{2,2^{k^{*}/2}\}\sqrt{\pi_{0}\big(\bar{\Lambda}_{C,k^{*}}+\bar{E}_{C,k^{*}}\big)},$
+$\displaystyle B(\epsilon,C,\pi_{0})={}$
+$\displaystyle 12\pi_{0}\sqrt{\bar{K}_{C,k^{*}}}+4\max\{2,2^{k^{*}/2}\}\sqrt{\pi_{0}\big(\bar{\Lambda}_{C,k^{*}}+\bar{E}_{C,k^{*}}\big)},$
+and
+$A(\epsilon,C,0)=B(\epsilon,C,0)=0$
+. Here
+$\log_{+}x=\max\{\log x,0\}$
+. With
+$p=1+1/k^{*}$
+and
+$N=\#\{k\in\mathcal{S}:k
+, the constants
+$\bar{K}_{C,k^{*}}$
+,
+$\bar{\Lambda}_{C,k^{*}}$
+and
+$\bar{E}_{C,k^{*}}$
+are given as follows
+$\displaystyle\bar{K}_{C,k^{*}}$
+$\displaystyle=1+2\big(e^{(2C)^{1/p}}-e\big)_{+}+\frac{2}{\sqrt{6\pi}}\sup_{z>\sqrt{2}}(1+z)e^{-z^{2}/6}\Big(e^{(Cz^{2})^{1/p}}-e\Big)_{+},$
+(10)
+$\displaystyle\bar{E}_{C,k^{*}}$
+$\displaystyle=a_{*}C^{k^{*}}\Big(\frac{4}{\log 2}\Big)^{k^{*}+1}\Big[\Big(\frac{2k^{*}+2}{e}\Big)^{k^{*}+1}+2^{k^{*}+1}\Big],$
+(11)
+$\displaystyle\bar{\Lambda}_{C,k^{*}}$
+$\displaystyle=\frac{N}{2}\sum_{k\in\mathcal{S},\ k
+(12)
+where
+$a_{*}=2/\sqrt{3}$
+in the two-sided case with
+$k^{*}=2$
+, and
+$a_{*}=2(e-1)/\sqrt{3}$
+otherwise. If
+$k^{*}=\min\mathcal{S}$
+, then
+$N=0$
+and hence one can set
+$\bar{\Lambda}_{C,k^{*}}=0$
+.
+The proof of Theorem
+1
+is given in Section
+4
+.
+Theorem
+1
+(i)
+gives an upper bound on the FDR of the BH procedure under decaying Gaussian correlations. It holds for every $m\geq 1$ , $\mu\in\mathbb{R}^{m}$ and $\Sigma\in\mathcal{C}_{m}(\epsilon,C)$ . The bound is the smaller of the BY bound $\alpha\pi_{0}H_{m}$ and $\alpha F_{\epsilon,C,m}(\alpha;\pi_{0})$ , so it never exceeds the BY bound. Given $m$ , $\epsilon$ , $C$ , $\pi_{0}$ and $\alpha$ , exact calculation of the quantity $F_{\epsilon,C,m}(\alpha;\pi_{0})$ is hard, but numerical computation is feasible.
+Table
+1
+reports numerical values of $F_{\epsilon,C,m}(\alpha;\pi_{0})$ for $m=10^{4}$ and $m=10^{8}$ under several values of $\epsilon$ , $C$ , $k^{*}$ , $\pi_{0}$ and $\alpha$ . For the values of $\epsilon$ and $C$ being considered, the values appear to change little. The values decrease quickly as $\pi_{0}$ decreases. The values appear to change little with $m$ , which illustrates that the FDR bound is free of $m$ .
+Table 1:
+Values of $F_{\epsilon,C,m}(\alpha;\pi_{0})$ under various situations with $m=10^{4}$ and $m=10^{8}$ .
+$m=10^{4}$
+$m=10^{8}$
+$p$
+-values
+$(\epsilon,C,k^{*})$
+$\pi_{0}$
+$\alpha=0.01$
+$\alpha=0.05$
+$\alpha=0.1$
+$\alpha=0.01$
+$\alpha=0.05$
+$\alpha=0.1$
+One-sided
+$(0.5,0.01,2)$
+1
+27.79
+15.92
+9.98
+27.14
+15.66
+9.96
+0.5
+16.73
+10.85
+8.10
+16.25
+10.60
+7.96
+0.2
+8.33
+5.94
+4.86
+8.02
+5.74
+4.72
+0.1
+4.85
+3.63
+3.08
+4.64
+3.48
+2.97
+One-sided
+$(1,0.01,1)$
+1
+24.83
+14.63
+9.74
+24.81
+14.62
+9.74
+0.5
+14.56
+9.59
+7.33
+14.54
+9.57
+7.32
+0.2
+6.98
+5.01
+4.14
+6.95
+4.99
+4.13
+0.1
+3.94
+2.96
+2.53
+3.92
+2.94
+2.51
+Two-sided
+$(1,0.1,2)$
+1
+24.77
+14.60
+9.73
+24.76
+14.59
+9.73
+0.5
+14.50
+9.54
+7.30
+14.49
+9.54
+7.30
+0.2
+6.91
+4.96
+4.10
+6.90
+4.95
+4.10
+0.1
+3.88
+2.91
+2.48
+3.87
+2.90
+2.48
+Theorem
+1
+(ii)
+describes how $F_{\epsilon,C,m}(\alpha;\pi_{0})$ grows with $\log(1/\alpha)$ , uniformly in $m$ . This is useful for understanding its behavior as $\alpha\to 0$ . Specifically, together with (
+8
+), it shows that the FDR of BH is at most of order $\alpha\log^{\max\{1,k^{*}/2\}}(1/\alpha)$ , uniformly over $m$ , $\mu$ and $\Sigma\in\mathcal{C}_{m}(\epsilon,C)$ . In particular, it tends to zero as $\alpha\to 0$ . When $\epsilon\geq 1/2$ , one may take $k^{*}\leq 2$ , and the order becomes $\alpha\log(1/\alpha)$ .
+It should be emphasized that the constants $A(\epsilon,C,\pi_{0})$ and $B(\epsilon,C,\pi_{0})$ are only for demonstration purposes but are conservative. In practice, we suggest to use (
+7
+) to compute the value of $F_{\epsilon,C,m}(\alpha;\pi_{0})$ .
+Classical FDR bounds either assume positive regression dependence or grow like $\log m$
+(
+Benjamini and Yekutieli, 2001
+;
+Sarkar, 2002
+)
+, and results under weak dependence are asymptotic in $m$
+(
+Farcomeni, 2007
+;
+Wu, 2008
+;
+Clarke and Hall, 2009
+;
+Delattre and Roquain, 2016
+)
+. Table
+2
+compares Theorem
+1
+with recent bounds that do not grow with $m$ , with rates stated as $\alpha\to 0$ .
+Table 2:
+Upper bounds on the FDR of BH that do not depend on $m$ .
+Result
+Setting
+FDR upper bound
+Su (2018)
+Positive regression dependence among the true-null
+$p$
+-values.
+$O(\alpha\log(1/\alpha))$
+Chi et al. (2025)
+Weak negative dependence among the true-null
+$p$
+-values.
+$O(\alpha\log(1/\alpha))$
+Zhang (2026)
+Two-sided Gaussian tests with bounded covariance degree among the true-null statistics.
+$O(\alpha\log(1/\alpha))$
+Lei (2026)
+Two-sided Gaussian tests in a class of common-factor models.
+$O(\alpha\sqrt{\log(1/\alpha)})$
+Lyu and Wang (2026)
+One-sided Gaussian tests with rank-one dependence and monotone non-null
+$p$
+-value maps.
+$2W(1)\alpha$
+for
+$\alpha
+Theorem
+1
+One- and two-sided Gaussian tests with
+$\Sigma\in\mathcal{C}_{m}(\epsilon,C)$
+for some
+$\epsilon,C>0$
+, where
+$k^{*}$
+is the smallest element of
+$\mathcal{S}$
+with
+$\epsilon k^{*}\geq 1$
+.
+$O\big(\alpha\log^{\max\{1,k^{*}/2\}}(1/\alpha)\big)$
+2.3
+Proof Sketch
+Let $\xi=T-\mu$ and let $\widetilde{N}(w)$ be the number of true nulls whose $p$ -values are at most $w$ . Every rejected true null is counted by $\widetilde{N}$ at the BH threshold, so the false discovery proportion is bounded by the supremum of $\widetilde{N}(u)/(mu)$ over the range of thresholds used by BH. This supremum depends on $\mu$ only through the set of true nulls (Lemma
+1
+), and the FDR is bounded by an integral of its tail probabilities. The main goal of the proof is therefore a tail bound for this normalized supremum that does not depend on $m$ . Integrating it then gives a bound on the FDR of the form $\alpha$ times a constant free of $m$ .
+To obtain the tail bound, we first restrict the thresholds to dyadic levels, which costs a factor $2$ (Lemma
+2
+). At each level we expand the exceedance indicators generated by $\xi$ in Hermite polynomials and split the centered count into low-order terms and a remainder (Lemma
+4
+). The low-order terms are, up to deterministic coefficients, the same random variables at every level, so they are controlled once rather than once per level, which avoids a union bound over the logarithmically many levels. The remainder is controlled by Chebyshev’s inequality at coarse levels and by a first-moment bound at fine levels. Summing the better of the two over the levels costs only a constant factor (Lemma
+3
+). The variance of the remainder (Proposition
+1
+) has a local part, coming from the finitely many strongly and moderately correlated lags, and a long-range part, coming from the many weakly correlated lags. Both parts depend on the correlations only through their absolute values and increase with them, so it suffices to evaluate them at the envelope. Summed over the levels, the long-range part stays bounded in $m$ when $\epsilon k^{*}\geq 1$ (Section
+4.5
+). It grows polylogarithmically in $1/\alpha$ , which gives the rate in Theorem
+1
+(ii)
+. When $\epsilon\geq 1$ for one-sided tests or $\epsilon\geq 1/2$ for two-sided tests, one may take $k^{*}=\min\mathcal{S}$ . Then no low-order terms are needed and the argument reduces to a plain second-moment bound.
+2.4
+Scope of the Dependence Condition
+In this section, we discuss several Gaussian dependence models that satisfy the dependence conditions of Theorem
+1
+, as well as several models that do not. For each model, we examine its correlations and then check whether its correlation matrix lies in $\mathcal{C}_{m}(\epsilon,C)$ . For a stationary model with correlation sequence $\rho$ , this holds whenever $|\rho(k)|\leq\rho_{\epsilon,C}(k)$ for all $k\geq 1$ . Since $\Sigma$ is the correlation matrix of $T-\mu$ , we describe each model through $\xi_{i}=T_{i}-\mu_{i}$ . Let $Z_{i},i\in\mathbb{Z}$ be independent standard normal variables.
+The following Table
+3
+summarizes the models.
+Table 3:
+Gaussian dependence models and the class $\mathcal{C}_{m}(\epsilon,C)$ .
+Model
+Correlations
+Covered
+Choice of
+$(\epsilon,C)$
+AR(1),
+$|a|
+$\rho(k)=a^{k}$
+Yes
+$\epsilon>0$
+,
+$C=\sup_{k\geq 1}|a|^{k}\log^{1+\epsilon}(k+e)$
+MA(
+$q$
+)
+$\rho(k)=0$
+for
+$k>q$
+Yes
+$\epsilon>0$
+,
+$C=\log^{1+\epsilon}(q+e)$
+Fractional Gaussian noise,
+$H\in(1/2,1)$
+$\rho(k)\sim H(2H-1)k^{2H-2}$
+Yes
+$\epsilon>0$
+, a suitable
+$C$
+Independent blocks of size at most
+$B$
+$\Sigma_{ij}=0$
+for
+$|i-j|\geq B$
+Yes
+$\epsilon>0$
+,
+$C=\log^{1+\epsilon}(B-1+e)$
+Equicorrelation, fixed
+$r>0$
+$\Sigma_{ij}=r$
+for all
+$i\neq j$
+No
+None, since
+$\Sigma_{1m}=r$
+while
+$\rho_{\epsilon,C}(m-1)\to 0$
+One-factor,
+$|\lambda_{i}|\geq\lambda>0$
+$\Sigma_{ij}=\lambda_{i}\lambda_{j}$
+No
+None, since
+$|\Sigma_{1m}|\geq\lambda^{2}$
+while
+$\rho_{\epsilon,C}(m-1)\to 0$
+Blocks of growing size
+$b$
+, fixed
+$r>0$
+$\Sigma_{ij}=r$
+within a block
+No
+None, since
+$C\geq r\log^{1+\epsilon}(b-1+e)\to\infty$
+is needed
+Models Covered.
+(i).
+AR(1) model.
+Let $\xi_{i}=a\xi_{i-1}+\sqrt{1-a^{2}}\,Z_{i}$ , $i=1,2,\ldots$ , be stationary with $|a|
+0$ with a suitable $C$ . For $a
+(ii).
+Moving average model.
+Let $\xi_{i}=\sum_{j=0}^{q}b_{j}Z_{i-j}$ , $i=1,2,\ldots$ , be stationary with $\sum_{j=0}^{q}b_{j}^{2}=1$ . Then $\rho(k)=\sum_{j=0}^{q-k}b_{j}b_{j+k}$ for $1\leq k\leq q$ , and $\rho(k)=0$ for $k>q$ . Since $|\rho(k)|\leq 1$ , we have $\Sigma\in\mathcal{C}_{m}(\epsilon,C)$ with $C=\log^{1+\epsilon}(q+e)$
+for every $\epsilon>0$ .
+(iii).
+Fractional Gaussian noise model.
+Let $\xi_{i}=B_{H}(i)-B_{H}(i-1)$ be a stationary process, where $B_{H}$ is fractional Brownian motion with Hurst parameter $H\in(1/2,1)$ . Then
+$\rho(k)=\frac{1}{2}[(k+1)^{2H}-2k^{2H}+(k-1)^{2H}]\sim H(2H-1)k^{2H-2}.$
+Since $k^{2H-2}\log^{1+\epsilon}(k+e)\to 0$ , we have $\Sigma\in\mathcal{C}_{m}(\epsilon,C)$ for every $\epsilon>0$ with a suitable $C$ . These correlations are not summable, so Theorem
+1
+allows long-range dependence.
+(iv).
+Independent blocks of bounded size.
+Partition $\{1,\ldots,m\}$ into consecutive blocks of size at most $B$ . Let the subvectors of $\xi$ on different blocks be independent, with an arbitrary correlation matrix within each block. Then $\Sigma_{ij}=0$ for $|i-j|\geq B$ , since such $i$ and $j$ lie in different blocks. For $1\leq|i-j|\leq B-1$ , we have $|\Sigma_{ij}|\leq 1=\rho_{\epsilon,C}(|i-j|)$ with $C=\log^{1+\epsilon}(B-1+e)$ . Hence $\Sigma\in\mathcal{C}_{m}(\epsilon,C)$ . That is, the correlation matrix belongs to the class being considered.
+Models Not Covered.
+(i).
+Equicorrelation.
+Let $\xi_{i}=\sqrt{r}\,Z_{0}+\sqrt{1-r}\,Z_{i}$ with a fixed $r\in(0,1]$ . Then $\rho(k)=r$ for all $k\geq 1$ . Since $r\log^{1+\epsilon}(k+e)\to\infty$ , there is no $C$ with $\Sigma\in\mathcal{C}_{m}(\epsilon,C)$ for all $m$ .
+(ii).
+One-factor models.
+Let $\xi_{i}=\lambda_{i}Z_{0}+\sqrt{1-\lambda_{i}^{2}}\,Z_{i}$ with $|\lambda_{i}|\leq 1$ . Then $\mathrm{Corr}(\xi_{i},\xi_{j})=\lambda_{i}\lambda_{j}$ . If $|\lambda_{i}|\geq\lambda>0$ for all $i$ , then $|\Sigma_{1m}|\geq\lambda^{2}$ , while $\rho_{\epsilon,C}(m-1)\to 0$ . So the correlation matrix is not in $\mathcal{C}_{m}(\epsilon,C)$ for large $m$ , whatever $C$ is. This includes the rank-one models of
+Lyu and Wang (2026)
+, where $|\lambda_{i}|=1$ . The common-factor models of
+Lei (2026)
+have the same form, and their correlations also do not decay with the distance.
+(iii).
+Growing blocks.
+Let a block of size $b$ have a fixed within-block correlation $r>0$ . Its two endpoints have correlation $r$ at lag $b-1$ . A bound $|\Sigma_{ij}|\leq\rho_{\epsilon,C}(|i-j|)$ therefore requires $C\geq r\log^{1+\epsilon}(b-1+e)$ , which fails as $b\to\infty$ .
+In the end, we comment that AR(1) cannot be produced by any one-factor model. Every one-factor correlation matrix satisfies $\Sigma_{12}\Sigma_{34}=\Sigma_{13}\Sigma_{24}$ , while AR(1) gives $a^{2}\neq a^{4}$ for $0
+1
+and the factor-model results cover different dependence structures.
+3
+Experiments
+In this section, we evaluate our FDR bound (
+8
+) numerically, and compare it with the BY bound of
+Benjamini and Yekutieli (2001)
+and with the empirical FDR of BH. We took $\alpha=0.1$ and $\pi_{0}=1$ , the least favorable value. We considered two decay rates $\epsilon=0.5$ and $\epsilon=1$ , and three scales $C=0.01$ , $0.05$ and $0.1$ . For one-sided case we used $k^{*}=2$ when $\epsilon=0.5$ and $k^{*}=1$ when $\epsilon=1$ . For two-sided $p$ -values only even Hermite orders appear, so we used $k^{*}=2$ in both cases. In every case $\epsilon k^{*}\geq 1$ .
+For each $m$ , we computed our FDR bound provided in the formula (
+8
+)
+using the envelope $\rho_{\epsilon,C}$ . The constant $K$ was computed from Plackett’s formula
+(
+Plackett, 1954
+)
+. The quantities $E_{\rho_{\epsilon,C},m}(\alpha)$ were computed directly. The $\theta$ therein was selected to minimize the constant.
+We estimated the FDR of BH by Monte Carlo. We took the global null $\mu=0$ so that $\pi_{0}=1$ . The correlation was chosen as $\rho=\rho_{\epsilon,C}$ . Under the global null, the FDR equals the probability of at least one rejection. The one-sided $p$ -values are $1-\Phi(T_{i})$ and the two-sided ones are $2(1-\Phi(|T_{i}|))$ . We examined $m=2^{a}$ for $a=2,\ldots,20$ . FDR was calculated through 20000 independent replications.
+Figures
+1
+and
+2
+show the results. The BY bound of
+Benjamini and Yekutieli (2001)
+grows like $\alpha\log m$ without limit and reaches $1.44$ at $m=2^{20}$ . Our bound coincides with it only for small $m$ and stays flat for large $m$ . In the one-sided case it separates from it between $m=2^{13}$ and $2^{14}$ for both $\epsilon=0.5$ and $\epsilon=1$ . After that it stays flat, at $0.97$ to $0.98$ when $\epsilon=1$ . When $\epsilon=0.5$ it stays at $0.996$ for $C=0.01$ and reaches the trivial value $1$ for $C=0.05$ and $0.1$ . A larger $C$ or a smaller $\epsilon$ means stronger correlation, and it moves the bound up and the separation to the right. In the two-sided case all six bounds are nearly the same. They separate from the BY bound between $m=2^{13}$ and $2^{14}$ and stay at $0.97$ . The empirical FDR lies between $0.09$ and $0.11$ in all cases and shows no growth in $m$ .
+Figure 1:
+One-Sided Case. FDR of BH and its upper bounds as functions of $m$ . Dashed: BY FDR bound. Solid: our FDR bound. Dots: BH FDR. The dotted line marks one.
+Figure 2:
+Two-Sided Case. FDR of BH and its upper bounds as functions of $m$ . Dashed: BY FDR bound. Solid: our FDR bound. Dots: BH FDR. The dotted line marks one.
+Acknowledgment.
+Claude Opus 5.5 (Anthropic) assisted in developing several of the proofs, such as the Hermite expansion and covariance bounds (Lemmas
+4
+–
+6
+), and in editing the manuscript. All results were checked by the authors, who takes full responsibility for the content.
+4
+Appendix: Proofs
+This section proves Theorem
+1
+. We use the notation of Section
+2.2
+throughout. The argument first works with an arbitrary correlation matrix through its lag envelope $\rho$ , defined below, and then specializes to the envelope $\rho_{\epsilon,C}$ . Section
+4.1
+extends the quantities of Section
+2.2
+to an arbitrary $\rho$ and reduces the problem to a centered Gaussian sequence. Section
+4.2
+collects Gaussian and Hermite facts. Section
+4.3
+bounds a variance. Section
+4.4
+combines these into an FDR bound for a single correlation matrix (Proposition
+2
+). Section
+4.5
+evaluates this bound on the envelope. In Sections
+4.1
+–
+4.4
+, $k^{*}\in\mathcal{S}$ is arbitrary. The condition $\epsilon k^{*}\geq 1$ is used only in Section
+4.5
+.
+4.1
+Notation and Reduction to a Centered Sequence
+Lag envelope of a correlation matrix.
+For an $m\times m$ correlation matrix $\Sigma$ , define its lag envelope $\rho_{\Sigma}\colon\mathbb{N}_{0}\to[0,1]$ by $\rho_{\Sigma}(0)=1$ , $\rho_{\Sigma}(l)=\max_{|i-j|=l}|\Sigma_{ij}|$ for $1\leq l\leq m-1$ , and $\rho_{\Sigma}(l)=0$ for $l\geq m$ . Then $|\Sigma_{ij}|\leq\rho_{\Sigma}(|i-j|)$ for all $i\neq j$ . Moreover, $\Sigma\in\mathcal{C}_{m}(\epsilon,C)$ if and only if $\Sigma\succeq 0$ , $\Sigma_{ii}=1$ and $\rho_{\Sigma}\leq\rho_{\epsilon,C}$ pointwise.
+General correlation sequences.
+For $\rho\colon\mathbb{N}_{0}\to[-1,1]$ with $\rho(0)=1$ , let $D_{\rho}=\#\{l\geq 1:|\rho(l)|>1/2\}$ , and let $K_{\rho}$ , $G_{\rho,k}(m)$ , $e_{\rho,m}(z)$ and $\Lambda_{\rho,m}(\alpha)$ be defined as $K_{\epsilon,C}$ , $G_{\epsilon,C,k}(m)$ , $e_{\epsilon,C,m}(z)$ and $\Lambda_{\epsilon,C,m}(\alpha)$ in Section
+2.2
+, with $\rho_{\epsilon,C}(l)$ replaced by $|\rho(l)|$ for every $l\geq 1$ . That is,
+$K_{\rho}=1+\sup_{z\geq 0}\sum_{l\geq 1:\,|\rho(l)|>r_{z}}\tau(\rho(l),z),\qquad G_{\rho,k}(m)=\sum_{l=1}^{m-1}|\rho(l)|^{k},$
+and $e_{\rho,m}$ and $\Lambda_{\rho,m}(\alpha)$ are obtained from $e_{\epsilon,C,m}$ and $\Lambda_{\epsilon,C,m}(\alpha)$ by replacing $G_{\epsilon,C,k}(m)$ with $G_{\rho,k}(m)$ .
+Specifically, for $z\geq 0$ ,
+$\displaystyle e_{\rho,m}(z)$
+$\displaystyle=$
+$\displaystyle 2\Big(\frac{\phi(z)}{1-\Phi(z)}\Big)^{2}\mathsf{A}(z)\,\frac{G_{\rho,k^{*}}(m)}{m},$
+$\displaystyle\Lambda_{\rho,m}(\alpha)$
+$\displaystyle=$
+$\displaystyle\left\{\begin{array}[]{ll}\Big(\sum_{k\in\mathcal{S},\ k
+\min\mathcal{S},\\
+0,&k^{*}=\min\mathcal{S}.\end{array}\right.$
+Since $\rho_{\epsilon,C}\geq 0$ , we have $K_{\rho_{\epsilon,C}}=K_{\epsilon,C}$ , $e_{\rho_{\epsilon,C},m}=e_{\epsilon,C,m}$ and $\Lambda_{\rho_{\epsilon,C},m}(\alpha)=\Lambda_{\epsilon,C,m}(\alpha)$ . For $z\leq\sqrt{2}$ we have $r_{z}=1/2$ , so the sum in $K_{\rho}$ runs over the $D_{\rho}$ lags with $|\rho(l)|>1/2$ and equals $2D_{\rho}$ . Hence $K_{\rho}\geq 1+2D_{\rho}\geq 1$ .
+Reduction.
+Throughout, $\Sigma$ is an $m\times m$ correlation matrix, $\rho=\rho_{\Sigma}$ , and $\xi=T-\mu\sim N(0,\Sigma)$ . Let $p(x)=1-\Phi(x)$ (one-sided) or $p(x)=2(1-\Phi(|x|))$ (two-sided), so that $P_{i}=p(\xi_{i})$ for $i\in\mathcal{H}_{0}$ . For $w\in(0,1/2]$ we have $z_{w}\geq 0$ , and $p(\xi_{i})\leq w$ if and only if $\xi_{i}\geq z_{w}$ (one-sided), respectively $|\xi_{i}|\geq z_{w}$ (two-sided). Put
+$A_{i}(w)=\mathbf{1}\{p(\xi_{i})\leq w\},\qquad\widetilde{N}(w)=\sum_{i\in\mathcal{H}_{0}}A_{i}(w),\qquad\widetilde{S}=\sup_{u\in[\alpha/m,\alpha]}\frac{\widetilde{N}(u)}{mu},$
+so that $\mathbb{E}A_{i}(w)=w$ and $\mathbb{E}\widetilde{N}(w)=m_{0}w=\pi_{0}mw$ . Note that $\widetilde{N}$ counts only the true nulls, and $\widetilde{S}$ depends on $\mu$ only through $\mathcal{H}_{0}$ . If $m_{0}=0$ , then $V=0$ and $\mathrm{FDR}=0$ , so we assume $m_{0}\geq 1$ whenever we use $\widetilde{S}$ .
+Lemma 1
+.
+$\mathrm{FDP}\leq\min\{1,\alpha\widetilde{S}\}$
+almost surely. Consequently $\mathrm{FDR}\leq\alpha\int_{0}^{1/\alpha}\mathbb{P}(\widetilde{S}\geq t)\,dt$ .
+Proof.
+If $R=0$ then $\mathrm{FDP}=0$ . Otherwise $u_{R}=\alpha R/m\in[\alpha/m,\alpha]$ , and every rejected true null satisfies $p(\xi_{i})=P_{i}\leq u_{R}$ , so $V\leq\widetilde{N}(u_{R})$ and $\mathrm{FDP}=V/R=\alpha V/(mu_{R})\leq\alpha\widetilde{S}$ . Finally $\mathbb{E}\min\{1,Y\}=\int_{0}^{1}\mathbb{P}(Y\geq s)\,ds$ with $Y=\alpha\widetilde{S}$ .
+Proof is completed.
+∎
+Recall $J=\lceil\log_{2}m\rceil$ and $w_{j}=2^{-j}\alpha$ , and let also $w_{J}=2^{-J}\alpha$ and $a_{j}=mw_{j}$ for $0\leq j\leq J$ . All levels satisfy $w_{j}\leq\alpha\leq 1/2$ .
+Lemma 2
+.
+For every $t>0$ , $\{\widetilde{S}\geq t\}\subseteq\bigcup_{j=0}^{J-1}\{\widetilde{N}(w_{j})\geq\frac{t}{2}a_{j}\}$ .
+Proof.
+Since $w_{J}\leq\alpha/m$ , every $u\in[\alpha/m,\alpha]$ lies in some $[w_{j+1},w_{j}]$ with $0\leq j\leq J-1$ , and then $\widetilde{N}(u)/(mu)\leq\widetilde{N}(w_{j})/(mw_{j+1})=2\widetilde{N}(w_{j})/a_{j}$ . Proof is completed.
+∎
+Lemma 3
+.
+If $a_{0}>\dots>a_{J-1}>0$ with $a_{j}=2a_{j+1}$ and $b>0$ , then $\sum_{j=0}^{J-1}\min\{a_{j},b/a_{j}\}\leq 3\sqrt{b}$ .
+Proof.
+The terms with $a_{j}\leq\sqrt{b}$ form a geometric sequence with ratio $1/2$ and largest term $a_{*}\leq\sqrt{b}$ , so they sum to at most $2a_{*}$ . The terms with $a_{j}>\sqrt{b}$ are at most $b/a_{j}$ , a geometric sequence with ratio $1/2$ and largest term $b/a^{*}$ , where $a^{*}>\sqrt{b}$ is the smallest such $a_{j}$ ; they sum to at most $2b/a^{*}
+4.2
+Gaussian and Hermite Facts
+Recall $He_{k}$ , $R(r,z)$ , $r_{z}$ and $\mathsf{A}(z)$ from Section
+2.2
+. Let $c_{k}(z)=\phi(z)He_{k-1}(z)/k!$ for $k\geq 1$ .
+Lemma 4
+.
+Let $z\geq 0$ and $|r|
+(i).
+With
+$X\sim N(0,1)$
+,
+$\displaystyle\mathbf{1}\{X>z\}$
+$\displaystyle=$
+$\displaystyle 1-\Phi(z)+\sum_{k\geq 1}c_{k}(z)He_{k}(X),$
+$\displaystyle\mathbf{1}\{|X|>z\}$
+$\displaystyle=$
+$\displaystyle 2(1-\Phi(z))+\sum_{k\in 2\mathbb{N}}2c_{k}(z)He_{k}(X),$
+where
+$c_{k}(z)=\frac{\phi(z)He_{k-1}(z)}{k!}$
+and the series converge in mean square. For example,
+$\mathbb{E}\Big[\Big(\mathbf{1}\{X>z\}-\big(1-\Phi(z)\big)-\sum_{k=1}^{n}c_{k}(z)He_{k}(X)\Big)^{2}\Big]\to 0$ as $n\to\infty$ .
+(ii).
+If
+$(X,Y)$
+is standard bivariate normal with correlation
+$r$
+, then for any
+$k,l\geq 1$
+,
+$\mathbb{E}He_{k}(X)He_{l}(Y)=\delta_{kl}\,k!\,r^{k}.$
+Hence
+$\displaystyle R(r,z)$
+$\displaystyle=$
+$\displaystyle\phi(z)^{2}\sum_{k\geq 1}\frac{He_{k-1}(z)^{2}}{k!}r^{k},$
+$\displaystyle\operatorname{Cov}(\mathbf{1}\{|X|>z\},\mathbf{1}\{|Y|>z\})$
+$\displaystyle=$
+$\displaystyle 4\phi(z)^{2}\sum_{k\in 2\mathbb{N}}\frac{He_{k-1}(z)^{2}}{k!}r^{k}.$
+(iii).
+$R(r,z)=\phi(z)^{2}\int_{0}^{r}e^{z^{2}s/(1+s)}(1-s^{2})^{-1/2}\,ds$
+. Consequently
+$R(r,z)$
+has the sign of
+$r$
+,
+$R(\cdot,z)$
+is increasing,
+$|R(r,z)|\leq R(|r|,z)$
+, and the two-sided covariance in
+(ii)
+equals
+$2[R(r,z)+R(-r,z)]\in[0,2R(|r|,z)]$
+.
+Proof.
+(i)
+. Differentiating $\phi^{(k-1)}=(-1)^{k-1}He_{k-1}\phi$ gives
+$\big(He_{k-1}\phi\big)^{\prime}=(-1)^{k-1}\phi^{(k)}=-He_{k}\phi.$
+Since $He_{k-1}(x)\phi(x)\to 0$ as $x\to\infty$ , for $k\geq 1$ ,
+$\mathbb{E}\big[\mathbf{1}\{X>z\}He_{k}(X)\big]=\int_{z}^{\infty}He_{k}(x)\phi(x)\,dx=-\Big[He_{k-1}(x)\phi(x)\Big]_{z}^{\infty}=\phi(z)He_{k-1}(z),$
+while $\mathbb{E}[\mathbf{1}\{X>z\}He_{0}(X)]=1-\Phi(z)$ . The polynomials $He_{k}/\sqrt{k!}$ , $k\geq 0$ , form an orthonormal basis of the space of functions $f$ with $\mathbb{E}f(X)^{2}
+z\}$ is bounded, it equals in mean square its expansion in this basis, and the coefficient of $He_{k}$ is
+$\frac{\mathbb{E}[\mathbf{1}\{X>z\}He_{k}(X)]}{\mathbb{E}He_{k}(X)^{2}}=\frac{\phi(z)He_{k-1}(z)}{k!}=c_{k}(z),\qquad k\geq 1.$
+This proves the first expansion. For the second, $\mathbf{1}\{|x|>z\}=\mathbf{1}\{x>z\}+\mathbf{1}\{-x>z\}$ because $z\geq 0$ . Since $X$ and $-X$ have the same distribution and $He_{k}(-x)=(-1)^{k}He_{k}(x)$ ,
+$\mathbb{E}\big[\mathbf{1}\{-X>z\}He_{k}(X)\big]=\mathbb{E}\big[\mathbf{1}\{X>z\}He_{k}(-X)\big]=(-1)^{k}\phi(z)He_{k-1}(z).$
+Hence the coefficient of $He_{k}$ in the expansion of $\mathbf{1}\{|x|>z\}$ is $(1+(-1)^{k})c_{k}(z)$ , which equals $2c_{k}(z)$ for even $k$ and $0$ for odd $k$ , and the constant term is $2(1-\Phi(z))$ .
+(ii)
+. The generating function of the Hermite polynomials is $e^{sx-s^{2}/2}=\sum_{k\geq 0}He_{k}(x)s^{k}/k!$ . Write $Y=rX+\sqrt{1-r^{2}}\,W$ with $W\sim N(0,1)$ independent of $X$ ,
+which does not change the joint distribution of $(X,Y)$ .
+For real $s,t$ ,
+$\displaystyle\mathbb{E}\big[e^{sX-s^{2}/2}e^{tY-t^{2}/2}\big]$
+$\displaystyle=e^{-(s^{2}+t^{2})/2}\,\mathbb{E}e^{(s+rt)X}\,\mathbb{E}e^{t\sqrt{1-r^{2}}\,W}$
+$\displaystyle=e^{-(s^{2}+t^{2})/2}e^{(s+rt)^{2}/2}e^{t^{2}(1-r^{2})/2}=e^{rst}.$
+Expanding both sides in powers of $s$ and $t$ and comparing the coefficients of $s^{k}t^{l}$ gives
+$\frac{\mathbb{E}[He_{k}(X)He_{l}(Y)]}{k!\,l!}=\delta_{kl}\frac{r^{k}}{k!},$
+that is,
+$\mathbb{E}He_{k}(X)He_{l}(Y)=\delta_{kl}\,k!\,r^{k}.$
+(14)
+Next let $F_{n}(x)=\sum_{k=1}^{n}c_{k}(z)He_{k}(x)$ . By
+(i)
+, $F_{n}(X)\to\mathbf{1}\{X>z\}-(1-\Phi(z))$ and $F_{n}(Y)\to\mathbf{1}\{Y>z\}-(1-\Phi(z))$ in mean square, so by the Cauchy–Schwarz inequality $\mathbb{E}[F_{n}(X)F_{n}(Y)]\to R(r,z)$ . Therefore
+$R(r,z)=\lim_{n\to\infty}\sum_{k,l=1}^{n}c_{k}(z)c_{l}(z)\,\mathbb{E}\big[He_{k}(X)He_{l}(Y)\big]=\sum_{k\geq 1}k!\,c_{k}(z)^{2}r^{k}=\phi(z)^{2}\sum_{k\geq 1}\frac{He_{k-1}(z)^{2}}{k!}r^{k}.$
+The two-sided formula follows in the same way from the second expansion in
+(i)
+, with $c_{k}$ replaced by $2c_{k}$ for even $k$ and by $0$ for odd $k$ .
+(iii)
+. Let $\phi_{2}(x,y;r)$ denote the standard bivariate normal density with correlation $r$ . It satisfies $\partial_{r}\phi_{2}=\partial_{x}\partial_{y}\phi_{2}$
+(
+Plackett, 1954
+)
+, so
+$\frac{\partial}{\partial r}\mathbb{P}(X>z,Y>z)=\int_{z}^{\infty}\!\!\int_{z}^{\infty}\partial_{x}\partial_{y}\phi_{2}(x,y;r)\,dx\,dy=\phi_{2}(z,z;r)=\frac{1}{2\pi\sqrt{1-r^{2}}}\exp\Big\{-\frac{z^{2}}{1+r}\Big\}.$
+Since $-z^{2}/(1+r)=-z^{2}+z^{2}r/(1+r)$ and $\phi(z)^{2}=e^{-z^{2}}/(2\pi)$ , the right-hand side equals $\phi(z)^{2}e^{z^{2}r/(1+r)}(1-r^{2})^{-1/2}$ . At $r=0$ , $\mathbb{P}(X>z,Y>z)=(1-\Phi(z))^{2}$ , that is, $R(0,z)=0$ . Integrating from $0$ to $r$ gives the formula for $R(r,z)$ . The integrand is positive, so $R(r,z)$ has the sign of $r$ and $R(\cdot,z)$ is increasing. For $r
+$|R(r,z)|=\phi(z)^{2}\int_{0}^{|r|}\frac{e^{-z^{2}s/(1-s)}}{\sqrt{1-s^{2}}}\,ds\leq\phi(z)^{2}\int_{0}^{|r|}\frac{e^{z^{2}s/(1+s)}}{\sqrt{1-s^{2}}}\,ds=R(|r|,z).$
+For the two-sided covariance, write $\mathbf{1}\{|X|>z\}=\mathbf{1}\{X>z\}+\mathbf{1}\{-X>z\}$ and similarly for $Y$ , and expand the covariance into four terms. The pairs $(X,Y)$ and $(-X,-Y)$ have correlation $r$ , and the pairs $(X,-Y)$ and $(-X,Y)$ have correlation $-r$ , so
+$\operatorname{Cov}\big(\mathbf{1}\{|X|>z\},\mathbf{1}\{|Y|>z\}\big)=2\big[R(r,z)+R(-r,z)\big].$
+By
+(ii)
+this is a series in even powers of $r$ with nonnegative coefficients, hence nonnegative. Finally, $R(r,z)+R(-r,z)=R(|r|,z)+R(-|r|,z)\leq R(|r|,z)$ because $R(-|r|,z)\leq 0$ . Proof is completed.
+∎
+Lemma 5
+.
+Let $z\geq 0$ and $h(z)=(z+\sqrt{z^{2}+4})/2$ .
+(i).
+$\phi(z)/(1-\Phi(z))\leq h(z)$
+(
+Birnbaum, 1942
+)
+,
+$h(z)^{2}\leq z^{2}+2$
+,
+$h(z)\leq 1+z$
+, and
+$1-\Phi(z)\leq\frac{1}{2}e^{-z^{2}/2}$
+. Hence
+$z_{w}^{2}\leq 2\log\frac{1}{2w}$
+(one-sided) and
+$z_{w}^{2}\leq 2\log\frac{1}{w}$
+(two-sided).
+(ii).
+If
+$|r|\leq 1/2$
+, then
+$R(|r|,z)/(1-\Phi(z))\leq(1+z)e^{-z^{2}/6}/\sqrt{6\pi}$
+.
+(iii).
+$|He_{n}(z)|\leq(z+\sqrt{n+1})^{n}$
+for
+$n\geq 0$
+.
+Proof.
+(i)
+. $h^{2}=\frac{1}{2}(z^{2}+2+z\sqrt{z^{2}+4})\leq z^{2}+2$ since $z^{2}(z^{2}+4)\leq(z^{2}+2)^{2}$ . Others are standard.
+(ii)
+. By Lemma
+4
+(iii)
+, $s/(1+s)\leq 1/3$ and $(1-s^{2})^{-1/2}\leq 2/\sqrt{3}$ for $0\leq s\leq 1/2$ , so $R(|r|,z)\leq\phi(z)^{2}e^{z^{2}/3}/\sqrt{3}$ ; combine with $1-\Phi(z)\geq\phi(z)/(1+z)$ from
+(i)
+.
+(iii)
+. $He_{n}(z)=\mathbb{E}(z+\mathrm{i}Y)^{n}$ with $Y\sim N(0,1)$ , so by Minkowski’s inequality $|He_{n}(z)|\leq(z+\|Y\|_{n})^{n}$ ; moreover $\|Y\|_{q}^{q}=(q-1)!!\leq q^{q/2}$ for even $q$ , so $\|Y\|_{n}\leq\sqrt{n+1}$ (use $\|Y\|_{n}\leq\|Y\|_{n+1}$ for odd $n$ ). Proof is completed.
+∎
+By the definition of $\mathsf{A}(z)$ , termwise, for $|r|\leq r_{z}$ ,
+$\sum_{k\in\mathcal{S},\ k\geq k^{*}}\frac{He_{k-1}(z)^{2}}{k!}|r|^{k}\leq\mathsf{A}(z)\,|r|^{k^{*}}.$
+(15)
+The following lemma provides an upper bound for $\mathsf{A}(z)$ for various choices of $k^{*}$ .
+Lemma 6
+.
+Let $z\geq 0$ .
+(i).
+In one-sided case, if we choose
+$k^{*}=1$
+(the smallest element of
+$\mathcal{S}$
+), then
+$\mathsf{A}(z)\leq a_{1}:=2(e-1)/\sqrt{3}
+.
+(ii).
+In two-sided case, if we choose
+$k^{*}=2$
+(the smallest element of
+$\mathcal{S}$
+), then
+$\mathsf{A}(z)\leq a_{2}z^{2}$
+with
+$a_{2}:=2/\sqrt{3}
+.
+(iii).
+For every
+$k^{*}\in\mathcal{S}$
+, in either one- or two-sided case, we have
+$\mathsf{A}(z)\leq a_{1}\max\{2,z^{2}\}^{k^{*}-1}$
+.
+In
+(i)
+and
+(ii)
+the series defining $\mathsf{A}(z)$ is a full covariance series, which Plackett’s formula sums in closed form. Part
+(iii)
+compares $\mathsf{A}(z)$ with the same series, and it reduces to
+(i)
+when $k^{*}=1$ .
+Proof.
+Write $x=z^{2}r_{z}\leq 1$ and use $(1-s^{2})^{-1/2}\leq 2/\sqrt{3}$ for $0\leq s\leq r_{z}\leq 1/2$ .
+(i)
+. By Lemma
+4
+(ii)
+,
+(iii)
+, as well as $(e^{x}-1)/x$ is increasing, it holds that
+$\mathsf{A}(z)=R(r_{z},z)/(\phi^{2}r_{z})\leq\frac{2}{\sqrt{3}}\,r_{z}^{-1}\int_{0}^{r_{z}}e^{z^{2}s}ds=\frac{2}{\sqrt{3}}\,\frac{e^{x}-1}{x}\leq\frac{2(e-1)}{\sqrt{3}}.$
+(ii)
+. By Lemma
+4
+, $\mathsf{A}(z)=[R(r_{z},z)+R(-r_{z},z)]/(2\phi^{2}r_{z}^{2})$ and
+$R(r,z)+R(-r,z)=\phi^{2}\int_{0}^{r}(1-s^{2})^{-1/2}\big(e^{z^{2}s/(1+s)}-e^{-z^{2}s/(1-s)}\big)ds.$
+Using $e^{u}-e^{-v}\leq ue^{u}+v$ with $u=z^{2}s/(1+s)\leq z^{2}s$ and $v=z^{2}s/(1-s)\leq 2z^{2}s$ , we have
+$\mathsf{A}(z)\leq\frac{1}{\sqrt{3}\,r_{z}^{2}}\int_{0}^{r_{z}}z^{2}s\,(e^{z^{2}s}+2)\,ds=\frac{z^{2}}{\sqrt{3}}\Big(\frac{xe^{x}-e^{x}+1}{x^{2}}+1\Big)\leq\frac{2z^{2}}{\sqrt{3}},$
+because $(xe^{x}-e^{x}+1)/x^{2}$ is increasing and equals $1$ at $x=1$ .
+(iii)
+. Fix $k^{*}\in\mathcal{S}$ . Since $r_{z}^{\,k-k^{*}}=r_{z}^{-k^{*}}r_{z}^{k}$ and all terms below are nonnegative,
+$\mathsf{A}(z)=r_{z}^{-k^{*}}\sum_{k\in\mathcal{S},\ k\geq k^{*}}\frac{He_{k-1}(z)^{2}}{k!}\,r_{z}^{\,k}\leq r_{z}^{-k^{*}}\sum_{k\geq 1}\frac{He_{k-1}(z)^{2}}{k!}\,r_{z}^{\,k}=r_{z}^{-k^{*}}\frac{R(r_{z},z)}{\phi(z)^{2}},$
+where the last step is Lemma
+4
+(ii)
+. By Lemma
+4
+(iii)
+, as in
+(i)
+,
+$\frac{R(r_{z},z)}{\phi(z)^{2}}\leq\frac{2}{\sqrt{3}}\int_{0}^{r_{z}}e^{z^{2}s}\,ds=\frac{2}{\sqrt{3}}\,r_{z}\,\frac{e^{x}-1}{x}\leq\frac{2(e-1)}{\sqrt{3}}\,r_{z}=a_{1}r_{z}.$
+Hence $\mathsf{A}(z)\leq a_{1}r_{z}^{1-k^{*}}=a_{1}\max\{2,z^{2}\}^{k^{*}-1}$ , because $r_{z}^{-1}=\max\{2,z^{2}\}$ . Proof is completed.
+∎
+4.3
+A Variance Bound
+Fix $k^{*}\in\mathcal{S}$ and a level $w\in(0,1/2]$ with threshold $z=z_{w}$ . Let $\gamma_{k}=c_{k}(z)$ (one-sided) or $\gamma_{k}=2c_{k}(z)$ (two-sided), and
+$Q_{i}(w)=A_{i}(w)-w-\sum_{k\in\mathcal{S},\ k
+For $k^{*}=\min\mathcal{S}$ the sum is empty and $Q_{i}(w)=A_{i}(w)-w$ .
+Proposition 1
+.
+Let $z=z_{w}$ and let $I\subseteq\{1,\dots,m\}$ have $|I|=m_{0}\geq 1$ . Then $\operatorname{Var}\big(\sum_{i\in I}Q_{i}(w)\big)\leq K_{\rho}\,m_{0}w+e_{\rho,m}(z_{w})\,m_{0}mw^{2}$ .
+Proof.
+Recall that $w\leq 1/2$ , so $z=z_{w}\geq 0$ and Lemmas
+4
+–
+6
+apply. Expanding the variance of a sum,
+$\operatorname{Var}\Big(\sum_{i\in I}Q_{i}(w)\Big)=\sum_{i\in I}\operatorname{Var}Q_{i}(w)+\sum_{i,i^{\prime}\in I,\ i\neq i^{\prime}}\operatorname{Cov}\big(Q_{i}(w),Q_{i^{\prime}}(w)\big).$
+(16)
+We bound the diagonal terms in Step 1, derive three bounds on a single covariance in Step 2, and sum the covariances lag by lag in Step 3.
+Step 1: diagonal terms.
+Since $He_{0}\equiv 1$ and (
+14
+), we have $\mathbb{E}H_{k}(\xi_{i})=0$ for $k\in\mathcal{S}$ , hence $\mathbb{E}Q_{i}(w)=0$ . By Lemma
+4
+(i)
+, we have
+$\operatorname{Var}Q_{i}(w)=\mathbb{E}Q_{i}(w)^{2}\leq\mathbb{E}\big(A_{i}(w)-w\big)^{2}=w(1-w)\leq w.$
+The diagonal terms in (
+16
+) therefore contribute at most $m_{0}w$ .
+Step 2: a single covariance.
+Fix $i\neq i^{\prime}$ and let $r=\Sigma_{ii^{\prime}}$ , so that $|r|\leq\rho(|i-i^{\prime}|)$ . Set
+$\sigma(r)=\sum_{k\in\mathcal{S},\ k\geq k^{*}}\frac{He_{k-1}(z)^{2}}{k!}\,r^{k}.$
+We claim that, in both the one-sided and the two-sided case,
+$\operatorname{Cov}\big(Q_{i}(w),Q_{i^{\prime}}(w)\big)=w^{2}\Big(\frac{\phi(z)}{1-\Phi(z)}\Big)^{2}\sigma(r)\qquad\text{if }|r|
+(17)
+Indeed, by Lemma
+4
+(i)
+, $Q_{i}(w)=\sum_{k\in\mathcal{S},\,k\geq k^{*}}\gamma_{k}He_{k}(\xi_{i})$ and similarly for $i^{\prime}$ . The pair $(\xi_{i},\xi_{i^{\prime}})$ is standard bivariate normal with correlation $r$ , so Lemma
+4
+(ii)
+gives $\operatorname{Cov}(Q_{i},Q_{i^{\prime}})=\sum_{k\in\mathcal{S},\,k\geq k^{*}}k!\,\gamma_{k}^{2}r^{k}$ . In the one-sided case $k!\,\gamma_{k}^{2}=\phi(z)^{2}He_{k-1}(z)^{2}/k!$ and $w=1-\Phi(z)$ . In the two-sided case $k!\,\gamma_{k}^{2}=4\phi(z)^{2}He_{k-1}(z)^{2}/k!$ and $w=2(1-\Phi(z))$ . In both cases this is (
+17
+). We now derive three bounds.
+(a).
+Trivial bound.
+By the Cauchy–Schwarz inequality and Step 1,
+$|\operatorname{Cov}(Q_{i},Q_{i^{\prime}})|\leq(\operatorname{Var}Q_{i}\,\operatorname{Var}Q_{i^{\prime}})^{1/2}\leq w\qquad\text{for every }r\in[-1,1].$
+(b).
+Comparison with the full covariance.
+Let $|r|\leq 1/2$ . Dropping the restriction $k\geq k^{*}$ and by Lemma
+4
+(ii)
+,
+(iii)
+, we have
+$|\sigma(r)|\leq\sum_{k\in\mathcal{S}}\frac{He_{k-1}(z)^{2}}{k!}|r|^{k}=\begin{cases}R(|r|,z)/\phi(z)^{2}&\text{(one-sided)},\\
+[R(|r|,z)+R(-|r|,z)]/(2\phi(z)^{2})\leq R(|r|,z)/(2\phi(z)^{2})&\text{(two-sided)}.\end{cases}$
+Inserting this into (
+17
+) with $w=1-\Phi(z)$ , respectively $w=2(1-\Phi(z))$ , gives in both cases
+$|\operatorname{Cov}(Q_{i},Q_{i^{\prime}})|\leq w\,\frac{R(|r|,z)}{1-\Phi(z)}.$
+Together with (a),
+$\displaystyle|\operatorname{Cov}(Q_{i},Q_{i^{\prime}})|$
+$\displaystyle\leq$
+$\displaystyle w\min\Big\{1,\frac{R(|r|,z)}{1-\Phi(z)}\Big\},\quad\text{if }|r|\leq\tfrac{1}{2},$
+$\displaystyle|\operatorname{Cov}(Q_{i},Q_{i^{\prime}})|$
+$\displaystyle\leq$
+$\displaystyle w,\quad\text{if }|r|>\tfrac{1}{2}.$
+By the definition of $\tau$ , both cases read
+$|\operatorname{Cov}(Q_{i},Q_{i^{\prime}})|\leq\frac{w}{2}\,\tau(r,z)\qquad\text{for all }r\in[-1,1].$
+(18)
+(c).
+Weak correlations.
+Let $|r|\leq r_{z}$ . Then $|\sigma(r)|\leq\mathsf{A}(z)|r|^{k^{*}}$ by (
+15
+), and (
+17
+) gives
+$|\operatorname{Cov}(Q_{i},Q_{i^{\prime}})|\leq w^{2}\Big(\frac{\phi(z)}{1-\Phi(z)}\Big)^{2}\mathsf{A}(z)\,|r|^{k^{*}}.$
+(19)
+Bound (c) is quadratic in $w$ and of order $|r|^{k^{*}}$ , so it is effective for the many weakly correlated pairs. Bound (b) is linear in $w$ and is used for the few remaining pairs.
+Step 3: summing over pairs.
+Group the off-diagonal pairs by their lag $l=|i-i^{\prime}|\in\{1,\dots,m-1\}$ . Each $i\in I$ has at most two partners $i^{\prime}$ with $|i-i^{\prime}|=l$ , so for each $l$ there are at most $2m_{0}$ ordered pairs $(i,i^{\prime})$ in $I$ with lag $l$ , all with absolute correlation at most $\rho(l)$ . Split the lags into
+$L_{1}=\{l:\rho(l)>r_{z}\},\qquad L_{2}=\{l\leq m-1:\rho(l)\leq r_{z}\}.$
+For $l\in L_{1}$ we use (
+18
+) and $\tau(\Sigma_{ii^{\prime}},z)\leq\tau(\rho(l),z)$ , which holds because $\tau(r,z)$ is nondecreasing in $|r|$ by Lemma
+4
+(iii)
+:
+$\sum_{l\in L_{1}}\ \sum_{i,i^{\prime}\in I,\,|i-i^{\prime}|=l}|\operatorname{Cov}(Q_{i},Q_{i^{\prime}})|\leq\sum_{l\in L_{1}}2m_{0}\cdot\frac{w}{2}\,\tau(\rho(l),z)=m_{0}w\,S_{\rho}(z)\leq m_{0}w\,(K_{\rho}-1),$
+where $S_{\rho}(z)=\sum_{l:|\rho(l)|>r_{z}}\tau(\rho(l),z)$ and $K_{\rho}=1+\sup_{z^{\prime}\geq 0}S_{\rho}(z^{\prime})$ . For $l\in L_{2}$ , every pair with lag $l$ has $|\Sigma_{ii^{\prime}}|\leq\rho(l)\leq r_{z}$ , so we use (
+19
+) and $|\Sigma_{ii^{\prime}}|^{k^{*}}\leq\rho(l)^{k^{*}}$ :
+$\sum_{l\in L_{2}}\ \sum_{i,i^{\prime}\in I,\,|i-i^{\prime}|=l}|\operatorname{Cov}(Q_{i},Q_{i^{\prime}})|\leq 2m_{0}\,w^{2}\Big(\frac{\phi(z)}{1-\Phi(z)}\Big)^{2}\mathsf{A}(z)\sum_{l=1}^{m-1}\rho(l)^{k^{*}}=e_{\rho,m}(z_{w})\,m_{0}mw^{2},$
+since $\sum_{l=1}^{m-1}\rho(l)^{k^{*}}=G_{\rho,k^{*}}(m)$ and $2m_{0}w^{2}G_{\rho,k^{*}}(m)=m_{0}mw^{2}\cdot 2G_{\rho,k^{*}}(m)/m$ .
+Inserting Steps 1 and 3 into (
+16
+) gives
+$\operatorname{Var}\Big(\sum_{i\in I}Q_{i}(w)\Big)\leq m_{0}w+(K_{\rho}-1)\,m_{0}w+e_{\rho,m}(z_{w})\,m_{0}mw^{2}=K_{\rho}\,m_{0}w+e_{\rho,m}(z_{w})\,m_{0}mw^{2}.$
+Proof is completed.
+∎
+4.4
+A Useful Inequality
+The following lemma collects two properties of $\Psi_{\pi_{0}}$ in (
+5
+). We write $g(t)=g(t;K,E,\pi_{0})$ .
+Lemma 7
+.
+Let $K\geq 1$ , $E\geq 0$ and $\alpha\in(0,1/2]$ .
+(i).
+$\Psi_{\pi_{0}}(K,E,\alpha)$
+is nondecreasing in
+$K$
+, in
+$E$
+and in
+$\pi_{0}$
+, and
+$2\pi_{0}\leq\Psi_{\pi_{0}}(K,E,\alpha)\leq 1/\alpha$
+.
+(ii).
+Let
+$\pi_{0}\in(0,1]$
+. For every
+$s>0$
+,
+$\Psi_{\pi_{0}}(K,E,\alpha)\leq 2\pi_{0}+s+6\pi_{0}\sqrt{K}\log_{+}\left(\frac{1/\alpha-2\pi_{0}}{s}\right)+\frac{4\pi_{0}E}{s}.$
+(20)
+In particular, with
+$s^{*}=3\pi_{0}\sqrt{K}+\sqrt{9\pi_{0}^{2}K+4\pi_{0}E}$
+,
+$\displaystyle\Psi_{\pi_{0}}(K,E,\alpha)$
+$\displaystyle\leq 2\pi_{0}+2s^{*}-6\pi_{0}\sqrt{K}+6\pi_{0}\sqrt{K}\,\log_{+}\left(\frac{1/\alpha-2\pi_{0}}{s^{*}}\right)$
+$\displaystyle\leq\pi_{0}\big(2+6\sqrt{K}\big)+4\sqrt{\pi_{0}E}+6\pi_{0}\sqrt{K}\,\log_{+}\frac{1}{6\alpha\pi_{0}\sqrt{K}},$
+where
+$\log_{+}x=\max\{\log x,0\}$
+.
+Proof.
+(i)
+. By (
+5
+), $\Psi_{\pi_{0}}(K,E,\alpha)=\int_{0}^{1/\alpha}\psi(t)\,dt$ , where $\psi(t)=1$ for $t\leq 2\pi_{0}$ and $\psi(t)=\min\{1,g(t)\}$ for $t>2\pi_{0}$ . For each $t$ , $\psi(t)$ is nondecreasing in $K$ and in $E$ . It is also nondecreasing in $\pi_{0}$ , since $\pi_{0}/(t-2\pi_{0})$ and $\pi_{0}/(t-2\pi_{0})^{2}$ increase with $\pi_{0}$ for $t>2\pi_{0}$ , and $\psi(t)=1$ once $\pi_{0}\geq t/2$ . Finally $0\leq\psi\leq 1$ and $\psi=1$ on $[0,2\pi_{0}]$ , which gives the two bounds.
+(ii)
+. For every $s>0$ , bounding $\min\{1,g(t)\}$ by $1$ for $2\pi_{0}
+2\pi_{0}+s$ in (
+5
+) gives (
+20
+). Here $\log_{+}$ accounts for the case $2\pi_{0}+s\geq 1/\alpha$ , in which the integral of $g$ is over an empty interval. Take $s=s^{*}$ , the positive root of $s^{2}-6\pi_{0}\sqrt{K}s-4\pi_{0}E=0$ . Then $4\pi_{0}E/s^{*}=s^{*}-6\pi_{0}\sqrt{K}$ , which gives the first inequality. For the second, $\sqrt{9\pi_{0}^{2}K+4\pi_{0}E}\leq 3\pi_{0}\sqrt{K}+2\sqrt{\pi_{0}E}$ gives $s^{*}\leq 6\pi_{0}\sqrt{K}+2\sqrt{\pi_{0}E}$ , and $s^{*}\geq 6\pi_{0}\sqrt{K}$ and $1/\alpha-2\pi_{0}\leq 1/\alpha$ give $\log_{+}((1/\alpha-2\pi_{0})/s^{*})\leq\log_{+}(1/(6\alpha\pi_{0}\sqrt{K}))$ . Proof is completed.
+∎
+For $\theta\in(0,1)$ define
+$E_{\rho,m}(\alpha)=\frac{\Lambda_{\rho,m}(\alpha)}{\theta^{2}}+\frac{1}{(1-\theta)^{2}}\sum_{j=0}^{J-1}e_{\rho,m}(z_{j}),$
+with $\Lambda_{\rho,m}(\alpha)$ and $e_{\rho,m}$ from Section
+4.1
+. Recall that $b_{k}$ in $\Lambda_{\rho,m}(\alpha)$ is a supremum over $0\leq z\leq z_{J-1}$ , where $z_{J-1}$ is the largest threshold.
+Proposition 2
+.
+Let $\Sigma$ be an $m\times m$ correlation matrix and $\rho=\rho_{\Sigma}$ . Let $\alpha\in(0,1/2]$ , $m\geq 2$ and $\theta\in(0,1)$ . For one- and two-sided $p$ -values and every $\mu\in\mathbb{R}^{m}$ ,
+$\mathrm{FDR}(\alpha;m,\mu,\Sigma)\leq\alpha\min\Big\{\pi_{0}H_{m},\ \Psi_{\pi_{0}}\Big(\frac{K_{\rho}}{(1-\theta)^{2}},\,E_{\rho,m}(\alpha),\,\alpha\Big)\Big\},$
+(21)
+where $H_{m}=\sum_{k=1}^{m}k^{-1}\sim\log{m}$ .
+Proof.
+The first term is the bound of
+Benjamini and Yekutieli (2001)
+; see (
+2
+). For the second, we may assume $m_{0}\geq 1$ , since otherwise $\mathrm{FDR}=0$ . Write $z_{j}=z_{w_{j}}$ , $K^{\prime}=K_{\rho}/(1-\theta)^{2}$ and $\bar{H}_{k}=m_{0}^{-1}\sum_{i\in\mathcal{H}_{0}}He_{k}(\xi_{i})$ .
+Step 1: splitting the centered count.
+By the definition of $Q_{i}$ ,
+$\widetilde{N}(w_{j})-\pi_{0}a_{j}=m_{0}\sum_{k\in\mathcal{S},\ k
+Since $|\gamma_{k}(z_{j})|/w_{j}=|c_{k}(z_{j})|/(1-\Phi(z_{j}))\leq b_{k}$ , the first term is at most $m_{0}w_{j}\Lambda^{*}=\pi_{0}a_{j}\Lambda^{*}$ with $\Lambda^{*}=\sum_{k
+4
+(ii)
+,
+$\mathbb{E}\bar{H}_{k}^{2}=k!\,m_{0}^{-2}\sum_{i,i^{\prime}\in\mathcal{H}_{0}}\Sigma_{ii^{\prime}}^{k}\leq k!(1/m_{0}+2G_{\rho,k}(m)/m_{0}),$
+because $|\Sigma_{ii^{\prime}}|\leq\rho(|i-i^{\prime}|)$ and each $i$ has at most two partners at each lag. Hence $\pi_{0}\mathbb{E}\bar{H}_{k}^{2}\leq k!(1/m+2G_{\rho,k}(m)/m)$ , and Minkowski’s inequality gives $\pi_{0}\mathbb{E}(\Lambda^{*})^{2}\leq\Lambda_{\rho,m}(\alpha)$ .
+Step 2: a tail bound for $\widetilde{S}$ .
+Fix $t>2\pi_{0}$ and let $B_{j}=\{\widetilde{N}(w_{j})\geq\frac{t}{2}a_{j}\}$ . On $B_{j}$ , $\widetilde{N}(w_{j})-\pi_{0}a_{j}\geq\frac{t-2\pi_{0}}{2}a_{j}$ . So $B\cup B_{j}^{2}$ holds, where
+$B=\Big\{\pi_{0}\Lambda^{*}\geq\theta\frac{t-2\pi_{0}}{2}\Big\},\qquad B_{j}^{2}=\Big\{\sum_{i\in\mathcal{H}_{0}}Q_{i}(w_{j})\geq(1-\theta)\frac{t-2\pi_{0}}{2}a_{j}\Big\}.$
+Moreover $\widetilde{N}(w_{j})>0$ on $B_{j}$ , so $B_{j}^{1}\triangleq\{\widetilde{N}(w_{j})\geq 1\}$ holds. By Lemma
+2
+,
+$\{\widetilde{S}\geq t\}\subseteq\bigcup_{j=0}^{J-1}\big(B_{j}^{1}\cap(B\cup B_{j}^{2})\big)\subseteq B\cup\bigcup_{j=0}^{J-1}\big(B_{j}^{1}\cap B_{j}^{2}\big),$
+and therefore
+$\mathbb{P}(\widetilde{S}\geq t)\leq\mathbb{P}(B)+\sum_{j=0}^{J-1}\min\{\mathbb{P}(B_{j}^{1}),\mathbb{P}(B_{j}^{2})\}.$
+By Markov’s inequality, $\mathbb{P}(B_{j}^{1})\leq\mathbb{E}\widetilde{N}(w_{j})=\pi_{0}a_{j}$ . By Chebyshev’s inequality and Step 1,
+$\mathbb{P}(B)\leq\frac{4\pi_{0}^{2}\mathbb{E}(\Lambda^{*})^{2}}{\theta^{2}(t-2\pi_{0})^{2}}\leq\frac{4\pi_{0}\Lambda_{\rho,m}(\alpha)}{\theta^{2}(t-2\pi_{0})^{2}}.$
+By Chebyshev’s inequality and Proposition
+1
+with $I=\mathcal{H}_{0}$ ,
+$\mathbb{P}(B_{j}^{2})\leq\frac{4(K_{\rho}m_{0}w_{j}+e_{\rho,m}(z_{j})m_{0}mw_{j}^{2})}{(1-\theta)^{2}(t-2\pi_{0})^{2}a_{j}^{2}}=\frac{b}{a_{j}}+c_{j},$
+where $b=4\pi_{0}K^{\prime}/(t-2\pi_{0})^{2}$ and $c_{j}=4\pi_{0}e_{\rho,m}(z_{j})/((1-\theta)^{2}(t-2\pi_{0})^{2})$ . Since $\min\{x,y+c\}\leq\min\{x,y\}+c$ for $c\geq 0$ ,
+$\min\{\mathbb{P}(B_{j}^{1}),\mathbb{P}(B_{j}^{2})\}\leq\min\Big\{\pi_{0}a_{j},\frac{b}{a_{j}}\Big\}+c_{j}=\min\Big\{\pi_{0}a_{j},\frac{\pi_{0}b}{\pi_{0}a_{j}}\Big\}+c_{j}.$
+The numbers $\pi_{0}a_{j}$ halve from one level to the next, so Lemma
+3
+gives
+$\sum_{j=0}^{J-1}\min\Big\{\pi_{0}a_{j},\frac{\pi_{0}b}{\pi_{0}a_{j}}\Big\}\leq 3\sqrt{\pi_{0}b}=\frac{6\pi_{0}\sqrt{K^{\prime}}}{t-2\pi_{0}}.$
+By the definition of $E_{\rho,m}(\alpha)$ ,
+$\mathbb{P}(B)+\sum_{j=0}^{J-1}c_{j}\leq\frac{4\pi_{0}}{(t-2\pi_{0})^{2}}\Big(\frac{\Lambda_{\rho,m}(\alpha)}{\theta^{2}}+\frac{1}{(1-\theta)^{2}}\sum_{j=0}^{J-1}e_{\rho,m}(z_{j})\Big)=\frac{4\pi_{0}E_{\rho,m}(\alpha)}{(t-2\pi_{0})^{2}}.$
+Therefore, for every $t>2\pi_{0}$ ,
+$\mathbb{P}(\widetilde{S}\geq t)\leq\frac{6\pi_{0}\sqrt{K^{\prime}}}{t-2\pi_{0}}+\frac{4\pi_{0}E_{\rho,m}(\alpha)}{(t-2\pi_{0})^{2}}.$
+Step 3: integration.
+Since $2\pi_{0}\leq 1/\alpha$ , we split the integral in Lemma
+1
+at $2\pi_{0}$ . We use $\mathbb{P}(\widetilde{S}\geq t)\leq 1$ for $t\leq 2\pi_{0}$ , and both this bound and Step 2 for $t>2\pi_{0}$ . By (
+5
+),
+$\displaystyle\frac{\mathrm{FDR}(\alpha;m,\mu,\Sigma)}{\alpha}$
+$\displaystyle\leq\int_{0}^{2\pi_{0}}1\,dt+\int_{2\pi_{0}}^{1/\alpha}\mathbb{P}(\widetilde{S}\geq t)\,dt$
+$\displaystyle\leq 2\pi_{0}+\int_{2\pi_{0}}^{1/\alpha}\min\Big\{1,\frac{6\pi_{0}\sqrt{K^{\prime}}}{t-2\pi_{0}}+\frac{4\pi_{0}E_{\rho,m}(\alpha)}{(t-2\pi_{0})^{2}}\Big\}dt=\Psi_{\pi_{0}}\big(K^{\prime},E_{\rho,m}(\alpha),\alpha\big).$
+Proof is completed.
+∎
+4.5
+Proofs of Theorem
+1
+Monotonicity in the correlations.
+The quantities $G_{\rho,k}(m)$ , $e_{\rho,m}(z)$ , $\Lambda_{\rho,m}(\alpha)$ and $E_{\rho,m}(\alpha)$ depend on $\rho$ only through $|\rho(l)|$ , $l\geq 1$ , and are nondecreasing in each $|\rho(l)|$ . The same holds for $K_{\rho}$ . Indeed, $R(\cdot,z)$ is increasing by Lemma
+4
+(iii)
+, so $\tau(r,z)$ is nondecreasing in $|r|$ , and increasing $|\rho(l)|$ can only add lags to the sum in $K_{\rho}$ . These quantities are well defined at the envelope $\rho_{\epsilon,C}$ , although the matrix with entries $\rho_{\epsilon,C}(|i-j|)$ need not be positive semidefinite.
+Proof of
+(i)
+.
+For $m=1$ , we have $H_{1}=1$ and $F_{\epsilon,C,1}(\alpha;\pi_{0})=\pi_{0}$ , so (
+8
+) reads $\mathrm{FDR}\leq\alpha\pi_{0}$ , which is the bound (
+2
+). Let $m\geq 2$ , $\theta\in(0,1)$ , $\Sigma\in\mathcal{C}_{m}(\epsilon,C)$ and $\rho=\rho_{\Sigma}$ . Since $\rho\leq\rho_{\epsilon,C}$ pointwise, the monotonicity above gives $K_{\rho}\leq K_{\epsilon,C}$ , $\Lambda_{\rho,m}(\alpha)\leq\Lambda_{\epsilon,C,m}(\alpha)$ and $\sum_{j}e_{\rho,m}(z_{j})\leq E_{\epsilon,C,m}(\alpha)$ . Hence
+$E_{\rho,m}(\alpha)\leq E_{m}(\theta):=\Lambda_{\epsilon,C,m}(\alpha)/\theta^{2}+E_{\epsilon,C,m}(\alpha)/(1-\theta)^{2}.$
+As $\Psi_{\pi_{0}}$ is nondecreasing in its first two arguments (Lemma
+7
+(i)
+), Proposition
+2
+yields, for every $\mu\in\mathbb{R}^{m}$ ,
+$\mathrm{FDR}(\alpha;m,\mu,\Sigma)\leq\alpha\min\Big\{\pi_{0}H_{m},\ \Psi_{\pi_{0}}\Big(\frac{K_{\epsilon,C}}{(1-\theta)^{2}},E_{m}(\theta),\alpha\Big)\Big\}.$
+(22)
+Taking the infimum over $\theta\in(0,1)$ gives (
+8
+). If $k^{*}=\min\mathcal{S}$ , then $\Lambda_{\epsilon,C,m}(\alpha)=0$ . The arguments of $\Psi_{\pi_{0}}$ in (
+6
+) decrease to $(K_{\epsilon,C},E_{\epsilon,C,m}(\alpha))$ as $\theta\downarrow 0$ . Since $\Psi_{\pi_{0}}$ is nondecreasing and continuous in $(K,E)$ , the infimum equals $\Psi_{\pi_{0}}(K_{\epsilon,C},E_{\epsilon,C,m}(\alpha),\alpha)$ .
+Proof of (
+9
+).
+If $\pi_{0}=0$ , then $\Psi_{0}=0$ , so $F_{\epsilon,C,m}(\alpha;0)=0$ and (
+9
+) holds. So we only consider $\pi_{0}\in(0,1]$ .
+If $k^{*}=\min\mathcal{S}$ , then
+$\Lambda_{\epsilon,C,m}(\alpha)=0$ , leading to
+$F_{\epsilon,C,m}(\alpha;\pi_{0})=\Psi_{\pi_{0}}(K_{\epsilon,C},E_{\epsilon,C,m}(\alpha),\alpha)$ . Otherwise, taking $\theta=1/2$ in (
+6
+) gives
+$F_{\epsilon,C,m}(\alpha;\pi_{0})\leq\Psi_{\pi_{0}}\big(4K_{\epsilon,C},4\Lambda_{\epsilon,C,m}(\alpha)+4E_{\epsilon,C,m}(\alpha),\alpha\big).$
+By Lemma
+7
+(i)
+, it therefore suffices to bound $K_{\epsilon,C}$ , $\Lambda_{\epsilon,C,m}(\alpha)$ and $E_{\epsilon,C,m}(\alpha)$ uniformly in $m\geq 2$ . We do this in Steps 1–3 and conclude in Step 4.
+Reduction to $\epsilon=1/k^{*}$ .
+Since $\log(l+e)\geq 1$ , the envelope $\rho_{\epsilon,C}$ is nonincreasing in $\epsilon$ . As $\epsilon\geq 1/k^{*}$ , we have $\rho_{\epsilon,C}\leq\rho_{1/k^{*},C}$ . Let $\rho=\rho_{1/k^{*},C}$ and $p=1+1/k^{*}$ , so that $|\rho(l)|\leq C\log^{-p}(l+e)$ for $l\geq 1$ and $k^{*}p=k^{*}+1$ . By the monotonicity above,
+$K_{\epsilon,C}\leq K_{\rho},\qquad\Lambda_{\epsilon,C,m}(\alpha)\leq\Lambda_{\rho,m}(\alpha),\qquad E_{\epsilon,C,m}(\alpha)\leq\sum_{j=0}^{J-1}e_{\rho,m}(z_{j}).$
+We bound the three right-hand sides. Recall $J=\lceil\log_{2}m\rceil$ , and let $m\geq 2$ .
+Step 1: bound on $K_{\epsilon,C}$ .
+For $z\leq\sqrt{2}$ we have $r_{z}=1/2$ , and each lag with $|\rho(l)|>1/2$ contributes $2$ to the sum in $K_{\rho}$ . For $z>\sqrt{2}$ we have $r_{z}=z^{-2}
+1/2$ still contributes $2$ , and each lag with $z^{-2}
+5
+(ii)
+. Since $|\rho(l)|>c$ implies $l
+$K_{\epsilon,C}\leq\bar{K}_{C,k^{*}}:=1+2\big(e^{(2C)^{1/p}}-e\big)_{+}+\frac{2}{\sqrt{6\pi}}\sup_{z>\sqrt{2}}(1+z)e^{-z^{2}/6}\Big(\exp\big\{(Cz^{2})^{1/p}\big\}-e\Big)_{+}.$
+(23)
+Since $p>1$ , we have $(Cz^{2})^{1/p}=o(z^{2})$ as $z\to\infty$ , so $\bar{K}_{C,k^{*}}
+Two elementary facts.
+Since $m\geq 2$ , we have $1\leq J\leq(2/\log 2)\log m$ . For $q>0$ let $g_{q}(m)=m^{-1}\sum_{l=1}^{m-1}\log^{-q}(l+e)$ , so that $G_{\rho,k}(m)/m\leq C^{k}g_{kp}(m)$ . At most $\sqrt{m}$ lags satisfy $l
+0}x^{a}e^{-x/c}=(ac/e)^{a}$ with $x=\log m$ , we obtain
+$\displaystyle J^{k^{*}+1}g_{k^{*}+1}(m)$
+$\displaystyle\leq M_{k^{*}}:=\Big(\frac{2}{\log 2}\Big)^{k^{*}+1}\Big[\Big(\frac{2k^{*}+2}{e}\Big)^{k^{*}+1}+2^{k^{*}+1}\Big],$
+(24)
+$\displaystyle J^{k}\Big(\frac{1}{m}+2C^{k}g_{kp}(m)\Big)$
+$\displaystyle\leq N_{k}:=\Big(\frac{2}{\log 2}\Big)^{k}\Big[\Big(\frac{k}{e}\Big)^{k}+2C^{k}\Big(\Big(\frac{2k}{e}\Big)^{k}+\frac{2^{kp}}{\log 2}\Big)\Big],\quad k\in\mathcal{S},\ k
+(25)
+In (
+25
+) we used $\log^{k-kp}m=\log^{-k/k^{*}}m\leq 1/\log 2$ . Moreover, by Lemma
+5
+(i)
+, $z_{w}^{2}\leq 2\log(1/w)$ in both cases, so
+$z_{j}^{2}\leq 2\log(1/\alpha)+2j\log 2,\qquad 0\leq j\leq J-1.$
+(26)
+Step 2: bound on $E_{\epsilon,C,m}(\alpha)$ .
+By Lemma
+5
+(i)
+, $(\phi(z)/(1-\Phi(z)))^{2}\leq z^{2}+2$ . By Lemma
+6
+(iii)
+, $\mathsf{A}(z)\leq a_{1}(z^{2}+2)^{k^{*}-1}$ . In the two-sided case with $k^{*}=2$ , Lemma
+6
+(ii)
+gives $\mathsf{A}(z)\leq a_{2}(z^{2}+2)$ . Let $a_{*}=a_{2}$ in this case and $a_{*}=a_{1}$ otherwise. Then $e_{\rho,m}(z)\leq 2a_{*}C^{k^{*}}(z^{2}+2)^{k^{*}}g_{k^{*}+1}(m)$ . By (
+26
+), $z_{j}^{2}+2\leq 2(1+\log(1/\alpha))(1+j)$ . Since $\sum_{j=0}^{J-1}(1+j)^{k^{*}}\leq J^{k^{*}+1}$ , (
+24
+) gives
+$E_{\epsilon,C,m}(\alpha)\leq\bar{E}_{C,k^{*}}\big(1+\log(1/\alpha)\big)^{k^{*}},\qquad\bar{E}_{C,k^{*}}:=2^{k^{*}+1}a_{*}C^{k^{*}}M_{k^{*}}.$
+(27)
+Step 3: bound on $\Lambda_{\epsilon,C,m}(\alpha)$ .
+If $k^{*}=\min\mathcal{S}$ , then $\Lambda_{\epsilon,C,m}(\alpha)=0$ . Otherwise let $k\in\mathcal{S}$ with $k
+5
+(i)
+,
+(iii)
+, $\phi(z)/(1-\Phi(z))\leq h(z)$ and $|He_{k-1}(z)|\leq(z+\sqrt{k})^{k-1}$ , and both are nondecreasing in $z$ . Using $h(Z)^{2}\leq Z^{2}+2$ and $(Z+\sqrt{k})^{2}\leq 2(Z^{2}+k)$ , we get $b_{k}^{2}\,k!\leq 2^{k-1}(Z^{2}+k+1)^{k}/k!$ . By (
+26
+) and $J\geq 1$ , $Z^{2}+k+1\leq(k+1)(1+\log(1/\alpha))+2J\leq 2(k+1)(1+\log(1/\alpha))J$ . Together with (
+25
+),
+$b_{k}^{2}\,k!\Big(\frac{1}{m}+\frac{2G_{\rho,k}(m)}{m}\Big)\leq\frac{2^{k-1}(2k+2)^{k}}{k!}N_{k}\big(1+\log(1/\alpha)\big)^{k^{*}}.$
+Let $N=\#\{k\in\mathcal{S}:k
+$\Lambda_{\epsilon,C,m}(\alpha)\leq\bar{\Lambda}_{C,k^{*}}\big(1+\log(1/\alpha)\big)^{k^{*}},\qquad\bar{\Lambda}_{C,k^{*}}:=N\sum_{k\in\mathcal{S},\ k
+(28)
+If $k^{*}=\min\mathcal{S}$ , then $N=0$ and $\Lambda_{\epsilon,C,m}(\alpha)=0$ , so (
+12
+) holds in both cases.
+Step 4: summary.
+By Steps 1–3 and Lemma
+7
+(i)
+, in both cases $k^{*}=\min\mathcal{S}$ and $k^{*}>\min\mathcal{S}$ , for every $m\geq 2$ ,
+$F_{\epsilon,C,m}(\alpha;\pi_{0})\leq\Psi_{\pi_{0}}\Big(4\bar{K}_{C,k^{*}},\ 4\big(\bar{\Lambda}_{C,k^{*}}+\bar{E}_{C,k^{*}}\big)\big(1+\log(1/\alpha)\big)^{k^{*}},\ \alpha\Big),$
+with $\bar{K}_{C,k^{*}}$ , $\bar{\Lambda}_{C,k^{*}}$ and $\bar{E}_{C,k^{*}}$ given in (
+10
+), (
+12
+) and (
+11
+). Apply the second inequality of Lemma
+7
+(ii)
+with $K=4\bar{K}_{C,k^{*}}$ and $E=4(\bar{\Lambda}_{C,k^{*}}+\bar{E}_{C,k^{*}})(1+\log(1/\alpha))^{k^{*}}$ . Then $6\pi_{0}\sqrt{K}=12\pi_{0}\sqrt{\bar{K}_{C,k^{*}}}$ and $4\sqrt{\pi_{0}E}=8\sqrt{\pi_{0}(\bar{\Lambda}_{C,k^{*}}+\bar{E}_{C,k^{*}})}\,(1+\log(1/\alpha))^{k^{*}/2}$ . Since $\log_{+}(xy)\leq\log_{+}x+\log_{+}y$ , we have $\log_{+}(1/(12\alpha\pi_{0}\sqrt{\bar{K}_{C,k^{*}}}))\leq\log(1/\alpha)+\log_{+}(1/(12\pi_{0}\sqrt{\bar{K}_{C,k^{*}}}))$ . Hence
+$\displaystyle\sup_{m\geq 2}F_{\epsilon,C,m}(\alpha;\pi_{0})\leq{}$
+$\displaystyle\pi_{0}\big(2+12\sqrt{\bar{K}_{C,k^{*}}}\big)+12\pi_{0}\sqrt{\bar{K}_{C,k^{*}}}\Big(\log(1/\alpha)+\log_{+}\frac{1}{12\pi_{0}\sqrt{\bar{K}_{C,k^{*}}}}\Big)$
+$\displaystyle+8\sqrt{\pi_{0}\big(\bar{\Lambda}_{C,k^{*}}+\bar{E}_{C,k^{*}}\big)}\,\big(1+\log(1/\alpha)\big)^{k^{*}/2}.$
+Finally, let $M=\max\{1,k^{*}/2\}$ and $x=\log(1/\alpha)\geq 0$ . Since $1+x\geq 1$ and $k^{*}/2\leq M$ , convexity gives $(1+x)^{k^{*}/2}\leq(1+x)^{M}\leq 2^{M-1}(1+x^{M})$ . Together with $x\leq 1+x^{M}$ , this gives (
+9
+). This completes the proof of Theorem
+1
+. ∎
+References
+Benjamini and Hochberg (1995)
+Y. Benjamini and Y. Hochberg
+Controlling the false discovery rate: a practical and powerful approach to multiple testing
+.
+Journal of the Royal Statistical Society: Series B
+57
+(
+1
+),
+pp. 289–300
+.
+External Links:
+Document
+Cited by:
+§1
+,
+§1
+.
+Benjamini and Yekutieli (2001)
+Y. Benjamini and D. Yekutieli
+The control of the false discovery rate in multiple testing under dependency
+.
+The Annals of Statistics
+29
+(
+4
+),
+pp. 1165–1188
+.
+External Links:
+Document
+Cited by:
+§1
+,
+§1
+,
+§2.1
+,
+§2.2
+,
+§3
+,
+§3
+,
+§4.4
+.
+Berman (1964)
+S. M. Berman
+Limit theorems for the maximum term in stationary sequences
+.
+The Annals of Mathematical Statistics
+35
+(
+2
+),
+pp. 502–516
+.
+Cited by:
+§2.1
+.
+Birnbaum (1942)
+Z. W. Birnbaum
+An inequality for Mill’s ratio
+.
+The Annals of Mathematical Statistics
+13
+(
+2
+),
+pp. 245–246
+.
+Cited by:
+item (i)
+.
+Chi
+et al.
+(2025)
+Z. Chi, A. Ramdas, and R. Wang
+Multiple testing under negative dependence
+.
+Bernoulli
+31
+(
+2
+),
+pp. 1230–1255
+.
+External Links:
+Document
+Cited by:
+§1
+,
+Table 2
+.
+Clarke and Hall (2009)
+S. Clarke and P. Hall
+Robustness of multiple testing procedures against dependence
+.
+The Annals of Statistics
+37
+(
+1
+),
+pp. 332–358
+.
+External Links:
+Document
+Cited by:
+§1
+,
+§2.2
+.
+Datta and Dey (2026)
+S. Datta and M. Dey
+Some asymptotic results on multiple testing under weak dependence
+.
+Note:
+arXiv:2602.21359
+External Links:
+2602.21359
+Cited by:
+§1
+.
+Delattre and Roquain (2016)
+S. Delattre and E. Roquain
+On empirical distribution function of high-dimensional Gaussian vector components with an application to multiple testing
+.
+Bernoulli
+22
+(
+1
+),
+pp. 302–324
+.
+Cited by:
+§1
+,
+§2.2
+.
+Dobriban (2026)
+E. Dobriban
+The Benjamini–Hochberg procedure can fail to control the FDR for correlated two-sided Gaussian tests
+.
+Proceedings of the National Academy of Sciences
+123
+(
+41
+),
+pp. e2626267123
+.
+External Links:
+Document
+Cited by:
+§1
+.
+Efron (2007)
+B. Efron
+Correlation and large-scale simultaneous significance testing
+.
+Journal of the American Statistical Association
+102
+(
+477
+),
+pp. 93–103
+.
+Cited by:
+§1
+.
+Farcomeni (2007)
+A. Farcomeni
+Some results on the control of the false discovery rate under dependence
+.
+Scandinavian Journal of Statistics
+34
+(
+2
+),
+pp. 275–297
+.
+External Links:
+Document
+Cited by:
+§1
+,
+§2.2
+.
+Fithian and Lei (2022)
+W. Fithian and L. Lei
+Conditional calibration for false discovery rate control under dependence
+.
+The Annals of Statistics
+50
+(
+6
+),
+pp. 3091–3118
+.
+External Links:
+Document
+Cited by:
+§1
+.
+Ghosh and Sarkar (2025)
+D. Ghosh and S. K. Sarkar
+Dependence-aware false discovery rate control in two-sided Gaussian mean testing
+.
+Note:
+arXiv:2511.19960
+External Links:
+2511.19960
+Cited by:
+§1
+.
+Ghosh and Sarkar (2026)
+D. Ghosh and S. K. Sarkar
+Further results on controlling the false discovery rate in two-sided Gaussian mean testing
+.
+Note:
+arXiv:2608.21267
+External Links:
+2608.21267
+Cited by:
+§1
+.
+Karlin and Rinott (1981)
+S. Karlin and Y. Rinott
+Total positivity properties of absolute value multinormal variables with applications to confidence interval estimates and related probabilistic inequalities
+.
+The Annals of Statistics
+9
+(
+5
+),
+pp. 1035–1049
+.
+External Links:
+Document
+Cited by:
+§1
+.
+Lei (2026)
+L. Lei
+How much can Gaussian dependence inflate the Benjamini–Hochberg procedure’s FDR?
+.
+Note:
+arXiv:2607.14812
+External Links:
+2607.14812
+Cited by:
+§1
+,
+§2.4
+,
+Table 2
+.
+Lyu and Wang (2026)
+C. Lyu and R. Wang
+On the false discovery rate of one-sided $p$ -values under Gaussian dependence
+.
+arXiv preprint arXiv:2611.19589
+.
+Cited by:
+§1
+,
+§2.4
+,
+Table 2
+.
+Mittal and Ylvisaker (1975)
+Y. Mittal and D. Ylvisaker
+Limit distributions for the maxima of stationary Gaussian processes
+.
+Stochastic Processes and their Applications
+3
+(
+1
+),
+pp. 1–18
+.
+Cited by:
+§2.1
+.
+Nguyen and Fithian (2025)
+D. T. Nguyen and W. Fithian
+Controlling the false discovery rate under a non-parametric graphical dependence model
+.
+Note:
+arXiv:2506.24126
+External Links:
+2506.24126
+Cited by:
+§1
+.
+Owen (2005)
+A. B. Owen
+Variance of the number of false discoveries
+.
+Journal of the Royal Statistical Society: Series B
+67
+(
+3
+),
+pp. 411–426
+.
+Cited by:
+§1
+.
+Plackett (1954)
+R. L. Plackett
+A reduction formula for normal multivariate integrals
+.
+Biometrika
+41
+(
+3/4
+),
+pp. 351–360
+.
+Cited by:
+§3
+,
+§4.2
+.
+Sarkar (2002)
+S. K. Sarkar
+Some results on false discovery rate in stepwise multiple testing procedures
+.
+The Annals of Statistics
+30
+(
+1
+),
+pp. 239–257
+.
+Cited by:
+§1
+,
+§2.2
+.
+Sarkar (2023)
+S. K. Sarkar
+On controlling the false discovery rate in multiple testing of the means of correlated normals against two-sided alternatives
+.
+Note:
+arXiv:2304.05261
+External Links:
+2304.05261
+Cited by:
+§1
+.
+Schwartzman and Lin (2011)
+A. Schwartzman and X. Lin
+The effect of correlation in false discovery rate estimation
+.
+Biometrika
+98
+(
+1
+),
+pp. 199–214
+.
+Cited by:
+§1
+.
+Su (2018)
+W. J. Su
+The FDR-linking theorem
+.
+arXiv preprint arXiv:1812.08965
+.
+Cited by:
+§1
+,
+Table 2
+.
+Wu (2008)
+W. B. Wu
+On false discovery control under dependence
+.
+The Annals of Statistics
+36
+(
+1
+),
+pp. 364–380
+.
+Cited by:
+§1
+,
+§2.2
+.
+Zhang (2026)
+X. Zhang
+Exact Simes inequalities for two-sided Gaussian tests
+.
+Note:
+arXiv:2611.02513
+External Links:
+2611.02513
+Cited by:
+§1
+,
+Table 2
+.
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+Click the "Report Issue"
+(
+)
+button, located in the page header.
+Tip:
+You can select the relevant text first, to include it in your report.
+Our team has already identified
+the following issues
+. We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a
+list of packages that need conversion
+, and welcome
+developer contributions
+.
+We gratefully acknowledge support from our
+major funders
+,
+member institutions
+,
+,
+and all contributors.
+About
+·
+Help
+·
+Contact
+·
+Subscribe
+·
+Copyright
+·
+Privacy
+·
+Accessibility
+·
+Operational Status
+(opens in new tab)

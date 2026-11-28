@@ -1,0 +1,52 @@
+# 1.2.874 — the calculator annotation
+
+Inside the worked examination's
+solutions (1.2.868), each
+calculation is annotated in
+angle brackets — the expression
+written where it is used, in the
+form <<...>> — and at sampling
+time a calculator watches the
+generator's output: when it
+emits an annotation, the tokens
+after the equals sign are not
+generated at all but overridden
+with the evaluated result. The
+model proposes the arithmetic;
+a machine performs it. The delta
+is against every other device in
+the book for making models
+reliable: nothing here retrains,
+reprompts or resamples — the
+generation itself is interrupted
+at a marked point and an exact
+computation is spliced in, the
+earliest filed form in this book
+of a model calling a tool
+mid-sentence. The work is candid
+about the device's state. The
+annotations in the training data
+are imperfect — lines that could
+carry one often do not, and the
+generator learns the imperfection
+with the format. And the
+calculator that ran every
+experiment in the work had bugs,
+disclosed in its own appendix:
+solutions using certain functions
+were scored wrong, the measured
+effect is under one percent, and
+fixing it improves verification
+by about one percent on the full
+set — which is to say every
+number the work reports was
+produced by the buggy
+instrument, a caveat carried at
+90.1.4. The device also draws
+the examination's boundary: the
+problems were chosen so a
+calculator suffices — no algebra,
+no proof, arithmetic only — and
+the annotation is the mark of
+that choice inside every worked
+solution. (Paper 072, Chapter 90.)

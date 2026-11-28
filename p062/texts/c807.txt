@@ -1,0 +1,23 @@
+# 1.2.807 — entropy without instruction
+
+Sanchez et al.'s separation of
+classifier-free guidance from
+instruction tuning (Paper 062,
+Section 5): on the P3 prompt suite,
+guidance lowers the model's mean
+token entropy from 5.4 to 4.7 — the
+level instruction-tuned models reach
+from vanilla's 5.4 — while sharing
+only about half of its top-p = 0.9
+vocabulary overlap with the
+instructed model's distribution. The
+same entropy, at a different
+distribution: guidance buys the
+instructed model's confidence
+without buying its answers, so it is
+not instruction tuning obtained
+cheaply, and entropy alone cannot
+certify that two decoding regimes
+agree — a scalar summary of a
+distribution is not the
+distribution. (Paper 062, Chapter 80.)

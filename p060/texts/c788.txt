@@ -1,0 +1,26 @@
+# 1.2.788 — the loop's simplicity bias
+
+A property of the trained loop in
+Yang et al. (Paper 060): under
+distribution shift the looped
+transformer favours simpler solutions
+than the unlooped transformer trained
+on the same task family. The bias is
+an advantage where the truth is
+simple — skewed-covariance inputs
+handled better, the double-descent
+peak damped as if by slight
+regularization, sparse regression
+beaten at few samples against the
+Lasso itself — and a liability where
+the shift is one of scale: inputs
+scaled by three, the loop
+underperforms the stack it otherwise
+matches. The bias belongs to the
+loop, not to the task: it is the
+fixed point's preference among
+near-fitting solutions, and it marks
+a distance between the learned
+algorithm (1.2.784) and the true one,
+which has no such preference.
+(Paper 060, Chapter 78.)

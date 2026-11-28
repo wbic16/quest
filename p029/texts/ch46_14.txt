@@ -1,0 +1,67 @@
+
+
+# Paper 029 — the results map
+
+Each claim of the paper, in its standing
+here, with the basis it carries — this is a
+position and technique paper, and its claims
+do not all stand on the same ground.
+Attributed to Paper 029 throughout; the bases
+are the delta's (46.1.5).
+
+- Any parsable format can be treated as XML
+by parsing it with a grammar and serialising
+the parse tree, keeping the marked nodes (the
+ixml construction, worked end-to-end on an
+expression grammar and a CSS snippet)
+[construction] (1.2.395, 1.2.396). - With the
+parse tree in hand, serialisation back to the
+original format is a depth-first walk copying
+terminals; without it, the tree is re-created
+by parsing the serialisation with the
+original grammar, under the marked/unmarked
+matching rules [construction] (1.2.398). -
+Round-tripping is semantically identical but
+not necessarily character-identical:
+distinctions the grammar elided and the
+serialisation never recorded cannot be
+recovered — the bracket witness — and the
+repair is to make the elided information
+appear in the serialisation [argument, from
+the worked witness] (1.2.397). - Earley
+parsing runs as a serialised parallel
+processor: rules as processes, alternatives
+as forks, a position-ordered queue, and
+processes shared between parents by linking
+rather than duplication [construction — a
+recasting of the cited algorithm, with its
+ambiguity behaviour worked] (1.2.399). - Any
+external representation of a format is
+equivalent to any other with the same parse
+tree; the external form is relatively
+unimportant, and the syntax of the syntax
+must itself be declared when non-standard
+[argument, from the construction, spent on
+the paper's own grammar in two notations]
+(1.2.400). - Normalising a grammar — delete
+implicit terminals, expand refinements unless
+recursive, delete unused rules — yields the
+parse-tree definition, and that definition is
+a data schema: semicolons unions, commas
+structs, repetitions lists [construction,
+worked on two grammars, one of them the
+grammar of the grammar] (1.2.401, 1.2.402). -
+A normalised-grammar subset with the same
+root gives one-way compatibility between
+formats [corollary of the neutrality claim,
+stated] (1.2.403). - Conversion between
+compatible formats is parsing with one
+grammar and serialising with another
+[construction, stated as the corollary's use]
+(1.2.404). - Numbers, and data generally, are
+abstractions of which the familiar forms are
+only representations [assertion — the paper's
+framing, not a result] (46.1.2). - With this
+small addition the XML pipeline opens to all
+structured documents [assertion — the
+conclusion's programme claim] (46.1.1).

@@ -1,0 +1,25 @@
+
+
+Concept: addressing by description — the
+choice at the centre of Paper 034. Nothing
+in a cache is named. A function is found by
+a description of what it does; a value, by a
+description of what it is; and the finding
+is a likeness search over the descriptions,
+run on the CPU against a small embedding
+model's vectors. Because no caller holds a
+name, a function can be widened — its
+description broadened to cover more cases —
+and every old caller still finds it, so long
+as the new description still covers the old
+one's meaning; and any part of any entry can
+be lifted into a new problem whose wording
+shares nothing with the first but the sense.
+The price of the choice is paid at every
+call: the search runs each time a function
+calls or reads, and a wrong likeness is a
+wrong call, taken silently. The paper's own
+remedy for the price, once a cache has
+settled, is to settle the searches in
+advance (1.2.477). Source: Paper 034. NEW in
+Paper 034.

@@ -1,0 +1,31 @@
+Paper 071's machines (Chapter 89):
+the sampling-and-filtering grading
+machine [stated] — ASSEMBLE the
+prompt, SAMPLE eighty completions
+at temperature 0.5, EXECUTE each
+against the problem's three
+asserts, COUNT the problems any
+sample solves and the samples that
+solve. Its named gaps: no state
+chooses the temperature or the
+budget, and no state audits the
+tests. The dialog repair machine
+[stated] — PRESENT the failed
+problem and attempt, ACCEPT a
+one-sentence hint, RESAMPLE, to at
+most four turns. Its named gaps:
+no state chooses the hint, and no
+memory is kept across problems.
+The execution-prediction machine
+[stated] — PRESENT a ground-truth
+program under a stated
+configuration with a test input,
+PREDICT its output, SCORE by exact
+match against the true execution.
+Its named gap: the score cannot
+separate simulation from
+pattern-matching, the examples
+outscoring the code. Home: 89.1.2;
+concepts 1.2.854, 1.2.861,
+1.2.863, 1.2.866, 1.2.867.
+[stated]

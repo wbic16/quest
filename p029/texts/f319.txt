@@ -1,0 +1,19 @@
+
+
+Foundation: parse tree The tree of a
+derivation. To parse a string against a
+grammar is to expand the start symbol into
+the string by the grammar's rules; the parse
+tree records that expansion: the root is the
+start symbol, each interior node is a
+non-terminal expanded by one rule, its
+children are the symbols of the chosen
+alternative in order, and the leaves, read
+left to right, are the terminals — the string
+itself. One string can have several parse
+trees when the grammar is ambiguous, and one
+parse tree can be the tree of several strings
+when parts of the expansion leave no trace in
+the leaves. The tree, not the string, is
+where the structure lives. Builds on: grammar
+(1.3.318); tree (1.3.95). Source: Paper 029.

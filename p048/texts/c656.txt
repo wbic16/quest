@@ -1,0 +1,15 @@
+Concept: self-speculative decoding by
+depth. Speculative decoding where
+drafter and verifier are one network
+at two depths: the model drafts the
+next tokens with few recurrences,
+then verifies them with many,
+reusing the draft's own states as the
+start of the verification pass. No
+second model is trained or stored —
+the draft is the trajectory stopped
+early, the verification the same
+trajectory allowed to finish, so the
+acceptance test compares the model
+against its own deeper self. Source:
+Paper 048, Section 6.4.

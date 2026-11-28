@@ -1,0 +1,22 @@
+# 1.2.797 — the entity-swap test
+
+Longpre et al.'s construction, spent
+by Paper 061 as a knowledge-conflict
+instrument (NQ-Swap): take a question
+whose answer is a named entity and
+its gold supporting document, replace
+the answer entity in the document
+with a random entity, and score exact
+match against the planted entity. A
+model that answers from its prior
+fails by being right about the world;
+a model that reads passes by
+repeating a planted falsehood. The
+test therefore grades obedience to
+the context, not knowledge — which is
+exactly the quantity context-aware
+decoding (1.2.791) is built to raise,
+and exactly why its wins here cannot
+distinguish faithfulness from
+compliance (Q279). (Paper 061,
+Chapter 79.)

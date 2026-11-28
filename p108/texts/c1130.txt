@@ -1,0 +1,35 @@
+Concept: hollow quadratic slices —
+the battleground on which Paper
+103's proof closes. For a
+variance-weighted map
+w : X → R^d and the doubly-centered
+matrix A_dc, the quadratic slice
+at y is L_y^{(w)} :=
+E_{x∼μX}[A_dc(x, y) w(x) w(x)^T],
+and its hollow part L̊_y^{(w)} is
+the off-diagonal part. Section 5
+extracts such a map on the
+transposed side — Proposition
+5.3: a variance-weighted
+sub-exponential wY : Y → R^d of
+total variance τ_w ≤ r^{1/2−Ω(ε)}
+whose hollow slices of A_dc^T
+carry mean-square Frobenius
+energy at least r^{−O(ε)},
+built by χ²-closeness of typical
+columns to biased Rademacher
+products, a self-normalized
+matrix Khintchine lift through
+tensor powers (Lemma 5.1), and a
+(3,3,3)-Hölder trace inequality
+(Lemma 5.2). Section 6 annihilates
+the same quantity — Proposition
+6.3: for every such map of trace
+less than r^{1/2−760ε}, one-sided
+KL stability forces
+E_{μY}[∥L̊_y^{(w)}∥_F^2] ≤
+r^{−3400ε}. Extraction and
+annihilation contradict each
+other, and the contradiction is
+Theorem 3.1 (1.2.1125). Source:
+Paper 103. NEW in Paper 103.

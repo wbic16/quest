@@ -1,0 +1,34 @@
+Neighbours weighed and held apart, as
+at the cluster's founding. The deep
+equilibrium line, which the paper cites
+and the book does not hold as a country,
+is the sharpest contrast: an equilibrium
+model's block is trained to be a
+contraction, its forward pass a
+fixed-point solve; Paper 040's block is
+measured not to be one (1.2.557), and
+its method exists because the
+fixed-point reading fails — the same
+mathematical furniture (iteration, fixed
+points, Anderson acceleration) priced to
+opposite conclusions on opposite ground.
+J (the look back inside a run) is held
+apart on the founding's grounds, with
+the pressure noted: J keeps states for
+the forward pass itself, and this paper
+is the first in the cluster to change
+the forward pass, which brings it
+nearest J of the three — held apart
+still, because the wrapper keeps no
+state across the window's boundary and
+reads nothing back; it re-computes, it
+does not remember. AP (reasoning kept as
+code) is held apart: nothing here is
+built, kept, or executed between runs —
+the wrapper is a fixed rule, identical
+for every input, and the only artifact
+of a run is its output. B (a harness
+reshaped while running) is held apart:
+the model is untouched and unshaped,
+and the wrapper wraps the pass without
+modifying the machine that runs it.

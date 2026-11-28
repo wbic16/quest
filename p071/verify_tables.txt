@@ -1,0 +1,30 @@
+[PASS] MBPP split closes: 10 prompt + 374 fine-tune + 90 validation + 500 test = 974 
+[PASS] MathQA-Python split closes: 19209 + 2822 + 1883 = 23914 
+[PASS] execution fine-tuning corpus: 14 x 374 = 5236 train; 14 x 90 = 1260 validation 
+[PASS] T1 problems column rises 0->2 asserts then falls at 3 (43.2, 55.2, 59.0, 58.4) (the section's own word is 'insensitive'; the shape is a rise and a fall)
+[NEGATIVE] sec.4.2 '3 extra problems' == T1's implied problem difference (T1 implies 16 problems; 3 is the point gap, 3.2)
+[PASS] T1's own footnote reconciles its 59.0 with the headline 59.6 (run-to-run variance) (printed in the table's note; recorded as reconciled by the work itself)
+[PASS] sec.4.3 'seed 13 solves 19 problems seed 14 does not' — the printed list counts 19 
+[PASS] sec.4.4 rates: 33/50 = 66% normal; 29/50 = 58% with challenge tests 
+[PASS] sec.4.4 'something like 12%': (66-58)/66 = 12.1% 
+[PASS] sec.4.8 '32 of 974 (3.3%)': 32/974 = 3.285%, rounds to 3.3 
+[PASS] sec.2.1 tag shares sum to 131% — reconciled by 'one or more descriptive tags' (multi-tag sampling of 100 questions; not a defect)
+[PASS] dialog: error 70% -> 35% as solved goes 30% -> 65% — exactly halved 
+[PASS] abstract, sec.5.1 and Fig.13 caption agree: 30% without, 65% with four turns (three loci print the same pair)
+[PASS] T2 edited above original in all six cells 
+[PASS] sec.1 '63% on the original to 79% on the edited' == T2's 137B problems pair 
+[PASS] T3 exactly-one shares inside the prose's '16-19%' 
+[PASS] T3 edited shares inside the prose's '81-100%' 
+[PASS] T3 no-edit shares inside the prose's '12-31%' 
+[PASS] sec.4.9's manual examination closes: 15 + 7 + 7 + 9 = 38 problems 
+[PASS] sec.6.1 'accuracy never exceeding 29%': T5's largest cell is 28.8 
+[PASS] T5 two-test accuracy at or below one-test, all 14 config-regime pairs 
+[PASS] sec.6.1 'test cases plus description highest': NL+examples 28.6 and code+examples 28.8 top the 1-test few-shot column 
+[NEGATIVE] sec.6.2 'only' — no fine-tuning gain in any test-case cell (three test-case cells improve; and code+NL's 2-test cell declines 9.0->8.2)
+[PASS] T6 fine-tuned above few-shot in all six cells 
+[PASS] T6 Python few-shot strictly increasing in size (12.5, 22.3, 33.4) 
+[PASS] sec.7 'few-shot accuracy is 33.4% for the 137B model on MathQA-Python' == T6 
+[PASS] sec.7 'the best-performing model (137B on the DSL dataset) achieves 83.8%' == T6 
+[NEGATIVE] abstract/sec.1 'MathQA-Python fine-tuned 83.8%' == T6's Python fine-tuned 137B cell (T6 prints 81.2 for Python; 83.8 is the DSL cell)
+
+28 checks: 25 PASS, 3 NEGATIVE

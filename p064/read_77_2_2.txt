@@ -1,0 +1,99 @@
+# 77.2.2 — Cluster placement
+
+AV EXTENDED — its second paper. The
+founding's country (63.1.1, 63.2.2)
+is the denoising trajectory: an
+iterated path from noise to a formed
+sample under a learned field, its
+steps forming the sample rather than
+recomputing a state. This paper's
+iterated object is exactly that
+object — an image sampler's
+probability-flow trajectory
+(1.2.615), travelled once per image
+— and the filing's new machinery
+lives on it: a second denoiser
+evaluated at every step, its
+difference with the main model's
+spent as the step's correction
+(1.2.778). What the second resident
+changes in the country is stated at
+77.2.1: the trajectory is steered
+now, by a reference outside itself —
+where the founding member's only
+beyond-the-trajectory term pushed
+siblings apart. A new cluster for
+guided sampling would split the
+country by whether a second model
+rides the path, not by what the path
+is; the book files by the territory.
+AT HELD APART: the trajectory here
+does not recur — no shared block
+re-enters its own output; the pair
+is two networks, not two depths or
+two states of one network (the
+DoLa and LoopCD shapes), and the
+guide is manufactured by training,
+not read off the trajectory itself.
+
+J WEIGHED AND NOT JOINED — the
+walk's sixth weighing since the
+crossing at Chapter 71, and the
+first to turn on a distinction
+inside the contrast family itself.
+J's standing condition (62.2.2,
+68.2.2): a mechanism consults a
+reference distinct from the judged
+object, for a verdict whose evidence
+lies beyond the judged object, spent
+inside the computation. Autoguidance
+meets the condition's first and
+third clauses in form — the twin
+(1.2.777) is a distinct reference,
+and the signal is spent inside the
+computation, at every step. It fails
+the second clause in substance, and
+the failure is the filing's centre:
+the twin renders no verdict. A
+verdict, in the book's one resident
+instance (1.2.716), is a score: a
+number read against a reference
+answer, consumed as reward — it can
+be thresholded, compared, paid out.
+The shared-error difference
+(1.2.778) is a vector field, not a
+score: it cannot be thresholded,
+it ranks nothing, it accepts and
+rejects nothing; where the two
+models agree it vanishes, and a
+verdict does not vanish when its
+judge agrees with the judged. The
+walk's own contrast line walked up
+to this border three times — CD,
+DoLa, ALW filed as contrast, not
+verdicts — and this member states
+why the line is where it is:
+steering moves the judged object;
+a verdict measures it, and the
+measurement is spent as a value.
+The holding is written to be
+falsifiable: a member of the family
+whose guiding signal is read out as
+a score and consumed as one — a
+reward, a gate, a selection —
+crosses into J on the spot, and
+Q271 asks which member comes first.
+1.2.716 remains J's only resident.
+AU HELD APART: no generator is
+rewritten between runs against a
+stated property — the pair is
+trained once, by ordinary training,
+and spent inside runs. AC HELD
+APART: no executions are searched
+or selected among at sampling; the
+paper's search prices
+hyperparameters, offline, before
+any judged run (77.1.2, M2). AP
+HELD APART: nothing is kept as code;
+the kept artifacts are two networks
+and a table of searched constants.

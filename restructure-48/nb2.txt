@@ -1,0 +1,298 @@
+===== 1.1.1/1.1.1/1.2.1017 =====
+Concept: the Casselman-Wallach
+theorem as proved in the book — the
+main theorem of Paper 091 (its
+Chapter 11, 'the proof of the main
+theorem' at its section 11.7). For a
+real reductive group G in the
+Borel-Wallach class, the functor
+V → V_K from the category HF^mod(G)
+of smooth Frechet representations of
+moderate growth (1.2.1022) to the
+category of admissible finitely
+generated (g,K)-modules is an
+equivalence of categories: every
+such module has a completion in
+HF^mod(G), unique up to isomorphism,
+and every morphism between
+completions comes from a morphism of
+modules, extending continuously with
+closed image a direct summand. The
+book's proof builds the completion
+twice — maximally (1.2.1018) and
+minimally (1.2.1019) — and shows the
+two agree on every module (1.2.1020).
+The theorem is the guarantee the
+founding chapter spends (1.2.496,
+1.2.500) and the unique reference for
+the general, nonlinear case
+(1.2.1023). Filed from the author's
+own exposition of the book's proof;
+the statement as the book's own is
+attributed to that account.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1018 =====
+Concept: the maximal globalization,
+the book's form — the left exact
+functor of Paper 091 (its Chapter 11,
+sections 11.5-11.6). For an admissible
+(g,K)-module V and a maximal
+parabolic P with Levi decomposition,
+form the algebraic globalization
+Ind_P(V/n^k V) for large k; the
+maximal globalization V^max is the
+closure of the image of T_{k0}(V) —
+the K-finite vectors, embedded by
+the canonical map — in that induced
+globalization, with the induced
+Frechet topology. Its existence as an
+object of HF^mod(G) with V^max_K = V
+rests on the automatic continuity
+theorem (1.2.1021): every
+(g,K)-homomorphism into V from a
+module with its canonical topology is
+continuous for it. Left exactness is
+its character: submodules complete
+to subrepresentations. One of the
+book's two completions whose
+agreement is the theorem (1.2.1017);
+filed beside the frame of 1.2.1009,
+from the author's exposition of the
+book's construction.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1019 =====
+Concept: the minimal globalization,
+the book's form — the right exact
+functor of Paper 091 (its Chapter 11,
+sections 11.5-11.7). For an admissible
+(g,K)-module V, let V*_mod be the
+continuous linear functionals on a
+completion satisfying the moderate-
+growth bound (the exposition's
+Theorem 2 condition), and let V^,
+the conjugate dual module, be the
+(g,K)-module built from them; the
+minimal globalization V^min is the
+completion whose conjugate dual
+recovers V — V^min_K is isomorphic
+to the double conjugate dual of V.
+Right exactness is its character:
+quotients of V complete to quotients.
+The book's argument for it is the
+one its author later called 'rather
+convoluted', with 'misprints in
+unfortunate places' (Q409); the
+exposition rebuilds it through the
+conjugate-dual construction and an
+elementary proof of its key lemma,
+which it locates at the book's
+pp. 91-93. One of the book's two
+completions whose agreement is the
+theorem (1.2.1017); filed beside the
+frame of 1.2.1009, from the author's
+exposition.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1020 =====
+Concept: goodness — the property of
+Paper 091 on which its main theorem
+turns (its Chapter 11, section 11.7).
+An admissible (g,K)-module V is good
+if its maximal and minimal
+globalizations (1.2.1018, 1.2.1019)
+are isomorphic in HF^mod(G) — the two
+completions, built from opposite
+ends, agree. Goodness is functorial:
+the conjugate dual of a good module
+is good, summands and subquotients
+of good modules are good (the book's
+11.7.2), modules parabolically
+induced from good Levi modules are
+good (11.7.3), and square-integrable
+modules are good (11.7.4), hence the
+tempered spectrum is good. The
+proof's third step — every V is good
+— closes by induction on the
+module's length through the Langlands
+quotient theorem and Casselman's
+deformation argument, the endgame
+the exposition defers to Casselman's
+cleaner version. With goodness
+universal, the common completion is
+the Casselman-Wallach globalization
+and the theorem (1.2.1017) is proved.
+Filed from the author's exposition
+of the book's section 11.7.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1021 =====
+Concept: the automatic continuity
+theorem — the keystone lemma of
+Paper 091 (its Chapter 11, section
+11.4; the book's Theorem 11.4.1). If
+V is an admissible (g,K)-module and
+(π, H) a smooth Frechet representation
+of moderate growth, then every
+(g,K)-homomorphism from V to the
+K-finite vectors of H is automatically
+continuous when V carries its
+canonical topology — continuity is
+not a hypothesis to check but a
+consequence of admissibility. Its
+proof runs through representations
+with small K-types and prescribed
+central character (the book's 11.8.2
+result) and a lemma of Kostant (the
+book's Lemma 11.4.5). The exposition
+credits the argument to Casselman,
+unpublished. In the book's proof it
+is what makes the maximal
+globalization exist (1.2.1018): the
+canonical map from a module into its
+induced globalization is continuous
+because every such map is. Filed
+from the author's exposition, which
+states it as the book's theorem.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1022 =====
+Concept: moderate growth and the
+category HF^mod(G) — the analytic
+side of Paper 091's equivalence
+(1.2.1017). A smooth Frechet
+representation (π, H) of a real
+reductive group G is of moderate
+growth if there is an exponent d and
+for each x in U(g) a constant with
+the seminorm estimate ||π(g)xv||
+bounded by C||g||^d|v| across G —
+polynomial growth of the action
+against the group's own norm.
+HF^mod(G) is the category of such
+representations whose K-finite
+vectors are admissible and finitely
+generated, with continuous
+G-morphisms; it is the smallest
+analytic category in which the
+Harish-Chandra modules can be
+completed, and the growth condition
+is what the completion's uniqueness
+runs on. The condition is the one
+the citing chapters spend (Paper 082
+cites this book for the seminorms
+'fundamental to the theory of
+representations of moderate growth').
+Filed from the author's exposition
+of the book's framework.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1023 =====
+Concept: the theorem's nonlinear
+generality — Paper 091's own
+contribution beyond its sources. The
+Casselman-Wallach theorem (1.2.1017)
+was proved three times in the era:
+by Casselman (1989, queue rank 63),
+by Bernstein and Krotz (would-be
+679), and in this book. The first two
+proofs, in the exposition's words,
+'only apply to linear groups'. The
+book's proof covers the full
+Borel-Wallach class of real reductive
+groups, including the nonlinear
+covering groups — the metaplectic
+and metalinear groups are its named
+examples — whose representation
+theory the linear proofs cannot
+reach. The exposition's verdict
+stands as the concept's second half:
+the book, out of print, remains 'the
+unique reference for the general
+result'. The generality is why the
+citing chapters cite the book rather
+than the article: Paper 036's groups
+are linear, but the guarantee it
+quotes is stated here without that
+restriction. Filed from the author's
+exposition; the claim of uniqueness
+is the author's, attributed.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1024 =====
+Concept: the theory of the leading
+term — Paper 091's Chapter 12, filed
+at contents level. The chapter
+develops the asymptotic theory of
+matrix coefficients of admissible
+representations: along a parabolic's
+split torus, a matrix coefficient
+expands in exponents with polynomial
+coefficients, and its leading term —
+the term of slowest decay — carries
+the representation's position in the
+spectrum (the theory the author's
+1983 paper, at would-be rank 667,
+began, and the one the founding
+chapter's leading exponents,
+Casselman criteria and Jacquet-module
+machinery all descend from). It is
+the middle panel of the book's
+second half: the completions of
+Chapter 11 make the representations,
+the leading term reads their
+behaviour at infinity, and the
+Plancherel theorem of Chapter 13
+(1.2.1025) integrates them. Filed
+from the book's printed contents and
+the citing record only; the
+chapter's text is unheld, and no
+statement of its theorems is filed.
+Source: Paper 091. NEW in Paper 091.
+
+
+===== 1.1.1/1.1.1/1.2.1025 =====
+Concept: the Plancherel chapter and
+its recorded error — Paper 091's
+Chapter 13, 'The Harish-Chandra
+Plancherel Theorem', filed at
+contents level with its defect. The
+chapter gives the book's independent
+treatment of Harish-Chandra's
+Plancherel decomposition, closing
+with the Plancherel theorem for
+L2(G/K) at its section 13.8. Its
+Whittaker side carries an error the
+author himself records: his 2017
+paper 'On the Whittaker Plancherel
+theorem for real reductive groups'
+(arXiv:1705.06787) states that its
+proof 'follows the basic ideas in
+the author's original attempt in his
+second volume on real reductive
+groups' and that 'an error in the
+calculation of the Whittaker
+transform of a Harish-Chandra wave
+packet is fixed using a result of
+Raphael Beuzart-Plessis'; van den
+Ban's recorded talks name the same
+defect ('relies on erroneous
+estimate') and the same repair. The
+concept files the chapter and the
+repair as one object: the theorem
+stands, one calculation inside its
+original proof does not, and the
+fix is the author's own. Q411 keeps
+the error's reach under standing
+check.
+Source: Paper 091. NEW in Paper 091.
+
+

@@ -1,0 +1,56 @@
+Paper 075's machines (Chapter 93):
+the crowdsourcing machine
+[stated] — PRIME each worker with
+an anchor word from a randomly
+assigned WikiHow article, WRITE
+twins of fifteen to thirty words
+with at least 70 percent overlap,
+VALIDATE each question by three
+workers (majority key, agreed
+unambiguity, no word-association
+answer), DISCARD the invalid, 68
+percent surviving. Its named
+gaps: the third validation test
+asks humans to certify the
+absence of a bias humans
+demonstrably insert; and the
+seeding flattens topics, not
+strategies. The AfLite machine
+[stated] — FINE-TUNE RoBERTa on
+6,000 instances, EMBED the
+remaining 47,000, DISCARD the
+6,000, ENSEMBLE sixty-four
+logistic regressions on random
+partitions, SCORE each instance
+by the ensemble's agreement with
+its label, REMOVE the top five
+hundred at or above 0.75, ITERATE
+until a phase removes fewer. Its
+named gaps: the bias removed is
+RoBERTa's portrait; and it
+addresses instances, not pairs,
+breaking twins without knowing
+the pair structure exists. The
+fill-in scoring machine [stated]
+— REPLACE the blank with each
+option in turn, SCORE the two
+completions, RETURN the higher;
+its diagnostic variant restricts
+the input to the local context.
+Its named gaps: each option is
+priced in a separate pass, the
+two candidates never held against
+each other; and the diagnostic
+prices exactly the leak the
+dataset was built to exclude. The
+transfer machine [stated] —
+FINE-TUNE on WinoGrande,
+EVALUATE zero-shot on the target
+or fine-tune further on the
+target's own splits. Its named
+gap: it cannot distinguish
+teaching commonsense from
+teaching the target's artifacts.
+Home: 93.1.2; concepts 1.2.884,
+1.2.889, 1.2.891, 1.2.894.
+[stated]

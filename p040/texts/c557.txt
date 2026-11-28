@@ -1,0 +1,27 @@
+Concept: non-contraction of the looped
+block. The paper's central negative
+finding: a trained mid-stack block,
+iterated plainly, does not settle — it
+is not a contraction mapping, and its
+iterates do not approach a fixed point.
+The evidence is behavioural and
+convergent: undamped iteration at K = 4
+collapses a 0.6B model's perplexity from
+about 13 to over 1000; the classical
+fixed-point accelerators, which
+presuppose contraction, fail in order —
+Anderson acceleration, optimal on
+contractive maps, is the single worst
+configuration the paper finds (-18.06
+points at K = 8) — and higher-order
+integrators degrade where first-order
+damping helps, the signature of a field
+too rough for the smoothness those
+methods price. The finding is why the
+wrapper integrates (1.2.550) instead of
+iterating toward a fixed point, and it
+separates this ground from the deep
+equilibrium tradition, whose models are
+trained to be contractive. Source: Paper
+040 (Sections 2.3, 3.3; Appendices
+E, G).

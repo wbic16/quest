@@ -1,0 +1,77 @@
+# 83.1.4 — Caveats
+
+The deposit's citation apparatus
+disagrees with itself in three
+places. CITATION.bib — the file a
+citation manager reads — still
+carries the v0.0.1 record entire:
+seventeen authors, September 2021,
+the concept DOI. The README's
+'Cite as' block carries the
+twenty-four-name byline the queue
+record and Chapter 56's
+bibliography follow — and beneath
+it the same stale fields: month
+sep, year 2021, version v0.0.1.
+The Zenodo record itself lists
+thirty creators, the repository's
+contributors, handles and all
+('ben fattori', 'Fazz', 'Aflah').
+Three forms, three bylines, two
+years, two versions; the work a
+citation names depends on which
+form the citer's tool happened to
+read. This filing follows the
+README block's byline and the
+record's date, and says so at
+83.1.1; a reader following
+CITATION.bib cites a different —
+smaller, earlier — work under the
+same title. Q295 takes up the
+general question.
+
+The version of record's library
+does not hold the examinations the
+book knows best. GSM8K stands in
+it; HumanEval and MBPP — queue
+ranks 34 and 35, the code
+examinations — occur nowhere among
+its 1,501 files, and neither do
+the AIME and OlympiadBench
+examinations this book filed as
+Chapters 70, 75 and 76, which
+entered the library only in later
+versions. 'The harness' without a
+version is a moving library: the
+same citation, followed in 2023
+and in 2026, lands on different
+instruments holding different
+examinations (Q298).
+
+Smaller print, recorded: the
+package's own version field
+(pyproject.toml) reads 1.0.0, a
+placeholder — the deposit's true
+version lives in the Zenodo record
+and the repository's tag
+(c9bbec6), nowhere in the code a
+user installs. Sixty-nine task
+files carry Jinja templates a
+plain YAML reader cannot parse:
+the task as configuration
+(1.2.822) is data, but data only
+its own renderer reads entire.
+The normalization of 1.2.824
+prices length in characters — a
+unit no model computes in — so
+the correction of the raw
+ranking's bias is itself a
+convention, priced by agreement
+rather than derived (Q296). And
+the README's roll of users —
+hundreds of papers, dozens of
+companies, the Open LLM
+Leaderboard's backend — stands as
+the work's own account, attributed:
+this desk verified the instrument,
+not its adoption.

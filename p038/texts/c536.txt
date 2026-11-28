@@ -1,0 +1,24 @@
+Concept: burn-in under noise
+initialization. Huginn starts its
+recurrent state from Gaussian noise, and
+its early trajectory is the noise being
+removed: the state moves on a sphere of
+near-constant norm (76.4, spread 0.05)
+along a path six times longer than its net
+displacement — a random walk, for every
+one of the 1,172 ARC-Challenge questions
+measured. The first hidden state is
+therefore dominated by the noise-removal
+step, and contrasting it in hidden space
+amplifies unprojected noise: the hidden
+form's gain at the first state is -0.58
+points, peaking instead at the sixth state
+(+0.83). The logit form is immune at the
+same state, because the coda and head
+project the noise away before the contrast
+is taken. The paper's rule: a hidden-space
+reference is chosen after burn-in, by the
+model's initialization — deterministic
+starts (Parcae, Looped-Qwen3) use the
+first state in both spaces. Source:
+Paper 038.

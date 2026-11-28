@@ -1,0 +1,40 @@
+Paper 066's machines (Chapter 84):
+the input generation machine
+[stated] — BUILD a prompt from the
+ground truth, example inputs and
+an instruction, QUERY ChatGPT for
+seed inputs, FILTER by the input
+contract, then LOOP: DRAW a seed,
+MUTATE by type, FILTER, ADMIT to
+the pool, until the hour's budget
+ends. Its named gaps: no state
+measures coverage of the input
+space, the budget is a wall clock,
+and the filter's discards are
+nowhere counted per problem. The
+differential evaluation machine
+[stated] — SAMPLE two hundred
+programs per temperature and one
+greedy, RUN sample and ground
+truth on each input, COMPARE
+outputs, FAIL on disagreement or
+on the time bound, AGGREGATE the
+unbiased pass@k. Its named gaps:
+the machine believes the ground
+truth entire, and its time bound
+folds speed into correctness with
+no state separating them. The
+reduction machine [stated] —
+COMPUTE each test's requirement
+set in the three currencies,
+leave-one-out for the sample
+kills, GREEDILY cover until the
+union is preserved, EMIT the
+distilled suite. Its named gaps:
+no state re-derives the suite for
+a new model family, and a test
+whose value no currency names is
+dropped without record.
+Home: 84.1.2; concepts 1.2.828,
+1.2.829, 1.2.830, 1.2.831, 1.2.832,
+1.2.833, 1.2.834. [stated]

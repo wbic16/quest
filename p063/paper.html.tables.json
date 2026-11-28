@@ -1,0 +1,121 @@
+[
+ {
+  "caption": "",
+  "rows": [
+   [
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "pC\u200bD(i)\u221dpe(i)\u200b(pe(i)pa(i))\u03b2p_{CD}^{(i)}\\propto p_{e}^{(i)}\\left(\\frac{p_{e}^{(i)}}{p_{a}^{(i)}}\\right)^{\\beta}",
+    "",
+    "(1)"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "si\u2212log\u2061Ne\\displaystyle s_{i}-\\log N_{e}",
+    "<log\u2061\u03b1+sm\u200ba\u200bx\u2212log\u2061Ne\\displaystyle<\\log\\alpha+s_{max}-\\log N_{e}",
+    ""
+   ],
+   [
+    "",
+    "si\\displaystyle s_{i}",
+    "<log\u2061\u03b1+sm\u200ba\u200bx\\displaystyle<\\log\\alpha+s_{max}",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "Vv\u200ba\u200bl\u200bi\u200bd={j\u2208V,pe(j)\u22651\u03b1\u200bmaxk\u2208V\u200bpe(k)}V_{valid}=\\left\\{j\\in V,p_{e}^{(j)}\\geq\\frac{1}{\\alpha}\\max_{k\\in V}p_{e}^{(k)}\\right\\}",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "si\\displaystyle s_{i}",
+    "=(1+\u03b2)\u200blog\u2061pe\u200b(i)\u2212\u03b2\u200blog\u2061pa\u200b(i)\\displaystyle=(1+\\beta)\\log p_{e}(i)-\\beta\\log p_{a}(i)",
+    ""
+   ],
+   [
+    "",
+    "exp\u2061(si)\\displaystyle\\exp(s_{i})",
+    "=pe\u200b(i)\u200bq\u200b(i)\u03b2\\displaystyle=p_{e}(i)q(i)^{\\beta}",
+    ""
+   ],
+   [
+    "",
+    "pc\u200bd\u200b(i)\\displaystyle p_{cd}(i)",
+    "\u221dpe\u200b(i)\u200bq\u200b(i)\u03b2\\displaystyle\\propto p_{e}(i)q(i)^{\\beta}",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "pc\u200bd\u200b(i)\u221dexp\u2061((1+\u03b2)\u200bei\u2212\u03b2\u200bai)p_{cd}(i)\\propto\\exp\\left((1+\\beta)e_{i}-\\beta a_{i}\\right)",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "pc\u200bd\u200b(i)\u221dexp\u2061(1+\u03b2\u03c4e\u200bei\u2212\u03b2\u03c4a\u200bai)p_{cd}(i)\\propto\\exp\\left(\\frac{1+\\beta}{\\tau_{e}}e_{i}-\\frac{\\beta}{\\tau_{a}}a_{i}\\right)",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "mask\u200b(i)=f\u2061(\u03c4e\u200blog\u2061\u03b1)\\text{mask}(i)=f(\\tau_{e}\\log\\alpha)",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "pc\u200bd\u200b(i)\u221dexp\u2061(1\u03c4o\u200bu\u200bt\u200b(1+\u03b2\u03c4e\u200bei\u2212\u03b2\u03c4a\u200bai))p_{cd}(i)\\propto\\exp\\left(\\frac{1}{\\tau_{out}}\\left(\\frac{1+\\beta}{\\tau_{e}}e_{i}-\\frac{\\beta}{\\tau_{a}}a_{i}\\right)\\right)",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "pc\u200bd\u200b(i)\u221dexp\u2061(\u03bae\u200bei\u2212\u03baa\u200bai)p_{cd}(i)\\propto\\exp\\left(\\kappa_{e}e_{i}-\\kappa_{a}a_{i}\\right)",
+    ""
+   ]
+  ]
+ }
+]

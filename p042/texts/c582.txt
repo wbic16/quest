@@ -1,0 +1,28 @@
+Concept: the intrinsic offset cost.
+The price of cross-loop parallelism
+(1.2.577), measured from the model's
+own states: Omega^(r) = (1/S) * sum_i
+||h^(r-1)_i - h^(r-1)_(i-1)||_2, the
+mean distance between adjacent tokens'
+representations at the previous loop
+(the paper's Equation 6). It prices
+exactly what the shift substitutes:
+token i is handed its neighbour's
+state, so the distortion is governed by
+how unlike neighbours are at that
+boundary. A small value would mean the
+states have homogenized and the shift
+is nearly lossless. Measured, it is
+nearly constant across loops —
+adjacent states stay comparably unlike
+at every boundary — while the per-loop
+refinement gain collapses after loop
+2: in the four-loop model the offset
+cost exceeds each later loop's gain by
+30-45x (the paper's Figure 3, read from
+its plot). A fixed per-loop tax against
+a shrinking benefit is the cost side of
+the gain-cost view (1.2.579), and the
+paper's mechanism for saturation at
+two loops. Source: Paper 042 (Sections
+3.2.1, 4.2).

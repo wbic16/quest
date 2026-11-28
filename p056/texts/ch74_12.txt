@@ -1,0 +1,52 @@
+# 74.1.2 — State machines
+
+M1, the DoLa decoding machine
+[stated]: one token's passage through
+the method. The final layer and every
+candidate premature layer in the
+bucket are PROJECTED through the
+affine head; each candidate is SCORED
+against the final layer by
+Jensen-Shannon divergence (1.3.366);
+the most divergent is SELECTED
+(1.2.748); the contrast FORMED — the
+final logits minus the premature
+logits (1.2.746, 1.2.747); every token
+outside the plausibility set is
+ZEROED (1.2.752); the repetition
+penalty is APPLIED to tokens already
+emitted (1.2.755); the next token is
+SAMPLED, and the machine repeats to
+the length cap. NAMED GAPS: the
+machine keeps no record of which
+layer it chose at earlier tokens, so
+the choice sequence cannot be audited
+after the fact; and the contrast is
+memoryless across tokens — a layer
+chosen for a factual token governs
+nothing about the next. Home: 74.1.2;
+concepts 1.2.746, 1.2.747, 1.2.748,
+1.2.752, 1.2.755. [stated]
+
+M2, the bucket-validation machine
+[stated]: the method's configuration,
+run once per task before generation
+begins. The candidate layers are
+PARTITIONED into two, three or four
+contiguous buckets by model depth
+(1.2.749); the validation split is
+RUN once per bucket; the winning
+bucket is KEPT and FROZEN for every
+input the task will see. It is the
+only machine in the chapter that
+touches gold labels, and it spends
+them before the judged run — the
+premise of the per-task half of Q259,
+and the ground of the J weighing at
+74.2.2. NAMED GAP: the machine
+records the winning bucket but not
+the margins, so a task whose buckets
+nearly tie is indistinguishable in
+the record from a task with a clear
+winner. Home: 74.1.2; concepts
+1.2.749, 1.2.753. [stated]

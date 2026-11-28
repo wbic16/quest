@@ -1,0 +1,51 @@
+# 86.1.2 — State machines
+
+M1, the joint training machine: the
+work's Algorithm 1. SAMPLE a data
+pair (x, c) from the dataset;
+DISCARD the conditioning — c
+replaced by the null token ∅ — with
+probability p_uncond (1.2.844);
+SAMPLE a log signal-to-noise ratio
+λ and a noise ε; CORRUPT the sample
+to z_λ; and TAKE A GRADIENT STEP on
+the noise-prediction loss. Repeat
+until converged. NAMED GAPS: no
+state sets p_uncond — it is a
+constant of the run, priced only by
+the sweep of the work's section 4.2
+after the fact (1.2.848); and no
+state measures the two branches'
+relative fit, the gap Chapter 77
+later found load-bearing (1.2.780)
+— the machine trains the pair and
+never compares them. Home: 86.1.2;
+concepts 1.2.844, 1.2.848. [stated]
+
+M2, the classifier-free sampling
+machine: the work's Algorithm 2.
+DRAW z from the standard normal at
+the lowest log signal-to-noise
+ratio; at each of T steps, EVALUATE
+the denoiser twice — once on the
+conditioning c, once on ∅ — FORM
+the guided score ε̃ = (1+w)·ε_cond
+− w·ε_uncond (1.2.800), CONVERT it
+to a clean-sample estimate, and
+STEP the ancestral transition to
+the next ratio (another sampler,
+such as DDIM, may be substituted);
+RETURN the final estimate. NAMED
+GAPS: no state sets w — the
+tradeoff's dose (1.2.847) is chosen
+by sweep, never by the run; no
+state counts the machine's doubled
+price, two evaluations per step, on
+which its speed-fair comparison
+turns (86.1.4, Q310); and no state
+checks the guided field for the
+potential the theory would want —
+the machine runs entire on a field
+that may have none (1.2.845).
+Home: 86.1.2; concepts 1.2.800,
+1.2.846, 1.2.847. [stated]

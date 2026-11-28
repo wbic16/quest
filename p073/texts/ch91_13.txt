@@ -1,0 +1,73 @@
+# 91.1.3 — The house check
+
+Twenty-eight declarations ran
+under the harness: twenty-seven
+pass, one stands at tension, none
+fail; twenty-four further checks
+were worked by hand
+(verify_tables.py), and all
+twenty-four pass — one of them
+the check working as designed
+against the work's own pages,
+carried at 91.1.4: the work's
+printed total does not equal the
+sum of its printed splits.
+
+The tension is Table 1's
+averages. The caption calls them
+weighted — by per-subject
+question counts the work does not
+print — and five of the nine rows
+sit beyond rounding grain of the
+unweighted mean of their four
+discipline cells, all within half
+a point: UnifiedQA off by 0.35,
+the largest GPT-3 by 0.27, the
+smallest few-shot GPT-3 by 0.45.
+The averages are filed as
+printed; they cannot be
+recomputed exactly from the
+paper, and the check says so
+rather than smoothing it.
+
+The counting otherwise closes
+entire. The splits: development
+285 — five questions a subject
+across fifty-seven subjects —
+validation 1,540, test 14,079;
+development and validation
+together 1,825, the fine-tuning
+set of Appendix A. The test mean
+is exact: 14,079 questions over
+57 subjects is 247 to a subject,
+and the stated minimum of a
+hundred a subject is consistent,
+5,700 against 14,079. Table 1
+closes against Appendix A.1
+cell-for-cell for the three
+models both print — fifteen
+numbers, RoBERTa, ALBERT and
+GPT-2, disciplines and averages
+agreeing entire. Table 2 closes:
+fifty-seven tasks, and its
+supercategories sum to the same
+fifty-seven — STEM 19, Humanities
+13, Social Sciences 12, Other 13.
+Appendix B closes: worked example
+figures run 14 to 70, fifty-seven
+of them, one to a task. The
+bibliography counts to
+thirty-two references. The
+abstract's margin closes: the
+largest model's 43.9 against the
+chance floor's 25.0 is the 18.9
+points the text calls almost
+twenty. And the designed negative
+stands as the check's sharpest
+finding: the work prints that it
+collected 15,908 questions in
+total, and its own splits — 285,
+1,540 and 14,079 — sum to 15,904.
+Four questions stand in the total
+and nowhere else; the work never
+reconciles them.

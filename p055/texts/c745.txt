@@ -1,0 +1,28 @@
+# 1.2.745 — last-step KV reuse
+
+The inference finding of Section
+5.4.2: a looped model's four KV
+caches can be cut to one during
+decoding if the survivor is the last
+step's. Prefill admits no sharing —
+reusing a cache across steps there
+costs more than ten points on GSM8K —
+but in decoding, keeping only the
+fourth step's cache scores 78.85
+against the full cache's 78.92, and
+an average of the four nearly as
+well, at a quarter of the memory;
+keeping only the first step's cache
+collapses the same benchmark to
+18.73. The asymmetry is the content:
+the trajectory's final state is the
+one the future tokens are written
+against, and the earlier states,
+however necessary to compute it, are
+not needed to attend from. It stands
+beside 1.2.654, Huginn's sharing
+along the trajectory under a budget,
+as the decoding-phase form of the
+same economy — with the prefill
+impossibility and the first-step
+collapse as its own contributions.

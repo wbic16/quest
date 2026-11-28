@@ -1,0 +1,92 @@
+                   A REMARK ON CASSELMAN'S
+                     COMPARISON THEOREM
+
+
+                    HENRYK HECHT AND JOSEPH L. TAYLOR
+
+
+     This paper is an outgrowth of our attempt to understand a comparison
+theorem of Casselman which asserts that Lie algebra homology groups, with
+respect to certain nilpotent algebras of a Harish-Chandra module and its Coo
+completion, coincide. Let us start with a precise statement of this theorem.
+     Let Go be a connected semi simple real Lie group with finite center. We fix
+a maximal compact subgroup Ko of Go. Recall that a continuous topological
+representation (7r, M 7r ) of Go is called admissible if the subspace M of M 7r ,
+consisting of Ko-finite vectors splits under the action of Ko with finite multi-
+plicities. Although Go does not act on M, its Lie algebra 90 does, as does the
+complexification 9 of 90. By definition, Ko acts on M, and this action extends
+to the action of the complexification K of Ko. As usual, we refer to M as the
+Harish-Chandra module of M 7r . We say also that M7r is a globalization, or
+completion of M.
+     Among many possible globalizations of a Harish-Chandra module M there
+are canonical ones which behave in a functorial way. We will consider two of
+them in this paper. By M we denote the minimal globalization of M: It is
+isomorphic to the space of analytic vectors in any Banach space globalization
+of M. This globalization was constructed and investigated by Schmid ([7],
+[5]). We also consider the Coo, or smooth globalization MOO of M, which is
+isomorphic to the space of Coo vectors in any Banach globalization of M.
+     This globalization has been defined and studied by Casselman and Wal-
+lach ([2], [8]). The correspondences M ~ M, and M ~ MOO both con-
+stitute exact functors from the category of Harish-Chandra modules to the
+appropriate categories of Go-modules. Let Po be a minimal parabolic sub-
+group of Go and Po = MoAoUo, its Langlands decomposition. We get corre-
+sponding decompositions on the level of real and complexified Lie algebras:
+Po = rno EB ao EB uo, and I' = rn EB a EB u. It is a well-known fact that the
+u-homology groups Hp(u, M) are finite dimensional modules for the group
+MoAo. On the other hand, Hp(u, MOO) also have natural structures of MoAo-
+modules. This is evident from looking at the Koszul complex l\*u®Moo which
+computes the u-homology. Clearly, the natural embedding M ~ MOO induces
+MoAo-invariant maps
+
+
+
+
+J. Tirao et al. (eds.), Geometry and Representation Theory of Real and p -adic groups
+© Birkhäuser Boston 1998
+140                  HENRYK HECHT AND JOSEPH L. TAYLOR
+
+1. Theorem. (Casselman, unpublished) For each p, the map Hp(u , M) --+
+Hp(u, MOO) is an isomorphism.
+     In particular, it follows that the homology groups Hp(u, MOO) are finite
+dimensional.
+     We want to emphasize that the theorem stated above is a special case
+of a more general result of Casselman, which holds for arbitrary parabolic
+subgroups of Go , not necessarily minimal. In this paper, however, we are
+interested only in the special case described above.
+     We want to give a proof of Casselman's theorem that is based on a different
+circle of ideas. * Rather than proving it directly, we utilize another comparison
+theorem.
+2. Proposition. The map Hp(u, M) --+ Hp(u, if) is an isomorphism.
+    This result can be easily deduced from the main result of [4J.
+    We want to point out that Proposition 2 is a special case of a much more
+general comparison theorem proved by Bratten ([1]). It was also recently
+obtained by U. Bunke and M. Olbrich by applying results of W. Schmid and
+M. Kashiwara ([5]). Therefore to prove the theorem it is enough to show that
+the natural embedding if --+ Moo induces an isomorphism
+
+(1)
+
+for each Harish-Chandra module M and each p.
+     The first step is to reduce the proof to the case of principal series rep-
+resentations. We keep assuming that Po is a minimal parabolic subgroup of
+Go. By a generalized principal series representation we mean a representa-
+tion of Go obtained by induction from a finite dimensional representation of
+Po. If the inducing representation of Po is in addition irreducible, we call the
+resulting induced representation a principal series representation. If I is a
+Harish-Chandra module of a generalized principal series representation, then
+j and 100 denote the corresponding analytic and smooth completions.
+3. Proposition. It is enough to prove (1) in the case of a principal series
+representation.
+Proof. Each Harish-Chandra module M can be embedded into a generalised
+principal series Harish-Chandra module 1°. Continuing, we get the resolution
+ofM,
+
+
+by generalized principal series Harish-Chandra modules. By exactness of the
+minimal and smooth globalization functors, we get resolutions
+
+
+
+    *W. Schmid informed us that Casselman's Theorem also follows from his joint work with
+Kashiwara.
+

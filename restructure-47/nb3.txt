@@ -1,0 +1,273 @@
+===== 1.1.1/1.1.1/1.2.1001 =====
+# 1.2.1001 — The graded pieces over a Bruhat cell
+
+The work's computation of what a
+single cell contributes (Section 4).
+Fix a Bruhat cell C(w), identified
+with an open subset of N, and write
+E_w for the fibre of the induced
+bundle at the cell's base point.
+Lemma 4.2: the tempered distributions
+supported on the cell are a tensor
+product, T(C(w), E) = T(N cap U^w)
+tensor E_w^*, the cell's own
+distribution space against the dual
+fibre. Lemma 4.3 refines it by the
+transversal degree of 1.2.998: the
+p-th graded piece is Gr_p T(C(w), E)
+= L_p(w) tensor_{R(C(w))} S(C(w))'
+tensor E_w^*, a U(p)-module
+isomorphism, where L_p(w) is the
+space of polynomial densities of
+transversal degree p along the cell
+and R(C(w)) the ring of regular
+functions on it. Lemma 4.4 closes the
+form: L_p(w) itself carries a finite
+filtration, N-equivariant, whose
+graded pieces are copies of R(C(w))
+— so each cell's contribution is
+built, finitely many layers deep,
+from the cell's own function ring and
+its Schwartz dual. The vanishing
+theorems of 1.2.1002 are proved on
+exactly these pieces: the homology
+of a graded piece is the homology of
+a tensor product over the cell.
+(Paper 089, Chapter 107.)
+
+
+===== 1.1.1/1.1.1/1.2.1002 =====
+# 1.2.1002 — The twisted regular representation and its homology
+
+The work's vanishing engine (Section
+5). Let U be a unipotent group, eta a
+character of its Lie algebra n, and
+S(U\N) the Schwartz space of the
+quotient, carrying the regular
+representation twisted by eta — the
+local model, over one Bruhat cell,
+of the principal series' graded
+pieces of 1.2.1001. Theorem 5.6: the
+Lie algebra homology H_p(n, S(U\N)
+tensor C_eta) is finite-dimensional
+for every p; it vanishes for p
+greater than dim U; and it vanishes
+for every p if Re eta is nonzero, or
+if eta does not vanish on the centre
+u of n. The proof is an induction on
+dim N through the centre: for a
+central one-dimensional subalgebra c,
+Proposition 5.4 gives the exact
+sequence 0 -> S(U\N) -> S(U\N) ->
+S(V\N) -> 0, V the quotient by the
+corresponding subgroup, whence
+H_p(c, S(U\N)) is S(V\N) at p = 0 and
+zero else — in the abelian case by
+the Fourier transform, which turns
+the twisted action into multiplication
+and the homology into a fibre; in
+general by Hochschild-Serre and
+downward induction. The theorem is
+the reason Whittaker vectors live
+only on the open cell (1.2.1005): on
+every smaller cell the character
+restricts nontrivially to a central
+direction, and this engine kills the
+piece. (Paper 089, Chapter 107.)
+
+
+===== 1.1.1/1.1.1/1.2.1003 =====
+# 1.2.1003 — The dual vanishing and the one-dimensional Whittaker homology
+
+The work's second half of the engine
+(Section 5). Theorem 5.12 is the
+cohomology dual of 1.2.1002, obtained
+from it by the duality of Lemma 5.11:
+the twisted cohomology H^p(n, S(U\N)'
+tensor C_eta) is finite-dimensional,
+vanishes above dim U, and vanishes
+entire when Re eta is nonzero or eta
+does not vanish on the centre. On the
+open cell the homology does not
+vanish but is as small as possible:
+Proposition 5.13 — for Re eta = 0,
+H_0(n, S(N) tensor C_eta) is
+one-dimensional, the isomorphism
+induced by the tempered distribution
+f |-> integral over N of f(n)
+psi(n)^{-1} dn, psi the character of
+N integrating eta. Corollary 5.14
+draws the functional itself:
+H^0(n, S(N)' tensor C_eta) is
+one-dimensional, spanned by the
+Jacquet integral f |-> integral of
+f(n) psi(n) dn. The one-dimensionality
+is the local form of multiplicity
+one: before any representation is
+chosen, the open cell already carries
+exactly one Whittaker functional, and
+the holomorphic family of 1.2.1006 is
+this functional varying with the
+inducing parameter. (Paper 089,
+Chapter 107.)
+
+
+===== 1.1.1/1.1.1/1.2.1004 =====
+# 1.2.1004 — Whittaker vectors for smooth principal series
+
+The work's first main theorem
+(Section 6). Let eta be a
+nondegenerate character of N and
+sigma an irreducible finite-dimensional
+representation of MA, and consider the
+Whittaker vectors of the smooth
+principal series: the eta-coinvariant
+functionals on the dual,
+H_0(n, Ind^infty(sigma)' tensor
+C_eta). Theorem 6.1: the space is
+zero if eta is not purely imaginary,
+and of dimension exactly dim_C(sigma)
+if eta is purely imaginary. Theorem
+6.2 is its cohomological form: for
+purely imaginary eta the higher
+cohomology H^p(n, Ind^infty(sigma)'
+tensor C_eta) vanishes for p > 0,
+and H^0 is the space of 6.1. The
+proof is the book's machinery working
+as designed: the Bruhat filtration of
+1.2.1000 reduces the computation to
+the graded pieces of 1.2.1001; the
+engine of 1.2.1002 and its dual
+1.2.1003 kill every piece but the
+open cell's; and on the open cell the
+one-dimensional homology of 1.2.1003,
+tensored with the fibre of sigma,
+gives the count. Kostant's algebraic
+theorem counted |W| Whittaker
+functionals for Harish-Chandra
+modules; the smooth category counts
+one per fibre dimension — the
+difference is the growth condition,
+and it is this theorem the citing
+cluster spends, through Paper 086's
+summary, as the determination of the
+Whittaker model's dimension.
+(Paper 089, Chapter 107.)
+
+
+===== 1.1.1/1.1.1/1.2.1005 =====
+# 1.2.1005 — The restriction isomorphism to the open cell
+
+The work's support theorem (Section
+6). The open Bruhat cell C(w_0), w_0
+the long Weyl element, is an open
+dense copy of N inside the flag
+variety X, and restriction of sections
+to it is the map the introduction's
+SL(2, R) model case studies by hand.
+Lemma 6.3: restriction to C(w_0)
+induces isomorphisms on all of the
+twisted n-cohomology of the dual
+principal series, H^p(n, Ind^infty
+(sigma)' tensor C_eta) at every p.
+In particular a Whittaker vector is
+determined by its restriction to the
+open cell, and the support corollary
+the work draws: the support of a
+nontrivial Whittaker vector is all of
+X — the functional that the Jacquet
+integral defines on the open cell
+extends across every smaller cell,
+and is nowhere supported on a proper
+closed subset. The proof is the
+filtration read backwards: Lemmas 6.5
+and 6.7 show that on each non-open
+cell C(w) the character eta restricts
+nontrivially to n cap n^w, the
+conjugate nilpotent algebra the cell
+carries, so the dual vanishing of
+1.2.1003 (its clause (iii)) kills
+every graded piece off the open cell,
+and the spectral sequence of the
+filtration collapses to the open
+cell's term. (Paper 089, Chapter 107.)
+
+
+===== 1.1.1/1.1.1/1.2.1006 =====
+# 1.2.1006 — The sheaf of Whittaker vectors and the holomorphic continuation of Jacquet integrals
+
+The work's analytic destination
+(Section 7, with Appendix B). Let the
+inducing parameter vary: sigma_lambda
+for lambda in a^*, the complexified
+dual of the split torus's Lie algebra,
+and let W_eta(sigma) be the sheaf
+over a^* whose stalk at lambda is the
+space of Whittaker vectors of
+1.2.1004. Theorem 7.1: W_eta(sigma)
+is a free module over the ring of
+holomorphic functions on a^*, of rank
+dim_C(sigma); the isomorphism Phi of
+the theorem identifies it with H
+tensor E_0^*, H the space of germs of
+holomorphic functions — the technical
+heart being Lemma 7.4, that
+n-cohomology commutes with the
+passage to germs, proved through the
+holomorphic-function machinery of
+Appendix B. Theorem 7.2 spends it:
+the Jacquet integral, the integral
+over N of a section against psi,
+convergent on the cone C_rho and
+defining there the Whittaker
+functional, extends to a holomorphic
+map on all of a^* — the continuation
+Wallach's [29] had proved by Lie
+algebra cohomology, here obtained
+from the Bruhat filtration, and the
+form in which the citing cluster's
+Jacquet integrals are holomorphic
+rather than merely convergent.
+(Paper 089, Chapter 107.)
+
+
+===== 1.1.1/1.1.1/1.2.1007 =====
+# 1.2.1007 — The Whittaker functor and its exactness
+
+The work's closing construction
+(Sections 8-9). For a smooth
+representation V of moderate growth,
+the Whittaker functor is Psi_eta(V) =
+H_0(n, V tensor C_eta), coinvariants
+under the twisted action; Lemma 8.1:
+its left derived functors are the
+H_p(n, V tensor C_eta). Theorem 8.2
+is the functor's charter on the
+category M^infty(G) of smooth
+representations of moderate growth
+and finite length: Psi_eta is nonzero
+if and only if Re eta = 0; it is
+finite-dimensional on every object;
+and it is exact — the proof by the
+acyclic-embedding criterion of Lemma
+8.4 (every object embeds in a smooth
+principal series, which is
+Psi_eta-acyclic with finite
+Psi_eta, by 1.2.1004) in the form of
+Proposition 8.5. Corollary 8.3: for V
+in the category, the Whittaker
+vectors of V are counted by Psi_eta
+of its dual. Sections 9 specializes:
+for G linear and quasisplit, Theorems
+9.1 and 9.2 give multiplicity one —
+Psi_eta(V) is zero- or
+one-dimensional for irreducible V,
+the work's destination: the
+uniqueness of Whittaker models, the
+question its introduction says the
+category M^infty(G) itself was born
+from, settled for the smooth category
+by a filtration. (Paper 089,
+Chapter 107.)
+
+

@@ -1,0 +1,21 @@
+# 1.2.728 — the no-contrast label
+
+The label the quantification strategy
+(1.2.725) assigns when the final layer
+already does what the best contrast
+would: the contrast is declined, and
+decoding proceeds from the final layer
+alone. It is a first-class class of
+the predictor (1.2.727), not an
+absence of one — the method's
+off-switch, learned like any other
+layer. In the paper's counts it is
+the commonest outcome by far: the
+largest single count in the optimal-
+layer statistics, and on an easy task
+the contrast fires in fewer than one
+case in ten. The label is what keeps
+a denoising method from taxing the
+inputs that were never noisy: the
+contrast is spent only where the
+search found noise worth removing.

@@ -1,0 +1,25 @@
+# 1.2.722 — self-contrast decoding
+
+The final layer's readout contrasted
+with an earlier layer's readout of the
+same network, both taken through the
+one shared output head: in the paper,
+psi = log pM - log pe, the shallow
+distribution subtracted from the final
+at unit weight, so what depth added
+late is kept and what it carried up
+from the shallows is removed. It is
+contrastive decoding (1.2.525) with
+both poles inside one forward pass:
+the weak reference is not a second
+model, nor a damaged context, nor an
+earlier loop state, but an earlier
+depth of the very pass being decoded —
+the axis of the contrast is depth, and
+the reference costs one extra pass
+through the head. DoLa stands behind
+it in the lineage the paper states;
+the filing's own devices are the
+choice of the layer (1.2.724) and the
+machines that make the choice
+(1.2.725-1.2.729).

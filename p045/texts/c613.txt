@@ -1,0 +1,20 @@
+Concept: the thought-token block. The
+unit of latent reasoning in LaDiR: the
+encoding of one sentence of a
+chain-of-thought as a fixed run of
+continuous latent tokens — six per
+sentence in the paper's math
+configuration — delimited by <BOT> and
+<EOT> markers. The block is the
+granularity at which generation happens:
+blocks are produced in sequence, each
+denoised as a whole with bidirectional
+attention inside it, so a step of
+reasoning is formed all at once and can
+be revised as a whole before the next
+begins (1.2.616). In the Countdown
+configuration the whole reasoning is
+compressed into a single block of four
+tokens — the block structure at its
+limit, and the case Q217 presses.
+Source: Paper 045, Sections 3.1-3.2.

@@ -1,0 +1,93 @@
+# 1.2.884 — the adversarial filter
+
+A table constituted by what a
+model cannot see through. Before
+the paired examination (1.2.882)
+is final, the AFLite algorithm
+cleans it: BERT-Large is
+fine-tuned on 5,000 of the
+original examples, embeddings are
+computed for all the rest, and an
+ensemble of linear classifiers,
+trained on random subsets, marks
+every instance whose embeddings
+collectively indicate its label;
+the marked instances are
+discarded as annotation artifacts
+or trivialities. The train,
+development and test folds are
+themselves produced by the
+filter. Its delta is against the
+contamination audit (1.2.881).
+There, an examination audits its
+own key after the fact and
+certifies itself from the pattern
+of its scores; the examined and
+the table both stand already.
+Here the filter acts before any
+examined sits the table, and what
+it removes never becomes data at
+all: the dataset is defined as
+the residue of one model's
+predictability. The construction
+buys its difficulty honestly
+against that model — and binds
+the table to it: whatever
+artifacts that one model's
+embeddings cannot express survive
+by construction, invisible to the
+only instrument that was run.
+Whether the table's difficulty is
+a property of physical
+commonsense or of one model's
+blind spots is Q333. (Paper 074,
+Chapter 92.)
+
+REVISED at Paper 075 (Chapter
+93), 2026-11-25: the filter this
+scroll names from its PIQA
+instance is AfLite, and its
+founding filing is the
+WinoGrande paper (Sakaguchi et
+al., arXiv:1907.10641v2), which
+Chapter 93 files. The founding
+form generalizes the instance
+held here. The embeddings are a
+fine-tuned RoBERTa's — fine-tuned
+on 6,000 of the work's own
+instances, which are then
+discarded entire; the PIQA
+instance used BERT-Large on
+5,000. The ensemble is sixty-four
+linear classifiers on random
+partitions; each instance is
+scored by the fraction of the
+ensemble whose prediction matches
+its label; the top five hundred
+scoring at or above 0.75 are
+removed per phase, iterated until
+a phase removes fewer than five
+hundred. The founding also
+measures what the instance here
+could not: on the first principal
+component of the embeddings, the
+label separation falls from a KL
+divergence of 2.53 to 0.12 under
+AfLite, where random reduction
+reaches only 2.51 and lexical PMI
+filtering 2.42 — the bias it
+catches best is structural, a
+sentence's polarity pattern
+(1.2.895), which no word-level
+instrument can express. And the
+name stands here now: AfLite, the
+light form of adversarial
+filtering — light because it
+filters a finished pool where its
+parent algorithm generated and
+modified instances, and never
+retrains its embedder as it goes.
+The gap named below stands, and
+gains its founding form: the bias
+removed is one model's portrait,
+here RoBERTa's.

@@ -1,0 +1,460 @@
+=== CLONE ===
+Cloning into '/home/wbic16/riemann-hypothesis'...
+Updating files:  16% (26410/164528)Updating files:  17% (27970/164528)Updating files:  18% (29616/164528)Updating files:  19% (31261/164528)Updating files:  20% (32906/164528)Updating files:  21% (34551/164528)Updating files:  22% (36197/164528)Updating files:  23% (37842/164528)Updating files:  24% (39487/164528)Updating files:  25% (41132/164528)Updating files:  26% (42778/164528)Updating files:  27% (44423/164528)Updating files:  28% (46068/164528)Updating files:  29% (47714/164528)Updating files:  30% (49359/164528)Updating files:  31% (51004/164528)Updating files:  32% (52649/164528)Updating files:  33% (54295/164528)Updating files:  33% (55333/164528)Updating files:  34% (55940/164528)Updating files:  35% (57585/164528)Updating files:  36% (59231/164528)Updating files:  37% (60876/164528)Updating files:  38% (62521/164528)Updating files:  39% (64166/164528)Updating files:  40% (65812/164528)Updating files:  41% (67457/164528)Updating files:  42% (69102/164528)Updating files:  43% (70748/164528)Updating files:  44% (72393/164528)Updating files:  45% (74038/164528)Updating files:  46% (75683/164528)Updating files:  47% (77329/164528)Updating files:  48% (78974/164528)Updating files:  49% (80619/164528)Updating files:  50% (82264/164528)Updating files:  50% (83265/164528)Updating files:  51% (83910/164528)Updating files:  52% (85555/164528)Updating files:  53% (87200/164528)Updating files:  54% (88846/164528)Updating files:  55% (90491/164528)Updating files:  56% (92136/164528)Updating files:  57% (93781/164528)Updating files:  58% (95427/164528)Updating files:  59% (97072/164528)Updating files:  60% (98717/164528)Updating files:  61% (100363/164528)Updating files:  62% (102008/164528)Updating files:  63% (103653/164528)Updating files:  64% (105298/164528)Updating files:  65% (106944/164528)Updating files:  66% (108589/164528)Updating files:  67% (110234/164528)Updating files:  67% (110664/164528)Updating files:  68% (111880/164528)Updating files:  69% (113525/164528)Updating files:  70% (115170/164528)Updating files:  71% (116815/164528)Updating files:  72% (118461/164528)Updating files:  73% (120106/164528)Updating files:  74% (121751/164528)Updating files:  75% (123396/164528)Updating files:  76% (125042/164528)Updating files:  77% (126687/164528)Updating files:  78% (128332/164528)Updating files:  79% (129978/164528)Updating files:  80% (131623/164528)Updating files:  81% (133268/164528)Updating files:  82% (134913/164528)Updating files:  83% (136559/164528)Updating files:  83% (136617/164528)Updating files:  84% (138204/164528)Updating files:  85% (139849/164528)Updating files:  86% (141495/164528)Updating files:  87% (143140/164528)Updating files:  88% (144785/164528)Updating files:  89% (146430/164528)Updating files:  90% (148076/164528)Updating files:  91% (149721/164528)Updating files:  92% (151366/164528)Updating files:  93% (153012/164528)Updating files:  94% (154657/164528)Updating files:  95% (156302/164528)Updating files:  96% (157947/164528)Updating files:  97% (159593/164528)Updating files:  97% (160719/164528)Updating files:  98% (161238/164528)Updating files:  99% (162883/164528)Updating files: 100% (164528/164528)Updating files: 100% (164528/164528), done.
+=== HEAD ===
+f1f6d65420dbbf36d6cfdac1af8d79511a855a5b
+main
+f1f6d65420dbbf36d6cfdac1af8d79511a855a5b 2026-11-22 14:33:22 +1100 Kim Morrison Merge pull request #65 from thekeunpie-hash/cleanup/capelli-remaining-explicit
+=== REMOTE ===
+origin	https://github.com/leanprover-community/riemann-hypothesis.git (fetch)
+origin	https://github.com/leanprover-community/riemann-hypothesis.git (push)
+=== SIZE ===
+1.9G	.
+=== CENSUS ===
+total files: 164528
+lean files: 164471
+xargs: unmatched single quote; by default quotes are special to xargs unless you use the -0 option
+wc: ./src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/HypothesesZ.lean: No such file or directory
+lean LOC:   76812 total
+=== TOP LEVEL ===
+total 64
+drwxrwxr-x  7 wbic16 wbic16 4096 Nov 21 22:01 .
+drwxr-x--- 49 wbic16 wbic16 4096 Nov 21 21:48 ..
+-rw-rw-r--  1 wbic16 wbic16  460 Nov 21 22:01 comparator.json
+-rw-rw-r--  1 wbic16 wbic16  433 Nov 21 22:01 export-targets.txt
+drwxrwxr-x  8 wbic16 wbic16 4096 Nov 21 22:01 .git
+-rw-rw-r--  1 wbic16 wbic16   56 Nov 21 22:01 .gitattributes
+drwxrwxr-x  3 wbic16 wbic16 4096 Nov 21 22:01 .github
+-rw-rw-r--  1 wbic16 wbic16   20 Nov 21 22:01 .gitignore
+-rw-rw-r--  1 wbic16 wbic16 2319 Nov 21 22:01 lakefile.toml
+-rw-rw-r--  1 wbic16 wbic16 3221 Nov 21 22:01 lake-manifest.json
+-rw-rw-r--  1 wbic16 wbic16   25 Nov 21 22:01 lean-toolchain
+-rw-rw-r--  1 wbic16 wbic16 5618 Nov 21 22:01 README.md
+drwxrwxr-x  3 wbic16 wbic16 4096 Nov 21 22:01 scripts
+drwxrwxr-x 11 wbic16 wbic16 4096 Nov 21 22:01 src
+drwxrwxr-x  2 wbic16 wbic16 4096 Nov 21 22:01 verification
+=== TREE (dirs, depth 3) ===
+.
+./.github
+./.github/workflows
+./scripts
+./scripts/cache-bootstrap
+./src
+./src/BuildAid
+./src/CompanionTheory
+./src/CompanionTheory/AutomorphicTheory
+./src/CompanionTheory/AutomorphicTheory/BesselOrbitBounds
+./src/CompanionTheory/AutomorphicTheory/BesselOrbitBounds/BesselMapUniqueness
+./src/CompanionTheory/AutomorphicTheory/BesselSmoothness
+./src/CompanionTheory/AutomorphicTheory/BesselWaveGrids
+./src/CompanionTheory/AutomorphicTheory/BesselWaveGrids/InterlacingGrids
+./src/CompanionTheory/AutomorphicTheory/CompactTopologicalForms
+./src/CompanionTheory/AutomorphicTheory/DiscreteGroupWaves
+./src/CompanionTheory/AutomorphicTheory/HarishChandraMultiplicity
+./src/CompanionTheory/AutomorphicTheory/HeckeStandardModules
+./src/CompanionTheory/AutomorphicTheory/JacobiDiagonalBounds
+./src/CompanionTheory/AutomorphicTheory/KFiniteVectors
+./src/CompanionTheory/AutomorphicTheory/KrullDimension
+./src/CompanionTheory/AutomorphicTheory/LocalBesselUniqueness
+./src/CompanionTheory/AutomorphicTheory/LocalBesselUniqueness/BesselModels
+./src/CompanionTheory/AutomorphicTheory/MirabolicRestriction
+./src/CompanionTheory/AutomorphicTheory/MirabolicRestriction/MirabolicInduction
+./src/CompanionTheory/AutomorphicTheory/NumberFieldModels
+./src/CompanionTheory/AutomorphicTheory/PadicCyclotomicFields
+./src/CompanionTheory/AutomorphicTheory/PadicUnitaryWeights
+./src/CompanionTheory/AutomorphicTheory/PadicUnitaryWeights/CrystallineUnitParts
+./src/CompanionTheory/AutomorphicTheory/PadicUnitaryWeights/DixmierMalliavin
+./src/CompanionTheory/AutomorphicTheory/PadicUnitaryWeights/UnitarySiegelSets
+./src/CompanionTheory/AutomorphicTheory/PieriRules
+./src/CompanionTheory/AutomorphicTheory/PieriRules/PieriDegreeBounds
+./src/CompanionTheory/AutomorphicTheory/PieriRules/ThetaBesselIsometries
+./src/CompanionTheory/AutomorphicTheory/PlaceSeparation
+./src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory
+./src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/AbelianDeRham
+./src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/AbelianDeRham/FreeAbelianDeRham
+./src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/CuspidalExhaustion
+./src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/DualAbelianSchemes
+./src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/GrothendieckRingPolynomial
+./src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/SquareIntegrableSegments
+./src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/SquareIntegrableSegments/SegmentReordering
+./src/CompanionTheory/AutomorphicTheory/RankOneEstimates
+./src/CompanionTheory/AutomorphicTheory/RankOneTori
+./src/CompanionTheory/AutomorphicTheory/SchurLimitBounds
+./src/CompanionTheory/AutomorphicTheory/SchurLimitBounds/SchurOrthogonality
+./src/CompanionTheory/AutomorphicTheory/SchurLimitBounds/ZuckermanDuality
+./src/CompanionTheory/AutomorphicTheory/SegmentRepresentations
+./src/CompanionTheory/AutomorphicTheory/SegmentRepresentations/IrreducibleSegments
+./src/CompanionTheory/AutomorphicTheory/SegmentRepresentations/JacquetShalikaBounds
+./src/CompanionTheory/AutomorphicTheory/SegmentRepresentations/RapidDecayFamilies
+./src/CompanionTheory/AutomorphicTheory/SiegelUnitTheory
+./src/CompanionTheory/AutomorphicTheory/SiegelWeilFiniteness
+./src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra
+./src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra/AffineGL
+./src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra/BernsteinZelevinsky
+./src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra/CubicForms
+./src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra/DiscreteSeriesSU
+./src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra/LocalGeometry
+=== TOOLCHAIN ===
+leanprover/lean4:v4.33.1
+=== LAKEFILE ===
+# Cache infrastructure; the original submission starts below this block.
+platformIndependent = true
+
+name = "tree"
+srcDir = "src"
+defaultTargets = ["BuildAid", "CompanionTheory", "Development", "Formalism", "GroundTheory", "GroundTheoryFields", "Lemmata", "PositivityTheory", "ReciprocityTheory", "Supplements", "Main"]
+moreLeanArgs = ["--tstack=400000"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+pp.unicode.fun = true
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "BuildAid"
+globs = ["BuildAid.+"]
+
+[[lean_lib]]
+name = "CompanionTheory"
+globs = ["CompanionTheory.+"]
+
+[[lean_lib]]
+name = "Development"
+globs = ["Development.+"]
+
+[[lean_lib]]
+name = "Formalism"
+globs = ["Formalism.+"]
+
+[[lean_lib]]
+name = "GroundTheory"
+globs = ["GroundTheory.ArithmeticGeometry.+", "GroundTheory.AutomorphicForms.+", "GroundTheory.Brauer.+", "GroundTheory.FunctionField.+", "GroundTheory.HeightsAndTheta.+", "GroundTheory.IdeleRoots.+", "GroundTheory.PAdicHodge.+", "GroundTheory.PowerSubgroups.+", "GroundTheory.ProfiniteCohomology.+", "GroundTheory.TateCohomology.+"]
+
+[[lean_lib]]
+name = "GroundTheoryFields"
+globs = ["GroundTheory.LocalFields.+", "GroundTheory.GlobalFields.+"]
+leanOptions = {synthInstance.maxHeartbeats = 400000}
+
+[[lean_lib]]
+name = "Lemmata"
+globs = ["Lemmata.+"]
+
+[[lean_lib]]
+name = "PositivityTheory"
+globs = ["PositivityTheory.+"]
+
+[[lean_lib]]
+name = "ReciprocityTheory"
+globs = ["ReciprocityTheory.+"]
+
+[[lean_lib]]
+name = "Supplements"
+globs = ["Supplements.+"]
+
+[[lean_lib]]
+name = "Main"
+roots = ["Statements", "Main"]
+# --- Everything below this line was added for Comparator; it is not part of the submission ---
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+# Project cache entrypoint. The original submission above is unchanged.
+[[lean_exe]]
+name = "cache"
+root = "scripts.Cache"
+srcDir = ".."
+
+# Stock Lake also reads this file as its cache-service configuration.
+[cache]
+defaultService = "riemann-hypothesis"
+
+[[cache.service]]
+name = "riemann-hypothesis"
+kind = "s3"
+artifactEndpoint = "https://rh-cache.taucetiproject.org/artifacts"
+revisionEndpoint = "https://rh-cache.taucetiproject.org/revisions"
+=== LAKE MANIFEST (pins) ===
+{
+ "version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages": [
+  {
+   "url": "https://github.com/leanprover-community/mathlib4",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+   "name": "mathlib",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "0df444a360eaa60ab8c11dca51a86af692955474",
+   "inherited": false,
+   "configFile": "lakefile.lean"
+  },
+  {
+   "url": "https://github.com/leanprover-community/plausible",
+   "type": "git",
+   "subDir": null,
+   "scope": "leanprover-community",
+   "rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+   "name": "plausible",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "main",
+   "inherited": true,
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/LeanSearchClient",
+   "type": "git",
+   "subDir": null,
+   "scope": "leanprover-community",
+   "rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+   "name": "LeanSearchClient",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "main",
+   "inherited": true,
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/import-graph",
+   "type": "git",
+   "subDir": null,
+   "scope": "leanprover-community",
+   "rev": "16f02aa7642864af59f1ff0e384a015994db9118",
+   "name": "importGraph",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "main",
+   "inherited": true,
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/ProofWidgets4",
+   "type": "git",
+   "subDir": null,
+   "scope": "leanprover-community",
+   "rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+   "name": "proofwidgets",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "main",
+   "inherited": true,
+   "configFile": "lakefile.lean"
+  },
+  {
+   "url": "https://github.com/leanprover-community/aesop",
+   "type": "git",
+   "subDir": null,
+   "scope": "leanprover-community",
+   "rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+   "name": "aesop",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "master",
+   "inherited": true,
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/quote4",
+   "type": "git",
+   "subDir": null,
+=== README head ===
+# riemann-hypothesis
+
+[![checks](https://github.com/leanprover-community/riemann-hypothesis/actions/workflows/checks.yml/badge.svg)](https://github.com/leanprover-community/riemann-hypothesis/actions/workflows/checks.yml)
+
+A [Comparator](https://github.com/leanprover/comparator) setup and community build cache for the Lean formalization that
+claims a proof of the Riemann Hypothesis, and of GRH for Dirichlet L-functions, announced on
+2026-11-20 at <https://alpo.ge/remark.pdf>.
+
+The first commit, `40e56bab`, is the submitted Lean source exactly as published. Since then,
+cleanup pull requests have removed 10,724 of its 175,187 files and edited 18; the
+[notes](verification/NOTES.md#source) list them. Check out `40e56bab` for the original. This
+repository also adds Comparator files and cache infrastructure:
+
+| File | What it is |
+|---|---|
+| [`src/Challenge.lean`](src/Challenge.lean) | the five theorems, stated in a file that imports only Mathlib |
+| [`comparator.json`](comparator.json) | the Comparator config |
+| [`export-targets.txt`](export-targets.txt) | the declarations to export |
+| [`verification/`](verification/NOTES.md) | our notes, and the results once there are some |
+| [`scripts/`](scripts/) | public Lake cache configuration and reproducible bootstrap/publishing tools |
+
+## Using the build cache
+
+Fetch and restore Mathlib and this project's compiled modules:
+
+```bash
+lake exe cache get
+lake build --no-build
+```
+
+The cache settings are in `lakefile.toml`; no user configuration is needed. The first command
+fetches both caches anonymously and extracts the oleans to `.lake/build`. It prefers a successful
+CI build matching the current clean source, configuration, dependency manifest and toolchain;
+documentation-only commits can reuse the same cache. Otherwise it tries the original published
+cache. The second command checks the default build targets without compiling them. The original
+project cache is 4.94 GB and contains portable Lean outputs and generated C. Subsequent ordinary
+builds compile changed modules and their dependents.
+
+The community cache includes outputs from **untrusted pull requests and volunteer machines**.
+Download integrity checks do not verify proofs. Use an independent fresh build when you need
+to trust the result.
+
+The [cache notes](verification/CACHE.md) describe the pinned published archive, the cheaper
+bootstrap that reuses its proofs, and how to produce and publish future caches. For independent
+verification, follow the clean-build instructions below.
+
+## What is claimed
+
+| Theorem in `Main.lean` | Statement |
+|---|---|
+| `riemannHypothesis` | Mathlib's `RiemannHypothesis` |
+| `riemannZeta_eq_zero_re` | the same, written out |
+| `LFunction_ne_zero_of_half_lt_re` | L(χ, s) ≠ 0 for Re s > 1/2, for every modulus and every Dirichlet character, except the trivial character at s = 1 |
+| `LFunction_eq_zero_re` | every zero of L(χ, s) with 0 < Re s < 1 has Re s = 1/2 |
+| `LFunction_eq_zero_re_of_isPrimitive` | the same, for primitive characters |
+
+## Checking it
+
+```bash
+export LEAN_ABORT_ON_PANIC=1   # as Comparator sets it: stop on an internal error, don't continue
+export LAKE_ARTIFACT_CACHE=false   # rebuild the submission even if cache-env.sh was sourced earlier
+export MATHLIB_CACHE_GET_URL=https://cache.mathlib.org/mathlib4   # Mathlib's current cache server
+
+# 1. Export the challenge. Clean clone at $CLEAN, Lean v4.33.1.
+cd "$CLEAN"
+lake exe mathlib/cache get
+lake build Challenge
+lake env lean4export Challenge -- $(cat export-targets.txt) > challenge.export
+
+# 2. Build the solution. Second clone, inside a sandbox with no network. Takes hours.
+lake exe mathlib/cache get      # before entering the sandbox
+lake build Main         # inside the sandbox
+
+# 3. Export the solution. Still inside the sandbox; only solution.export comes out.
+lake env lean4export Main -- $(cat "$CLEAN/export-targets.txt") > solution.export
+
+# 4. Judge. Lean v4.36.0, from an empty directory, with the config from the clean clone.
+lake comparator --config "$CLEAN/comparator.json" \
+  --challenge-from-export "$CLEAN/challenge.export" --solution-from-export solution.export
+```
+
+What to know before running it:
+
+- **Two Lean versions.** The project is pinned to Lean `v4.33.1`, and `lake comparator` exists
+  only from Lean 4.35. So the proof is built and exported with `v4.33.1` and judged with
+  `v4.36.0`. The exporter is [lean4export](https://github.com/leanprover/lean4export) at tag
+  `v4.33.0`, built with Lean `v4.33.1`.
+- **Challenge first.** Compiling the submission runs its code, so the challenge is exported
+  where none of that code has been compiled. CI does step 1 on every push and publishes the
+  result as the `challenge-export` artifact. Its sha256 is
+  `bd484ac9886a96f26b1d9a7a59ebd45b7a70d102c015d4f31f9302bbdd6ab2b9`.
+- **Not `lake exe cache get`.** In this repository that command also downloads prebuilt files
+  for the submission itself, and `lake build Main` then compiles nothing. Steps 1 and 2 use
+  `lake exe mathlib/cache get`, which fetches Mathlib only.
+- **Cost.** Hours on a large machine, about 100 GB of disk, and a lot of memory for step 4.
+
+The [notes](verification/NOTES.md) have the details: where the source came from, the Lean
+version and its known kernel fixes, the tools, the sandboxes, the test of these steps, and the
+limits of what a passing run shows.
+
+=== GIT LOG (last 25) ===
+2026-11-22 Kim Morrison Merge pull request #65 from thekeunpie-hash/cleanup/capelli-remaining-explicit
+2026-11-22 Kim Morrison Merge branch 'main' into cleanup/capelli-remaining-explicit
+2026-11-22 Kim Morrison Merge pull request #60 from thekeunpie-hash/cleanup/fix-pi-iff
+2026-11-22 Kim Morrison Merge branch 'main' into cleanup/fix-pi-iff
+2026-11-22 Jinho Noh Simplify explicit typeclass dumps in 4 kernel-used CapelliIdentities files
+2026-11-22 Kim Morrison Merge pull request #64 from Antimatter543/docs/source-delta-provenance
+2026-11-22 Antimatter543 Record the source changes since the original submission; fix the provenance check
+2026-11-22 Jinho Noh Simplify explicit typeclass dump in CapelliIdentities/FixPiIff.lean
+2026-11-22 Kim Morrison Merge pull request #57 from agulerman/cleanup/capelli-explicit-dumps
+2026-11-22 agulerman Simplify explicit typeclass dumps in five CapelliIdentities modules
+2026-11-22 Kim Morrison Merge pull request #53 from homeowmorphism/cache-get-changed-source-hint
+2026-11-22 Kim Morrison Merge pull request #45 from rohanarun/prune-dead-top-imports
+2026-11-22 Kim Morrison Merge branch 'main' into prune-dead-top-imports
+2026-11-21 Hang Lu Su cache get: say how to reuse the download when the source differs
+2026-11-21 Hang Lu Su cache-env.sh: find the project root when sourced from zsh
+2026-11-22 Kim Morrison Merge pull request #52 from leanprover-community/ci/cache-4.36-support
+2026-11-21 Kim Morrison Keep existing Lean 4.33 preparation caches warm
+2026-11-21 Kim Morrison Recover trace-attested Lean 4.36 parts without proof re-elaboration
+2026-11-21 Kim Morrison Bind complete producer receipts to project and locked dependency blobs
+2026-11-22 Kim Morrison Merge branch 'main' into prune-dead-top-imports
+2026-11-21 Kim Morrison fix: import the automorphy and descent theorem providers
+2026-11-22 Kim Morrison Merge pull request #51 from homeowmorphism/lake-shared-lib-name-macos
+2026-11-21 Kim Morrison Merge current CI safeguards into inactive Lean 4.36 cache integration
+2026-11-22 Kim Morrison Merge branch 'main' into prune-dead-top-imports
+2026-11-21 Kim Morrison Restore required imports in the pruning change
+=== CONTRIBUTORS ===
+=== FIRST/LAST COMMIT ===
+2026-11-20 Mirror the submission exactly as published
+2026-11-20 Add Comparator challenge, config, checks and CI
+2026-11-22
+=== SORRY/ADMIT/AXIOM SCAN (source .lean only) ===
+5
+0
+0
+--- sorry locations ---
+./src/Challenge.lean:19:theorem riemannHypothesis : RiemannHypothesis := by sorry
+./src/Challenge.lean:21:theorem riemannZeta_eq_zero_re : RiemannZetaZerosOnLine := by sorry
+./src/Challenge.lean:23:theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := by sorry
+./src/Challenge.lean:25:theorem LFunction_eq_zero_re : DirichletLZerosOnLine := by sorry
+./src/Challenge.lean:27:theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine := by sorry
+--- axiom locations ---
+=== IMPORTS of top-level/main files ===
+--- ./scripts/Cache.lean
+import Init.System.IO
+--- ./src/Challenge.lean
+import Mathlib
+--- ./src/Main.lean
+import Statements
+import Supplements.Kernels.MainTheorems
+--- ./src/Statements.lean
+import Mathlib.NumberTheory.LSeries.DirichletContinuation
+=== ALL DISTINCT IMPORT LINES ===
+ 141704 import Mathlib
+   2460 import Development.AbelianVarietyTheory.PublishedTheorems.AutomorphicForms₂.ExistsNormLeHeightPow
+   2435 import Development.AbelianVarietyTheory.Definitions.Divisors.DiscreteSeriesHermitianUnique
+   2376 import ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.UniformisationConclusion
+   2281 import ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.ExtensionDescent.UnifUniqSt
+   2241 import Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.CohomologicalCsdTempered
+   1684 import Development.AbelianVarietyTheory.PublishedTheorems.TwistedTraceFormula.HarishChandraModulesOn
+   1414 import ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.HeckeKer
+   1353 import Development.AbelianVarietyTheory.PublishedTheorems.TwistedTraceFormula.AdmissibleDiscreteSeriesOfHasParam
+   1340 import ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.ExtensionDescent.SecBaseChangeAnySt
+   1288 import Development.AbelianVarietyTheory.BlockTheory.DivisorBase.WeilTensorModels
+   1198 import ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.IsHolPeriods
+   1062 import Development.AbelianVarietyTheory.Definitions.Degenerations.AdmissibleBaseOfCompleteDvr
+   1051 import Development.AbelianVarietyTheory.PublishedTheorems.AutomorphicForms₂.HasDRepIffHasDerivAt
+    961 import Development.AbelianVarietyTheory.Definitions.AbelianSchemeLaws.FirstCohomologyVanishesSpecOfIsLocalRing
+    921 import Formalism.LocalRingCardinality.RhoDetPrimeEqMuTildeMulChiPow
+    885 import Development.AbelianVarietyTheory.PublishedTheorems.GaloisGeometry₂.HoweUnram
+    873 import Formalism.SharpRestriction.Divisibility.GeneratorPowers.ThExprUniqOfChartIndep2
+    864 import Development.AbelianVarietyTheory.PublishedTheorems.Divisors₂.GeometricallyConnectedOfIsIsoRestrict
+    858 import Development.AbelianVarietyTheory.Definitions.Divisors.DivisorSupportCondition
+    857 import Development.AbelianVarietyTheory.PublishedTheorems.Divisors₂.CrysToDRBijective
+    829 import Development.AbelianVarietyTheory.Definitions.Foundations.NormSumPairRankZeroOfCurveCoordNorm
+    814 import Development.AbelianVarietyTheory.PublishedTheorems.AutomorphicForms₂.HarishChandraFinite
+    810 import ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.CubeVal
+    798 import Development.AbelianVarietyTheory.PublishedTheorems.Divisors₂.ExistsCrystalPairing
+    780 import Development.AbelianVarietyTheory.PublishedTheorems.AutomorphicForms₂.WeilRepresentationUnitaryPair
+    776 import Formalism.LocalRingCardinality.AdicCompletionLocal.LocTied
+    775 import Development.AutomorphicArithmetic.Foundations.LocalLanglands.IsRecTOfIsRec
+    768 import Development.AbelianVarietyTheory.PublishedTheorems.AutomorphicForms₂.MumfordConstruction
+    766 import Development.AbelianVarietyTheory.BlockTheory.TwistedDiscreteSeries.CuspAlongSmoothRows
+    759 import Development.AbelianVarietyTheory.Definitions.Divisors.ToKnownTheoremsOf
+    740 import Development.AbelianVarietyTheory.PublishedTheorems.AutomorphicForms₂.ExistsUniqueHcharOfFiniteOrder
+    713 import ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.ExtensionDescent.GlobalSectionsRankAlgClosed
+    708 import Development.AbelianVarietyTheory.Definitions.Divisors.CTSmallCone
+    700 import Development.AbelianVarietyTheory.Statements.PlaceShiftStatements.NormSmall
+    678 import Development.AbelianVarietyTheory.Statements.HeckeThetaIntegrals.ThetaIntegralsAgree
+    674 import ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.ThetaUnifAV
+    668 import Development.AbelianVarietyTheory.PublishedTheorems.Divisors₂.AbelianHodgeDeRham
+    667 import Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.HalfIndexLattices.SplitStab
+    654 import Formalism.SharpRestriction.LevelLetterCocycles.LocCoh
+DONE

@@ -1,0 +1,43 @@
+# 1.2.851 — asymmetric time intervals
+
+A sampling-time misreport the
+sampler profits from. In a standard
+reverse step the state and the
+network are told the same time: the
+transition leaves state x_t, and
+the denoiser is evaluated as
+f(x_t, t). Here the two are split —
+the transition steps toward
+t - Delta as usual, but the network
+is told a later time, t' = t + xi
+for a small non-negative offset xi
+(the work's td parameter) — while
+training is left entirely untouched,
+the shared time used for both
+arguments throughout. The effect is
+concentrated where steps are large:
+on the captioning task, telling the
+network an older time lifts BLEU-4
+at five sampling steps from 17.1 to
+31.6, and the gain shrinks as the
+step count grows — at more steps
+the optimal offset falls toward
+zero, and the work's Figure 6 shows
+the same decay on ImageNet. The
+device is therefore a correction
+the discretization needs only when
+it is coarse: at fine steps the
+honest time and the profitable time
+coincide. It is the only device in
+the book whose mechanism is a
+deliberate falsehood told to the
+model about its own position on the
+trajectory — the state is where it
+is, the clock says otherwise, and
+the denoising is better for the lie
+at exactly the step sizes where the
+trajectory's steps are too large to
+be trusted. What the network is
+compensating for when it believes
+the later time is not stated in the
+work. (Paper 069, Chapter 87.)

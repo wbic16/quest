@@ -1,0 +1,25 @@
+Concept: deterministic
+communication complexity and the
+partition number — Yao's two-party
+model: Alice holds x ∈ X, Bob
+holds y ∈ Y, and a deterministic
+protocol is a rooted binary tree
+whose internal nodes query a
+{0,1}-valued function of x or of
+y and whose leaves output values;
+D^cc(M) is the least depth of a
+protocol computing M. The
+partition number χ(M) is the
+least number of M-monochromatic
+combinatorial rectangles (product
+sets on which M is constant)
+partitioning X × Y. The chain that
+frames the whole country:
+log2 rank_R(M) ≤ log2 χ(M) ≤
+D^cc(M) ≤ rank_R(M) + 1 — a
+depth-d protocol partitions into
+at most 2^d leaf rectangles, and
+each 1-monochromatic rectangle
+contributes at most 1 to the rank.
+Source: Paper 103. NEW in
+Paper 103.

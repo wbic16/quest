@@ -1,0 +1,69 @@
+# House check for Paper 085 (Yangyang Chen & Binyong Sun,
+# 'Schwartz homologies of representations of almost linear
+# Nash groups', arXiv:1901.00730v2), against the held text
+# (p086-paper.txt) and the citing chapter's held text
+# (p086-citing036.txt). Declared before integration.
+# HELD SCOPE: ENTIRE — the arXiv HTML of the version of
+# record (v2, revised 2026-09-11), fetched once and
+# extracted whole (120,766 bytes, 2,453 lines). The refs
+# leg WORKED on the numbered bibliography (32 references,
+# no fallback needed); the frontier was then
+# hand-verified entire against the queue — the tool's
+# own classification (0 in-queue, 0 probable, 32 new)
+# corrected to 4 in-queue, 0 already filed, 28 new.
+# -- Identity: the version of record stamps itself --
+present p086-paper.txt arXiv:1901.00730v2 [math.RT] 11 Sep 2026
+present p086-paper.txt Schwartz homologies of representations of almost linear Nash groups
+present p086-paper.txt Yangyang Chen
+present p086-paper.txt Binyong Sun
+present p086-paper.txt School of Mathematics and Data Science, Jiangnan University
+present p086-paper.txt Institute for Advanced Study in Mathematics and New Cornerstone Science Laboratory, Zhejiang University
+present p086-paper.txt chenyy@jiangnan.edu.cn
+present p086-paper.txt sunbinyong@zju.edu.cn
+present p086-paper.txt 22E20
+present p086-paper.txt 46T30
+present p086-paper.txt 11525105
+present p086-paper.txt almost linear Nash group, namely
+# -- The citing record: Chapter 54 spends this work --
+present p086-citing036.txt arXiv:2611.25367v1 [math.RT] 19 Nov 2026
+present p086-citing036.txt follow from the Borel lemma
+present p086-citing036.txt CS21 , Propositions 8.2–8.3
+present p086-citing036.txt J. Funct. Anal. 280 (2021)
+present p086-citing036.txt 108817
+# -- The theorems and the machinery --
+present p086-paper.txt Theorem 1.4.
+present p086-paper.txt Theorem 1.7.
+present p086-paper.txt Theorem 1.8.
+present p086-paper.txt Theorem 1.10.
+present p086-paper.txt Theorem 1.11.
+present p086-paper.txt Theorem 1.12.
+present p086-paper.txt Theorem 1.13.
+present p086-paper.txt Theorem 1.15.
+present p086-paper.txt Proposition 1.9.
+present p086-paper.txt Definition 1.5.
+present p086-paper.txt Proposition 5.6.
+present p086-paper.txt Theorem 5.9.
+present p086-paper.txt Definition 5.12.
+present p086-paper.txt Proposition 6.6.
+present p086-paper.txt Theorem 6.8.
+present p086-paper.txt Theorem 7.7.
+present p086-paper.txt Proposition 8.2.
+present p086-paper.txt Proposition 8.3.
+present p086-paper.txt Theorem 8.5.
+present p086-paper.txt Lemma 8.6.
+present p086-paper.txt mistakes in Theorem 1.15 and Proposition 7.11 in the published version
+# -- Designed items: the held text's own slips --
+present p086-paper.txt Frobenious
+present p086-paper.txt called a liner family
+present p086-paper.txt the Schwartz indued representation
+present p086-paper.txt If fact, (20) holds
+present p086-paper.txt non-necessary Hausdorff
+# -- Filing arithmetic (the preregistration's sums) --
+arith 953 + 8 == 961 tol 0
+arith 2198 + 17 == 2215 tol 0
+arith 319 + 5 == 324 tol 0
+arith 4 + 0 + 28 == 32 tol 0
+arith 451 + 2 == 453 tol 0
+arith 479 + 2 == 481 tol 0
+# -- The queue stands preserved --
+jsonl-rows p086-queue.jsonl == 624

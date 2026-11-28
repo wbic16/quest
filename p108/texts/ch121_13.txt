@@ -1,0 +1,137 @@
+# 121.1.3 — The house check: the reduction layer recomputes; the core stands unchecked, and says so
+
+The house check ran at intake, in
+the pre-processed shape, and this
+is a test-filing: the check is
+the grade. Identification closes
+on the held bytes: paper.pdf
+(823,350 bytes, 37 pages, SHA-256
+measured and asserted in the hand
+script), fetched once from the
+GitHub tree at commit
+4a7bc8ab0bc7; the directory
+README's plain-TeX restatement of
+the theorem (ε := 5×10^{−6},
+C := 2^{38}, C′ := 750 C, R0 :=
+⌈e^{4×10^6}⌉) agrees with Theorem
+1.1 as printed in the paper
+entire. Checks: 27 declarations
+in the harness (moat-prep check)
+and 52 assertions in the hand
+script, all PASS. CITATIONS,
+checked against the open record:
+reference [11], Lovett,
+'Communication is bounded by
+root of rank', JACM 63(1) (2016),
+exists and states the
+O(√r log r) bound the proof
+spends it as; reference [16],
+Sudakov and Tomon, 'Matrix
+discrepancy and the log-rank
+conjecture', arXiv:2311.18524,
+Mathematical Programming 212
+(2025), exists and its abstract
+states the D^cc ≤ O(√r) bound the
+proof spends it as — the two
+load-bearing predecessors both
+check. The remaining seventeen
+references are the classical
+record (Yao [19], Lovász–Saks
+[10], Nisan–Wigderson [13],
+John [7], Linial et al. [9],
+Beckner [1], Bonami [3], Pisier
+[14], Slepian [15], and the
+log-rank literature [2], [5],
+[6], [8], [12], [17], [18]); the
+refs leg extracted all nineteen
+entire from the held text and
+their bibliographic details are
+consistent as printed; no
+load-bearing step in the checked
+layer spends any of them beyond
+what it states. ARITHMETIC,
+recomputed: Proposition A.3's
+chain closes — the rank-halving
+iteration's ratio (3/4)^{1/4}
+sums to under 145 C0, the r = 2
+step closes, and 5 × 150 C0 =
+750 C0 is exactly the C′ of
+Theorem 1.1; the low-rank case
+(r < R0) closes — C = 2^{38}
+exceeds the (241/ln 2)·e^{20}
+≈ 2^{37.29} the rounding lemma
+needs, a slack factor of 1.63;
+§3.1's bias-ceiling step closes —
+its dangerous term
+480√((r+2)·r^{−3.2ε}) is
+0.0029 r^{1/2−ε} at r ≥ R0,
+inside the 3.52-to-3.6 slack the
+step claims; (3.1)'s chain
+r^ε ≥ e^{20} > 2^{28} > 2.68×10^8
+recomputes exact; §1.2's AM–GM
+cap on degree-1 tilts closes as
+algebra. THE CROSSOVER, the
+house's own computation, filed as
+such: the claimed bound
+C′ r^{1/2−ε} first beats Lovett's
+√r log2 r at ln r ≈ 3.50×10^6,
+just below ln R0 = 4×10^6; at
+r = R0 itself the bound stands
+at 4.25×10^5 · √r, i.e. 0.074 of
+Lovett's bound; and it reaches
+parity with the bare √r curve —
+Sudakov and Tomon's shape, their
+constant unstated — only at
+ln r ≈ 6.59×10^6. WHAT WAS NOT
+CHECKED, stated plainly: the
+proofs of §§4–6 — Lemma 4.1 and
+4.2, Proposition 4.3, Lemmas 5.1
+and 5.2, Proposition 5.3, Lemmas
+6.1 and 6.2, Proposition 6.3 —
+were read for structure and
+spending, not verified line by
+line; the exponent bookkeeping
+across those sections (constants
+running to five digits of ε) is
+filed unchecked as Q470. One
+internal mismatch was found at a
+checkable location and is filed
+as a question, not a verdict:
+Lemma 3.4(3)'s stated E^Y bounds
+(r^{−1+5.6ε}; r^{−1/2+3ε}) do not
+match the bounds its own proof's
+closing paragraph derives
+(r^{−1/2+2.8ε}; r^{−1/4+1.5ε});
+the one downstream use the house
+traced (Proposition 5.3's proof)
+spends the weaker, derived form
+(Q467). THE FILING RULE FOR THIS
+PAPER, applied throughout: no
+claim of the paper files above
+Unknown/attributed on the house's
+own say-so — the checkable steps
+that survived are the ones named
+above, and the main theorem
+stands attributed to its makers,
+its proof's core open at
+Q467–Q471. The announced Lean 4
+formalization is not released in
+anything the house holds, and
+under the house's standing ruling
+(Lean exiled, 2026-11-24) it
+would carry no weight here in
+any case; it is filed as the
+makers' claim, at 121.1.4.
+Frontier: 19 bibliography
+entries; the refs leg yielded all
+nineteen outright (the numbered
+dialect is the tool's home
+ground) and the frontier tool
+returned 0 in-queue, 0 probable,
+19 new; the hand verification
+entire corrects only the
+numbering — the tool's ranks are
+queue-relative, and on the book's
+own pool basis the nineteen stand
+new at would-be ranks 996–1014
+(121.3.1).

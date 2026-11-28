@@ -1,0 +1,21 @@
+
+
+Concept: marking — the ^ of an ixml grammar,
+the mark that decides what the serialisation
+keeps. A non-terminal or terminal marked ^ in
+the grammar is required to show up in the
+final XML serialisation; an unmarked one is
+elided — it structures the parse without
+surviving it. In the paper's expression
+grammar, expr, sum, prod, letter and digit
+are marked, while term and factor are not:
+the serialisation of a×(3+b) keeps
+<expr><prod><letter>a</letter><sum>... and
+drops the scaffolding between. Marking is the
+grammar's one discretionary act, and
+everything the paper prices later is priced
+off it: what is elided is what round-tripping
+cannot promise to restore (1.2.397), and
+normalisation deletes exactly the unmarked
+terminals (1.2.401). Source: Paper 029. NEW
+in Paper 029.

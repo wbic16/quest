@@ -1,0 +1,85 @@
+# 79.1.4 — Caveats
+
+Two of the paper's three headline
+percentages disagree with its own
+table. Section 4.1 gives LLaMA-30B on
+CNN-DM '21% increase in ROUGE-L,
+14.3% increase in factKB and 7.8%
+increase in BERT-P'. Against Table 2:
+factKB closes exactly (79.1.3), but
+ROUGE-L 25.8 to 31.8 recomputes as
+23.3%, not 21, and BERT-P 88.5 to 92.2
+recomputes as 4.2%, not 7.8. No other
+model's row yields the printed pair
+either — LLaMA-13B's ROUGE-L gain is
+20.3% and its BERT-P gain 3.9%. The
+filing carries the table's numbers;
+the prose pair stands as printed,
+unreconciled anywhere in the paper —
+the shape of percentages carried over
+from an earlier draft of the table.
+
+The introduction's multiplier has no
+referent. 'CAD brings a 2.9x
+improvement to LLaMA-30B on a
+knowledge conflicts QA dataset': on
+NQ-Swap, the conflict QA dataset, the
+model's ratio is 3.93x (9.6 to 37.7);
+on MemoTrap it is 1.96x (25.8 to
+50.6). Neither is 2.9x, and no average
+of the table's conflict ratios
+produces it. The claim stands as
+printed, attributed, its referent
+unfound.
+
+The adjustment-level analysis names
+the wrong symbol once. Section 4.2's
+text reads 'we find λ=0.5 consistently
+provide robust improvements', where
+the method's level is α everywhere
+else in the paper (and 0.5 is the
+summarization setting; the knowledge
+conflict runs of the same section
+spend α = 1). A typographical slip,
+recorded because the sentence is the
+one a reader would cite for the
+level's robustness.
+
+The paper's two trend claims are
+figure-carried. That the conflict
+gain grows with model size (Figure 2,
+OPT at seven sizes) and that gains
+rise with α on the conflict tasks
+(Figure 3) stand on curves, not
+tables; the house check reaches only
+the numbers the text prints beside
+them, and the trends stand attributed
+— Q282 carries the size trend as a
+question, not a finding.
+
+Small print, recorded and not
+load-bearing: Table 4's caption calls
+the method 'contrast-aware decoding';
+Section 4.2's heading reads
+'Qualitative analyais'; Table 1's
+caption, 'illustation'; Table 3
+rounds GPT-Neo's 2.7B to '3B' where
+Section 3.2 gives 2.7B, and shortens
+its model labels ('GPT.', 'LLAMA').
+And the FLAN-T5 exception of Table 3
+— the method's only losses — is
+explained by the paper itself: the
+original NQ stands inside FLAN-T5's
+instruction-finetuning data, so the
+prior CAD taxes there is partly the
+test itself, memorized. The
+explanation is the paper's own and
+stands attributed.
+
+One version stands unread by design:
+the work was held at v1 (24 May
+2023), the only version the arXiv
+record carries; the venue's form —
+NAACL 2024, a short paper — is the
+anthology's record, not this
+chapter's evidence.

@@ -1,0 +1,62 @@
+# 80.1.2 — State machines
+
+M1, the classifier-free guidance
+decoding machine: the paper's
+inference machine (Sections 2.2 and
+3.1). At each token the machine runs
+the model TWICE — once on the
+conditioning prompt, once on the
+reference conditioning (the dropped
+prefix, or a chosen negative prompt)
+— COMBINES the two next-token logit
+streams as reference + γ·(conditional
+− reference), and SAMPLES from the
+combined distribution by the run's
+standing strategy. NAMED GAPS: no
+state sets γ — the guidance strength
+is chosen per task family outside
+the machine (near 1.0-1.5 on the
+benchmarks, 1.5 for code, up to 3 in
+the assistant study) and never
+adapted to the token; no state fixes
+the reference branch's seed — the
+benchmark implementation starts it
+at the prompt's last token, a
+KV-cache economy the theory does not
+mention (1.2.803); and no state
+measures whether adherence improved
+— the machine steers without a
+gauge, its doubled per-token cost
+priced only by the study at Section
+4, outside the machine. Home:
+80.1.2; concepts 1.2.800, 1.2.802,
+1.2.803. [stated]
+
+M2, the paired-preference study
+machine: the instrument of the
+paper's assistant evaluation
+(Section 3.4, Appendix G).
+ENUMERATE system prompts against
+user prompts (25 claimed against 46;
+the appendix lists 24 of the first —
+80.1.4), SAMPLE prompt combinations
+(1,740 stated), GENERATE a paired
+completion for each — one at γ = 1,
+one at a γ drawn at random from 1 to
+6 — COLLECT blind human votes on two
+questions (which completion follows
+the system prompt better; which is
+more relevant to the user's), and
+AGGREGATE preference by γ. NAMED
+GAPS: 611 votes stand over 1,740
+sampled pairs, so most pairs were
+never judged and the per-γ vote
+counts behind the γ = 3 peak (75%
+system-prompt preference) are not
+reported — the peak's denominator
+is not in the record; and because
+each pair's guided side carries a
+different random γ, the aggregate
+mixes the dose with the effect it
+measures. Home: 80.1.2; concepts
+1.2.800, 1.2.802. [stated]

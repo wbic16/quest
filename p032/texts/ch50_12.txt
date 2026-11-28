@@ -1,0 +1,90 @@
+
+
+# Paper 032 — the formal core: the artifact's statements, and the machines the piece names
+
+THE ARTIFACT. lean.tar.gz in fourteen parts
+at the author's site: thirteen parts of
+18,000,000 bytes and a last of 5,275,554 —
+239,275,554 bytes in all; the house fetched
+them to aletheia-core on 2026-11-20 and holds
+the concatenated archive at SHA-256
+9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc.
+Inside: one Lean project (its lakefile names
+it 'tree'), 175,187 source files, about 1.03
+gigabytes uncompressed, no compiled objects —
+a source artifact, to be built by whoever
+would check it. The toolchain is pinned in
+the project: Lean v4.33.1, and mathlib at
+revision
+0df444a360eaa60ab8c11dca51a86af692955474. The
+house's full check of the artifact stands at
+50.1.3.
+
+THE STATEMENTS. The project's root,
+src/Main.lean, is twelve lines and proves
+five theorems. The first is riemannHypothesis
+: RiemannHypothesis — mathlib's own
+predicate, which the project nowhere
+redefines: a search of the whole tree finds
+no local definition of that name, and its
+companion file src/Statements.lean imports
+Mathlib entire and defines the other four
+predicates over mathlib's own objects. They
+are, in plain words: RiemannZetaZerosOnLine —
+every zero of the zeta function that is not a
+trivial zero and is not the point 1 has real
+part one half;
+DirichletLNonvanishingRightOfHalf — no
+Dirichlet L-function vanishes where the real
+part exceeds one half, the principal
+character's pole at 1 guarded by the
+statement itself; DirichletLZerosOnLine —
+every zero of every Dirichlet L-function
+inside the critical strip has real part one
+half; PrimitiveDirichletLZerosOnLine — the
+same for primitive characters. These are the
+genuine statements, over the genuine
+functions; what their proofs rest on is
+50.1.3's business, and the comparator
+question they leave open is Q163.
+
+MACHINE M1 — the chain of theta lifts [stated
+in the piece]. States: the lift levels,
+U(X_0), U(X_1), on to U(X_m), between totally
+definite unitary groups; at each level the
+representation gains a summand carrying the
+character power µ_j[t], and the multiplicity
+won is m. Moves: each lift is one application
+of the seesaw — the period of the iterated
+lift is a Bessel period independent of the
+Hecke characters — and the chain's length is
+set by the sum it must master: the square
+root of X for a von Mangoldt sum of length X.
+The gap named for the machine is its cost
+state: the precise computation of what each
+lift costs shows one would stop at two-thirds
+a priori, and the machine as narrated has no
+move past two-thirds — the missing third is
+supplied by other parts of the argument
+(divisibility of the m-fold lift; a gcd glued
+across Hecke characters), which is to say the
+chain alone does not close, and the piece
+does not pretend it does. Home: here; concept
+1.2.462.
+
+MACHINE M2 — the Stepanov bootstrap [stated
+in the piece]. States: a positivity W(1_S) at
+least 0, won by a determinant, read as
+Stepanov with multiplicity one; then
+BOOTSTRAP — the same positivity re-won at
+higher multiplicity by feeding the machine
+its own output through the lifts of M1.
+Moves: determinant to positivity; positivity,
+interpreted, to the next round's
+multiplicity. The gap named for the machine
+is the interpretation step itself: that a
+determinant's sign is Stepanov's multiplicity
+in disguise is the piece's founding analogy —
+over function fields it is a theorem's shape,
+over the integers it is the bet the whole
+argument rides on (1.2.461). Home: here.

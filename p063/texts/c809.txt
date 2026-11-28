@@ -1,0 +1,30 @@
+# 1.2.809 — the logit-space reformulation
+
+O'Brien & Lewis's refactoring of
+contrastive decoding (Paper 063,
+Section 2.1): work directly in
+logit space, where the combined
+score of token i is s_CD =
+(1 + β)·s_e − β·s_a on the tokens
+the α-mask leaves valid, and
+−infinity outside them. The
+original formulation chose its
+knobs apart — the mask α and the
+amateur's intermediate temperature
+τ_a, the expert's temperature fixed
+at 1 — and the refactor collapses
+them into the two coefficients of
+one line: a single strength β for
+the amateur penalty, and the
+leading (1 + β) on the expert,
+which decouples the penalty's
+strength from the scale of the
+output logits and so keeps β
+orthogonal to the final sampling
+temperature. What the device costs
+to state is three lines of code,
+by the paper's own count. The
+reformulation matches DExperts'
+form, with the expert serving as
+both base prior and steering
+expert. (Paper 063, Chapter 81.)

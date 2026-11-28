@@ -1,0 +1,29 @@
+
+
+Foundation: the source, the builder, and the
+target — the three roles of Paper 034. The
+source is the strong, costly model whose
+reasoning is the thing being kept: it solves
+the problem once, and its trace of solving
+is the raw material of everything after. The
+builder is the model that reads the trace
+and writes the cache entry from it; in the
+paper's runs the builder is the same model
+as the source, but the roles are distinct,
+because solving a problem and rebuilding its
+solution as a reusable program are different
+work. The target is the small, cheap model
+the finished cache may still call at run
+time, for the language-shaped steps only —
+pulling values out of text, sorting cases,
+rewriting values into usable forms. Two
+further roles serve the three: a judge, a
+model asked whether a step, a change, or an
+answer is right; and the answering oracle of
+the paper's formal opening — the imagined
+oracle that answers every question
+correctly, against whom the method's two
+beliefs (1.2.471) are stated. Builds on: the
+notion of a model that answers questions,
+and of work divided by who does it. Source:
+Paper 034.

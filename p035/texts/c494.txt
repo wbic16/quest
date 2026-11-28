@@ -1,0 +1,25 @@
+
+
+Concept: the big-block / small-block
+assembly — the closing argument of Paper
+035. The block maxima (1.2.489) are grouped
+into cores B_{m,N} of length about N/k,
+separated by discarded gaps of length q_N
+(1.2.493). Inside a core, Bonferroni bounds
+price the chance of any exceedance from
+above and below: the single-block rate
+(1.2.486) gives the main term, and the
+anti-clustering estimates — touching
+(1.2.490), separated (1.2.491), mesoscopic
+(1.2.492) — show the joint terms vanish, so
+the limsup defect D_{N,k} is at most
+tau^2/k with delta_k -> 0 as the gaps are
+removed by mixing. The squeeze
+(1 - tau/k)^k <= liminf <= limsup <=
+(1 - tau/k + delta_k/k)^k closes to
+e^{-tau} as k grows, and real N is handled
+by squeezing between floor(N) and
+floor(N)+1. With tau = e^{-z} at the level
+a_N + b_N z, the assembly is the Gumbel
+limit (1.2.483). Source: Paper 035. NEW in
+Paper 035.

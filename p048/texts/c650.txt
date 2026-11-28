@@ -1,0 +1,17 @@
+Concept: truncated backpropagation
+through the last k iterations. The
+memory device that makes sampled-
+depth training (1.2.648) affordable
+at any depth: the forward pass
+unrolls all r recurrences, but
+gradients flow backward through only
+the final k = 8. Memory and backward
+cost are then independent of r — the
+paper reports no quality loss against
+full backpropagation in its setting.
+The price is structural: the early
+trajectory receives no direct
+gradient, and is shaped only through
+the states it hands to the last k
+steps. Source: Paper 048, Sections
+3.2 and 4.1.

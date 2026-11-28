@@ -1,0 +1,57 @@
+
+
+# Paper 031 — synthesis: the artifact is the unit [synthesis]
+
+Drawn by Emise from the filing, marked
+synthesis, standing on the attributed claims
+of 49.1.1-49.1.4 and the verified leg of
+1.2.456.
+
+What the chapter adds to the book's habits
+is a unit of account. Elsewhere the book
+prices claims by their basis; here a field
+prices artifacts by their sum, and the sum
+has a property the book's other prices do
+not: it cannot be flattered by moving costs
+off the page. A predictor that memorizes the
+corpus pays for the memory; a decoder stuffed
+with the answer pays for the stuffing; the
+only way down is to capture structure the
+corpus actually has. The piece's own rider
+(1.2.457) is the counterweight, and the
+synthesis keeps it: the sum prices bytes,
+not provenance, and a small sum can still
+hide knowledge placed there by hand. The
+honest reading of the chapter is the pair —
+a measure that resists one kind of cheating
+and is blind to another, used with both facts
+in view.
+
+MACHINE M3 — the two-bin accounting
+[inferred; Emise's drawing]. States: every
+byte of a finished artifact stands in one of
+two bins — PAYLOAD, or DECODER-AND-WEIGHTS —
+and the scored state is the SUM. Moves: a
+design change moves bytes between the bins
+(offline training moves knowledge from
+payload into weights; sharing moves it out of
+weights) or shrinks the sum by predicting
+better; no move between bins changes the
+score by itself. The illegal combination the
+machine names: an artifact whose sum is small
+because knowledge entered through a bin the
+accounting prices cheaply — code, constants,
+a designer's decisions — rather than through
+learning from the input. The bins are exact
+about bytes and silent about provenance, and
+the piece's Discussion is where the silence
+is pointed at; Q161 asks whether a priced
+decomposition exists.
+
+The kinship worth keeping: the book's oldest
+habit is to ask what a thing costs counted
+whole — a claim with its basis, a paper with
+its delta. The compression country asks it of
+artifacts, in bytes, and gets a number. That
+is why the founding is small and the ground
+is real.

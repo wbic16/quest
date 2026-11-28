@@ -1,0 +1,380 @@
+===== 1.1.1/1.1.1/1.2.954 =====
+# 1.2.954 — Schwartz homology
+
+Section 5.3 of the work, with the
+Introduction's Section 1.4. For a
+representation V in the category
+Smod_G (1.2.956) of an almost linear
+Nash group G, take a strong projective
+resolution P. -> V -> 0 — relatively
+projective terms, strong arrows — and
+let V_G = V / I^ς(G).V be its
+coinvariants, the quotient by the
+augmentation ideal of the Schwartz
+density algebra D^ς(G) = S(G) d_r g
+acting by (10). The i-th Schwartz
+homology H^S_i(G; V) is the i-th
+homology of the complex (P.)_G; it is
+independent of the resolution, carries
+the subquotient topology, and may or
+may not be Hausdorff. In degree zero
+it is the coinvariants themselves
+(Proposition 5.13): H^S_0(G; V) = V_G.
+The theory is the Schwartz form of
+Blanc and Wigner's smooth homology:
+Theorem 1.8 identifies the two as
+topological vector spaces, and by
+Theorem 7.7 both are the relative Lie
+algebra homology, H^S_i(G; V) =
+H_i(g, K; V) — the homology the
+comparison theorems of this cluster
+(1.2.495, 1.2.498) are stated in,
+computed here from the analytic side.
+Finite-dimensional homology is
+Hausdorff (Proposition 1.9); in
+general Hausdorffness is not given,
+and the work's vanishing and
+finiteness criteria (1.2.960, 1.2.961)
+are its tools for buying it back case
+by case. (Paper 085, Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.955 =====
+# 1.2.955 — The coinvariant identity for Schwartz functions
+
+Theorem 1.4 of the work, proved in
+its Section 4. For an almost linear
+Nash group G and a Frechet space E,
+the Schwartz functions on G with
+vanishing integral are exactly the
+coinvariant relations:
+
+{f in S(G, E) : ∫_G f(g) d_r g = 0}
+  = Σ_{g in G} (g − 1).S(G, E)
+  = g.S(G, E) + Σ_{a in A} (a − 1).S(G, E)
+
+for every A meeting every component
+of G — the Schwartz analogue of
+Blanc and Wigner's Theorem 1.2 for
+compactly supported functions, and
+the identity the whole homology
+theory (1.2.954) stands on. Its proof
+is a dimension count: for connected
+G, H_0(g; S(G)) is one-dimensional
+(Lemma 4.1, by Poincare duality and
+the de Rham cohomology of G with
+Schwartz coefficients), so the
+integration map on coinvariants is an
+isomorphism; the tensor identity
+S(G, E) = S(G) ⊗̂ E carries it to
+every E; Dixmier–Malliavin converts
+the g-action into (g − 1)-sums; and
+the components are split off one at
+a time. Theorem 1.7 is its module
+form: for every V in Smod_G,
+I^ς(G).V = Σ (g − 1).V, and the sum
+is closed when V is relatively
+projective — which is why the
+coinvariants of a resolution are
+Frechet spaces and the homology of
+1.2.954 is well housed. Corollary 4.8
+reads it backwards: every right
+invariant linear functional on S(G)
+is automatically continuous.
+(Paper 085, Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.956 =====
+# 1.2.956 — The category Smod_G and its relatively projective representations
+
+Sections 1.3 and 5.1 of the work,
+with du Cloux's category [14] as its
+source. For an almost linear Nash
+group G — a Nash group admitting a
+Nash homomorphism with finite kernel
+to some GL_k(R) — a representation is
+of moderate growth when every
+seminorm of the action is bounded by
+a positive Nash function on G against
+another seminorm; Smod_G is the full
+subcategory of the smooth
+representations on the smooth Frechet
+representations of moderate growth.
+It is the growth-priced universe the
+homology theory (1.2.954) is built
+in: filed beside, not merged with,
+the Casselman–Wallach class (1.2.496)
+— that class is one reductive group's
+analytic-algebraic correspondence,
+while this category runs over every
+almost linear Nash group and prices
+growth by Nash functions alone. Its
+homological engine is relative
+projectivity (Definition 1.5):
+lifting against surjective STRONG
+homomorphisms — those with a
+continuous linear section. The
+Schwartz functions on a principal
+Nash bundle are relatively projective
+(Proposition 5.2, by the averaging
+cutoff of Lemma 5.1); the four
+translation actions on S(G, E) are
+all isomorphic and relatively
+projective (Lemma 5.3); the
+integration map S(G, E)_r2 -> E is a
+surjective strong homomorphism
+(Proposition 5.4), so every object
+has a strong projective resolution;
+and a representation is relatively
+projective if and only if it is a
+direct summand of some S(G, E)_r
+(Proposition 5.6). Theorem 5.9 closes
+the package: the coinvariants of a
+relatively projective representation
+are a Frechet space. (Paper 085,
+Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.957 =====
+# 1.2.957 — Shapiro's lemma for Schwartz homology
+
+Theorems 1.10 and 1.11 of the work,
+proved as Theorems 6.8 and 7.5. For a
+Nash subgroup H of G and V_0 in
+Smod_H, the Schwartz produced
+representation is the coinvariants
+pro_H^G V_0 = (D^ς(G) ⊗̂ V_0)_H — by
+Proposition 6.6 du Cloux's Schwartz
+induction up to character twists,
+pro V_0 ≅ (ind (V_0 ⊗ δ_H)) ⊗ δ_G^{−1},
+and by Proposition 6.7 the Schwartz
+sections of the homogeneous tempered
+bundle G ×^H V_0 over G/H (1.2.958).
+Frobenius reciprocity (Theorem 1.10)
+is the degree-zero identity: the
+integration map induces an
+identification (pro_H^G V_0)_G =
+(V_0)_H of topological vector spaces.
+Shapiro's lemma is its derived form:
+H^S_i(G; pro_H^G V_0) = H^S_i(H; V_0)
+for every i — proved by producing a
+strong projective resolution of V_0
+termwise, which stays a resolution
+because Schwartz induction is exact,
+takes strong homomorphisms to strong
+ones, and preserves relative
+projectivity (Propositions 7.1,
+7.3), and then reading the two
+coinvariant complexes as one by
+Frobenius reciprocity. It is the
+computation tool of the theory
+(1.2.954): homology over the big
+group of anything induced is homology
+over the subgroup, and the automatic
+extension theorems (1.2.960) spend it
+at every stratum's stabilizer.
+(Paper 085, Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.958 =====
+# 1.2.958 — Tempered vector bundles and their Schwartz sections
+
+Sections 2.2–2.4, 3.3 and 6.1 of the
+work. A linear family φ: M × E_1 ->
+E_2 over a Nash manifold is of
+moderate growth when its seminorms
+are bounded by positive Nash
+functions, and tempered when it is
+smooth and every Nash derivative of
+it is still of moderate growth
+(Definitions 2.2–2.8); a tempered
+vector bundle is a Frechet bundle
+whose charts are glued by tempered
+bundle maps (Definitions 2.13–2.15).
+The homogeneous bundle G ×^H V_0 over
+G/H carries a canonical tempered
+structure, built from Nash sections
+of the quotient map (Section 3.3),
+and the action map of every
+representation in Smod_G is itself a
+tempered linear family (Lemma 3.1) —
+the category and the geometry are
+made of the same material. The
+Schwartz sections Γ^ς(M, E) are the
+image of the local Schwartz functions
+under extension by zero, with the
+quotient topology (Definition 6.1);
+for a tempered G-vector bundle they
+form a representation in Smod_G
+(Proposition 6.3), extension by zero
+from an open Nash submanifold is a
+closed embedding, and the sections
+over a finite open cover satisfy the
+exact sequence of Proposition 6.4.
+This is the geometric substrate the
+homology theory computes on: the
+bundle Xiao's extension theorem
+(1.2.939) is stated over is this
+chapter's object at work — here the
+bundle theory is built from the
+linear families up, at its source in
+this work's Sections 2–3. (Paper 085,
+Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.959 =====
+# 1.2.959 — Borel's lemma for Schwartz sections
+
+Propositions 8.2 and 8.3 of the work,
+its Section 8.1. Let U be an open
+Nash submanifold of M, Z = M ∖ U, and
+Γ^ς_Z(M, E) = Γ^ς(M, E) /
+Γ^ς(U, E|_U) the quotient of the
+Schwartz sections by extension by
+zero. Filter the quotient by order of
+vanishing along Z: Γ^ς_Z(M, E)_k is
+the image of the sections k-vanishing
+at every point of Z. Proposition 8.2:
+the natural map
+
+Γ^ς_Z(M, E) -> lim←_k Γ^ς_Z(M, E) /
+Γ^ς_Z(M, E)_k
+
+is a topological linear isomorphism —
+a section on the quotient is its
+compatible family of jets along Z,
+and a section vanishing to every
+order along Z is already supported in
+U: the filtration is exhaustive.
+Proposition 8.3: when Z is a closed
+Nash submanifold, the graded pieces
+are Schwartz sections over Z itself,
+
+Γ^ς_Z,k / Γ^ς_Z,k+1 ≅ Γ^ς(Z,
+Sym^k(N*_Z(M)) ⊗ E|_Z),
+
+the k-th jet across Z being a section
+of the k-th symmetric power of the
+conormal bundle. Both are Borel's
+lemma transported to tempered
+bundles, after Aizenbud–Gourevitch
+[2]; the general Z is reached by a
+semialgebraic stratification. THIS IS
+THE PIECE THE BOOK ALREADY SPENDS:
+Paper 036's Section 3 grounds the
+exhaustivity of its orbit filtration
+and its normal-symbol sequence on
+'Borel's lemma; see [CS21,
+Propositions 8.2–8.3]' — the citation
+verified against this text at 103.1.3,
+the propositions standing in v2
+exactly where the journal form's
+numbering puts them. (Paper 085,
+Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.960 =====
+# 1.2.960 — The automatic extension theorems
+
+Theorems 1.12, 1.13 and 1.15 of the
+work, proved in its Section 8. Let M
+be a G-Nash manifold, E a tempered
+G-vector bundle, U a G-stable open
+Nash submanifold, Z = M ∖ U with
+finitely many G-orbits, and
+Γ^ς_Z = Γ^ς(M, E) / Γ^ς(U, E|_U) the
+boundary quotient. Theorem 8.5 (the
+engine, stated as Theorem 1.12): if
+at every z in Z and every k ≥ 0 the
+stabilizer homology
+H^S_{i+1}(G_z; E_z ⊗ Sym^k(N*_z) ⊗
+δ_{G/G_z} ⊗ χ) is finite dimensional
+and H^S_i of the same vanishes, then
+H^S_i(G; Γ^ς_Z ⊗ χ) = 0 — the
+boundary contributes nothing in
+degree i. Theorem 1.13 reads it as
+extension: extension by zero induces
+an injective map on H^S_{i−1} and a
+surjective OPEN map on H^S_i from
+the open part to the whole (openness
+by Lemma 8.6, the work's own lemma:
+a surjective map on Frechet-complex
+homology is open), an isomorphism
+under the same vanishing one degree
+down. Theorem 1.15 is the finite-rank
+form: for finite-dimensional fibres
+the stabilizer conditions become a
+subquotient-avoidance test on the
+Levi factor's homology, through the
+vanishing criterion 1.2.961. The
+proof is the Borel filtration
+machine: Borel's lemma (1.2.959)
+filters the quotient by vanishing
+order, Shapiro's lemma (1.2.957)
+moves each graded piece to a
+stabilizer, and a Mittag-Leffler
+limit (Lemma 8.4) assembles the
+degrees. Its examples are Tate's
+thesis (Example 1.16) and the
+uniqueness of Whittaker models
+(Example 1.17). Filed as the homology
+theory's form of the cluster's
+recurring shape: extension across a
+stable open, priced at the boundary —
+Xiao's extension theorem (1.2.939) is
+the same shape for distributions
+themselves. Theorem 1.15 is one of
+the two results the version of
+record corrects against the
+published version (103.1.4).
+(Paper 085, Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.961 =====
+# 1.2.961 — The vanishing criterion for finite-dimensional representations
+
+Proposition 7.11 of the work, its
+Section 7.5. Let F be an irreducible
+finite-dimensional representation of
+the almost linear Nash group G of
+moderate growth — by Proposition
+7.10, F is of moderate growth if and
+only if every irreducible subquotient
+of F|_N, N the unipotent radical, is
+unitarizable. Write G = L ⋉ N for a
+Levi decomposition. If the action of
+N on F is nontrivial, Lie's theorem
+splits F|_N into nontrivial
+characters and every H^S_i(G; F)
+vanishes. If N acts trivially, the
+criterion is avoidance: when the
+dual F^∨|_L does not occur in
+
+⊕_{p+q=i} H^S_p(L°; C) ⊗ H^S_q(N; C),
+
+then H^S_i(G; F) = 0 — the
+representation's dual must be absent
+from the group's own homology with
+trivial coefficients, the two factors
+computed by the theory itself
+(1.2.954) and completely reducible as
+Nash representations of L. The proof
+runs the Hochschild–Serre package
+for L ⋉ N inside Schwartz homology.
+This proposition is the engine under
+the finite-rank automatic extension
+theorem (1.2.960, Theorem 1.15,
+which 'follows directly from Theorem
+1.13 and Proposition 7.11'), and it
+is one of the two results the
+version of record corrects: the
+arXiv record for v2 states that
+mistakes in Theorem 1.15 and
+Proposition 7.11 of the published
+version are fixed there, and the
+work's acknowledgements thank Jun Yu
+— the citing chapter's co-author —
+for pointing the mistakes out
+(103.1.4). (Paper 085, Chapter 103.)
+
+

@@ -1,0 +1,30 @@
+# 1.2.791 — context-aware decoding
+
+Shi et al.'s method (Paper 061): a
+decoding rule that samples each token
+from a distribution built by
+contrasting one model's two runs of
+the same generation — the run given
+the context and the run denied it.
+In logit form, softmax[(1 + α)·logit
+(with context) − α·logit (without)],
+so what the context adds to a token
+is amplified and what the model's
+prior alone would say is taxed
+(1.2.793). No training: the method
+spends a second forward pass per
+token to buy the reference that
+contrastive decoding (1.2.525)
+requires, and finds it not in a
+second model, a second depth or a
+second state, but in a second input —
+the same model with its evidence
+withheld (1.2.792). Its measured
+ground is faithfulness: summaries
+that stay with their document, and
+answers that follow a context even
+where the context contradicts what
+the model learned in pretraining
+(1.2.796). Its premise is in its
+title: the evidence is to be trusted
+(1.2.799). (Paper 061, Chapter 79.)

@@ -1,0 +1,262 @@
+===== 1.1.1/1.1.1/1.2.1008 =====
+Concept: Casselman's comparison theorem
+at a minimal parabolic — Theorem 1 of
+Paper 090, stated there as Casselman's,
+unpublished. For a Harish-Chandra
+module M (1.2.499) of an admissible
+representation of a connected
+semisimple real Lie group with finite
+center, u the nilradical of a minimal
+parabolic subgroup, and the smooth
+globalization of M (1.2.1009): for
+each p, the map on u-homology from M
+to its smooth globalization is an
+isomorphism. In particular the smooth
+side's homology groups are finite
+dimensional. The statement is the
+minimal-parabolic case of Casselman's
+general claim for arbitrary parabolic
+subgroups, which the paper expressly
+sets aside; Paper 036 (1.2.495) proves
+the theorem for real linear reductive
+groups. This scroll files the minimal
+case in the form the field held it
+first, and on the paper that carried
+it into print.
+Source: Paper 090. NEW in Paper 090.
+
+
+===== 1.1.1/1.1.1/1.2.1009 =====
+Concept: the two canonical
+globalizations — the frame of Paper
+090 (its first page). Among the many
+globalizations of a Harish-Chandra
+module M, two are canonical and
+functorial. The minimal globalization:
+the space of analytic vectors in any
+Banach space globalization of M,
+constructed and investigated by Schmid
+(the work's references [7] and [5]).
+The smooth globalization: the space of
+smooth vectors in any Banach
+globalization, defined and studied by
+Casselman and Wallach (references [2]
+and [8]). Both correspondences are
+exact functors from the category of
+Harish-Chandra modules to the
+appropriate categories of group
+modules. Paper 036's held pair (the
+smooth globalization, the minimal
+globalization) is stated there as its
+own constructions; the pair as one
+frame, with the exactness the
+reduction runs on, is filed here from
+the work that first set them side by
+side for the comparison.
+Source: Paper 090. NEW in Paper 090.
+
+
+===== 1.1.1/1.1.1/1.2.1010 =====
+Concept: the minimal-globalization
+comparison — Proposition 2 of Paper
+090. For each p, the map on u-homology
+from a Harish-Chandra module M to its
+minimal globalization (1.2.1009) is an
+isomorphism, at a minimal parabolic.
+The paper does not prove it here: the
+result 'can be easily deduced from
+the main result of [4]', the authors'
+own comparison theorem for n-homology
+of 1993. And it is not the strongest
+form standing: Proposition 2 is a
+special case of a much more general
+comparison theorem proved by Bratten
+(reference [1]), and was also recently
+obtained by Bunke and Olbrich by
+applying results of Schmid and
+Kashiwara (reference [5]). The minimal
+side of the comparison thus stood on
+three warrants when the remark was
+written; this scroll files the
+proposition in the remark's own
+numbering, as the premise its
+reduction consumes.
+Source: Paper 090. NEW in Paper 090.
+
+
+===== 1.1.1/1.1.1/1.2.1011 =====
+Concept: the reduction between
+globalizations — the move of Paper
+090, its equation (1). Given the
+comparison for the minimal
+globalization (1.2.1010), to prove
+Casselman's theorem (1.2.1008) it is
+enough to show that the natural
+embedding of the minimal globalization
+into the smooth globalization induces
+an isomorphism on u-homology, for each
+Harish-Chandra module M and each p.
+The smooth theorem is thereby deduced
+from the minimal theorem, not proved
+directly — the deduction Chapter 54's
+text names in one sentence ('deduced
+the smooth comparison theorem from
+the corresponding result for minimal
+globalization') and Paper 084's
+introduction repeats. The remark's
+whole labour is then relocated: from
+the theorem to the embedding between
+the two canonical completions
+(1.2.1009).
+Source: Paper 090. NEW in Paper 090.
+
+
+===== 1.1.1/1.1.1/1.2.1012 =====
+Concept: the principal-series
+reduction — Proposition 3 of Paper
+090. It is enough to prove the
+reduction's isomorphism (1.2.1011) in
+the case of a principal series
+representation. The proof, as far as
+the held text runs: each Harish-
+Chandra module M can be embedded into
+a generalized principal series module
+(1.2.1013); continuing, one gets a
+resolution of M by generalized
+principal series modules; by exactness
+of the minimal and smooth
+globalization functors (1.2.1009), the
+resolutions transport to both
+completions, and the isomorphism for
+M follows from the isomorphism for
+the resolution's terms. Paper 084
+recalls the proof entire and names
+its embedding step as Casselman's
+subrepresentation theorem; Chapter 54
+spends the proposition itself inside
+its proof of its Theorem 5.1. The
+held text stops inside this proof,
+at the resolutions sentence.
+Source: Paper 090. NEW in Paper 090.
+
+
+===== 1.1.1/1.1.1/1.2.1013 =====
+Concept: generalized principal series
+— the definition of Paper 090 (its
+second page). A generalized principal
+series representation is a
+representation of the group obtained
+by induction from a finite dimensional
+representation of the minimal
+parabolic subgroup. If the inducing
+representation is in addition
+irreducible, the induced
+representation is a principal series
+representation. The wider class is
+the reduction's working material:
+arbitrary Harish-Chandra modules
+resolve by generalized principal
+series modules (1.2.1012), while the
+isomorphism to be proved needs only
+the irreducible-induction case.
+Paper 036's principal series (its own
+construction, at its own parabolic)
+stands held separately; the
+generalized form, defined here as a
+class with the principal series
+inside it, is filed from this work.
+Source: Paper 090. NEW in Paper 090.
+
+
+===== 1.1.1/1.1.1/1.2.1014 =====
+Concept: the u-homology as a
+finite-dimensional module — the setup
+of Paper 090 (its first page). For a
+minimal parabolic with Langlands
+decomposition into its Levi part and
+its unipotent radical, the u-homology
+groups of a Harish-Chandra module M
+are finite dimensional modules for
+the Levi factor, and the smooth
+globalization's u-homology groups
+carry the same structure — evident,
+the paper says, from the Koszul
+complex that computes the homology.
+The natural embedding of M into its
+smooth globalization therefore induces
+Levi-invariant maps between finite
+dimensional modules, and Casselman's
+theorem (1.2.1008) is the claim that
+those maps are isomorphisms. The
+finite dimensionality is what makes
+the smooth side's homology a
+representation-theoretic object at
+all — the theorem's corollary the
+paper states first among its
+consequences.
+Source: Paper 090. NEW in Paper 090.
+
+
+===== 1.1.1/1.1.1/1.2.1015 =====
+Concept: the remark's scope — what
+Paper 090 expressly does not do (its
+pp. 139-140). The theorem it proves
+is, by the authors' own emphasis, 'a
+special case of a more general result
+of Casselman, which holds for
+arbitrary parabolic subgroups of the
+group, not necessarily minimal. In
+this paper, however, we are interested
+only in the special case described
+above.' The general claim thus stood
+in 1998 exactly where Casselman had
+left it — asserted, unpublished —
+while its minimal case received a
+proof 'based on a different circle of
+ideas'. And the paper's footnote
+records a second road not taken here:
+'W. Schmid informed us that
+Casselman's Theorem also follows from
+his joint work with Kashiwara.' The
+scope limit is the paper's own, stated
+before its proof begins; the filings
+that later closed the general case
+(Paper 036, for linear groups) cite
+this remark, not the claim's author,
+for the minimal case.
+Source: Paper 090. NEW in Paper 090.
+
+
+===== 1.1.1/1.1.1/1.2.1016 =====
+Concept: the unpublished theorem's
+proof state in 1998 — the record
+Paper 090 leaves of its field. The
+comparison theorem at the centre of
+the cluster stood, when the remark
+was written, as 'Casselman,
+unpublished': a claim the field used,
+with no proof in print. The remark's
+two pages distribute its warrants.
+For the minimal globalization, three
+independent proofs stood or were
+announced: the authors' own, inside
+their 1993 n-homology theorem;
+Bratten's, in a more general form;
+and Bunke and Olbrich's, through the
+Schmid-Kashiwara D-module machinery.
+For the smooth globalization at a
+minimal parabolic, the remark itself
+supplies the missing leg, by transport
+between the completions (1.2.1011).
+And a fourth road — Schmid and
+Kashiwara's joint work, said to yield
+the theorem entire — stood as a
+footnote's report, not a text. A
+theorem's proof state is part of its
+content; this scroll files the state
+the remark documents, before the
+later filings (Papers 084 and 036)
+re-proved its pieces their own way.
+Source: Paper 090. NEW in Paper 090.
+
+

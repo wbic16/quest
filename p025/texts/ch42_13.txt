@@ -1,0 +1,74 @@
+# Paper 025 — the formal core: the kernel bound, the
+character theory, and the assembly
+
+THE NONTRIVIAL BOUND (sections 2.3 and 3; concepts
+1.2.350, 1.2.351, 1.2.352). Theorem 3.1 prices
+ker eta on V_{lambda,s} at (1 + ||lambda||)^{D-g-1} /
+d_lambda, for eta prepared by the noncommutative
+Weierstrass preparation (1.2.350) so that eta(t) is
+nonzero at every specialization; off the finite
+bad-weight set E, ker delta = ker eta. The proof runs
+in five steps (the paper's section 1.2.1): (I) the
+preparation itself; (II) the Lazard comparison and the
+central reduction, injective by affinoid Verma
+faithfulness, so eta_{lambda,s} is nonzero (1.2.351);
+(III) clearing p-powers, the reduction of theta lies in
+filtration degree at most d, independent of (lambda, s)
+(Lemma 3.28); (IV) Jacobson density turns the kernel's
+dimension, times d_lambda, into a difference of
+filtration pieces of R-bar_lambda (Proposition 3.29);
+(V) the Hilbert series of the graded ring, of Krull
+dimension D - g, prices each piece at
+(1 + ||lambda||)^{D-g-1} (1.2.352). Section 3.3
+assembles Theorem 1.1: E the union of the E(delta_i),
+finite; for s outside E both bounds hold.
+
+THE CHARACTER THEORY (section 4.1; concepts 1.2.353,
+1.2.354, 1.2.355, 1.2.356). L is the free Lie algebra
+on V modulo the one quadratic relation dual to the
+cup product (Corwin-Zehavi, cited), so L_n is pure of
+weight n and splits into the V_{lambda,n} with
+multiplicities m_n(lambda). Filip's character formula
+(1.2.353) gives chi_n on USp(2g) from chi_V; from it,
+the multiplicity bound (1.2.354) by orthogonality and
+the first-moment estimate, the Casimir second moment
+(1.2.355), and the growth b_n asymptotic to alpha^n / n
+with alpha = g + sqrt(g^2 - 1) (1.2.356). The proof of
+Theorem 1.4 splits the sum over lambda at
+||lambda|| = R sqrt(n): below the split, Theorem 1.1's
+nontrivial bound with the multiplicities costs
+b_n R^{D-1} / sqrt(n); above it, the trivial bound with
+Rankin's trick on the second moment costs b_n R^{-2};
+at R = n^{1/(2(D+1))} the two meet at
+b_n n^{-1/(D+1)}.
+
+THE ASSEMBLY (section 4.2; concepts 1.2.357, 1.2.358,
+1.2.344). The de Rham side is at least the sum of the
+b_k less g^n (1.2.357); the Selmer side, by the Euler
+characteristic formula, is the sum of dim H^2(L_k) plus
+the sum of dim L_k^-, the second of these the half-sum
+(1/2) sum b_k to main order (1.2.358). Since
+alpha > g, the de Rham side's main term is the full
+sum; the Selmer side's is the half-sum plus a term the
+power saving makes negligible; so the inequality (2)
+holds for all large n — Corollary 1.5, Kim's conjecture
+in the projective case, and with it the finiteness of
+the Chabauty-Kim loci and Mordell over Q through
+Chabauty-Kim.
+
+STATE MACHINES IN THIS PART. The weight specialization:
+states are the weights s in Z; at each state the central
+coordinate specializes to t_s = (1 + p^c)^s - 1 and the
+operator eta acts as eta(t_s) in Z_p[[H_c]]; the finite
+set E of bad weights is the set of states at which
+ker delta and ker eta part company, and outside E the
+machine's reading is the kernel bound. Stated in the
+paper (its Corollary 2.22 and section 3.3). The
+two-bound balance: states are the split radii R; below
+R sqrt(n) the nontrivial bound prices the pieces, above
+it the trivial bound and the second moment price the
+tail; the machine rests where the two costs meet, at
+R = n^{1/(2(D+1))}, and the resting cost is the
+exponent of Theorem 1.4. The paper runs the balance
+twice (its sections 1.2.2 and 4.1) without drawing it
+as a machine; the drawing is the house's. [inferred]

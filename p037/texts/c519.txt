@@ -1,0 +1,25 @@
+Concept: the RL feasibility index — one
+number per SciNet task for how practical
+it would be to train an AI system on that
+task by reinforcement learning. It takes
+three of the eight dimensions of the index
+of Moreira Tomei and Klein Teeselink
+(2026, arXiv:2605.02598), each scored 1 to
+10: verification (can success be checked
+automatically), simulability (is practice
+natively digital and cheap to replicate),
+feedback density (are signals continuous
+and per-step) — plus their physical gate,
+kept as a separate measure here, where the
+original sets a failing task to zero. The
+index is the first principal component of
+the three standardized scores (weights
+0.557, 0.532, 0.638; 79.2% of the
+variance), rescaled to mean 0, standard
+deviation 1 over the 7,262 tasks; its
+constants are released so it can be
+recomputed. Per subfield it is averaged
+over tasks weighted by hours per year. The
+documentation states what it is not: not a
+measure of AI use, nor of productivity.
+Source: Paper 037 (TASK_DIMENSIONS.md).

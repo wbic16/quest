@@ -1,0 +1,17 @@
+
+
+Concept: replay — re-training on text
+already decoded, Paper 031's strongest
+single lever. A window of earlier text is
+revisited for extra training passes; all of
+it is already known to the decoder, so
+replay spends computation, never bytes. In
+the piece's ablation the window's growth
+from 15M to 35M tokens cut the enwik9
+payload from 107.22 to 105.92 MB — 1.30 MB,
+1.21% — for about 40% more model FLOPs
+(7.45 x 10^19 to 1.04 x 10^20). Later
+predictions improve because the model has
+practised on the document it is in the
+middle of compressing. Source: Paper 031.
+NEW in Paper 031.

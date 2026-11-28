@@ -1,0 +1,54 @@
+
+
+# Paper 035 — the results, as claimed, and where the paper places itself
+
+THE RESULTS, AS THE PAPER REPORTS THEM.
+Theorem 1.1 (1.2.483): the maximum of the
+Airy_1 process over [0, N], centred at a_N
+and scaled at b_N, converges in law to the
+Gumbel distribution. Proposition 1.2
+(1.2.487): the fixed-interval tail expands
+to two terms, pi_T(M) = T rho(M) +
+rho(M)/(4M) + o(rho(M)/M), with the explicit
+signed remainder of the published form.
+Corollary 1.3 (1.2.490): touching blocks
+exceed together with probability about
+rho(M)/(4M), a conditional exceedance of
+about 1/(4M). Proposition 1.4 (1.2.491):
+separated blocks are priced by the action
+bound, summed to o(rho(M)) over its range.
+Proposition 4.3 (1.2.492): the mesoscopic
+range sums to o(rho(M)) as well. Together
+with the mixing input (1.2.493), these are
+the whole content of the theorem: a
+first-order law that was already known —
+M_N/(log N)^{2/3} -> gamma almost surely
+(Pu), with the almost-sure extrema laws of
+Basu and Bhattacharjee beside it — now
+carries its fluctuation law.
+
+THE SECOND ROUTE, AS THE PAPER RECORDS IT.
+Remark 5.3 sketches how the persistence
+estimates of Ferrari and Liu also imply
+Theorem 1.1: their bounds are uniform in the
+level, with beta(c) <= 0.46/7 bounding
+alpha_0 = 14 e^{-97 sqrt(3)/49} < 0.46. The
+tracker files the remark as the paper's:
+the theorem has two roads to it in the
+record, and this chapter's concepts file the
+road the paper itself builds — the direct
+local description of exceedances — because
+that road's instruments (1.2.487-1.2.488) are
+the filing's new ground.
+
+THE LIMITS THE PAPER STATES. Two, in its
+Section 1.5, filed here as the paper's own
+account of its edges. The separated-block
+estimate is an upper bound only: no matching
+asymptotic across growing gaps is proved
+(Q176). And the unit-interval maxima do not
+capture the joint local profile of the
+process near several extreme peaks (Q177).
+The tracker prices the claims as they stand:
+attributed, with no house receipt behind any
+of them this pass (53.1.3).

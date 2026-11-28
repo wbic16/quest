@@ -1,0 +1,27 @@
+Concept: the ELBO decomposition —
+Paper 102's reading of its own
+training bound (3.5): the expected
+ELBO of a hierarchical latent model
+splits into three named terms —
+expected reconstruction under the
+encoder's joint, minus the mutual
+information I_q(X; Z_0) the latent
+carries about the text, minus the
+KL from the aggregated posterior
+to the learned prior. Text
+modeling thereby separates into
+conditional reconstruction,
+information compression, and prior
+matching, each term a distinct
+job with a distinct owner: the
+decoder, the bottleneck, the flow
+prior. When encoder and decoder
+are fixed, prior learning reduces
+to minimizing that KL (3.6) — the
+form in which the paper states
+what its DiT is actually fitting.
+The same decomposition, restated
+for the joint text-image state,
+carries the multimodal extension
+of Section 5.5. Source: Paper 102.
+NEW in Paper 102.

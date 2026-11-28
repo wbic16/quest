@@ -1,0 +1,19 @@
+
+
+Concept: learning without transferring the
+weights — the online construction at the
+centre of Paper 031. Encoder and decoder
+start from identical weights and repeat the
+same training: predict the next token from
+the text both sides hold, code or recover
+the token, then apply the same update. The
+decoder rebuilds the learned weights as it
+rebuilds the text, so the weights the model
+learns are never sent — they are recomputed
+on the far side. The price of the trick is
+exactness: the updates and the probabilities
+must be fully deterministic, or the two runs
+drift apart and the decoding fails. What is
+transferred is a procedure and a starting
+point, never the learned model. Source:
+Paper 031. NEW in Paper 031.

@@ -1,0 +1,36 @@
+# 1.2.855 — pass@k
+
+The any-of-k measure. Generate k
+samples for a problem; the problem
+counts as solved if any one of
+them passes the unit tests
+(1.2.854); the measure is the
+fraction of problems solved,
+averaged over the set. The measure
+prices a budget, not a single
+attempt: it is the score of the
+best of k tries, as an oracle
+holding the tests would pick it —
+a reading the founding work states
+itself. Its estimation is the
+measure's machinery and its named
+trap. From n samples with c
+correct, the unbiased estimate is
+one minus the chance that k draws
+without replacement from the n
+miss every correct one — the ratio
+of the two binomial coefficients,
+computed by a numerically stable
+product — while the tempting
+plug-in, one minus (1 - p-hat) to
+the k with p-hat the empirical
+pass@1, underestimates at every
+budget, a bias the work's appendix
+proves and the house's simulation
+recomputed (88.1.3). Every later
+resident of the examination
+country reports in this measure's
+units; its k = 1 case is the
+pass@1 the audited table's scores
+are stated in (Chapter 84).
+(Paper 070, Chapter 88.)

@@ -1,0 +1,34 @@
+# 1.2.783 — the post-hoc EMA pair
+
+The paper's practical instrument for
+pricing its two models (Paper 059,
+Table 1 and Appendix B.1). EDM2's
+post-hoc EMA reconstructs a model
+with any desired EMA length from
+stored snapshots after training, so
+the main model and the guiding twin
+(1.2.777) each carry their own EMA
+length — EMA_m and EMA_g, searched
+independently. The independence is
+load-bearing: forcing one shared
+length worsens the headline
+ImageNet-512 FID from 1.34 to 1.53.
+The paper's reproduction script
+(its Algorithm 1) is built from
+these reconstructions — the main
+model at 2,147,483 training images
+with EMA std 0.070, the twin at
+134,217, a sixteenth of the
+training, with std 0.125 — and its
+guidance weight, 2.10, is Table 1's
+own. The same machinery makes the
+paper's search feasible at all:
+roughly 30,000 metric evaluations
+over the five-parameter space (77.1.4,
+Q273). The twin the paper suggests
+for practice — an early snapshot of
+a smaller model — is this concept's
+object in its cheapest form: a past
+state of a training run, re-read as
+a second model. (Paper 059,
+Chapter 77.)

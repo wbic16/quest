@@ -1,0 +1,27 @@
+Paper 046 (Chapter 64, LT-Tuning, read
+entire 2026-11-24) — CLUSTER AT
+EXTENDED, its seventh paper. Weihao
+Liu — the book's own Paper 038 lead
+author — Dehai Min and Lu Cheng ask
+what a latent trajectory's step should
+be made of, and build it from the
+trajectory itself: the previous hidden
+state fused with the model's own
+predictive distribution, inserted only
+where the model's confidence fails,
+aimed at the distribution mismatch
+that collapses latent tokens at scale.
+The J condition is weighed at 64.2.2
+and not crossed — the distribution is
+spent as material, not consulted for a
+verdict — and Q219 keeps the seam
+open. The house check stands at 64.1.3
+(101 checks, 95 exact, six tensions
+carried as caveats at 64.1.4, among
+them a results sentence whose figures
+match nothing the paper prints, and
+two baseline averages that miss their
+own cells). Author check #54 (64.1.6):
+no evidence found. Twelve concepts
+(1.2.623-1.2.634); NI 0.0189; no axis
+event.

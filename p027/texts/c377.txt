@@ -1,0 +1,32 @@
+
+Concept: Theorem 1.1 — a cone of entropy near 1 has
+a spherical link
+The paper's first theorem, as its statement reads:
+there exists epsilon(n) > 0 such that any regular
+cone C in R^{n+1}, n >= 2, with entropy lambda(C) <
+1 + epsilon(n) has its link L(C) diffeomorphic to
+S^{n-1}. The proof, in three steps: take the cone's
+unique expander (1.2.374). Step 1 — its second
+fundamental form is bounded by any prescribed kappa,
+for epsilon small: else a sequence of expanders with
+entropy tending to 1 and curvature somewhere at
+least kappa, translated so the bad point sits at
+the origin, converges by compactness and White
+regularity (1.2.375) to a flow of entropy exactly 1,
+a hyperplane, whose curvature is zero — the
+contradiction. Step 2 — the squared distance on the
+expander is strictly convex with one minimum
+(1.2.376). Step 3 — the Morse lemma carries the
+spherical level sets out to infinity, and the link
+is read off there. The wording stands as a question
+of the filing (Q137): the theorem's statement says
+diffeomorphic, while the abstract and Section 3's
+own statement and conclusion say a topological
+sphere. The hypothesis is the whole content: at
+larger entropy, links of other topologies exist.
+epsilon(n) is not effective — the proof is by
+contradiction and compactness, and no explicit value
+is computed (Q139). Filed as the paper's claim, on
+an attributed basis: nothing in it was recomputed
+by the house.
+Source: Paper 027. NEW in Paper 027.

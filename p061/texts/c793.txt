@@ -1,0 +1,19 @@
+# 1.2.793 — the context–token PMI
+
+The signal context-aware decoding
+(1.2.791) amplifies: the pointwise
+mutual information (1.3.377) between
+the context c and the candidate token
+y, given the query and the prefix —
+log p(y | c, x, y<t) − log p(y | x,
+y<t), the number of nats the context
+adds to the token. CAD's adjusted
+distribution is the with-context
+distribution times this ratio raised
+to α (1.2.794): a product of experts
+in which the second expert is the
+context's own contribution, isolated.
+A token the context does not change
+scores zero and is left alone — the
+root of the independence cancellation
+(1.2.795). (Paper 061, Chapter 79.)

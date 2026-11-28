@@ -1,0 +1,22 @@
+Concept: contrastive decoding. A decoding
+rule (Li et al. 2023): take a strong
+predictor's distribution and a weaker,
+aligned reference's, and move the choice
+away from the reference — in logit form,
+z' = z_s + w(z_s - z_w) — so what the
+strong predictor knows that the weak one
+does not is amplified. The reference must
+be aligned: the same vocabulary, the same
+task, the same kinds of errors made more
+strongly. The known ways of getting one
+all cost something: a second, smaller
+model; a perturbed prompt (context-aware
+decoding); an intermediate layer of the
+same dense model (DoLa). Kin in diffusion
+models: classifier-free guidance and
+autoguidance, which contrast a model
+against a degraded version of itself.
+Paper 038's move is to find the pair
+inside one recurrent trajectory (1.2.526).
+Source: Paper 038 (the lineage as the
+paper states it).

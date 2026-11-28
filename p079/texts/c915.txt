@@ -1,0 +1,32 @@
+# 1.2.915 — the negative diagonal
+
+Parcae's stability device: the loop's
+transition matrix is never learned in
+its discrete form. A continuous matrix
+A is parameterized as a negative
+diagonal, Diag(−exp(log_A)) — every
+eigenvalue negative by construction —
+and discretized under zero-order hold
+with a learned per-dimension step Δ,
+Ā = exp(ΔA), so the spectral norm
+ρ(Ā) < 1 holds at every point of
+training, as a property of the
+parameterization and not as an outcome
+to be hoped for; the injection B̄ = ΔB
+is discretized by Euler and left free.
+Stability moves out of the optimizer's
+luck and the normalizer's patch — the
+sandwich normalization the family
+inherited (Chapter 66) is dropped as
+unnecessary — and into the form of the
+parameters themselves. The work's
+receipt is its learning-rate table:
+the unconstrained baseline converges
+at one learning rate in five, the
+residual-normalized model at two, the
+spectrally constrained model at all
+five. The diagonal is the cheap case,
+chosen because negativity is trivial
+to enforce there; the framework admits
+fuller matrices, which the work leaves
+unexplored. (Paper 079, Chapter 97.)

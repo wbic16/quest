@@ -1,0 +1,22 @@
+# 1.2.731 — the noisy half
+
+The filing's bound on where a contrast
+may look: candidate layers are
+restricted to the first half of depth,
+on the ground that the subtractable
+noise lives there — past the midpoint
+the readouts have largely separated
+signal from noise already, so a deep
+contrast subtracts signal and pays for
+it. The paper tests the bound rather
+than assuming it: searching the latter
+half instead collapses the gain (on
+its arithmetic task, to below plain
+decoding), and the predictor's own
+choices thin out as depth grows. The
+bound also halves the classifier's
+work (1.2.727): eighteen classes
+instead of thirty-four. A search bound
+stated as a claim about where noise
+lives, and kept because the
+measurement agreed.

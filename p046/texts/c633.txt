@@ -1,0 +1,23 @@
+Concept: the embedding-bridge
+adapter. Paper 046's explicit crossing
+of the distribution mismatch (1.2.630)
+for models whose input and output
+embeddings are untied: a lightweight
+two-layer module — a down-projection,
+a GELU, an up-projection back to the
+embedding dimension (hidden width
+1024 at 8B) — applied to the hidden
+state before it enters the fusion,
+trained jointly with the model in the
+curriculum's second and third stages.
+The tied-embedding 1B and 3B models
+carry none. At 8B it is worth +1.5
+average points over the fused model
+without it (68.8 to 70.3), the largest
+single-benchmark gains on MultiArith
+and SVAMP — the paper's evidence that
+where the two spaces are farthest
+apart, an explicit projection beats a
+blend alone. Builds on 1.2.624 and
+1.2.630. Source: Paper 046, Sections
+5.1, 5.3 and C.3.

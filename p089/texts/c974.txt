@@ -1,0 +1,41 @@
+# 1.2.974 — Schwartz functions on a Nash manifold
+
+For an affine Nash manifold M and a
+Nash vector bundle E over it, a
+smooth section phi of E is Schwartz
+when Dphi is bounded for every Nash
+differential operator D on E
+(Definition 4.1.1); S(M, E) carries
+the Frechet topology of the
+seminorms sup norm of Dphi, and is a
+Frechet space (Corollary 4.1.2). The
+test may be run on algebraic
+operators alone: if M is embedded
+closed in affine space and E is
+trivialized, boundedness under the
+algebraic differential operators of
+the embedding already gives Schwartz
+(Proposition 4.1.1) — so for affine
+space the space so defined is the
+classical Schwartz space (Corollary
+4.1.3). For an abstract Nash
+manifold the definition is glued:
+over a finite trivialization cover,
+S(M, E) is the image of the direct
+sum of the local Schwartz spaces
+under summation (Definition 5.1.2),
+and the result does not depend on
+the cover. For compact M the three
+classical spaces coincide:
+S(M, E) = T(M, E) = C^infty(M, E)
+(Theorem 5.3.1). The space is the
+theory's ground floor: tempered
+functions act on it by
+multiplication (1.2.975), its dual
+side carries the generalized
+functions (1.2.976), and Paper 085's
+Schwartz sections of tempered
+bundles are its descendant
+construction, built from linear
+families up. (Paper 087, Chapter
+105.)

@@ -1,0 +1,38 @@
+Paper 055's machines (Chapter 73): the
+two-stage gate-training machine
+[stated] — Stage I trains gates and
+model JOINTLY under expected loss
+minus beta times entropy, the
+distribution held BROAD; Stage II
+trains the gates ALONE against
+targets from the model's own detached
+losses, the distribution SHARPENED.
+Its named gaps: no transition back to
+broadening, and no audit of the
+targets. The staged pipeline with its
+stability governor [stated] — WARMUP
+to a first STABLE phase at eight
+steps; INSTABILITY presents; the
+governor CUTS steps to four, RAISES
+the batch, HALVES the KL coefficient;
+the trunk SPLITS, kept and upcycled;
+each branch runs STABLE, ANNEALING,
+LONGCT and MID-TRAINING to SFT. Its
+named gaps: the governor is the
+authors' hand, fired by observation,
+not by a threshold state; and the
+retired eight-step configuration is
+never revisited at the larger size.
+The inference depth machine [stated]
+— a token ENTERS the loop, the gate
+READS, the CDF ACCUMULATES, the token
+EXITS at the threshold or FALLS BACK
+to the maximum step, its past served
+in decoding from the last step's
+cache alone. Its named gaps: the
+threshold is set outside the machine,
+and an early-exited token cannot be
+deepened within the run. Home:
+73.1.2; concepts 1.2.735, 1.2.736,
+1.2.737, 1.2.738, 1.2.744, 1.2.745.
+[all three stated]

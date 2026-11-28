@@ -1,0 +1,40 @@
+# 1.2.1004 — Whittaker vectors for smooth principal series
+
+The work's first main theorem
+(Section 6). Let eta be a
+nondegenerate character of N and
+sigma an irreducible finite-dimensional
+representation of MA, and consider the
+Whittaker vectors of the smooth
+principal series: the eta-coinvariant
+functionals on the dual,
+H_0(n, Ind^infty(sigma)' tensor
+C_eta). Theorem 6.1: the space is
+zero if eta is not purely imaginary,
+and of dimension exactly dim_C(sigma)
+if eta is purely imaginary. Theorem
+6.2 is its cohomological form: for
+purely imaginary eta the higher
+cohomology H^p(n, Ind^infty(sigma)'
+tensor C_eta) vanishes for p > 0,
+and H^0 is the space of 6.1. The
+proof is the book's machinery working
+as designed: the Bruhat filtration of
+1.2.1000 reduces the computation to
+the graded pieces of 1.2.1001; the
+engine of 1.2.1002 and its dual
+1.2.1003 kill every piece but the
+open cell's; and on the open cell the
+one-dimensional homology of 1.2.1003,
+tensored with the fibre of sigma,
+gives the count. Kostant's algebraic
+theorem counted |W| Whittaker
+functionals for Harish-Chandra
+modules; the smooth category counts
+one per fibre dimension — the
+difference is the growth condition,
+and it is this theorem the citing
+cluster spends, through Paper 086's
+summary, as the determination of the
+Whittaker model's dimension.
+(Paper 089, Chapter 107.)

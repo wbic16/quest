@@ -1,0 +1,17 @@
+Concept: The growth of the graded pieces — Proposition
+4.5, alpha to the n over n
+Proposition 4.5: b_n is asymptotic to alpha^n / n, with
+alpha = g + sqrt(g^2 - 1) — the ratio tends to 1, in the
+paper's notation of its Notation 4.4. Two facts inside
+the one line carry the end of the proof of 1.2.344.
+First, alpha > g: the main term, the sum of the b_k for
+k up to n, outgrows the g^n that the de Rham filtration
+costs in 1.2.357. Second, the discount 1/n is the
+free-Lie-algebra discount, the Moebius inversion inside
+Filip's formula (1.2.353) made visible as a growth rate.
+The genus-1 boundary is the paper's own check (Remark
+4.6): for an elliptic curve alpha = 1 and b_n = 0 for
+n at least 2 — the growth collapses entirely, as it
+must, since genus at least 2 is exactly where the
+Chabauty-Kim method of this paper lives.
+Source: Paper 025. NEW in Paper 025.

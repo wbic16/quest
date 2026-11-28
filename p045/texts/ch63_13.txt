@@ -1,0 +1,45 @@
+THE HOUSE CHECK (charter rule 10: check
+the work, not the reputation). The
+paper's printed arithmetic was
+recomputed from its printed tables by
+script — thirty checks, the script and
+its run record kept with the taking-in.
+Twenty-five pass exactly. Table 1: nine
+of its ten row averages recompute to
+within rounding tolerance of the printed
+cells; LaDiR's 41.8 is the table's best
+average; the claim that stage 2 improves
+every benchmark holds in all seven cells
+of the ablation row; Table 4's five
+latent prediction objectives stand in
+the printed monotone order with flow
+matching best, as the text implies.
+Table 2 and Section 4.2: the CD-4 claims
+recompute exact — Pass@1 ahead of LLaMA
+8B SFT by 29.9 ('more than 25 points')
+and of LLaDA 8B SFT by 25.4 ('over 20
+points'), the best Pass@100 in the
+table; the CD-5 claims exact — Pass@1
+ahead by 29.6 ('nearly 30 points'),
+Pass@100 by 59.8 ('over 30 points'), the
+highest diversity. Table 3's refinement
+trace was verified equation by equation:
+the ground-truth line is arithmetically
+exact; the final decode equals it; of
+the trace's eighteen printed equations
+exactly one is arithmetically wrong —
+54-25 printed as 28 at t = 0.7 — the
+model's own mid-refinement error, which
+the table exists to exhibit and which
+the path has corrected by t = 0.25.
+Five checks fail, none of them a claim
+the filing must refuse: the ablation
+row's printed average against its own
+cells; the abstract's Countdown headline
+under the same-backbone reading; the
+'2%' of Section 4.1 under the points
+reading; the CD-4 diversity margin
+against its own 'over two points'; and
+the adaptive-compute prose totals
+against each other. All five are carried
+as caveats at 63.1.4; no False is filed.

@@ -1,0 +1,52 @@
+# 1.2.868 — the worked examination
+
+GSM8K: an examination whose key
+is worked, not bare. Eight
+thousand five hundred grade-school
+mathematics problems — 7,500 for
+training, 1,000 for test — each
+written by a contracted human
+problem-writer working from a
+published instruction set: at
+least two calculation steps, a
+single final answer, and a
+solution written out in natural
+language with its calculator
+annotations in line (1.2.874),
+two to eight lines long. The
+country's other keys give the
+answer and nothing else — a number
+to match (1.2.702), a proof to
+check — and this one publishes the
+working as part of the key, so the
+table trains and judges two things
+at once: generators are finetuned
+on the workings, and verifiers are
+trained on labels the workings'
+answers determine (1.2.872). Its
+scale is the point the work is
+built on: the smaller tables it
+succeeds — a few hundred problems
+each, transcribed from exercises
+or scraped from the web — could
+not support training at all, and
+the work prices the difference
+directly, sweeping the table's
+own size from 175 problems to the
+full set and finding performance
+climbing log-linearly with it,
+extrapolated — the work's own word
+is naively — to a 10^16-parameter
+model before eighty percent
+solve rates. The key is not
+spotless: a hand audit of fifty
+held-out problems finds two whose
+own solutions are wrong, and
+disagreements on 1.7 percent of
+problems, carried as caveats at
+90.1.4. What the table costs the
+country is named at 1.2.873: a
+generator trained on these
+workings grows accurate and
+narrow together. (Paper 072,
+Chapter 90.)

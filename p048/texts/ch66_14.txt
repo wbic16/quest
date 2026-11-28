@@ -1,0 +1,77 @@
+# 66.1.4 — Caveats and the state of the text
+
+Three tensions, all caveats; no False
+is filed, and no claim of the filing's
+rests on a tensioned figure.
+
+(i) THE LEARNING RATE IS PRINTED
+THREE WAYS. Section 4.1 states the
+training optimizer's rate as
+eta = 5 x 10^-4. Section 4.3's run
+history states Bad Run 1's peak as
+4 x 10^-4 and the main run's peak,
+after the drop that fixed it, as
+4 x 10^-5. The three values are
+pairwise distinct: Section 4.1's
+figure is neither run's, and the
+filing cannot say which rate the main
+run actually trained at. The concepts
+carry no learning rate; the run's
+existence and scale are not in
+question — only its printed constant
+is double-booked.
+
+(ii) THE APPENDIX'S FLEET TOTALS
+CARRY A UNIT 10^3 TOO LARGE. Appendix
+A.2 prints the fleet's throughput as
+'262 exaFLOP' in the fastest segment
+and '212 exaFLOP' in the slowest. The
+numbers are exactly the PFLOP/s
+values — 4096 devices at 64 and 52
+TFLOP/s make 262,144 and 212,992
+TFLOP/s — and the same sentence's
+per-device range and AFU percentages
+recompute exactly (66.1.3). As
+exaFLOP/s the true figures would be
+0.262 and 0.213. The numbers stand;
+the unit word does not.
+
+(iii) SECTION 6.1's 'STANDARD' SCORE
+MATCHES NO BASELINE ROW OF ITS OWN
+TABLE. The prose compares the
+early-exit score against 'standard:
+5.63' on MT-Bench, but Table 6's
+fixed-depth rows print 5.662 at 32
+iterations and 5.693 at 64; 5.63 is
+the table's stride-8 cache row,
+5.631. The gap is inside the table's
+own standard errors and the exit's
+standing (5.562, prose 5.56, exact)
+does not rest on it; which baseline
+the prose meant, the filing does not
+decide.
+
+THE STATE OF THE TEXT. The version
+filed is v1 (7 February 2025),
+fetched entire from arXiv as HTML and
+read entire (Sections 1-10,
+references, Appendices A-C). The
+listing carries a v2 of 17 February
+2025; the filing does not read it,
+and nothing here rules on what it
+changes. The work later appears in
+the NeurIPS 2025 proceedings. Two
+figures in the pass's own working
+text are extraction artifacts of the
+stripped text layer, verified against
+the source's markup and not the
+paper's: the '88' real layers of
+Section 3.2 (the markup reads 8) and
+Figure 7's '88 recurrences' for
+HellaSwag (the markup reads 8). The
+paper's data mixture is listed but
+not ablated, by its own account; its
+benchmarks are zero-shot harness
+numbers, and its emergent-geometry
+claims (1.2.657) are PCA observations
+the paper itself leaves unexplained.

@@ -1,0 +1,19 @@
+# 1.2.753 — DoLa-static
+
+The ablation that fixes one premature
+layer for the whole generation,
+chosen by validation, instead of
+re-choosing at every token. It needs
+no divergence computation and runs at
+the baseline's speed, and it is the
+method's own control for what the
+dynamic choice buys: on the
+multiple-choice tables it beats the
+dynamic method more often than not,
+while on chain-of-thought reasoning
+the dynamic method wins nearly every
+cell. The static variant is therefore
+both a cheaper instrument and an
+embarrassment the paper reports
+without resolving. (Paper 056,
+Chapter 74.)

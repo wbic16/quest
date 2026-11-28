@@ -1,0 +1,22 @@
+Concept: the researcher census — SciNet's
+count of the researchers themselves:
+researchers active in 2020 with at least
+five papers, worldwide and in each of 223
+countries, for all of research and for
+every cell of the taxonomy (1.2.510).
+Built from OpenAlex (January 2026
+snapshot): 10.84 million researchers meet
+the activity rule; a language model
+(Claude Haiku 5.5) read up to 40 papers
+nearest 2020 for a sample of 746,517 of
+them, drawn separately in each country,
+and named the one subfield each works in;
+the counts are estimated from that sample
+and carry standard errors. The released
+file holds 43,458 rows. It is the
+denominator of the whole release: the
+ratings' relevance scale (1.2.515) prices
+tasks per hundred of these researchers,
+and the site's geography counts AI papers
+against them. Source: Paper 037 (README.md,
+researchers.csv).

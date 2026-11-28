@@ -1,0 +1,23 @@
+before transferred (attempt 1)
+after transferred (attempt 1)
+binary: /home/wbic16/tluf-solver-build/target/release/tluf-solver
+305503c4d7954f3519ed9806a193567ec16068c39fb90d9b475f4c9382e9acb1  /home/wbic16/r50-before.phext
+c499e54c857c601fd10de2a7f9db9bebc9ab8a15ba410d501c04442f851bf1a6  /home/wbic16/r50-after.phext
+=== CHECK (restructured) ===
+mode: check
+input: /home/wbic16/r50-after.phext (5716358 bytes, xxh64 77894e5fde68117a)
+scrolls: 2408
+registry: section 1.1.1/1.1.1/1.4. — 2402 listed entries + 6 section pages (True/stipulation by self-entry)
+counts: True 666 (stipulation 454, verified 212); False 2 (refuted 2); Unknown 1733 (attributed 1570, open 85, synthesis 76, estimate 2); Fiction 7 (construction 7)
+verdict: ACCURATE
+assumptions: none
+check exit: 0
+=== PRESERVE (restructure) ===
+mode: preserve
+before: /home/wbic16/r50-before.phext (5702903 bytes, xxh64 fa3eda36abbe090e) — 2408 scrolls, 2408 entries; counts: True 666 (stipulation 454, verified 212); False 2 (refuted 2); Unknown 1733 (attributed 1570, open 85, synthesis 76, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/r50-after.phext (5716358 bytes, xxh64 77894e5fde68117a) — 2408 scrolls, 2408 entries; counts: True 666 (stipulation 454, verified 212); False 2 (refuted 2); Unknown 1733 (attributed 1570, open 85, synthesis 76, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 0 additions, 0 legal transitions, 2408 unchanged
+verdict: ACCURATE
+assumptions: none
+preserve exit: 0

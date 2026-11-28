@@ -1,0 +1,70 @@
+# Chapter 94 — Paper 076: Universal Transformers (Dehghani et al.)
+
+THE DELTA. Six concepts
+(1.2.896-1.2.901), one held
+concept revised (1.2.523), no
+foundation laid, no word coined:
+CLUSTER AT EXTENDED — its
+twentieth paper, and the
+cluster's founding ancestor
+arriving after its descendants,
+as contrastive decoding's
+founding arrived at Chapter 85
+and the HumanEval table's at
+Chapter 88. The work takes the
+Transformer — a fixed stack of
+distinct layers — and makes it
+recurrent over depth instead of
+over positions: one block,
+self-attention and transition
+together, its weights tied
+across every step, revising all
+positions' representations in
+parallel, step after step. It is
+the construction the looped
+Transformer (1.2.523) has named
+as its lineage head since Paper
+038; that scroll is revised in
+place at this filing to stand on
+its source. What the ancestor
+adds in its own pages: halting
+spent per position (1.2.896),
+so the run's depth becomes a
+field over the sequence; the
+ponder time (1.2.897), the spent
+depth read back as a difficulty
+measure; the coordinate that
+tells the shared block which
+revision it is computing
+(1.2.898); the remainder-weighted
+state (1.2.899) that a halted
+position contributes; the claim
+that scalable depth buys
+computational universality
+(1.2.900); and the sharpening of
+attention across steps onto the
+facts a question needs
+(1.2.901). Its results run from
+the small to the large: on bAbI
+its error is near zero where
+the Transformer's is a fifth of
+the table; on LAMBADA it takes
+the state of the art; on the
+algorithmic tasks it trains at
+length forty and answers at
+four hundred; and on WMT14
+English-German it beats the
+Transformer by 0.9 BLEU — in a
+configuration without the
+halting that headlines its
+smaller tasks (94.1.4). Cluster
+J weighed a twenty-third time
+and not joined (94.2.2). Four
+authors are new to the book;
+one, Kaiser, returns from
+Papers 070 and 072. The filing
+carries the count to 901
+canonical concepts, across the
+900 line Pass #41 set — a
+restructuring falls due, and
+runs as its own pass.

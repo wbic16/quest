@@ -1,0 +1,24 @@
+# 1.2.760 — the automatic scoring pipeline
+
+The grader the benchmark ships, as
+Algorithm 1 of its appendix:
+preprocess both answers; accept an
+exact match at once; compare
+intervals and tuples elementwise;
+compare numbers within the problem's
+tolerance (1e-8 by default, hand-set
+where physics requires, the value
+riding in the artifact's error field
+on 346 rows); normalize equations by
+moving all terms to one side and
+dividing through; and test
+expressions by simplifying their
+difference toward zero in SymPy. The
+pipeline is the measure's moving
+part — the piece of the instrument
+that acts — and the paper files its
+limits itself: precisions set by
+hand, expression equalities it
+cannot decide, a named error class
+(1.2.768) for the correct answers it
+marks wrong. (Paper 057, Chapter 75.)

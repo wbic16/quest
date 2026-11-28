@@ -1,0 +1,65 @@
+# 95.1.4 — Caveats
+
+Appendix F describes the human
+evaluation as "the exact same
+task as is given to the models"
+and, in the same breath, gives
+the workers five endings to
+choose among; the models' task,
+stated at Section 5, is four-way.
+One of the appendix's two
+sentences misdescribes the
+evaluation it documents (Q344).
+
+One cell of Table 1 stands
+outside its own column's
+arithmetic: the LSTM+ELMo
+validation overall prints 31.7
+while its in-domain and zero-shot
+parts (33.2 and 30.4) average
+31.8 — a tenth of a point below
+both the split mean and the
+source-weighted mean, where every
+other checked row closes within
+half a grain (95.1.3).
+
+Figure 5's caption and Section
+4.2's text disagree in grain
+about the one-sentence filter:
+the caption has the lengths
+converging "to random, ~40%, and
+~50%", the text gives the
+one-sentence case as 35% when it
+converges, "slightly higher than
+random". The two-sentence choice
+is unaffected; the convergence
+criterion itself is nowhere
+stated (Q345).
+
+Section 5's sentence that GPT
+"outperforms BERT on WikiHow"
+holds on the printed table only
+against BERT-Base (37.7 test);
+against BERT-Large, the work's
+headline model, GPT trails on
+WikiHow on both folds (39.8 and
+40.5 against 42.9 and 45.0), as
+it does on ActivityNet — where
+the same sentence says the
+reverse is true.
+
+The human headline (95.6%)
+rests on 200 examples per source
+per validator count (Appendix
+F), combined by majority vote;
+the per-worker accuracy behind
+the vote is not printed.
+
+The billion-GPU-hours estimate
+is an extrapolation of a
+log-linear fit, not a
+measurement; its printed form is
+a straight line drawn through
+the era's models' scores and
+extended to the human line
+(Q346).

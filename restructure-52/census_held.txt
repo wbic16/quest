@@ -1,0 +1,290 @@
+===== 1.2.481 (790 chars) =====
+Concept: the Airy_1 process — the object of
+Paper 035. A stationary random process
+A_1(x), indexed by a real line, arising as
+the universal spatial limit of flat-initial
+growth in the KPZ class (Sasamoto's
+construction): at each point its one-point
+law is the GOE Tracy-Widom law, in the form
+P{A_1(0) <= s} = F_1(2s). The process is the
+flat counterpart of the curved Airy_2
+process: where Airy_2 prices a droplet's
+edge, Airy_1 prices a flat front's height
+profile, held statistically the same at
+every point and joined across points by a
+covariance that dies cubically in the
+distance (1.2.492). Everything in Paper 035
+is a statement about this process's extremes
+— what its highest point over a long stretch
+does, and how the high points conspire.
+Source: Paper 035. NEW in Paper 035.
+
+===== 1.2.483 (1022 chars) =====
+Concept: the Gumbel limit theorem — Theorem
+1.1 of Paper 035, the paper's centre. With
+the centering a_N (1.2.484) and the scale
+b_N (1.2.485) as filed there, the maximum
+M_N (1.2.482) of the Airy_1 process obeys
+P{(M_N - a_N)/b_N <= z} -> exp(-e^{-z}) as
+N grows: centred and scaled, the maximum
+converges in law to the Gumbel distribution
+(1.3.352) — the same limit law that governs
+maxima of independent light-tailed draws,
+reached here for a strongly dependent
+process whose dependence must first be
+proved harmless at the extreme scale. The
+theorem is assembled by the big-block /
+small-block machine (1.2.494) from the
+fixed-interval tail (1.2.486), its two-term
+expansion (1.2.487), and the anti-clustering
+bounds (1.2.490-1.2.492). A second route to
+the same theorem, through the persistence
+estimates of Ferrari and Liu, is sketched in
+the paper's Remark 5.3; the paper's own
+proof is the classical extreme-value route,
+built directly on the local description of
+exceedances. Source: Paper 035. NEW in
+Paper 035.
+
+===== 1.2.492 (966 chars) =====
+Concept: mesoscopic anti-clustering —
+Proposition 4.3 of Paper 035. Across the
+middle range of gaps, from about
+chi sqrt(2M) out to R_M of order sqrt(M),
+the summed joint exceedance probability is
+still o(rho(M)). The method changes with
+the range: each unit interval is meshed at
+size h_M = M^{-4}; an oscillation event, on
+which the process moves too much inside one
+mesh cell, has probability at most
+C M^4 e^{-cM^2}; off that event, an
+exceedance of the interval forces a mesh
+point above M-1; and pairs of mesh points
+are priced by Newman's inequality, using
+the association of A_1, together with the
+covariance law Cov(A_1(0), A_1(d)) =
+exp{-(4/3 + o(1)) d^3}. The range closes
+because of the cutoff: chi^3 > 1/2 makes
+(4/3)(chi sqrt(2M))^3 = 2 chi^3
+kappa M^{3/2} beat the tail exponent
+kappa M^{3/2} — the covariance dies faster
+than the tail is rare, exactly past the
+point where the two-interval bound
+(1.2.491) stops. Source: Paper 035. NEW in
+Paper 035.
+
+===== 1.2.495 (956 chars) =====
+Concept: Casselman's comparison theorem — the
+object of Paper 036. Theorem 1.1 of Paper
+036, with its cohomological form (Corollary
+1.2). For a standard parabolic Q = LU of a
+real linear reductive group G (1.2.497) and
+every Casselman-Wallach representation pi of
+G (1.2.496), the inclusion of the Harish-
+Chandra module pi_K (1.2.499) induces, for
+every i >= 0, a topological L-equivariant
+isomorphism H_i(u, pi_K)^infinity -> H_i(u,
+pi): the smooth completion (1.2.500) of the
+algebraic side's Lie algebra homology
+(1.2.498) IS the smooth side's homology. In
+particular every differential of the
+Chevalley-Eilenberg complex C.(u, pi) has
+closed image and the homology is a Casselman-
+Wallach representation of L. This is the
+conjecture Casselman stated for parabolic
+subgroups, proved here for real LINEAR
+reductive groups; the minimal-parabolic case
+was the prior held result of the field
+(Hecht-Taylor; Li-Liu-Yu).
+Source: Paper 036. NEW in Paper 036.
+
+===== 1.2.507 (938 chars) =====
+Concept: the Casselman-Jacquet functor —
+algebraic CJ_U and smooth CJ_U^infinity — the
+object of Paper 036. The completion functors
+at the proof's centre. For a Harish-Chandra
+module V, CJ_U(V) = lim<-_k V / u^k V, its
+u-adic completion; for a Casselman-Wallach
+representation pi, CJ_U^infinity(pi) =
+lim<-_k pi / closure(u^k pi), with the
+inverse-limit topology, and q_pi : pi ->
+CJ_U^infinity(pi) the canonical surjection.
+The comparison chain (1.3) of the paper runs
+through them: homology passes from V to its
+completion E = CJ_U(V), E is globalized by
+total weights (Section 2.2 — complete
+modules, their generalized central-weight
+decomposition, and globalization assembled
+weight by weight), and Theorem 5.1 shows q_pi
+induces isomorphisms on u-homology. Filed
+under the instrument rule: the functor is
+used at three distinct points of the chain
+and again in Section 6.2 for the Bruhat
+pieces.
+Source: Paper 036. NEW in Paper 036.
+
+===== 1.2.935 (914 chars) =====
+# 1.2.935 — The Artin-Rees lemma for Casselman-Wallach representations
+
+Lemma 14.2, with its yield Theorem
+1.6 (Theorem 14.3 and Corollary
+14.4): on the Casselman-Wallach
+category, both Casselman-Jacquet
+functors (1.2.931) send short exact
+sequences to strict short exact
+sequences. The lemma is the
+closure-form Artin-Rees property
+for Casselman-Wallach
+representations, proved by transfer:
+the Artin-Rees lemma for
+(g,K)-modules (Lemma 14.1, the
+classical property of commutative
+algebra carried to the enveloping
+algebra) passes through
+Casselman-Wallach globalization
+(1.2.500) to the smooth side. The
+work is plain about the boundary:
+no Artin-Rees lemma is available
+for Rep^{infty,F} in general
+(Remark 1.5) — which is why Part I's
+stability theory runs on seminorms
+(1.2.933) instead, and why
+exactness is a theorem of the
+Casselman-Wallach country, not of
+the whole Frechet one. (Paper 082,
+Chapter 100.)
+
+===== 1.2.947 (1553 chars) =====
+# 1.2.947 — Casselman's comparison theorem at the minimal parabolic
+
+Theorem 5.2 of the work, with Theorem
+5.1 as its principal-series case. Let P
+be a minimal parabolic subgroup of a
+real linear reductive group G, n its
+nilradical, and V an admissible finitely
+generated moderate growth smooth
+Frechet representation of G. Then the
+inclusion V_K -> V induces isomorphisms
+H_i(n, V_K) = H_i(n, V) for every i >=
+0, and the inclusion V' -> V_K^*
+induces isomorphisms H^i(n, V') =
+H^i(n, V_K^*) for every i >= 0: the
+nilradical homology of the smooth
+representation is already computed by
+its Harish-Chandra module, with no
+completion taken on either side. This
+is the minimal-parabolic case of the
+comparison (1.2.495) — the case 1.2.495's
+own closing clause names as the field's
+prior held result, '(Hecht-Taylor;
+Li-Liu-Yu)' — filed here at its source,
+five years before the general case. Its
+proof is the filing's spine: duality
+identifies the homological and
+cohomological forms ([8, Lemma 5.11]);
+Hecht-Taylor's reduction ([12,
+Proposition 3]) and a resolution by
+principal series bring the general V
+down to I(sigma); and there the
+two-filtration descent (1.2.952),
+the Jacquet module's exactness
+(1.2.950) and its regular-density form
+(1.2.951) reduce the theorem to the
+scalar comparison on a nilpotent
+homogeneous space (1.2.953). The proof
+uses distribution theory alone — none
+of the D-module machinery of the
+minimal-globalization proofs ([11],
+[5], [4]) — and the authors say so:
+'more elementary and much easier'.
+(Paper 084, Chapter 102.)
+
+===== 1.2.1008 (893 chars) =====
+Concept: Casselman's comparison theorem
+at a minimal parabolic — Theorem 1 of
+Paper 090, stated there as Casselman's,
+unpublished. For a Harish-Chandra
+module M (1.2.499) of an admissible
+representation of a connected
+semisimple real Lie group with finite
+center, u the nilradical of a minimal
+parabolic subgroup, and the smooth
+globalization of M (1.2.1009): for
+each p, the map on u-homology from M
+to its smooth globalization is an
+isomorphism. In particular the smooth
+side's homology groups are finite
+dimensional. The statement is the
+minimal-parabolic case of Casselman's
+general claim for arbitrary parabolic
+subgroups, which the paper expressly
+sets aside; Paper 036 (1.2.495) proves
+the theorem for real linear reductive
+groups. This scroll files the minimal
+case in the form the field held it
+first, and on the paper that carried
+it into print.
+Source: Paper 090. NEW in Paper 090.
+
+===== 1.2.1012 (896 chars) =====
+Concept: the principal-series
+reduction — Proposition 3 of Paper
+090. It is enough to prove the
+reduction's isomorphism (1.2.1011) in
+the case of a principal series
+representation. The proof, as far as
+the held text runs: each Harish-
+Chandra module M can be embedded into
+a generalized principal series module
+(1.2.1013); continuing, one gets a
+resolution of M by generalized
+principal series modules; by exactness
+of the minimal and smooth
+globalization functors (1.2.1009), the
+resolutions transport to both
+completions, and the isomorphism for
+M follows from the isomorphism for
+the resolution's terms. Paper 084
+recalls the proof entire and names
+its embedding step as Casselman's
+subrepresentation theorem; Chapter 54
+spends the proposition itself inside
+its proof of its Theorem 5.1. The
+held text stops inside this proof,
+at the resolutions sentence.
+Source: Paper 090. NEW in Paper 090.
+
+===== 1.2.1047 (1092 chars) =====
+Concept: the Jacquet module of an
+admissible (g, K)-module — the engine
+of Paper 094's Chapter 4 (its section
+4.1, 'The Jacquet module of an
+admissible (g, K)-module'). For a
+parabolic with nilradical n, the
+module's Jacquet module is its
+coinvariants under n — the quotient
+by the closure of n's action — the
+construction that passes from a
+representation of G to a
+representation of the Levi factor,
+along which asymptotics are read. The
+book builds its fourth chapter on the
+functor: section 4.2 is 'Three
+applications of the Jacquet module',
+and the chapter's remaining sections
+run the asymptotic theory of matrix
+coefficients off it (1.2.1049). The
+functor is the ancestor of the
+cluster's working objects: the
+Casselman-Jacquet functors of 1.2.505
+are its topological completion, and
+the generalized Jacquet modules of
+1.2.962 its twisted generalization —
+each filed from its own paper; this
+scroll files the construction at the
+book where the citing chain's ground
+form stands. Filed from the printed
+contents; the section's own text is
+not held.
+Source: Paper 094. NEW in Paper 094.
+

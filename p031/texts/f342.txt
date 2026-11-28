@@ -1,0 +1,20 @@
+
+
+Foundation: arithmetic coding A way of
+turning probabilities into bits. Keep an
+interval, starting at the whole stretch from
+0 to 1. For each token, cut the interval
+into pieces proportional to the probabilities
+the model gives the possible next tokens,
+and keep the piece of the token that
+actually comes. The interval narrows at
+every step; the compressed text is any
+number inside the final interval, and the
+decoder — given the same probabilities —
+retraces the same cuts to recover the
+tokens. A likely token keeps a wide piece
+and costs few bits; a surprising one costs
+many. The ideal cost of a token priced at p
+is -log2 p bits. Builds on: chance and
+probability (1.3.129), and the everyday
+notion of an interval. Source: Paper 031.

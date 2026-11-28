@@ -1,0 +1,26 @@
+Concept: effective-rank narrowing
+across loops. The trajectory of the
+effective rank — erank(h) = exp(-sum_i
+sigma-bar_i log sigma-bar_i) over the
+normalized singular values of the
+hidden-state matrix, computed on
+RMSNorm-normalized states so the
+measure is scale-free (the paper's
+Equation 4) — across a looped run: it
+rises sharply from the embedding,
+peaks at loop 2, and declines at every
+deeper loop. The decline is the
+finding: later loops narrow the
+representational subspace rather than
+enrich it, so the shared block operates
+on progressively lower-dimensional
+input and token-specific information
+erodes. The paper proposes the
+trajectory itself as the practical
+loop-count diagnostic (its Section 5):
+rank still rising at the candidate
+loop means diversity is unsaturated and
+another loop may refine; rank falling
+means further loops mostly pay the
+fixed offset cost (1.2.582). Source:
+Paper 042 (Sections 3.2.1, 4.2, 5).

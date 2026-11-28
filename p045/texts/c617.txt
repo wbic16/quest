@@ -1,0 +1,20 @@
+Concept: rollout training through the
+trajectory. LaDiR's second training
+stage: after teacher forcing on oracle
+VAE latents, the model is trained on its
+own generated latents — it conditions on
+blocks it produced, errors included,
+with gradients kept through the
+generation and the flow-matching loss
+retained throughout. The stage exists
+because teacher forcing alone leaves the
+model exposed at inference to its own
+mistakes: the paper's ablation without
+it falls on all seven math benchmarks
+(Table 1; the row's printed average is
+one of this filing's caveats, 63.1.4).
+Retaining the FM loss is what prevents
+the latent collapse the paper reports
+for curriculum-free latent training in
+Coconut. Source: Paper 045, Section 3.3
+and Table 1.

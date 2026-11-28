@@ -1,0 +1,25 @@
+PASS split closes 7.5K train + 1K test = 8.5K total, as printed in S2 and the abstract
+PASS 30x ratio 175B/6B = 29.1667; the paper's 'approximately ... 30x' holds within 3%
+PASS steps drop points 20.6 - 5.2 = 15.4 points
+PASS steps drop share 5.2/20.6 = 0.2524 — direct answers earn a quarter of the stepped rate
+PASS error chain Appendix A: 1.7% disagreements; S2: 'less than 2 percent' breaking errors
+PASS references count references: 29
+PASS census '18K problems' present
+PASS census '100K problems' present
+PASS census '210K Chinese' present
+PASS census '2.3K math word problems' present
+PASS census 'around 30% of the data h' present
+PASS LR table monotone base rates by size [('3B', 1.6000000000000003e-05), ('6B', 1.2e-05), ('12B', 1e-05), ('175B', 6e-06)] strictly fall (the fifth 1.0e-5 in the table is the verifier's own rate)
+PASS 100 completions census '100 completions' occurs 5 times (train sampling, test sampling, S5.1's default, Appendix E, Table 1's note)
+PASS 175B single run Figure 5 caption: mean/SD across 3 runs, 'except for 175B verification which shows only a single run'
+PASS 300-completion exception Table 1 note declares the exception against its own 100/100 defaults
+PASS batch factor pair S5.2's factor of 4 == Table 1 note's 4x
+PASS steps range S2: problems take 2 to 8 steps
+PASS dropout pair S5.2 and Table 1's note agree at 20%
+PASS epochs pair generator 2 epochs, verifier 1, in both tellings
+PASS body percentages census body-text percentages: ['20%', '20.6%', '30%', '5.2%'] — 20.6/5.2 are S4.1's no-steps pair, 20% the dropout rate, 30% MathQA's cited inconsistencies; no solve rate for any headline claim stands in the text — the 6B-verification vs 175B-finetuning comparison exists only in Figure 5
+PASS extrapolation hedge S4.1: a 10^16-parameter model for 80% by the paper's own 'naively extrapolate'
+PASS calculator disclosure Appendix C: all reported results ran on the buggy calculator; discrepancy < 1%
+PASS appendix percentages census appendix percentages: ['1%', '1.7%', '20%']
+
+23 hand checks: 23 PASS, 0 FAIL

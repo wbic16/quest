@@ -1,0 +1,87 @@
+PASS T2 Qwen3-1.7B math avg: computed 9.765 vs printed 9.77
+PASS T2 Qwen3-1.7B non-math avg: computed 50.91 vs printed 50.9
+PASS T2 Qwen3-4B math avg: computed 15.4 vs printed 15.4
+PASS T2 Qwen3-4B non-math avg: computed 58.8 vs printed 58.8
+PASS T2 DeepSeekR1-1.5B math avg: computed 31.16 vs printed 31.2
+PASS T2 DeepSeekR1-1.5B non-math avg: computed 36.74 vs printed 36.7
+PASS T2 DeepSeekR1-7B math avg: computed 36.45 vs printed 36.4
+PASS T2 DeepSeekR1-7B non-math avg: computed 54.43 vs printed 54.4
+PASS T2 Ouro base math avg: computed 36.15 vs printed 36.2
+PASS T2 Ouro base non-math avg: computed 64.5 vs printed 64.5
+PASS T2 Ouro + SFT math avg: computed 34.27 vs printed 34.3
+PASS T2 Ouro + SFT non-math avg: computed 64.08 vs printed 64.1
+PASS T2 Ouro + GRPO math avg: computed 38.5 vs printed 38.5
+PASS T2 Ouro + GRPO non-math avg: computed 65.2 vs printed 65.2
+PASS T2 Ouro + RLTT math avg: computed 57.33 vs printed 57.3
+PASS T2 Ouro + RLTT non-math avg: computed 71.75 vs printed 71.8
+PASS abstract MATH-500 gain +14.4: computed 14.4 vs printed 14.4
+PASS abstract AIME24 gain +16.6: computed 16.6 vs printed 16.6
+PASS abstract BeyondAIME gain +10.0: computed 10 vs printed 10.0
+PASS S5.2 GSM8K gain +34.3: computed 34.3 vs printed 34.3
+PASS intro math avg gain +18.8: computed 18.8 vs printed 18.8
+PASS intro non-math avg gain +6.6: computed 6.6 vs printed 6.6
+PASS S5.3 ARC-C gain +0.7: computed 0.7 vs printed 0.7
+PASS S5.3 MMLU-ST gain +3.5: computed 3.5 vs printed 3.5
+PASS S5.3 GPQA gain +18.7: computed 18.7 vs printed 18.7
+PASS S5.3 MBPP gain +3.3: computed 3.3 vs printed 3.3
+PASS GPQA ratio (nearly doubles): computed 1.949 vs printed 1.95
+PASS T3 Ouro 2048 == T2 MATH-500: computed 67.8 vs printed 67.8
+PASS T3 SFT 2048 == T2 MATH-500: computed 58.2 vs printed 58.2
+PASS T3 GRPO 2048 == T2 MATH-500: computed 71.6 vs printed 71.6
+PASS T3 RLTT 2048 == T2 MATH-500: computed 86 vs printed 86.0
+PASS T5 exit row cell 1 == T2 RLTT: computed 86 vs printed 86.0
+PASS T5 exit row cell 2 == T2 RLTT: computed 33.3 vs printed 33.3
+PASS T5 exit row cell 3 == T2 RLTT: computed 16 vs printed 16.0
+PASS T5 exit row cell 4 == T2 RLTT: computed 94 vs printed 94.0
+PASS T5 exit row cell 5 == T2 RLTT: computed 94.4 vs printed 94.4
+PASS T5 exit row cell 6 == T2 RLTT: computed 89.6 vs printed 89.6
+PASS T5 exit row cell 7 == T2 RLTT: computed 38.4 vs printed 38.4
+PASS T5 exit row cell 8 == T2 RLTT: computed 64.6 vs printed 64.6
+FAIL T5 MBPP spread <= RLTT-GRPO gap (claim: variation small relative): computed 5.5 vs printed 3.3
+FAIL T5 MBPP spread vs gap: spread 5.5 vs gap 3.3
+PASS T9 MATH-500 1-loop delta: computed 5 vs printed 5.0
+FAIL T9 MATH-500 2-loop delta: computed 15 vs printed 14.4
+PASS T9 MATH-500 4-loop delta: computed 14.4 vs printed 14.4
+PASS T9 GSM8K 1-loop delta: computed 26.2 vs printed 26.2
+PASS T9 GSM8K 2-loop delta: computed 31.5 vs printed 31.5
+PASS T9 GSM8K 3-loop delta: computed 30.7 vs printed 30.7
+PASS T9 GSM8K 4-loop delta: computed 34.3 vs printed 34.3
+PASS T9 AIME24 2-loop delta: computed 13.3 vs printed 13.3
+PASS T9 AIME24 3-loop delta: computed 10 vs printed 10.0
+PASS T9 AIME24 4-loop delta: computed 16.6 vs printed 16.6
+PASS T9 BeyondAIME 2-loop delta: computed 9 vs printed 9.0
+PASS T9 BeyondAIME 3-loop delta: computed 9 vs printed 9.0
+PASS T9 BeyondAIME 4-loop delta: computed 10 vs printed 10.0
+PASS T9 MATH-500 4-loop SFT == T2: computed 58.2 vs printed 58.2
+PASS T9 MATH-500 4-loop GRPO == T2: computed 71.6 vs printed 71.6
+PASS T9 MATH-500 4-loop RLTT == T2: computed 86 vs printed 86.0
+PASS T9 AIME24 4-loop SFT == T2: computed 13.3 vs printed 13.3
+PASS T9 AIME24 4-loop GRPO == T2: computed 16.7 vs printed 16.7
+PASS T9 AIME24 4-loop RLTT == T2: computed 33.3 vs printed 33.3
+PASS T9 BeyondAIME 4-loop SFT == T2: computed 6 vs printed 6.0
+PASS T9 BeyondAIME 4-loop GRPO == T2: computed 6 vs printed 6.0
+PASS T9 BeyondAIME 4-loop RLTT == T2: computed 16 vs printed 16.0
+PASS T9 GSM8K 4-loop SFT == T2: computed 59.6 vs printed 59.6
+PASS T9 GSM8K 4-loop GRPO == T2: computed 59.7 vs printed 59.7
+PASS T9 GSM8K 4-loop RLTT == T2: computed 94 vs printed 94.0
+PASS GSNR AIME24: RLTT-GRPO = +3.3 (prose: up)
+PASS GSNR BeyondAIME: RLTT-GRPO = +3.0 (prose: up)
+PASS GSNR GSM8K: RLTT-GRPO = -5.0 (prose: down)
+PASS GSNR MATH-500 modest: |diff| = 0.6 (prose: small, not significant)
+PASS T1 GRPO total hrs == mean x 140 / 60: computed 54.37 vs printed 54.42
+FAIL T1 RLTT total hrs == mean x 140 / 60: computed 49.23 vs printed 49.05
+PASS T1 rel cost 49.05/54.42: computed 0.9013 vs printed 0.9
+FAIL T1 reduction from totals (printed 10.0%): computed 9.868 vs printed 10.0
+PASS T6 steps == T1 stated steps: computed 140 vs printed 140
+PASS A.7 R == T6 rollouts per prompt: computed 8 vs printed 8
+PASS A.9 octagon colourings 3^8+3: computed 6564 vs printed 6564
+PASS A.9 cube volume 6^3: computed 216 vs printed 216
+PASS A.9 hull probability 10/512 == 5/256: computed 0.01953 vs printed 5/256
+PASS A.9 n - m == 251: computed 251 vs printed 251
+PASS A.9 shoelace area: computed 8 vs printed 8
+
+TOTAL: 80 checks, 76 exact, 4 FAIL
+  FAIL: T5 MBPP spread vs gap (claim): computed 5.499999999999993 vs printed 3.299999999999997
+  FAIL: T9 MATH-500 2-loop delta: computed 15.0 vs printed 14.4
+  FAIL: T1 RLTT total hrs == mean x 140 / 60: computed 49.233333333333334 vs printed 49.05
+  FAIL: T1 reduction from totals (printed 10.0%): computed 9.867695700110257 vs printed 10.0

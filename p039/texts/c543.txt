@@ -1,0 +1,28 @@
+Concept: confidence-gated intervention.
+Paper 039's discipline of when a
+contrastive decoding rule (1.2.525) is
+allowed to fire: only at positions whose
+token-level confidence (1.2.538) falls
+below the intervention quantile of its
+own recent window, and only inside the
+reasoning region. At every other position
+the final logits are the main logits,
+untouched — the method's default state
+is abstention. The gate is what separates
+the method from applying a contrast
+uniformly: a uniform contrast spends its
+distortion on the many confident steps
+that were already right, while the gated
+form concentrates it on the few steps
+where the prediction is locally unstable
+(1.2.539, 1.2.540). Kin in the same
+cluster: the adaptive guidance of Paper
+038, which sets its strength from the
+unguided prediction's top-two margin
+(1.2.529) — a gate on a different signal,
+a margin between two candidates where
+Paper 039 gates on the mean confidence
+of the top-k over a window. Whether the
+two signals mark the same positions is
+open (Q190). Source: Paper 039
+(Sections 2.2-2.3, Eq. 8).

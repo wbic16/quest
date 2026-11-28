@@ -1,0 +1,41 @@
+# 1.2.924 — learnability exposure
+
+The distinction the RL feasibility
+index (1.2.519) is founded to measure.
+Capability exposure, the quantity the
+earlier indices estimate, asks whether
+present AI can perform a task — the
+overlap between what systems can
+already do and what a task demands.
+Learnability exposure asks the prior
+question: whether the task can be
+turned into a training environment —
+a verifiable reward, a simulable
+setting, a tractable decision space —
+in which an AI system could learn to
+perform it. The two quantities diverge
+exactly where the gap between present
+capability and learnability is large.
+Monitoring-and-control work (power
+plant operators, railroad conductors,
+aircraft cargo handling supervisors)
+is barely textual and scores low on
+capability exposure, yet its outcomes
+are verifiable, its action spaces
+discrete, its feedback immediate: it
+is highly learnable. Creative and
+interpersonal work shows the reverse —
+an LLM already saves time on it, but
+its success criteria are subjective
+and its environments resist
+simulation. The measure is
+forward-looking by construction: it
+prices the source of future capability
+gains rather than their present state,
+on the founding work's premise that
+reinforcement learning in
+post-training, being structured around
+task completion, maps directly onto
+the task architecture of occupational
+classifications. (Paper 080, Chapter
+98.)

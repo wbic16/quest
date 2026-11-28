@@ -1,0 +1,35 @@
+# 1.2.948 — The closedness theorem: n^k V is closed
+
+Theorem 5.4 of the work, with Corollary
+5.3. For V as in 1.2.947 and every k >=
+0, the subspace n^k V — the span of
+k-fold n-actions inside V, taken without
+closure — is already a closed subspace
+of V, and the inclusion induces an
+isomorphism V_K / n^k V_K = V / n^k V.
+Casselman's automatic continuity
+theorem had stated the equality with
+the closure taken on the right,
+V_K / n^k V_K = V / closure(n^k V); this
+work removes the closure bar, and says
+of the removal that it is new: 'The
+closedness of n^k V and the isomorphism
+... shown in this paper are new.' The
+mechanism is finite codimension: the
+comparison (1.2.947) makes n^k V finite-
+codimensional in V, and a continuous
+linear map of Frechet spaces with
+finite-codimensional image has closed
+image ([8, Lemma A.1]). Corollary 5.3
+carries the same closedness into the
+Koszul complexes: every boundary image
+in the chain complex of V is a closed
+NF subspace, and dually DNF for the
+cochain complex of V'. Filed apart from
+1.2.504 — Paper 036's closedness of
+u^k M inside the (co)chain spaces at a
+general parabolic: this is closedness
+inside the representation itself, at
+the minimal parabolic, and it is the
+form the automatic continuity theorem
+always wanted. (Paper 084, Chapter 102.)

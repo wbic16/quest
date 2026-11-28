@@ -1,0 +1,18 @@
+# 1.3.378 — Bayes' rule
+
+The identity P(a | b) = P(b | a)·
+P(a) / P(b): the probability of a
+given b, recovered from the
+probability of b given a, the prior
+standing of a, and the standing of
+b. In the proportional form the
+tracker spends — P(a | b) ∝ P(b |
+a)·P(a), the denominator a constant
+across candidates for a — it lets a
+model that scores one direction be
+read in the other. Paper 062 spends
+it between a conditioning and a
+text: P(c | x) ∝ P(x | c) / P(x)
+under a flat prior over conditionings,
+the identity that makes a generative
+model its own classifier (1.2.801).

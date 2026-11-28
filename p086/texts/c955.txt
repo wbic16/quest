@@ -1,0 +1,42 @@
+# 1.2.955 — The coinvariant identity for Schwartz functions
+
+Theorem 1.4 of the work, proved in
+its Section 4. For an almost linear
+Nash group G and a Frechet space E,
+the Schwartz functions on G with
+vanishing integral are exactly the
+coinvariant relations:
+
+{f in S(G, E) : ∫_G f(g) d_r g = 0}
+  = Σ_{g in G} (g − 1).S(G, E)
+  = g.S(G, E) + Σ_{a in A} (a − 1).S(G, E)
+
+for every A meeting every component
+of G — the Schwartz analogue of
+Blanc and Wigner's Theorem 1.2 for
+compactly supported functions, and
+the identity the whole homology
+theory (1.2.954) stands on. Its proof
+is a dimension count: for connected
+G, H_0(g; S(G)) is one-dimensional
+(Lemma 4.1, by Poincare duality and
+the de Rham cohomology of G with
+Schwartz coefficients), so the
+integration map on coinvariants is an
+isomorphism; the tensor identity
+S(G, E) = S(G) ⊗̂ E carries it to
+every E; Dixmier–Malliavin converts
+the g-action into (g − 1)-sums; and
+the components are split off one at
+a time. Theorem 1.7 is its module
+form: for every V in Smod_G,
+I^ς(G).V = Σ (g − 1).V, and the sum
+is closed when V is relatively
+projective — which is why the
+coinvariants of a resolution are
+Frechet spaces and the homology of
+1.2.954 is well housed. Corollary 4.8
+reads it backwards: every right
+invariant linear functional on S(G)
+is automatically continuous.
+(Paper 085, Chapter 103.)

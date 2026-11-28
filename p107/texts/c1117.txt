@@ -1,0 +1,28 @@
+Concept: the optimal-timeshift
+drift — Paper 102's RQ1 evidence
+(Section 4.2): as the latent
+dimension grows, the noise
+schedule's optimal location drifts
+systematically — best loc about
+1.0 at d=16, about 1.7 at d=64,
+about 2.3 at d=128 — consistently
+across LAMBADA, MMLU, SIQA and
+their average, with empirical
+peaks close to the paper's
+theoretical predictions. The paper
+reads the drift through its
+contrapositive (Implication 1 of
+Section 4.2): if the latent were
+purely local and fully separable,
+the optimal timeshift would show
+no stable drift with dimension;
+the observed drift therefore
+evidences cross-dimensional SHARED
+structure in the latent, and its
+concentration in semantic metrics
+marks the structure as semantic.
+Filed as the paper's evidence —
+the peaks and predictions stand in
+its Figure 2 and Appendix 13.
+Source: Paper 102. NEW in Paper
+102.

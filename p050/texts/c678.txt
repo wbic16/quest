@@ -1,0 +1,23 @@
+# 1.2.678 — maximum-confidence stopping
+
+Paper 050's second stopping rule (its
+Equation 2): run the loop to a maximum
+step count, decode an output at every
+step, and keep the step whose decoded
+output the model itself scores most
+confident — the lowest average cross-
+entropy over the answer positions. The
+choice is retrospective, an argmax over
+the whole run's own outputs, and the
+paper reports it choosing near-perfect
+steps on all six tasks. Held apart from
+the convergence exit (1.2.653): that
+rule stops online when successive states
+cease to move — it reads the
+trajectory's motion; this one reads the
+outputs' confidence, and succeeds on
+tasks (Parity, Binary Sum) where the
+trajectory never settles. Weighed under
+the J condition at 68.2.2: the signal is
+drawn entirely from the judged object
+itself.

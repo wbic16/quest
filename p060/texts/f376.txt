@@ -1,0 +1,22 @@
+# 1.3.376 — fixed-point iteration
+
+The algorithmic schema: given a map F
+and a starting point x0, form x1 =
+F(x0), x2 = F(x1), and so on; a fixed
+point is a point the map leaves
+unmoved, x* = F(x*), and the iteration
+converges when the sequence settles
+at one. The schema's content is that
+the stopping is a property of the
+map, not of a counter: the form names
+no number of steps, and a map that
+settles can be run past any horizon
+it was shown settling in. Gradient
+descent on a fit is the schema
+wearing a task; a transformer block
+re-applied to its own output is the
+schema wearing a network (Paper 060,
+Chapter 78). The dynamical sense of a
+fixed point stands at 1.3.118; this
+is the algorithmic sense — the fixed
+point as a computation's destination.

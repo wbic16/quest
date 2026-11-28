@@ -1,0 +1,39 @@
+# 1.2.820 — the absorbed-entropy measure
+
+A way to price what a model can
+store, in bits (Zhu et al., Paper
+064, Section 3.1, after Allen-Zhu
+& Li 2024): build a corpus of k
+tokens drawn uniformly from n
+values, so the corpus's whole
+entropy is known before any model
+is trained — H1 = k·log2 n bits.
+Train the model to remember the
+corpus; then read, at every
+position, the entropy of the
+model's own next-token distribution
+and sum it — H2, the uncertainty
+the model still carries. The
+difference, ΔH = H1 − H2, is the
+information the model absorbed:
+its knowledge capacity. A model
+that remembered everything would
+drive H2 to zero; one that learned
+nothing leaves H2 at H1. The
+paper's design point sizes the
+corpus to saturate its smallest
+model: n = 50,257 and k = 640,000
+give H1 of about ten million bits,
+the two-bits-per-parameter
+capacity of a 5M model. The
+measure prices storage of the
+arbitrary — random tokens carry no
+structure to exploit, so nothing
+but capacity is measured — and
+that is its limit as well as its
+design: it cannot tell knowledge
+from noise memorized, and is not
+asked to. Its reading in this
+filing is the flat half of the
+capacity–reasoning split (1.2.819).
+(Paper 064, Chapter 82.)

@@ -1,0 +1,24 @@
+# 1.2.730 — the hesitation point
+
+The place where a contrast can bite:
+a decoding step at which the final
+layer's top candidates stand close —
+the paper's case is a final answer
+token split between yes and no — so
+that subtracting the shallow
+distribution, which leans the other
+way, tips the choice and sharpens it.
+Away from the hesitation point the
+same subtraction does nothing the
+record can see: where the model is
+confident and right, the ranking
+survives; where it is confident and
+wrong — the paper's figure is a token
+favoured at ninety-five percent — no
+subtraction of a weaker distribution
+reorders it. The concept bounds the
+whole method: a contrast is a lever
+that acts only on near-ties, and a
+method built on it inherits the
+boundary — it corrects hesitation,
+not conviction.

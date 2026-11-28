@@ -1,0 +1,48 @@
+p076-paper.html.tables.json
+p076-paper.txt
+[PASS] tables-count paper.html.tables.json 6 == 11: table 6: 11 rows == 11
+[PASS] tables-count paper.html.tables.json 7 == 11: table 7: 11 rows == 11
+[PASS] tables-count paper.html.tables.json 8 == 6: table 8: 6 rows == 6
+[PASS] tables-count paper.html.tables.json 9 == 5: table 9: 5 rows == 5
+[PASS] tables-count paper.html.tables.json 10 == 5: table 10: 5 rows == 5
+[PASS] tables-count paper.html.tables.json 11 == 5: table 11: 5 rows == 5
+[PASS] tables-count paper.html.tables.json 15 == 25: table 15: 25 rows == 25
+[PASS] tables-count paper.html.tables.json 16 == 24: table 16: 24 rows == 24
+[PASS] tables-contains paper.html.tables.json 6 0.23 (0/20): table 6 contains the literal
+[PASS] tables-contains paper.html.tables.json 6 8.50 (8/20): table 6 contains the literal
+[PASS] tables-contains paper.html.tables.json 7 0.992: table 7 contains the literal
+[PASS] tables-contains paper.html.tables.json 7 -0.008: table 7 contains the literal
+[PASS] tables-contains paper.html.tables.json 8 0.91: table 8 contains the literal
+[PASS] tables-contains paper.html.tables.json 11 28.4: table 11 contains the literal
+[PASS] tables-contains paper.html.tables.json 15 4.55: table 15 contains the literal
+[PASS] tables-contains paper.html.tables.json 15 7.78: table 15 contains the literal
+[PASS] arith 28.9 - 28.0 == 0.9 tol 0.001: 28.9 - 28 = 0.8999999999999986
+[PASS] arith 28.9 - 28.4 == 0.5 tol 0.001: 28.9 - 28.4 = 0.5
+[PASS] arith 0.994 - 0.994 == 0 tol 0.001: 0.994 - 0.994 = 0
+[PASS] arith 0.969 - 0.979 == -0.01 tol 0.001: 0.969 - 0.979 = -0.010000000000000009
+[PASS] arith 0.967 - 0.965 == 0.002 tol 0.001: 0.967 - 0.965 = 0.0020000000000000018
+[PASS] arith 0.944 - 0.935 == 0.009 tol 0.001: 0.944 - 0.935 = 0.008999999999999897
+[PASS] arith 0.932 - 0.916 == 0.016 tol 0.001: 0.932 - 0.916 = 0.016000000000000014
+[PASS] arith 0.907 - 0.880 == 0.027 tol 0.001: 0.907 - 0.88 = 0.027000000000000024
+[PASS] arith 0.4 + 0.4 + 0.6 + 2.8 == 4.2 tol 0.001: 0.4 + 0.4 + 0.6 + 2.8 = 4.199999999999999
+[PASS] ratio 4.2 / 20 == 0.21 tol 0.001: 4.2 / 20 = 0.21000000000000002
+[PASS] arith 1.2 + 1.2 + 0.2 + 3.1 == 5.7 tol 0.001: 1.2 + 1.2 + 0.2 + 3.1 = 5.7
+[PASS] ratio 5.7 / 20 == 0.285 tol 0.001: 5.7 / 20 = 0.28500000000000003
+[PASS] arith 3.7 + 5.8 + 32.0 + 47.1 + 2.4 == 91.0 tol 0.001: 3.7 + 5.8 + 32 + 47.1 + 2.4 = 91
+[PASS] ratio 91.0 / 20 == 4.55 tol 0.001: 91 / 20 = 4.55
+[PASS] arith 0.5 + 5.4 + 0.5 + 0.5 + 3.2 + 1.6 + 0.2 + 0.4 + 0.1 + 0.6 + 3.8 + 5.9 + 15.4 + 42.9 + 4.1 + 68.2 + 2.4 == 155.7 tol 0.001: 0.5 + 5.4 + 0.5 + 0.5 + 3.2 + 1.6 + 0.2 + 0.4 + 0.1 + 0.6 + 3.8 + 5.9 + 15.4 + 42.9 + 4.1 + 68.2 + 2.4 = 155.70000000000002
+[PASS] ratio 155.7 / 20 == 7.785 tol 0.001: 155.7 / 20 = 7.784999999999999
+[PASS] present paper.txt 0.21 (0/20): found in paper.txt
+[PASS] present paper.txt 4.55 (3/20): found in paper.txt
+[PASS] present paper.txt 7.78 (5/20): found in paper.txt
+[PASS] present paper.txt 28.9: found in paper.txt
+[PASS] present paper.txt a 0.9 BLEU improvement over Transformers on the WMT14 En-De dataset: found in paper.txt
+[PASS] present paper.txt train the models on sequences of length 40 and evaluated on sequences of length 400: found in paper.txt
+[PASS] present paper.txt if we limited the recurrent steps to one, it would be a Transformer: found in paper.txt
+[PASS] present paper.txt dynamic halting may act as a useful regularizer: found in paper.txt
+[PASS] present paper.txt the program evaluation and memorization tasks, respectively: found in paper.txt
+[PASS] present paper.txt adjusts the number of processing steps with the number of supporting facts required: found in paper.txt
+[PASS] present paper.txt without ACT improves by 0.9 BLEU over a Transformer and 0.5 BLEU over a Weighted Transformer: found in paper.txt
+[PASS] present paper.txt under certain assumptions UTs can be shown to be Turing-complete: found in paper.txt
+
+44 checks: 44 PASS, 0 TENSION, 0 FAIL

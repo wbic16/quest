@@ -1,0 +1,35 @@
+Concept: the Boolean cubic
+identity — the identity on which
+Paper 103's whole proof turns.
+Write the sign matrix in deflated
+form S = s1 u1 v1 + A⊥,
+A⊥ = Σ_k σ_k a_k b_k. Pointwise
+Booleanity S(x, y)^2 = 1,
+projected against b_k in L2(μY),
+expresses each linear singular
+coordinate as a quadratic form in
+the weighted singular vectors
+â = Σ^{1/2} a: −2 s1 v̄1 u1(x)
+σ_k a_k(x) equals
+⟨â(x), M̂^Y_k â(x)⟩ minus its
+expectation, plus scalar terms
+and the error L^{E^Y}_k(x) —
+equation (3.3) — where the
+third-moment matrices
+(M̂^Y_k)_{i,j} :=
+(σ_i σ_j)^{1/2} E_{μY}[b_k b_i b_j]
+vanish identically for the
+Rademacher example (1.2.1124),
+whose third moments are zero. The
+identity converts Booleanity into
+quadratic structure: singular
+coordinates become quadratic
+slices (1.2.1130), and quadratic
+structure is what degree-2 tilts
+can price (1.2.1131). Its error
+terms E^Y are bounded in Lemma
+3.4(3), whose stated bounds and
+derived bounds disagree in their
+exponents — the mismatch stands
+open as Q467. Source: Paper 103.
+NEW in Paper 103.

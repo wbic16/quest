@@ -1,0 +1,26 @@
+Concept: clean condition repaint —
+Paper 102's first-block
+conditioning result (Section 5.2,
+Table 5): in block-causal
+generation the first generated
+block is a mixed region, prompt
+latents beside unknown latents,
+and the strategy that wins is to
+hold the known region FIXED as
+clean guidance through the whole
+denoising trajectory. Against it:
+partial repaint, which injects
+timestep-matched noisy guidance
+over part of the trajectory,
+collapses the average (8.4 against
+24.6 at the full guidance fraction)
+and gains nothing stable from more
+repetitions; left and right padding
+sit between, beating partial
+repaint but clearly below the clean
+condition. The filed shape: for
+mixed denoising, strong persistent
+conditioning beats partial noisy
+correction and positional layout
+alike. Source: Paper 102. NEW in
+Paper 102.

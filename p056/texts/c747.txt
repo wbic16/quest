@@ -1,0 +1,16 @@
+# 1.2.747 — the premature layer
+
+An intermediate transformer layer
+whose hidden state, projected through
+the final layer's affine head, yields
+a next-token distribution of its own:
+what the model would say if it stopped
+there. In DoLa the premature layer is
+the contrast's negative pole — its
+beliefs are the surface statistics,
+the plausible-but-uninformed guesses
+that the mature layers must overcome.
+Which layer plays the role is not
+fixed by the method; it is chosen,
+per token or per task (1.2.748,
+1.2.749). (Paper 056, Chapter 74.)

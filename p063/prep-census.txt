@@ -1,0 +1,33 @@
+file: /home/wbic16/p063-paper.txt
+  bytes: 43220
+  sha256: 0b5b71910188c1077959730019d62466809ded9129c16803134c144801fe418e
+  lines: 1039
+  kind: text
+  sections:
+    L59: 1 Introduction
+    L83: 2 Contrastive Decoding
+    L85: 2.1 Simplified Formulation
+    L92: 1. Determine $\alpha$ -mask.
+    L97: 2. Subtract amateur logits.
+    L103: 2.2 Probabilistic Interpretation
+    L115: 3 Experiments
+    L117: 3.1 Experimental Setup
+    L138: 3.2 Hyperparameter Selection
+    L192: 3.3 Arithmetic Reasoning
+    L299: 3.4 Commonsense Reasoning
+    L373: 3.5 Contrastive Ranking
+    L423: 4 Additional Studies
+    L425: 4.1 Effects of Contrastive Decoding
+    L517: 4.2 Ablation Studies
+    L610: 5 Related Work
+    L627: 6 Limitations
+    L631: 7 Conclusion
+    L873: # expert_logits - unnormalized scores from the expert model
+    L875: # amateur_logits - unnormalized scores from the amateur model
+    L877: # amateur_temp - temperature to normalize amateur distribution
+    L879: # alpha - masking threshold
+    L893: # expert_logits - unnormalized scores from the expert model
+    L895: # amateur_logits - unnormalized scores from the amateur model
+    L897: # alpha - masking threshold
+    L899: # beta - expert-amateur tradeoff parameter
+  numbers: 246 distinct literals

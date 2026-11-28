@@ -1,0 +1,111 @@
+# 81.1.5 — Open questions, novelty
+
+Q287, THE GAP QUESTION. The paper's
+own law (1.2.811) says the contrast
+spends the expert–amateur gap, and
+its two zeros — MATH, and GSM8K
+without chain-of-thought — are
+offered as the gap's absence. But
+no quantity in the paper measures
+the gap before the runs: not the
+amateur's size (a finished 7B
+harms where its own early
+checkpoints help, 1.2.812), not
+the expert's score (65B gains most
+where it is already strongest).
+Are MATH's zero and the no-CoT
+zero the same zero — a task too
+hard for the expert — or two
+different ones, difficulty in the
+first and unexternalized reasoning
+in the second? A gap functional
+that predicted a task's gain, or
+its zero, before either arm is run
+would turn the line's founding
+device from an empirical finding
+into an instrument; nothing in the
+sixty-three papers filed measures
+one.
+
+Q288, THE RANKING QUESTION. In
+ranking mode (1.2.814) the contrast
+line's steering signal is read out
+and consumed as a score — the form
+of a verdict — yet its evidence
+never leaves the model pair. J's
+standing condition turns on a
+reference distinct from the judged
+object, consulted for a verdict
+whose evidence lies beyond it. Is
+the boundary, then, the spending —
+steering against verdict — or the
+evidence's source? If a contrast
+whose amateur was replaced by a
+scorer holding the reference
+answers crossed into J on the
+spot, the line's whole taxonomy
+turns on where a score's evidence
+lives, and the ranking mode is the
+experiment that would show it: the
+same objective, the same spending,
+one side's evidence swapped for
+the world's.
+
+Q289, THE TRADE QUESTION. The
+error trade (1.2.815) is measured
+at one strength, β = 0.5: arithmetic
+errors double while semantic and
+missing-step errors fall. Does the
+rate move with β? Table 3's sweep
+suggests the dose is not benign at
+its end — at β = 1 the 65B expert
+collapses below greedy entire
+(81.1.4) — but no error census
+stands at any other strength, so
+whether the collapse is the trade
+turning (arithmetic slips
+overwhelming completed reasoning)
+or a different failure — the ratio
+chasing tokens both models find
+strange — is unmeasured. And the
+trade's arithmetic side has never
+been priced for recovery: a
+verifier over the chain's sums
+would spend outside the contrast
+what the contrast saves inside it.
+
+Q290, THE UNPUBLISHED AMATEUR
+QUESTION. The headline results
+ride on a 1.5B amateur whose
+weights are not public (81.1.4);
+the paper's fully public legs —
+FLAN-T5, the 7B checkpoint series,
+negative prompting — show gains of
+a point, or harm. Is the headline
+effect a property of the device,
+or of that particular amateur —
+its data order, its exact distance
+below the expert (1.2.811)? The
+device is three lines of code and
+fully specified; its canonical
+demonstration is not reproducible
+as published. What the field has
+cited since is therefore the
+device's reputation at one remove:
+the ranking results, which any
+lab can rerun, stand; the
+reasoning gains stand on a model
+no one else can hold.
+
+NOVELTY BY AUTHOR — Sean O'Brien:
+True +1 (the house check, 81.1.3),
+False +0, Unknown +13 (the nine
+concepts 1.2.808-1.2.816, and
+Q287-Q290), Fiction +0.
+NOVELTY BY AUTHOR — Mike Lewis:
+True +1, False +0, Unknown +13,
+Fiction +0.
+O'Brien is new to the book and his
+vector is drawn fresh at 1.5.6
+(81.1.6); Lewis's vector, drawn at
+Paper 061, is updated, not redrawn.

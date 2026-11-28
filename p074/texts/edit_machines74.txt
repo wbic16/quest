@@ -1,0 +1,46 @@
+Paper 074's machines (Chapter 92):
+the pair-scoring machine [stated]
+— for each solution, ASSEMBLE the
+goal, the solution and a [CLS]
+token, SCORE the [CLS] state
+through a linear transformation,
+SOFTMAX over the two scores,
+RETURN the higher. Its named
+gaps: the two solutions are never
+compared inside the model, each
+priced against the goal alone;
+and fine-tuning is unstable, some
+configurations at chance, only
+the best-on-validation reported.
+The annotation machine [stated] —
+SEED annotators with instruction
+pages from six categories, ELICIT
+a goal, a valid solution and a
+trick permutation, QUALIFY above
+80 percent, VALIDATE by other
+annotators, REMOVE the
+low-agreement items. Its named
+gaps: validation deletes the
+expert tail, the commonsense
+boundary set by annotator
+agreement; and the tricks are
+human-authored, the difficulty
+partly a portrait of the
+annotators. The AFLite machine
+[stated] — FINE-TUNE BERT-Large
+on 5,000 examples, EMBED the
+rest, RUN an ensemble of linear
+classifiers on random subsets,
+DISCARD the instances whose
+labels the embeddings indicate,
+PRODUCE the folds from what
+survives. Its named gaps: the
+bias removed is one model's
+portrait, artifacts invisible to
+that model surviving by
+construction; and split identity
+and difficulty entangled, the
+folds the filter's own product.
+Home: 92.1.2; concepts 1.2.882,
+1.2.884, 1.2.885.
+[stated]

@@ -1,0 +1,36 @@
+# 1.2.846 — the negative term
+
+The founding paper's own account of
+how guidance works, stated in its
+discussion: it decreases the
+unconditional likelihood of the
+sample while increasing the
+conditional likelihood. In the
+combination ε̃ = (1+w)·ε_θ(z, c)
+− w·ε_θ(z, ∅) the active ingredient
+is the subtraction — a whole score
+estimate spent with a negative sign
+against the model's own marginal,
+steering the forming sample away
+from everything the model would say
+unconditioned, and not merely
+toward what it says conditioned.
+The paper marks the term as
+unexplored territory: 'decreasing
+the unconditional likelihood with a
+negative score term, which to our
+knowledge has not yet been
+explored'. The contrast line's
+later members all spend a difference
+of two readings of one object; this
+is the difference in its primitive
+form, in its home — one reading
+added, the other subtracted, the
+subtraction doing the work the
+family's name assigns to the pair.
+In density terms, for exact scores,
+the subtraction is the division
+p̃ ∝ p(z|c)^(1+w) / p(z)^w — the
+pointwise-mutual-information tilt of
+1.3.377 written as a repulsion.
+(Paper 068, Chapter 86.)

@@ -1,0 +1,37 @@
+# 1.2.837 — the amateur
+
+The weak pole of the founding
+contrast, as a designed object. The
+amateur is the smallest model of
+the expert's own family — OPT-125M
+against OPT-13B, GPT-2 small
+against GPT-2 XL — sharing the
+expert's tokenizer, and weakened
+along three axes the paper names:
+scale, temperature (tau, its
+sampling softened or sharpened),
+and context (its window cut, in the
+extreme to zero). The design
+requirement is alignment of failure
+(1.2.838): the amateur must make
+the expert's mistakes, more often.
+It need not be of the family —
+across families it works where the
+tokenizer is shared (the paper's
+appendix pairs a GPT-J expert with
+a GPT-2 small amateur) — and it
+need not be a language model at
+all: the paper's floor cases are a
+uniform distribution, which reduces
+the method to plain search, and a
+trigram model, whose errors stop
+rhyming with the expert's and whose
+texts score worst of the amateurs
+tried (MAUVE 0.73). The descendants
+filed in this book manufacture
+their weak poles inside one model —
+a layer, a withheld context, a
+dropped prompt; the founding paper
+buys its pole as a second model,
+and pays for it in a second run
+(1.2.843). (Paper 067, Chapter 85.)

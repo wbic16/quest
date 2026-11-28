@@ -1,0 +1,209 @@
+PRE-REGISTRATION — Paper 090 (leg 54 of the network walk)
+Written before Phase A, itemized per scroll, in the
+classifier's own terms; the summary is recomputed from the
+itemization. EE 731, 2026-11-25.
+
+The work: H. Hecht and J. L. Taylor, 'A remark on
+Casselman's comparison theorem', in Geometry and
+Representation Theory of Real and p-adic Groups
+(Cordoba, 1995), Progr. Math., vol. 158, Birkhauser,
+Boston, MA, 1998, pp. 139-146 — DOI
+10.1007/978-1-4612-4162-1_7 (chapter 7 of the volume).
+Queue rank 60 — a work record, key
+w:hecht|1998|remark on casselman s comparison theorem
+geometry and representation theory of real and p p adic
+groups c rdoba 1995 progr, its title carrying the
+proceedings tail, its authors standing as 'H. Hecht,
+J. Taylor', cited by Chapter 54. The citing chapter's
+bibliography carries it as [HT98] in the proceedings
+form entire (Progr. Math., vol. 158, Birkhauser,
+Boston, MA, 1998, 139-146), and its body spends it
+twice: at its front, 'For a minimal parabolic,
+Hecht-Taylor [HT98] deduced the smooth comparison
+theorem from the corresponding result for minimal
+globalization', and inside its proof of its
+Theorem 5.1, where the strict coresolution by
+generalized principal series is cited to
+'[Wal88, Proposition 4.2.3] and [HT98,
+Proposition 3]'.
+Paper 084's text carries it as [12] in the same form;
+its abstract names the smooth result 'Casselman's
+comparison theorem ([12])'; its introduction records
+that in [12] the smooth comparison at a standard
+minimal parabolic 'is deduced from the corresponding
+comparison theorem for minimal globalization'; and
+its Section 5 recalls Hecht-Taylor's proof of
+[12, Proposition 3] entire ('For readers'
+convenience, we recall Hecht-Taylor's proof in
+[12]'). Paper 085's text does not cite the work (its
+Taylor standing is J. L. Taylor's locally convex
+spaces notes, a different text); Paper 088's names
+Henryk Hecht only in acknowledgements. Filed as
+Chapter 108, cluster AR (weighed). Held scope:
+PARTIAL — the work's body text beyond its second
+page is not publicly readable in any reachable form
+(location trail at p092/location-trail.md: no arXiv
+form; OpenAlex closed with no repository fulltext;
+Semantic Scholar CLOSED; the authors' Utah
+directories refuse; the one archive copy of the
+volume is lending-restricted; the publisher's
+chapter is paywalled beyond its preview). Held
+entire: the publisher's preview PDF, the work's own
+pp. 139-140 entire (paper-preview.pdf 399,991 bytes,
+sha256 b079d853...; extracted text paper.txt 4,898
+bytes, 91 lines, sha256 9ef3edd5...) — its title
+page, opening, Theorem 1, Proposition 2, the
+reduction (1), Proposition 3 and the opening of its
+proof, and the Schmid footnote; the publisher's
+chapter record entire (springer-record.txt — the
+abstract's opening, the eight references, both
+affiliations, the editors, the DOI and ISBNs); and
+the two citing records entire (citing036.txt,
+sha256 b919c7d1...; citing084.txt, sha256
+a6c9f886...). Filed under the partial-text clause
+on the Paper 081 precedent, the held scope stated
+plainly at 108.1.1; every concept attributed.
+
+ITEMIZATION — 18 additions, 0 revisions, 0 transitions:
+
+Concepts (9, all Unknown/attributed):
+  1.2.1008 Casselman's comparison theorem at a
+          minimal parabolic (the held pp. 139-140,
+          Theorem 1, Casselman, unpublished: for
+          each p, the map H_p(u, M) -> H_p(u, the
+          smooth globalization of M) is an
+          isomorphism; in particular the smooth
+          side's homology is finite-dimensional;
+          the theorem is the minimal case of
+          Casselman's general claim for arbitrary
+          parabolics)
+  1.2.1009 The two canonical globalizations (the
+          held p. 139: the minimal globalization —
+          the analytic vectors in any Banach space
+          globalization, Schmid [7], [5]; the
+          smooth globalization — the smooth vectors
+          in any Banach globalization, Casselman
+          and Wallach [2], [8]; both correspondences
+          exact functors from the category of
+          Harish-Chandra modules)
+  1.2.1010 The minimal-globalization comparison
+          (the held p. 140, Proposition 2: the map
+          H_p(u, M) -> H_p(u, the minimal
+          globalization of M) is an isomorphism;
+          deduced from the main result of [4], the
+          authors' own 1993 n-homology theorem; a
+          special case of Bratten's more general
+          comparison theorem [1]; also obtained by
+          Bunke and Olbrich from Schmid and
+          Kashiwara [5])
+  1.2.1011 The reduction between globalizations
+          (the held p. 140, equation (1): to prove
+          Theorem 1 it is enough to show the
+          natural embedding of the minimal
+          globalization into the smooth induces an
+          isomorphism on u-homology for each
+          Harish-Chandra module M and each p — the
+          deduction the citing chain spends)
+  1.2.1012 The principal-series reduction (the
+          held p. 140, Proposition 3: it is enough
+          to prove (1) for a principal series
+          representation; the proof embeds each M
+          into a generalized principal series
+          module and continues to a resolution by
+          such modules — by Casselman's
+          subrepresentation theorem, as the citing
+          paper's recall names it — and transports
+          along the exactness of the two
+          globalization functors; the held text
+          stops inside this proof)
+  1.2.1013 Generalized principal series (the held
+          p. 140: induction from a finite
+          dimensional representation of the minimal
+          parabolic; principal series when the
+          inducing representation is in addition
+          irreducible)
+  1.2.1014 The u-homology as a finite-dimensional
+          module (the held p. 139: the u-homology
+          groups H_p(u, M) are finite dimensional
+          modules for M_0 A_0, computed by the
+          Koszul complex; the natural embedding of
+          M into its smooth globalization induces
+          M_0 A_0-invariant maps)
+  1.2.1015 The remark's scope (the held pp.
+          139-140: the general theorem, for
+          arbitrary parabolic subgroups, is
+          Casselman's; this paper treats only the
+          minimal case; and the footnote — Schmid
+          informed the authors that Casselman's
+          theorem also follows from his joint work
+          with Kashiwara)
+  1.2.1016 The unpublished theorem's proof state
+          in 1998 (the held record entire: the
+          theorem stood as Casselman's, unpublished;
+          the minimal-globalization case carried
+          three independent warrants — the authors'
+          own D-module-free route through [4],
+          Bratten's more general theorem [1], and
+          Bunke and Olbrich's via Schmid-Kashiwara
+          [5]; the smooth case at a minimal
+          parabolic is this remark's transport)
+
+Chapter 108 scrolls (9):
+  108.1.1 Unknown/attributed (the delta; held scope
+          stated plainly)
+  108.1.2 Unknown/attributed (the formal core: three
+          stated machines)
+  108.1.3 True/verified (the house check)
+  108.1.4 Unknown/attributed (caveats)
+  108.1.5 Unknown/open (Q403-Q407)
+  108.1.6 True/verified (author check #98)
+  108.2.1 Unknown/synthesis
+  108.2.2 Unknown/attributed (AR extended; J weighed
+          37th, not joined; no revision)
+  108.3.1 Unknown/attributed (references and the
+          frontier)
+
+No foundation. No revision in place (weighed:
+1.2.495 states Paper 036's comparison theorem truly
+and names this work only in its closing clause —
+'The minimal-parabolic case was the prior held
+result of the field (Hecht-Taylor; Li-Liu-Yu)' — as
+a pointer; the remark's own statement of the
+minimal case files beside it as 1.2.1008, not read
+back into it. 1.2.500 and 1.2.501 state Paper 036's
+smooth and minimal globalizations as its own
+constructions; the remark's pair files as 1.2.1009.
+1.2.506 states Paper 036's principal series; the
+generalized form defined here files as 1.2.1013.
+1.2.498 states Paper 036's Lie algebra homology;
+the finite-dimensional module structure at a
+minimal parabolic files as 1.2.1014. The Paper 080
+ground — a held scroll stating another work's
+construction under the founder's name — is absent
+in each).
+
+SUMMARY (recomputed from the itemization):
+  additions: 18 (9 concepts + 9 chapter scrolls:
+    1.1-1.6, 2.1, 2.2, 3.1)
+  True +2 (both verified) -> 656 (stipulated 454,
+    verified 202)
+  Unknown +16 -> 1,650 (attributed +14 -> 1,497;
+    open +1 -> 80; synthesis +1 -> 71; estimate 2
+    unchanged)
+  False 2, Fiction 7 (unchanged)
+  entries: 2,297 -> 2,315
+  concepts: 1,007 -> 1,016 — the 1,020 line set by
+    Restructuring Pass #47 is NOT crossed (four
+    short); its Paper 115 arm stands beyond
+  NI = (9 + 0.5 x 0) / 1016 = 0.0089
+  machines: 346 + 3 stated -> 349 (312 stated, 37
+    inferred)
+  researchers: 489 named (Joseph L. Taylor new to
+    the book by full name as a researcher entry —
+    the surname stood 31 times before this filing,
+    every standing another man's or the calculus's;
+    Henryk Hecht already stands, a co-author of
+    Paper 089); 458 + 1 -> 459 across 90 papers
+  novelty increments (the new author, carried
+    whole): True +1, Unknown +14 (9 concepts + 5
+    questions)

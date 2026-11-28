@@ -1,0 +1,67 @@
+QUESTIONS OPENED AT THIS CHAPTER. Q214:
+the rendering question — is the
+correction in the latents, or in the
+decoder? The evidence for
+self-correction along the path (1.2.616)
+is decoded text: the frozen decoder
+renders each intermediate latent, and a
+decoder trained to produce clean text
+may render a still-noisy latent
+charitably. Does the forming block's
+latent itself approach the final
+thought's geometry monotonically — read
+by distances in the space, not by
+decodes — or does part of the visible
+refinement live in the rendering? Q215:
+the population question — where does a
+diversity force become a reference? The
+repulsion field (1.2.619) steers each
+trajectory by the batch's other
+trajectories; Chapter 62's crossing
+condition (63.2.2) holds it short of
+cluster J because it judges nothing. If
+the same machinery were aimed — siblings
+weighted by a correctness signal, the
+force pulling toward the batch's best
+rather than away from its mass — at what
+point does a population of samples
+become the reference a run consults, and
+does the crossing belong to the force or
+to the signal? Q216: the pricing
+question — can a forming sample be
+priced the way a recomputed state can?
+Correctness separability (1.2.602) was
+found on finished recurrent
+trajectories, and Chapter 62's probe
+prices their prefixes. A denoising
+trajectory's intermediate points are not
+prefixes of a thought but partial
+formations of one: are they separable by
+eventual correctness early enough to
+spend — a latent reward read off a
+half-formed block — or does the signal
+exist only once the sample has formed?
+Q217: the grain question — what does the
+block structure buy at one block? The
+Countdown configuration compresses the
+whole reasoning into a single block of
+four tokens, and the method's largest
+margins stand there; the math
+configuration spends six tokens on each
+sentence of a chain. Is the advantage
+the diffusion, the learned space, or the
+grain — and does it survive reasoning
+whose natural sentences run far longer
+or shorter than the VAE's sentence
+grain?
+
+NOVELTY BY AUTHOR. Each of the seven
+authors carries this filing's increments
+in full: True +1 (the house's verified
+recomputation of the paper's printed
+arithmetic, 63.1.3 — one claim carried
+whole), False +0, Unknown +16 (the
+twelve new concepts standing attributed,
+1.2.611-1.2.622, and the four questions,
+Q214-Q217), Fiction +0. The running
+vectors stand at 1.5.6.

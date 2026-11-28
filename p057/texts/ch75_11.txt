@@ -1,0 +1,90 @@
+# Chapter 75 — Paper 057: OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems (He, Luo, Bai, Hu, Thai, Shen, Hu, Han, Huang, Zhang, Liu, Qi, Liu & Sun)
+
+THE DELTA. Twelve concepts
+(1.2.757-1.2.768), no revision of held
+concepts, no foundation laid, no word
+coined: CLUSTER AY EXTENDED — its
+second paper. Restructuring Pass #35
+falls in this taking-in: 768 canonical
+concepts crosses the 760 line set at
+Pass #34; five merges weighed and
+held apart, no splits, none retired;
+the next pass falls due at Paper 060
+or 780 canonical concepts.
+
+The work: OlympiadBench, from
+Tsinghua, Beihang and the Wisdom Way
+AI Lab — a benchmark artifact of
+8,476 olympiad-level problems in
+mathematics (6,142) and physics
+(2,334), in English (2,125) and
+Chinese (6,351), 4,869 of them with
+images, drawn from the international
+and Chinese olympiads and from Gaokao
+mock examinations. Where Chapter 70's
+answer key was thirty problems and
+thirty integers, this table carries
+its apparatus with it: an expert
+step-by-step solution for every
+problem (1.2.761), a five-type answer
+contract (1.2.759), subfield and
+difficulty annotations (1.2.766,
+1.2.763), chained progressive
+problems for physics (1.2.758), and
+a shipped automatic scoring pipeline
+(1.2.760) that judges numeric answers
+by tolerance and symbolic ones by
+SymPy. Its headline measurement:
+GPT-4V averages 17.97% on the
+open-ended problems — 21.70 in
+mathematics, 10.74 in physics —
+against 29.93 for text-only GPT-4 on
+the text-only subsets. The dataset
+itself was held entire — eighteen
+parquet configurations and the card,
+some ninety-nine megabytes with the
+images embedded — and the house
+check re-derived the paper's account
+from the artifact: every Table 2
+statistic and all twenty-two
+subfield counts exact, and the seven
+headline averages of Table 4
+recompute exactly as micro-averages
+over the artifact's own subset sizes
+(75.1.3); five tensions stand as
+caveats at 75.1.4, and the scores
+themselves stand attributed — the
+house cannot rerun the evaluations.
+
+Its provenance: rank 21 of the
+reference frontier built at leg 1 of
+the network walk — cited by Chapter
+56 (LoopCD) in its evaluation —
+taken in as leg 18, the walk's
+fourth pre-processed pass. The queue
+record carried the title with
+'Science Problems'; the work was
+identified by title in one search to
+arXiv:2402.14008, and is filed under
+the held text's own title, which
+reads 'Scientific Problems'. Held in
+its second version entire — the
+arXiv HTML rendering (230,781
+bytes), references and appendices
+included — v2 being the ACL 2024
+update; the dataset held at its
+Hugging Face home entire. The work
+is a network taking-in outside the
+pre-registered sample (closed at
+Paper 036); no seal, no score.
+
+Axis judgment: no new axis. The
+artifact advances no claim about any
+dimension of the models it measures;
+it is an instrument pointed at them.
+Its spans — two languages, two
+modalities, two subjects, a designed
+difficulty gradient — are properties
+of the table, filed as concepts of
+the instrument (1.2.762, 1.2.763),
+not as dimensions the book opens.

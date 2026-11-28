@@ -1,0 +1,28 @@
+Concept: the task dimensions — every
+SciNet task scored on what kind of work it
+is, whatever its subject. Three 100-point
+splits: relation to knowledge (aggregate,
+evaluate, produce, communicate, support);
+medium (information, materials, people);
+mode of inquiry (theoretical,
+quantitative, qualitative, design, none).
+Three 0-to-4 scales from the CDR taxonomy
+(Parshall and Lopez-Luzuriaga 2026):
+cognitive complexity, physical deployment,
+regulatory restriction — scored per
+substep and averaged to the task weighted
+by time. Pasteur's quadrant (Stokes 1997):
+how far the served research seeks
+understanding and use. Years of education:
+the least schooling a group would require
+to hire for the task. Scored by Claude
+Sonnet 5; the same prompts run on O*NET's
+own statements check against O*NET's
+measures at 0.73 (physical deployment),
+0.75 (cognitive complexity), 0.81 (years
+of education), 0.60 (regulatory
+restriction). The RL feasibility index
+(1.2.519) and the AI-completion Elo
+(1.2.520) are built on this layer but are
+separate instruments. Source: Paper 037
+(TASK_DIMENSIONS.md).

@@ -1,0 +1,32 @@
+# 1.2.931 — The smooth Casselman-Jacquet functors
+
+The pair of functors the work builds,
+for a standard parabolic P with
+nilradical n, on Rep^{infty,F}(G) —
+smooth Frechet representations of
+moderate growth. The quotient functor
+CJ^infty_P(pi) = lim<-_k pi /
+closure(n^k . pi), the inverse limit
+over the filtration by the CLOSED
+subspaces closure(n^k . pi); the
+submodule functor CJ^infty_{s,P}(pi)
+= intersection_k closure(n^k . pi).
+Both are defined WITH closure — the
+work's own emphasis — so every
+quotient is automatically Hausdorff
+and the results are unconditional.
+The pair generalizes the functor the
+book already holds (1.2.507): there
+the quotient stands at the minimal
+parabolic, inside Paper 036's
+comparison chain; here it stands for
+every standard parabolic, with its
+submodule twin, as a theory in its
+own right. The pair composes by
+transitivity (Proposition 8.2): for
+Q contained in P, CJ^infty_Q after
+CJ^infty_P is CJ^infty_Q, and
+likewise for the submodule functors
+— the functors are indexed by
+parabolics and collapse along
+inclusion. (Paper 082, Chapter 100.)

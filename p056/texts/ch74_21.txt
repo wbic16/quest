@@ -1,0 +1,49 @@
+# 74.2.1 — The amateur, found inside
+
+THE AMATEUR, FOUND INSIDE.
+[synthesis] Contrastive decoding
+began with two networks: an expert
+and an amateur, the amateur's beliefs
+subtracted so the expert's knowledge
+would stand out. DoLa's move is to
+notice that a single transformer
+already contains the pair, laid out
+along its depth — every premature
+layer is an amateur the expert grew
+out of, and the expert is only the
+amateur plus everything the later
+layers injected. The contrast stops
+being a relation between two models
+and becomes a relation between a
+model and its own earlier self.
+
+That is why this chapter matters to
+the book beyond its scores. The
+layer-contrast line now reads as one
+arc: contrastive decoding (1.2.525)
+contrasts two models; DoLa contrasts
+two depths of one model; ALW's
+self-contrast (1.2.722) contrasts one
+depth against itself under
+perturbation. Each step removes a
+duplication — first the second
+network, then the second depth's
+independence — and each step keeps
+the same wager: that error lives in
+what the shallow computation already
+believed, and truth in what only the
+deep one added.
+
+The ceiling (1.2.756) is the arc's
+shadow. A contrast can only separate
+what differs between its two poles; a
+falsehood both poles share — or
+worse, one the deep pole injected —
+passes through amplified. The line's
+own logic therefore predicts its
+successor: a pole the model does not
+contain. That is the judge-shaped
+hole at the end of the contrastive
+arc, and this book's Cluster J is
+where such poles live. DoLa does not
+fill it. It makes its outline exact.

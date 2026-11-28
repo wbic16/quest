@@ -1,0 +1,16 @@
+Concept: KV-cache sharing across
+iterations. A memory saving native to
+recurrent depth: because one shared
+block runs at every depth, its key
+and value projections are the same at
+every iteration, so cache entries can
+be shared along the trajectory — with
+a budget of k entries, iteration i
+reuses entry i mod k. Quality is
+nearly flat in the budget and peaks
+at small nonzero sharing (a stride of
+4 scores 5.86 on MT-Bench, above the
+unshared baseline's 5.66): the cache
+the trajectory needs is much smaller
+than the trajectory is long. Source:
+Paper 048, Section 6.2.

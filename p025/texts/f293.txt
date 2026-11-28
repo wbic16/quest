@@ -1,0 +1,16 @@
+Foundation: Galois group
+The group of symmetries of the algebraic numbers over Q:
+the bijections of the field of all algebraic numbers that
+fix every rational number and respect addition and
+multiplication — equivalently, the permutations of the
+roots of all rational polynomials that respect every
+polynomial relation among them. Written G_Q; with a finite
+set Sigma of places adjoined, G_{Q,Sigma} is the quotient
+through which every extension unramified outside Sigma
+factors — the Galois group as Paper 025 uses it, acting on
+Tate modules and cohomology. A representation of a Galois
+group is a way for it to act by linear maps on a vector
+space, and most of arithmetic geometry is the study of a
+few such actions.
+Builds on: group.
+Source: Paper 025.

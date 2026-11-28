@@ -1,0 +1,24 @@
+Concept: loop 2 as the principal
+refinement site. The paper's central
+per-loop finding: among the refinement
+loops (r >= 2), the second loop does
+the productive work. It carries the
+largest per-loop output shift and the
+largest inter-loop attention
+re-routing, and it is where effective
+rank peaks (174.6 in the four-loop
+model, against 172.5 and 158.2 at loops
+3 and 4 — the paper's Table 3). Loop 1
+is not a rival: it builds the context
+and the frozen cache (1.2.578) every
+later loop reads. And the final loop's
+large output-side share is readout, not
+refinement — its effective rank is the
+lowest of the refinement loops (the
+paper's Figure 7). The concentration is
+the gain side of the gain-cost view
+(1.2.579) made local: refinement is not
+spread across the loops a model is
+given; it happens, in this family, at
+the first extra loop. Source: Paper 042
+(Sections 4.2, 5; Table 3; Figure 7).

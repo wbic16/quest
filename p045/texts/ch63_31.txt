@@ -1,0 +1,47 @@
+# 63.3.1 — References and imports
+
+The work: Kang, Zhang, Kuang, Majamaki,
+Jaitly, Ma & Qin, 'LaDiR: Latent
+Diffusion Enhances LLMs for Text
+Reasoning', arXiv:2510.04573v1 [cs.CL],
+6 October 2025 — a version 6 stands (23
+April 2026) and the work appears as a
+conference paper at ICLR 2026. Held
+text: the arXiv HTML of v1, fetched
+once, appendices A-G entire. The paper
+stood at rank 10 of the reference
+frontier, cited in the bibliography of
+Chapter 56's paper (LoopCD); it was
+identified by title and authors, its
+queue record carrying no identifier.
+
+Imports the filing leans on. The latent
+reasoning line the paper positions
+itself against and is compared with in
+its Table 1: Coconut (Hao et al. 2024),
+CODI (Shen et al. 2025), Soft Thinking
+(Zhang et al. 2025), Discrete Latent (Su
+et al. 2025), iCoT (Deng et al. 2023),
+Pause Token (Goyal et al. 2023) — the
+descent Chapter 56's bibliography maps.
+The diffusion line: LLaDA (Nie et al.
+2025), Dream (Ye et al. 2025), MGDM (Ye
+et al. 2024) and block diffusion
+(Arriola et al. 2025), whose
+interpolation between autoregression and
+diffusion the block scheme (1.2.614)
+inherits. Flow matching (Lipman et al.
+2022), the objective founded here at
+1.3.372; FlowGRPO (Liu et al. 2025), the
+source of the rollout's step reduction;
+and the group's own prior line on flow
+of reasoning (Yu et al. 2024, 2025),
+which the senior authors carry into this
+work.
+
+Held ground used, not revised: the
+recurrent trajectory (1.2.524) as the
+contrast the founding of cluster AV is
+argued against; correctness separability
+of latent trajectories (1.2.602) as the
+frame Q216 is asked in.

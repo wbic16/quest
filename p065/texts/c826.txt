@@ -1,0 +1,38 @@
+# 1.2.826 — the decontamination pass
+
+The harness's guard at the seam
+between the textbook and the
+examination (Gao et al., Paper
+065): the janitor. Build the word
+13-grams of a training corpus;
+match them against the test
+documents a task will ask about;
+where a test 13-gram stands in the
+training text, cut a window of
+two hundred characters around the
+hit — and where a document's hits
+pass the dirtiness cutoff of ten,
+treat the document itself as
+dirty. What survives is a corpus
+with its measured overlaps
+removed: contamination, defined
+operationally as a shared run of
+thirteen words. The device is the
+mirror image of the book's other
+anti-contamination concept
+(1.2.764): that one guards a table
+from the corpus, by the form of
+the table's publication; this one
+guards the corpus against a named
+table, by excision, and its claim
+is mechanical where the other's is
+probabilistic. Its limits are its
+definition's: a paraphrase, a
+translation, or a re-typeset
+problem shares no thirteen-word
+run with its source and passes
+entire (Q297). And the pass stands
+outside the evaluation machine
+(83.1.2): nothing in a run checks
+that it was ever run. (Paper 065,
+Chapter 83.)

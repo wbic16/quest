@@ -1,0 +1,27 @@
+
+
+Concept: system-level caching — the frame
+Paper 034 files. A cache kept not inside one
+run of a model but at the level of the
+serving system whole: its entries are shared
+across every run the system serves and
+outlive the run they were born in. The paper
+sorts the family into two kinds. The
+monolithic kind stores whole conversations
+and their generation states, and uses again
+the largest unbroken piece it can; it is cheap
+to build and dear in memory and bandwidth,
+and it breaks under small changes of the
+wording. The modular kind stores the
+reasoning broken into steps and hands the
+steps back to a model, which must still
+generate; it stands changes better and can
+never be checked whole. Against both kinds
+the paper prices any design on four
+measures: how much of the class it means to
+cover it truly covers, and how it stands
+small changes; whether a hit can be trusted;
+how much of the reasoning a reader can see
+inside an entry; and what the cache costs to
+build, to keep, and to use. Source: Paper
+034. NEW in Paper 034.

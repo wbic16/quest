@@ -1,0 +1,46 @@
+# 1.2.892 — the residue release
+
+A filter's discards, published
+as a resource. AfLite (1.2.884)
+removes 31,690 of the work's
+validated problems as too biased
+to examine with — the count
+printed as 31k — and the work
+releases them anyway, as
+additional training data. The
+full release, 43,972 problems,
+is the union: the debiased
+development and test splits
+entire (1,267 and 1,767, shared
+by both releases), and a
+training split of 40,938 that is
+the kept 9,248 and the discarded
+residue together. The headline
+models train on the union — the
+learning curve's largest size is
+the full 40,938 — so the
+examination's scores are earned
+by models taught in part on the
+very instances its filter judged
+unfit to test on. Its delta is
+against the decontamination pass
+(1.2.826) and the contamination
+audit (1.2.881). There, suspect
+material is excised from a
+corpus, or a finished table is
+certified from its scores; in
+neither does the removed
+material come back as the
+instrument's own fuel. Here the
+residue carries a double
+standing — too biased to examine
+with, good enough to train on —
+and the work's own footnote
+sharpens it: trained on the
+debiased 9,248 alone, its two
+headline models stand at chance.
+What the kept training split
+teaches, and whether the table's
+difficulty is a property of its
+test split only, is Q336.
+(Paper 075, Chapter 93.)

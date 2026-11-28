@@ -1,0 +1,28 @@
+Concept: the fall-through match. A
+defect class in compiled pattern
+matching, sibling to pattern-literal
+conflation (1.2.569): the language
+promises that a match no alternative
+covers raises a failure — OCaml's
+Match_failure, by its reference manual —
+but the compiled matcher omits the
+failure path for a shape of match, here
+a non-exhaustive match over pairs of
+integers, and control falls through the
+match into a wild jump: safe source
+code, warned at compile time as
+non-exhaustive, crashes with an illegal
+instruction or a segmentation fault
+instead of raising. Where conflation
+corrupts which branch is taken, the
+fall-through corrupts what happens when
+none is: the exhaustiveness warning
+exists at compile time, but the runtime
+contract it guards is the compiled
+code's to keep. Found by generated tests
+in OCaml 5.4.1 and 4.14.4 alike; the
+blog dates the defect's life at 24
+years, an attribution the filing carries
+as such. Source: Paper 041 (blog;
+ocaml/ocaml issue 15185, read by the
+house).

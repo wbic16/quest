@@ -1,0 +1,49 @@
+
+
+# Paper 031 — Open questions Q159-Q162
+
+Q159. What sets the optimal size for a fixed
+document (1.2.452)? The piece's hypothesis
+rests on two matched comparisons and one
+sweep: is the optimum a function of the
+document's length, its repetitiveness, its
+entropy rate — or an artifact of the training
+recipe, moving with the replay window and the
+context? A second corpus, or a second recipe
+on the same corpus, would begin to separate
+the readings.
+
+Q160. Determinism in practice (1.2.449,
+49.1.2, M1). The shared-training construction
+requires the encoder's and decoder's runs to
+stay bit-identical. Across different GPUs,
+library versions, and driver stacks, floating
+point does not promise that. Is there a
+divergence signal cheaper than a failed
+decode — a checksum of the trajectory that
+both sides can compare as they go — or is
+every artifact of this kind exactly one
+hardware pairing deep?
+
+Q161. The provenance of savings (1.2.457,
+49.2.1, M3). The total prices bytes, not their
+origin. Is there a decomposition of a total
+into what was learned from the input, what
+was designed in by hand, and what was found by
+search — priced in the same bytes — and would
+the benchmark's sole-predictor entries still
+lead under it? The piece raises the question
+in its Discussion and leaves it open; the
+book takes it up as asked.
+
+Q162. Replay's exchange rate (1.2.450). One
+doubling and a fraction of the window bought
+1.21% of payload for about 40% more
+computation, measured once, on one corpus,
+at one model size. As the window grows past
+the document's own length scales — the size
+of its articles, its templates, its repeated
+structure — does the exchange rate fall off a
+cliff, taper smoothly, or hold? Is there a
+compute-optimal replay, the way there is a
+compute-optimal size (Q159)?

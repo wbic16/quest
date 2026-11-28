@@ -1,0 +1,32 @@
+Concept: the distributional trace
+norm and square-root Bregman
+regularity — Paper 103's §2
+machinery for doing singular-value
+calculus under a product measure.
+For A ∈ R^{X×Y} and μ = μX × μY,
+∥A∥_{tr,μ} :=
+∥diag(μX)^{1/2} A diag(μY)^{1/2}∥_{S1}
+and ∥A∥_{op,μ} likewise with the
+operator norm; a μ-normalized SVD
+writes A(x, y) = Σ_i σ_i a_i(x)
+b_i(y) with the singular vectors
+orthonormal in L2(μX), L2(μY).
+The matrix square-root Bregman
+divergence D_sr(P∥Σ²) :=
+tr(Σ) − tr(P^{1/2}) +
+(1/2) tr(Σ^{−1}(P − Σ²)) is, by
+Lemma 2.1's polar identity,
+exactly the second-order remainder
+of ∥A∥_{tr,·} around μ (the
+leverage-centered trace defect),
+is independent of the SVD chosen,
+and passes to subsets of singular
+modes by pinching. (A, μ) is
+B-Bregman regular when both
+sides' remainders are at most
+B · DKL — the regularity the
+variational step of §3.1 buys and
+Lemma 2.2 spends as quadratic
+MGF, cubic Bessel and Bures trace
+bounds. Source: Paper 103. NEW
+in Paper 103.

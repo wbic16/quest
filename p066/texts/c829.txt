@@ -1,0 +1,37 @@
+# 1.2.829 — the model-written seed
+
+Test inputs written by a language
+model that has read the answer.
+EvalPlus opens its generation by
+showing ChatGPT the ground-truth
+implementation and a few example
+inputs, and asking for interesting
+ones — inputs that probe corner
+cases and difficult functionality
+inside the valid input structure.
+A model can satisfy semantic
+constraints a blind generator
+cannot: it can write a palindrome
+when the problem wants palindromes,
+a valid date when the problem
+wants dates. Around thirty seeds
+per problem, drawn with three
+prompts, are the whole of the
+apparatus that works this way —
+the one stage that reads the
+solution it will test against,
+white-box, where the mutation
+that follows (1.2.830) works
+blind. Two properties ride with
+the device. The seeds aim where
+the seed-writer's understanding
+aims: the examination's notion of
+an interesting input is, at this
+stage, a model's notion. And the
+seed-writer stands among the
+judged — ChatGPT's seeds help
+build the suite that grades
+ChatGPT's own samples, so the
+examinee has had a hand in the
+examination's idea of difficulty
+(Q300). (Paper 066, Chapter 84.)

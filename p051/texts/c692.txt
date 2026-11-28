@@ -1,0 +1,39 @@
+# 1.2.692 — the observer's ladder of equivalences
+
+Four successively broader answers to
+the question of when two presentations
+are the same, each stated as what an
+observer inside the described world
+can do (the paper's Table 7).
+Isomorphic: the presentations differ
+only in labels, and the observer
+cannot see labels. Compositional
+(1.2.691): each one's functions are
+compositions of the other's, and the
+observer can feed measurements into
+further measurements. Computational:
+the same after adjoining, for each
+set, an equality test and a branching
+operation — MLISP's d (1.2.685) is the
+branching operation's form — and the
+observer can tell whether two results
+agree and act on the answer.
+Definitional: each one's functions are
+definable from the other's with
+quantifiers, and the observer can
+search a whole set; at this level, on
+a finite set, equivalence is sameness
+of symmetry group, and the count of
+structures with n elements collapses
+to the conjugacy classes of subgroups
+of the permutation group — 1, 2, 4, 11
+and 19 for n up to 5. The ladder's
+point is that 'the same structure' is
+not one notion but a family indexed by
+an observer's powers, and a corpus of
+presentations must say which rung it
+counts at: the work counts at the
+first, files the second as its closed
+structures, and reads the third as the
+approximation to observers like us.
+Filed from Paper 051.

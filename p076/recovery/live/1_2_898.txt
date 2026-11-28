@@ -1,0 +1,33 @@
+# 1.2.898 — the two-dimensional coordinate embedding
+
+How a block shared across depth
+steps knows which step it is
+computing. Paper 076 (its
+Equations 6 and 7) gives every
+state a coordinate in two
+dimensions at once: the sinusoidal
+position embedding of the symbol's
+place in the sequence and the
+sinusoidal embedding of the
+recurrent step, computed
+separately for each dimension and
+summed into one vector, added to
+the state before each application
+of the block. A block whose
+parameters are tied across steps
+would otherwise face each revision
+with no mark of the revision's
+number — the same computation,
+distinguishable only by the state
+it is handed. The summed coordinate
+makes depth addressable: the block
+can count its own revisions, spend
+early steps on gathering and later
+steps on settling, and the halting
+mechanism (1.2.896) inherits a
+clock. The device is small and
+load-bearing: every later member
+of the loop line that varies its
+behaviour by step stands on some
+form of it. (Paper 076, Chapter
+94.)

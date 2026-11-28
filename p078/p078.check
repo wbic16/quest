@@ -1,0 +1,51 @@
+# House check for Paper 078 (Clark et al., 'Think you have
+# Solved Question Answering? Try ARC, the AI2 Reasoning
+# Challenge', arXiv:1803.05457v1), against the held text.
+# Declared before integration; every number below is drawn
+# from the held text's tables and prose.
+# -- Table 1: the partition closes entire --
+arith 1119 + 299 + 1172 == 2590 tol 0
+arith 2251 + 570 + 2376 == 5197 tol 0
+arith 1119 + 2251 == 3370 tol 0
+arith 299 + 570 == 869 tol 0
+arith 1172 + 2376 == 3548 tol 0
+arith 3370 + 869 + 3548 == 7787 tol 0
+arith 2590 + 5197 == 7787 tol 0
+# -- Table 2: grade counts close entire --
+arith 94 + 233 + 506 + 84 + 372 + 1072 + 229 == 2590 tol 0
+arith 176 + 591 + 1101 + 179 + 557 + 2139 + 454 == 5197 tol 0
+# -- Table 7 (Appendix A): the source counts close entire --
+arith 71 + 15 + 38 + 0 + 19 + 3 + 36 + 66 + 221 + 36 + 14 + 1762 + 23 + 12 + 45 + 103 + 14 + 12 + 60 + 37 + 3 == 2590 tol 0
+arith 129 + 32 + 62 + 1 + 59 + 3 + 61 + 89 + 411 + 56 + 19 + 3366 + 34 + 37 + 67 + 422 + 44 + 29 + 151 + 120 + 5 == 5197 tol 0
+arith 1762 + 3366 == 5128 tol 0
+# -- the corpus-mining example: 360 terms under 2 templates --
+arith 360 * 2 == 720 tol 0
+# -- footnote 3: the vocabulary claim survives either reading --
+ratio 6318 / 6329 * 100 == 99.8 tol 0.05
+ratio 6319 / 6329 * 100 == 99.8 tol 0.05
+# -- Table 2 percentages recomputed from the counts --
+ratio 94 / 2590 * 100 == 3.6 tol 0.05
+ratio 1072 / 2590 * 100 == 41.4 tol 0.05
+ratio 229 / 2590 * 100 == 8.8 tol 0.05
+ratio 176 / 5197 * 100 == 3.4 tol 0.05
+ratio 2139 / 5197 * 100 == 41.2 tol 0.05
+ratio 454 / 5197 * 100 == 8.7 tol 0.05
+# -- the Challenge share of the whole set --
+ratio 2590 / 7787 * 100 == 33.3 tol 0.05
+# -- designed items: exact fragments of the held text --
+present p078-paper.txt two baseline neural models
+present p078-paper.txt Three neural baseline models, DecompAttn, BiDAF, and DGEM, for QA
+present p078-paper.txt is the largest public-domain set of this kind (7,787 questions)
+present p078-paper.txt A sampled analysis suggests the corpus mentions knowledge relevant to 95% of the Challenge questions
+present p078-paper.txt (scoring up to 61%)
+present p078-paper.txt Only 11 question words, mainly proper nouns, do not appear in the corpus: Daphne, Sooj, LaKeisha, Quickgrow, Hypergrow, CCGCAT, nonsnow, Quickgrow, Coaccretion, HZn, MgBr
+present p078-paper.txt In contrast, their performance on the Easy set is generally between 55% and 65%
+count p078-paper.txt Quickgrow == 2
+# -- the tables arm's shapes (cells hand-read where shifted) --
+tables-count p078-paper.html.tables.json 0 == 5
+tables-count p078-paper.html.tables.json 1 == 9
+tables-count p078-paper.html.tables.json 6 == 13
+tables-count p078-paper.html.tables.json 7 == 24
+tables-contains p078-paper.html.tables.json 7 Mercury
+tables-contains p078-paper.html.tables.json 6 27.11
+tables-contains p078-paper.html.tables.json 0 7787

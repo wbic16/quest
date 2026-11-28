@@ -1,0 +1,27 @@
+PASS | T3 has 15 benchmark rows | 15 rows
+PASS | T3 prose: Qwen3-235B-Base beats DeepSeek-V3 on 14 of 15 | counted 14
+PASS | T3 prose: Qwen3-235B-Base beats Qwen2.5-72B on all 15 | counted 15
+PASS | T4 has 15 benchmark rows | 15 rows
+PASS | T4 prose: Qwen3-32B-Base beats Qwen2.5-72B on 10 of 15 | counted 10
+PASS | FINDING T4: prose claims Scout beaten on all 15; the table itself shows 14, the exception INCLUDE (Scout 68.09 > Qwen3-32B 67.87) | counted 14; exception: [('INCLUDE', 68.09, 67.87)]
+PASS | T23 RULER: Avg column = mean of six length scores (16 rows) | 16 rows; mismatches: []
+PASS | T22 delta annotations recompute (Stage3/Stage4 vs prior stage): 29 of 30 exact | 30 annotations checked; the one display-grain exception: [('LiveBench 2024-11-25', 'S4-NT', 57.1, 59.8, 2.8)]
+PASS | FINDING T22: LiveBench Stage-4 non-thinking annotation prints +2.8; its own displayed cells give 59.8 - 57.1 = +2.7 | one annotation of thirty
+PASS | T22 ThinkFollow row shape (no Stage 2; Stage3 88.7; Stage4 98.9 annotated +10.2, recompute exact) | parsed: [None, (88.7, None), (98.9, 10.2)]
+PASS | T24-35 per-language Average = mean of printed component scores | 252 rows checked; off by >0.15: []; off by exactly 0.1 (rounding grain): 9 [(25, 'Gemini2.5-Pro', 76.8, 76.9), (25, 'Qwen3-1.7B', 52.8, 52.9), (25, 'Qwen3-1.7B', 37.0, 37.1), (31, 'Gemma-3-27b-IT', 47.0, 47.1), (31, 'Qwen3-1.7B', 29.0, 28.9), (32, 'Qwen3-235B-A22B', 49.4, 49.5), (33, 'Qwen3-30B-A3B', 67.4, 67.5), (33, 'Qwen3-14B', 43.2, 43.1), (34, 'Qwen3-32B', 46.6, 46.5)]
+PASS | T10 # Langs equals the number of listed language tags | {'Multi-IF': (8, 8), 'INCLUDE': (44, 44), 'MMMLU': (14, 14), 'MT-AIME2024': (55, 55), 'PolyMath': (18, 18), 'MLogiQA': (10, 10)}
+PASS | T36 per-family code counts match the printed # Langs | []
+PASS | T36 total = 80 supported languages (text) and 122 - 80 = 42 unoptimized (text) | total counted 80
+PASS | T11 prose: Qwen3-235B (Thinking) beats DeepSeek-R1 on 17 of 23 | counted 17 of 23 rows parsed
+PASS | T12 prose: Qwen3-235B (Non-thinking) beats GPT-4o on 18 of 23 | counted 18 of 23 rows parsed
+PASS | T13 prose: Qwen3-32B (Thinking) beats QwQ-32B on 17 of 23 | counted 17 of 23 rows parsed
+PASS | T5 prose: Qwen3-14B-Base beats Gemma-3-12B and Qwen2.5-14B on all 15 | vs Gemma 15, vs Qwen2.5-14B 15
+PASS | T5 prose: Qwen3-30B-A3B-Base beats Qwen2.5-14B on all 15 | counted 15
+PASS | Ratio: 235B is 35% of DeepSeek-V3 671B (T11 prose) | 0.350
+PASS | Ratio: 22B activated is 60% of 37B (T11 prose) | 0.595
+PASS | FINDING ratio: T3 prose calls 22B of 37B activated "2/3"; the printed counts give 0.595, and the report itself says 60% at Table 11 | 22/37 = 0.595 vs 2/3 = 0.667
+PASS | Ratio: GPU hours 1,800 vs 17,920 as "1/10" (T21) | 0.1004
+PASS | Ratio: 32B is 11x the activated params of 30B-A3B 3B (prose) | 10.67
+PASS | T21 pass@64: RL leaves AIME pass@64 unchanged, distillation raises it | verified by reading T21 cells: 90.0->90.0->93.3 (AIME24); 83.3->83.3->86.7 (AIME25)
+
+25/25 checks pass

@@ -1,0 +1,20 @@
+Concept: the log-rank conjecture —
+Lovász and Saks's 1988 conjecture
+that deterministic communication
+complexity is polynomially bounded
+by the logarithm of rank: for every
+Boolean matrix M of real rank
+r ≥ 2, D^cc(M) ≤ (log2 r)^{O(1)}.
+The standing gap it asserts does
+not occur: log2 r ≤ log2 χ(M) ≤
+D^cc(M) ≤ r + 1, the lower end a
+counting bound, the upper end a
+trivial protocol. On the
+lower-bound side, Göös, Pitassi
+and Watson's matrices force
+D^cc = Ω̃((log2 r)^2); on the
+upper-bound side the field's best
+stood at the square-root line
+(1.2.1123) until Paper 103 claimed
+past it. Source: Paper 103. NEW
+in Paper 103.

@@ -1,0 +1,35 @@
+# 1.2.951 — The regular-density form of the cell's Jacquet module
+
+Lemmas 3.3 and 3.4 of the work. The
+Casselman-Jacquet module (1.2.949) of
+the distributions on a Bruhat cell is
+not an analytic object at all: it is
+the regular functions on the cell,
+times the invariant measure. Lemma 3.4:
+S(C(w), E(sigma))'^[n] = (R(C(w)) tensor
+V_sigma^*) delta_{C(w)} — every
+n-nilpotent tempered
+E(sigma)-distribution on the cell is a
+regular function on the cell tensored
+with a dual coefficient, against the
+N-invariant volume density delta_{C(w)}.
+The scalar heart is Lemma 3.3, on a
+nilpotent homogeneous space N/U: a
+distribution killed by n^k is a regular
+function of bounded degree times
+delta_{N/U}, and every such density is
+killed by some n^k — on N/U the notions
+'polynomial' and 'regular function'
+coincide, and S(N/U)'^[n] = R(N/U)
+delta_{N/U}. The general coefficient
+case is reached by a composition series
+of V_sigma: N acts trivially on each
+graded piece, each piece contributes
+its regular densities, and nilpotence
+at finite order survives the finite
+assembly. This identity is the bottom
+of the whole proof: it is what the
+exactness (1.2.950) is computed from,
+and what the scalar comparison
+(1.2.953) is stated about. (Paper 084,
+Chapter 102.)

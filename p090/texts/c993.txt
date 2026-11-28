@@ -1,0 +1,36 @@
+# 1.2.993 — The dominance transfer theorem
+
+The Borel-Weil theorem for noncompact
+groups (Theorem 7.27, summarizing the
+author's 1984 work through Wong). Let
+V be a maximal globalization over X =
+G/L with infinitesimal character
+lambda_L, s = dim_C Z the dimension of
+the compact core. Call lambda_L +
+rho(u) weakly dominant when
+<alpha^vee, lambda> is never a
+strictly negative real number for
+coroots alpha^vee in u, strictly
+dominant when it is always positive or
+non-real (Definition 7.26). Under weak
+dominance: H^{n,q} vanishes unless q =
+s; if L = L_max then H^{n,s} is
+irreducible or zero; and whether the
+Harish-Chandra module of H^{n,s} is
+Hermitian, and whether it is
+unitarizable, transfer from V — the
+properties pass from the Levi factor's
+representation to the induced one.
+Under strict dominance both transfers
+are if and only if. The infinitesimal
+characters shift by the half-sum of
+roots in u: H^{0,q} has lambda_L -
+rho(u), H^{n,q} has lambda_L + rho(u)
+(Proposition 7.25). Theorem 7.28
+restates Borel-Weil in top degree as
+the compact case: H^{n,n}(K/T, L_mu)
+answers to dominant mu. The dual
+statement, for minimal globalizations
+and compact supports, is Corollary
+8.15 (1.2.995). (Paper 088, Chapter
+106.)

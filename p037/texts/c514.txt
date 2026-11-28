@@ -1,0 +1,25 @@
+Concept: task time in SciNet — two numbers
+per task per placement: researcher_hours,
+the hands-on work of the research team for
+one typical instance, and elapsed_hours,
+the calendar time including waiting
+(incubations, computing runs, ethics
+review), never less than the first. Times
+are sums over the task's substeps
+(1.2.513), estimated for a researcher of
+average skill with no generative-AI help,
+and estimated separately in each subfield
+where the task is performed, because the
+same task is different work in different
+places: for a typical task timed in five
+or more subfields the longest estimate
+runs about 2.5 times the shortest in
+hands-on hours, 4.0 times in elapsed.
+Where a second model (Opus 5.5) timed
+1,489 placements the first (Opus 4.8) had
+declined or missed, its minutes are scaled
+by 1/1.66, the factor measured on 60
+placements both models timed (rank
+correlation 0.95). Hours per year per task
+are derived in TIME_USE.md. Source: Paper
+037 (METHODOLOGY.md Section 5).

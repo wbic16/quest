@@ -1,0 +1,25 @@
+Concept: the distribution mismatch.
+Paper 046's named cause of latent
+reasoning's instability: a Transformer's
+hidden state lives in the output
+contextualized space, while its input
+embeddings live on the input embedding
+manifold the weights were trained to
+consume; feeding the hidden state back
+as the next input — the raw recurrence
+of the first latent methods — crosses
+the two spaces at every step, and the
+error compounds along the trajectory.
+The mismatch is worst where input and
+output embeddings are untied, which is
+why the failure it breeds, feature
+collapse (1.2.629), grows with model
+scale in the paper's tables. Every
+part of the method is a bridge across
+it: the predictive component is built
+in the input space, the fusion
+(1.2.624) blends toward it, and the
+adapter (1.2.633) is an explicit
+projection across it. Builds on
+1.2.524. Source: Paper 046, Sections
+1, 3.2 and C.3.

@@ -1,0 +1,52 @@
+CAVEATS ON THIS FILING. (i) The blog's
+headline totals outrun the companion
+paper's, and the two sources count
+differently. The paper (October) reports
+349 found and 300 reported across
+fourteen systems, keeping 'found' and
+'reported' apart, with statuses —
+duplicate, won't report, not yet
+reported, declined — that the blog's
+phrasing ('uncovered 535'; 'reported 535
+bugs upstream') collapses. The blog
+(November) is the later snapshot of a
+campaign still running, and nothing in
+either text is contradicted by the
+other; but only the paper's figures are
+internally recomputed by the house
+(59.1.3), and the blog's totals stand
+attributed. (ii) The bug lifetimes are
+the authors' datings. For SQLite the
+maintainer's on-record bound ('at least
+February 2014') is weaker than the
+blog's 'nearly 13 years' though
+consistent with it; the OCaml report as
+read does not date its bug's
+introduction, and the PostgreSQL
+report's neither — the 24-year and
+21-year figures stand attributed to the
+blog. (iii) The blog's PostgreSQL case
+(670 bytes, 26 levels, nearly 100 GB) is
+larger than the report's measured proof
+of concept (521 bytes, depth 20, about
+1.65 GB); it is consistent under the
+report's doubling law, and the house
+verified the law and the measured point,
+not the extrapolated one. (iv) The
+work's own concession binds the filing:
+the results 'do not yet validate
+Ephyra's design choices', and the loop
+used is reproducible in any PBT library
+with handwritten generators and
+shrinkers — the concepts at this chapter
+accordingly price the loop and its
+artifact (1.2.562-1.2.565, 1.2.574),
+which the evidence exercises, and not
+the library's particulars beyond what
+the record shows. (v) The results are
+the authors' campaigns, attributed; the
+house verified the public record around
+them — four upstream reports read
+entire, two indexes counted, the paper's
+arithmetic recomputed — and ran no
+campaign of its own.

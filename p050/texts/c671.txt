@@ -1,0 +1,22 @@
+# 1.2.671 — length generalization
+
+Solving, to the same standard, inputs
+longer than any the training ever
+showed. The phenomenon is the paper's
+object and its measure: a model trained
+on lengths under 20 that still solves
+parity at 100 digits has it; one that
+fails at 21 does not, however well it
+does inside the trained range. The frame
+the paper inherits from Zhou et al.
+gives the phenomenon its edge: perfect
+length generalization is the signature
+of having learned the true algorithm
+rather than a length-bounded pattern —
+RASP-L programs length-generalize, and
+solutions that are not RASP-L do not.
+Filed from Paper 050, where the property
+is pursued by construction: an
+architecture whose depth follows the
+problem, trained so that what it learns
+is a step that does not mention length.

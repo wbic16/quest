@@ -1,0 +1,24 @@
+# 1.2.759 — the five-type answer contract
+
+The benchmark's answer discipline:
+every open-ended row declares its
+answer's type from a fixed set of
+five — numerical, expression,
+equation, tuple, interval — and
+multi-answer rows declare compounds
+of them. The contract is what lets a
+grader judge answers that are
+mathematics rather than labels: an
+expression is not right or wrong as a
+string, only under simplification; an
+equation only under normalization; a
+number only within tolerance. Against
+Chapter 70's integer answer contract
+(1.2.698), which bought mechanical
+verdicts by admitting exactly one
+type, this contract buys coverage —
+6,728 graded rows across the five
+types and 58 compound rows — at the
+price of a judging machine that can
+itself err (1.2.768). (Paper 057,
+Chapter 75.)

@@ -1,0 +1,43 @@
+# 1.2.862 — the translated examination
+
+MathQA-Python: an examination
+carried across a language and
+filtered by its own verdict.
+MathQA's problems arrive with
+ground-truth programs in a
+domain-specific language; the work
+translates those programs into
+Python, then keeps only the
+problems whose translated code,
+run, evaluates to the declared
+answer — removing forty-five
+percent, and leaving 23,914
+problems: 19,209 for training,
+2,822 for validation, 1,883 for
+test. The filter is the executed
+verdict (1.2.854) spent at the
+examination's construction: a
+problem survives exactly where
+translation and answer key agree,
+so the set measures synthesis on
+the survivors of its own making.
+What the removed share would have
+measured — mistranslations and
+hard problems alike — is nowhere
+in it, and the pre-filter count is
+nowhere printed, so the
+forty-five percent stands
+attributed. The original survives
+beside it as a control: the same
+problems in their native form, on
+which fine-tuned models score
+higher than on the translation —
+83.8 against 81.2 at the largest
+size — so the crossing costs the
+judged something the native form
+does not charge. The book's
+transcribed examination (1.2.702)
+drops a contest's frame in the
+carrying; this one drops whatever
+its filter cannot carry, and says
+so. (Paper 071, Chapter 89.)

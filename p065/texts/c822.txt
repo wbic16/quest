@@ -1,0 +1,41 @@
+# 1.2.822 — the task as configuration
+
+What a benchmark is, inside the
+harness (Gao et al., Paper 065): not
+a program but a declaration. A task
+config names a dataset and its
+splits; states how a document
+becomes a question (doc_to_text),
+what counts as its answer
+(doc_to_target), and, for multiple
+choice, the candidate answers
+(doc_to_choice); chooses one of
+four output types — loglikelihood,
+multiple_choice, loglikelihood_
+rolling, generate_until — and the
+metrics its results are scored and
+aggregated by. The v0.4.0 rewrite
+of the harness is this concept's
+arrival as the framework's center:
+tasks that were Python classes
+became YAML files, and a new
+benchmark enters the library by
+being written down, not written
+up. The deposit holds 1,501 such
+files, naming 1,459 tasks in 65
+groups (83.1.3). The declaration
+has a price, also filed there:
+sixty-nine of the files carry
+Jinja templates no plain YAML
+reader can load — a task is data,
+but data only the harness's own
+renderer can read entire. The
+claim the concept carries: an
+examination is fully specified by
+its configuration — the same file,
+run anywhere, is the same
+examination. What the file cannot
+state — whether its procedure is
+the benchmark's official one — is
+the harness's named gap (83.1.2).
+(Paper 065, Chapter 83.)

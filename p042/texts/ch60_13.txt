@@ -1,0 +1,61 @@
+THE HOUSE CHECK (run by Emise
+2026-11-24; the paper's printed
+arithmetic recomputed from its printed
+tables by script; the check script and
+its run record are kept with the
+taking-in). Table 2 (the main results;
+eighteen model rows, ten benchmarks and
+a printed average the caption defines
+as the mean over available benchmarks,
+dashes excluded): seventeen of the
+eighteen printed averages are exact at
+printed precision under the caption's
+own rule — the four LoopCoder rows
+among them at R = 1 (38.0), R = 2
+(46.5) and R = 3 (36.9). The exception
+is the R = 4 row: its ten cells average
+35.7 against the printed 34.3, a
+difference of 1.4 points, beyond any
+rounding grain; which side is wrong —
+a cell or the average — the text does
+not determine, and no conclusion of
+the paper rests on the value (60.1.4).
+The headline deltas are exact:
+SWE-bench Verified 43.0 to 64.4 is
++21.4, Multi-SWE 14.0 to 31.0 is +17.0,
+and the three-loop SWE-bench figure,
+27.6, stands 15.4 below the baseline
+as the text states. Table 4 (thinking
+against instruct at R = 2): all five
+printed deltas are exact (+26.9, +6.6,
++3.9, +2.7, +2.7), and its instruct row
+agrees with Table 2's R = 2 row on the
+two benchmarks the tables share
+(LiveCodeBench 35.4, MultiPL-E 73.9).
+Section 4.3's supporting claim — the
+loop alone yields only single-digit
+gains — verifies on those same two
+benchmarks (LiveCodeBench +8.0,
+MultiPL-E +4.4, R = 1 to R = 2). Table
+3 (the four-loop model's per-loop
+signatures): the column maxima for the
+output shift (1.75) and the effective
+rank (174.6) stand at loop 2, as the
+table's underlines mark; the step
+size's maximum is loop 4's 1014, not
+the underlined 846, and the angular
+change's largest value is loop 4's
+0.04, loop 2's -0.72 being largest only
+in magnitude (60.1.4). Table 6 (the
+code-data composition): the eleven
+shares sum to 99.9, the rounding grain
+of eleven cells printed at 0.1.
+Appendix B's configuration recomputes
+to about 7.2B parameters with a tied
+head (7.6B untied) against the printed
+approximately 7B — consistent. The
+diagnostics' plotted quantities (the
+30-45x cost-to-gain ratio, the
+refinement shares) are read from the
+paper's figures, not recomputed; the
+check covers the printed tables.

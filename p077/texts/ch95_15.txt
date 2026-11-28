@@ -1,0 +1,93 @@
+# 95.1.5 — Open questions, novelty
+
+Q344, THE FIVE ENDINGS. Appendix F
+gives the human evaluators five
+endings, and must pick the best one,
+while calling the task "the exact
+same task as is given to the models"
+— whose task, stated at section 5,
+is four-way. Which form did the
+human evaluation actually take, and
+what does the answer do to the
+95.6% headline: measured against
+five endings it is the stronger
+result, against four the comparable
+one, and the work's own appendix
+asserts both at once.
+
+Q345, THE CONVERGENCE GRAIN. The
+filter runs until the discriminator's
+accuracy converges, but no criterion
+is stated — no threshold, no
+patience, no cap — and the two
+statements of the one-sentence limit
+disagree in grain: the caption's
+"to random" against the text's 35%,
+"slightly higher than random". What
+separates a converged filter from a
+stopped one, and would the surviving
+dataset change under the other
+reading of the limit?
+
+Q346, THE BILLION HOURS. The closing
+estimate draws a log-linear line
+through the printed models' scores
+and extends it to the human line,
+pricing the crossing at a billion
+GPU-hours. The fit's residuals are
+not printed and the line's slope is
+carried by the few largest models.
+Is the billion a property of the
+task, or of the five points the line
+was drawn through — and what does
+the estimate become when the next
+generation of models moves the
+points?
+
+Q347, THE TRANSFER OF HARDNESS. A
+set filtered against one
+discriminator defeats the rest, and
+a set filtered against the weaker
+sibling still holds the stronger to
+63%. What carries the hardness
+across architectures — the surviving
+questions' length, their topics, or
+the specific deceptions the
+generator learned against the first
+filter — and is the transfer
+symmetric, hardness against a weak
+filter bounding hardness against a
+strong one?
+
+NOVELTY BY AUTHOR — Rowan Zellers:
+True +1 (the house check, 95.1.3),
+False +0, Unknown +10 (the six
+concepts 1.2.902-1.2.907, and
+Q344-Q347), Fiction +0.
+NOVELTY BY AUTHOR — Ari Holtzman:
+True +1, False +0, Unknown +10,
+Fiction +0.
+NOVELTY BY AUTHOR — Yonatan Bisk:
+True +1, False +0, Unknown +10,
+Fiction +0.
+NOVELTY BY AUTHOR — Ali Farhadi:
+True +1, False +0, Unknown +10,
+Fiction +0.
+NOVELTY BY AUTHOR — Yejin Choi:
+True +1, False +0, Unknown +10,
+Fiction +0.
+One held concept is revised by
+this filing (1.2.884, the
+adversarial filter, gaining its
+parent algorithm's founding form);
+the revision is counted in the
+Novelty Index at half weight and
+adds no author's Unknown, the
+concept already standing. Farhadi
+is new to the book; Zellers and
+Bisk return from Paper 074,
+Holtzman from Paper 067, and Choi
+from Papers 074 and 075, and their
+vectors are drawn in this
+chapter's researchers entry
+(95.1.6).

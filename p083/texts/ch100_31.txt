@@ -1,0 +1,123 @@
+# 100.3.1 — References and the frontier
+
+PROVENANCE. The work: Kei Yuen
+Chan, Kaidi Wu, Jun Yu and
+Hongfeng Zhang, 'Stability of the
+smooth Casselman-Jacquet functor',
+arXiv:2606.06243 — v1 submitted
+June 4, 2026 (40 pages); v2
+revised August 6, 2026 (49 pages),
+the version of record: Chapter
+54's bibliography, in Paper 036's
+held text, cites arXiv:2606.
+06243v2 under the key [CWYZ26],
+the held text stamps "arXiv:
+2606.06243v2 [math.RT] 06 Aug
+2026" on its own first page, and
+the published citing paper's
+reference list gives the same
+version. Held texts: the arXiv
+HTML of v2, fetched once
+(1,321,217 bytes, sha256
+087567a6...), and its extraction
+(paper.txt, 152,974 bytes, 2,238
+lines, sha256 1826159e...), the
+house check's ground.
+
+THE REFERENCES LEG RETURNED ZERO,
+AND THE FALLBACK IS NAMED. The
+work's bibliography is author-year
+bracketed ([Ca78], [BZ76],
+[WY26+]) — backlog #1's dialect —
+and moat-prep's refs arm reads
+numbered markers. A hand fallback
+written fresh for this dialect
+(refs_fallback.py, this pass)
+parsed all 37 entries and keyed
+them against the queue: exactly
+one carries an arXiv ID already
+queued ([WY26+], rank 70); the
+probable tier was then hand-
+verified entire, surname by
+surname, against the queue's
+records.
+
+THE FRONTIER: 37 REFERENCES — 9
+IN-QUEUE, 28 NEW. The in-queue
+nine are the field's canon as the
+citing chapter's own frontier
+queued it (ranks 54-73 are
+Chapter 54's bibliography block):
+[CSu21] Schwartz homologies
+(rank 54); [CHM00] Bruhat
+filtrations and Whittaker vectors
+(rank 59); [Wa92] Real Reductive
+Groups II (rank 61); [Ca89]
+Canonical Extensions (rank 63);
+[Wa88] Real Reductive Groups I
+(rank 64); [HS83] Hecht-Schmid,
+characters and asymptotics
+(rank 65); [SW82] Stafford-Wallach
+(rank 66); [CO78] Casselman-
+Osborne (rank 68); [WY26+] the
+authors' own canonical filtration
+(rank 70). Two near-misses were
+checked and set aside: [Ca78],
+Casselman's ICM Jacquet modules
+(1978), is NOT rank 68 — that is
+the Casselman-Osborne paper of
+the same year — and [LOY23] is
+not the queue's Liu records.
+The 28 new stand at would-be
+ranks 676-703, in bibliography
+order: 676 [Ab08] Abe, Jacquet
+modules of principal series; 677
+[AGS15a] Aizenbud-Gourevitch-Sahi,
+derivatives for GL(n,R); 678
+[AGS15b] twisted homology of the
+mirabolic nilradical; 679 [BK14]
+Bernstein-Krotz, smooth Frechet
+globalizations; 680 [BGKKS25+]
+Bernstein et al., norms on
+Harish-Chandra modules
+(arXiv:2510.09370); 681 [BW00]
+Borel-Wallach; 682 [BZ76] and 683
+[BZ77] Bernstein-Zelevinsky, the
+p-adic founding papers this work
+answers; 684 [Ca78] Casselman,
+Jacquet modules for real reductive
+groups; 685 [CM82] Casselman-
+Milicic, asymptotic behavior; 686
+[Ch21], 687 [CS21], 688 [Ch23],
+689 [Ch23+] (arXiv:2212.05919),
+690 [CW26], 691 [CW26+] (in
+preparation) — Chan's branching-
+law series, the program this work
+serves (Q370); 692 [CP25+]
+(arXiv:2503.00886) algorithms for
+Jacquet modules; 693 [CGYD19]
+Chen-Gaitsgory-Yom Din, on the
+Casselman-Jacquet functor — the
+algebraic treatment this work's
+closed forms stand beside
+(100.1.4); 694 [dCl91] du Cloux,
+whose imprimitivity theorem
+1.2.937's proof spends; 695 [Ei95]
+Eisenbud; 696 [McC67] McConnell,
+the intersection theorem behind
+the algebraic Artin-Rees; 697
+[Ka93] Kashiwara; 698 [KV95]
+Knapp-Vogan; 699 [LOY23] Liu-
+Oshima-Yu, Spin(N,1) restriction —
+Jun Yu's own earlier work; 700
+[Sc99] Schneiders, quasi-abelian
+categories; 701 [Tr06] Treves;
+702 [Wa72] Warner; 703 [WZ25+]
+Wu-Zhang, archimedean Bernstein-
+Zelevinsky theory (arXiv:2509.
+08719). The frontier's shape is
+the filing's shape in miniature:
+a borrowed canon, already half
+queued by the borrower, and a
+living program at its growing
+edge.

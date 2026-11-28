@@ -1,0 +1,52 @@
+PASS effective depth at r=32: 2+4*32+2 == 132
+PASS text prints the unfolding '2+4r+2=132'
+PASS real layers: HTML alttext == 8 == 2+4+2  [alttext=8 (the stripped text's '88' is an extraction artifact)]
+PASS heads x head-dim: 55*96 == 5280 == h
+PASS parameter split: 1.5+1.5+0.5 == 3.5B
+PASS materialized params at r=32: 0.5+1.5+1.5*32 == 50.0B (abstract's '50 billion')
+PASS vocabulary 65536 == 2^16
+PASS single-node AFU: 108.75/125 == 87.0%
+PASS MFU vs nominal peak: 108.75/192 = 56.6% rounds to printed 57%  [56.64%]
+PASS at-scale AFU low end: 52/125 = 41.6% within 1pt of printed 41%  [41.6%]
+PASS at-scale AFU high end: 64/125 = 51.2% within 1pt of printed 51%  [51.2%]
+PASS fleet size: 512 nodes x 8 GCDs == 4096 GPUs
+PASS fleet total, fast segment: 4096 x 64 TFLOP/s = 262.1k ~ printed 262  [262.1]
+PASS fleet total, slow segment: 4096 x 52 TFLOP/s = 213.0k ~ printed 212  [213.0]
+PASS tokens per step: 4096 x 4096 == 16,777,216 ('16M')
+PASS steps implied: 795B / 16.78M = 47,384 within 1% of printed 47,000  [47,386]
+PASS abstract '800B tokens' vs Section 4.2 '795B': within 1%
+PASS segment capacity: 795B at 1.0-1.2M tok/s = 184-221h <= 21 x 12h = 252h  [184-221h]
+PASS depth-law median factor: exp(-sigma^2/2) = 0.8825 < 1 ('most often below r-bar')
+PASS Table 1 r-progression: 23 of 24 successive steps non-decreasing  [dips=[('SciQ', 93.6, 93.5)]]
+PASS the single dip is SciQ r16->r32, 93.60 -> 93.50 (-0.10)
+PASS Table 1 endpoints at the printed grain: MMLU 23.32 -> 31.38, ARC-E 57.19 -> 69.91
+PASS math prose: Ours GSM8K flex w/ prompt 38.13 > OLMo-7B-0724 28.73
+PASS math prose: 38.13 < OLMo-2 66.79 (the named exception)
+PASS math prose: Minerva 12.58 > OLMo-7B-0724 5.62 and < OLMo-2 19.08
+PASS code prose: HumanEval 23.17 beats every general-purpose row (max 20.12)
+PASS code prose: HumanEval 23.17 < dedicated StarCoder2-3B 31.09
+PASS code prose: MBPP 24.80 is the table's maximum
+PASS GSM8K CoT '5 times better': first-column pairing 9.02/1.82 = 4.96 within 1% of 5  [ratio=4.96; second pairing 10.24/2.20=4.65]
+PASS Table 4 final r=32 GSM8K CoT pair == Table 2 w/ prompt pair (34.80, 42.08)
+PASS r=1 stagnation: final r=1 GSM8K CoT (0.00, 0.00) <= early (0.00, 0.15)
+PASS Table 5 row 1: 30.0 - 13.4 == 16.6
+PASS Table 5 row 2: 36.2 - 16.4 == 19.8
+PASS Table 5 row 3: 35.8 - 24.2 == 11.6
+PASS Table 5 row 4: 39.6 - 25.4 == 14.2
+PASS Table 5 row 5: 28.2 - 21.4 == 6.8
+PASS Table 5 row 6: 31.6 - 23.4 == 8.2
+PASS Table 5 row 7: 33.2 - 27.0 == 6.2
+PASS Table 5 row 8: 27.8 - 20.0 == 7.8
+PASS Table 5 row 9: 28.4 - 22.2 == 6.2
+PASS Table 5 row 10: 38.8 - 26.8 == 12.0
+PASS Table 5 'Ours (32 iter)' closed-book 38.80 == Table 1 r=32 OBQA 38.80
+PASS EMA 'further improves': flex 47.23 > 24.87 and strict 38.59 > 38.13
+PASS MT-Bench prose: KL exit '5.56' == round(5.562, 2)
+PASS MT-Bench prose: cache s=4 '5.86' == round(5.856, 2)
+PASS Figure 7: HellaSwag saturates at 8 recurrences (HTML alttext)  [alttext=8]
+FAIL TENSION (i): one learning rate for the main run across Sections 4.1/4.3  [printed values: Sec 4.1 eta=5x10^-4; Bad Run 1 peak 4x10^-4; main run peak 4x10^-5 — pairwise distinct set [('4', '4'), ('4', '5'), ('5', '4')]]
+FAIL TENSION (ii): Appendix A.2 fleet totals carry the unit their numbers bear  [numbers 262/212 are the PFLOP/s values (4096 x 64/52 TFLOP/s); printed unit is 'exaFLOP', 10^3 too large (true rate 0.262/0.213 exaFLOP/s)]
+FAIL TENSION (iii): Section 6.1 prose 'standard: 5.63' matches a Table 6 baseline row  [baseline rows print 5.662 (32 iter) and 5.693 (64 iter); 5.63 matches the s=8 cache row 5.631]
+
+46 passed, 3 failed (the 3 TENSION lines fail by design)
+FAILED: ['TENSION (i): one learning rate for the main run across Sections 4.1/4.3', 'TENSION (ii): Appendix A.2 fleet totals carry the unit their numbers bear', "TENSION (iii): Section 6.1 prose 'standard: 5.63' matches a Table 6 baseline row"]

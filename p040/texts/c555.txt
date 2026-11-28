@@ -1,0 +1,21 @@
+Concept: routing thrash. The failure
+that forces layer-mode iteration
+(1.2.554) on mixture-of-experts
+backbones: under block-mode looping,
+each iteration re-evaluates every expert
+gate on states the previous iteration
+perturbed, so tokens are re-routed
+through different experts pass after
+pass, and the routing-induced change
+compounds alongside the change the loop
+was trying to integrate — the iteration
+spends itself on its own re-decisions.
+Layer-mode pins the routing: a layer's
+gate is evaluated under repetitions of
+that layer alone, so the expert
+assignment a token receives is not
+re-litigated by the whole block between
+applications. Named by Paper 040; the
+mechanism is the paper's stated reason
+the two modes exist. Source: Paper 040
+(Sections 2.1, 2.3).

@@ -1,0 +1,16 @@
+Foundation: pass@k. A way of scoring a
+model that answers by sampling: draw
+answers to one problem independently; the
+score is the share of problems where at
+least one of k draws is right. Estimated
+without bias from n draws per problem by
+counting, for each problem, the chance
+that a k-subset of the draws holds a right
+answer. pass@1 is the single-draw score;
+pass@10 rewards coverage — a model can
+raise it by spreading its answers across
+problems even while each single answer
+grows less likely to be right, a split
+Paper 038 catches in the open (its
+Looped-Qwen3 block). Builds on: sampling,
+probability, counting. Source: Paper 038.

@@ -1,0 +1,40 @@
+# 1.2.982 — Extension from closed Nash submanifolds
+
+The work's first stated result
+(Result 1.1.1 = Theorems 4.6.1 and
+4.6.2). Let Z be a closed Nash
+submanifold of an affine Nash
+manifold M. Then the restriction
+maps S(M) -> S(Z) and T(M) -> T(Z)
+are onto: every Schwartz, resp.
+tempered, function on Z is the
+restriction of one on M. More, the
+extensions can be chosen with jet
+control: given a point z of M and a
+Schwartz or tempered function on Z
+vanishing with all its derivatives
+at z (when z lies on Z), the
+extension to M can be chosen
+vanishing with all its derivatives
+at z as well. The proof runs in
+three cases (Section 4.6): the
+product case M = Z x R, where the
+extension is built from a fixed
+Schwartz bump in the normal
+variable; the tubular case, where M
+is the total space of Z's normal
+bundle and the product construction
+is transported along the bundle
+structure; and the general case,
+reduced to the tubular one by the
+Nash tubular neighborhood (1.2.984)
+and localized by the tempered
+partition of unity (1.2.981). The
+theorem is the extension half of
+the theory's devissage: what
+1.2.983 stratifies on the dual side
+— the generalized sections supported
+on Z — this theorem supplies on the
+function side, the surjectivity
+that makes restriction a quotient.
+(Paper 087, Chapter 105.)

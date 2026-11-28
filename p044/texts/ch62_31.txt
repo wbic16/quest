@@ -1,0 +1,42 @@
+# 62.3.1 — References and imports
+
+The work: Du, Dong & Ning, 'Latent
+Thinking Optimization: Your Latent
+Reasoning Language Model Secretly
+Encodes Reward Signals in Its Latent
+Thoughts', arXiv:2509.26314v1 [cs.CL],
+30 September 2025 — a version 3 stands
+(24 February 2026) and the work appears
+at ICLR 2026. Held text: the arXiv HTML
+of v1, fetched once, appendices A-K
+entire. The paper stood at rank 9 of the
+reference frontier, cited by Chapter
+56's paper in its opening survey of
+latent-reasoning methods; it was
+identified by title and authors, its
+queue record carrying no identifier.
+
+Imports the filing leans on. The base
+model: Geiping et al. (2025), the
+recurrent-depth latent reasoner the
+paper calls Huginn-3.5B — itself
+standing in the frontier queue, and used
+here as held ground, not filed. The
+latent chain-of-thought descent the
+paper positions itself in: Coconut (Hao
+et al. 2024) and the line Chapter 56's
+bibliography maps. The explicit-space
+ancestry the method is the latent form
+of: reward-model scoring and best-of-N
+selection over sampled answers, which
+the paper's weighted voting (1.2.610)
+carries into latent space.
+
+Held ground used, not revised: the
+looped Transformer (1.2.523) as the
+architecture class of the base model;
+reward hacking of the guiding metric
+(1.2.573) as the frame Q211 is asked in;
+the Jensen-Shannon divergence (1.3.366)
+as the prior home of the divergence this
+filing founds separately (1.3.371).

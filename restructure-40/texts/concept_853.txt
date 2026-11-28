@@ -1,0 +1,46 @@
+# 1.2.853 — the priced order
+
+What the work's three encodings
+measure, read as one finding. The
+same sub-pixel values are coded
+three ways: uint8, the ordinary
+binary code, whose Hamming
+distances partially track the
+intensity differences; gray code,
+built so neighbours differ in one
+bit; and uint8 (rand), the uint8
+codes dealt to the values by a
+fixed random permutation, so the
+code carries no order information
+at all and each sub-pixel stands as
+a pure categorical variable. One
+model, one size, three prices on
+unconditional CIFAR-10: 3.48, 3.86,
+6.93 — the spread is the price of
+the order the first two codes lend
+the continuous model for free. A
+continuous trajectory leans on the
+geometry of what it carries; a code
+whose distances mean something is a
+subsidy, and the categorical case
+is the unsubsidized control that
+shows how much of the headline
+ease was borrowed. The categorical
+run is also where the trajectory
+turns on itself: under DDIM its
+FID worsens strictly as the
+sampling budget grows — 8.76 at 100
+steps, 38.44 at 400, 58.45 at
+1000 — while the ordinal encodings
+hold or improve, an inversion the
+work traces to over-smoothing
+under self-conditioning and files
+its patches against (Q312). The
+lesson generalizes past the paper:
+any result a continuous model
+scores on coded discrete data is a
+sum of the model's power and the
+code's charity, and the two are
+separable only by running the
+permuted control. (Paper 069,
+Chapter 87.)

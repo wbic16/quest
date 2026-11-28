@@ -1,0 +1,66 @@
+# 92.1.2 — State machines
+
+M1, the pair-scoring machine: the
+work's Experiments section. For
+each of the two solutions,
+ASSEMBLE the goal, the solution
+and a special [CLS] token; SCORE
+the [CLS] hidden state through a
+linear transformation; SOFTMAX
+over the two scores and RETURN
+the higher, trained by
+cross-entropy over the two
+options (GPT carrying an added
+language-modeling loss). NAMED
+GAPS: the two solutions are never
+compared inside the model — each
+is priced against the goal alone,
+so the machine cannot represent
+the difference the pair turns on;
+and fine-tuning is unstable, some
+configurations landing at chance,
+with only the best-on-validation
+configuration reported.
+M2, the annotation machine: the
+work's dataset section and its
+HIT figures. SEED annotators with
+instruction pages from six
+categories (costume, outside,
+craft, home, food, workshop);
+ELICIT a goal, a valid solution
+and a trick permutation of it;
+QUALIFY annotators above 80
+percent on well-formedness;
+VALIDATE by other annotators and
+REMOVE the low-agreement items.
+NAMED GAPS: validation deletes
+the expert tail — items removed
+for low agreement were often
+correct but needed expert
+knowledge, so the commonsense
+boundary is set by annotator
+agreement, not by the world; and
+the tricks are human-authored, so
+the table's difficulty is partly
+a portrait of its annotators.
+M3, the AFLite machine: the
+work's artifact-removal section.
+FINE-TUNE BERT-Large on 5,000
+examples of the original dataset;
+EMBED all remaining instances;
+RUN an ensemble of linear
+classifiers on random subsets
+over the embeddings; DISCARD
+every instance whose label the
+embeddings collectively indicate;
+and PRODUCE the train,
+development and test folds from
+what survives. NAMED GAPS: the
+bias removed is one model's
+portrait — artifacts invisible to
+BERT-Large's embeddings survive
+by construction; and split
+identity and difficulty are
+entangled, the folds being the
+filter's own product rather than
+a draw from the annotated pool.

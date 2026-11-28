@@ -1,0 +1,24 @@
+Concept: generator synthesis against a
+validity predicate. Rather than
+hand-writing a generator, state what its
+outputs must satisfy — an arbitrary
+functional predicate, such as 'is a
+valid SQLite file', operationally PRAGMA
+integrity_check — and synthesize a
+generator that satisfies it, with
+shrinkers and mutators synthesized
+correct-by-construction against the same
+predicate and validated against the
+generator. The library's checker (ephyra
+check) verifies the components before
+they are trusted: generated values
+satisfy the predicate; the first shrink
+candidates differ from the value and
+stay valid; repeated shrinking stays
+valid, never revisits a value, and
+settles; mutants stay valid; every
+metric is finite. Synthesis is what lets
+a campaign begin from a specification of
+valid states rather than from a seed
+corpus. Source: Paper 041 (companion
+paper, Sections 1 and 3).

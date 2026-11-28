@@ -1,0 +1,35 @@
+# 1.2.684 — the raw string
+
+In MLISP (1.2.683), a value is not
+written in a notation for trees; it is
+the string that builds the tree. A
+value is a string over two characters,
+0 and c, read in reverse Polish: 0
+pushes the atom, c pairs the two most
+recent entries — so 0000ccc is the
+tree (0,(0,(0,0))). Under the slogan
+'data is code', the raw string is at
+once the value, its name and the
+program that constructs it. Readings
+are then laid on the string from
+outside, and are no part of it: a
+spine of pairs is read as a natural
+number (the string above as 3); a pair
+of such spines as an integer, i-j,
+with standard form the smallest
+second component; a pair of an integer
+and a positive natural as a rational.
+Replace c by 1 and the same string is
+a bit string. The string does not
+change when its reading does: what the
+corpus (Paper 051) is made of is
+strings, and every interpretation —
+number, integer, rational, list — is a
+convention a reader brings to
+identical characters. Filed from Paper
+051, where the house verified the
+paper's Figure 3 strings by
+construction: the natural 3, the
+integer 2 as 000cc0c, the integer -3 as
+00000cccc, the rational -2/3 as
+0000ccc0000cccc.

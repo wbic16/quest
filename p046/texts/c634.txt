@@ -1,0 +1,22 @@
+Concept: latent tokens at test time.
+Paper 046's ablation finding, filed as
+a concept because the latent country
+keeps meeting its shape: latent tokens
+used throughout training but ignored
+at test time — the model generating
+its answer as if the latent steps were
+not there — lose 9.1 points at 3B and
+6.5 at 8B against the full method. The
+latent steps are therefore not a
+training scaffold whose benefit
+survives their removal, the way a
+distillation's teacher is discarded;
+the reasoning runs through them at
+inference, and a model trained to
+think latently must be allowed to.
+The contrast the concept stands
+against is the internalized
+chain-of-thought line, whose latent
+training is designed to be thrown
+away. Builds on 1.2.623. Source:
+Paper 046, Sections 5.2 and 5.4.

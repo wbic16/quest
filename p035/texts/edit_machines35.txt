@@ -1,0 +1,62 @@
+
+CHAPTER 53 (Paper 035 — Gumbel fluctuations
+of the maximum of the Airy_1 process)
+
+M1 — the gap-range dispatch. States: a pair
+of blocks at one of four ranges — TOUCHING
+(Corollary 1.3); SHORT GAPS, 1 <= r <=
+chi sqrt(2M) (Proposition 1.4); MESOSCOPIC,
+to O(sqrt(M)) (Proposition 4.3); DISTANT
+(the mixing bound). Moves: each range priced
+by its own instrument; the four prices sum
+into the anti-clustering estimate. The gap
+named for the machine: the ranges meet at
+cutoffs set by the proof's needs — the
+chi^3 > 1/2 condition is where two
+instruments exchange custody — and no state
+prices a boundary pair except by the
+instrument that claims it. Home: 53.1.2;
+concepts 1.2.490-1.2.493. [stated]
+
+M2 — the big-block / small-block assembly.
+States: BLOCKED (cores of length about N/k,
+discarded gaps of length q_N); PRICED BELOW
+and PRICED ABOVE (Bonferroni bounds per
+core); SQUEEZED ((1 - tau/k)^k below,
+(1 - tau/k + delta_k/k)^k above); CLOSED
+(k -> infinity; both bounds to e^{-tau};
+real N between floor(N) and floor(N)+1).
+The gap named for the machine: the discarded
+gaps are thrown away by count, not priced —
+the machine trusts the mixing rate to make
+what it discards harmless, and no state
+measures the discarded mass directly. Home:
+53.1.2; concept 1.2.494. [stated]
+
+M3 — the mesh refinement of Section 4.
+States: MESHED (cells of size h_M = M^{-4});
+QUIET or OSCILLATING (the event D_M(I),
+probability at most C M^4 e^{-cM^2}); REDUCED
+(off D_M, an interval exceedance forces a
+mesh point above M-1); PRICED (mesh-point
+pairs by Newman's inequality on association
+and the covariance law). The gap named for
+the machine: the reduction loses a full unit
+of level (M to M-1), a loss the tail's
+steepness absorbs but no state prices on its
+own. Home: 53.1.2; concept 1.2.492. [stated]
+
+M4 — the dyadic continuum limit of
+Appendix A. States: MESHED AT n (dyadic
+meshes on the two intervals); BARRIERS SET
+(the discrete non-crossing events,
+decreasing in n); LIMIT TAKEN (the events
+decrease to the continuum event; the
+determinants converge, upgraded to trace
+norm by telescoping and domination). The gap
+named for the machine: the domination that
+carries the limit is an analytic bound, not
+a state — a mesh whose barriers failed to
+dominate would leave a limit it cannot
+certify, and no state checks the domination.
+Home: 53.1.2; concept 1.2.491. [stated]

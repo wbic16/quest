@@ -1,0 +1,105 @@
+# 80.1.4 — Caveats
+
+The paper's third code model was
+never measured — or never printed.
+Table 2's CodeGen-6B column repeats
+the CodeGen-2B column in every cell,
+and the appendix's own tables for
+the two sizes (Tables 6 and 7) are
+identical tables in the held text,
+cell for cell. The HumanEval claims
+therefore stand on two model sizes,
+not three; the filing carries the
+350M and 2B numbers, and the 6B
+column as printed is the 2B column
+wearing its name.
+
+Section 3.1's exception list is
+incomplete against its own grid.
+'Except for ARC (challenge) and
+Winogrande, the boost of
+performances from CFG is nontrivial
+and consistent across models and
+tasks': the named exceptions are
+real — ARC-c splits eleven wins to
+four losses, and WinoGrande loses
+in all fifteen cells — but TriviaQA
+is net-negative in the same grid
+(six wins, seven losses, two ties,
+the losses concentrated in the
+largest models) and BoolQ declines
+for all four LLaMA models. A third
+exception stands in the paper's own
+numbers, unnamed in its prose.
+
+'Uniformly' fails in one cell.
+Section 3.3.2 claims that at low
+guidance (γ ≤ 1.5) CFG increases
+pass@1 uniformly; CodeGen-350M at
+temperature 0.2 and γ = 1.5 scores
+10.9% against its 11.0% unguided,
+and at temperature 0.8 the same
+strength only ties (7.9% against
+7.9%). The claim is true of the
+table's other low-γ cells; the
+universal word is not.
+
+The abstract's exchange rate is
+flatter than the paper's own test.
+'Bringing improvements equivalent
+to a model with twice the
+parameter-count' stands without
+qualification in the abstract;
+Section 4's FLOP-matched analysis
+splits its nine tasks five
+indistinguishable, two for guidance,
+two for size (80.1.3). The filing
+carries the section's version
+(1.2.804).
+
+The assistant study's census does
+not close. Section 3.4 claims 25
+system prompts and 46 user prompts
+sampled into 1,740 combinations;
+Appendix G lists the base system
+prompt and 23 variants — 24 as
+printed — and 25 × 46 is 1,150, not
+1,740, under either count of the
+system list. The user prompts
+number exactly 46 as claimed. The
+1,740 stands as printed, its
+derivation not in the record.
+
+Two confusion matrices sum short.
+Appendix D.2 states 100 samples per
+strength; the γ = 1.5 matrix sums
+to 99 and γ = 1.75 to 98, the short
+cells falling in the unspecified
+prompt's row. Their printed
+accuracies (81%, 77%) recompute
+exactly if the missing completions
+fell in that row's code columns;
+as printed, the matrices give 80
+and 75 (80.1.3).
+
+Small print, recorded and not
+load-bearing: the appendix's table
+numbers tangle — Section C.2 sends
+the reader to 'Table 11' for the
+covariance table captioned Table 4,
+while the translation tables also
+stand as Table 11; Section 5.3's
+defining equation prints its token
+index as w_T for w_t; Table 14's
+caption names GSM8K over a worked
+multiple-choice item from AQuA,
+whose source it spells 'Guancano';
+Section 3.4 once prints 'CGF
+sampling' for CFG sampling. And one
+version stands unread by design:
+the venue's form (ICML 2024)
+renders a five-author byline, the
+sixth author of the held version
+absent — the filing follows the
+arXiv v1 byline entire and records
+the difference at 80.3.1.

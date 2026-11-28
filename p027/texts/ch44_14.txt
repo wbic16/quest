@@ -1,0 +1,46 @@
+
+# Paper 027 — the results map
+
+Each claim of the paper, in its standing here.
+Attributed to Paper 027 unless a check is named. No
+claim of this paper was recomputed or re-proved by
+the house; the paper carries no computation, and
+the filing stands attributed throughout (44.1.5).
+
+- Entropy near 1 forces a spherical link: every
+  regular cone in R^{n+1} with lambda(C) <
+  1 + epsilon(n) has L(C) diffeomorphic to S^{n-1}
+  (Theorem 1.1; 1.2.377). The statement's word is
+  diffeomorphic; the abstract and section 3 say
+  topological sphere — Q137.
+- The space of low-entropy links retracts onto the
+  equatorial spheres E ≅ RP^n, and the inclusion
+  into the cone space induces zero on all relative
+  homotopy groups (Theorem 1.2; 1.2.381).
+- Every regular cone carries a smooth self-expander
+  asymptotic to it, multiplicity one, weighted-area
+  minimizing (Ding; 1.2.373) — cited, load-bearing.
+- At low entropy that expander is unique (Yao, on
+  Guo's observation, via Bernstein-Wang degree
+  theory; 1.2.374) — cited, load-bearing.
+- The unique expander of a low-entropy cone has
+  second fundamental form below any prescribed
+  kappa, for epsilon small (Step 1 of Theorem 1.1,
+  by compactness against White-Guo; 1.2.375,
+  1.2.378) — the paper's own argument, attributed.
+- The squared distance on that expander is strictly
+  convex with exactly one critical point, a global
+  minimum within c kappa of the origin (Step 2;
+  1.2.376) — the paper's own argument, attributed.
+- A cone and its expander have the same entropy,
+  and sequences of expanders over bounded-entropy
+  cones subconverge to expanders (Bernstein-Wang;
+  1.2.378) — cited, load-bearing.
+- An expander is graphical over its cone at infinity
+  with |f| + |grad f| <= M|x|^{-1} (Bernstein-Wang
+  Proposition 2.4; 1.2.379) — cited, load-bearing.
+- epsilon(n) is asserted to exist; no explicit value
+  is computed anywhere in the paper (Q139).
+- Nothing is claimed in higher codimension: the
+  theorems are hypersurface theorems, though the
+  entropy is defined in R^{n+m} (Q140).

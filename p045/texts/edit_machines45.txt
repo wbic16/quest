@@ -1,0 +1,39 @@
+M1 — the LaDiR inference machine (the
+work's Sections 3.2 and 3.4). States:
+BLOCK START (a <BOT> marker emitted; a
+fresh Gaussian drawn at the inflated
+noise scale for the new block); DENOISE
+(velocity-field steps from t = 1 to
+t = 0 form the block, the batch's
+repulsion field applied across parallel
+trajectories, the step count the compute
+dial); STOP CHECK (the classification
+head at <EOT> chooses another block or
+the answer); ANSWER (the answer
+generated autoregressively, conditioned
+on the latent blocks). The gap named for
+the machine: it has no revision state
+across blocks — a committed block is
+never revisited; all correction happens
+inside a block's formation, none after.
+Home: 63.1.2; concepts 1.2.611, 1.2.614,
+1.2.615, 1.2.618, 1.2.619. [stated]
+
+M2 — the two-stage training machine (the
+work's Sections 3.1 and 3.3). States:
+SPACE FIT (the beta-VAE trained on gold
+chains, encoder fine-tuned, decoder
+frozen, robustness augmentations on);
+TEACHER FORCING (the diffusion reasoner
+trained on oracle latents); ROLLOUT (the
+reasoner trained on its own generated
+latents, gradients through the
+trajectory, the flow-matching loss
+retained). The gap named for the
+machine: its stages run one way — the
+thought space is never refit to the
+latents the trained reasoner actually
+forms, so the space stays fitted to gold
+text rather than to the model's own
+thoughts. Home: 63.1.2; concepts 1.2.612,
+1.2.617. [stated]

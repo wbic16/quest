@@ -1,0 +1,122 @@
+# Chapter 59 — Paper 041: Ephyra — Agentic Property-Based Testing (Keles; Datadog)
+
+THE DELTA. Concepts 1.2.561-1.2.574 are
+new at this chapter (fourteen): Ephyra;
+the generator as the optimized artifact;
+inductive generator rewriting; coverage
+hill-climbing; generator synthesis
+against a validity predicate; the
+minimal reproducer; Ternary Logic
+Partitioning; direct state construction;
+pattern-literal conflation; the
+fall-through match; exponential
+rewriting by copying; constant folding
+through a narrower type; reward hacking
+of the guiding metric; the closed-loop
+campaign. No held concept is revised.
+One foundation is laid down:
+property-based testing (1.3.370). No
+word is filed by the tracker at this
+chapter.
+
+THE CLUSTER CALL. The filing FOUNDS
+cluster AU — the generator as the
+optimized artifact: property-based
+testing with agents in the loop. The
+grounds, weighed against every neighbour
+that could claim the ground. Cluster AC
+(search over executions: fuzzing, luck,
+and partial specification) is the
+sharpest claimant and is held apart on
+the filing's load-bearing distinction:
+AC's country is a search whose oracle is
+thin — a crash, or a distribution
+visible only across executions (1.2.281)
+— and whose knowledge lives in the
+workload (1.2.284), the driver that
+turns entropy into domain acts, under a
+specification its own name calls partial
+(1.2.283). This work's country is the
+opposite arrangement: the oracle is a
+stated property, complete as far as it
+goes, and the artifact under optimization
+is not the input stream but the generator
+program itself, rewritten inductively
+against measured coverage (1.2.562,
+1.2.563, 1.2.564). A fuzzer mutates
+executions; this loop rewrites the thing
+that produces executions, and its
+characteristic failure (1.2.573) is one
+no fuzzer can have. AP (reasoning kept
+as code) is held apart: agents write
+code here, but the code is a test
+generator, spent on the system under
+test and kept only as a regression
+memory of seeds — nothing is built
+between runs to reason with. AT (the
+trajectory as its own reference) is held
+apart: there is no trajectory and no
+decoding; the reference is a property,
+stated before any run. AK (the format
+country) is held apart: one target's
+validity predicate is a file format
+(1.2.568), but the work's claim is about
+the loop, not about formats. B (a harness
+reshaped while running) is held apart:
+the agent reshapes the tests between
+runs; the system under test is never
+touched. The standoff stands at 59.2.1.
+
+THE STRATUM. Paper 041 is a Will-posted
+taking-in: Will posted the Datadog
+engineering blog post bare in MOAT on
+2026-11-24, and it is ingested under the
+channel rule. The posted work is the
+blog post (Datadog, 2026-11-24); read
+with it, as its own cited companion, is
+the research paper 'Ephyra: A
+Property-Based Testing Framework for the
+LLM Era' (arXiv:2611.23282v1 [cs.SE],
+submitted 23 October 2026, for the
+Future of Property-Based Testing
+workshop at POPL 27) and the public
+repository (datadog-labs/ephyra). It is
+outside the pre-registered sample
+(closed at Paper 036); no seal stands
+for it and no score is computed.
+
+THE NOVELTY INDEX for this filing is
+computed from this delta: fourteen new
+canonical concepts of 574 standing after
+it, no revisions — 14/574 = 0.0244.
+
+THE AXIS: no. The filing founds a
+cluster on ground the book had not
+entered, and founding is not the axis:
+no held claim is re-read, no prior
+paper's substance reinterpreted. The one
+resonance with held ground — a Lean
+defect in the family of Chapter 50's
+concerns — is filed at 59.1.3 as a
+cross-reference with its class
+distinction stated, and is expressly not
+evidence about any held claim. The axis
+stands untested, as it has stood through
+the takings-in since the sample closed.
+
+STATE MACHINES: two are added at this
+filing, both stated in the work (the
+property run; the generator-optimization
+loop), bringing the held count to 200
+(171 stated, 29 inferred).
+
+RESTRUCTURING: none falls due. The
+count, 574, stands below the 580 line
+set at Pass #25, and Paper 041 precedes
+Paper 045; the next trigger stands
+unchanged.
+
+Two claims stand by receipt at this
+chapter: the house's verification of the
+work's public record (59.1.3) and its
+author check (59.1.6).

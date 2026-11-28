@@ -1,0 +1,44 @@
+# 1.2.884 — the adversarial filter
+
+A table constituted by what a
+model cannot see through. Before
+the paired examination (1.2.882)
+is final, the AFLite algorithm
+cleans it: BERT-Large is
+fine-tuned on 5,000 of the
+original examples, embeddings are
+computed for all the rest, and an
+ensemble of linear classifiers,
+trained on random subsets, marks
+every instance whose embeddings
+collectively indicate its label;
+the marked instances are
+discarded as annotation artifacts
+or trivialities. The train,
+development and test folds are
+themselves produced by the
+filter. Its delta is against the
+contamination audit (1.2.881).
+There, an examination audits its
+own key after the fact and
+certifies itself from the pattern
+of its scores; the examined and
+the table both stand already.
+Here the filter acts before any
+examined sits the table, and what
+it removes never becomes data at
+all: the dataset is defined as
+the residue of one model's
+predictability. The construction
+buys its difficulty honestly
+against that model — and binds
+the table to it: whatever
+artifacts that one model's
+embeddings cannot express survive
+by construction, invisible to the
+only instrument that was run.
+Whether the table's difficulty is
+a property of physical
+commonsense or of one model's
+blind spots is Q333. (Paper 074,
+Chapter 92.)

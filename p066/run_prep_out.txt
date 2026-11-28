@@ -1,0 +1,132 @@
+paper.txt transferred (attempt 1)
+before.phext transferred (attempt 1)
+queue transferred (attempt 1)
+-rwxrwxr-x 2 wbic16 wbic16 968856 Nov 25 01:16 /home/wbic16/moat-prep-build/target/release/moat-prep
+0db967977ca95e610c41c72891f2eb0d720cfc8dfc681744d73f744e14665a85  /home/wbic16/p066-paper.txt
+cc7270697ef457023939b4cbe6ec075a478cefc1e0795b6b34fce6f841ed1b8c  /home/wbic16/p066-before.phext
+=== CENSUS ===
+census exit: 0
+ 23 615 /home/wbic16/p066-census.txt
+file: /home/wbic16/p066-paper.txt
+  bytes: 60195
+  sha256: 0db967977ca95e610c41c72891f2eb0d720cfc8dfc681744d73f744e14665a85
+  lines: 2048
+  kind: text
+  sections:
+    L56: 1 Introduction
+    L140: 2 Approach
+    L154: 2.1 Automated Test Input Generation
+    L227: 2.2 Test-Suite Reduction
+    L263: 2.3 Program Input Contracts
+    L280: #Tests
+    L281: #Tasks
+    L311: 3 Evaluation
+    L874: #tests
+    L876: #tests
+    L878: #tests
+    L880: #tests
+    L1167: 4 Related Work
+    L1193: 5 Conclusion & Future Work
+    L1207: 6 Acknowledgements
+  references: 76 entries, seq 1..76
+  numbers: 396 distinct literals
+=== REFS ===
+refs exit: 0
+153 /home/wbic16/p066-refs.txt
+references: 76
+[1] key=w:ahmed|2022|few shot training llms for project specific code summarization in 37th ieee acm international conference on automated software engineering pages 1 5 2022 year=2022 arxiv=-
+    T. Ahmed and P. Devanbu. Few-shot training llms for project-specific code-summarization. In 37th IEEE/ACM International 
+[2] key=arxiv:2301.03988 year=2023 arxiv=2301.03988
+    L. B. Allal, R. Li, D. Kocetkov, C. Mou, C. Akiki, C. M. Ferrandis, N. Muennighoff, M. Mishra, A. Gu, M. Dey, et al. San
+=== FRONTIER ===
+frontier exit: 0
+77 /home/wbic16/p066-frontier.txt
+[1] new would-be-rank 625 — w:ahmed|2022|few shot training llms for project specific code summarization in 37th ieee acm international conference on automated software engineering pages 1 5 2022
+[2] new would-be-rank 626 — arxiv:2301.03988
+[3] in-queue rank 35 status queued — surname+year+title match
+[4] new would-be-rank 627 — w:bang|2022|jhoo and j lee smt based translation validation for machine learning compiler in computer aided verification 34th international conference cav 2022 haifa israel august 7 10 2022 proceedings part ii pages 386 407 springer 2022
+[5] new would-be-rank 628 — w:black|2021|gpt neo large scale autoregressive language modeling with mesh tensorflow mar 2021 if you use this software please cite it using these metadata
+[6] new would-be-rank 629 — w:brown|1901|kaplan p dhariwal a neelakantan p shyam g sastry a askell et al language models are few shot learners advances in neural information processing systems 33 1877 1901 2020
+[7] new would-be-rank 630 — w:|1980|budd mutation analysis of program test data yale university 1980
+[8] new would-be-rank 631 — w:cadar|2008|engler et al klee unassisted and automatic generation of high coverage tests for complex systems programs in osdi volume 8 pages 209 224 2008
+[9] new would-be-rank 632 — w:cassano|2023|yee y zi c j anderson m q feldman et al multipl e a scalable and polyglot approach to benchmarking neural code generation ieee transactions on software engineering 2023
+[10] new would-be-rank 633 — w:|2015|cha m woo and d brumley program adaptive mutational fuzzing in 2015 ieee symposium on security and privacy pages 725 741 ieee 2015
+[11] in-queue rank 34 status queued — arxiv:2107.03374
+[12] new would-be-rank 634 — w:w.-l|2023|chiang z li z lin y sheng z wu h zhang l zheng s zhuang y zhuang j e gonzalez i stoica and e p xing vicuna an open source chatbot impressing gpt 4 with 90 chatgpt quality march 2023
+[13] new would-be-rank 635 — w:code|2023|starcoder https github com bigcode project starcoder 2023
+[14] new would-be-rank 636 — w:deng|2023|xia h peng c yang and l zhang large language models are zero shot fuzzers fuzzing deep learning libraries via large language models in 32nd international symposium on software testing and analysis issta 2023
+[15] new would-be-rank 637 — w:deng|2024|xia c yang s d zhang s yang and l zhang large language models are edge case fuzzers testing deep learning libraries via fuzzgpt in 46th international conference on software engineering icse 2024
+[16] new would-be-rank 638 — w:|2022|fauxpilot an open source alternative to github copilot server https github com fauxpilot fauxpilot 2022
+[17] new would-be-rank 639 — w:feige|1998|a threshold of ln n for approximating set cover journal of the acm jacm 45 4 634 652 1998
+[18] new would-be-rank 640 — w:fried|2023|incoder a generative model for code infilling and synthesis in the eleventh international conference on learning representations 2023
+[19] new would-be-rank 641 — w:green|1981|application of theorem proving to problem solving in readings in artificial intelligence pages 202 222 elsevier 1981
+[20] new would-be-rank 642 — w:gulwani|2011|automating string processing in spreadsheets using input output examples sigplan not 46 1 317 330 jan 2011
+[21] new would-be-rank 643 — w:gulwani|2017|program synthesis foundations and trends in programming languages 4 1 2 1 119 2017
+[22] new would-be-rank 644 — w:hastie|2009|friedman and j h friedman the elements of statistical learning data mining inference and prediction volume 2 springer 2009
+[23] new would-be-rank 645 — w:holler|2012|fuzzing with code fragments in 21st usenix security symposium usenix security 12 pages 445 458 bellevue wa aug 2012 usenix association
+[24] new would-be-rank 646 — w:ivanković|2019|code coverage at google in proceedings of the 2019 27th acm joint meeting on european software engineering conference and symposium on the foundations of software engineering pages 955 963 2019
+[25] new would-be-rank 647 — w:iyer|2018|mapping language to code in programmatic context in proceedings of the 2018 conference on empirical methods in natural language processing pages 1643 1652 2018
+[26] new would-be-rank 648 — arxiv:2310.06825
+[27] new would-be-rank 649 — arxiv:2302.05020
+[28] new would-be-rank 650 — arxiv:2310.06770
+[29] new would-be-rank 651 — w:kalyan|2018|neural guided deductive search for real time program synthesis from examples in international conference on learning representations 2018
+[30] new would-be-rank 652 — w:|1976|king symbolic execution and program testing communications of the acm 19 7 385 394 1976
+[31] new would-be-rank 653 — arxiv:2006.03511
+[32] new would-be-rank 654 — w:|2010|leino dafny an automatic program verifier for functional correctness in international conference on logic for programming artificial intelligence and reasoning pages 348 370 springer 2010
+[33] new would-be-rank 655 — w:li|2022|competition level code generation with alphacode science 378 6624 1092 1097 2022
+[34] new would-be-rank 656 — w:liu|2022|coverage guided tensor compiler fuzzing with joint ir pass mutation proceedings of the acm on programming languages 6 oopsla1 1 26 apr 2022
+[35] new would-be-rank 657 — w:liu|2023|fill in the blank context aware automated text input generation for mobile gui testing in 2023 ieee acm 45th international conference on software engineering icse pages 1355 1367 ieee 2023
+[36] new would-be-rank 658 — w:|2021|lopes j lee c k hur z liu and j regehr alive2 bounded translation validation for llvm in proceedings of the 42nd acm sigplan international conference on programming language design and implementation pages 65 79 2021
+[37] new would-be-rank 659 — arxiv:2102.04664
+[38] new would-be-rank 660 — arxiv:2306.08568
+[39] new would-be-rank 661 — w:manna|1971|waldinger toward automatic program synthesis communications of the acm 14 3 151 165 1971
+[40] new would-be-rank 662 — w:|1998|mckeeman differential testing for software digital technical journal 10 1 100 107 1998
+[41] new would-be-rank 663 — w:meyer|1992|applying design by contract computer 25 10 40 51 1992
+[42] new would-be-rank 664 — w:microsoft|2023|github copilot your ai pair programmer https github com features copilot 2023
+[43] new would-be-rank 665 — w:|1990|miller l fredriksen and b so an empirical study of the reliability of unix utilities communications of the acm 33 12 32 44 1990
+[44] new would-be-rank 666 — w:|2000|necula translation validation for an optimizing compiler in proceedings of the acm sigplan 2000 conference on programming language design and implementation pages 83 94 2000
+[45] new would-be-rank 667 — w:nijkamp|2023|codegen2 lessons for training llms on programming and natural languages arxiv preprint 2023
+[46] new would-be-rank 668 — w:nijkamp|2023|codegen an open large language model for code with multi turn program synthesis in the eleventh international conference on learning representations 2023
+[47] new would-be-rank 669 — w:oehlert|2005|violating assumptions with fuzzing ieee security privacy 3 2 58 62 2005
+[48] new would-be-rank 670 — w:openai|2022|chatgpt optimizing language models for dialogue https openai com blog chatgpt 2022
+[49] new would-be-rank 671 — w:openai|2023|gpt 4 technical report arxiv abs 2303 08774 2023
+[50] new would-be-rank 672 — w:papineni|2002|zhu bleu a method for automatic evaluation of machine translation in proceedings of the 40th annual meeting of the association for computational linguistics pages 311 318 2002
+[51] new would-be-rank 673 — w:petrović|2018|state of mutation testing at google in proceedings of the 40th international conference on software engineering software engineering in practice pages 163 171 2018
+[52] new would-be-rank 674 — w:phind|2023|phind phind codellama 34b v2 hugging face https huggingface co phind phind codellama 34b v2 2023
+[53] new would-be-rank 675 — w:rothermel|2002|harrold j von ronne and c hong empirical studies of test suite reduction software testing verification and reliability 12 4 219 249 2002
+[54] new would-be-rank 676 — arxiv:2308.12950
+[55] new would-be-rank 677 — arxiv:2110.06773
+[56] new would-be-rank 678 — w:security|2007|jsfunfuzz https github com mozillasecurity funfuzz 2007
+[57] new would-be-rank 679 — w:serebryany|2016|continuous fuzzing with libfuzzer and addresssanitizer in 2016 ieee cybersecurity development secdev pages 157 157 ieee 2016
+[58] new would-be-rank 680 — w:|1975|shaw w r swartout and c c green inferring lisp programs from examples in ijcai volume 75 pages 260 267 1975
+[59] new would-be-rank 681 — w:shi|2014|balancing trade offs in test suite reduction in proceedings of the 22nd acm sigsoft international symposium on foundations of software engineering pages 246 256 2014
+[60] new would-be-rank 682 — w:stability-ai|2023|stablelm stability ai language models https github com stability ai stablelm 2023
+[61] new would-be-rank 683 — w:vaswani|2017|gomez ł kaiser and i polosukhin attention is all you need advances in neural information processing systems 30 2017
+[62] new would-be-rank 684 — w:|1969|waldinger and r c lee prow a step toward automatic program writing in proceedings of the 1st international joint conference on artificial intelligence pages 241 252 1969
+[63] new would-be-rank 685 — w:wang|2021|gpt j 6b a 6 billion parameter autoregressive language model https github com kingoflolz mesh transformer jax may 2021
+[64] new would-be-rank 686 — arxiv:2305.07922
+[65] new would-be-rank 687 — arxiv:2309.00608
+[66] new would-be-rank 688 — w:winterer|2020|on the unusual effectiveness of type aware operator mutations for testing smt solvers proceedings of the acm on programming languages 4 oopsla 1 25 2020
+[67] new would-be-rank 689 — w:|2024|xia m paltenghi j l tian m pradel and l zhang universal fuzzing via large language models in 46th international conference on software engineering icse 2024
+[68] new would-be-rank 690 — w:|2023|xia y wei and l zhang automated program repair in the era of large pre trained language models in proceedings of the 45th international conference on software engineering icse 2023 association for computing machinery 2023
+[69] new would-be-rank 691 — w:|2022|xia and l zhang less training more repairing please revisiting automated program repair via zero shot learning in proceedings of the 30th acm joint european software engineering conference and symposium on the foundations of software engineering pages 959 971 2022
+[70] new would-be-rank 692 — w:|2022|xu u alon g neubig and v j hellendoorn a systematic evaluation of large language models of code in proceedings of the 6th acm sigplan international symposium on machine programming pages 1 10 2022
+[71] new would-be-rank 693 — w:yang|2023|white box compiler fuzzing empowered by large language models 2023
+[72] new would-be-rank 694 — w:yang|2011|finding and understanding bugs in c compilers in proceedings of the 32nd acm sigplan conference on programming language design and implementation pldi 11 page 283 294 new york ny usa 2011 association for computing machinery
+[73] new would-be-rank 695 — w:yu|2018|spider a large scale human labeled dataset for complex and cross domain semantic parsing and text to sql task in proceedings of the 2018 conference on empirical methods in natural language processing 2018
+[74] new would-be-rank 696 — w:zalewski|2018|american fuzzing lop afl https lcamtuf coredump cx afl 2018
+[75] new would-be-rank 697 — w:zhang|2011|an empirical study of junit test suite reduction in 2011 ieee 22nd international symposium on software reliability engineering pages 170 179 ieee 2011
+[76] new would-be-rank 698 — arxiv:2303.17568
+summary: 76 references: 2 in-queue, 0 probable, 74 new
+=== ARITH BEFORE ===
+arith exit: 0
+/home/wbic16/p066-before.phext:
+  scrolls: 1898
+  entries: 1898
+  by status: True 603, False 2, Unknown 1286, Fiction 7
+  by basis: stipulation 451, verified 152, refuted 2, attributed 1169, open 55, synthesis 60, estimate 2, construction 7
+  concepts: 827
+census pulled (attempt 1)
+refs pulled (attempt 1)
+frontier pulled (attempt 1)
+arith-before pulled (attempt 1)

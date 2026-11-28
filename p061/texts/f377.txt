@@ -1,0 +1,17 @@
+# 1.3.377 — pointwise mutual information
+
+The quantity log [p(a, b) /
+(p(a)·p(b))] — equivalently
+log p(a | b) − log p(a): how much
+observing b changes the standing of
+the particular outcome a, in nats. It
+is a property of the pair of
+outcomes, not of the variables:
+mutual information is its expectation
+over all pairs. It is zero exactly
+when the two are independent at that
+pair, positive when b raises a's
+probability, negative when b lowers
+it. Paper 061 spends it between a
+context and a candidate token
+(1.2.793).

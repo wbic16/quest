@@ -1,0 +1,34 @@
+# 1.2.919 — the unified scaling law
+
+The test-time half of the looping
+laws, and the joining of the two. At
+fixed training, validation loss falls
+with test-time recurrence T as a
+saturating exponential,
+L(T) = L_∞ + Z·e^(−zT): the form beats
+the shifted power law two-to-eight-
+fold in fit error and the floorless
+power law over forty-fold — the floor
+is the point — and the fitted floor
+L_∞ is the loss at the trained depth
+itself, recovered within 0.16% and
+0.05% mean error at the two scales,
+while the decay rate scales as
+z/μ_rec. The unified law therefore
+writes test-time loss as the training
+law's floor (1.2.918) plus one decay
+term in the ratio T/μ_rec, and
+predicts held-out models' test-time
+curves within 0.85–1.31% — 0.10–0.17%
+with the empirical floor. One formula
+prices both directions of the same
+axis: what training depth buys, and
+what test-time depth can still add —
+bounded, always, by the floor training
+set, since the gains plateau near the
+trained depth. Distinct from the
+convergence exit (1.2.653), which
+reads a run's successive states to
+decide when to stop it: this law is
+read before any run, to price it.
+(Paper 079, Chapter 97.)

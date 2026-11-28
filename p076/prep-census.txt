@@ -1,0 +1,37 @@
+file: /home/wbic16/p076-paper.txt
+  bytes: 62362
+  sha256: f641e08ebe5fcc1537377c320b6b4bd9204448344b6b50e0d836b59606dba431
+  lines: 1784
+  kind: text
+  sections:
+    L63: 1 Introduction
+    L78: 2 Model Description
+    L80: 2.1 The Universal Transformer
+    L151: 2.2 Dynamic Halting
+    L157: 3 Experiments and Analysis
+    L241: 3.2 Subject-Verb Agreement
+    L333: 3.3 LAMBADA Language Modeling
+    L420: 3.4 Algorithmic Tasks
+    L470: 3.5 Learning to Execute (LTE)
+    L552: 3.6 Machine Translation
+    L573: 4 Discussion
+    L591: 5 Conclusion
+    L967: # While-loop stops when this predicate is FALSE
+    L971: # i.e. all ((probability < threshold) & (counter < max_steps)) are false
+    L995: # Do while loop iterations until predicate above is false
+    L1025: # Calculate the probabilities based on the state
+    L1037: # Mask for inputs which have not halted yet
+    L1049: # Mask of inputs which halted at this step
+    L1065: # Mask of inputs which haven’t halted, and didn’t halt this step
+    L1081: # Add the halting probability for this step to the halting
+    L1085: # probabilities for those inputs which haven’t halted yet
+    L1093: # Compute remainders for the inputs which halted at this step
+    L1101: # Add the remainders to those inputs which halted at this step
+    L1109: # Increment n_updates for all inputs which are still running
+    L1117: # Compute the weight to be applied to the new state and output:
+    L1121: # 0 when the input has already halted,
+    L1125: # p when the input hasn’t halted yet,
+    L1129: # the remainders when it halted this step.
+    L1141: # Apply transformation to the state
+    L1149: # Interpolate transformed and previous states for non-halted inputs
+  numbers: 314 distinct literals

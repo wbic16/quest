@@ -1,0 +1,195 @@
+# 83.1.5 — Open questions, novelty
+
+Q295, THE CITATION QUESTION. The
+deposit's three citation forms
+name three different works — a
+seventeen-author v0.0.1 in
+CITATION.bib, a twenty-four-author
+block with v0.0.1's fields in the
+README, thirty contributors in the
+Zenodo record (83.1.4) — and the
+scores the harness produces are
+cited the same way, as 'the
+harness's number', without the
+version that produced them. When
+an instrument is shared, its
+version is part of every result
+it issues: can a result be cited
+apart from the version of the
+procedure that produced it, and
+if the field will not carry the
+version, is the result a
+measurement or a rumor with a
+decimal point? The question is
+decidable in principle — a
+bibliography that pins versions
+can be checked — and undecided
+in practice, since the pinning
+is nobody's state (83.1.2, M1's
+first gap).
+
+Q296, THE NORMALIZATION QUESTION.
+The harness reports two rankings
+of the same choices — acc, by raw
+likelihood, and acc_norm, by
+likelihood per character
+(1.2.824) — and the two disagree
+on some model pairs. One of them
+prices length in a unit no model
+computes in; the other is biased
+toward the short answer by
+construction. Is there a fact of
+the matter a normalization
+answers to — what the model
+believes, independent of the
+asking — or is 'which model chose
+better' a property of the pair
+(model, convention), so that the
+field's agreement on a convention
+is not a convenience but the
+whole of the measurement? The
+README's own priority list puts
+agreement first, official
+procedure second: the filing
+reads that order as the field's
+answer, given before the
+question was asked.
+
+Q297, THE CONTAMINATION QUESTION.
+The decontamination pass
+(1.2.826) certifies a corpus free
+of thirteen-word runs shared
+with a named test set. Everything
+below that grain — a paraphrase,
+a translation, a worked solution
+with its numbers changed — passes
+entire, and the machine's own
+design concedes it: the cutoff
+and window are tuned to a shape
+of copying, not to copying. Is
+decontamination a property a
+corpus can have, or only a
+procedure it can have undergone?
+If the second, then every result
+priced on a 'decontaminated'
+corpus is priced on a procedure's
+say-so, and the country this
+filing extends — whose founding
+device (1.2.764) makes the mirror
+concession for its tables — is
+built on both sides of the seam
+from procedures all the way
+down. A paraphrase-robust
+overlap measure, run against the
+janitor's own corpora, decides
+how much material the concession
+covers.
+
+Q298, THE VERSION QUESTION. The
+library of the version of record
+holds GSM8K and lacks the code
+examinations and the olympiad
+examinations the book filed from
+its later life (83.1.4): the
+framework a bibliography cites is
+a different library at every
+version, and the walk reached
+this work through a 2023 citation
+to a deposit whose current form
+names thirty creators and a
+thousand more tasks. When
+Chapter 56's citation is
+followed, which version's library
+is 'the' framework — the one the
+citing paper's authors ran, the
+one its readers can fetch, or
+the newest? The book files the
+deposit of record and dates it;
+the question is whether a
+software work's identity survives
+its own maintenance, and it is
+the filing's, left open for the
+next software work the walk
+takes in.
+
+NOVELTY BY AUTHOR — Leo Gao:
+True +1 (the house check, 83.1.3),
+False +0, Unknown +11 (the seven
+concepts 1.2.821-1.2.827, and
+Q295-Q298), Fiction +0.
+NOVELTY BY AUTHOR — Jonathan Tow:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Baber Abbasi:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Stella
+Biderman: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Sid Black:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Anthony
+DiPofi: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Charles
+Foster: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Laurence
+Golding: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Jeffrey Hsu:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Alain Le
+Noac'h: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Haonan Li:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Kyle
+McDonell: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Niklas
+Muennighoff: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Chris Ociepa:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Jason Phang:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Laria
+Reynolds: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Hailey
+Schoelkopf: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Aviya
+Skowron: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Lintang
+Sutawika: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Eric Tang:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Anish Thite:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Ben Wang:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Kevin Wang:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Andy Zou:
+True +1, False +0, Unknown +11,
+Fiction +0.
+Twenty-three of the twenty-four
+are new to the book and their
+vectors are drawn fresh at 1.5.6;
+Stella Biderman returns from
+Paper 062 and her vector is
+updated there, not redrawn
+(83.1.6).

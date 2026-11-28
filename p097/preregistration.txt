@@ -1,0 +1,128 @@
+PREREGISTRATION — Paper 095 (Hecht & Schmid 1983,
+'Characters, asymptotics and n-homology of
+Harish-Chandra modules', Acta Mathematica 151
+(1983), no. 1-2, 49-151), written before Phase A.
+Predicted registry split, in the classifier's own
+terms, itemized per scroll; the summary is
+recomputed from the itemization. The classifier's
+rules are read from its bytes (extract_registry.py,
+classify()): a paper chapter's scroll files Unknown
+/ attributed by default, evidence
+CHAPTER_SOURCE[chapter]; Unknown / synthesis only
+where the heading carries '[synthesis]' or
+'— synthesis'; Unknown / open where the heading
+carries 'Open questions'; True / verified only by
+OVERRIDES entry (the house check and the author
+check, added by this pass's extractor patch);
+concepts (Chapter 1, Section 2) always Unknown /
+attributed.
+
+Ground: the FULL TEXT, held entire — no
+partial-text clause. The publisher's platform
+(Project Euclid, the journal's official
+open-access home) returned HTTP 403 to the
+fetcher — recorded, not retried, not bypassed.
+The text was fetched once from the Yau
+Mathematical Sciences Center (Tsinghua
+University) institutional archive: paper.pdf
+4,262,205 B, sha256 55970aeaa5ccc818dd95f492
+cf8f759c13e92dab4211ea7003400c2da9faaad5;
+extracted paper.txt 187,999 B / 6,016 lines
+(census sha256 8721e4965c3f5360936098347bc247
+43cb74fc360dfa699018653a770b7cce42). Identity
+verified on the bytes: title page (Henryk
+Hecht, University of Utah; Wilfried Schmid,
+Harvard University), imprint 'Acta Mathematica
+151. Imprime le 25 octobre 1983', pp. 49-151.
+Identification closed on held records entire
+before the fetch: Chapter 54's bibliography
+prints the Acta Math. form; Paper 082's
+bibliography prints it with the DOI
+10.1007/BF02393204; the queue record's 'J.
+Funct. Anal.' guess in the pass's brief is
+wrong on the held records — the journal is
+Acta Mathematica. The four spent items all
+stand in the held text at their cited numbers:
+Lemma 2.22 (Ch 54), Proposition 2.24 (Ch 54),
+Lemma 2.37 (Paper 084, its [10]), Theorem 4.9
+(Paper 082).
+
+Revision weighing on the bytes (1.2.949,
+1.2.950, 1.2.951, 1.2.952, 1.2.953, 1.2.1008-
+1.2.1016, 1.2.1037, 1.2.500, 1.2.507 read entire
+at drafting): every held scroll states its own
+paper's construction truly and names this work,
+where it names it, only as a citation target —
+the [n]-part mechanism stands in the held book
+in its descendants' dresses (1.2.949's locally
+nilpotent part, 1.2.1037's union of annihilated
+subspaces), never in this work's own
+construction. Zero revisions.
+
+CHAPTER 113 SCROLLS (9 additions):
+113.1.1 Unknown / attributed (chapter head; the
+  full text is held, so no scope clause is
+  needed — no [synthesis] marker in the heading)
+113.1.2 Unknown / attributed (formal core)
+113.1.3 True / verified (house check, by override)
+113.1.4 Unknown / attributed (caveats)
+113.1.5 Unknown / open (questions Q428-Q432;
+  heading carries 'Open questions')
+113.1.6 True / verified (author check #103, by
+  override)
+113.2.1 Unknown / synthesis (heading carries
+  [synthesis])
+113.2.2 Unknown / attributed (cluster placement)
+113.3.1 Unknown / attributed (references and the
+  frontier)
+
+CONCEPTS (10 additions, 1.2.1055-1.2.1064, all
+Unknown / attributed):
+1.2.1055 Osborne's conjecture — the character
+  identity (Theorem 3.6)
+1.2.1056 the vanishing theorem and leading
+  homology exponents
+1.2.1057 the homology groups are Harish-Chandra
+  modules for the Levi (Proposition 2.24)
+1.2.1058 finite generation over U(n) and over
+  U(p) (Lemma 2.22, Corollary 2.23)
+1.2.1059 the [n]-part of the dual (Lemmas
+  2.36-2.37)
+1.2.1060 Frobenius reciprocity (Theorem 4.9)
+1.2.1061 the descent of exponents
+  (Proposition 2.32)
+1.2.1062 coherent continuation
+1.2.1063 the Cartan form of the identity
+  (Theorem 7.22)
+1.2.1064 leading exponents coincide; the
+  temperedness criterion (Theorem 8.1,
+  Corollary 8.10)
+
+EDITS (17 anchored edits to standing scrolls;
+every one keeps its scroll's status and basis —
+the tally and standoff replacements keep True /
+verified or stipulation under the standing
+overrides, the path replacement keeps Unknown /
+attributed): registry delta zero in every bucket.
+
+SUMMARY (recomputed from the itemization):
+Additions 19. True +2 (verified +2: 113.1.3,
+113.1.6). Unknown +17 (attributed +15: 113.1.1,
+113.1.2, 113.1.4, 113.2.2, 113.3.1, ten concepts;
+synthesis +1: 113.2.1; open +1: 113.1.5).
+Post-filing registry: 2,408 entries — True 666
+(stipulation 454, verified 212), Unknown 1,733
+(attributed 1,570, open 85, synthesis 76,
+estimate 2), False 2, Fiction 7. Concepts 1,064
+— the 1,060 line IS crossed, at this filing's
+sixth concept (1.2.1060, Frobenius reciprocity);
+Restructuring Pass #50 then stands due before
+Paper 096; the Paper 125 arm stands. State
+machines 362 (325 stated, 37 inferred): the
+standard homology complex (2.26) and coherent
+continuation, both stated in the work.
+Researchers: 492 named (one new name — Wilfried
+Schmid, whose full name stood 0 times before
+this filing, his surname 44; Henryk Hecht
+already stands, entered at Paper 089's check),
+464 across the 95 papers on the tally's basis.

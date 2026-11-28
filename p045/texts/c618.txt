@@ -1,0 +1,16 @@
+Concept: predicted stopping. How LaDiR
+ends its reasoning: a binary
+classification head at each block's
+<EOT> position predicts whether the next
+token is <SOA> (start of answer) or
+another <BOT>, trained jointly with the
+diffusion and answer losses (weights 5,
+1 and 2 in the paper's configuration).
+The length of the reasoning is therefore
+the model's own decision, made block by
+block inside the latent process, rather
+than a budget set outside it — the point
+where the inference machine (63.1.2)
+leaves the block loop for the answer.
+Source: Paper 045, Section 3.2 and
+Appendix E.

@@ -1,0 +1,23 @@
+# 1.2.672 — n-RASP-L
+
+The problem class Paper 050 defines (its
+Definition 3.1): a task has an n-RASP-L
+solution if its program decomposes into
+fixed pre- and post-processing around
+one RASP-L program P′ applied T(n)
+times, where T is a function of the
+input length n alone. The class is built
+to be the looped Transformer's native
+territory — what one pass cannot do, the
+iteration of a learnable step can.
+Proven members, with programs printed in
+the paper's Appendix A: parity at T(n) =
+n (shift and XOR), copy at T(n) = n
+(shift), addition at T(n) = n+1 (shifted
+XOR for the sum, AND for the carry).
+Stands on the foundation RASP-L
+(1.3.374); held apart from the looped
+Transformer itself (1.2.523) — the class
+is a property of problems, the
+architecture a machine that learns them,
+and classes outlive architectures.

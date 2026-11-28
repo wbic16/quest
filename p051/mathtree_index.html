@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>if (Math.min(screen.width, window.innerWidth) < 760 && !/desktop/.test(location.search)) location.replace('m.html' + location.hash);</script>
+<meta charset="utf-8">
+<title>Math Tree Explorer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css?v=202611202017">
+<!-- MathJax renders the TeX in atlas entries; needs an internet connection, otherwise raw TeX is shown. -->
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],macros:{R:'\\mathbb{R}',C:'\\mathbb{C}',N:'\\mathbb{N}',Z:'\\mathbb{Z}',Q:'\\mathbb{Q}',Hq:'\\mathbb{H}',Oc:'\\mathbb{O}',imp:'\\Rightarrow',nt:'\\neg',bo:['[#1]',1]}},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code','svg']}};</script>
+<script src="mathjax/tex-chtml.js?v=202611202017" async></script>
+<script src="data.js?v=202611202017"></script>
+<script src="atlas_src.js?v=202611202017"></script>
+<script src="tableaus_svg.js?v=202611202017"></script>
+<script src="lattices_svg.js?v=202611202017"></script>
+<script src="models_src.js?v=202611202017"></script>
+<script src="genealogy_src.js?v=202611202017"></script>
+<script src="families_src.js?v=202611202017"></script>
+<script src="families_auto.js?v=202611202017"></script>
+<script src="lean_names.js?v=202611202017"></script>
+<script src="render.js?v=202611202017"></script>
+<script src="graph.js?v=202611202017"></script>
+<script src="nav.js?v=202611202017"></script>
+</head>
+<body>
+<header></header>
+<script>MathNav.init('tree');</script>
+<div id="wrap">
+  <div id="treebox"><svg id="tree-fs" xmlns="http://www.w3.org/2000/svg"></svg></div>
+  <aside id="panel">
+    <h2>Click any box</h2>
+    <p class="hint">Solid boxes are theories (equivalence classes of formal systems); gray boxes with black frames are models, the mathematical structures that satisfy them. Select one (it turns yellow) to see its example models, and its entry: definition, parents and children, what it adds, comments, and its models. The <i>Model family tree</i> link opens a separate page with the genealogy of that formal system's models. Names in the panel are links.</p>
+  </aside>
+</div>
+<script>
+(function(){
+  const panel = document.getElementById('panel');
+  window.addEventListener('error', ev => { panel.innerHTML = '<h2>Something failed to load</h2><p class="hint">' + (ev.message || 'script error') + (ev.filename ? ' (' + ev.filename.split('/').pop() + ':' + ev.lineno + ')' : '') + '. Try a hard reload (Shift+Reload) to clear cached files.</p>'; }); // reportError
+  const FS = MathGraph.Graph(document.getElementById('tree-fs'), TREE, 'fs');
+  // The 'Model tree' entry of the header follows the selected theory.
+  function setModelTreeLink(fsid){ const a = document.querySelector('nav.topnav a[href^="family.html"]'); if (a) a.href = 'family.html?fs=' + fsid; }
+  function wirePanel(){
+    panel.querySelectorAll('a[data-go]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); selectFS(a.dataset.go); }));
+    panel.querySelectorAll('a[data-model]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); selectModel(a.dataset.model); }));
+    panel.querySelectorAll('a[href^="#family:"]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); const [,fs,nid] = a.getAttribute('href').slice(1).split(':'); selectFamilyNode(fs, nid); }));
+    panel.scrollTop = 0;
+    if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([panel]);
+  }
+  function selectFS(id){
+    setModelTreeLink(id); FS.highlight(id); FS.overlay(id, AtlasRender.featuredOf(id), 'model', 'node');
+    panel.innerHTML = AtlasRender.entryHTML(id); wirePanel(); nav('#'+id);
+  }
+  // Every selection is a routable, bookmarkable state: new history entries, restored on Back/Forward.
+  let restoring = false;
+  function nav(hash){ if (restoring) return; if (location.hash !== hash) history.pushState(null, '', hash); }
+  function selectFamilyNode(fs, nid){
+    if (!FS.byId[fs]) return;
+    setModelTreeLink(fs); FS.highlight(fs); FS.overlay(fs, AtlasRender.featuredOf(fs), 'model', 'node'); FS.markOverlay('f:'+fs+':'+nid);
+    panel.innerHTML = AtlasRender.familyNodeHTML(fs, nid); wirePanel(); nav('#family:'+fs+':'+nid);
+  }
+  function route(){
+    const hash = decodeURIComponent(location.hash.slice(1));
+    if (hash.startsWith('model:') && MODELS_SRC[hash.slice(6)]) selectModel(hash.slice(6));
+    else if (hash.startsWith('family:')) { const [,fs,nid] = hash.split(':'); selectFamilyNode(fs, nid); }
+    else if (FS.byId[hash]) selectFS(hash);
+  }
+  window.addEventListener('popstate', () => { restoring = true; try { route(); } finally { restoring = false; } });
+  function selectModel(mid){
+    const m = MODELS_SRC[mid]; if (!m) return;
+    setModelTreeLink(m.of); FS.highlight(m.of); FS.overlay(m.of, AtlasRender.featuredOf(m.of), 'model', 'node'); FS.markOverlay('m:'+mid);
+    panel.innerHTML = AtlasRender.modelHTML(mid); wirePanel(); nav('#model:'+mid);
+  }
+  FS.onClick.node = id => selectFS(id);
+  FS.onClick.overlay = oid => {
+    if (oid.startsWith('mt:')) { location.href = 'family.html?fs=' + oid.slice(3); return; }
+    if (oid.startsWith('m:')) { FS.markOverlay(oid); panel.innerHTML = AtlasRender.modelHTML(oid.slice(2)); wirePanel(); nav('#model:'+oid.slice(2)); }
+    else if (oid.startsWith('f:')) { const [,fs,nid] = oid.split(':'); FS.markOverlay(oid); panel.innerHTML = AtlasRender.familyNodeHTML(fs, nid); wirePanel(); nav('#family:'+fs+':'+nid); }
+  };
+  document.getElementById('treebox').scrollTop = FS.H;
+  restoring = true; try { route(); } finally { restoring = false; }
+})();
+</script>
+</body>
+</html>

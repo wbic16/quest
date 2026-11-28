@@ -1,0 +1,90 @@
+# 92.1.5 — Open questions, novelty
+
+Q331, THE TOKEN QUESTION. The
+statistics section claims over
+3.7 million lexical tokens in the
+training data, and the work's own
+printed numbers — goals averaging
+7.8 words, solutions 21.3 words
+each, over 16,000 training pairs
+— derive 806,400, the claim
+standing at 4.59 times the
+derivable total (92.1.3). What
+counting reaches the printed
+figure: all three splits, the
+pre-filter pool, subword tokens?
+The work does not say, and its
+splits are printed as round
+numbers only, so the question
+stands open on its own pages.
+
+Q332, THE CONVENIENCE QUESTION.
+The work's second figure files a
+class of pairs where both answers
+may be technically correct and
+one is more convenient and
+preferable, keyed correct —
+against the task statement's rule
+that exactly one of the two
+solutions is correct (1.2.888).
+How much of the table is of this
+kind, and what does a model learn
+from those items: the physics of
+the world, or the annotators'
+convenience? No count is printed,
+so the share of the key that is
+preference stands unmeasured.
+
+Q333, THE FILTER'S BLINDNESS.
+The adversarial filter (1.2.884)
+removes what BERT-Large's
+embeddings make predictable, and
+produces the folds themselves.
+Artifacts invisible to that one
+model survive by construction.
+Is the table's difficulty a
+property of physical commonsense,
+or of one 2019 model's blind
+spots — and as later models pass
+the filter's model entire, does
+the table stay adversarial, or
+does its difficulty expire with
+the instrument that made it?
+
+Q334, THE RELATIONS QUESTION. The
+pivot prices spread widely —
+'spoon' at 90 percent, 'water' at
+75, 'freeze' at 66 (1.2.887). Is
+the spread a deficit of
+representation, broad words
+carrying more affordances than
+the weights hold? Or is it an
+artifact of the pair-scoring
+machine (92.1.2), which prices
+each solution against the goal
+independently and never compares
+the two solutions with each
+other? A scorer that read the
+pair as a pair would price the
+two apart; no filed work runs it.
+
+NOVELTY BY AUTHOR — Yonatan Bisk:
+True +1 (the house check, 92.1.3),
+False +0, Unknown +11 (the seven
+concepts 1.2.882-1.2.888, and
+Q331-Q334), Fiction +0.
+NOVELTY BY AUTHOR — Rowan
+Zellers: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Ronan Le
+Bras: True +1, False +0, Unknown
++11, Fiction +0.
+NOVELTY BY AUTHOR — Jianfeng Gao:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Yejin Choi:
+True +1, False +0, Unknown +11,
+Fiction +0.
+All five authors are new to the
+book; their vectors are drawn
+fresh at 1.5.6 (92.1.6).

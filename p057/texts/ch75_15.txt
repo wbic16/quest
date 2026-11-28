@@ -1,0 +1,100 @@
+# 75.1.5 — Open questions, and novelty by author
+
+Q263. THE COLLECTED-POOL QUESTION.
+Table 5's competition counts sum to
+2,403 problems; the released dataset
+holds 2,125 English competition rows
+and 2,869 competition-difficulty rows
+in all, and its ids span 0 to 8,976
+for 8,476 rows. What population does
+Table 5 count — the pool as
+collected, before the curation
+machine's (75.1.2, M1) deduplication
+and filtering spent five hundred
+ids? If the table is a census of the
+pool and the artifact a census of
+the release, the paper keeps two
+books and labels one. [open]
+
+Q264. THE DENOMINATOR QUESTION. The
+evaluation machine removes
+unavailable responses before scoring
+and prints no removal counts
+(1.2.767); two open-source models
+were further restricted to
+single-image problems. This house's
+recomputation found the GPT-4V and
+GPT-4 averages exact on the
+artifact's full subset sizes, and
+other rows (Yi-VL-34B's) not
+recomputable on any full base — the
+signature of denominators that
+differ by model, invisibly. Should a
+benchmark's headline table be
+required to print its denominators
+per model, and would the rankings of
+Table 4 survive the printing?
+[open]
+
+Q265. THE PROGRESSIVE-UNIT QUESTION.
+Table 8 splits Physics-En_COMP into
+157 long and 74 normal problems;
+the released subsets hold 692
+open-ended rows and 597 distinct
+contexts for that cell. If the
+unit of the split is the progressive
+problem-set rather than the row,
+then per-row and per-set accuracies
+are different measurements wearing
+one name — and the artifact, which
+stores both grains, never says which
+grain its own headline tables use.
+Which grain does the field believe
+it is reading? [open]
+
+Q266. THE UNSIZED ERROR. The paper's
+own error taxonomy ends with
+incorrect judging (1.2.768): correct
+answers the scoring pipeline marks
+wrong, through hand-set precisions
+and undecidable expression
+equalities. The class is named,
+exemplified — and never sized. What
+fraction of GPT-4V's measured
+82-point gap is the judge's error
+rather than the model's? Until the
+class is sized, every score the
+pipeline issues carries an
+unreported error term of the
+instrument's own making. [open]
+
+Novelty by author. Chaoqun He: True
++1, False +0, Unknown +16, Fiction
++0. Renjie Luo: True +1, False +0,
+Unknown +16, Fiction +0. Yuzhuo Bai:
+True +1, False +0, Unknown +16,
+Fiction +0. Shengding Hu: True +1,
+False +0, Unknown +16, Fiction +0.
+Zhen Leng Thai: True +1, False +0,
+Unknown +16, Fiction +0. Junhao
+Shen: True +1, False +0, Unknown
++16, Fiction +0. Jinyi Hu: True +1,
+False +0, Unknown +16, Fiction +0.
+Xu Han: True +1, False +0, Unknown
++16, Fiction +0. Yujie Huang: True
++1, False +0, Unknown +16, Fiction
++0. Yuxiang Zhang: True +1, False
++0, Unknown +16, Fiction +0. Jie
+Liu: True +1, False +0, Unknown +16,
+Fiction +0. Lei Qi: True +1, False
++0, Unknown +16, Fiction +0. Zhiyuan
+Liu: True +1, False +0, Unknown +16,
+Fiction +0. Maosong Sun: True +1,
+False +0, Unknown +16, Fiction +0.
+(Each author's increments in full,
+per the house rule: the house check
+at 75.1.3 for the True; the twelve
+concepts 1.2.757-1.2.768 and
+Q263-Q266 for the Unknown.) All
+fourteen are new to the book; their
+vectors are drawn fresh at 1.5.6.

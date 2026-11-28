@@ -1,0 +1,24 @@
+Concept: the two parts of the contrast.
+The paper's decomposition of the logit
+contrast z_R - z_1: a part parallel to
+z_R, which rescales all logits together —
+a temperature change, preserving the order
+of tokens — and a part orthogonal to z_R,
+which changes relative distances and so
+re-ranks tokens. Measured on HellaSwag,
+the orthogonal part alone matches or beats
+the whole update (Ouro-1.4B +1.72 against
++0.76 at w = 0.5; Ouro-2.6B +2.27 against
++1.56): the gain is re-ranking, not
+sharpening. The hidden form (1.2.528),
+read through a final normalization that
+discards magnitude, is in effect the
+orthogonal part alone — its answers
+diverge from the pure re-ranking's on 205
+of 10,042 verdicts, from the full update's
+on 508, and its update vector stands at
+cosine 0.96 to the re-ranking part against
+0.25 to the whole. Whether the parallel
+part helps is benchmark-dependent: it
+costs on HellaSwag and pays on
+ARC-Challenge. Source: Paper 038.

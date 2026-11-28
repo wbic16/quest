@@ -1,0 +1,57 @@
+- Pass #25 (2026-11-24; Paper 040 filing;
+standing trigger — the 560-concept line
+set at Pass #24): all 560 canonical
+concepts reviewed. Merges: NONE —
+candidates weighed and held apart:
+1.2.551 (damped sub-stepping) into
+1.2.552 (the anchored Runge-Kutta blend)
+— HELD APART: the blend contains
+sub-stepping as its beta = 0 pole, but
+the concepts price different things —
+the principle that the endpoint, not the
+distance, is what a loop should buy,
+against the shipped mechanism that
+spends it; a reader who holds only the
+blend loses the reason it works. 1.2.553
+(block-mode iteration) with 1.2.554
+(layer-mode iteration) into a single
+iteration-mode concept — HELD APART: the
+modes are one distinction with two
+failure physics — routing thrash
+(1.2.555) exists only because they
+differ, and merging them would file away
+the distinction the paper's
+mixture-of-experts results turn on.
+1.2.550 (endpoint preservation) into
+1.2.533 (depth halving at held accuracy)
+— HELD APART: 533 prices an outcome (the
+same accuracy at half the recurrence)
+inside a trained loop; 550 states the
+constraint that makes an untrained loop
+survivable at all — an outcome and a
+precondition are not one concept.
+1.2.547 (the training-free loop wrapper)
+into 1.2.523 (the looped Transformer) —
+HELD APART, the filing's cluster call
+restated at concept grain: 523 is the
+object, 547 a way of obtaining it from a
+checkpoint that was never the object;
+the book keeps object and obtainment
+apart everywhere (a specification and
+its checker, a claim and its artifact).
+Splits: NONE. Retired: NONE. Area claims
+checked on this pass's own counts: the
+standoff companions at 1.5.4 stand at
+57; the machines tally at 1.5.3 stands
+at 198 held (169 stated, 29 inferred).
+Registry re-proved in Lean at this
+taking-in (registry accurate; total,
+unique and receipt-backed; every
+registry-to-structure condition proved).
+Action taken: cluster AT extended
+(addendum below); the Chapter 50
+addendum (50.1.7) written in the same
+pass, moving no held claim; the pass is
+logged here. Next pass due at Paper 045
+or 580 canonical concepts, or on overlap
+revealed by a delta.

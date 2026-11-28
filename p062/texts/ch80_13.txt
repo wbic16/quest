@@ -1,0 +1,80 @@
+# 80.1.3 — The house check
+
+THE HOUSE CHECK — the paper's
+printed arithmetic, recomputed:
+eighteen declarations through the
+pre-processor's harness (p062.check),
+eighteen PASS, no tension, no
+failure. The results themselves —
+generation runs over fifteen models
+on nine benchmarks and three further
+task families — are not rerunnable
+from this desk and stand attributed
+at 80.1.1; what stands verified here
+is every relation the paper prints
+among its numbers that its own
+tables can judge.
+
+The Section 4 analysis closes
+exactly. Its covariance table splits
+the nine tasks as the prose says:
+five statistically indistinguishable
+at p = .01 between guidance and a
+doubled model (HellaSwag .012, PiQA
+.030, ARC-c .216, BoolQ .345, ARC-e
+.355), and four significant, split
+two and two — LAMBADA (.000) and
+SciQ (.008) for guidance, WinoGrande
+(.003) and TriviaQA (.008) for size.
+The headline survives its grid:
+LAMBADA's LLaMA-7B rises 73.6 to
+81.3 under guidance, past the 77.9
+the paper attributes to PaLM-540B —
+the state-of-the-art claim's own
+arithmetic stands (the 77.9 itself
+is another group's number and
+stands attributed). Table 13's
+improvement column closes entire —
+137%, 189%, 189%, and the
+perplexity row's 123% read as the
+inverse ratio — and the
+machine-translation table moves as
+its prose says, Bloom's zero-shot
+gain at γ = 1.10 exactly undone at
+γ = 1.25. The confusion matrices'
+printed accuracies recompute
+exactly at γ = 1 (73) and γ = 1.25
+(86) under the scoring the paper's
+own account implies — the prompted
+language, or any code at all for
+the unspecified prompt; at the two
+higher strengths the matrices
+themselves sum short of the stated
+hundred samples, and those are
+carried as caveats (80.1.4), not
+failures of the arithmetic.
+
+Four counts were made by hand over
+the held text and its extracted
+tables, outside the harness, and
+are recorded as hand work. The win
+census of the Figure 2 grids,
+counted cell by cell over the 135
+paired cells: 101 wins for guidance,
+30 losses, 4 ties — six benchmarks
+swept or near-swept, WinoGrande
+lost in all fifteen cells, and
+TriviaQA net-negative, which the
+paper's exception list omits
+(80.1.4). The bibliography holds 85
+entries standing for 79 unique
+works, six pairs of them the same
+work cited twice. The two HumanEval
+appendix tables for the 2B and 6B
+models were compared entire and are
+identical, cell for cell. And the
+assistant study's prompt lists were
+counted in their appendix: 46 user
+prompts, exact against the claim;
+the system prompts list 24 against
+25 claimed (80.1.4).

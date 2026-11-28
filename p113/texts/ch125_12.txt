@@ -1,0 +1,50 @@
+# 125.1.2 — The formal core: the worst case, the envelope, and the Hermite split
+
+Concepts filed: 1.2.1193 the
+worst-case FDR; 1.2.1194 the
+slowly decaying correlation
+class; 1.2.1195 the dimension-
+free bound; 1.2.1196 the
+truncated Hermite expansion;
+1.2.1197 the common fluctuation;
+1.2.1198 the dyadic threshold
+ladder; 1.2.1199 the variance
+split; 1.2.1200 the scope
+boundary; 1.2.1201 the
+conservative constants.
+
+The chain: the FDP is bounded by
+α times the threshold supremum
+S̃ (Lemma 1), and S̃ is reduced
+to the dyadic ladder (1.2.1198)
+at cost 2 (Lemma 2). At each
+level the exceedance indicators
+are expanded and truncated
+(1.2.1196): the low orders are
+the same random variables at
+every level (1.2.1197) and are
+priced once through Λ; the
+remainder's variance splits
+(1.2.1199) into the strong-lag
+price K and the weak-lag price
+e, summed over levels through
+the Ψ-integral into the single-
+matrix bound of Proposition 2.
+Monotonicity in |ρ| then prices
+the whole class at its envelope
+(1.2.1194) at once, giving
+Theorem 1 (1.2.1195): the bound
+on the worst case (1.2.1193) for
+the held procedure (1.2.329).
+The class sits beside the held
+one-sided Gaussian PRDS ground
+(1.2.1151) — neither contains
+the other: PRDS asks nonnegative
+correlations and no decay; the
+class asks decay and frees the
+signs. The condition εk* ≥ 1 is
+the long-range sum's summability
+(§4.5, Steps 1-3), and §2.4 draws
+the scope boundary (1.2.1200)
+the constants caveat (1.2.1201)
+prices.

@@ -1,0 +1,20 @@
+Concept: intrinsic and auxiliary
+generation. The survey's cut inside
+continuous tokens (1.2.663), by who
+makes them: intrinsic methods keep the
+whole pipeline inside a single model,
+which generates and consumes its own
+continuous tokens (Coconut, CODI,
+CoCoMix); auxiliary methods introduce
+a separate module that generates the
+tokens the reasoner then consumes
+(HCoT's compressor, SoftCoT's
+assistant model, LightThinker's
+pruner). The cut matters because it
+decides where the reasoning is allowed
+to live — inside the reasoner's own
+states, or in a second artifact's
+output — the same seam the walk keeps
+meeting between a trajectory and the
+machinery around it. Source: Paper 049
+(Chapter 67).

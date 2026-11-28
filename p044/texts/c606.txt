@@ -1,0 +1,23 @@
+Concept: prefix probing of latent
+trajectories. The paper's measurement
+protocol: a lightweight classifier reads
+only the first t steps of a trajectory —
+the thought so far — and predicts
+whether the finished answer will be
+correct. The signal is present early and
+strengthens as the prefix lengthens: on
+SVAMP the probe's ROC-AUC stands near
+1.0 and on MBPP near 0.8 for the
+recurrent-depth reasoner, and for
+general LLMs read through layer states
+it stands between 0.63 and 0.93 across
+models and datasets. Prefix probing is
+what turns separability (1.2.602) from a
+description into a price: the
+correctness signal is not an artifact of
+completed trajectories but a property
+readable mid-thought, in time to act on
+it — by selection (1.2.600), by voting
+(1.2.610), or in principle by
+intervention. Source: Paper 044,
+Sections 3.3 and 4, and Appendix D.

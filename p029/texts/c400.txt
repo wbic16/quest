@@ -1,0 +1,25 @@
+
+
+Concept: representation neutrality — the
+paper's central consequence: from the point
+of view of ixml, any external representation
+of a format is equivalent as long as it has
+the same parse tree, so the external
+representation of any format is relatively
+unimportant; it is the data represented that
+matters, and in particular the resulting
+parse tree. The paper spends the claim on its
+own grammar: the ixml grammar is exhibited in
+two notations — its own colon-and-semicolon
+form and a BNF-like form with ::= and angle
+brackets — both describing, and using, the
+format described, with the same serialised
+parse tree either way. The one repercussion
+is priced in the same breath: at delivery one
+must declare not only the syntax of the
+document being parsed but the syntax of that
+syntax, if it is not the standard one — the
+paper's mediatype example carries both.
+Neutrality moves the declaration up one
+level; it does not abolish it (Q148). Source:
+Paper 029. NEW in Paper 029.

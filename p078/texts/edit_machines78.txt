@@ -1,0 +1,28 @@
+
+
+Paper 078's machines (Chapter 96):
+the failure-partition machine — both
+defining solvers run over every
+question, the jointly-failed becoming
+the Challenge Set and the rest the
+Easy Set, partitions drawn within
+each (stated); the corpus-mining
+machine — roughly 100 hand-written
+templates instantiated over 80
+topics, top documents collected,
+de-duplicated, stripped and chunked,
+an existing corpus added (stated);
+the entailment answering machine —
+question and option converted to a
+fill-in-the-blank assertion, top-8
+premises retrieved and filtered, the
+option scored by its best-entailing
+premise, the argmax taken (stated);
+the span-overlap answering machine —
+retrieved sentences concatenated
+into one paragraph, a span selected,
+the option overlapping it most taken
+(stated); the tie-credit scoring
+machine — one point for the key,
+1/k for a k-way tie including it
+(stated).

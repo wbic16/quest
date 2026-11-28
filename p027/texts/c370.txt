@@ -1,0 +1,24 @@
+
+Concept: Colding-Minicozzi entropy — the Gaussian
+area, supremized over centres and scales
+The paper's smallness hypothesis. For a hypersurface
+Sigma in R^{n+1} the Gaussian area is
+F(Sigma) = (4pi)^{-n/2} integral over Sigma of
+e^{-|x|^2/4}; the entropy is the supremum of the
+Gaussian areas of all translates and dilates of
+Sigma. It is at least 1 for every hypersurface, and
+equals 1 exactly for a hyperplane; it is invariant
+under dilation and translation, and by Huisken's
+monotonicity formula it never increases under mean
+curvature flow — a measure of geometric complexity
+that the flow itself spends down. A cone's entropy
+is the entropy of its link's cone, and the paper's
+whole hypothesis is that this number sits within
+epsilon(n) of its floor: lambda(C) < 1 + epsilon(n).
+Filed as the founding quantity of cluster AJ. The
+word is shared with cluster O's ground and the
+information-theoretic entropy of the stream's first
+papers; the quantity is not — a supremized Gaussian
+area against a code length or a coverage law —
+priced as shape at the founding (44.1.5).
+Source: Paper 027. NEW in Paper 027.

@@ -1,0 +1,26 @@
+# 1.2.1167 — Li's coefficient
+signs: a counterexample
+[attributed]
+
+Against Li's Problem 4.9 and the
+informal prediction of his §4:
+an explicit 31-vertex CPET tree
+with a unique degree-4 vertex
+adjacent to exactly one leaf,
+whose chromatic symmetric
+function has [e_2^14 e_3] = +29,
+not negative. The evaluator
+reproduced every number
+independently: the eight
+connected partitions of type
+(3,2^14) enumerated two ways,
+the five e-coefficients (29,
+83, −6304, −6800, −8384) by
+exact coloring evaluations, and
+the CPET count of 6,842 types
+over 2^30 cuts by a from-scratch
+DP. The package does not claim
+the general non-e-positivity
+conjecture, and its tree is
+consistent with it. Three-way
+agreement at full depth.

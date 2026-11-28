@@ -1,0 +1,88 @@
+# 86.1.4 — Caveats
+
+The paper's one-sentence summary of
+its headline result inverts its own
+table. Section 4.1 prints: 'with
+FID monotonically decreasing and IS
+monotonically increasing with w'.
+The IS half is exact — Inception
+score rises strictly in all six
+columns. The FID half fails in all
+six: FID falls only to its shallow
+minimum (w = 0.1 on the 64x64
+models; w = 0.3, and 0.4 at 128
+steps, on the 128x128) and then
+rises monotonically, ending at
+w = 4 far above the unguided score
+— 26.22 against 1.8 on the 64x64
+table, 21.45-21.55 against
+7.22-8.11 on the 128x128. A reader
+who trusts the sentence over the
+table walks away believing guidance
+only ever improves the
+quality metric it most worsens at
+working strengths. The sentence
+stands in the work; the tables
+stand against it; the filing
+carries the tables' version
+(1.2.847).
+
+The ADM-G comparison is stated
+without its step count, and the
+step count decides it. Section 4.1
+prints that at w = 0.3 the model's
+128x128 FID 'outperforms the
+classifier-guided ADM-G' (2.97):
+true at 256 and 1024 steps (2.43),
+false at 128 steps (3.04). Section
+4.3 then concedes, in the work's
+own words, that the speed-fair
+comparison is the 128-step one —
+each guided step costs two
+denoiser evaluations — and that
+there the model 'underperforms
+compared to ADM-G in terms of FID
+score'. The headline claim and its
+qualification stand three sections
+apart, and only the first is
+quoted. Relatedly, the 'best FID
+at w = 0.1 or 0.3' summary holds
+for the headline step counts; the
+128-step column's minimum stands
+at w = 0.4 (3.02 against 3.04).
+
+Figure 5's legend disagrees with
+the text it accompanies. The
+figure's three curves are labelled
+T = 128, T = 256 and T = 512, in
+the figure's own lettering as the
+held HTML carries it; section 4.3
+and Table 2 both sweep T in {128,
+256, 1024}. One of the two is
+wrong — either the figure's third
+curve is the 1024-step run
+mislabelled, or it is a 512-step
+run the table never prints — and
+the work gives no way to tell
+which.
+
+Smaller print, recorded. Section
+4.2's 'consistently performs
+worse' for p_uncond = 0.5 is a
+frontier claim and holds as one
+(86.1.3); read cell-wise at fixed
+strength it does not — from
+w = 0.3 onward the 0.5 model's FID
+is the
+lowest of the three columns,
+bought with the lowest Inception
+score in every cell, which is the
+tradeoff (1.2.847) and not a
+defect of the larger slice. And
+the work's own closing caveat
+stands as a caveat on its
+generality: the diversity the
+device spends is spent first on
+underrepresented parts of the data
+— the paper names the harm and
+leaves it unpriced (Q309).

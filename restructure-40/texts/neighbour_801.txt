@@ -1,0 +1,51 @@
+# 1.2.801 — the implicit classifier
+
+The identity classifier-free guidance
+(1.2.800) spends: by Bayes' rule
+(1.3.378), the probability of a
+conditioning given a text is
+proportional to the probability of
+the text given the conditioning,
+divided by the text's unconditional
+probability — P(c | x) ∝ P(x | c) /
+P(x). A generative model that can
+score a text both ways therefore
+contains, as a ratio of its two
+runs, the classifier that classifier
+guidance used to buy separately:
+raise the conditional to the power
+γ, divide out the unconditional
+raised to γ − 1, and the sampling
+distribution tilts by that ratio.
+The founding paper (Paper 068)
+states the identity for exact scores
+— where the implicit classifier's
+gradient is exactly the difference
+of the two score estimates — and
+then withdraws it for the estimates
+anyone runs: those come from
+unconstrained networks and need not
+be the gradient of any potential
+(1.2.845), so the guided combination
+is not, in general, the
+classifier-guided score for any
+classifier. The ratio names the
+direction the device follows, not a
+verdict a classifier rendered.
+'Classifier-free' is therefore the
+founding paper's literal claim, not
+a bookkeeping fact: no classifier is
+trained, and none is secretly
+present in the arithmetic either —
+what is present is the identity,
+exact in the limit the estimates
+approach and do not reach. The text
+is corrected here from the founding
+paper (Paper 068, Chapter 86,
+2026-11-25): as first filed, the
+scroll stated the tilt as the
+classifier's own verdict, computed
+from the model's two runs and
+nothing else. Source: Paper 068
+(the founding text); the identity
+as Paper 062 states it.

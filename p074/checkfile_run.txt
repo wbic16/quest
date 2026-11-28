@@ -1,0 +1,25 @@
+[PASS] tables-count paper.html.tables.json 0 == 8: table 0: 8 rows == 8
+[PASS] tables-contains paper.html.tables.json 0 77.1: table 0 contains the literal
+[PASS] tables-contains paper.html.tables.json 0 94.9: table 0 contains the literal
+[PASS] tables-contains paper.html.tables.json 0 69.2: table 0 contains the literal
+[PASS] tables-contains paper.html.tables.json 0 50.5: table 0 contains the literal
+[PASS] arith 77.1 - 69.2 == 7.9 tol 0.001: 77.1 - 69.2 = 7.8999999999999915
+[PASS] arith 94.9 - 77.1 == 17.8 tol 0.001: 94.9 - 77.1 = 17.80000000000001
+[PASS] arith 94.9 - 79.2 == 15.7 tol 0.001: 94.9 - 79.2 = 15.700000000000003
+[PASS] arith 20 - 17.8 == 2.2 tol 0.001: 20 - 17.8 = 2.1999999999999993
+[PASS] arith 7.8 + 21.3 + 21.3 == 50.4 tol 0.001: 7.8 + 21.3 + 21.3 = 50.400000000000006
+[PASS] arith 50.4 * 16000 == 806400 tol 0: 50.4 * 16000 = 806400
+[PASS] arith 3700000 - 806400 == 2893600 tol 0: 3700000 - 806400 = 2893600
+[PASS] ratio 355 / 124 == 2.8629 tol 0.001: 355 / 124 = 2.8629032258064515
+[PASS] arith 6881 + 2493 + 2263 + 604 == 12241 tol 0: 6881 + 2493 + 2263 + 604 = 12241
+[PASS] arith 50.5 - 50.0 == 0.5 tol 0.001: 50.5 - 50 = 0.5
+[PASS] arith 50.4 - 50.0 == 0.4 tol 0.001: 50.4 - 50 = 0.3999999999999986
+[PASS] present paper.txt roughly 60% of the dataset in both validation and training: found in paper.txt
+[PASS] present paper.txt 300 training examples wherein: found in paper.txt
+[PASS] present paper.txt truncated examples at 150 tokens, which affects 1% of the data: found in paper.txt
+[PASS] present paper.txt use 5,000 examples from the original dataset to fine-tune BERT-Large: found in paper.txt
+[PASS] present paper.txt at least an 85% overlap: found in paper.txt
+[PASS] present paper.txt Annotator pay averaged: found in paper.txt
+[PASS] present paper.txt six categories (costume, outside, craft, home, food, and workshop): found in paper.txt
+
+23 checks: 23 PASS, 0 TENSION, 0 FAIL

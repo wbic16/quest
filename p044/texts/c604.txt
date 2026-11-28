@@ -1,0 +1,22 @@
+Concept: acceptance by reward gap. The
+paper's sampler: draw a pool of
+trajectories from the reference policy,
+score each with the latent reward model,
+record the pool's maximum reward, then
+draw candidates uniformly from the pool
+and accept each with probability exp((r
+- r_max)/beta) until M stand accepted.
+The paper proves the accepted
+trajectories are distributed exactly as
+the reward-tilted latent policy
+(1.2.603) — its Theorem 2 — although the
+reference policy's density is never
+estimated: the intractable terms cancel
+between the uniform proposal over the
+pool and the acceptance rule. Exact
+sampling of a distribution that cannot
+be written down, bought with rejections;
+the pool size and the reward gap set the
+price. Builds on 1.2.603 and 1.2.601.
+Source: Paper 044, Section 5, Algorithm
+1, and Appendix E.2.

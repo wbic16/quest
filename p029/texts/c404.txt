@@ -1,0 +1,25 @@
+
+
+Concept: format conversion — the paper's
+closing construction: since external
+representation is no longer important,
+transforming one format to another, as long
+as their normalised grammars are compatible,
+is parsing with one grammar and serialising
+with another. The parse tree is the pivot:
+the first grammar reads the source text into
+the shared tree, the second grammar's
+serialisation (1.2.398) writes the same tree
+out in the target clothing. The paper's
+instance is reflexive — transforming an ixml
+grammar itself into a different
+representation of a grammar — but the
+construction is general: any two formats
+whose normalised grammars stand in the subset
+relation of 1.2.403, or share the parse-tree
+definition outright, convert into each other
+by this one move, with no format-specific
+converter written. Conversion is not a
+programme per pair of formats; it is the
+technique of 1.2.395 read in both directions
+at once. Source: Paper 029. NEW in Paper 029.

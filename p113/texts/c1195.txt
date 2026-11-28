@@ -1,0 +1,34 @@
+Concept: the dimension-free
+bound — Paper 107's Theorem 1.
+For α in (0,1/2], π0 in [0,1],
+ε > 0, C > 0 and k* in S (the
+positive integers one-sided, the
+even integers two-sided), for
+every m, every μ, and every Σ in
+C_m(ε,C) (1.2.1194), for one- and
+two-sided p-values alike:
+FDR(α;m,μ,Σ) ≤ α·min{π0 H_m,
+F_{ε,C,m}(α;π0)}, where F is the
+paper's explicit functional of
+the envelope — the Ψ-integral of
+the strong-lag constant K, the
+low-order Hermite price Λ, and
+the summed weak-lag price E,
+balanced by an infimum over
+θ in (0,1). Moreover, if εk* ≥ 1,
+then sup over m ≥ 2 of F is at
+most A(ε,C,π0) +
+B(ε,C,π0)·log^{max{1,k*/2}}(1/α),
+with A and B printed in closed
+form: the factor over the nominal
+level does not depend on the
+number of hypotheses at all, and
+grows only polylogarithmically as
+the level shrinks — at ε ≥ 1/2
+the order is α log(1/α). The
+bound never exceeds the
+Benjamini-Yekutieli term it is
+minned against, and the procedure
+spends no knowledge of the
+correlations. Source: Paper 107,
+§2.2, Theorem 1. NEW in Paper 107.

@@ -1,0 +1,34 @@
+# 1.2.970 — The dual transport
+
+Section 7 of the work (Proposition
+7.1 and Theorem 7.5, the latter being
+Theorem 1.3). Three functors mediate
+between the Jacquet module and its
+generalization on the K-finite dual
+side: J(V) = (lim<- V/n_0^k V) with
+its a-finite part taken, the
+inverse-limit Jacquet module;
+Gamma_eta(V) = {v : (Ker eta)^k v = 0
+for some k}, the eta-torsion functor;
+and C(V) = ((V*)_{h-finite})*, the
+double dual over h-finite vectors.
+Proposition 7.1 identifies the second
+generalized Jacquet module (1.2.962)
+through them: J^eta_*(V) is
+isomorphic to Gamma_eta(J(V)*) and to
+Gamma_eta(C(J*(V))) — proved by
+reducing a general eta to Matumoto's
+nondegenerate case [Mat90, Theorem
+4.9.2] through the parabolic P_eta of
+the support of eta. Theorem 7.5
+transports the filtration: the
+transported filtration I-tilde_i =
+Gamma_eta(C(I_i)) of J^eta_*(I(sigma,
+lambda)) has successive quotients
+Gamma_eta(C(T_{w_i}(U(g) tensor_{U(p)}
+J*(sigma tensor e^{lambda+rho})))) —
+the untwisted theory's quotients,
+carried across Gamma_eta after C. The K-finite-dual
+theory is not rebuilt; it is the
+eta = 0 theory transported.
+(Paper 086, Chapter 104.)

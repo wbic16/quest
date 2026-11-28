@@ -1,0 +1,1505 @@
+ 
+
+ A proof of Casselman’s comparison conjecture 
+
+ Skip to main content 
+
+ Report GitHub Issue 
+ × 
+
+ Title: 
+
+ Content selection saved. Describe the issue below: 
+
+ Description: 
+
+ Submit without GitHub 
+ Submit in GitHub 
+
+ Why HTML? 
+
+ Report Issue 
+
+ Back to Abstract 
+
+ Download PDF 
+
+ Contents 
+
+ Reading mode 
+
+ Colour theme 
+
+ Abstract. 
+ 1 Introduction 
+ 2 Completion and globalization 
+
+ 2.1 Homology and algebraic completion 
+ 2.2 Globalization by total weights 
+
+ 3 Bruhat and normal filtrations 
+ 4 Comparison on a parabolic orbit 
+
+ 4.1 Reduction to the scalar case 
+ 4.2 The scalar comparison 
+
+ 5 Proof of the comparison theorem 
+ 6 Finite-dimensional coefficients and closedness 
+
+ 6.1 Finite-dimensional coefficients 
+ 6.2 Smooth Bruhat pieces 
+
+ References 
+
+ License: CC BY 4.0
+
+arXiv:2611.25367v1 [math.RT] 19 Nov 2026 
+
+ A proof of Casselman’s comparison conjecture 
+
+ Junyan Xiao
+
+ Address:  (Xiao)School of Mathematical Sciences, Peking University, No. 5 Yiheyuan Road, Beijing 100871, P.R. China
+
+ Email address: jyxiao25@stu.pku.edu.cn 
+
+ and 
+ Jun Yu
+
+ Address:  (Yu)Jun Yu, School of Mathematical Sciences and Beijing International Center for Mathematical Research, Peking University, No. 5 Yiheyuan Road, Beijing 100871, China
+
+ Email address: junyu@bicmr.pku.edu.cn 
+
+ Abstract. 
+
+ We prove Casselman’s comparison conjecture for parabolic subgroups of real linear reductive groups.
+Let Q = L ​ U Q=LU be a standard parabolic subgroup of a real linear reductive group G G , with Levi subgroup L L and unipotent radical U U .
+For every Casselman–Wallach representation π \pi of G G and every i ≥ 0 i\geq 0 , the natural inclusion π K ↪ π \pi_{K}\hookrightarrow\pi induces a topological L L -equivariant isomorphism 
+
+ H i ​ ( 𝔲 , π K ) ∞ → ∼ H i ​ ( 𝔲 , π ) . H_{i}(\mathfrak{u},\pi_{K})^{\infty}\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\pi). 
+
+ Put 𝒰 = 𝒰 ⁡ ( 𝔲 ) \mathscr{U}=\mathcal{U}(\mathfrak{u}) and F k = 𝒰 / I 𝔲 k F_{k}=\mathscr{U}/I_{\mathfrak{u}}^{k} , where I 𝔲 I_{\mathfrak{u}} is the augmentation ideal.
+For every k ≥ 1 k\geq 1 and i ≥ 0 i\geq 0 , we establish natural topological L L -isomorphisms 
+
+ Tor i 𝒰 ( F k , π K ) ∞ ≃ Tor i 𝒰 ( F k , π ) , Ext i 𝒰 ( F k , π K ) ∞ ≃ Ext i 𝒰 ( F k , π ) . \displaystyle\operatorname{Tor}_{i}^{\mathscr{U}}(F_{k},\pi_{K})^{\infty}\simeq\operatorname{Tor}_{i}^{\mathscr{U}}(F_{k},\pi),\ \operatorname{Ext}^{i}_{\mathscr{U}}(F_{k},\pi_{K})^{\infty}\simeq\operatorname{Ext}^{i}_{\mathscr{U}}(F_{k},\pi). 
+
+ We also obtain closedness of 𝔲 k ​ M \mathfrak{u}^{k}M 
+for the (co)chain spaces M = C j ​ ( 𝔲 , π ) , C j ​ ( 𝔲 , π ) M=C_{j}(\mathfrak{u},\pi),C^{j}(\mathfrak{u},\pi) , and for M = J a , J a − 1 / J a M=J_{a},J_{a-1}/J_{a} , where ( J a ) (J_{a}) is the smooth Bruhat filtration of a principal series representation. 
+
+ Key words and phrases:  Casselman–Jacquet module, Casselman–Wallach globalization, Lie algebra homology, Bruhat filtration, tempered distribution
+
+ 2020 Mathematics Subject Classification 22E46
+
+ Contents 
+
+ 1 Introduction 
+ 2 Completion and globalization 
+
+ 2.1 Homology and algebraic completion 
+ 2.2 Globalization by total weights 
+
+ 3 Bruhat and normal filtrations 
+ 4 Comparison on a parabolic orbit 
+
+ 4.1 Reduction to the scalar case 
+ 4.2 The scalar comparison 
+
+ 5 Proof of the comparison theorem 
+ 6 Finite-dimensional coefficients and closedness 
+
+ 6.1 Finite-dimensional coefficients 
+ 6.2 Smooth Bruhat pieces 
+
+ References 
+
+ 1. Introduction 
+
+ Let 𝐆 \mathbf{G} be a connected linear reductive group over ℝ \mathbb{R} , and G G be a finite-index subgroup of 𝐆 ⁡ ( ℝ ) \mathbf{G}(\mathbb{R}) containing 𝐆 ​ ( ℝ ) ∘ \mathbf{G}(\mathbb{R})^{\circ} .
+Fix a Cartan involution θ \theta of G G and put K = G θ K=G^{\theta} . 
+
+ Let P = M ​ A ​ N P=MAN be a standard minimal parabolic subgroup of G G .
+That means, A A is a split torus and the Lie algebra of A A is a maximal abelian subspace of Lie ​ G − θ \mathrm{Lie}G^{-\theta} , M = Z K ​ ( A ) M=Z_{K}(A) , and Lie ​ N \mathrm{Lie}N is the sum of positive root spaces from a chosen positive system Δ + ​ ( Lie ​ G , Lie ​ A ) \Delta^{+}(\mathrm{Lie}G,\mathrm{Lie}A) of the root system Δ ⁡ ( Lie ​ G , Lie ​ A ) \Delta(\mathrm{Lie}G,\mathrm{Lie}A) . 
+
+ Let Q = L ​ U ⊃ P Q=LU\supset P be a standard parabolic subgroup, with Levi subgroup L ⊃ M ​ A L\supset MA and unipotent radical U ⊂ N U\subset N .
+Then, K L := K ∩ L K_{L}:=K\cap L is a maximal compact subgroup of L L .
+Let the complexified Lie algebras be denoted by 
+
+ 𝔤 = Lie ⁡ ( G ) ⊗ ℝ ℂ , 𝔩 = Lie ⁡ ( L ) ⊗ ℝ ℂ , 𝔲 = Lie ⁡ ( U ) ⊗ ℝ ℂ . \mathfrak{g}=\operatorname{Lie}(G)\otimes_{\mathbb{R}}\mathbb{C},\qquad\mathfrak{l}=\operatorname{Lie}(L)\otimes_{\mathbb{R}}\mathbb{C},\qquad\mathfrak{u}=\operatorname{Lie}(U)\otimes_{\mathbb{R}}\mathbb{C}. 
+
+ For a complex Lie algebra 𝔥 \mathfrak{h} and an 𝔥 \mathfrak{h} -module V V , write C ∙ ​ ( 𝔥 , V ) = ⋀ ∙ 𝔥 ⊗ V C_{\bullet}(\mathfrak{h},V)=\bigwedge^{\bullet}\mathfrak{h}\otimes V for its Chevalley–Eilenberg chain complex and H i ​ ( 𝔥 , V ) H_{i}(\mathfrak{h},V) for its homology.
+Similarly, let C ∙ ​ ( 𝔥 , V ) C^{\bullet}(\mathfrak{h},V) and H i ​ ( 𝔥 , V ) H^{i}(\mathfrak{h},V) denote the cochain complex and Lie algebra cohomology.
+For topological modules, homology and cohomology carry their quotient topologies. 
+
+ For a Casselman–Wallach representation π \pi of G G , let π K \pi_{K} be its Harish–Chandra module of K K -finite vectors.
+The module H i ​ ( 𝔲 , π K ) H_{i}(\mathfrak{u},\pi_{K}) is Harish–Chandra for ( 𝔩 , K L ) (\mathfrak{l},K_{L}) ; see [ HS83 , Proposition 2.24] . 
+
+ For a Harish–Chandra ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -module W W , write W ∞ W^{\infty} for its Casselman–Wallach globalization, whose existence and uniqueness are guaranteed by the Casselman–Wallach globalization theorem [ Cas89 ] and [ Wal92 , Chapter 11] .
+We prove the following statement. 
+
+ Theorem 1.1 . 
+
+ For every i ≥ 0 i\geq 0 , the inclusion π K ↪ π \pi_{K}\hookrightarrow\pi induces a natural topological L L -equivariant isomorphism 
+
+ H i ​ ( 𝔲 , π K ) ∞ → ∼ H i ​ ( 𝔲 , π ) . H_{i}(\mathfrak{u},\pi_{K})^{\infty}\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\pi). 
+
+ In particular, all differentials of C ∙ ​ ( 𝔲 , π ) C_{\bullet}(\mathfrak{u},\pi) have closed images, and its homology consists of Casselman–Wallach representations of L L . 
+
+ The cohomological version follows by Poincaré duality; its proof is given in Section  5 . 
+
+ Corollary 1.2 . 
+
+ For every i ≥ 0 i\geq 0 , the inclusion π K ↪ π \pi_{K}\hookrightarrow\pi induces a natural topological L L -equivariant isomorphism 
+
+ H i ​ ( 𝔲 , π K ) ∞ → ∼ H i ​ ( 𝔲 , π ) . H^{i}(\mathfrak{u},\pi_{K})^{\infty}\xrightarrow{\ \sim\ }H^{i}(\mathfrak{u},\pi). 
+
+ All differentials of C ∙ ​ ( 𝔲 , π ) C^{\bullet}(\mathfrak{u},\pi) have closed images. 
+
+ Casselman’s comparison conjecture asks whether nilradical homology commutes with smooth globalization; Theorem  1.1 is its formulation for Q Q .
+The broader comparison problem for canonical globalizations is discussed in [ Vog08 , Conjecture 10.3] ; see also the historical discussion in [ LLY21 , Introduction] . 
+
+ For a minimal parabolic, Hecht–Taylor [ HT98 ] deduced the smooth comparison theorem from the corresponding result for minimal globalization.
+Li–Liu–Yu [ LLY21 ] gave a direct proof using distributions and the Bruhat and transverse-order filtrations, building on [ CHM00 ] .
+The present proof combines comparison through Casselman–Jacquet modules with the distributional approach to treat arbitrary standard parabolics.
+We also extend the comparison from trivial coefficients to higher augmentation quotients. 
+
+ For a Lie algebra 𝔥 \mathfrak{h} , write 𝒰 ⁡ ( 𝔥 ) \mathcal{U}(\mathfrak{h}) for its universal enveloping algebra and I 𝔥 = ker ⁡ ( 𝒰 ⁡ ( 𝔥 ) → ℂ ) I_{\mathfrak{h}}=\ker(\mathcal{U}(\mathfrak{h})\to\mathbb{C}) for its augmentation ideal.
+For an 𝔥 \mathfrak{h} -module M M , the notation 𝔥 k ​ M = I 𝔥 k ​ M \mathfrak{h}^{k}M=I_{\mathfrak{h}}^{k}M denotes the algebraic span of products of k k Lie algebra operators, without taking closures. 
+
+ Put 𝒰 = 𝒰 ( 𝔲 ) , F k = 𝒰 / I 𝔲 k ( k ≥ 1 ) \mathscr{U}=\mathcal{U}(\mathfrak{u}),\ F_{k}=\mathscr{U}/I_{\mathfrak{u}}^{k}\quad(k\geq 1) ,
+with the adjoint L L -action on F k F_{k} .
+For k = 1 k=1 , the following comparisons recover Theorem  1.1 and Corollary  1.2 . 
+
+ Corollary 1.3 (Augmentation Tor and Ext comparison) . 
+
+ For every k ≥ 1 k\geq 1 and i ≥ 0 i\geq 0 , the modules Tor i 𝒰 ⁡ ( F k , π K ) \operatorname{Tor}_{i}^{\mathscr{U}}(F_{k},\pi_{K}) and Ext 𝒰 i ⁡ ( F k , π K ) \operatorname{Ext}^{i}_{\mathscr{U}}(F_{k},\pi_{K}) are Harish–Chandra for ( 𝔩 , K L ) (\mathfrak{l},K_{L}) , and inclusion induces topological L L -isomorphisms 
+
+ (1.1) 
+
+ Tor i 𝒰 ​ ( F k , π K ) ∞ → ∼ Tor i 𝒰 ⁡ ( F k , π ) , \operatorname{Tor}_{i}^{\mathscr{U}}(F_{k},\pi_{K})^{\infty}\xrightarrow{\ \sim\ }\operatorname{Tor}_{i}^{\mathscr{U}}(F_{k},\pi), 
+
+ (1.2) 
+
+ Ext 𝒰 i ​ ( F k , π K ) ∞ → ∼ Ext 𝒰 i ⁡ ( F k , π ) . \operatorname{Ext}^{i}_{\mathscr{U}}(F_{k},\pi_{K})^{\infty}\xrightarrow{\ \sim\ }\operatorname{Ext}^{i}_{\mathscr{U}}(F_{k},\pi). 
+
+ The smooth modules carry the quotient topologies of the Chevalley–Eilenberg complexes described in Section  6.1 .
+All differentials of these complexes have closed images, and their homology and cohomology are Casselman–Wallach representations of L L . 
+
+ The comparisons are natural in π \pi and compatible with the maps induced by F k + 1 ↠ F k F_{k+1}\twoheadrightarrow F_{k} , from level k + 1 k+1 to k k for Tor \operatorname{Tor} and from level k k to k + 1 k+1 for Ext \operatorname{Ext} . 
+
+ Finite-dimensional coefficients also give closedness in the chain and cochain spaces C j ​ ( 𝔲 , π ) = ⋀ j 𝔲 ⊗ π C_{j}(\mathfrak{u},\pi)=\bigwedge^{j}\mathfrak{u}\otimes\pi and C j ​ ( 𝔲 , π ) ≃ ( ⋀ j 𝔲 ) ∗ ⊗ π C^{j}(\mathfrak{u},\pi)\simeq(\bigwedge^{j}\mathfrak{u})^{*}\otimes\pi .
+We use the diagonal 𝔲 \mathfrak{u} -action, with the adjoint action on ⋀ j 𝔲 \bigwedge^{j}\mathfrak{u} and its contragredient on ( ⋀ j 𝔲 ) ∗ (\bigwedge^{j}\mathfrak{u})^{*} . 
+
+ Corollary 1.4 (Closedness in chain and cochain spaces) . 
+
+ For every j ≥ 0 j\geq 0 and k ≥ 1 k\geq 1 , the algebraic subspaces 
+
+ 𝔲 k ​ C j ​ ( 𝔲 , π ) and 𝔲 k ​ C j ​ ( 𝔲 , π ) \mathfrak{u}^{k}C_{j}(\mathfrak{u},\pi)\quad\text{and}\quad\mathfrak{u}^{k}C^{j}(\mathfrak{u},\pi) 
+
+ are closed in C j ​ ( 𝔲 , π ) C_{j}(\mathfrak{u},\pi) and C j ​ ( 𝔲 , π ) C^{j}(\mathfrak{u},\pi) , respectively. 
+
+ We also obtain closedness for the smooth spaces arising from the Bruhat filtration.
+Let σ = σ M ⊗ e λ \sigma=\sigma_{M}\otimes e^{\lambda} , where σ M \sigma_{M} is a finite-dimensional smooth representation of M M and λ ∈ ( Lie ⁡ ( A ) ⊗ ℝ ℂ ) ∗ \lambda\in(\operatorname{Lie}(A)\otimes_{\mathbb{R}}\mathbb{C})^{*} is arbitrary; let N N act trivially.
+Put X = G / P X=G/P , E = G × P V σ E=G\times^{P}V_{\sigma} , and J = Ind P G ​ σ = C ∞ ​ ( X , E ) J=\operatorname{Ind}_{P}^{G}\sigma=C^{\infty}(X,E) .
+Here V σ V_{\sigma} is the representation space of σ \sigma . 
+
+ Order the Q Q -orbits O 1 , … , O r O_{1},\ldots,O_{r} in X X so that Z j = ⋃ a ≤ j O a Z_{j}=\bigcup_{a\leq j}O_{a} is closed, with Z 0 = ∅ Z_{0}=\varnothing , and put 
+
+ J j = { f ∈ C ∞ ​ ( X , E ) : f ​  is flat along  ​ Z j } , J 0 = J , J r = 0 . J_{j}=\{f\in C^{\infty}(X,E):f\text{ is flat along }Z_{j}\},\qquad J_{0}=J,\quad J_{r}=0. 
+
+ The spaces J j J_{j} carry their induced Fréchet topologies, and their successive quotients carry the quotient topologies. 
+
+ Corollary 1.5 (Closedness in smooth Bruhat pieces) . 
+
+ Let M = J j M=J_{j} for 0 ≤ j ≤ r 0\leq j\leq r , or M = J j − 1 / J j M=J_{j-1}/J_{j} for 1 ≤ j ≤ r 1\leq j\leq r .
+All differentials of C ∙ ​ ( 𝔲 , M ) C_{\bullet}(\mathfrak{u},M) have closed images, and its homology consists of Casselman–Wallach representations of L L .
+For every k ≥ 1 k\geq 1 , the algebraic subspace 𝔲 k ​ M \mathfrak{u}^{k}M is closed in M M . 
+
+ Conventions 
+
+ For a nilpotent Lie algebra 𝔳 \mathfrak{v} and a module M M , put 
+
+ M [ 𝔳 ] = ⋃ k ≥ 1 { m ∈ M : X 1 ⋯ X k m = 0  for all  X 1 , … , X k ∈ 𝔳 } . M^{[\mathfrak{v}]}=\bigcup_{k\geq 1}\{m\in M:X_{1}\cdots X_{k}m=0\text{ for all }X_{1},\ldots,X_{k}\in\mathfrak{v}\}. 
+
+ This is the generalized-invariant submodule, corresponding to the zero character.
+For an abelian Lie algebra 𝔷 \mathfrak{z} , we write M 𝔷 ​ -fin M^{\mathfrak{z}\text{-fin}} for the subspace of vectors generating finite-dimensional 𝒰 ⁡ ( 𝔷 ) \mathcal{U}(\mathfrak{z}) -modules; it is the direct sum of all generalized 𝔷 \mathfrak{z} -weight spaces.
+We use E ′ E^{\prime} for the continuous strong dual and V ∗ V^{*} for the algebraic dual.
+For an affine real algebraic variety Y Y , R ⁡ ( Y ) R(Y) is its complexified ring of regular functions. 
+
+ A short exact sequence 0 → E 1 → E 2 → E 3 → 0 0\to E_{1}\to E_{2}\to E_{3}\to 0 of Fréchet spaces is strict if the first map is a homeomorphism onto a closed subspace and the second identifies E 3 E_{3} with the topological quotient.
+A functor is strictly exact if it sends strict short exact sequences to strict short exact sequences. 
+
+ Proof outline 
+
+ For a Harish–Chandra ( 𝔤 , K ) (\mathfrak{g},K) -module V V and a Casselman–Wallach representation π \pi of G G , the Casselman–Jacquet functor and the smooth Casselman–Jacquet functor are given by 
+
+ CJ U ​ ( V ) = lim ← k ≥ 1 ⁡ V / 𝔲 k ​ V , CJ U ∞ ​ ( π ) = lim ← k ≥ 1 ⁡ π / 𝔲 k ​ π ¯ . \mathrm{CJ}_{U}(V)=\varprojlim_{k\geq 1}V/\mathfrak{u}^{k}V,\qquad\mathrm{CJ}^{\infty}_{U}(\pi)=\varprojlim_{k\geq 1}\pi/\overline{\mathfrak{u}^{k}\pi}. 
+
+ The bar denotes closure, and the smooth completion carries the inverse-limit topology.
+Set V = π K V=\pi_{K} and E = CJ U ​ ( V ) E=\mathrm{CJ}_{U}(V) .
+Write E ^ \widehat{E} for the globalization of the complete module E E constructed in Section  2.2 , and q π : π → CJ U ∞ ​ ( π ) q_{\pi}:\pi\to\mathrm{CJ}^{\infty}_{U}(\pi) for the canonical surjection [ CWYZ26 , Proposition 6.1] .
+The comparison is obtained from the following chain of isomorphisms: 
+
+ (1.3) 
+
+ H i ​ ( 𝔲 , V ) ∞ \displaystyle H_{i}(\mathfrak{u},V)^{\infty} 
+
+ → ∼ H i ​ ( 𝔲 , E ) ∞ \displaystyle\xrightarrow{\sim}H_{i}(\mathfrak{u},E)^{\infty} 
+
+ → ∼ H i ​ ( 𝔲 , E ^ ) \displaystyle\xrightarrow{\sim}H_{i}(\mathfrak{u},\widehat{E}) 
+
+ → ∼ H i ​ ( 𝔲 , CJ U ∞ ​ ( π ) ) \displaystyle\xrightarrow{\sim}H_{i}(\mathfrak{u},\mathrm{CJ}^{\infty}_{U}(\pi)) 
+
+ ← ∼ q π , ∗ H i ​ ( 𝔲 , π ) . \displaystyle\xleftarrow[\sim]{q_{\pi,*}}H_{i}(\mathfrak{u},\pi). 
+
+ The starting point is degree zero: passing from V V to its 𝔲 \mathfrak{u} -adic completion E E leaves the coinvariants V / 𝔲 ​ V V/\mathfrak{u}V unchanged.
+This suggests completing the complex that computes the higher homology.
+Its completed chains are the chains for E E , and exactness moves completion to homology, where 𝔲 \mathfrak{u} already acts trivially (Section  2.1 ). 
+
+ For the second comparison, ordinary globalization is available on each finite quotient of E E .
+We therefore look for pieces of E E that stabilize at a finite level.
+A fixed central weight would have such property because 𝔲 \mathfrak{u} raises the weight height.
+This leads us to globalize the resulting weight subcomplex (Section  2.2 ).
+The third follows from the finite-level globalization theorem of [ CWYZ26 ] .
+These three comparisons are also shown in [ WY26 ] . 
+
+ It remains to prove that q π , ∗ q_{\pi,*} is an isomorphism. For a principal series J J , duality reduces the assertion for q J , ∗ q_{J,*} to showing that inclusion of generalized invariants induces an isomorphism 
+
+ (1.4) 
+
+ H i ​ ( 𝔲 , ( J ′ ) [ 𝔲 ] ) → ∼ H i ​ ( 𝔲 , J ′ ) , H^{i}(\mathfrak{u},(J^{\prime})^{[\mathfrak{u}]})\xrightarrow{\ \sim\ }H^{i}(\mathfrak{u},J^{\prime}), 
+
+ which naturally leads to a distributional approach.
+The Bruhat and normal-order filtrations reduce this comparison to the normal graded pieces on a Q Q -orbit (Section  3 ), which is further reduced to the computation of cohomology along unipotent fibers.
+We prove this comparison by a variant of the central-subgroup induction of [ LLY21 , Section 4] in Section  4 .
+Finally, general π \pi follows from coresolution by principal series (Theorem  5.1 ). 
+
+ In Section  6 , we extend comparison theorem to finite-dimensional coefficients.
+Applying this to augmentation quotients gives Corollary  1.3 ; their zero-degree homology also detects the closedness in Corollary  1.4 . 
+
+ Acknowledgement 
+
+ Theorem 1.1 and Corollary 1.2 are folklore theorems of Casselman. As presented in this paper, the proof of them consists of two main parts: one is the study of Casselman-Jacquent functors ( [ CWYZ26 ] , [ WY26 ] and Section 2 of this paper), another is the extension of the study of Bruhat filtration and the proof of the cohomological comparison between a Casselman-Wallach representations and its generalized 𝔲 \mathfrak{u} -invariant submodules. We had these ideas in the end of 2025 and wrote a draft in June 2026 without using AI. Jun Yu learned Corollaries
+ 1.3 , 1.4 , 1.5 from Casselman during email communication in January 2021. They are shown here with AI-assistance. AI assistance was also used to audit the manuscript and revise proofs and exposition. Hang Xue notified us that he obtained different proofs of Theorem 1.1 ,
+Corollary 1.2 and
+Corollary 1.3 with AI-assistance ( [ Xue26 ] ). Jun Yu thanks William Casselman, Gang Liu, Ning Li, Yoshiki Oshima, Binyong Sun, David Vogan and Hang Xue for helpful communications, and thanks Kei Yuen Chan, Kaidi Wu, Hongfeng Zhang for collaborations leading to [ CWYZ26 ] and [ WY26 ] . Our research is supported by NSFC Grants 12431001 and 11971036. 
+
+ 2. Completion and globalization 
+
+ Fix the standard parabolic Q = L ​ U Q=LU .
+Put 𝔮 = 𝔩 ⋉ 𝔲 \mathfrak{q}=\mathfrak{l}\ltimes\mathfrak{u} and let 𝔷 L \mathfrak{z}_{L} be the center of 𝔩 \mathfrak{l} .
+We write HC ⁡ ( 𝔤 , K ) \mathrm{HC}(\mathfrak{g},K) and HC ⁡ ( 𝔩 , K L ) \mathrm{HC}(\mathfrak{l},K_{L}) for the usual Harish–Chandra categories, CW G \mathrm{CW}_{G} and CW L \mathrm{CW}_{L} for the corresponding categories of Casselman–Wallach representations, and W ∞ W^{\infty} for the globalization of a Harish–Chandra module W W .
+The notation HC ⁡ ( 𝔤 , K L ) \mathrm{HC}(\mathfrak{g},K_{L}) refers to the complete modules defined below. 
+
+ This section is an update of some parts of [ CWYZ26 ] and [ WY26 ] . Several results of this section have already appeared in [ CWYZ26 ] and [ WY26 , Sections 4–5] .
+The complete category, its generalized central-weight decomposition, and its inverse-limit globalization are those of [ WY26 , Definition 4.1, Lemma 4.4, Definition 4.16, and (4.4)] .
+The algebraic comparison ( 2.5 ) and the compatibility of globalization with the Casselman–Jacquet functor in Corollary  2.7 recover [ WY26 , Propositions 5.2 and 4.18] , respectively.
+The homology comparison in Theorem  2.5 also follows from [ WY26 , Proposition 4.13 and Theorem 5.3] by finite-length dévissage.
+Here we give direct proofs using Artin–Rees completion and total-weight subcomplexes, and record the closed image and closed subquotient statements needed below. 
+
+ 2.1. Homology and algebraic completion 
+
+ Definition 2.1 . 
+
+ Let HC ⁡ ( 𝔤 , K L ) \mathrm{HC}(\mathfrak{g},K_{L}) be the category of vector spaces E E with compatible 𝒰 ⁡ ( 𝔤 ) \mathcal{U}(\mathfrak{g}) - and K L K_{L} -actions such that 
+
+ (1) 
+
+ E / 𝔲 ​ E E/\mathfrak{u}E is a Harish–Chandra ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -module; 
+
+ (2) 
+
+ the action is 𝔲 \mathfrak{u} -complete: the canonical map 
+
+ E ⟶ lim ← k ⁡ E / 𝔲 k ​ E E\longrightarrow\varprojlim_{k}E/\mathfrak{u}^{k}E 
+
+ is an isomorphism. 
+
+ Morphisms are linear maps commuting with both actions. 
+
+ Put A = 𝒰 ⁡ ( 𝔮 ) A=\mathcal{U}(\mathfrak{q}) and I = 𝔲 ​ A = A ​ 𝔲 I=\mathfrak{u}A=A\mathfrak{u} , so I k ​ M = 𝔲 k ​ M I^{k}M=\mathfrak{u}^{k}M for every A A -module M M . 
+
+ Lemma 2.2 . 
+
+ The I I -adic completion functor is exact on finitely generated A A -modules.
+Put A ^ = lim ← k ⁡ A / I k \widehat{A}=\varprojlim_{k}A/I^{k} .
+For every finitely generated A A -module M M , there is a natural isomorphism 
+
+ M ∧ I := lim ← k ⁡ M / I k ​ M ≃ A ^ ⊗ A M . M^{\wedge I}:=\varprojlim_{k}M/I^{k}M\simeq\widehat{A}\otimes_{A}M. 
+
+ Moreover, for every k ≥ 1 k\geq 1 , the completion map induces a natural isomorphism 
+
+ M / I k ​ M → ∼ M ∧ I / I k ​ M ∧ I . M/I^{k}M\xrightarrow{\ \sim\ }M^{\wedge I}/I^{k}M^{\wedge I}. 
+
+ Proof. 
+
+ Since 𝔲 \mathfrak{u} is a nilpotent ideal of 𝔮 \mathfrak{q} , I I has the strong Artin–Rees property [ SW82 , Theorem 2.1] .
+Since A A is Noetherian, exactness of completion and the tensor-product description follow from [ NVO79 , Chapter I, Proposition 5.10(1),(3)] .
+Applying these assertions to 0 → I k → A → A / I k → 0 0\to I^{k}\to A\to A/I^{k}\to 0 , and likewise to right A A -modules, gives 
+
+ A ^ ​ I k = ker ⁡ ( A ^ → A / I k ) = I k ​ A ^ . \widehat{A}I^{k}=\ker(\widehat{A}\to A/I^{k})=I^{k}\widehat{A}. 
+
+ It follows that 
+
+ M ∧ I / I k ​ M ∧ I ≃ ( A ^ / I k ​ A ^ ) ⊗ A M ≃ M / I k ​ M . M^{\wedge I}/I^{k}M^{\wedge I}\simeq(\widehat{A}/I^{k}\widehat{A})\otimes_{A}M\simeq M/I^{k}M. 
+
+ These identifications are natural and identify the map induced by completion with the asserted isomorphism.
+∎ 
+
+ Proposition 2.3 . 
+
+ For every finitely generated A A -module M M and every i ≥ 0 i\geq 0 , H i ​ ( 𝔲 , M ) H_{i}(\mathfrak{u},M) is finitely generated over 𝒰 ⁡ ( 𝔩 ) \mathcal{U}(\mathfrak{l}) , and the completion map induces a natural 𝔩 \mathfrak{l} -isomorphism 
+
+ H i ​ ( 𝔲 , M ) → ∼ H i ​ ( 𝔲 , M ∧ I ) . H_{i}(\mathfrak{u},M)\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},M^{\wedge I}). 
+
+ This isomorphism is K L K_{L} -equivariant whenever M M carries a compatible K L K_{L} -action. 
+
+ Proof. 
+
+ Give F ⊗ T F\otimes T the diagonal action ℒ \mathcal{L} for a finite-dimensional 𝔮 \mathfrak{q} -module F F and any A A -module T T .
+For X ∈ 𝔮 X\in\mathfrak{q} one has 
+
+ f ⊗ X ​ v = ℒ X ​ ( f ⊗ v ) − ( X ​ f ) ⊗ v . f\otimes Xv=\mathcal{L}_{X}(f\otimes v)-(Xf)\otimes v. 
+
+ If 𝔲 c + 1 ​ F = 0 \mathfrak{u}^{c+1}F=0 , then for all k ≥ 1 k\geq 1 , 
+
+ (2.1) 
+
+ I k + c ​ ( F ⊗ T ) ⊂ F ⊗ 𝔲 k ​ T , F ⊗ 𝔲 k + c ​ T ⊂ I k ​ ( F ⊗ T ) . I^{k+c}(F\otimes T)\subset F\otimes\mathfrak{u}^{k}T,\qquad F\otimes\mathfrak{u}^{k+c}T\subset I^{k}(F\otimes T). 
+
+ Take F j = ⋀ j 𝔲 F_{j}=\bigwedge^{j}\mathfrak{u} and C j = F j ⊗ M C_{j}=F_{j}\otimes M .
+Then C j C_{j} , hence the homology is finitely generated over A A .
+For X ∈ 𝔲 X\in\mathfrak{u} , define s X ​ ( f ⊗ v ) = X ∧ f ⊗ v s_{X}(f\otimes v)=X\wedge f\otimes v , which satisfies d ​ s X + s X ​ d = ℒ X ds_{X}+s_{X}d=\mathcal{L}_{X} .
+Thus I I annihilates homology, giving that H i ​ ( 𝔲 , M ) H_{i}(\mathfrak{u},M) is finitely generated over A / I = 𝒰 ⁡ ( 𝔩 ) A/I=\mathcal{U}(\mathfrak{l}) . 
+
+ The adjoint 𝔲 \mathfrak{u} -action on F j F_{j} is nilpotent.
+By ( 2.1 ), the completion of C j C_{j} identifies with F j ⊗ M ∧ I F_{j}\otimes M^{\wedge I} .
+Exactness of completion, by Lemma  2.2 , now gives 
+
+ (2.2) 
+
+ H i ​ ( 𝔲 , M ∧ I ) ≃ H i ​ ( 𝔲 , M ) ∧ I = H i ​ ( 𝔲 , M ) . H_{i}(\mathfrak{u},M^{\wedge I})\simeq H_{i}(\mathfrak{u},M)^{\wedge I}=H_{i}(\mathfrak{u},M). 
+
+ Under these identifications the homology map induced by M → M ∧ I M\to M^{\wedge I} is the canonical map to the completion of H i ​ ( 𝔲 , M ) H_{i}(\mathfrak{u},M) , and preserves K L K_{L} -action.
+∎ 
+
+ For any 𝔤 \mathfrak{g} -module T T , evaluation 𝔤 ⊗ T → T \mathfrak{g}\otimes T\to T is 𝔮 \mathfrak{q} -equivariant.
+The adjoint action of 𝔲 \mathfrak{u} on 𝔤 \mathfrak{g} is unipotent, so 𝔲 c + 1 ​ 𝔤 = 0 \mathfrak{u}^{c+1}\mathfrak{g}=0 for some c c . By these and (the second inclusion of) ( 2.1 ) we have 
+
+ (2.3) 
+
+ X ​ 𝔲 k + c ​ T ⊂ 𝔲 k ​ T ( X ∈ 𝔤 , k ≥ 1 ) . X\mathfrak{u}^{k+c}T\subset\mathfrak{u}^{k}T\qquad(X\in\mathfrak{g},\ k\geq 1). 
+
+ Now we apply Proposition  2.3 to V ∈ HC ⁡ ( 𝔤 , K ) V\in\mathrm{HC}(\mathfrak{g},K) .
+By Casselman–Osborne [ CO78 ] , [ HS83 , Lemma 2.22] , V V is finitely generated over 𝒰 ⁡ ( 𝔫 ) \mathcal{U}(\mathfrak{n}) and hence over A A .
+For E = CJ U ​ ( V ) = V ∧ I E=\mathrm{CJ}_{U}(V)=V^{\wedge I} , Lemma  2.2 identifies the finite quotients as 
+
+ (2.4) 
+
+ E / 𝔲 k ​ E ≃ V / 𝔲 k ​ V ( k ≥ 1 ) . E/\mathfrak{u}^{k}E\simeq V/\mathfrak{u}^{k}V\qquad(k\geq 1). 
+
+ Thus E E is 𝔲 \mathfrak{u} -complete.
+The 𝔤 \mathfrak{g} -action extends to E E by ( 2.3 ), compatibly with the K L K_{L} -action.
+Hecht–Schmid [ HS83 , Proposition 2.24] gives H i ​ ( 𝔲 , V ) ∈ HC ⁡ ( 𝔩 , K L ) H_{i}(\mathfrak{u},V)\in\mathrm{HC}(\mathfrak{l},K_{L}) .
+In degree zero this identifies E / 𝔲 ​ E E/\mathfrak{u}E with the Harish–Chandra module H 0 ​ ( 𝔲 , V ) H_{0}(\mathfrak{u},V) , so E E lies in HC ⁡ ( 𝔤 , K L ) \mathrm{HC}(\mathfrak{g},K_{L}) .
+Proposition  2.3 gives the first comparison in HC ⁡ ( 𝔩 , K L ) \mathrm{HC}(\mathfrak{l},K_{L}) , 
+
+ (2.5) 
+
+ H i ​ ( 𝔲 , V ) → ∼ H i ​ ( 𝔲 , CJ U ​ ( V ) ) . H_{i}(\mathfrak{u},V)\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\mathrm{CJ}_{U}(V)). 
+
+ 2.2. Globalization by total weights 
+
+ We recall the weight notation.
+For a 𝔷 L \mathfrak{z}_{L} -module E E and α ∈ 𝔷 L ∗ \alpha\in\mathfrak{z}_{L}^{*} , put 
+
+ E α = { v ∈ E :  for some  r ≥ 1 , ( Z − α ( Z ) ) r v = 0  for all  Z ∈ 𝔷 L } . E_{\alpha}=\{v\in E:\text{ for some }r\geq 1,(Z-\alpha(Z))^{r}v=0\text{ for all }Z\in\mathfrak{z}_{L}\}. 
+
+ Write wt ⁡ ( E ) \mathrm{wt}(E) for the set of weights with nonzero weight space.
+These weight spaces are K L K_{L} -stable since L L centralizes 𝔷 L \mathfrak{z}_{L} . 
+
+ Lemma 2.4 . 
+
+ Let E ∈ HC ⁡ ( 𝔤 , K L ) E\in\mathrm{HC}(\mathfrak{g},K_{L}) and M k = E / 𝔲 k ​ E M_{k}=E/\mathfrak{u}^{k}E .
+Each M k M_{k} is Harish–Chandra for ( 𝔩 , K L ) (\mathfrak{l},K_{L}) .
+For fixed α \alpha , the projection identifies E α E_{\alpha} with ( M k ) α (M_{k})_{\alpha} for all sufficiently large k k .
+In particular, E α E_{\alpha} is Harish–Chandra.
+The weight projections induce an isomorphism commuting with the actions of 𝔩 \mathfrak{l} and K L K_{L} , 
+
+ (2.6) 
+
+ E ≃ ∏ α E α . E\simeq\prod_{\alpha}E_{\alpha}. 
+
+ The submodule E fin = E 𝔷 L ​ -fin = ⨁ α E α E_{\mathrm{fin}}=E^{\mathfrak{z}_{L}\text{-fin}}=\bigoplus_{\alpha}E_{\alpha} is finitely generated over 𝒰 ⁡ ( 𝔮 ) \mathcal{U}(\mathfrak{q}) . 
+
+ Proof. 
+
+ Multiplication realizes each graded piece 𝔲 j ​ E / 𝔲 j + 1 ​ E \mathfrak{u}^{j}E/\mathfrak{u}^{j+1}E as a quotient of 𝔲 ⊗ j ⊗ M 1 \mathfrak{u}^{\otimes j}\otimes M_{1} .
+Since M 1 M_{1} is Harish–Chandra, so are the graded pieces and hence each finite extension M k M_{k} . 
+
+ Choose H Q ∈ 𝔷 L H_{Q}\in\mathfrak{z}_{L} with positive integral adjoint eigenvalues on 𝔲 \mathfrak{u} and put h ⁡ ( α ) = Re ⁡ α ⁡ ( H Q ) h(\alpha)=\operatorname{Re}\alpha(H_{Q}) .
+Let c c be a lower bound for the heights of the finite set S = wt ⁡ ( M 1 ) S=\mathrm{wt}(M_{1}) .
+Every weight of 𝔲 j ​ E / 𝔲 j + 1 ​ E \mathfrak{u}^{j}E/\mathfrak{u}^{j+1}E has height at least c + j c+j , so ( M k + 1 ) α → ( M k ) α (M_{k+1})_{\alpha}\to(M_{k})_{\alpha} is an isomorphism for k > h ⁡ ( α ) − c k>h(\alpha)-c . 
+
+ A vector at a stable level ( M k ) α (M_{k})_{\alpha} lifts uniquely through ( M l ) α ​ ( l ≥ k ) (M_{l})_{\alpha}\ (l\geq k) by these isomorphism, so by completeness the lift belongs to E α E_{\alpha} .
+Thus E α ≃ lim ← k ⁡ ( M k ) α E_{\alpha}\simeq\varprojlim_{k}(M_{k})_{\alpha} is the stable weight space; for fixed α \alpha this is identified with ( M k ) α (M_{k})_{\alpha} for k k sufficiently large, hence Harish–Chandra.
+Taking inverse limits of the finite weight decompositions of the M k M_{k} gives ( 2.6 ). 
+
+ It remains to prove finite generation.
+If α ∉ S \alpha\notin S , then E α ⊂ 𝔲 ​ E E_{\alpha}\subset\mathfrak{u}E .
+Choose a weight basis ( X a ) (X_{a}) of 𝔲 \mathfrak{u} , with weights γ a \gamma_{a} .
+For v ∈ E α v\in E_{\alpha} , write v = ∑ a X a ​ e a v=\sum_{a}X_{a}e_{a} .
+Projecting to weight α \alpha gives 
+
+ v = ∑ a X a ​ pr α − γ a ⁡ ( e a ) , pr α − γ a : E → E α − γ a . v=\sum_{a}X_{a}\operatorname{pr}_{\alpha-\gamma_{a}}(e_{a}),\quad\operatorname{pr}_{\alpha-\gamma_{a}}:E\to E_{\alpha-\gamma_{a}}. 
+
+ Note that α − γ a \alpha-\gamma_{a} has height at most h ⁡ ( α ) − 1 h(\alpha)-1 .
+Since all weights of E E have height at least c c , a finite iteration shows that ⨁ λ ∈ S E λ \bigoplus_{\lambda\in S}E_{\lambda} generates E fin E_{\mathrm{fin}} over 𝒰 ⁡ ( 𝔲 ) \mathcal{U}(\mathfrak{u}) .
+This finite sum is Harish–Chandra and hence finitely generated over 𝒰 ⁡ ( 𝔩 ) \mathcal{U}(\mathfrak{l}) , proving the assertion.
+∎ 
+
+ For E ∈ HC ⁡ ( 𝔤 , K L ) E\in\mathrm{HC}(\mathfrak{g},K_{L}) , put M k = E / 𝔲 k ​ E M_{k}=E/\mathfrak{u}^{k}E and define E ^ = lim ← k ⁡ M k ∞ \widehat{E}=\varprojlim_{k}M_{k}^{\infty} with its inverse-limit topology.
+Each M k M_{k} has only finitely many weights.
+Globalizing its weight decomposition gives 
+
+ M k ∞ ≃ ⨁ α ∈ wt ⁡ ( M k ) ( ( M k ) α ) ∞ , M_{k}^{\infty}\simeq\bigoplus_{\alpha\in\mathrm{wt}(M_{k})}((M_{k})_{\alpha})^{\infty}, 
+
+ and the transition maps preserve the weight summands. 
+
+ Let p k , α : E α → ( M k ) α p_{k,\alpha}:E_{\alpha}\to(M_{k})_{\alpha} be the natural projection.
+A family ( v α ) α ∈ ∏ α ( E α ) ∞ (v_{\alpha})_{\alpha}\in\prod_{\alpha}(E_{\alpha})^{\infty} determines an element of E ^ \widehat{E} with k k -th coordinate 
+
+ v k = ∑ α ∈ wt ⁡ ( M k ) p k , α ∞ ​ ( v α ) . v_{k}=\sum_{\alpha\in\mathrm{wt}(M_{k})}p_{k,\alpha}^{\infty}(v_{\alpha}). 
+
+ These finite sums are compatible with the transition maps. 
+
+ Conversely, let ( v k ) k ∈ E ^ (v_{k})_{k}\in\widehat{E} .
+For each α \alpha , Lemma  2.4 identifies ( M k ) α (M_{k})_{\alpha} with E α E_{\alpha} for all sufficiently large k k .
+The α \alpha -component of v k v_{k} at any such level therefore determines v α ∈ ( E α ) ∞ v_{\alpha}\in(E_{\alpha})^{\infty} , independently of k k .
+Compatibility recovers every v k v_{k} by the sum above. 
+
+ Both maps are continuous.
+Each v k v_{k} depends continuously on finitely many weight coordinates, and each v α v_{\alpha} is read off continuously at a single stable level.
+We thus obtain a natural topological L L -isomorphism 
+
+ (2.7) 
+
+ E ^ ≃ ∏ α ( E α ) ∞ . \widehat{E}\simeq\prod_{\alpha}(E_{\alpha})^{\infty}. 
+
+ Under ( 2.6 ), the map E → E ^ E\to\widehat{E} is the product of the embeddings E α → ( E α ) ∞ E_{\alpha}\to(E_{\alpha})^{\infty} , and has dense image. 
+
+ We next extend the 𝔤 \mathfrak{g} -action.
+Choose c c as in ( 2.3 ).
+Since 𝔤 ​ 𝔲 k + c ​ E ⊂ 𝔲 k ​ E \mathfrak{g}\,\mathfrak{u}^{k+c}E\subset\mathfrak{u}^{k}E , the action on E E induces well-defined maps 
+
+ a k : 𝔤 ⊗ M k + c ⟶ M k , X ⊗ [ e ] k + c ⟼ [ X ​ e ] k . a_{k}:\mathfrak{g}\otimes M_{k+c}\longrightarrow M_{k},\qquad X\otimes[e]_{k+c}\longmapsto[Xe]_{k}. 
+
+ With the adjoint action on 𝔤 \mathfrak{g} and the diagonal action on the tensor product, a k a_{k} is ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -equivariant.
+The maps a k a_{k} commute with the transition maps.
+Hence a k a_{k} globalizes to a continuous L L -equivariant map a k ∞ : 𝔤 ⊗ M k + c ∞ → M k ∞ a_{k}^{\infty}:\mathfrak{g}\otimes M_{k+c}^{\infty}\to M_{k}^{\infty} .
+For v = ( v k ) k ∈ E ^ v=(v_{k})_{k}\in\widehat{E} , set 
+
+ ( X ​ v ) k = a k ∞ ​ ( X ⊗ v k + c ) . (Xv)_{k}=a_{k}^{\infty}(X\otimes v_{k+c}). 
+
+ The coordinates on the right are compatible, so this formula defines a continuous L L -equivariant map 𝔤 ⊗ E ^ → E ^ \mathfrak{g}\otimes\widehat{E}\to\widehat{E} extending the action on E E .
+This gives E ^ \widehat{E} a compatible ( 𝔤 , L ) (\mathfrak{g},L) -action. 
+
+ Theorem 2.5 . 
+
+ For every E ∈ HC ⁡ ( 𝔤 , K L ) E\in\mathrm{HC}(\mathfrak{g},K_{L}) and i ≥ 0 i\geq 0 , the module H i ​ ( 𝔲 , E ) H_{i}(\mathfrak{u},E) is Harish–Chandra for ( 𝔩 , K L ) (\mathfrak{l},K_{L}) , and E → E ^ E\to\widehat{E} induces a natural topological L L -isomorphism 
+
+ (2.8) 
+
+ H i ​ ( 𝔲 , E ) ∞ → ∼ H i ​ ( 𝔲 , E ^ ) . H_{i}(\mathfrak{u},E)^{\infty}\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\widehat{E}). 
+
+ Every differential of C ∙ ​ ( 𝔲 , E ^ ) C_{\bullet}(\mathfrak{u},\widehat{E}) has closed image. 
+
+ Proof. 
+
+ Put F j = ⋀ j 𝔲 F_{j}=\bigwedge^{j}\mathfrak{u} .
+The chains of total weight α \alpha form the space 
+
+ C j , α = ⨁ β ∈ wt ⁡ ( F j ) ( F j ) β ⊗ E α − β . C_{j,\alpha}=\bigoplus_{\beta\in\mathrm{wt}(F_{j})}(F_{j})_{\beta}\otimes E_{\alpha-\beta}. 
+
+ This is a finite sum of Harish–Chandra modules.
+Indeed, each E α − β E_{\alpha-\beta} is Harish–Chandra by Lemma  2.4 , and ( F j ) β (F_{j})_{\beta} is a finite-dimensional L L -module. 
+
+ A direct computation shows that the Chevalley–Eilenberg differential preserves total weight.
+Thus C ∙ , α C_{\bullet,\alpha} is a complex in HC ⁡ ( 𝔩 , K L ) \mathrm{HC}(\mathfrak{l},K_{L}) , and 
+
+ C ∙ ​ ( 𝔲 , E fin ) = ⨁ α C ∙ , α , C ∙ ​ ( 𝔲 , E ) = ∏ α C ∙ , α . C_{\bullet}(\mathfrak{u},E_{\mathrm{fin}})=\bigoplus_{\alpha}C_{\bullet,\alpha},\qquad C_{\bullet}(\mathfrak{u},E)=\prod_{\alpha}C_{\bullet,\alpha}. 
+
+ Fix i i and put D i , α = H i ​ ( C ∙ , α ) D_{i,\alpha}=H_{i}(C_{\bullet,\alpha}) .
+Taking homology in the direct-sum decomposition of C ∙ ​ ( 𝔲 , E fin ) C_{\bullet}(\mathfrak{u},E_{\mathrm{fin}}) gives 
+
+ H i ​ ( 𝔲 , E fin ) = ⨁ α D i , α . H_{i}(\mathfrak{u},E_{\mathrm{fin}})=\bigoplus_{\alpha}D_{i,\alpha}. 
+
+ By Lemma  2.4 , E fin E_{\mathrm{fin}} is finitely generated over 𝒰 ⁡ ( 𝔮 ) \mathcal{U}(\mathfrak{q}) .
+Proposition  2.3 therefore shows that this direct sum is finitely generated over 𝒰 ⁡ ( 𝔩 ) \mathcal{U}(\mathfrak{l}) .
+Since 𝔩 \mathfrak{l} preserves each summand, Σ i = { α : D i , α ≠ 0 } \Sigma_{i}=\{\alpha:D_{i,\alpha}\neq 0\} is finite.
+Taking homology in the product decomposition of C ∙ ​ ( 𝔲 , E ) C_{\bullet}(\mathfrak{u},E) now gives 
+
+ H i ​ ( 𝔲 , E ) = ∏ α D i , α = ⨁ α ∈ Σ i D i , α . H_{i}(\mathfrak{u},E)=\prod_{\alpha}D_{i,\alpha}=\bigoplus_{\alpha\in\Sigma_{i}}D_{i,\alpha}. 
+
+ Each D i , α D_{i,\alpha} is Harish–Chandra, so the same holds for this finite sum. 
+
+ By ( 2.7 ), C ∙ ​ ( 𝔲 , E ^ ) C_{\bullet}(\mathfrak{u},\widehat{E}) is the topological product of the complexes ( C ∙ , α ) ∞ (C_{\bullet,\alpha})^{\infty} , and the differentials agree on the dense algebraic weight spaces.
+Exactness of globalization on HC ⁡ ( 𝔩 , K L ) \mathrm{HC}(\mathfrak{l},K_{L}) gives H i ​ ( ( C ∙ , α ) ∞ ) ≃ ( D i , α ) ∞ H_{i}((C_{\bullet,\alpha})^{\infty})\simeq(D_{i,\alpha})^{\infty} topologically, with closed differential images.
+The image of differential is a product of closed subspaces and is therefore closed.
+Since Σ i \Sigma_{i} is finite, we obtain 
+
+ H i ​ ( 𝔲 , E ) ∞ ≃ ( ⨁ α ∈ Σ i D i , α ) ∞ ≃ ⨁ α ∈ Σ i ( D i , α ) ∞ ≃ H i ​ ( 𝔲 , E ^ ) . H_{i}(\mathfrak{u},E)^{\infty}\simeq\left(\bigoplus_{\alpha\in\Sigma_{i}}D_{i,\alpha}\right)^{\infty}\simeq\bigoplus_{\alpha\in\Sigma_{i}}(D_{i,\alpha})^{\infty}\simeq H_{i}(\mathfrak{u},\widehat{E}). 
+
+ On each summand the map induced by E → E ^ E\to\widehat{E} is the canonical embedding D i , α → ( D i , α ) ∞ D_{i,\alpha}\to(D_{i,\alpha})^{\infty} , so this is the isomorphism in ( 2.8 ).
+∎ 
+
+ Remark 2.6 . 
+
+ The proof applies more generally to a finitely generated ( 𝔮 , K L ) (\mathfrak{q},K_{L}) -module M = ⨁ α M α M=\bigoplus_{\alpha}M_{\alpha} whose generalized 𝔷 L \mathfrak{z}_{L} -weight spaces M α M_{\alpha} are Harish–Chandra for ( 𝔩 , K L ) (\mathfrak{l},K_{L}) . 
+
+ Suppose that ℳ = ∏ α M α ∞ \mathcal{M}=\prod_{\alpha}M_{\alpha}^{\infty} , with the product topology and diagonal L L -action, carries a compatible continuous ( 𝔮 , L ) (\mathfrak{q},L) -action extending the 𝔮 \mathfrak{q} -action on M M . 
+
+ Then, for every i ≥ 0 i\geq 0 , H i ​ ( 𝔲 , M ) H_{i}(\mathfrak{u},M) is Harish–Chandra, and inclusion induces a natural topological L L -isomorphism 
+
+ H i ​ ( 𝔲 , M ) ∞ → ∼ H i ​ ( 𝔲 , ℳ ) . H_{i}(\mathfrak{u},M)^{\infty}\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\mathcal{M}). 
+
+ The differentials of C ∙ ​ ( 𝔲 , ℳ ) C_{\bullet}(\mathfrak{u},\mathcal{M}) have closed images, and its homology consists of Casselman–Wallach representations of L L . 
+
+ Indeed, the total-weight chain spaces are Harish–Chandra.
+Proposition  2.3 makes H i ​ ( 𝔲 , M ) H_{i}(\mathfrak{u},M) finitely generated over 𝒰 ⁡ ( 𝔩 ) \mathcal{U}(\mathfrak{l}) , so only finitely many total weights contribute in each degree.
+Exactness of globalization on each weight block and the product topology then give the assertions, as above. 
+
+ Corollary 2.7 . 
+
+ For π ∈ CW G \pi\in\mathrm{CW}_{G} and V = π K V=\pi_{K} , the maps induced by V ↪ π V\hookrightarrow\pi give a natural topological ( 𝔤 , L ) (\mathfrak{g},L) -isomorphism 
+
+ CJ U ​ ( V ) ^ → ∼ CJ U ∞ ​ ( π ) . \widehat{\mathrm{CJ}_{U}(V)}\xrightarrow{\sim}\mathrm{CJ}^{\infty}_{U}(\pi). 
+
+ For every i ≥ 0 i\geq 0 , the composite V ↪ π → q π CJ U ∞ ​ ( π ) V\hookrightarrow\pi\xrightarrow{q_{\pi}}\mathrm{CJ}^{\infty}_{U}(\pi) induces a natural topological L L -isomorphism 
+
+ (2.9) 
+
+ H i ​ ( 𝔲 , V ) ∞ → ∼ H i ​ ( 𝔲 , CJ U ∞ ​ ( π ) ) . H_{i}(\mathfrak{u},V)^{\infty}\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\mathrm{CJ}^{\infty}_{U}(\pi)). 
+
+ In particular, the differentials of C ∙ ​ ( 𝔲 , CJ U ∞ ​ ( π ) ) C_{\bullet}(\mathfrak{u},\mathrm{CJ}^{\infty}_{U}(\pi)) have closed images. 
+
+ Proof. 
+
+ Put E = CJ U ​ ( V ) E=\mathrm{CJ}_{U}(V) .
+By ( 2.4 ) and the finite-level globalization theorem [ CWYZ26 , Theorem 13.1 and Remark 13.2] , the canonical maps give 
+
+ ( E / 𝔲 k ​ E ) ∞ ≃ ( V / 𝔲 k ​ V ) ∞ → ∼ π / 𝔲 k ​ π ¯ , (E/\mathfrak{u}^{k}E)^{\infty}\simeq(V/\mathfrak{u}^{k}V)^{\infty}\xrightarrow{\ \sim\ }\pi/\overline{\mathfrak{u}^{k}\pi}, 
+
+ Taking inverse limits gives a topological L L -isomorphism CJ U ​ ( V ) ^ ≃ CJ U ∞ ​ ( π ) \widehat{\mathrm{CJ}_{U}(V)}\simeq\mathrm{CJ}^{\infty}_{U}(\pi) .
+By ( 2.3 ) and continuity on π \pi , each X ∈ 𝔤 X\in\mathfrak{g} acts continuously, and the isomorphism intertwines these actions on the dense image of V V , hence everywhere. 
+
+ Combined with ( 2.5 ) after globalization and with Theorem  2.5 gives ( 2.9 ).
+At each level the map from V V is induced by V ↪ π V\hookrightarrow\pi , proving the asserted compatibility.
+∎ 
+
+ The weight decomposition also passes to closed subquotients, as follows. 
+
+ Lemma 2.8 (Closed subquotients) . 
+
+ Let E ∈ HC ⁡ ( 𝔤 , K L ) E\in\mathrm{HC}(\mathfrak{g},K_{L}) , and let W ′ ⊂ W ⊂ E ^ W^{\prime}\subset W\subset\widehat{E} be closed ( 𝔮 , L ) (\mathfrak{q},L) -submodules.
+Put 
+
+ W fin = W ∩ E fin , W fin ′ = W ′ ∩ E fin . W_{\mathrm{fin}}=W\cap E_{\mathrm{fin}},\qquad W^{\prime}_{\mathrm{fin}}=W^{\prime}\cap E_{\mathrm{fin}}. 
+
+ Then W fin W_{\mathrm{fin}} and W fin / W fin ′ W_{\mathrm{fin}}/W^{\prime}_{\mathrm{fin}} are finitely generated over 𝒰 ⁡ ( 𝔮 ) \mathcal{U}(\mathfrak{q}) and have Harish–Chandra generalized 𝔷 L \mathfrak{z}_{L} -weight spaces.
+There are natural topological L L -isomorphisms 
+
+ W \displaystyle W 
+ ≃ ∏ α ( ( W fin ) α ) ∞ , \displaystyle\simeq\prod_{\alpha}\bigl((W_{\mathrm{fin}})_{\alpha}\bigr)^{\infty}, 
+
+ W / W ′ \displaystyle W/W^{\prime} 
+ ≃ ∏ α ( ( W fin / W fin ′ ) α ) ∞ . \displaystyle\simeq\prod_{\alpha}\bigl((W_{\mathrm{fin}}/W^{\prime}_{\mathrm{fin}})_{\alpha}\bigr)^{\infty}. 
+
+ Proof. 
+
+ Since W W is closed and L L -stable, it is stable under 𝒰 ⁡ ( 𝔷 L ) \mathcal{U}(\mathfrak{z}_{L}) .
+Finite generation of each E β E_{\beta} gives a uniform generalized weight exponent, and the corresponding annihilating relations extend to E β ∞ E_{\beta}^{\infty} by density. 
+
+ For each finite set of weights S ∋ α S\ni\alpha , the Chinese remainder theorem therefore gives P α , S ∈ 𝒰 ⁡ ( 𝔷 L ) P_{\alpha,S}\in\mathcal{U}(\mathfrak{z}_{L}) such that 
+
+ P α , S | E β ∞ = δ α ​ β ​ id ( β ∈ S ) . P_{\alpha,S}|_{E_{\beta}^{\infty}}=\delta_{\alpha\beta}\operatorname{id}\qquad(\beta\in S). 
+
+ Let ι α : E α ∞ → E ^ \iota_{\alpha}:E_{\alpha}^{\infty}\to\widehat{E} be the coordinate embedding in ( 2.7 ).
+For w = ( w β ) ∈ W w=(w_{\beta})\in W , as S S increases the vectors P α , S ​ w ∈ W P_{\alpha,S}w\in W converge to ι α ​ ( w α ) \iota_{\alpha}(w_{\alpha}) in the product topology.
+Closedness gives ι α ​ ( w α ) ∈ W \iota_{\alpha}(w_{\alpha})\in W .
+Taking finite partial sums yields 
+
+ W = ∏ α W α , W α := ι α − 1 ​ ( W ) . W=\prod_{\alpha}W_{\alpha},\qquad W_{\alpha}:=\iota_{\alpha}^{-1}(W). 
+
+ Each W α W_{\alpha} is a closed L L -subrepresentation of E α ∞ E_{\alpha}^{\infty} , hence is Casselman–Wallach.
+Consequently, 
+
+ W fin = ⨁ α ( W α ) K L , ( ( W fin ) α ) ∞ ≃ W α . W_{\mathrm{fin}}=\bigoplus_{\alpha}(W_{\alpha})_{K_{L}},\qquad\bigl((W_{\mathrm{fin}})_{\alpha}\bigr)^{\infty}\simeq W_{\alpha}. 
+
+ As an intersection of 𝔮 \mathfrak{q} -stable subspaces, W fin W_{\mathrm{fin}} is a 𝒰 ⁡ ( 𝔮 ) \mathcal{U}(\mathfrak{q}) -submodule of E fin E_{\mathrm{fin}} .
+Lemma  2.4 and Noetherianity therefore imply its finite generation. 
+
+ The same conclusions hold for W ′ W^{\prime} .
+Thus W fin / W fin ′ W_{\mathrm{fin}}/W^{\prime}_{\mathrm{fin}} is finitely generated and has Harish–Chandra weight spaces, whose globalizations are W α / W α ′ W_{\alpha}/W^{\prime}_{\alpha} by exactness of globalization.
+The product of the coordinate quotient maps is an open surjection with kernel W ′ W^{\prime} , giving the asserted topological isomorphism for W / W ′ W/W^{\prime} .
+∎ 
+
+ 3. Bruhat and normal filtrations 
+
+ Retain the principal series J = C ∞ ​ ( X , E ) = Ind P G ​ σ J=C^{\infty}(X,E)=\operatorname{Ind}_{P}^{G}\sigma introduced before Corollary  1.5 .
+We use the usual tempered structure on this homogeneous bundle.
+For a Nash manifold Y Y and a tempered vector bundle ℰ \mathcal{E} , let 
+
+ 𝒮 ′ ​ ( Y , ℰ ) := 𝒮 ​ ( Y , ℰ ) b ′ \mathcal{S}^{\prime}(Y,\mathcal{E}):=\mathcal{S}(Y,\mathcal{E})^{\prime}_{b} 
+
+ be continuous functionals on Schwartz test sections.
+Here the subscript b b denotes the strong dual topology, namely the topology of uniform convergence on bounded subsets of 𝒮 ⁡ ( Y , ℰ ) \mathcal{S}(Y,\mathcal{E}) .
+For a closed subset Z ⊂ Y Z\subset Y , the subscript Z Z denotes distributions supported in Z Z .
+Since X X is compact, J ′ = 𝒮 ′ ​ ( X , E ) J^{\prime}=\mathcal{S}^{\prime}(X,E) . 
+
+ Throughout Sections  3 – 4 , cohomology means the ordinary cohomology of the underlying Chevalley–Eilenberg complexes.
+The topological conclusions will follow by duality in Sections  5 and  6.2 . 
+
+ Let Φ = Δ ⁡ ( G , A ) \Phi=\Delta(G,A) be the restricted root system and Φ + \Phi^{+} be the positive restricted roots defined by P P .
+Put Φ L + = Φ ⁡ ( L , A ) ∩ Φ + \Phi_{L}^{+}=\Phi(L,A)\cap\Phi^{+} , and choose 
+
+ W L = { w ∈ W ⁡ ( G , A ) : w − 1 ​ Φ L + ⊂ Φ + } . {}^{L}W=\{w\in W(G,A):w^{-1}\Phi_{L}^{+}\subset\Phi^{+}\}. 
+
+ For each w ∈ W L w\in{}^{L}W , choose a representative w ˙ ∈ N K ​ ( A ) \dot{w}\in N_{K}(A) .
+The Q Q -orbits are O w = Q ​ w ˙ ​ P / P O_{w}=Q\dot{w}P/P .
+Index them compatibly with the ordering in Section  1 , so O j = O w j O_{j}=O_{w_{j}} .
+Put I k = 𝒮 Z k ′ ​ ( X , E ) I_{k}=\mathcal{S}^{\prime}_{Z_{k}}(X,E) for 0 ≤ k ≤ r 0\leq k\leq r .
+Then 0 = I 0 ⊂ ⋯ ⊂ I r = J ′ 0=I_{0}\subset\cdots\subset I_{r}=J^{\prime} .
+For O = O w k O=O_{w_{k}} , 1 ≤ k ≤ r 1\leq k\leq r , put 
+
+ V O = X ∖ Z k − 1 , 𝒯 O = 𝒮 O ′ ​ ( V O , E | V O ) . V_{O}=X\setminus Z_{k-1},\qquad\mathcal{T}_{O}=\mathcal{S}^{\prime}_{O}(V_{O},E|_{V_{O}}). 
+
+ Restriction gives the ordinary Bruhat exact sequence 
+
+ (3.1) 
+
+ 0 ⟶ I k − 1 ⟶ I k ⟶ 𝒯 O w k ⟶ 0 . 0\longrightarrow I_{k-1}\longrightarrow I_{k}\longrightarrow\mathcal{T}_{O_{w_{k}}}\longrightarrow 0. 
+
+ Theorem 3.1 . 
+
+ For 0 ≤ a ≤ b ≤ r 0\leq a\leq b\leq r , put D = I b / I a D=I_{b}/I_{a} .
+For every i ≥ 0 i\geq 0 , inclusion induces an isomorphism 
+
+ H i ​ ( 𝔲 , D [ 𝔲 ] ) → ∼ H i ​ ( 𝔲 , D ) . H^{i}\bigl(\mathfrak{u},D^{[\mathfrak{u}]}\bigr)\xrightarrow{\ \sim\ }H^{i}(\mathfrak{u},D). 
+
+ In particular, the assertion holds for J ′ = I r J^{\prime}=I_{r} , for each 𝒯 O w k \mathcal{T}_{O_{w_{k}}} , and for each J ′ / I j J^{\prime}/I_{j} . 
+
+ Let N O = T ​ X | O / T ​ O N_{O}=TX|_{O}/TO be the normal bundle.
+For p ≥ 0 p\geq 0 , set 
+
+ F p ​ 𝒯 O = { T ∈ 𝒯 O : ⟨ T , φ ⟩ = 0 ​  for all  ​ φ ∈ 𝒮 ⁡ ( V O , E | V O ) ​  with  ​ j O p ​ φ = 0 } , F − 1 ​ 𝒯 O = 0 , F_{p}\mathcal{T}_{O}=\left\{T\in\mathcal{T}_{O}:\langle T,\varphi\rangle=0\text{ for all }\varphi\in\mathcal{S}(V_{O},E|_{V_{O}})\text{ with }j_{O}^{p}\varphi=0\right\},\qquad F_{-1}\mathcal{T}_{O}=0, 
+
+ where j O p ​ φ j_{O}^{p}\varphi denotes the normal jet of order p p along O O .
+Equivalently, j O p ​ φ = 0 j_{O}^{p}\varphi=0 means that the germ of φ \varphi belongs to 𝒥 O p + 1 ​ E \mathcal{J}_{O}^{p+1}E , where 𝒥 O \mathcal{J}_{O} is the ideal of smooth germs vanishing on O O .
+Put 
+
+ ℰ p , O = E | O ⊗ Sym p ⁡ ( ( N O ⊗ ℝ ℂ ) ∨ ) , 𝒢 p , O = 𝒮 ′ ​ ( O , ℰ p , O ) . \mathcal{E}_{p,O}=E|_{O}\otimes\operatorname{Sym}^{p}((N_{O}\otimes_{\mathbb{R}}\mathbb{C})^{\vee}),\qquad\mathcal{G}_{p,O}=\mathcal{S}^{\prime}(O,\mathcal{E}_{p,O}). 
+
+ The normal symbol gives an exact sequence of Q Q -modules 
+
+ (3.2) 
+
+ 0 ⟶ F p − 1 ​ 𝒯 O ⟶ F p ​ 𝒯 O → symb p 𝒢 p , O ⟶ 0 , 𝒯 O = ⋃ p ≥ 0 F p ​ 𝒯 O . 0\longrightarrow F_{p-1}\mathcal{T}_{O}\longrightarrow F_{p}\mathcal{T}_{O}\xrightarrow{\operatorname{symb}_{p}}\mathcal{G}_{p,O}\longrightarrow 0,\qquad\mathcal{T}_{O}=\bigcup_{p\geq 0}F_{p}\mathcal{T}_{O}. 
+
+ These facts, including exhaustivity, follow from the Borel lemma; see [ AG08 , Lemma 5.5.3 and Corollary 5.5.4] , [ CS21 , Propositions 8.2–8.3] , and [ CHM00 , Section 2] . 
+
+ Lemma 3.2 . 
+
+ Let 0 → A → B → C → 0 0\to A\to B\to C\to 0 be an exact sequence of 𝔲 \mathfrak{u} -modules.
+If H ∙ ​ ( 𝔲 , A [ 𝔲 ] ) → H ∙ ​ ( 𝔲 , A ) H^{\bullet}(\mathfrak{u},A^{[\mathfrak{u}]})\to H^{\bullet}(\mathfrak{u},A) is an isomorphism, then 
+
+ (3.3) 
+
+ 0 ⟶ A [ 𝔲 ] ⟶ B [ 𝔲 ] ⟶ C [ 𝔲 ] ⟶ 0 0\longrightarrow A^{[\mathfrak{u}]}\longrightarrow B^{[\mathfrak{u}]}\longrightarrow C^{[\mathfrak{u}]}\longrightarrow 0 
+
+ is exact.
+If the comparison also holds for C C , it holds for B B . 
+
+ Proof. 
+
+ Write Γ ​ M = M [ 𝔲 ] \Gamma M=M^{[\mathfrak{u}]} .
+The comparison for A A implies H 1 ​ ( 𝔲 , A / Γ ​ A ) = 0 H^{1}(\mathfrak{u},A/\Gamma A)=0 .
+For any 𝔲 \mathfrak{u} -module M M , we have H 0 ​ ( 𝔲 , M / Γ ​ M ) = 0 H^{0}(\mathfrak{u},M/\Gamma M)=0 : indeed, 𝔲 ​ m ⊂ Γ ​ M \mathfrak{u}m\subset\Gamma M implies m ∈ Γ ​ M m\in\Gamma M , since 𝔲 \mathfrak{u} is finite-dimensional.
+Put D = im ⁡ ( Γ ​ B → C ) ⊂ Γ ​ C D=\operatorname{im}(\Gamma B\to C)\subset\Gamma C .
+The exact sequence 
+
+ 0 ⟶ A / Γ ​ A ⟶ B / Γ ​ B ⟶ C / D ⟶ 0 0\longrightarrow A/\Gamma A\longrightarrow B/\Gamma B\longrightarrow C/D\longrightarrow 0 
+
+ then gives H 0 ​ ( 𝔲 , C / D ) = 0 H^{0}(\mathfrak{u},C/D)=0 , hence H 0 ​ ( 𝔲 , Γ ​ C / D ) = 0 H^{0}(\mathfrak{u},\Gamma C/D)=0 .
+Since Γ ​ C / D \Gamma C/D is locally nilpotent, it must vanish, as every nonzero locally nilpotent 𝔲 \mathfrak{u} -module has a nonzero invariant.
+Thus D = Γ ​ C D=\Gamma C , proving ( 3.3 ).
+The second assertion follows from the five lemma.
+∎ 
+
+ Proof of Theorem  3.1 (assuming Proposition  4.1 ). 
+
+ Starting with F − 1 ​ 𝒯 O = 0 F_{-1}\mathcal{T}_{O}=0 , apply Lemma  3.2 successively to ( 3.2 ).
+Proposition  4.1 gives comparison for every graded piece, so comparison holds for each F p ​ 𝒯 O F_{p}\mathcal{T}_{O} .
+Since generalized invariants, Chevalley–Eilenberg cochains, and cohomology commute with filtered unions, comparison holds for 𝒯 O = ⋃ p F p ​ 𝒯 O \mathcal{T}_{O}=\bigcup_{p}F_{p}\mathcal{T}_{O} . 
+
+ We now induct on the Bruhat filtration, starting with I 0 = 0 I_{0}=0 .
+If comparison holds for I k − 1 I_{k-1} , Lemma  3.2 applied to ( 3.1 ) gives an exact sequence 
+
+ (3.4) 
+
+ 0 ⟶ I k − 1 [ 𝔲 ] ⟶ I k [ 𝔲 ] ⟶ 𝒯 O w k [ 𝔲 ] ⟶ 0 . 0\longrightarrow I_{k-1}^{[\mathfrak{u}]}\longrightarrow I_{k}^{[\mathfrak{u}]}\longrightarrow\mathcal{T}_{O_{w_{k}}}^{[\mathfrak{u}]}\longrightarrow 0. 
+
+ Comparison for the orbit term has already been proved, so the same lemma gives comparison for I k I_{k} .
+Thus comparison holds for every I k I_{k} , including I r = J ′ I_{r}=J^{\prime} . 
+
+ Finally, apply Lemma  3.2 to 0 → I a → I b → D → 0 0\to I_{a}\to I_{b}\to D\to 0 .
+It gives the exact sequence 
+
+ 0 ⟶ I a [ 𝔲 ] ⟶ I b [ 𝔲 ] ⟶ D [ 𝔲 ] ⟶ 0 . 0\longrightarrow I_{a}^{[\mathfrak{u}]}\longrightarrow I_{b}^{[\mathfrak{u}]}\longrightarrow D^{[\mathfrak{u}]}\longrightarrow 0. 
+
+ Comparison for I a I_{a} and I b I_{b} , together with the two cohomology long exact sequences, now gives comparison for D D .
+∎ 
+
+ A direct proof of ( 3.4 ) is given in [ Xiao26 ] . 
+
+ 4. Comparison on a parabolic orbit 
+
+ We prove comparison for the normal graded pieces by reducing to scalar distributions on the unipotent fibers. 
+
+ Proposition 4.1 . 
+
+ For every Q Q -orbit O ⊂ X O\subset X , every p ≥ 0 p\geq 0 , and every i ≥ 0 i\geq 0 , inclusion induces an isomorphism 
+
+ (4.1) 
+
+ H i ​ ( 𝔲 , 𝒢 p , O [ 𝔲 ] ) → ∼ H i ​ ( 𝔲 , 𝒢 p , O ) . H^{i}(\mathfrak{u},\mathcal{G}_{p,O}^{[\mathfrak{u}]})\xrightarrow{\ \sim\ }H^{i}(\mathfrak{u},\mathcal{G}_{p,O}). 
+
+ 4.1. Reduction to the scalar case 
+
+ Fix w ∈ W L w\in{}^{L}W , put x w = w ˙ ​ P ∈ X x_{w}=\dot{w}P\in X , and write O = O w = Q ​ x w O=O_{w}=Qx_{w} .
+Let N ¯ \bar{N} be the unipotent radical of the parabolic opposite to P P with common Levi subgroup M ​ A MA .
+Put 
+
+ P L = L ∩ P , H w = U ∩ w ˙ ​ N ​ w ˙ − 1 , U w − = U ∩ w ˙ ​ N ¯ ​ w ˙ − 1 , Y w = U / H w . P_{L}=L\cap P,\qquad H_{w}=U\cap\dot{w}N\dot{w}^{-1},\qquad U_{w}^{-}=U\cap\dot{w}\bar{N}\dot{w}^{-1},\qquad Y_{w}=U/H_{w}. 
+
+ Lemma 4.2 . 
+
+ The stabilizer of x w x_{w} in Q Q is S w = P L ⋉ H w S_{w}=P_{L}\ltimes H_{w} , and multiplication induces an algebraic isomorphism U w − × H w ≃ U U_{w}^{-}\times H_{w}\simeq U .
+The group P L P_{L} acts on Y w Y_{w} by conjugation, and there is an algebraic isomorphism 
+
+ (4.2) 
+
+ O ≃ Q / S w ≃ L × P L Y w → π w B := L / P L , [ l , u ​ H w ] ⟼ l ​ P L , O\simeq Q/S_{w}\simeq L\times^{P_{L}}Y_{w}\xrightarrow{\ \pi_{w}\ }B:=L/P_{L},\qquad[l,uH_{w}]\longmapsto lP_{L}, 
+
+ where ( l ​ a , y ) ∼ ( l , a ​ y ​ a − 1 ) (la,y)\sim(l,aya^{-1}) for l ∈ L l\in L , a ∈ P L a\in P_{L} , and y ∈ Y w y\in Y_{w} , and [ l , u ​ H w ] [l,uH_{w}] corresponds to l ​ u ​ x w lux_{w} for u ∈ U u\in U .
+The base B B is compact and U U acts trivially on it. 
+
+ Proof. 
+
+ Write P w = w ˙ ​ P ​ w ˙ − 1 P^{w}=\dot{w}P\dot{w}^{-1} , so that S w = Q ∩ P w S_{w}=Q\cap P^{w} .
+The condition w − 1 ​ Φ L + ⊂ Φ + w^{-1}\Phi_{L}^{+}\subset\Phi^{+} gives L ∩ P w = P L L\cap P^{w}=P_{L} .
+Also U ∩ P w = H w U\cap P^{w}=H_{w} , since the Levi factor M ​ A MA of P w P^{w} has no nontrivial unipotent elements. 
+
+ Choose H Q ∈ Lie ⁡ ( A ) H_{Q}\in\operatorname{Lie}(A) centralizing L L with positive integral weights on Lie ⁡ ( U ) \operatorname{Lie}(U) .
+Then a t = exp ⁡ ( − t ​ H Q ) a_{t}=\exp(-tH_{Q}) centralizes L L and contracts U U as t → ∞ t\to\infty .
+If l ​ u ∈ S w lu\in S_{w} , then a t ​ ( l ​ u ) ​ a t − 1 → l a_{t}(lu)a_{t}^{-1}\to l .
+Since a t ∈ P w a_{t}\in P^{w} and P w P^{w} is closed, we get l ∈ P L l\in P_{L} and hence u ∈ H w u\in H_{w} .
+Thus S w = P L ⋉ H w S_{w}=P_{L}\ltimes H_{w} . 
+
+ In particular, P L P_{L} normalizes H w H_{w} and acts on Y w = U / H w Y_{w}=U/H_{w} by conjugation.
+Then 
+
+ L × P L Y w → ∼ Q / S w = O , [ l , u ​ H w ] ⟼ l ​ u ​ S w . L\times^{P_{L}}Y_{w}\xrightarrow{\ \sim\ }Q/S_{w}=O,\qquad[l,uH_{w}]\longmapsto luS_{w}. 
+
+ Under this identification, π w \pi_{w} is induced by the Levi projection Q → L Q\to L , so U U acts trivially on the base.
+The base L / P L L/P_{L} is compact because P L P_{L} is a minimal parabolic subgroup of L L . 
+
+ The multiplication assertion follows from [ BT65 , Proposition 3.11] by partitioning the restricted roots α \alpha occurring in Lie ⁡ ( U ) \operatorname{Lie}(U) according to the sign of w − 1 ​ α w^{-1}\alpha .
+∎ 
+
+ Define the algebraic section c w : Y w → U w − ⊂ U c_{w}:Y_{w}\to U_{w}^{-}\subset U by c w ​ ( v ​ H w ) = v c_{w}(vH_{w})=v for v ∈ U w − v\in U_{w}^{-} .
+Choose l i ∈ L l_{i}\in L such that the translated opposite big cells B i := l i ​ ( L ∩ N ¯ ) ​ P L / P L B_{i}:=l_{i}(L\cap\bar{N})P_{L}/P_{L} cover B = L / P L B=L/P_{L} , and define sections s i : B i → L s_{i}:B_{i}\to L by s i ​ ( l i ​ v ​ P L ) = l i ​ v s_{i}(l_{i}vP_{L})=l_{i}v for v ∈ L ∩ N ¯ v\in L\cap\bar{N} . 
+
+ The following algebraic chart and its lift are fixed throughout: 
+
+ (4.3) 
+
+ θ i : B i × Y w \displaystyle\theta_{i}:B_{i}\times Y_{w} 
+ → ∼ Ω i := π w − 1 ​ ( B i ) , \displaystyle\xrightarrow{\ \sim\ }\Omega_{i}:=\pi_{w}^{-1}(B_{i}), 
+ θ i ​ ( b , y ) \displaystyle\qquad\theta_{i}(b,y) 
+ = s i ​ ( b ) ​ c w ​ ( y ) ​ x w , \displaystyle=s_{i}(b)c_{w}(y)x_{w}, 
+
+ q i : B i × Y w \displaystyle q_{i}:B_{i}\times Y_{w} 
+ ⟶ Q , \displaystyle\longrightarrow Q, 
+ q i ​ ( b , y ) \displaystyle\qquad q_{i}(b,y) 
+ = s i ​ ( b ) ​ c w ​ ( y ) . \displaystyle=s_{i}(b)c_{w}(y). 
+
+ Thus q i q_{i} lifts θ i \theta_{i} through the orbit map Q → O Q\to O , q ↦ q ​ x w q\mapsto qx_{w} .
+The U U -action on B i × Y w B_{i}\times Y_{w} is 
+
+ (4.4) 
+
+ n ⋅ ( b , y ) = ( b , a b ​ ( n ) ​ y ) , a b ​ ( n ) = s i ​ ( b ) − 1 ​ n ​ s i ​ ( b ) . n\cdot(b,y)=(b,a_{b}(n)y),\qquad a_{b}(n)=s_{i}(b)^{-1}ns_{i}(b). 
+
+ For a compact K ⊂ B i K\subset B_{i} , set 
+
+ M p , i , K = 𝒮 π w − 1 ​ ( K ) ′ ​ ( Ω i , ℰ p , O ) , 𝒯 K ​ ( Y w ) = 𝒮 K × Y w ′ ​ ( B i × Y w ) . M_{p,i,K}=\mathcal{S}^{\prime}_{\pi_{w}^{-1}(K)}(\Omega_{i},\mathcal{E}_{p,O}),\qquad\mathcal{T}_{K}(Y_{w})=\mathcal{S}^{\prime}_{K\times Y_{w}}(B_{i}\times Y_{w}). 
+
+ We will consider two U U -actions on 𝒯 K ​ ( Y w ) \mathcal{T}_{K}(Y_{w}) , induced respectively by the fixed fiber action n ⋅ ( b , y ) = ( b , n ​ y ) n\cdot(b,y)=(b,ny) and the natural twisted action ( 4.4 ). 
+
+ The following lemma is immediate and independent of the cutoff. 
+
+ Lemma 4.3 . 
+
+ Choose η i ∈ C c ∞ ​ ( B i ) \eta_{i}\in C_{c}^{\infty}(B_{i}) equal to one near K K .
+The formula 
+
+ (4.5) 
+
+ ⟨ e i ​ T , ϕ ⟩ = ⟨ T , ( ( π w ∗ ​ η i ) ​ ϕ ) | Ω i ⟩ ( ϕ ∈ 𝒮 ⁡ ( O , ℰ p , O ) ) \langle e_{i}T,\phi\rangle=\bigl\langle T,((\pi_{w}^{*}\eta_{i})\phi)|_{\Omega_{i}}\bigr\rangle\qquad(\phi\in\mathcal{S}(O,\mathcal{E}_{p,O})) 
+
+ defines a continuous U U -equivariant extension e i : M p , i , K → 𝒢 p , O e_{i}:M_{p,i,K}\to\mathcal{G}_{p,O} , supported in π w − 1 ​ ( K ) \pi_{w}^{-1}(K) .
+It preserves [ 𝔲 ] [\mathfrak{u}] -invariants. 
+
+ Lemma 4.4 . 
+
+ The module M p , i , K M_{p,i,K} admits a finite filtration by 𝔲 \mathfrak{u} -submodules whose successive quotients are 𝒯 K ​ ( Y w ) ⊗ W j ∗ \mathcal{T}_{K}(Y_{w})\otimes W_{j}^{*} for some finite-dimensional vector spaces W j W_{j} , where 𝔲 \mathfrak{u} acts on 𝒯 K ​ ( Y w ) \mathcal{T}_{K}(Y_{w}) through ( 4.4 ) and trivially on W j ∗ W_{j}^{*} . 
+
+ Proof. 
+
+ The normal space at x w x_{w} and its dual symmetric power 
+
+ N O , x w , ℂ ≃ 𝔤 / ( 𝔮 + Ad ⁡ ( w ˙ ) ​ 𝔭 ) , V p = Sym p ⁡ N O , x w , ℂ ∗ N_{O,x_{w},\mathbb{C}}\simeq\mathfrak{g}/(\mathfrak{q}+\operatorname{Ad}(\dot{w})\mathfrak{p}),\qquad V_{p}=\operatorname{Sym}^{p}N_{O,x_{w},\mathbb{C}}^{*} 
+
+ are algebraic S w S_{w} -modules.
+ S w S_{w} acts naturally on the fiber V σ w := E x w V_{\sigma}^{w}:=E_{x_{w}} , and by identifying V σ w V_{\sigma}^{w} with V σ V_{\sigma} via v ↦ [ w ˙ , v ] v\mapsto[\dot{w},v] , this action is given by s ↦ σ ⁡ ( w ˙ − 1 ​ s ​ w ˙ ) s\mapsto\sigma(\dot{w}^{-1}s\dot{w}) for s ∈ S w s\in S_{w} .
+In particular, H w H_{w} acts trivially on V σ w V_{\sigma}^{w} .
+We have a canonical isomorphism of Q Q -equivariant tempered bundles 
+
+ ℰ p , O ≃ Q × S w ( V σ w ⊗ V p ) . \mathcal{E}_{p,O}\simeq Q\times^{S_{w}}(V_{\sigma}^{w}\otimes V_{p}). 
+
+ The spaces 
+
+ V p , j = ker ⁡ ( I 𝔥 w j ; V p ) , 0 = V p , 0 ⊂ ⋯ ⊂ V p , m = V p V_{p,j}=\ker(I_{\mathfrak{h}_{w}}^{j};V_{p}),\qquad 0=V_{p,0}\subset\cdots\subset V_{p,m}=V_{p} 
+
+ form a finite S w S_{w} -stable filtration of V p V_{p} .
+Each quotient is H w H_{w} -trivial.
+Hence the subbundles 
+
+ ℰ j = Q × S w ( V σ w ⊗ V p , j ) ⊂ ℰ p , O \mathcal{E}_{j}=Q\times^{S_{w}}(V_{\sigma}^{w}\otimes V_{p,j})\subset\mathcal{E}_{p,O} 
+
+ have quotients ℱ j := ℰ j / ℰ j − 1 ≃ Q × S w W j \mathcal{F}_{j}:=\mathcal{E}_{j}/\mathcal{E}_{j-1}\simeq Q\times^{S_{w}}W_{j} , where W j = V σ w ⊗ ( V p , j / V p , j − 1 ) W_{j}=V_{\sigma}^{w}\otimes(V_{p,j}/V_{p,j-1}) .
+Since H w H_{w} acts trivially on W j W_{j} , the projection r : Q = L ⋉ U → L r:Q=L\ltimes U\to L induces the Q Q -equivariant isomorphism 
+
+ Q × S w W j \displaystyle Q\times^{S_{w}}W_{j} 
+ → ∼ π w ∗ ​ ( L × P L W j ) , \displaystyle\xrightarrow{\ \sim\ }\pi_{w}^{*}(L\times^{P_{L}}W_{j}), 
+
+ [ q , v ] \displaystyle[q,v] 
+ ⟼ ( q ​ S w , [ r ⁡ ( q ) , v ] ) . \displaystyle\longmapsto\bigl(qS_{w},[r(q),v]\bigr). 
+
+ Here the Q Q -action on the pullback bundle is given by q ⋅ ( x , ξ ) = ( q ​ x , r ⁡ ( q ) ⋅ ξ ) q\cdot(x,\xi)=(qx,r(q)\cdot\xi) .
+Choose a basis ( e j , a ) a (e_{j,a})_{a} of W j W_{j} .
+The U U -invariant sections 
+
+ τ i , j , a ​ ( θ i ​ ( b , y ) ) = [ q i ​ ( b , y ) , e j , a ] ⟷ ( θ i ​ ( b , y ) , [ s i ​ ( b ) , e j , a ] ) \tau_{i,j,a}(\theta_{i}(b,y))=[q_{i}(b,y),e_{j,a}]\longleftrightarrow\bigl(\theta_{i}(b,y),[s_{i}(b),e_{j,a}]\bigr) 
+
+ give a local frame of ℱ j | Ω i \mathcal{F}_{j}|_{\Omega_{i}} , with trivialization 
+
+ ( B i × Y w ) × W j → ∼ ℱ j | Ω i , ( b , y , v ) ⟼ [ q i ​ ( b , y ) , v ] . (B_{i}\times Y_{w})\times W_{j}\xrightarrow{\ \sim\ }\mathcal{F}_{j}|_{\Omega_{i}},\qquad(b,y,v)\longmapsto[q_{i}(b,y),v]. 
+
+ The action in this trivialization is n ⋅ ( b , y , v ) = ( b , a b ​ ( n ) ​ y , v ) n\cdot(b,y,v)=\bigl(b,a_{b}(n)y,v\bigr) .
+In this frame, 𝒮 ⁡ ( Ω i , ℱ j ) ≃ 𝒮 ⁡ ( B i × Y w ) ⊗ W j \mathcal{S}(\Omega_{i},\mathcal{F}_{j})\simeq\mathcal{S}(B_{i}\times Y_{w})\otimes W_{j} .
+Passing to continuous duals with the prescribed support gives 
+
+ 𝒮 π w − 1 ​ ( K ) ′ ​ ( Ω i , ℱ j ) ≃ 𝒯 K ​ ( Y w ) ⊗ W j ∗ , \mathcal{S}^{\prime}_{\pi_{w}^{-1}(K)}(\Omega_{i},\mathcal{F}_{j})\simeq\mathcal{T}_{K}(Y_{w})\otimes W_{j}^{*}, 
+
+ where 𝔲 \mathfrak{u} acts through ( 4.4 ) on the first factor and trivially on the second. 
+
+ Define the annihilator filtration by 
+
+ M j = { T ∈ M p , i , K : T | 𝒮 ⁡ ( Ω i , ℰ m − j ) = 0 } , 0 ≤ j ≤ m . M_{j}=\{T\in M_{p,i,K}:T|_{\mathcal{S}(\Omega_{i},\mathcal{E}_{m-j})}=0\},\qquad 0\leq j\leq m. 
+
+ We obtain a filtration by 𝔲 \mathfrak{u} -submodules with 
+
+ 0 = M 0 ⊂ ⋯ ⊂ M m = M p , i , K , M j / M j − 1 ≃ 𝒯 K ​ ( Y w ) ⊗ W m − j + 1 ∗ . 0=M_{0}\subset\cdots\subset M_{m}=M_{p,i,K},\qquad M_{j}/M_{j-1}\simeq\mathcal{T}_{K}(Y_{w})\otimes W_{m-j+1}^{*}. 
+
+ ∎ 
+
+ We use the following scalar comparison, whose proof is deferred to Subsection  4.2 . 
+
+ Lemma 4.5 . 
+
+ Let N 1 N_{1} be a real unipotent algebraic group, H 1 H_{1} an algebraic subgroup, Y = N 1 / H 1 Y=N_{1}/H_{1} , and 𝔫 1 = Lie ⁡ ( N 1 ) ℂ \mathfrak{n}_{1}=\operatorname{Lie}(N_{1})_{\mathbb{C}} .
+For a Nash manifold D D and a compact subset K ⊂ D K\subset D , put 𝒯 K ​ ( Y ) = 𝒮 K × Y ′ ​ ( D × Y ) \mathcal{T}_{K}(Y)=\mathcal{S}^{\prime}_{K\times Y}(D\times Y) , with N 1 N_{1} acting trivially on D D and by left translation on Y Y .
+Then inclusion induces isomorphisms 
+
+ H i ​ ( 𝔫 1 , 𝒯 K ​ ( Y ) [ 𝔫 1 ] ) → ∼ H i ​ ( 𝔫 1 , 𝒯 K ​ ( Y ) ) ( i ≥ 0 ) . H^{i}(\mathfrak{n}_{1},\mathcal{T}_{K}(Y)^{[\mathfrak{n}_{1}]})\xrightarrow{\ \sim\ }H^{i}(\mathfrak{n}_{1},\mathcal{T}_{K}(Y))\qquad(i\geq 0). 
+
+ Proof of Proposition  4.1 . 
+
+ Put M = 𝒯 K ​ ( Y w ) M=\mathcal{T}_{K}(Y_{w}) .
+We first transfer the scalar comparison from the translation action to the twisted action ( 4.4 ).
+Write C tr ∙ ​ ( M ) C^{\bullet}_{\mathrm{tr}}(M) and C tw ∙ ​ ( M ) C^{\bullet}_{\mathrm{tw}}(M) for the corresponding Chevalley–Eilenberg complexes, and put a b = Ad ⁡ ( s i ​ ( b ) − 1 ) | 𝔲 a_{b}=\operatorname{Ad}(s_{i}(b)^{-1})|_{\mathfrak{u}} .
+Define Φ : C tw ∙ ​ ( M ) → C tr ∙ ​ ( M ) \Phi:C^{\bullet}_{\mathrm{tw}}(M)\to C^{\bullet}_{\mathrm{tr}}(M) by 
+
+ (4.6) 
+
+ ( Φ ​ c ) ​ ( X 1 , … , X q ) = c ⁡ ( a b − 1 ​ X 1 , … , a b − 1 ​ X q ) . (\Phi c)(X_{1},\ldots,X_{q})=c(a_{b}^{-1}X_{1},\ldots,a_{b}^{-1}X_{q}). 
+
+ The matrix coefficients of a b ± 1 a_{b}^{\pm 1} depend only on b b , so multiplication by them commutes with the fiber derivatives.
+Hence Φ \Phi is a cochain isomorphism. 
+
+ For the same reason, every product of r r twisted operators is a linear combination, with coefficients depending only on b b , of products of r r translation operators, and conversely.
+Thus the two actions have the same I 𝔲 r I_{\mathfrak{u}}^{r} -annihilated subspace, which is preserved by Φ \Phi coefficientwise.
+Thus we have a commutative diagram 
+
+ C tw ∙ ​ ( M [ 𝔲 ] ) {\lx@inpgf@ignorespaces C^{\bullet}_{\mathrm{tw}}(M^{[\mathfrak{u}]})} C tw ∙ ​ ( M ) {\lx@inpgf@ignorespaces C^{\bullet}_{\mathrm{tw}}(M)} C tr ∙ ​ ( M [ 𝔲 ] ) {\lx@inpgf@ignorespaces C^{\bullet}_{\mathrm{tr}}(M^{[\mathfrak{u}]})} C tr ∙ ​ ( M ) , {\lx@inpgf@ignorespaces C^{\bullet}_{\mathrm{tr}}(M),} Φ \scriptstyle{\lx@inpgf@ignorespaces\Phi} Φ \scriptstyle{\lx@inpgf@ignorespaces\Phi} 
+
+ whose vertical arrows are isomorphisms of complexes.
+By Lemma  4.5 with N 1 = U N_{1}=U and H 1 = H w H_{1}=H_{w} , the lower horizontal arrow is a quasi-isomorphism, and hence so is the upper one.
+Tensoring with each finite-dimensional W j ∗ W_{j}^{*} gives comparison for every quotient in Lemma  4.4 .
+Induction along its finite filtration, using Lemma  3.2 , now yields 
+
+ (4.7) 
+
+ H q ​ ( 𝔲 , M p , i , K [ 𝔲 ] ) → ∼ H q ​ ( 𝔲 , M p , i , K ) . H^{q}(\mathfrak{u},M_{p,i,K}^{[\mathfrak{u}]})\xrightarrow{\ \sim\ }H^{q}(\mathfrak{u},M_{p,i,K}). 
+
+ Choose a finite smooth partition of unity ∑ i β i = 1 \sum_{i}\beta_{i}=1 on B B with K i = supp ⁡ β i ⋐ B i K_{i}=\operatorname{supp}\beta_{i}\Subset B_{i} .
+Multiplication by π w ∗ ​ β i \pi_{w}^{*}\beta_{i} commutes with 𝔲 \mathfrak{u} and with the cochain differential d d .
+For a cocycle z ∈ C q ​ ( 𝔲 , 𝒢 p , O ) z\in C^{q}(\mathfrak{u},\mathcal{G}_{p,O}) , local surjectivity in ( 4.7 ) gives 
+
+ ( β i ​ z ) | Ω i = p i + d ​ b i , p i ∈ Z q ​ ( 𝔲 , M p , i , K i [ 𝔲 ] ) , b i ∈ C q − 1 ​ ( 𝔲 , M p , i , K i ) . (\beta_{i}z)|_{\Omega_{i}}=p_{i}+db_{i},\quad p_{i}\in Z^{q}(\mathfrak{u},M_{p,i,K_{i}}^{[\mathfrak{u}]}),\quad b_{i}\in C^{q-1}(\mathfrak{u},M_{p,i,K_{i}}). 
+
+ Lemma  4.3 therefore yields z = ∑ i e i ​ p i + d ​ ∑ i e i ​ b i z=\sum_{i}e_{i}p_{i}+d\sum_{i}e_{i}b_{i} , proving surjectivity.
+If a cocycle p p with generalized-invariant coefficients satisfies p = d ​ b p=db in the full complex, then ( β i ​ p ) | Ω i = d ⁡ ( ( β i ​ b ) | Ω i ) (\beta_{i}p)|_{\Omega_{i}}=d((\beta_{i}b)|_{\Omega_{i}}) .
+Local injectivity supplies a i ∈ C q − 1 ​ ( 𝔲 , M p , i , K i [ 𝔲 ] ) a_{i}\in C^{q-1}(\mathfrak{u},M_{p,i,K_{i}}^{[\mathfrak{u}]}) with d ​ a i = ( β i ​ p ) | Ω i da_{i}=(\beta_{i}p)|_{\Omega_{i}} .
+Hence p = d ​ ∑ i e i ​ a i p=d\sum_{i}e_{i}a_{i} .
+This proves ( 4.1 ).
+∎ 
+
+ 4.2. The scalar comparison 
+
+ Lemma 4.6 . 
+
+ In the setting of Lemma  4.5 , let δ Y \delta_{Y} be the density associated with a nonzero N 1 N_{1} -invariant algebraic top form on Y Y , and let 𝒟 K ′ ​ ( D ) \mathcal{D}^{\prime}_{K}(D) denote the distributions on D D supported in K K .
+Then 
+
+ (4.8) 
+
+ 𝒯 K ​ ( Y ) [ 𝔫 1 ] = 𝒟 K ′ ​ ( D ) ⊗ R ⁡ ( Y ) ​ δ Y = : 𝒫 K ​ ( Y ) , \mathcal{T}_{K}(Y)^{[\mathfrak{n}_{1}]}=\mathcal{D}^{\prime}_{K}(D)\otimes R(Y)\delta_{Y}=:\mathcal{P}_{K}(Y), 
+
+ where the tensor product is algebraic and is embedded in 𝒯 K ​ ( Y ) \mathcal{T}_{K}(Y) by 
+
+ (4.9) 
+
+ ⟨ T ⊗ f δ Y , ϕ ⟩ = ⟨ T , b ⟼ ∫ Y f ( y ) ϕ ( b , y ) δ Y ( y ) ⟩ . \langle T\otimes f\delta_{Y},\phi\rangle=\left\langle T,\ b\longmapsto\int_{Y}f(y)\phi(b,y)\,\delta_{Y}(y)\right\rangle. 
+
+ Proof. 
+
+ Write I = I 𝔫 1 I=I_{\mathfrak{n}_{1}} and fix r ≥ 1 r\geq 1 .
+By [ LLY21 , Lemma 3.3(i)] , the scalar distributions on Y Y annihilated by I r I^{r} form the finite-dimensional space E r = ( R ⁡ ( Y ) ​ δ Y ) I r E_{r}=(R(Y)\delta_{Y})^{I^{r}} .
+If T ∈ 𝒯 K ​ ( Y ) T\in\mathcal{T}_{K}(Y) satisfies I r ​ T = 0 I^{r}T=0 , then for every ϕ ∈ 𝒮 ⁡ ( D ) \phi\in\mathcal{S}(D) its slice 
+
+ T ϕ ​ ( ψ ) := ⟨ T , ϕ ⊗ ψ ⟩ ( ψ ∈ 𝒮 ⁡ ( Y ) ) T_{\phi}(\psi):=\langle T,\phi\otimes\psi\rangle\qquad(\psi\in\mathcal{S}(Y)) 
+
+ belongs to E r E_{r} , since N 1 N_{1} acts only on Y Y . 
+
+ Choose a basis e 1 , … , e m e_{1},\ldots,e_{m} of E r E_{r} and test functions ψ a ∈ 𝒮 ⁡ ( Y ) \psi_{a}\in\mathcal{S}(Y) with ⟨ e j , ψ a ⟩ = δ j ​ a \langle e_{j},\psi_{a}\rangle=\delta_{ja} .
+Expanding each slice in this basis gives 
+
+ T ϕ = ∑ a = 1 m T a ​ ( ϕ ) ​ e a , T a ​ ( ϕ ) = ⟨ T , ϕ ⊗ ψ a ⟩ . T_{\phi}=\sum_{a=1}^{m}T_{a}(\phi)e_{a},\qquad T_{a}(\phi)=\langle T,\phi\otimes\psi_{a}\rangle. 
+
+ Each T a T_{a} is continuous on 𝒮 ⁡ ( D ) \mathcal{S}(D) and vanishes when ϕ \phi vanishes near K K , so T a ∈ 𝒟 K ′ ​ ( D ) T_{a}\in\mathcal{D}^{\prime}_{K}(D) .
+By density of tensor test functions in 𝒮 ⁡ ( D × Y ) \mathcal{S}(D\times Y) , we obtain T = ∑ a T a ⊗ e a T=\sum_{a}T_{a}\otimes e_{a} . 
+
+ Conversely, I r I^{r} annihilates 𝒟 K ′ ​ ( D ) ⊗ E r \mathcal{D}^{\prime}_{K}(D)\otimes E_{r} because it acts only on the second factor.
+Thus 𝒯 K ​ ( Y ) I r = 𝒟 K ′ ​ ( D ) ⊗ E r \mathcal{T}_{K}(Y)^{I^{r}}=\mathcal{D}^{\prime}_{K}(D)\otimes E_{r} .
+By [ LLY21 , Lemma 3.3(ii)] , ⋃ r E r = R ⁡ ( Y ) ​ δ Y \bigcup_{r}E_{r}=R(Y)\delta_{Y} .
+Taking the union over r r gives ( 4.8 ), since every algebraic tensor is a finite sum.
+∎ 
+
+ Proof of Lemma  4.5 . 
+
+ By Lemma  4.6 , it suffices to show that the inclusion 𝒫 K ​ ( Y ) ↪ 𝒯 K ​ ( Y ) \mathcal{P}_{K}(Y)\hookrightarrow\mathcal{T}_{K}(Y) induces an isomorphism on 𝔫 1 \mathfrak{n}_{1} -cohomology.
+Following [ LLY21 , Section 4] , we induct on dim N 1 \dim N_{1} with D D and K K fixed.
+The case N 1 = 1 N_{1}=1 is immediate.
+Choose a one-dimensional central algebraic subgroup C ⊂ N 1 C\subset N_{1} and put 𝔠 = Lie ⁡ ( C ) ℂ \mathfrak{c}=\operatorname{Lie}(C)_{\mathbb{C}} .
+For M = 𝒫 K ​ ( Y ) M=\mathcal{P}_{K}(Y) or 𝒯 K ​ ( Y ) \mathcal{T}_{K}(Y) , consider the Hochschild–Serre spectral sequence 
+
+ E 2 a , b ​ ( M ) = H a ​ ( 𝔫 1 / 𝔠 , H b ​ ( 𝔠 , M ) ) ⟹ H a + b ​ ( 𝔫 1 , M ) . E_{2}^{a,b}(M)=H^{a}(\mathfrak{n}_{1}/\mathfrak{c},H^{b}(\mathfrak{c},M))\ \Longrightarrow\ H^{a+b}(\mathfrak{n}_{1},M). 
+
+ If C ⊂ H 1 C\subset H_{1} , then C C acts trivially on Y Y , so H b ​ ( 𝔠 , M ) = ⋀ b 𝔠 ∗ ⊗ M H^{b}(\mathfrak{c},M)=\bigwedge^{b}\mathfrak{c}^{*}\otimes M .
+The induction hypothesis for ( N 1 / C , H 1 / C ) (N_{1}/C,H_{1}/C) identifies the two E 2 E_{2} pages.
+Spectral-sequence comparison proves the assertion. 
+
+ If C ⊄ H 1 C\not\subset H_{1} , then C ∩ H 1 = 1 C\cap H_{1}=1 , and the fibers of p : Y → Y ¯ = N 1 / ( C ​ H 1 ) p:Y\to\overline{Y}=N_{1}/(CH_{1}) are free C C -orbits.
+To compute the 𝔠 \mathfrak{c} -cohomology, we choose a coordinate along the C C -orbits.
+Put B = C ​ H 1 B=CH_{1} and fix 0 ≠ Z ∈ Lie ⁡ ( C ) 0\neq Z\in\operatorname{Lie}(C) .
+By [ CG90 , Theorem 1.1.13(a) and Proposition 1.2.8] , ordered exponential coordinates adapted to Lie ⁡ ( B ) \operatorname{Lie}(B) give an algebraic section σ : Y ¯ = N 1 / B → N 1 \sigma:\overline{Y}=N_{1}/B\to N_{1} of the quotient map, obtained by setting the B B -coordinates equal to zero. 
+
+ Since B = C × H 1 B=C\times H_{1} , this gives an algebraic isomorphism 
+
+ 𝔸 ℝ 1 × Y ¯ → ∼ Y , ( t , y ¯ ) ⟼ exp ⁡ ( t ​ Z ) ​ σ ​ ( y ¯ ) ​ H 1 . \mathbb{A}^{1}_{\mathbb{R}}\times\overline{Y}\xrightarrow{\ \sim\ }Y,\qquad(t,\bar{y})\longmapsto\exp(tZ)\sigma(\bar{y})H_{1}. 
+
+ In these coordinates p p is projection onto Y ¯ \overline{Y} , and exp ⁡ ( a ​ Z ) \exp(aZ) acts by t ↦ t + a t\mapsto t+a .
+Thus R ​ ( Y ) = R ​ ( Y ¯ ) ​ [ t ] R(Y)=R(\overline{Y})[t] , and Z Z acts on test functions by − ∂ t -\partial_{t} . 
+
+ Normalize the invariant densities so that δ Y = | d ​ t | ​ δ Y ¯ \delta_{Y}=|dt|\,\delta_{\overline{Y}} ; see also [ LLY21 , Lemma 4.1] .
+On D × Y D\times Y the same coordinates leave the parameter in D D unchanged, so integration and differentiation in t t preserve the prescribed base support. 
+
+ Choose ρ ∈ 𝒮 ⁡ ( ℝ ) \rho\in\mathcal{S}(\mathbb{R}) with ∫ ρ = 1 \int\rho=1 .
+Define continuous operators 
+
+ A : 𝒮 ( D × Y ) ⟶ 𝒮 ( D × Y ¯ ) , A ϕ ( b , y ¯ ) = ∫ ℝ ϕ ( b , t , y ¯ ) d t , \displaystyle A:\mathcal{S}(D\times Y)\longrightarrow\mathcal{S}(D\times\overline{Y}),\qquad A\phi(b,\bar{y})=\int_{\mathbb{R}}\phi(b,t,\bar{y})\,dt, 
+
+ j : 𝒮 ( D × Y ¯ ) ⟶ 𝒮 ( D × Y ) , j ψ ( b , t , y ¯ ) = ρ ( t ) ψ ( b , y ¯ ) , \displaystyle j:\mathcal{S}(D\times\overline{Y})\longrightarrow\mathcal{S}(D\times Y),\qquad j\psi(b,t,\bar{y})=\rho(t)\psi(b,\bar{y}), 
+
+ h : 𝒮 ( D × Y ) ⟶ 𝒮 ( D × Y ) , h ϕ ( b , t , y ¯ ) = ∫ − ∞ t ( ϕ ( b , s , y ¯ ) − ρ ( s ) A ϕ ( b , y ¯ ) ) d s . \displaystyle h:\mathcal{S}(D\times Y)\longrightarrow\mathcal{S}(D\times Y),\qquad h\phi(b,t,\bar{y})=\int_{-\infty}^{t}\bigl(\phi(b,s,\bar{y})-\rho(s)A\phi(b,\bar{y})\bigr)\,ds. 
+
+ Since the operators act only in the t t variable, their transposes preserve base support in K K and restrict to 
+
+ A ′ : 𝒯 K ( Y ¯ ) ⟶ 𝒯 K ( Y ) , j ′ : 𝒯 K ( Y ) ⟶ 𝒯 K ( Y ¯ ) , h ′ : 𝒯 K ( Y ) ⟶ 𝒯 K ( Y ) . \displaystyle A^{\prime}:\mathcal{T}_{K}(\overline{Y})\longrightarrow\mathcal{T}_{K}(Y),j^{\prime}:\mathcal{T}_{K}(Y)\longrightarrow\mathcal{T}_{K}(\overline{Y}),h^{\prime}:\mathcal{T}_{K}(Y)\longrightarrow\mathcal{T}_{K}(Y). 
+
+ The identities A j = 1 , A ∂ t = 0 , ∂ t h = 1 − j A , h ∂ t = 1 Aj=1,\ A\partial_{t}=0,\ \partial_{t}h=1-jA,\ h\partial_{t}=1 give 
+
+ j ′ A ′ = 1 , ∂ t ′ A ′ = 0 , ∂ t ′ h ′ = 1 , h ′ ∂ t ′ = 1 − A ′ j ′ . j^{\prime}A^{\prime}=1,\qquad\partial_{t}^{\prime}A^{\prime}=0,\qquad\partial_{t}^{\prime}h^{\prime}=1,\qquad h^{\prime}\partial_{t}^{\prime}=1-A^{\prime}j^{\prime}. 
+
+ Thus ∂ t ′ : 𝒯 K ​ ( Y ) → 𝒯 K ​ ( Y ) \partial_{t}^{\prime}:\mathcal{T}_{K}(Y)\to\mathcal{T}_{K}(Y) is surjective, A ′ A^{\prime} is injective, and ker ( ∂ t ′ : 𝒯 K ( Y ) → 𝒯 K ( Y ) ) = A ′ 𝒯 K ( Y ¯ ) \ker\bigl(\partial_{t}^{\prime}:\mathcal{T}_{K}(Y)\to\mathcal{T}_{K}(Y)\bigr)=A^{\prime}\mathcal{T}_{K}(\overline{Y}) .
+For 𝒫 K \mathcal{P}_{K} , use R ​ ( Y ) = R ​ ( Y ¯ ) ​ [ t ] R(Y)=R(\overline{Y})[t] .
+It follows that ∂ t ′ : 𝒫 K ​ ( Y ) → 𝒫 K ​ ( Y ) \partial_{t}^{\prime}:\mathcal{P}_{K}(Y)\to\mathcal{P}_{K}(Y) is also surjective, with kernel A ′ ​ 𝒫 K ​ ( Y ¯ ) A^{\prime}\mathcal{P}_{K}(\overline{Y}) .
+Since 𝔠 \mathfrak{c} is one-dimensional and its Chevalley–Eilenberg differential is ∂ t ′ \partial_{t}^{\prime} , we obtain 
+
+ H b ​ ( 𝔠 , 𝒯 K ​ ( Y ) ) = { 𝒯 K ​ ( Y ¯ ) , b = 0 , 0 , b > 0 , H^{b}(\mathfrak{c},\mathcal{T}_{K}(Y))=\begin{cases}\mathcal{T}_{K}(\overline{Y}),&b=0,\\
+0,&b>0,\end{cases} 
+
+ and likewise for 𝒫 K \mathcal{P}_{K} , compatibly with inclusion.
+The degree-zero identification by A ′ A^{\prime} is N 1 / C N_{1}/C -equivariant, hence induction for ( N 1 / C , C ​ H 1 / C ) (N_{1}/C,CH_{1}/C) identifies the E 2 E_{2} pages, and the spectral sequences prove the comparison.
+This completes the proof.
+∎ 
+
+ 5. Proof of the comparison theorem 
+
+ For π ∈ CW G \pi\in\mathrm{CW}_{G} , recall that 
+
+ CJ U ∞ ​ ( π ) = lim ← k ≥ 1 ⁡ π / 𝔲 k ​ π ¯ , q π : π → CJ U ∞ ​ ( π ) , v ↦ ( v + 𝔲 k ​ π ¯ ) k ≥ 1 . \mathrm{CJ}^{\infty}_{U}(\pi)=\varprojlim_{k\geq 1}\pi/\overline{\mathfrak{u}^{k}\pi},\qquad q_{\pi}:\pi\to\mathrm{CJ}^{\infty}_{U}(\pi),\ v\mapsto\bigl(v+\overline{\mathfrak{u}^{k}\pi}\bigr)_{k\geq 1}. 
+
+ Every continuous linear functional on this inverse limit factors through a finite-level quotient, giving the identification 
+
+ (5.1) 
+
+ ( CJ U ∞ ​ ( π ) ) ′ = ⋃ k ≥ 1 ( π / 𝔲 k ​ π ¯ ) ′ = ( π ′ ) [ 𝔲 ] . (\mathrm{CJ}^{\infty}_{U}(\pi))^{\prime}=\bigcup_{k\geq 1}(\pi/\overline{\mathfrak{u}^{k}\pi})^{\prime}=(\pi^{\prime})^{[\mathfrak{u}]}. 
+
+ Under this identification, the transpose q π ′ q_{\pi}^{\prime} is the inclusion ( π ′ ) [ 𝔲 ] ↪ π ′ (\pi^{\prime})^{[\mathfrak{u}]}\hookrightarrow\pi^{\prime} . 
+
+ Theorem 5.1 . 
+
+ For every Casselman–Wallach representation π \pi of G G , the quotient map q π q_{\pi} induces topological isomorphisms 
+
+ (5.2) 
+
+ H i ​ ( 𝔲 , π ) → ∼ H i ​ ( 𝔲 , CJ U ∞ ​ ( π ) ) , i ≥ 0 . H_{i}(\mathfrak{u},\pi)\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\mathrm{CJ}^{\infty}_{U}(\pi)),\qquad i\geq 0. 
+
+ Lemma 5.2 . 
+
+ Let f : C ∙ → D ∙ f:C_{\bullet}\to D_{\bullet} be a continuous map of bounded complexes of Fréchet spaces. 
+
+ (1) 
+
+ If the transpose f ′ : D ∙ ′ → C ∙ ′ f^{\prime}:D_{\bullet}^{\prime}\to C_{\bullet}^{\prime} is a quasi-isomorphism, then f f is a quasi-isomorphism of the underlying complexes of vector spaces. 
+
+ (2) 
+
+ If f f is a quasi-isomorphism of the underlying complexes and the homology of D ∙ D_{\bullet} is Hausdorff, then the homology of C ∙ C_{\bullet} is Hausdorff and the induced isomorphisms are topological. 
+
+ Proof. 
+
+ For (1), let ( K ∙ , d ) = Cone ⁡ ( f ) (K_{\bullet},d)=\operatorname{Cone}(f) .
+Its dual is exact, so im ⁡ d i ′ = ker ⁡ d i + 1 ′ \operatorname{im}d_{i}^{\prime}=\ker d_{i+1}^{\prime} is weak-* closed.
+By the closed range theorem for Fréchet spaces, every d i d_{i} has closed image.
+Taking preannihilators and using Hahn–Banach gives 
+
+ im d i + 1 = ⟂ ker d i + 1 ′ = ⟂ im d i ′ = ker d i . \operatorname{im}d_{i+1}={}^{\perp}\ker d_{i+1}^{\prime}={}^{\perp}\operatorname{im}d_{i}^{\prime}=\ker d_{i}. 
+
+ Thus K ∙ K_{\bullet} is exact and f f is a quasi-isomorphism. 
+
+ For (2), put Z i ​ ( C ) = ker ⁡ d i C Z_{i}(C)=\ker d_{i}^{C} and B i ​ ( C ) = im ⁡ d i + 1 C B_{i}(C)=\operatorname{im}d_{i+1}^{C} .
+The continuous map Z i ​ ( C ) → H i ​ ( D ∙ ) Z_{i}(C)\to H_{i}(D_{\bullet}) induced by f f has kernel B i ​ ( C ) B_{i}(C) , because H i ​ ( f ) H_{i}(f) is injective.
+Hence B i ​ ( C ) B_{i}(C) is closed in Z i ​ ( C ) Z_{i}(C) , and therefore in C i C_{i} , since Z i ​ ( C ) Z_{i}(C) is closed.
+Both H i ​ ( C ∙ ) H_{i}(C_{\bullet}) and H i ​ ( D ∙ ) H_{i}(D_{\bullet}) are consequently Fréchet spaces.
+The map H i ​ ( f ) H_{i}(f) is a continuous bijection by hypothesis, so the open mapping theorem makes it a topological isomorphism.
+∎ 
+
+ Every finite-dimensional smooth P P -module F F admits a finite P P -stable filtration whose successive quotients have the form σ M ⊗ e λ \sigma_{M}\otimes e^{\lambda} , with N N acting trivially.
+Smooth induction gives strict exact sequences of Casselman–Wallach representations, which remain strictly exact after applying CJ U ∞ \mathrm{CJ}^{\infty}_{U} by [ CWYZ26 , Theorem 14.3] . 
+
+ Taking continuous duals and using ( 5.1 ), induction along the filtration extends the comparison for the full dual J ′ J^{\prime} in Theorem  3.1 to J = Ind P G ​ F J=\operatorname{Ind}_{P}^{G}F .
+Applying parts (1) and (2) of Lemma  5.2 , with the target homology Hausdorff by ( 2.9 ), gives the following corollary. 
+
+ Corollary 5.3 . 
+
+ Let F F be a finite-dimensional smooth representation of the fixed minimal parabolic subgroup P P , and put J = Ind P G ​ F J=\operatorname{Ind}_{P}^{G}F .
+Then q J q_{J} induces topological isomorphisms 
+
+ H i ​ ( 𝔲 , J ) → ∼ H i ​ ( 𝔲 , CJ U ∞ ​ ( J ) ) , i ≥ 0 . H_{i}(\mathfrak{u},J)\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\mathrm{CJ}^{\infty}_{U}(J)),\qquad i\geq 0. 
+
+ Proof of Theorem  5.1 . 
+
+ Casselman’s embedding theorem gives a closed embedding of every Casselman–Wallach representation into Ind P G ​ F \operatorname{Ind}_{P}^{G}F for a finite-dimensional smooth P P -representation F F .
+Applying it successively to the Casselman–Wallach cokernels gives a strict coresolution 
+
+ 0 ⟶ π ⟶ J 0 ⟶ J 1 ⟶ ⋯ , J p = Ind P G ​ F p ; 0\longrightarrow\pi\longrightarrow J^{0}\longrightarrow J^{1}\longrightarrow\cdots,\qquad J^{p}=\operatorname{Ind}_{P}^{G}F^{p}; 
+
+ see [ Wal88 , Proposition 4.2.3] and [ HT98 , Proposition 3] .
+By [ CWYZ26 , Theorem 14.3] , strict exactness of CJ U ∞ \mathrm{CJ}^{\infty}_{U} gives a strict coresolution of CJ U ∞ ​ ( π ) \mathrm{CJ}^{\infty}_{U}(\pi) by CJ U ∞ ​ ( J p ) \mathrm{CJ}^{\infty}_{U}(J^{p}) . 
+
+ Form the two double complexes with terms 
+
+ J p ⊗ ⋀ q 𝔲 , CJ U ∞ ​ ( J p ) ⊗ ⋀ q 𝔲 , p ≥ 0 , 0 ≤ q ≤ dim 𝔲 . J^{p}\otimes\bigwedge^{q}\mathfrak{u},\qquad\mathrm{CJ}^{\infty}_{U}(J^{p})\otimes\bigwedge^{q}\mathfrak{u},\qquad p\geq 0,\quad 0\leq q\leq\dim\mathfrak{u}. 
+
+ Use total homological degree q − p q-p .
+Since q q ranges over a finite interval, each total degree has only finitely many terms, so the two spectral sequences converge.
+The maps q J p q_{J^{p}} give a morphism of double complexes.
+The coresolutions identify the total homology with the homology of π \pi and CJ U ∞ ​ ( π ) \mathrm{CJ}^{\infty}_{U}(\pi) , respectively.
+By Corollary  5.3 , the induced maps on column homology are isomorphisms.
+Spectral-sequence comparison therefore gives 
+
+ (5.3) 
+
+ H i ​ ( 𝔲 , π ) ≃ H i ​ ( 𝔲 , CJ U ∞ ​ ( π ) ) . H_{i}(\mathfrak{u},\pi)\simeq H_{i}(\mathfrak{u},\mathrm{CJ}^{\infty}_{U}(\pi)). 
+
+ This is the map induced by the continuous chain map C ∙ ​ ( 𝔲 , q π ) C_{\bullet}(\mathfrak{u},q_{\pi}) .
+Its target is Casselman–Wallach, and hence Hausdorff, by ( 2.9 ).
+Part (2) of Lemma  5.2 therefore shows that ( 5.3 ) is a topological isomorphism and that the source homology is Hausdorff.
+In particular, the differentials of C ∙ ​ ( 𝔲 , π ) C_{\bullet}(\mathfrak{u},\pi) have closed images.
+∎ 
+
+ Proof of Theorem  1.1 . 
+
+ Corollary  2.7 and Theorem  5.1 give natural topological L L -equivariant isomorphisms 
+
+ (5.4) 
+
+ H i ​ ( 𝔲 , π K ) ∞ → ∼ H i ​ ( 𝔲 , CJ U ∞ ​ ( π ) ) ← ∼ H i ​ ( 𝔲 , π ) , H_{i}(\mathfrak{u},\pi_{K})^{\infty}\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\mathrm{CJ}^{\infty}_{U}(\pi))\xleftarrow{\ \sim\ }H_{i}(\mathfrak{u},\pi), 
+
+ and the composition extends the map induced by π K ↪ π \pi_{K}\hookrightarrow\pi .
+Theorem  5.1 also gives closed images for the differentials of C ∙ ​ ( 𝔲 , π ) C_{\bullet}(\mathfrak{u},\pi) .
+∎ 
+
+ Proof of Corollary  1.2 . 
+
+ Put d = dim ℂ 𝔲 d=\dim_{\mathbb{C}}\mathfrak{u} and D = ( ⋀ d 𝔲 ) ∗ D=(\bigwedge^{d}\mathfrak{u})^{*} .
+Since 𝔲 \mathfrak{u} is nilpotent, 𝔲 \mathfrak{u} acts trivially on D D .
+For W = π K W=\pi_{K} or π \pi , we have a natural isomorphism of complexes 
+
+ C ∙ ( 𝔲 , W ) ≃ C d − ∙ ( 𝔲 , W ) ⊗ D . C^{\bullet}(\mathfrak{u},W)\simeq C_{d-\bullet}(\mathfrak{u},W)\otimes D. 
+
+ It is ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -equivariant for W = π K W=\pi_{K} and L L -equivariant for W = π W=\pi .
+In the latter case it is a homeomorphism in each degree, hence also for the induced quotient topologies on cohomology. 
+
+ The cohomological comparison map in degree i i identifies with the homological comparison map in degree d − i d-i tensored with id D \mathrm{id}_{D} , hence is a topological L L -isomorphism by Theorem  1.1 .
+The same isomorphism of complexes transfers closed images to the cochain complex.
+∎ 
+
+ 6. Finite-dimensional coefficients and closedness 
+
+ We first extend comparison to finite-dimensional coefficients and deduce Corollaries  1.3 and  1.4 .
+For Corollary  1.5 , we first establish closed differential images and Casselman–Wallach homology on the smooth Bruhat pieces. 
+
+ 6.1. Finite-dimensional coefficients 
+
+ We use the following elementary closed-image argument. 
+
+ Lemma 6.1 . 
+
+ Let 0 → A ∙ → B ∙ → C ∙ → 0 0\to A_{\bullet}\to B_{\bullet}\to C_{\bullet}\to 0 be a degreewise strict exact sequence of bounded complexes of smooth moderate-growth Fréchet L L -representations.
+If the differentials of A ∙ A_{\bullet} and C ∙ C_{\bullet} have closed images and their homology belongs to CW L \mathrm{CW}_{L} , the same holds for B ∙ B_{\bullet} . 
+
+ Proof. 
+
+ The connecting maps δ i : H i ​ ( C ∙ ) → H i − 1 ​ ( A ∙ ) \delta_{i}:H_{i}(C_{\bullet})\to H_{i-1}(A_{\bullet}) are continuous by the open mapping theorem.
+They are therefore morphisms in CW L \mathrm{CW}_{L} and have closed images. 
+
+ Write Z i ​ ( A ) = ker ⁡ d i A Z_{i}(A)=\ker d_{i}^{A} , and similarly for B B .
+The space 
+
+ K i = ker ⁡ ( Z i ​ ( B ) → H i ​ ( C ∙ ) ) = Z i ​ ( A ) + d ​ B i + 1 K_{i}=\ker\bigl(Z_{i}(B)\to H_{i}(C_{\bullet})\bigr)=Z_{i}(A)+dB_{i+1} 
+
+ is closed in B i B_{i} .
+The continuous surjection 
+
+ Z i ​ ( A ) ⊕ B i + 1 ⟶ K i , ( a , b ) ⟼ a + d ​ b Z_{i}(A)\oplus B_{i+1}\longrightarrow K_{i},\qquad(a,b)\longmapsto a+db 
+
+ is open.
+The inverse image of d ​ B i + 1 dB_{i+1} is W i ⊕ B i + 1 W_{i}\oplus B_{i+1} , where W i W_{i} is the inverse image of im ⁡ δ i + 1 \operatorname{im}\delta_{i+1} under Z i ​ ( A ) → H i ​ ( A ∙ ) Z_{i}(A)\to H_{i}(A_{\bullet}) .
+Thus W i W_{i} is closed, and hence d ​ B i + 1 dB_{i+1} is closed in K i K_{i} and in B i B_{i} . 
+
+ The homology long exact sequence and the open mapping theorem now give a strict exact sequence 
+
+ 0 ⟶ coker ⁡ δ i + 1 ⟶ H i ​ ( B ∙ ) ⟶ ker ⁡ δ i ⟶ 0 . 0\longrightarrow\operatorname{coker}\delta_{i+1}\longrightarrow H_{i}(B_{\bullet})\longrightarrow\ker\delta_{i}\longrightarrow 0. 
+
+ Its middle term is a smooth moderate-growth Fréchet representation, and its K L K_{L} -finite vectors form an extension of Harish–Chandra modules.
+Consequently H i ​ ( B ∙ ) H_{i}(B_{\bullet}) belongs to CW L \mathrm{CW}_{L} .
+∎ 
+
+ Proposition 6.2 . 
+
+ Let F F be a finite-dimensional algebraic Q Q -module and let π ∈ CW G \pi\in\mathrm{CW}_{G} .
+For every i ≥ 0 i\geq 0 , H i ​ ( 𝔲 , F ⊗ π K ) H_{i}(\mathfrak{u},F\otimes\pi_{K}) is Harish–Chandra, and inclusion induces a topological L L -isomorphism 
+
+ (6.1) 
+
+ H i ​ ( 𝔲 , F ⊗ π K ) ∞ → ∼ H i ​ ( 𝔲 , F ⊗ π ) , H_{i}(\mathfrak{u},F\otimes\pi_{K})^{\infty}\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},F\otimes\pi), 
+
+ natural in F F and π \pi .
+The smooth complex has closed differential images and Casselman–Wallach homology.
+The corresponding assertions also hold for cohomology. 
+
+ More generally, if M M is a smooth moderate-growth Fréchet ( 𝔲 , L ) (\mathfrak{u},L) -module whose Chevalley–Eilenberg complex has closed differential images and Casselman–Wallach homology, these properties also hold for F ⊗ M F\otimes M . 
+
+ Proof. 
+
+ Since U U is unipotent, F F has a finite L L -stable filtration 
+
+ F ⊃ I 𝔲 ​ F ⊃ ⋯ ⊃ I 𝔲 s ​ F = 0 F\supset I_{\mathfrak{u}}F\supset\cdots\supset I_{\mathfrak{u}}^{s}F=0 
+
+ whose successive quotients have trivial 𝔲 \mathfrak{u} -action.
+For such a quotient A A , one has 
+
+ C ∙ ​ ( 𝔲 , A ⊗ M ) = A ⊗ C ∙ ​ ( 𝔲 , M ) . C_{\bullet}(\mathfrak{u},A\otimes M)=A\otimes C_{\bullet}(\mathfrak{u},M). 
+
+ Lemma  6.1 , applied along this filtration, shows that C ∙ ​ ( 𝔲 , F ⊗ M ) C_{\bullet}(\mathfrak{u},F\otimes M) has closed differential images and Casselman–Wallach homology.
+Taking M = π M=\pi , for which Theorem  1.1 supplies the hypotheses, gives the same conclusions for C ∙ ​ ( 𝔲 , F ⊗ π ) C_{\bullet}(\mathfrak{u},F\otimes\pi) . 
+
+ On the algebraic side, for each successive quotient A A one has 
+
+ H i ​ ( 𝔲 , A ⊗ π K ) = A ⊗ H i ​ ( 𝔲 , π K ) , H_{i}(\mathfrak{u},A\otimes\pi_{K})=A\otimes H_{i}(\mathfrak{u},\pi_{K}), 
+
+ which is Harish–Chandra by Theorem  1.1 , so H i ​ ( 𝔲 , F ⊗ π K ) H_{i}(\mathfrak{u},F\otimes\pi_{K}) is also Harish–Chandra. 
+
+ The inclusion induces an ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -equivariant map 
+
+ H i ​ ( 𝔲 , F ⊗ π K ) ⟶ H i ​ ( 𝔲 , F ⊗ π ) . H_{i}(\mathfrak{u},F\otimes\pi_{K})\longrightarrow H_{i}(\mathfrak{u},F\otimes\pi). 
+
+ Its source is now Harish–Chandra and its target Casselman–Wallach, so it extends uniquely to a continuous L L -map from the globalization of the source. 
+
+ For each successive quotient A A , this extension is an isomorphism by Theorem  1.1 tensored with A A .
+Exactness of globalization allows us to compare the two homology long exact sequences along the filtration; the five lemma then gives ( 6.1 ).
+Naturality of inclusion and uniqueness of extension give naturality in F F and π \pi . 
+
+ The cohomological assertions follow from the duality argument in the proof of Corollary  1.2 .
+∎ 
+
+ Equip F k F_{k} with (left) adjoint action of L L .
+Regard F k F_{k} first as a right 𝒰 \mathscr{U} -module, and write F k − F_{k}^{-} for the left 𝔲 \mathfrak{u} -module with action X ⋅ a = − a ​ X X\cdot a=-aX .
+These actions make F k − F_{k}^{-} a finite-dimensional algebraic (left) Q Q -module. 
+
+ For a left 𝒰 \mathscr{U} -module V V , the standard Chevalley–Eilenberg resolution computes Tor i 𝒰 ⁡ ( F k , V ) \operatorname{Tor}_{i}^{\mathscr{U}}(F_{k},V) by 
+
+ (6.2) 
+
+ C ∙ ( F k , V ) := C ∙ ( 𝔲 , F k − ⊗ V ) , X ( a ⊗ v ) = − a X ⊗ v + a ⊗ X v . C_{\bullet}(F_{k},V):=C_{\bullet}(\mathfrak{u},F_{k}^{-}\otimes V),\qquad X(a\otimes v)=-aX\otimes v+a\otimes Xv. 
+
+ In degree zero, the map v ↦ [ 1 ⊗ v ] v\mapsto[1\otimes v] induces the algebraic identification 
+
+ (6.3) 
+
+ H 0 ​ ( C ∙ ​ ( F k , V ) ) = F k ⊗ 𝒰 V ≃ V / I 𝔲 k ​ V . H_{0}(C_{\bullet}(F_{k},V))=F_{k}\otimes_{\mathscr{U}}V\simeq V/I_{\mathfrak{u}}^{k}V. 
+
+ For topological V V , the homology of this complex carries its quotient topology. 
+
+ For Ext, regard F k F_{k} as a left regular quotient and give its dual F k ∨ F_{k}^{\vee} the contragredient L L -action and the 𝔲 \mathfrak{u} -action ( X ​ λ ) ​ ( a ) = − λ ​ ( X ​ a ) (X\lambda)(a)=-\lambda(Xa) .
+Then 
+
+ Hom ℂ ⁡ ( F k , V ) = F k ∨ ⊗ V , ( X ​ f ) ​ ( a ) = X ​ f ​ ( a ) − f ⁡ ( X ​ a ) . \operatorname{Hom}_{\mathbb{C}}(F_{k},V)=F_{k}^{\vee}\otimes V,\qquad(Xf)(a)=Xf(a)-f(Xa). 
+
+ The standard resolution computes Ext 𝒰 ∙ ⁡ ( F k , V ) \operatorname{Ext}_{\mathscr{U}}^{\bullet}(F_{k},V) by C ∙ ​ ( 𝔲 , F k ∨ ⊗ V ) C^{\bullet}(\mathfrak{u},F_{k}^{\vee}\otimes V) .
+On the smooth side we use its cohomology quotient topologies. 
+
+ Proof of Corollary  1.3 . 
+
+ For Tor, apply Proposition  6.2 with F = F k − F=F_{k}^{-} .
+Naturality gives compatibility from level k + 1 k+1 to k k .
+For Ext, apply the cohomological assertion of the same proposition to F k ∨ F_{k}^{\vee} .
+The coefficient maps are the dual injections F k ∨ ↪ F k + 1 ∨ F_{k}^{\vee}\hookrightarrow F_{k+1}^{\vee} , giving compatibility from level k k to k + 1 k+1 .
+∎ 
+
+ Proof of Corollary  1.4 . 
+
+ Take F = ⋀ j 𝔲 F=\bigwedge^{j}\mathfrak{u} or F = ( ⋀ j 𝔲 ) ∗ F=(\bigwedge^{j}\mathfrak{u})^{*} .
+Proposition  6.2 applied to F k − ⊗ F F_{k}^{-}\otimes F shows that H 0 ​ ( 𝔲 , F k − ⊗ F ⊗ π ) H_{0}(\mathfrak{u},F_{k}^{-}\otimes F\otimes\pi) is Hausdorff.
+By ( 6.3 ), the continuous map 
+
+ F ⊗ π ⟶ H 0 ​ ( 𝔲 , F k − ⊗ F ⊗ π ) , m ⟼ [ 1 ⊗ m ] , F\otimes\pi\longrightarrow H_{0}(\mathfrak{u},F_{k}^{-}\otimes F\otimes\pi),\qquad m\longmapsto[1\otimes m], 
+
+ has kernel 𝔲 k ​ ( F ⊗ π ) \mathfrak{u}^{k}(F\otimes\pi) , which is therefore closed.
+∎ 
+
+ 6.2. Smooth Bruhat pieces 
+
+ Retain J J , Z j Z_{j} , and J j J_{j} from Corollary  1.5 .
+The spaces J j J_{j} are closed ( 𝔮 , L ) (\mathfrak{q},L) -submodules of J J .
+The annihilator of J j J_{j} in J ′ J^{\prime} is the support space I j I_{j} of Section  3 , so 
+
+ J j ′ = J ′ / I j , ( J j − 1 / J j ) ′ = I j / I j − 1 . J_{j}^{\prime}=J^{\prime}/I_{j},\qquad(J_{j-1}/J_{j})^{\prime}=I_{j}/I_{j-1}. 
+
+ Proof of Corollary  1.5 . 
+
+ Put V = CJ U ​ ( J K ) V=\mathrm{CJ}_{U}(J_{K}) and 𝒥 = CJ U ∞ ​ ( J ) \mathcal{J}=\mathrm{CJ}^{\infty}_{U}(J) .
+Let q J : J → 𝒥 q_{J}:J\to\mathcal{J} be the canonical map, and put 𝒥 j = q J ​ ( J j ) ¯ \mathcal{J}_{j}=\overline{q_{J}(J_{j})} , a closed ( 𝔮 , L ) (\mathfrak{q},L) -submodule of 𝒥 \mathcal{J} .
+Corollary  2.7 identifies 𝒥 \mathcal{J} with V ^ \widehat{V} .
+Put V j = 𝒥 j ∩ V fin V_{j}=\mathcal{J}_{j}\cap V_{\mathrm{fin}} . 
+
+ Lemma  2.8 shows that V j V_{j} and V j − 1 / V j V_{j-1}/V_{j} are finitely generated over 𝒰 ⁡ ( 𝔮 ) \mathcal{U}(\mathfrak{q}) , have Harish–Chandra weight spaces, and satisfy 
+
+ 𝒥 j ≃ ∏ α ( ( V j ) α ) ∞ , 𝒥 j − 1 / 𝒥 j ≃ ∏ α ( ( V j − 1 / V j ) α ) ∞ . \mathcal{J}_{j}\simeq\prod_{\alpha}((V_{j})_{\alpha})^{\infty},\qquad\mathcal{J}_{j-1}/\mathcal{J}_{j}\simeq\prod_{\alpha}((V_{j-1}/V_{j})_{\alpha})^{\infty}. 
+
+ Applying Remark  2.6 to M = V j M=V_{j} and M = V j − 1 / V j M=V_{j-1}/V_{j} gives closed differential images and Casselman–Wallach homology for 𝒥 j \mathcal{J}_{j} and 𝒥 j − 1 / 𝒥 j \mathcal{J}_{j-1}/\mathcal{J}_{j} . 
+
+ To transfer these properties to the original spaces, we claim that the canonical maps induced by q J q_{J} give topological L L -isomorphisms 
+
+ (6.4) 
+
+ H i ​ ( 𝔲 , J j ) → ∼ H i ​ ( 𝔲 , 𝒥 j ) , H i ​ ( 𝔲 , J j − 1 / J j ) → ∼ H i ​ ( 𝔲 , 𝒥 j − 1 / 𝒥 j ) ( i ≥ 0 ) . \begin{aligned} H_{i}(\mathfrak{u},J_{j})\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\mathcal{J}_{j}),\ H_{i}(\mathfrak{u},J_{j-1}/J_{j})\xrightarrow{\ \sim\ }H_{i}(\mathfrak{u},\mathcal{J}_{j-1}/\mathcal{J}_{j})\end{aligned}\qquad(i\geq 0). 
+
+ Write Γ ​ D = D [ 𝔲 ] \Gamma D=D^{[\mathfrak{u}]} .
+Under 𝒥 ′ = Γ ​ J ′ \mathcal{J}^{\prime}=\Gamma J^{\prime} from ( 5.1 ), the annihilator of 𝒥 j \mathcal{J}_{j} is Γ ​ I j \Gamma I_{j} .
+The generalized-invariant exact sequences established in the proof of Theorem  3.1 therefore give natural identifications of modules 
+
+ 𝒥 j ′ ≃ Γ ⁡ ( J j ′ ) , ( 𝒥 j − 1 / 𝒥 j ) ′ ≃ Γ ⁡ ( ( J j − 1 / J j ) ′ ) . \mathcal{J}_{j}^{\prime}\simeq\Gamma(J_{j}^{\prime}),\qquad(\mathcal{J}_{j-1}/\mathcal{J}_{j})^{\prime}\simeq\Gamma\bigl((J_{j-1}/J_{j})^{\prime}\bigr). 
+
+ The transposes of the canonical maps are consequently the inclusions Γ ​ D ↪ D \Gamma D\hookrightarrow D for D = J ′ / I j D=J^{\prime}/I_{j} and D = I j / I j − 1 D=I_{j}/I_{j-1} .
+Theorem  3.1 shows that they induce isomorphisms on 𝔲 \mathfrak{u} -cohomology. 
+
+ Since the target homology is Hausdorff, Lemma  5.2 gives ( 6.4 ) and closed differential images for the source complexes.
+Their homology is therefore Casselman–Wallach as well. 
+
+ To prove that 𝔲 k ​ M \mathfrak{u}^{k}M is closed in M M , apply the smooth assertion of Proposition  6.2 to M M and F k − F_{k}^{-} .
+The resulting space H 0 ​ ( 𝔲 , F k − ⊗ M ) H_{0}(\mathfrak{u},F_{k}^{-}\otimes M) is Casselman–Wallach, hence Hausdorff.
+The continuous map M → H 0 ​ ( 𝔲 , F k − ⊗ M ) M\to H_{0}(\mathfrak{u},F_{k}^{-}\otimes M) , m ↦ [ 1 ⊗ m ] m\mapsto[1\otimes m] , has kernel 𝔲 k ​ M \mathfrak{u}^{k}M by ( 6.3 ).
+Thus 𝔲 k ​ M \mathfrak{u}^{k}M is closed.
+∎ 
+
+ References 
+
+ [Abe12] 
+
+N. Abe, Generalized Jacquet modules of parabolically induced representations , Publ. Res. Inst. Math. Sci. 48 (2012), no. 2, 419–473.
+
+ [AG08] 
+
+A. Aizenbud and D. Gourevitch, Schwartz functions on Nash manifolds , Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp.
+
+ [BT65] 
+
+A. Borel and J. Tits, Groupes réductifs , Publ. Math. Inst. Hautes Études Sci. 27 (1965), 55–151.
+
+ [Cas89] 
+
+W. Casselman, Canonical extensions of Harish–Chandra modules to representations of G G , Canad. J. Math. 41 (1989), no. 3, 385–438.
+
+ [CHM00] 
+
+W. Casselman, H. Hecht, and D. Miličić, Bruhat filtrations and Whittaker vectors for real groups , The Mathematical Legacy of Harish–Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, 151–190.
+
+ [CO78] 
+
+W. Casselman and M. S. Osborne, The restriction of admissible representations to 𝔫 \mathfrak{n} , Math. Ann. 233 (1978), no. 3, 193–198.
+
+ [CWYZ26] 
+
+K. Y. Chan, K. Wu, J. Yu, and H. Zhang, Stability of the smooth Casselman–Jacquet functor , preprint, 2026, arXiv:2606.06243v2 .
+
+ [CS21] 
+
+Y. Chen and B. Sun, Schwartz homologies of representations of almost linear Nash groups , J. Funct. Anal. 280 (2021), no. 7, Art. ID 108817, 50 pp.
+
+ [CG90] 
+
+L. J. Corwin and F. P. Greenleaf, Representations of Nilpotent Lie Groups and Their Applications. Part I: Basic Theory and Examples , Cambridge Studies in Advanced Mathematics, vol. 18, Cambridge University Press, Cambridge, 1990.
+
+ [HS83] 
+
+H. Hecht and W. Schmid, Characters, asymptotics and 𝔫 \mathfrak{n} -homology of Harish–Chandra modules , Acta Math. 151 (1983), 49–151.
+
+ [HT98] 
+
+H. Hecht and J. Taylor, A remark on Casselman’s comparison theorem , Geometry and Representation Theory of Real and p p -adic Groups (Córdoba, 1995), Progr. Math., vol. 158, Birkhäuser, Boston, MA, 1998, 139–146.
+
+ [LLY21] 
+
+N. Li, G. Liu, and J. Yu, A proof of Casselman’s comparison theorem , Represent. Theory 25 (2021), 994–1020.
+
+ [NVO79] 
+
+C. Năstăsescu and F. Van Oystaeyen, Graded and Filtered Rings and Modules , Lecture Notes in Math., vol. 758, Springer, Berlin, 1979.
+
+ [SW82] 
+
+J. T. Stafford and N. R. Wallach, The restriction of admissible modules to parabolic subalgebras , Trans. Amer. Math. Soc. 272 (1982), no. 1, 333–350.
+
+ [Vog08] 
+
+D. A. Vogan, Jr., Unitary representations and complex analysis , Representation Theory and Complex Analysis, Lecture Notes in Math., vol. 1931, Springer, Berlin, 2008, 259–344.
+
+ [Wal88] 
+
+N. R. Wallach, Real Reductive Groups I , Pure Appl. Math., vol. 132, Academic Press, Boston, MA, 1988.
+
+ [Wal92] 
+
+N. R. Wallach, Real Reductive Groups II , Pure Appl. Math., vol. 132-II, Academic Press, Boston, MA, 1992.
+
+ [WY26] 
+
+K. D. Wu and J. Yu, Canonical Bernstein-Zelevinsky Filtration and Casselman’s Comparison Conjecture . Preprint: https://arxiv.org/abs/2606.12288.
+
+ [Xiao26] 
+
+J. Y. Xiao, Equivariant extension of I N I_{N} -finite tempered distributions on real flag varieties , manuscript, 2026.
+
+ [Xue26] 
+
+H. Xue, Casselman–Wallach globalizations via tensor products, and applications to the comparison theorem .
+Preprint.
+
+ Experimental support, please
+ view the build logs 
+ for errors. Generated by
+
+ L
+ A 
+ T
+ E 
+
+ xml 
+
+ .
+
+ Instructions for reporting errors 
+ We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+ support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+ methods listed below: 
+
+ Click the "Report Issue" ( 
+
+ ) button, located in the page header. 
+
+ Tip: You can select the relevant text first, to include it in your report. 
+ Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+ may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+ should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+ all. 
+ Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions . 
+
+ We gratefully acknowledge support from our major funders ,
+ member institutions , ,
+ and all contributors.
+
+ About · 
+ Help · 
+ Contact · 
+ Subscribe · 
+ Copyright · 
+ Privacy · 
+ Accessibility · 
+ Operational Status (opens in new tab) 
+

@@ -1,0 +1,43 @@
+Paper 073's machines (Chapter 91):
+the prompted-examination machine
+[stated] — ASSEMBLE the prompt
+from the subject's name, five
+development examples with their
+answers, and the test question,
+SCORE the four answer tokens'
+probabilities, RETURN the argmax.
+Its named gaps: the model never
+writes an answer, its knowledge
+read off four tokens' relative
+probabilities; and the five
+examples are fixed per subject,
+no state adapting the prompt to
+the question. The
+fine-tune-and-transfer machine
+[stated] — FINETUNE on other
+question-answering datasets, or
+on those plus the table's own
+development and validation sets,
+EVALUATE on the test split
+untuned further, PREDICT by token
+overlap or a trained four-class
+head. Its named gaps: the three
+smallest train on 1,825 of the
+table's own questions, so
+transfer and fine-tuned claims
+share one results table; and no
+state asks which source data
+carried the transfer. The
+contamination-audit machine
+[stated] — COMPUTE each task's
+mean question log-probability
+under the examined model,
+CORRELATE against per-task
+accuracy, READ the sign. Its
+named gaps: the audit reads the
+questions only, never the answers
+or the choices' order; and it
+sees verbatim memorization only.
+Home: 91.1.2; concepts 1.2.875,
+1.2.876, 1.2.881.
+[stated]

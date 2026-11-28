@@ -1,0 +1,107 @@
+# 77.1.5 — Open questions, novelty
+
+Q271, THE VERDICT QUESTION. Cluster
+J's resident (1.2.716) renders a
+verdict — a score against a
+reference the judged object did not
+produce, consumed as reward inside
+the computation. Autoguidance's
+difference (1.2.778) is consumed
+inside the computation too, against
+a reference the judged object did
+not produce — and is held short of
+J at 77.2.2 because it steers and
+does not judge: nothing in it ranks,
+accepts or rejects. The edge is
+written to be crossed: a sampler
+whose guiding difference were
+thresholded into an accept/reject,
+or read out as a reward a training
+loop consumed, would spend the same
+signal as a verdict. Does the
+book's line hold by the signal's
+form — a direction against a score —
+or by its use, and which future
+member of the contrast family first
+forces the book to say?
+
+Q272, THE COMPATIBILITY QUESTION.
+Autoguidance works when the twin's
+degradations match the main model's
+own, and fails entire when they do
+not (1.2.779) — a condition the
+paper establishes by experiment and
+leaves without a measure: nothing
+in the work computes a pairing's
+compatibility before the search that
+prices it, and Section 6 names the
+missing theory outright ('formally
+proving the conditions that allow
+autoguidance to be beneficial').
+Can compatibility be read off the
+two models — from their implied
+densities' disagreement, say —
+cheaply enough to replace the
+search, and would such a measure
+have predicted the synthetic study's
+mismatched pairs in advance?
+
+Q273, THE SEARCH QUESTION. Table 1's
+records are best-of-three optima of
+a roughly 30,000-evaluation grid
+search whose energy (60-150 MWh,
+77.1.3) exceeds the guide's added
+training cost by orders of magnitude
+(77.1.4). The comparison methods
+were searched too — but how much of
+autoguidance's margin over the
+guidance interval is the method, and
+how much is the shape of the space
+searched for it (five parameters,
+two of them the EMA pair, 1.2.783,
+against the interval's one)? Is
+there a reading of the paper's own
+sensitivity figures that prices the
+search's share of the record?
+
+Q274, THE SNAPSHOT QUESTION. The
+paper's practical recipe — an early
+snapshot of a smaller model
+(1.2.777) — presumes the snapshot
+and the finished model were trained
+on the same distribution. Section 6
+notes that production generators are
+trained in successive stages, the
+data changing between them, so
+snapshots may violate exactly that
+assumption. Does autoguidance
+survive staged training — is the
+same-distribution requirement on the
+twin a condition of the method, or
+only of the paper's evidence for it?
+
+NOVELTY BY AUTHOR — Tero Karras:
+True +1 (the house check, 77.1.3),
+False +0, Unknown +12 (the eight
+concepts 1.2.776-1.2.783, and
+Q271-Q274), Fiction +0.
+NOVELTY BY AUTHOR — Miika Aittala:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Tuomas
+Kynkäänniemi: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Jaakko
+Lehtinen: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Timo Aila:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Samuli Laine:
+True +1, False +0, Unknown +12,
+Fiction +0.
+All six authors are new to the book:
+no surname among the six occurs in
+the tracker before this chapter
+(77.1.6), and each vector is drawn
+fresh at 1.5.6.

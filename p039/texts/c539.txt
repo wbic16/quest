@@ -1,0 +1,28 @@
+Concept: localized uncertainty. The
+observation Paper 039 is built on: in a
+long reasoning trace, uncertainty is not
+spread evenly over the tokens. A small
+subset of low-confidence positions
+carries a disproportionate share of the
+errors and of the unnecessary output
+expansion — the trace goes wrong, and
+goes long, at a few identifiable steps,
+while the great majority of steps are
+generated with high confidence and are
+rarely where the damage is done. The
+paper takes the observation from the
+prior literature it cites (entropy- and
+confidence-based studies of reasoning
+traces, its Appendix A.2) and from its
+own trajectory-level analysis: across
+2,880 Qwen3-8B trajectories on AIME 2024,
+the confidence profile separates correct
+from incorrect traces. The methodological
+consequence the paper draws is the one
+its method embodies: an intervention
+budget spent uniformly over the trace is
+mostly spent where nothing is wrong;
+spend it at the low-confidence positions
+(1.2.540) or do not spend it at all.
+Source: Paper 039 (Sections 1, 3.4,
+Appendix A.2).

@@ -1,0 +1,19 @@
+
+
+Concept: an optimal size for a fixed
+document — Paper 031's hypothesis from its
+parameter sweeps. More parameters did not
+help in the matched enwik9 comparisons: at a
+fixed 16K vocabulary the 267M model made
+slightly larger payloads than the 188M at
+both replay windows tried. On enwik8, gains
+ran from 14M to 77M parameters, changed
+little at 163M, and reversed at 336M. The
+author hypothesizes an optimal model size
+for compressing one fixed text — a size the
+payload grows on both sides of. Notably the
+effect is not the total-artifact rule at
+work: an online model's parameters are never
+transferred and cost no bytes, yet the
+larger model still loses. Source: Paper 031.
+NEW in Paper 031.

@@ -1,0 +1,23 @@
+# 1.2.802 — the negative prompt
+
+Classifier-free guidance's reference
+conditioning (1.2.800) need not be
+empty: name a conditioning c̄ to move
+away from, and guidance becomes a
+difference between two named
+conditionings — toward the prompt,
+away from its counter-prompt, in one
+scalar γ. Sanchez et al. (Paper 062)
+spend the device on assistant
+prompts: the negative prompt is set
+to the model's DEFAULT system prompt,
+so the guided quantity is the
+difference the edited prompt makes
+against the default the deployment
+would otherwise have used — guidance
+measuring an edit, not a prompt. The
+same device, with the counter-prompt
+chosen adversarially or carelessly,
+steers away from whatever it names
+with the same indifference (Q286).
+(Paper 062, Chapter 80.)

@@ -1,0 +1,17 @@
+
+Foundation: convex function
+A smooth function f on a Riemannian manifold is
+convex when its Hessian — the symmetric bilinear
+form Hess f (X, Y) = <nabla_X grad f, Y> — is
+positive semidefinite at every point, and strictly
+convex when it is positive definite. A strictly
+convex function has at most one critical point,
+which is then its global minimum; if in addition f
+is proper — its sublevel sets are compact, so f
+grows toward infinity along every escape — the
+minimum exists and the level sets above it are all
+of one topological type, changing only where
+critical points occur. The paper's squared distance
+on an expander is the working example (1.2.376).
+Builds on: Hessian; critical point; level set.
+Source: Paper 027.

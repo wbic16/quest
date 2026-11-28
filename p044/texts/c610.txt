@@ -1,0 +1,20 @@
+Concept: latent-reward weighted voting.
+The paper's simpler selector: sample
+trajectories, decode each one's answer,
+and return the answer carrying the
+greatest total latent reward behind it —
+majority voting with the votes weighted
+by the reward model's scores. It is the
+strongest baseline in every column of
+the main table, beaten only by latent
+thinking optimization itself, and its
+evidential role is the larger one:
+because a bare reweighting of votes
+captures most of the gain, the
+improvement is shown to live in the
+signal (1.2.601) rather than in the
+sampler that spends it. It is the
+control that separates the paper's
+discovery from its machinery. Builds on
+1.2.601. Source: Paper 044, Sections 5-6
+and Table 1.

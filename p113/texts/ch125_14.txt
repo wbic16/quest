@@ -1,0 +1,69 @@
+# 125.1.4 — Caveats, and what would settle the claim
+
+(1) Dimension-free is not yet
+useful at the paper's own
+constants: at α = 0.1, π0 = 1 the
+bound sits at 0.97-1.0 while the
+empirical FDR it prices lies at
+0.09-0.11 (1.2.1201). The theorem
+settles that dependence of this
+shape cannot make BH's FDR grow
+with m; it does not yet give a
+practitioner a number worth
+computing at moderate m, where
+the Benjamini-Yekutieli term of
+the minimum still binds. The
+paper's own grading is the same:
+the closed-form constants are
+'only for demonstration purposes
+but are conservative'.
+
+(2) The class is a distance
+class. The guarantee is bought by
+decay in |i-j|; dependence that
+does not decay with index
+distance — a common factor, an
+equicorrelated block, a grouping
+that grows with m — stands
+outside (1.2.1200), and the
+paper's uniformity over μ is
+uniformity inside that geometry.
+Real test families whose
+correlation is organized by
+something other than index
+distance (pathways, batches,
+pedigrees) are covered only
+after a reindexing that makes
+their correlation decay — which
+the theorem does not provide.
+
+(3) Gaussianity is load-bearing,
+not decorative: the Hermite
+calculus, Plackett's formula and
+the exceedance covariance are
+Gaussian facts. Nothing here
+prices BH under decaying
+dependence of non-Gaussian test
+statistics, and the sharpness of
+the BY logarithm over all joint
+laws is untouched.
+
+(4) The boundary is approached,
+not reached: the class requires
+exponent 1+ε with ε > 0; at
+ε = 0 the question stands open
+(Q486), and with it Lei's
+conjecture for general Gaussian
+dependence.
+
+(5) AI assistance is declared in
+the paper (Claude Opus 5.5
+assisted in developing several of
+the proofs, such as Lemmas 4-6,
+and in editing; the authors
+checked all results and take full
+responsibility). As at Papers 104
+and 105, the filing's answer is
+its two-layer shape: checkable
+joints verified at 125.1.3, the
+rest attributed.

@@ -1,0 +1,25 @@
+Concept: Noncommutative Weierstrass preparation and the
+bad weights — Proposition 2.21 and Corollary 2.22
+An annihilator delta of a generator of X may vanish at
+some weights, and the kernel bound needs an operator
+that vanishes at none. Proposition 2.21, the paper's
+noncommutative Weierstrass preparation: any nonzero
+delta in Z_p[[H_c]][[T]] factors as delta = P eta, with
+P a polynomial in T over Z_p and eta in the same ring
+such that eta(t) is nonzero in Z_p[[H_c]] for every t in
+p Z_p. Corollary 2.22: with E(delta) the set of weights
+s in Z at which P((1 + p^c)^s - 1) = 0 — a finite set,
+the roots of the one polynomial — ker delta and ker eta
+agree on every module of pure weight s outside E(delta).
+The finite exceptional set E of Theorem 1.1 is the union
+of the E(delta_i) over the annihilators of the
+generators. The bad weights are therefore not a property
+of the curve's arithmetic: they are the roots of
+finitely many polynomials the module hands over, which
+is why no member of E is computed anywhere in the paper
+and none needs to be — at the weight s = n of the
+application, all sufficiently large n stand clear of it.
+The preparation is applied to every annihilator before
+any kernel is priced, so under the instrument rule it
+stands as a concept of its own.
+Source: Paper 025. NEW in Paper 025.

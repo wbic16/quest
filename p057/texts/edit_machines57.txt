@@ -1,0 +1,43 @@
+MACHINE — THE CURATION MACHINE
+(Paper 057). Survey the competitions
+and catalog them by difficulty,
+volume, availability, language,
+discipline and years; select against
+the design principles; convert the
+official PDFs by OCR and verify by
+hand; structure each problem as a
+Problem-Solution-Answer triple;
+remove near-duplicates by a small
+mathematics model's embeddings under
+cosine similarity; annotate subfield
+and answer type by hand; compile the
+shared-scenario physics problems
+into progressive units.
+Home: 75.1.2; concepts 1.2.758,
+1.2.759, 1.2.764, 1.2.765, 1.2.766.
+[stated]
+
+MACHINE — THE AUTOMATIC SCORING
+MACHINE (Paper 057). Preprocess the
+ground truth and the model output;
+return true on an exact match;
+compare intervals and tuples
+elementwise; compare numbers within
+the problem's tolerance; normalize
+equations to one side and divide;
+test expressions by simplifying
+their difference toward zero in
+SymPy.
+Home: 75.1.2; concepts 1.2.759,
+1.2.760, 1.2.768. [stated]
+
+MACHINE — THE EVALUATION MACHINE
+(Paper 057). Run each model over the
+open-ended subsets; remove the
+responses never returned; score the
+survivors with the scoring machine;
+combine the subset accuracies as
+micro-averages weighted by problem
+counts.
+Home: 75.1.2; concepts 1.2.757,
+1.2.767. [stated]

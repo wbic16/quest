@@ -1,0 +1,21 @@
+# 1.2.720 — the fine-grained MoE without shared experts
+
+The family's sparse architecture: 128
+small experts, 8 activated per token,
+and — against the previous
+generation's design — no shared expert
+that every token must pass. Whatever
+the design wants universal must
+therefore be duplicated across
+specialists or live in the dense parts
+of the network; routing carries the
+whole load, steadied by a global-batch
+load balancing loss in place of the
+per-sequence kind. The flagship
+activates 22 of its 235 billion
+parameters per token; the small MoE
+activates 3 of 30. Filed as the
+architecture concept; the report's
+activated-count comparisons, and the
+one loose ratio among them, stand at
+71.1.4.

@@ -1,0 +1,31 @@
+
+
+Concept: the making of the target — how
+Paper 034 shrinks the small model its caches
+still need. The run-time steps of a cache
+that are language-shaped — pulling a value
+out of text, sorting a case, rewriting a
+value into a usable form — are done by a
+target model, and the paper asks how small
+that model can be. Its answer is a line of
+three stages. First, gather the records of
+real calls made while caches were built and
+run, keeping only the calls of the run-time
+roles — the target's own calls, the puller's,
+the converter's. Second, grow the set about
+tenfold with made variants: the same call
+shapes carrying new payloads, their answers
+filled in by the source model. Third, train
+a small open model on the whole set, epoch
+by epoch, keeping the best by held-out loss
+and stopping when the loss stops improving.
+By this line a fine-tuned model of one
+billion parameters took the target's place
+from a small frontier model, at a small
+fraction of its price. The line is also the
+paper's ground for calling its caches
+continually trainable: the cache itself
+grows by adding entries, never by
+retraining, and the target is re-made, when
+wanted, from the cache's own logs. Source:
+Paper 034. NEW in Paper 034.

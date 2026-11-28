@@ -1,0 +1,91 @@
+# 124.1.4 — Caveats and limits
+
+F1, AT FULL PROMINENCE.
+Graffiti.pc Conjecture 318: the
+collection proves and formalizes
+the complement-threshold variant
+— max dist_even(v) ≥ |E(Ḡ)| —
+not the conjecture as written on
+the Wall, ≥ |E(G)|. The altered
+hypothesis can hold only for
+near-complete graphs; the stated
+one is a condition on sparse
+graphs. The mathematics is
+correct for the altered statement
+(verified by hand in full by the
+evaluator; the sharpness example
+checks; the finite check of
+419,235 graphs tests the
+complement form). The alteration
+is nowhere disclosed in the
+package, and the ✅ label
+overstates scope. The conjecture
+as stated stands open (Q482).
+The collection's cited source
+PDF link is dead (404,
+2026-11-26); the author's
+maintained listing is the
+retrievable source.
+
+F2 (DOCUMENTATION). Johnson:
+docs/verification.md states "No
+Lean formalization is claimed"
+for Johnson — contradicting the
+README table's ✅, the result
+README, and the guide's own
+Johnson receipt section (30
+strict module compilations,
+1,195 declarations audited).
+Stale text; the mathematics is
+unaffected.
+
+F3 (DOCUMENTATION). Graffiti's
+PROOF.md, "Verification and
+scope," states "no Lean
+formalization or peer review is
+claimed" — stale; the package
+has a complete formalization and
+a ✅ label.
+
+THE HYGIENE CAVEAT. The
+repo-wide hygiene verdict rests
+on two instruments, neither a
+raw full-tree grep: code search
+(whose tokenization missed the
+two local native_decide comment
+mentions) and local full-family
+scans where they ran. The full
+6,513-file Lean tree was not
+fetched file-by-file at netizen
+pace. Q484 carries the raw check.
+
+THE DOC-DEPTH LIMIT. 162 of the
+180 items stand at doc depth:
+package documents, CONTENTS and
+lean-status cross-checked, the
+label↔scope verdict on the face
+of each record. That is the
+depth actually reached; no
+doc-depth item files here as
+three-column verification. Q483
+carries the full-depth remainder.
+
+THE IMPORTED PREMISE. The two
+major theorem consequences
+(1.2.1173, 1.2.1174) rest on
+Anthropic's VP ≠ VNP theorem
+taken as a standing research
+assumption. The collection
+declares the premise at every
+level and claims no outside
+verification; the deductions
+were not independently
+re-derived by the audit; the
+premise itself carries no
+standing in this book.
+
+NATHANSON'S LEG. For 1.2.1170
+the independent leg is the
+statement comparison plus the
+finite fixture checks, and
+nothing more is claimed.

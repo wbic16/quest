@@ -1,0 +1,79 @@
+# 69.1.4 — Caveats and the state of the text
+
+No claim of the work failed as stated;
+what follows are the boundaries of the
+house check at 69.1.3, carried as
+caveats. (1) The counts of 34 formal
+systems and 14 formal languages —
+carried in the work's own summary of
+itself — could not be reproduced from
+any held enumeration: the site's
+formal-system family names six systems
+(trivial, empty, ZF, Peano arithmetic,
+the Hilbert-Ackermann propositional
+calculus, Nicod's), and no data file
+the house holds lists 34 systems or 14
+languages. They stand attributed, not
+verified; the 88 and the 65 beside
+them were counted exactly. (2) The 65
+theories reproduce only under the
+paper's own classification, stated in
+full at 69.1.3: a boxes-only count of
+the same data file gives 66, the
+difference being the node the paper's
+figure draws as a foundational concept
+(Functions) rather than a theory.
+(3) Every Lean claim of the work —
+that the definitions, key theorems and
+model relations are verified in Lean,
+that the public code verifies MLISP's
+correctness, and that it includes 43%
+of the theorems of Mathlib as of
+2026-10-11 — stands attributed. The
+house runs no Lean: Lean is exiled by
+Will's ruling of 2026-11-24, and these
+claims are of exactly the kind the
+exile removes from the house's
+instruments. They are filed as the
+work's claims about its code, neither
+endorsed nor examined. (4) The claim
+of a 195-character MLISP interpreter
+written in MLISP stands attributed:
+the string is not printed in the
+paper, so there was nothing to execute
+(Q241). (5) The prime test's stated
+domain begins at 2; at input 1 the
+string applies b to the atom and the
+reference implementation returns no
+value — consistent with the stated
+domain, recorded so the ladder's edge
+stands on the record. (6) The site's
+roughly-eightyfold speed claim for the
+C implementation stands attributed;
+the house's single-workload spot check
+(69.1.3) is consistent with its order
+and is not a measurement of the claim.
+
+The state of the text: the paper is a
+living document (last updated
+2026-11-23) rather than a versioned
+preprint; the version filed is the one
+held, sha256 a8e0885a…, and the site's
+data files were held the same day —
+the counts verified are the counts of
+that state, and the atlas may grow
+under them. The acknowledgements
+record that Codex and Claude Code
+assisted with plots, tables, the Lean
+proofs, Appendix A and proofreading,
+that the tree was organized without AI
+starting in 1996, and that the author
+created MLISP and the programs of
+Table 3 around 2018. The paper's own
+motivation for the small trusted base
+is worth the record: it cites, as its
+reference [17], the postmortem of a
+Lean kernel soundness bug that enabled
+proving false propositions — the work
+distrusts large checkers for the same
+reason the house was directed to.

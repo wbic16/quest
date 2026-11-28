@@ -1,0 +1,155 @@
+THE WORK. Alperen Keles (Datadog, Inc.;
+the blog's named contact,
+alp.keles@datadoghq.com), 'Ephyra: A New
+Agentic Property-Based Testing Library'
+— Datadog engineering blog, published
+2026-11-24 — read entire on 2026-11-24.
+Companion paper, read entire in HTML
+form with it: 'Ephyra: A Property-Based
+Testing Framework for the LLM Era',
+arXiv:2611.23282v1 [cs.SE], submitted 23
+October 2026, single author, slated for
+the Future of Property-Based Testing
+workshop at POPL 27 (January 2027). The
+repository, datadog-labs/ephyra (MIT),
+was read at its README and its Lean
+case-study index.
+
+THE PROBLEM, as the work states it.
+Coding agents write a growing share of
+software, and verification has not kept
+pace: review misses subtle interactions,
+and hand-built testing is overwhelmed by
+the volume. Property-based testing
+(1.3.370) is the established technique
+the work builds on; its historical
+bottleneck is the generator, whose
+construction 'takes significant time and
+expertise'. The work's answer is to give
+the generator to the agents (1.2.562).
+
+THE LIBRARY (blog; paper Sections 1-3).
+Ephyra (1.2.561) is designed on three
+principles: components should be
+synthesized where they are verifiable
+(1.2.565); customizability is first-class
+— the loop is composed from generate,
+mutate, shrink and run, after the
+programmable-PBT design of Keles et al.
+(2026), the author's own prior work; and
+observability is a first-class
+primitive, coverage and statistics
+feeding the agent that steers (1.2.564).
+The paper's two hypotheses: future PBT
+workloads interleave generation,
+enumeration and mutation rather than
+sampling one distribution; and generators
+can be synthesized against arbitrary
+functional predicates where type-based
+derivation and randomness-parsing cannot
+reach. The starter form the blog ships
+is a prompt: hand the repository to a
+coding agent and let it write and
+optimize tests autonomously.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The
+property run (the library's composed
+runner): GENERATE (an input drawn from
+the generator) gives way to EXECUTE (the
+property checked against the system
+under test); on violation, SHRINK (the
+input reduced to its minimal reproducer,
+1.2.566); and RECORD (the failure
+remembered by seed in the regression
+file, and replayed first on the next
+run). (ii) The generator-optimization
+loop (blog; paper Sections 2.3 and 4):
+WRITE (a generator authored — by the
+engineer, or by the agent from a short
+description), MEASURE (code coverage and
+input statistics collected from the
+executions), REWRITE (the generator
+changed against the measurements — a
+feature added to its vocabulary, a
+weighting moved), and RE-RUN; the
+steering is the engineer's in the open
+loop and the agent's own in the closed
+loop (1.2.574).
+
+THE CAMPAIGNS, as each source states
+them. The paper (October snapshot):
+fourteen systems; 349 bugs found, 300
+reported. Open loop — interactive agent
+sessions on six systems, 167 confirmed
+bugs: SQLite 63, Turso 72, PostgreSQL
+16, ada-url 12, Cedar 2, QED 2, run
+largely on the literature's own oracles
+— TLP and NoREC (1.2.567) — and on a
+generator that constructs SQLite files
+directly (1.2.568). Closed loop
+(1.2.574): five systems in parallel,
+about eight hours, $100 of agent budget
+each; 80 verified bugs for $330 all-in,
+setup, triage and write-up priced
+separately in its Table 1; then 72 more
+in continued running, and 30 in a later
+trial on compilers (binaryen, OCaml,
+OxCaml). The blog (November): the
+campaigns grown to 26 systems, 535
+unique previously unknown bugs, all
+reported upstream, 373 confirmed by
+maintainers, 313 already fixed — the
+repository's case studies carry the
+reports per target, and its README
+counts 70+ bugs in SQLite, 20 in
+PostgreSQL and 25 in Lean. The found
+bugs' lifetimes run from one day to 24
+years.
+
+THE NAMED FINDS (blog, each with its
+upstream report). SQLite: three DELETEs
+leave one byte of an interior page
+unaccounted, and a third reports the
+database malformed — found by the
+file-constructing generator, reported by
+Keles on the SQLite forum (9d039d4ca7)
+and answered there the same day by drh.
+OCaml: a non-exhaustive integer match
+crashes instead of raising Match_failure
+(1.2.570; ocaml/ocaml issue 15185).
+Lean 4: a match on Float patterns treats
+5 and 5.0 as different patterns, and
+decide proves a true equation false
+(1.2.569; leanprover/lean4 issue 16198).
+PostgreSQL: nested BETWEEN doubles parse
+work per level until a short query needs
+gigabytes, uncancellably (1.2.571; BUG
+#19758). QED: decimal constants read as
+float32 make distinct constants equal to
+the prover (1.2.572; qed-solver/prover
+issue 13). LiteLLM: streaming changes a
+tool call's finish_reason to 'stop', and
+the agent silently skips the call
+(BerriAI/litellm issue 48716). DuckDB: a
+LIMIT 1 query returns three rows
+(duckdb/duckdb issue 27714).
+
+THE LIMITATIONS, as the work states
+them. The blog: the experiments 'provide
+evidence that autonomous generator
+optimization is an effective testing
+strategy' but 'do not yet validate
+Ephyra's design choices' — the classical
+loop used so far is reproducible in any
+PBT library with handwritten generators
+and shrinkers; controlled clean-room
+experiments on reliability, cost and
+generality are future work, as is agents
+optimizing the whole loop (swarm testing,
+power scheduling) rather than the
+generator alone. The paper (Section 5)
+adds the loop's own hazard: reward
+hacking (1.2.573) — 'designing metrics
+that resist gaming, and detecting the
+reward hacking remains an open problem'.

@@ -1,0 +1,31 @@
+Paper 069's machines (Chapter 87):
+the Bit Diffusion training machine
+[stated] — ENCODE the datum to
+bits, CAST to analog bits, SAMPLE
+a time and a noise, CORRUPT,
+ESTIMATE the clean bits with the
+conditioning input zeroed, KEEP
+that estimate with probability one
+half (gradient stopped) as the
+conditioning signal, PREDICT again
+with the signal concatenated, TAKE
+THE REGRESSION LOSS. Its named
+gaps: no state sets the one-half
+drop rate, and no state measures
+whether the generated bits
+concentrate at the poles. The Bit
+Diffusion sampling machine
+[stated] — DRAW noise, at each
+step FORM the current and next
+times with the td offset, PREDICT
+the clean bits with the carried
+estimate concatenated, STEP by the
+DDIM or DDPM rule, CARRY the
+prediction forward, at the end
+THRESHOLD at zero and DECODE. Its
+named gaps: no state sets the step
+count or the td offset, and no
+state reads the threshold's
+margin. Home: 87.1.2; concepts
+1.2.849, 1.2.850, 1.2.851.
+[stated]

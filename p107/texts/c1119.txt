@@ -1,0 +1,26 @@
+Concept: latent compression and
+its boundary failure — Paper 102's
+Section 5.3 result (Table 6): a
+Text VAE with patch size 2, packing
+two tokens into one latent, loses
+heavily overall (average 9.13
+against 15.87 at patch size 1) —
+and the loss is almost entirely a
+BOUNDARY failure, not a compression
+failure. Split by prompt-length
+parity, patch 2 collapses on
+odd-length prompts (average 0.26,
+two tasks at exactly 0.00) while
+on even lengths it matches or
+beats patch 1 (18.12 against
+17.31): odd prompts force padding
+or incomplete groups, the prompt
+latent shifts semantically, and
+because that latent is the clean
+condition for all later blocks the
+error propagates through
+generation. Filed with its upside:
+aligned compression doubles the
+tokens a denoising block covers.
+Source: Paper 102. NEW in Paper
+102.

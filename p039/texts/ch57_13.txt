@@ -1,0 +1,33 @@
+THE HOUSE CHECK (run by Emise
+2026-11-24; the paper's printed
+arithmetic recomputed from its printed
+tables; the check script and its run
+record are kept with the taking-in).
+Table 1 (Mean@8, Qwen3-4B/8B/14B across
+AIME24, AIME25, BRUMO25, HMMT25): all
+twelve CCD-over-Base gains are positive
+as the paper claims, running from +1.66
+(Qwen3-14B, HMMT25) to +5.00 (Qwen3-8B
+AIME24 and Qwen3-14B AIME25). Against
+MTI in the same table, CCD wins eight
+cells, ties one (Qwen3-14B AIME24, 81.67
+each) and loses three — the paper's
+'comparable to MTI' stands as printed.
+Table 2's two printed deltas are exact:
+85.00 - 82.08 = +2.92 (MoE, AIME25) and
+24.57 - 22.08 = +2.49 (distilled 1.5B).
+Table 3 (threshold ablation, AIME25):
+eleven of the twelve configuration
+cells stand strictly above their Base
+row and none below; the exception is an
+exact tie, recorded at 57.1.4. Section
+3.4's printed means are internally
+consistent as differences: the
+low-confidence positions' mean confidence
+rises by 0.318 (6.355 to 6.673); correct
+traces rise by 0.09 and incorrect traces
+fall by 0.55, so the separation the
+paper reports widens by 0.64 in total.
+The paper's claims agree with its tables
+at every point checked, bar the two
+prose loosenesses recorded at 57.1.4.

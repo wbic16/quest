@@ -1,0 +1,40 @@
+# 1.2.906 — adversarial transfer
+
+A set of questions hardened
+against one discriminator is
+thereby hardened against the
+others: the filter's survivor
+set, selected because a single
+strong model cannot tell its
+generated endings from its real
+ones, defeats models that never
+faced the filter — weaker ones,
+and ones built on different
+principles — and the set filtered
+against the weaker sibling still
+holds the stronger to 63 percent.
+The hardness is a property of the
+surviving questions, not of the
+pairing between filter and
+examined. The concept is distinct
+from the adversarial filter
+(1.2.884) itself: the filter is a
+procedure, the transfer is the
+empirical law its products obey,
+and the law is what makes the
+procedure worth running once
+rather than once per examined
+model. It is also the law that
+gives the Goldilocks zone
+(1.2.902) its width: the zone is
+surveyed against one
+discriminator, and the transfer
+is the evidence that the survey
+holds for the field. What carries
+the hardness across architectures
+— the survivors' length, their
+topics, or the specific deceptions
+the generator learned — the
+founding work does not separate,
+and the question stands open
+(Q347). (Paper 077, Chapter 95.)

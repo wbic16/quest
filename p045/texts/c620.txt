@@ -1,0 +1,18 @@
+Concept: noise scale as exploration.
+The second of LaDiR's diversity
+mechanisms: the initial Gaussian from
+which each block's denoising starts is
+drawn with inflated variance (sigma^2 =
+2 in the paper's configurations),
+widening the set of paths the sampler
+can take before any guidance acts. The
+paper's ablation reads it as a dial with
+an interior optimum — from 1 to 2,
+diversity and accuracy rise together; at
+3, diversity still rises and accuracy
+falls, the paths starting too far from
+any coherent thought for the field to
+gather. Exploration here is a property
+of the starting distribution, set before
+the trajectory exists. Source: Paper
+045, Sections 3.4 and 4.3.

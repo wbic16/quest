@@ -1,0 +1,20 @@
+Concept: the gold-chain readout. Paper
+043's transparency measurement: the
+post-loop latents, projected through
+the base LM head with no further
+training, recover the gold CoT — NLL
+3.07, the gold token top-1 at 70.9% of
+positions and top-5 at 85.8%, averaged
+over the 1,319 GSM8K test questions.
+The trajectory (1.2.524) is legible in
+the model's own vocabulary: what the
+loop computed can be read back as the
+chain it was aligned to — the paper's
+evidence that the latents are
+CoT-aligned rather than opaque. The
+readout is a training-time and
+analysis-time instrument only; at
+inference the answer is decoded from
+the latent states themselves, never
+from a decoded chain. Source: Paper
+043 (Sections 5.1, F.1, Table 9).

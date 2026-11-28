@@ -1,0 +1,20 @@
+Concept: the latent-explicit gap at
+scale. The phenomenon Paper 043 names
+and bridges: latent-CoT methods match
+explicit CoT on small backbones —
+CODI + SIM-CoT level at GPT-2, 42.6
+against 42.7 — but fall behind beyond
+1B parameters, and the shortfall widens
+as the backbone grows (the same method
+9.2 points behind at 3B; KaVa's gap
+widening from 1.9 points at 1B to 5.8
+at 3B). The gap, not any single score,
+is the paper's explanandum: a latent
+method is judged by whether its
+distance to the explicit ceiling holds
+under scaling. LOTUS's does — 1.4
+points above at GPT-2, 1.1 behind at
+1B, 1.5 behind at 3B — where its
+predecessors' distances grow with the
+backbone. Source: Paper 043 (Sections
+1, 4.2, Tables 1, 13).

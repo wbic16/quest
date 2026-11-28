@@ -1,0 +1,2453 @@
+Skip to main content
+
+Report GitHub Issue
+
+×
+
+Title:
+
+Content selection saved. Describe the issue below:
+
+Description:
+
+Submit without GitHub
+Submit in GitHub
+
+Why HTML?
+
+Report Issue
+
+Back to Abstract
+
+Download PDF
+
+Contents
+
+Reading mode
+
+Colour theme
+
+License: arXiv.org perpetual non-exclusive license
+
+arXiv:1901.00730v2 [math.RT] 11 Sep 2026
+
+Schwartz homologies of representations of almost linear Nash groups
+
+Yangyang Chen
+
+Address: School of Mathematics and Data Science, Jiangnan University, Wuxi, 214000, P. R. China
+
+Email address: chenyy@jiangnan.edu.cn
+
+and
+Binyong Sun
+
+Address: Institute for Advanced Study in Mathematics and New Cornerstone Science Laboratory, Zhejiang University, Hangzhou, 310058, P. R. China
+
+Email address: sunbinyong@zju.edu.cn
+
+Abstract.
+
+Let $G$ be an almost linear Nash group, namely, a Nash group which admits a Nash homomorphism with finite kernel to some
+${\mathrm{GL}}_{k}(\mathbb{R})$ . A homology theory (the Schwartz homology) is established for the category of smooth Fréchet  representations of $G$ of moderate growth. Frobenius reciprocity and Shapiro’s lemma are proved in this category. As an application, we give a criterion for automatic extensions of Schwartz homologies of Schwartz sections of a tempered $G$ -vector bundle.
+
+Key words and phrases: 
+Schwartz homologies, Hausdorffness, tempered vector bundle, Schwartz induction, Shapiro lemma, Lie algebra homology, automatic extensions
+
+2010 Mathematics Subject Classification
+22E20, 46T30
+
+1. Introduction
+
+1.1. Smooth representations
+
+Let us first recall the usual notions of representations and smooth representations of Lie groups.
+Let $G$ be a Lie group.
+By a representation of $G$ , we mean a quasi-complete Hausdorff locally convex topological vector space $V$ over $\mathbb{C}$ , together with a continuous linear action
+
+(1)
+
+$G\times V\rightarrow V,\quad(g,v)\mapsto g.v.$
+
+The representation $V$ is said to be
+smooth if the map (1) is smooth as a map of infinite dimensional manifolds. The notion of smooth maps in infinite dimensional setting may be found in [17], for example.
+Note that the continuous linear action (1) is smooth if and only if the map
+
+(2)
+
+$V\rightarrow V,\quad v\mapsto Y.v:=\lim_{t\rightarrow 0}\frac{\exp(tY).v-v}{t}$
+
+is defined and continuous for every $Y\in{\mathrm{Lie}}(G)$ . When this is the case, it is routine to check that (2) defines a $\mathfrak{g}$ -module structure on $V$ , which is called the differential of the representation. Here $\mathfrak{g}:={\mathrm{Lie}}(G)\otimes_{\mathbb{R}}\mathbb{C}$ denotes the complexified Lie algebra of $G$ . Hence every smooth representation of $G$ is naturally a $\operatorname{U}(\mathfrak{g})$ -module. Here and as usual, $\operatorname{U}$ indicates the universal enveloping algebra.
+
+Example 1.1.
+
+Let $M$ be a (finite dimensional, paracompact, Hausdorff) smooth manifold and let $E$ be a quasi-complete Hausdorff locally convex topological vector space over $\mathbb{C}$ . Then the space $C^{\infty}(M,E)$ of $E$ -valued smooth functions on $M$ is a quasi-complete Hausdorff locally convex topological vector space over $\mathbb{C}$ , under the usual smooth topology. The space
+
+$C^{\infty}_{c}(M,E)=\varinjlim_{\Omega\textrm{ is a compact subset of $M$}}C^{\infty}_{\Omega}(M,E)$
+
+of the compactly supported smooth functions is also a quasi-complete Hausdorff locally convex topological vector space over $\mathbb{C}$ , under the usual inductive topology. Here
+
+$C^{\infty}_{\Omega}(M,E):=\{f\in C^{\infty}(M,E)\,:\,\textrm{the support of $f$ is contained in $\Omega$}\}.$
+
+Suppose that $M$ carries a smooth action of $G$ from left. Then for every smooth representation $E$ of $G$ , both $C^{\infty}(M,E)$ and $C^{\infty}_{c}(M,E)$ are smooth representations of $G$ under the action
+
+(3)
+
+$(g.f)(x):=g.(f(g^{-1}.x)),\quad g\in G,\,f\in C^{\infty}(M,E)\textrm{ or }C^{\infty}_{c}(M,E),\,x\in M.$
+
+Specifically, if $E$ is merely a quasi-complete Hausdorff locally convex topological vector space over $\mathbb{C}$ , by viewing it as a smooth representation of $G$ with the trivial action, both
+$C^{\infty}(M,E)$ and $C^{\infty}_{c}(M,E)$ are smooth representations of $G$ .
+
+Likewise, if $M$ carries a smooth action of $G$ from right, then for every smooth representation $E$ of $G$ , both $C^{\infty}(M,E)$ and $C^{\infty}_{c}(M,E)$ are smooth representations of $G$ under the action
+
+(4)
+
+$(g.f)(x):=g.(f(x.g)),\quad g\in G,\,f\in C^{\infty}(M,E)\textrm{ or }C^{\infty}_{c}(M,E),\,x\in M.$
+
+1.2. Smooth cohomologies and smooth homologies
+
+We now review the basic theory of smooth cohomologies and smooth homologies, as respectively introduced in [21] and [6].
+
+Denote by $\mathcal{D}\mathrm{mod}_{G}$ the category of smooth representations of $G$ . The morphisms in this category are the $G$ -intertwining continuous linear maps. By using relatively injective resolutions in the category $\mathcal{D}\mathrm{mod}_{G}$ ,
+Hochschild and Mostow defined in [21] a topological vector space $\operatorname{H}^{i}(G;V)$ ( $i\in\mathbb{Z}$ ) for every smooth representation $V$ of $G$ , which was called the smooth cohomology of $V$ .
+They showed that the smooth cohomology agrees with the usual continuous group cohomology [21, Theorem 5.1]. If $G$ has only finitely many connected components, they also showed that the smooth cohomology agrees with the relative Lie algebra cohomology, namely, there is a topological identification (see [21, Theorem 6.1])
+
+(5)
+
+$\operatorname{H}^{i}(G;V)=\operatorname{H}^{i}(\mathfrak{g},K;V),$
+
+where $K$ denotes a maximal compact subgroup of $G$ . The reader is referred to [23, (2.126)] and [23, (2.127)] for the explicit complexes which respectively compute the relative Lie algebra homology spaces and the relative Lie algebra cohomology spaces.
+
+By using strong projective resolutions in the category $\mathcal{D}\mathrm{mod}_{G}$ ,
+Blanc and Wigner also defined in [6] a topological vector space $\operatorname{H}_{i}(G;V)$ , which was called the smooth homology of $V$ .
+The following Theorem plays a key role in the study of smooth homologies.
+
+Theorem 1.2.
+
+Let $G$ be a Lie group. Let $E$ be a quasi-complete Hausdorff locally convex topological vector space over $\mathbb{C}$ . Then
+
+$\left\{f\in C^{\infty}_{c}(G,E):\int_{G}f(g){\mathrm{d}}_{r}g=0\right\}=\sum_{g\in G}(g-1).C^{\infty}_{c}(G,E),$
+
+where $G$ acts on $C^{\infty}_{c}(G,E)$ by the right translations.
+Moreover,
+
+$\left\{f\in C^{\infty}_{c}(G,E):\int_{G}f(g){\mathrm{d}}_{r}g=0\right\}=\mathfrak{g}.C^{\infty}_{c}(G,E)+\sum_{a\in A}(a-1).C^{\infty}_{c}(G,E),$
+
+for every subset $A\subset G$ that intersects all connected components of $G$ .
+
+Here and henceforth, ${\mathrm{d}}_{r}g$ denotes a right invariant Haar measure on $G$ . The Lie algebra $\mathfrak{g}$ is identified with the space of left invariant complex vector fields on $G$ so that the action of $\mathfrak{g}$ on $C^{\infty}_{c}(G,E)$ agrees with the differential of the $G$ -action.
+The first assertion of Theorem 1.2 is [6, Theorem 1], and the second assertion follows from the argument of [6, Pages 264–266].
+
+Remark.
+
+Many results in this article depend on the existence of integrals of vector-valued functions. More precisely, we will use freely the following result in [7, Section 1, No.2, Corollary of Proposition 5]:
+Let $X$ be a locally compact Hausdorff topological space with a Borel measure $\mu$ on it. Let $E$ be a quasi-complete Hausdorff locally convex topological vector space over
+$\mathbb{C}$ . Then for every compactly supported continuous function $f:X\rightarrow E$ , there is a unique element
+$\int_{X}f(x)\operatorname{d}\!\mu(x)\in E$ such that
+
+$\lambda\left(\int_{X}f(x)\operatorname{d}\!\mu(x)\right)=\int_{X}(\lambda\circ f)(x)\operatorname{d}\!\mu(x)$
+
+for every continuous linear functional $\lambda:E\rightarrow\mathbb{C}$ .
+
+For example, in [6], Blanc and Wigner proved Theorem 1.2 with the assumption that $E$ is complete. Using the aforementioned result of the existence of the integrals of vector-valued functions, their proof obviously extends to the case of quasi-complete spaces.
+
+Write
+
+(6)
+
+$\delta_{G}:G\rightarrow\mathbb{C}^{\times},\quad g\mapsto(\textrm{the absolute value of the determinant of ${\mathrm{Ad}}_{g}:\mathfrak{g}\rightarrow\mathfrak{g}$})$
+
+for the modular character of $G$ . Here ${\mathrm{Ad}}$ indicates the adjoint representation of $G$ on $\mathfrak{g}$ .
+
+If $G$ has only finitely many connected components, with a maximal compact subgroup $K$ , Blanc and Wigner showed the following Poincaré duality theorem for smooth homologies and smooth cohomologies (see [6, Theorem 3]):
+
+(7)
+
+$\operatorname{H}_{i}(G;V)=\operatorname{H}^{n-i}(G;V\otimes\wedge^{n}(\mathfrak{g}/\mathfrak{k})),$
+
+where $n:=\dim G/K$ and $\mathfrak{k}$ is the complexified Lie algebra of $K$ . Here the 1-dimensional space $\wedge^{n}(\mathfrak{g}/\mathfrak{k})$ carries a representation of $G$ such that its restriction to $K$ is the adjoint representation, and its restriction to the identity connected component $G^{\circ}$ of $G$ corresponds to the modular character $\delta_{G^{\circ}}$ . By (7), the study of smooth cohomologies is equivalent to the study of smooth homologies.
+Recall that the relative Lie algebra homology and relative Lie algebra cohomology are related by the following
+Poincaré duality (see [23, Corollary 3.6]):
+
+$\operatorname{H}_{i}(\mathfrak{g},K;V)=\operatorname{H}^{n-i}(\mathfrak{g},K;V\otimes\wedge^{n}(\mathfrak{g}/\mathfrak{k})).$
+
+Thus, by (5), the Poincaré duality (7) is equivalent to
+
+(8)
+
+$\operatorname{H}_{i}(G;V)=\operatorname{H}_{i}(\mathfrak{g},K;V).$
+
+1.3. Smooth Fréchet  representations of moderate growth
+
+For applications to the theory of automorphic forms, we are mostly interested in
+smooth Fréchet  representations with certain growth conditions. In order to formulate the growth conditions precisely, it is convenient to work in the setting of Nash manifolds and Nash groups.
+The reader is referred to [26] for the notions of Nash manifolds, Nash maps, Nash submanifolds, affine Nash manifolds, and the related notion of semialgebraic sets. Recall that a Nash group is a Nash manifold which is simultaneously a group such that the group multiplication map and the inversion map are both Nash maps. Nash groups are discussed in [27, 28, 16, 9], for examples. A group homomorphism between two Nash groups is called a Nash homomorphism if it is also a Nash map.
+
+Now suppose that $G$ is an almost linear Nash group, namely, a Nash group which admits a Nash homomorphism $G\rightarrow{\mathrm{GL}}_{k}(\mathbb{R})$ with finite kernel, for some $k\geq 0$ .
+Structures of almost linear Nash groups were studied in detail in [28]. A representation $V$ of $G$ is said to be of moderate growth, if for every continuous seminorm $|\cdot|_{\mu}$ on $V$ , there is a positive Nash function $f$ on $G$ and a continuous seminorm $|\cdot|_{\nu}$ on $V$ such that
+
+$|g.v|_{\mu}\leq f(g)|v|_{\nu},\quad\text{for all}\quad g\in G,v\in V.$
+
+It is said to be Fréchet, if $V$ is Fréchet  as a topological vector space.
+Denote by $\mathcal{S}\mathrm{mod}_{G}$ the category of smooth Fréchet  representations of $G$ of moderate growth. This is a full subcategory of
+$\mathcal{D}\mathrm{mod}_{G}$ , and is the category of representations which we are mostly concerned with in this article.
+This category of representations was introduced and studied in [14] by F. du Cloux.
+
+Example 1.3.
+
+Let $M$ be a Nash manifold and let $E$ be a complex Fréchet  space. Then the space of $E$ -valued Schwartz functions on $M$ , which is denoted by
+${\mathcal{S}}(M,E)$ , is naturally a complex Fréchet  space. Moreover,
+
+${\mathcal{S}}(M,E)={\mathcal{S}}(M)\widehat{\otimes}E\qquad(\textrm{the completed projective tensor product}),$
+
+where ${\mathcal{S}}(M):={\mathcal{S}}(M,\mathbb{C})$ .
+See Section 2.1 for details. If $M$ carries a left Nash action of $G$ and $E$ is a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ , then ${\mathcal{S}}(M,E)$ is a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ , under the action given as in (3). Likewise, if $M$ carries a right Nash action of $G$ and $E$ is a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ , then ${\mathcal{S}}(M,E)$ is also a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ , under the action given as in (4).
+
+Similar to Theorem 1.2, the following theorem plays a key role in this article.
+
+Theorem 1.4.
+
+Let $G$ be an almost linear Nash group and let $E$ be a Fréchet  space. Then
+
+$\left\{f\in{\mathcal{S}}(G,E):\int_{G}f(g){\mathrm{d}}_{r}g=0\right\}=\sum_{g\in G}(g-1).{\mathcal{S}}(G,E),$
+
+where $G$ acts on ${\mathcal{S}}(G,E)$ by the right translations.
+Moreover,
+
+$\left\{f\in{\mathcal{S}}(G,E):\int_{G}f(g){\mathrm{d}}_{r}g=0\right\}=\mathfrak{g}.{\mathcal{S}}(G,E)+\sum_{a\in A}(a-1).{\mathcal{S}}(G,E),$
+
+for every subset $A\subset G$ that intersects all connected components of $G$ .
+
+Here and as in Theorem 1.2, $\mathfrak{g}$ is identified with the space of left invariant complex vector fields on $G$ .
+We will give a proof of Theorem 1.4 in Section 4.
+
+1.4. Schwartz homologies
+
+Recall that a homomorphism $\alpha:V_{1}\rightarrow V_{2}$ of representations of $G$ is said to be
+strong if there is a continuous linear map $\beta:V_{2}\rightarrow V_{1}$ such that $\alpha\circ\beta\circ\alpha=\alpha$ (see [20] and [21, Section 2]).
+
+Definition 1.5.
+
+A representation $P$ in ${\mathcal{S}}\mathrm{mod}_{G}$ is said to be relatively projective if for every surjective strong homomorphism $\alpha:V_{1}\rightarrow V_{2}$ and every homomorphism
+$\beta:P\rightarrow V_{2}$ in ${\mathcal{S}}\mathrm{mod}_{G}$ , there exists a homomorphism $\tilde{\beta}:P\rightarrow V_{1}$ in ${\mathcal{S}}\mathrm{mod}_{G}$ which lifts $\beta$ , namely, $\alpha\circ\tilde{\beta}=\beta$ .
+
+Example 1.6.
+
+Let the notations and assumptions be as in Example 1.3. Suppose that $M$ is a principal left $G$ -Nash bundle, namely, $M$ carries a free Nash action of $G$ from left with the following property: there is a Nash manifold $G\backslash M$ and a submersive Nash map $M\rightarrow G\backslash M$ whose fibers are the $G$ -orbits in $M$ . Then ${\mathcal{S}}(M,E)$ is a relatively projective representation in ${\mathcal{S}}\mathrm{mod}_{G}$ . Likewise, if $M$ is a principal right $G$ -Nash bundle, then ${\mathcal{S}}(M,E)$ is also a relatively projective representation in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+See Proposition 5.2.
+
+Write
+
+(9)
+
+$\operatorname{D}^{\varsigma}(G):={\mathcal{S}}(G)\operatorname{d}_{r}\!g$
+
+for the space of Schwartz densities on $G$ . It is an associative algebra under convolutions. Put
+
+$\mathrm{I}^{\varsigma}(G):=\left\{\mu\in\operatorname{D}^{\varsigma}(G)\,:\,\int_{G}1\operatorname{d}\!\mu(g)=0\right\}.$
+
+This is a closed ideal of $\operatorname{D}^{\varsigma}(G)$ of codimension 1. Every representation $V$ in ${\mathcal{S}}\mathrm{mod}_{G}$ is a
+$\operatorname{D}^{\varsigma}(G)$ -module under the action
+
+(10)
+
+$\mu.v:=\int_{G}g.v\operatorname{d}\!\mu(g),\quad\mu\in\operatorname{D}^{\varsigma}(G),\,v\in V.$
+
+Theorem 1.4 has the following consequence.
+
+Theorem 1.7.
+
+Let $G$ be an almost linear Nash group, and let $V$ be a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ . Then
+
+$\mathrm{I}^{\varsigma}(G).V=\sum_{g\in G}(g-1).V=\mathfrak{g}.V+\sum_{a\in A}(a-1).V,$
+
+for every subset $A\subset G$ that intersects all connected components of $G$ .
+If $V$ is relatively projective in ${\mathcal{S}}\mathrm{mod}_{G}$ , then the above space is closed in $V$ .
+
+Theorem 1.7 is important in our definition of Schwartz homology. We will prove it in Section 5.2.
+
+In the notation of Theorem 1.7, we write
+
+$V_{G}:=V/(\mathrm{I}^{\varsigma}(G).V)=V/\left(\sum_{g\in G}(g-1).V\right)=V/\left(\mathfrak{g}.V+\sum_{a\in A}(a-1).V\right).$
+
+By Theorem 1.7, this is a Fréchet  space when $V$ is relatively projective in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+For a general representation $V$ in ${\mathcal{S}}\mathrm{mod}_{G}$ , we take a strong projective resolution
+
+(11)
+
+$\cdots\rightarrow P_{2}\rightarrow P_{1}\rightarrow P_{0}\rightarrow V\rightarrow 0$
+
+of $V$ , namely, all $P_{i}$ ’s are relatively projective in ${\mathcal{S}}\mathrm{mod}_{G}$ , all the arrows are strong homomorphisms, and the above sequence is exact.
+Define the $i$ th ( $i\in\mathbb{Z}$ ) Schwartz homology $\operatorname{H}^{\mathcal{S}}_{i}(G;V)$ of $V$ to be the $i$ th homology of the complex
+
+$\cdots\rightarrow(P_{2})_{G}\rightarrow(P_{1})_{G}\rightarrow(P_{0})_{G}\rightarrow 0\rightarrow 0\rightarrow\cdots.$
+
+Then $\operatorname{H}^{\mathcal{S}}_{i}(G;V)$ is a locally convex topological vector space which may or may not be Hausdorff. It is independent of the choice of the resolution (11). See Section 5 for details.
+For $i=0$ , there is a topological linear identification (see Proposition 5.13)
+
+$\operatorname{H}^{\mathcal{S}}_{0}(G;V)=V_{G}.$
+
+In fact, Schwartz homologies agree with smooth homologies, as in the following theorem.
+
+Theorem 1.8.
+
+Let $G$ be an almost linear Nash group, and let $V$ be a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ . Then there is an identification
+
+$\operatorname{H}_{i}^{\mathcal{S}}(G;V)=\operatorname{H}_{i}(G;V)$
+
+of topological vector spaces, for all $i\in\mathbb{Z}$ .
+
+Remark.
+
+In view of the identification (8), Theorem 1.8 is equivalent to saying that
+
+$\operatorname{H}_{i}^{\mathcal{S}}(G;V)=\operatorname{H}_{i}(\mathfrak{g},K;V).$
+
+In particular, if $G$ is exponential in the sense that $G$ has no nontrivial compact subgroup, then $\operatorname{H}_{i}^{\mathcal{S}}(G;V)=\operatorname{H}_{i}(\mathfrak{g};V)$ (the Lie algebra homology).
+For a proof of Theorem 1.8, see Section 7.4. In view of this theorem, all the results of this article can be thought of as results on smooth homologies (as defined by Blanc and Wigner).
+
+For applications to representation theory, it is important to show that $\operatorname{H}_{i}^{\mathcal{S}}(G;V)$ is Hausdorff, at least in some cases we are interested in. This is true when the homology space is finite dimensional, as claimed in the following proposition (see [11, Proposition 6] and [8, Lemma 3.4]).
+
+Proposition 1.9.
+
+Let $G$ be an almost linear Nash group, and let $V$ be a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ . If $\operatorname{H}_{i}^{\mathcal{S}}(G;V)$ is finite dimensional ( $i\in{\mathbb{Z}}$ ), then it is Hausdorff.
+
+1.5. Frobenius reciprocity and Shapiro’s lemma
+
+Let $H$ be a Nash subgroup of $G$ , and let $V_{0}$ be a representation in ${\mathcal{S}}\mathrm{mod}_{H}$ . Let $H$ act on
+$\operatorname{D}^{\varsigma}(G)$ by right translations. Then $\operatorname{D}^{\varsigma}(G)\widehat{\otimes}V_{0}$ with the diagonal $H$ -action is a relatively projective representation in ${\mathcal{S}}\mathrm{mod}_{H}$ (see Proposition 5.2).
+Define the Schwartz produced representation
+
+(12)
+
+$\mathrm{pro}_{H}^{G}V_{0}:=(\operatorname{D}^{\varsigma}(G)\widehat{\otimes}V_{0})_{H},$
+
+which is a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ . Here $G$ acts on $\mathrm{pro}_{H}^{G}V_{0}$ through the left translations on $\operatorname{D}^{\varsigma}(G)$ . The Schwartz produced representation (12) is the same as the Schwartz indued representation as defined by du Cloux in [14], up to twists by characters (see Proposition 6.6). We refer the reader to Proposition 6.7, which explains the Schwartz induction in terms of bundles on the quotient space.
+
+In many situations in representation theory of Lie groups, one is interested in Schwartz functions and Schwartz inductions instead of compactly supported smooth functions and compactly supported smooth inductions. For smooth homologies of compactly supported smooth inductions, Frobenius reciprocity and Shapiro’s lemma were established in [5, Theorem 11]. However, in order to prove Frobenius reciprocity and Shapiro’s lemma for Schwartz produced representations, it is more natural to work in the setting of Schwartz homologies. This is the reason why we introduce Schwartz homologies, although they agree with smooth homologies by Theorem 1.8.
+
+Precisely, for Schwartz produced representations, we have the following version of Frobenius reciprocity.
+
+Theorem 1.10.
+
+Let $H$ be a Nash subgroup of an almost linear Nash group $G$ , and let $V_{0}$ be a representation in ${\mathcal{S}}\mathrm{mod}_{H}$ . Then the continuous linear map
+
+$\operatorname{D}^{\varsigma}(G)\widehat{\otimes}V_{0}\rightarrow V_{0},\quad\mu\otimes v\mapsto\int_{G}1\operatorname{d}\!\mu(g)\cdot v$
+
+induces an identification
+
+$(\mathrm{pro}_{H}^{G}V_{0})_{G}=(V_{0})_{H}$
+
+of topological vector spaces.
+
+As a corollary of Theorem 1.10, we get the following version of Shapiro’s lemma.
+
+Theorem 1.11.
+
+Let $H$ be a Nash subgroup of an almost linear Nash group $G$ , and let $V_{0}$ be a representation in ${\mathcal{S}}\mathrm{mod}_{H}$ . Then there is an identification
+
+$\operatorname{H}_{i}^{\mathcal{S}}(G;\mathrm{pro}_{H}^{G}V_{0})=\operatorname{H}_{i}^{\mathcal{S}}(H;V_{0})$
+
+of topological vector spaces, for all $i\in\mathbb{Z}$ .
+
+Theorems 1.10 and 1.11 will be proved in Sections 6.3 and 7.2 respectively.
+
+1.6. Automatic extensions of Schwartz homologies
+
+Our original motivation to introduce Schwartz homologies was the applications to the calculations of invariant distributions. Precisely, let $M$ be a Nash manifold, and let $\mathsf{E}$ be a tempered vector bundle over $M$ , as defined in Section 2.4. For example, all Nash vector bundles, as studied in [1, Section 3.4],
+are tempered vector bundles. The Fréchet  space $\Gamma^{\varsigma}(M,\mathsf{E})$ of the Schwartz sections is defined in Section 6.1.
+
+Now suppose that $M$ is a left $G$ -Nash manifold, namely, it carries a left Nash action $G\times M\rightarrow M$ . Also suppose that $\mathsf{E}$ is a tempered left $G$ -vector bundle, namely, it carries a tempered bundle action $G\times\mathsf{E}\rightarrow\mathsf{E}$ . Then
+$\Gamma^{\varsigma}(M,\mathsf{E})$ is naturally a representation of $G$ in ${\mathcal{S}}\mathrm{mod}_{G}$ . See Section 6 for details.
+
+Let $U$ be an open Nash submanifold of $M$ . Write $Z:=M\setminus U$ . Extension by zero yields a closed linear embedding (see Section 6.1)
+
+(13)
+
+$\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\hookrightarrow\Gamma^{\varsigma}(M,\mathsf{E}),$
+
+and we identify
+$\Gamma^{\varsigma}(U,\mathsf{E}|_{U})$ with its image in $\Gamma^{\varsigma}(M,\mathsf{E})$ . Define
+
+$\Gamma_{Z}^{\varsigma}(M,\mathsf{E}):=\Gamma^{\varsigma}(M,\mathsf{E})/\Gamma^{\varsigma}(U,\mathsf{E}|_{U}).$
+
+For every $z\in M$ , let $G_{z}$ denote its stabilizer in $G$ , and let $\mathsf{E}_{z}$ denote the fibre of $\mathsf{E}$ at $z$ , which is a representation in ${\mathcal{S}}\mathrm{mod}_{G_{z}}$ .
+Write
+
+$\mathrm{N}_{z}:=\frac{\mathrm{T}_{z}(M)}{\mathrm{T}_{z}(G.z)}\otimes_{\mathbb{R}}\mathbb{C}\qquad(\mathrm{T}_{z}\textrm{ stands for the tangent space})$
+
+for the complexified normal space, and write
+
+$\mathrm{N}_{z}^{*}:=\textrm{the dual space of $\mathrm{N}_{z}$},$
+
+which is the complexified conormal space. They are both representations in ${\mathcal{S}}\mathrm{mod}_{G_{z}}$ . Write
+
+$\delta_{G/G_{z}}:=(\delta_{G})|_{G_{z}}\cdot\delta_{G_{z}}^{-1}:G_{z}\rightarrow\mathbb{C}^{\times}.$
+
+It is a positive Nash homomorphism.
+
+Let $\chi:G\rightarrow\mathbb{C}^{\times}$ be a character which has moderate growth in the sense that $\lvert\chi\rvert$ is bounded above by a positive Nash function on $G$ . When no confusion is possible, we do not distinguish a 1-dimensional representation of a Lie group with its corresponding character. In particular, $\chi$ is also viewed as a 1-dimensional representation in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+The following vanishing theorem plays an important role in the automatic extensions of Schwartz homologies and it also has some independent interest. For its proof, see Theorem 8.5.
+
+Theorem 1.12.
+
+Let the notation be as above.
+Suppose that $U$ is $G$ -stable and $Z$ has only finitely many $G$ -orbits. Let $i\in\mathbb{Z}$ . Assume that for all $z\in Z$ and all integers $k\geq 0$ ,
+
+$\left\{\begin{array}[]{l}\operatorname{H}_{i+1}^{\mathcal{S}}(G_{z};\mathsf{E}_{z}\otimes{\mathrm{Sym}}^{k}(\mathrm{N}^{*}_{z})\otimes\delta_{G/G_{z}}\otimes\chi)\ \textrm{ is finite dimensional, and}\\
+\operatorname{H}_{i}^{\mathcal{S}}(G_{z};\mathsf{E}_{z}\otimes{\mathrm{Sym}}^{k}(\mathrm{N}^{*}_{z})\otimes\delta_{G/G_{z}}\otimes\chi)=0,\end{array}\right.$
+
+where ${\mathrm{Sym}}^{k}$ indicates the $k$ th symmetric power. Then
+
+$\operatorname{H}^{\mathcal{S}}_{i}(G;\Gamma_{Z}^{\varsigma}(M,\mathsf{E})\otimes\chi)=0.$
+
+Theorem 1.12 has the following consequence of automatic extensions of Schwartz homologies.
+
+Theorem 1.13.
+
+Let the notation and assumptions be as in Theorem 1.12. Then the extension by zero homomorphism
+
+$\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\hookrightarrow\Gamma^{\varsigma}(M,\mathsf{E})$
+
+induces an injective continuous linear map
+
+(14)
+
+$\operatorname{H}^{\mathcal{S}}_{i-1}(G;\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\otimes\chi)\rightarrow\operatorname{H}^{\mathcal{S}}_{i-1}(G;\Gamma^{\varsigma}(M,\mathsf{E})\otimes\chi),$
+
+and a surjective open continuous linear map
+
+$\operatorname{H}^{\mathcal{S}}_{i}(G;\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\otimes\chi)\rightarrow\operatorname{H}^{\mathcal{S}}_{i}(G;\Gamma^{\varsigma}(M,\mathsf{E})\otimes\chi).$
+
+If moreover $\operatorname{H}_{i-1}^{\mathcal{S}}(G_{z};\mathsf{E}_{z}\otimes{\mathrm{Sym}}^{k}(\mathrm{N}^{*}_{z})\otimes\delta_{G/G_{z}}\otimes\chi)=0$ for all $z\in Z$ and all integers $k\geq 0$ , then (14) is a topological linear isomorphism.
+
+The following lemma also plays an important role in the proof of Theorem 1.13.
+
+Lemma 1.14.
+
+Let $\phi:{\mathcal{C}}_{\bullet}\rightarrow{\mathcal{C}}^{\prime}_{\bullet}$ be a morphism of chain complexes of Fréchet  spaces. Let $i\in{\mathbb{Z}}$ . If the induced continuous linear map
+
+(15)
+
+$\phi:\operatorname{H}_{i}({\mathcal{C}}_{\bullet})\rightarrow\operatorname{H}_{i}({\mathcal{C}}^{\prime}_{\bullet})$
+
+is surjective, then it must be an open map.
+
+To the best of our knowledge, Lemma 1.14 is new. See Lemma 8.6 for a proof.
+
+For every $z\in Z$ , let
+$N_{z}$ denote the unipotent radical of $G_{z}$ and $L_{z}$ denote a Levi factor of $G_{z}$ so that $G_{z}=L_{z}\ltimes N_{z}$ . See Section 7.5 for more details. Let $L_{z}^{\circ}$ denote the identity connected component of $L_{z}$ .
+Theorem 1.13 has the following consequence for finite rank vector bundles.
+
+Theorem 1.15.
+
+Let the notation be as above and let $i\in{\mathbb{Z}}$ . Assume that
+
+•
+
+$U$ is $G$ -stable and $Z$ has only finitely many $G$ -orbits;
+
+•
+
+all the fibres of $\mathsf{E}$ are finite dimensional; and
+
+•
+
+for every $z\in Z$ and every irreducible $L_{z}$ -subrepresentation $F$ of
+
+(16)
+
+$\bigoplus_{p,q\in{\mathbb{Z}},p+q=i}\operatorname{H}^{\mathcal{S}}_{p}(L_{z}^{\circ};{\mathbb{C}})\otimes\operatorname{H}^{\mathcal{S}}_{q}(N_{z};{\mathbb{C}}),$
+
+the dual representation $F^{\vee}$ , when viewed as a representation of $G_{z}$ via the trivial extension to $N_{z}$ , does not occur as a subquotient in
+
+(17)
+
+$\bigoplus_{k\geq 0}\mathsf{E}_{z}\otimes{\mathrm{Sym}}^{k}(\mathrm{N}^{*}_{z})\otimes\delta_{G/G_{z}}\otimes\chi.$
+
+Then the extension by zero homomorphism
+
+$\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\hookrightarrow\Gamma^{\varsigma}(M,\mathsf{E})$
+
+induces an injective continuous linear map
+
+$\operatorname{H}^{\mathcal{S}}_{i-1}(G;\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\otimes\chi)\rightarrow\operatorname{H}^{\mathcal{S}}_{i-1}(G;\Gamma^{\varsigma}(M,\mathsf{E})\otimes\chi),$
+
+and a surjective open continuous linear map
+
+(18)
+
+$\operatorname{H}^{\mathcal{S}}_{i}(G;\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\otimes\chi)\rightarrow\operatorname{H}^{\mathcal{S}}_{i}(G;\Gamma^{\varsigma}(M,\mathsf{E})\otimes\chi).$
+
+If moreover for every $z\in Z$ and every irreducible $L_{z}$ -subrepresentation $E$ of
+
+$\bigoplus_{p,q\in{\mathbb{Z}},p+q=i+1}\operatorname{H}^{\mathcal{S}}_{p}(L_{z}^{\circ};{\mathbb{C}})\otimes\operatorname{H}^{\mathcal{S}}_{q}(N_{z};{\mathbb{C}}),$
+
+the dual representation $E^{\vee}$ , when viewed as a representation of $G_{z}$ via the trivial extension to $N_{z}$ , does not occur as a subquotient in (17), then (18) is a topological linear isomorphism.
+
+Note that (16) is naturally a completely reducible representation of $L_{z}$ .
+
+We will prove Theorems 1.13 and 1.15 in the last section of this article.
+In the $p$ -adic case, a result similar to Theorem 1.15 was established in [22, Theorem 1.4].
+We give two examples to illustrate the usefulness of Theorem 1.15.
+The first one comes from Tate’s thesis.
+
+Example 1.16.
+
+The Fréchet  space ${\mathcal{S}}({\mathbb{R}})$ is a representation in ${\mathcal{S}}\mathrm{mod}_{{\mathbb{R}}^{\times}}$ with the action
+
+$(t.f)(x)=f(xt),\quad t\in{\mathbb{R}}^{\times},\,f\in{\mathcal{S}}({\mathbb{R}}),\,x\in{\mathbb{R}}.$
+
+Suppose $\chi$ is a character of ${\mathbb{R}}^{\times}$ which does not have the form
+
+(19)
+
+$t\mapsto t^{-k},\quad k\geq 0.$
+
+Then by applying Theorem 1.15 to the trivial bundle ${\mathbb{R}}\times{\mathbb{C}}$ over ${\mathbb{R}}$ , we know that the obvious embedding
+
+${\mathcal{S}}({\mathbb{R}}^{\times})\hookrightarrow{\mathcal{S}}({\mathbb{R}})$
+
+induces a topological linear isomorphism
+
+$\operatorname{H}^{\mathcal{S}}_{i}({\mathbb{R}}^{\times};{\mathcal{S}}({\mathbb{R}}^{\times})\otimes\chi)\rightarrow\operatorname{H}^{\mathcal{S}}_{i}({\mathbb{R}}^{\times};{\mathcal{S}}({\mathbb{R}})\otimes\chi),\quad\textrm{for all $i\in\mathbb{Z}$}.$
+
+Using Theorem 1.11, we get a topological linear isomorphism
+
+(20)
+
+$\operatorname{H}^{\mathcal{S}}_{i}({\mathbb{R}}^{\times};{\mathcal{S}}({\mathbb{R}})\otimes\chi)\cong\left\{\begin{array}[]{ll}{\mathbb{C}},&\textrm{if $i=0$};\\
+\{0\},&\textrm{if $i\neq 0$}.\end{array}\right.$
+
+Remark.
+
+If fact, (20) holds even when $\chi$ has the form (19). We leave the proof to the interested reader.
+
+The second example is about Whittaker models.
+
+Example 1.17.
+
+Suppose that $G$ is the real points of a quasi-split connected reductive linear algebraic group defined over ${\mathbb{R}}$ . Let $B$ be a Borel subgroup of $G$ whose unipotent radical is denoted by $N$ .
+Let $\psi:N\rightarrow{\mathbb{C}}^{\times}$ be a unitary character which is non-degenerate in the sense that
+
+$\psi|_{N\cap B^{\prime}}\neq 1\quad\textrm{for every Borel subgroup $B^{\prime}$ of $G$ which is not opposite to $B$}.$
+
+Let $J$ be a smooth principal series representation of $G$ . We claim that there is a topological linear isomorphism
+
+(21)
+
+$\operatorname{H}^{\mathcal{S}}_{i}(N;J\otimes\psi)\cong\left\{\begin{array}[]{ll}{\mathbb{C}},&\textrm{if $i=0$};\\
+\{0\},&\textrm{if $i\neq 0$}.\end{array}\right.$
+
+This particularly implies the uniqueness of the Whittaker models. See also [10, Theorems 6.2 and 9.1].
+
+In fact, suppose that $M$ is the set of Borel subgroups of $G$ , which is naturally a left $G$ -Nash manifold. Then $J=\Gamma^{\varsigma}(M,\mathsf{E})$ , for a certain tempered left $G$ -vector bundle $\mathsf{E}$ of rank one over $M$ . Suppose that $U$ is the open $N$ -orbit in $M$ . Fix a base point of $U$ and an $N$ -equivariant trivialization of $\mathsf{E}|_{U}$ . Then
+
+$\Gamma^{\varsigma}(U,\mathsf{E})={\mathcal{S}}(N).$
+
+Now (21) follows from Theorems 1.15 and 1.11.
+
+This example shows that, at least for the study of Whittaker models, it is more natural to use Schwartz inductions and Schwartz homologies instead of compactly supported smooth inductions and smooth homologies.
+
+1.7. Structure of this article
+
+We will introduce some preliminaries on several function spaces in Section 2. These include Schwartz functions on Nash manifolds with values in Fréchet  spaces, linear families of moderate growth, tempered linear families and tempered vector bundles over Nash manifolds. In Section 3, we show that the action map of every representation in the category ${\mathcal{S}}\mathrm{mod}_{G}$ gives a tempered linear family, and discuss homogeneous tempered vector bundles. Then we will prove the first main result of this article in Section 4. In Section 5, we introduce the notions of relatively projective representations, strong projective resolutions and Schwartz homologies of representations of an almost linear Nash group. Along the way, we will give a proof of Theorem 1.7 in Section 5.2.
+
+In Section 6, we introduce Schwartz sections of tempered vector bundles. We will also recall the Schwartz induced representations introduced by du Cloux and show that it is isomorphic to Schwartz produced representations as defined in (12), up to twists by characters. In Section 6.3, we prove the Frobenius reciprocity law, namely, Theorem 1.10.
+In Section 7, we establish properties of the Schwartz induction functor and then prove Shapiro’s lemma, namely, Theorem 1.11. Moreover, we show that the Schwartz homologies coincide with the relative Lie algebra homologies (Theorem 7.7). As an application of these results, we prove the automatic extensions of Schwartz homologies, namely, Theorems 1.13 and 1.15, in the last section.
+
+Acknowledgements
+The authors would like to thank the anonymous referee for the valuable suggestions to improve the manuscript. They are grateful to Professor Jun Yu for pointing out the mistakes in Theorem 1.15 and Proposition 7.11 in the published version.
+B. Sun was supported in part by National Natural Science Foundation of China grants 11525105, 11688101, 11621061, and 11531008.
+
+2. Preliminaries on some function spaces
+
+2.1. Schwartz functions
+
+Let $M$ be a Nash manifold. Recall that a differential operator $D$ on $M$ is said to be Nash if $D(f)$ is a Nash function on $U$ , for every (complex valued) Nash function $f$ on every open Nash submanifold $U$ of $M$ . See [1, Section 3.5] for more details.
+
+Recall that a Nash manifold is said to be affine if it is Nash isomorphic to some closed Nash submanifolds of $\mathbb{R}^{k}$ for some $k\geq 0$ . It is known that every open Nash submanifold of every affine Nash manifold is also affine. See [26, Proposition III.1.7]
+and [27, Section 2.22] for details.
+
+Let $E$ be a complex Fréchet  space. If $M$ is affine, set
+
+$\displaystyle{\mathcal{S}}(M,E)$
+$\displaystyle:=$
+$\displaystyle\{f\in C^{\infty}(M,E)\,:\,\sup_{x\in M}\lvert(Df)(x)\rvert_{\nu}<\infty\textrm{ for all Nash differential }$
+
+$\displaystyle\left.\ \textrm{ operators $D$ on $M$ and all continuous seminorms $\lvert\,\cdot\,\rvert_{\nu}$ on $E$ }\right\}.$
+
+Then ${\mathcal{S}}(M,E)$ is a complex Fréchet  space with the obvious topology. In general, take a finite covering $\{M_{i}\}_{i=1}^{k}$ ( $k\geq 0$ ) of $M$ by affine open Nash submanifolds. Then by extension by zero, we get a continuous linear map
+
+$\bigoplus_{i=1}^{k}{\mathcal{S}}(M_{i},E)\rightarrow C^{\infty}(M,E).$
+
+We define ${\mathcal{S}}(M,E)$ to be the image of this map, equipped with the quotient topology of the domain. Then ${\mathcal{S}}(M,E)$ is a Fréchet  space which is independent of the covering $\{M_{i}\}_{i=1}^{k}$ (see [1, Proposition 5.1.2]). This is called the space of $E$ -valued Schwartz functions on $M$ .
+
+For simplicity, we write ${\mathcal{S}}(M):={\mathcal{S}}(M,{\mathbb{C}})$ . This is a nuclear Fréchet  space. An easy argument of functional analysis shows that (see [14, Proposition 1.2.6])
+
+${\mathcal{S}}(M,E)={\mathcal{S}}(M)\widehat{\otimes}E\qquad(\textrm{the completed projective tensor product}).$
+
+We refer the reader to [29, Section 3] for more details about topological tensor products.
+
+2.2. Linear families of moderate growth
+
+When $M$ is affine, a function $f:M\rightarrow{\mathbb{C}}$ is said to be of moderate growth if $\lvert f\rvert$ is bounded above by a positive Nash function on $M$ . Here $f$ may or may not be continuous.
+
+Lemma 2.1.
+
+Suppose that the Nash manifold $M$ is affine. Let $\{M_{i}\}_{i=1}^{k}$ ( $k\geq 0$ ) be a finite covering of $M$ by open Nash submanifolds.
+Then a function $f:M\rightarrow{\mathbb{C}}$ is of moderate growth if and only if $f|_{M_{i}}$ is so for every $1\leq i\leq k$ .
+
+Proof.
+
+See [1, Theorems 4.5.1 and 4.5.2].
+∎
+
+Let $E_{1}$ and $E_{2}$ be two Fréchet  spaces. A map $\phi:M\times E_{1}\rightarrow E_{2}$ is called a liner family if the map $\phi(x,\,\cdot\,):E_{1}\rightarrow E_{2}$ is linear for all $x\in M$ .
+Generalizing the previous notion of moderate growth, we introduce the following definition.
+
+Definition 2.2.
+
+Suppose that the Nash manifold $M$ is affine. A linear family $\phi:M\times E_{1}\rightarrow E_{2}$ is said to be of moderate growth if for
+every continuous seminorm $\lvert\,\cdot\,\rvert_{2}$ on $E_{2}$ , there is a positive Nash function $f$ on $M$ and a continuous seminorm $\lvert\,\cdot\,\rvert_{1}$ on $E_{1}$ such that
+
+$\lvert\phi(x,u)\rvert_{2}\leq f(x)\lvert u\rvert_{1}\quad\textrm{for all }x\in M,u\in E_{1}.$
+
+Lemma 2.3.
+
+Suppose that the Nash manifold $M$ is affine. Let $\{M_{i}\}_{i=1}^{k}$ ( $k\geq 0$ ) be a finite covering of $M$ by open Nash submanifolds.
+Then a linear family $\phi:M\times E_{1}\rightarrow E_{2}$ is of moderate growth if and only if $\phi|_{M_{i}\times E_{1}}$ is so for every $1\leq i\leq k$ .
+
+Proof.
+
+The only if part of the lemma is obvious. To prove the if part, assume that $\phi|_{M_{i}\times E_{1}}$ is of moderate growth for every $1\leq i\leq k$ .
+Let $\lvert\,\cdot\,\rvert_{2}$ be a continuous seminorm on $E_{2}$ .
+Then there is a positive Nash function $f_{i}$ on $M_{i}$ and a continuous seminorm $\lvert\,\cdot\,\rvert_{1,i}$ on $E_{1}$ such that
+
+$\lvert\phi(x,u)\rvert_{2}\leq f_{i}(x)\lvert u\rvert_{1,i}\quad\textrm{for all }x\in M_{i},u\in E_{1}.$
+
+For each $x\in M$ , define
+
+$f(x):=\min_{1\leq j\leq k,x\in M_{j}}f_{j}(x).$
+
+Then Lemma 2.1 implies that the function $f$ on $M$ is of moderate growth. Define a continuous seminorm $\lvert\,\cdot\,\rvert_{1}$ on $E_{1}$ by
+
+$\lvert u\rvert_{1}:=\sum_{i=1}^{k}\lvert u\rvert_{1,i},\quad u\in E_{1}.$
+
+Then
+
+$\lvert\phi(x,u)\rvert_{2}\leq f(x)\lvert u\rvert_{1}\quad\textrm{for all }x\in M,u\in E_{1}.$
+
+This proves the lemma.
+∎
+
+In general when $M$ may or may not be affine, we make the following definition.
+
+Definition 2.4.
+
+A linear family $\phi:M\times E_{1}\rightarrow E_{2}$ is said to be of moderate growth if there is a finite covering $\{M_{i}\}_{i=1}^{k}$ ( $k\geq 0$ ) of $M$ by affine open Nash submanifolds such that
+$\phi|_{M_{i}\times E_{1}}$ is of moderate growth for all $1\leq i\leq k$ .
+
+By Lemma 2.3, Definition 2.4 agrees with Definition 2.2 when $M$ is affine. Moreover, Lemma 2.3 remains true if we allow $M$ to be affine or not.
+
+Let $E_{3}$ be another Fréchet  space. The following lemma is easy to check.
+
+Lemma 2.5.
+
+Let $\phi_{1}:M\times E_{1}\rightarrow E_{2}$ and $\phi_{2}:M\times E_{2}\rightarrow E_{3}$ be linear families of moderate growth. Then the linear family
+
+$\phi_{3}:M\times E_{1}\rightarrow E_{3},\quad(x,u)\mapsto\phi_{2}(x,\phi_{1}(x,u))$
+
+is of moderate growth.
+
+2.3. Tempered linear families
+
+We introduce the following definition.
+
+Definition 2.6.
+
+Suppose that $M$ is affine. A linear family $\phi:M\times E_{1}\rightarrow E_{2}$ is said to be tempered if
+
+•
+
+it is smooth as a map of infinite dimensional manifolds; and
+
+•
+
+for every Nash differential operator $D$ on $M$ , the linear family
+
+$D\phi:M\times E_{1}\rightarrow E_{2}$
+
+is of moderate growth.
+
+The following lemma is an analogue of Lemma 2.3.
+
+Lemma 2.7.
+
+Suppose the Nash manifold $M$ is affine. Let $\{M_{i}\}_{i=1}^{k}$ ( $k\geq 0$ ) be a finite covering of $M$ by open Nash submanifolds.
+Then a linear family $\phi:M\times E_{1}\rightarrow E_{2}$ is tempered if and only if $\phi|_{M_{i}\times E_{1}}$ is so for every $1\leq i\leq k$ .
+
+Proof.
+
+The if part of the lemma follows directly from Lemma 2.3. The only if part is proved as in the proof of
+[1, Theorem 4.5.1].
+∎
+
+Similar to Definition 2.4, we make the following definition when $M$ may or may not be affine.
+
+Definition 2.8.
+
+A linear family $\phi:M\times E_{1}\rightarrow E_{2}$ is said to be tempered if there is a finite covering $\{M_{i}\}_{i=1}^{k}$ ( $k\geq 0$ ) of $M$ by affine open Nash submanifolds such that
+$\phi|_{M_{i}\times E_{1}}$ is tempered for all $1\leq i\leq k$ .
+
+By Lemma 2.7, Definition 2.8 agrees with Definition 2.6 when $M$ is affine. Moreover, Lemma 2.7 remains true if we allow $M$ to be affine or not.
+
+Similar to Lemma 2.5, we have the following lemma.
+
+Lemma 2.9.
+
+Let $\phi_{1}:M\times E_{1}\rightarrow E_{2}$ and $\phi_{2}:M\times E_{2}\rightarrow E_{3}$ be tempered linear families. Then the linear family
+
+$\phi_{3}:M\times E_{1}\rightarrow E_{3},\quad(x,u)\mapsto\phi_{2}(x,\phi_{1}(x,u))$
+
+is also tempered.
+
+Proof.
+
+In view of Lemma 2.7, we assume without loss of generality that $M$ is an open Nash submanifold of ${\mathbb{R}}^{n}$ ( $n\geq 0$ ). Let $D$ be a Nash differential operator on $M$ .
+Then by Leibniz rule, there are Nash differential operators $D_{1},D_{2},\cdots,D_{k}$ and $D^{\prime}_{1},D^{\prime}_{2},\cdots,D^{\prime}_{k}$ ( $k\geq 0$ ) such that
+
+$(D\phi_{3})(x,u)=\sum_{i=1}^{k}(D^{\prime}_{i}\phi_{2})(x,(D_{i}\phi_{1})(x,u)),\quad\textrm{for all }x\in M,\,u\in E_{1}.$
+
+Hence the lemma follows from Lemma 2.5.
+∎
+
+The following lemma generalizes the fact that the pullback of a tempered function through a Nash map is also tempered.
+
+Lemma 2.10.
+
+Let $\phi_{1}:M_{1}\times E_{1}\rightarrow E_{2}$ be a tempered linear family, where $M_{1}$ is a Nash manifold. Then for every Nash map $f:M\rightarrow M_{1}$ , the linear family
+
+$\phi:M\times E_{1}\rightarrow E_{2},\quad(x,u)\mapsto\phi_{1}(f(x),u)$
+
+is also tempered.
+
+Proof.
+
+In view of Lemma 2.7, we assume without loss of generality that $M$ is an open Nash submanifold of ${\mathbb{R}}^{n}$ ( $n\geq 0$ ), and $M_{1}$ is an open Nash submanifold of ${\mathbb{R}}^{m}$ ( $m\geq 0$ ).
+
+Write
+
+$f(x)=(f_{1}(x),f_{2}(x),\cdots,f_{m}(x)),\quad x\in M.$
+
+For each $I=(i_{1},i_{2},\cdots,i_{n})\in{\mathbb{N}}^{n}$ ( ${\mathbb{N}}$ denotes the set of nonnegative integers), write $\partial_{I}=\partial_{1}^{i_{1}}\partial_{2}^{i_{2}}\cdots\partial_{n}^{i_{n}}$ , to be viewed as a differential operator on $M$ .
+By the chain rule, for each $1\leq i\leq n$ ,
+
+(22)
+
+$(\partial_{i}\phi)(x,u)=\sum_{k=1}^{m}(\partial_{i}f_{k})(x)\cdot(\partial_{k}\phi_{1})(f(x),u),\quad x\in M,\,u\in E_{1}.$
+
+By using the Leibniz rule and (22) inductively, we know that the function $(\partial_{I}\phi)(x,u)$ is a finite sum of functions of the form
+
+$(\partial_{I_{1}}f_{k_{1}})(x)\cdot(\partial_{I_{2}}f_{k_{2}})(x)\cdot\ldots\cdot(\partial_{I_{r}}f_{k_{r}})(x)\cdot(\partial_{J}\phi_{1})(f(x),u),$
+
+where $r\geq 0$ , $I_{1},I_{2},\cdots,I_{r},J\in{\mathbb{N}}^{n}$ , $1\leq k_{1},k_{2},\cdots,k_{r}\leq m$ . Thus the linear family $\partial_{I}\phi:M\times E_{1}\rightarrow E_{2}$ is of moderate growth, and the Lemma follows.
+∎
+
+Definition 2.11.
+
+Let $M_{1}$ , $M_{2}$ be Nash manifolds. A map $M_{1}\times E_{1}\rightarrow M_{2}\times E_{2}$ is called a tempered bundle map if it has the form
+
+$(x,u)\mapsto(f(x),\phi(x,u)),$
+
+where $f:M_{1}\rightarrow M_{2}$ is a Nash map, and $\phi:M_{1}\times E_{1}\rightarrow E_{2}$ is a tempered linear family.
+
+Lemma 2.12.
+
+Let $\psi_{1}:M_{1}\times E_{1}\rightarrow M_{2}\times E_{2}$ and $\psi_{2}:M_{2}\times E_{2}\rightarrow M_{3}\times E_{3}$ be tempered bundle maps, where
+$M_{1}$ , $M_{2}$ , $M_{3}$ are Nash manifolds, and $E_{1}$ , $E_{2}$ , $E_{3}$ are Fréchet  spaces. Then
+
+$\psi_{2}\circ\psi_{1}:M_{1}\times E_{1}\rightarrow M_{3}\times E_{3}$
+
+is also a tempered bundle map.
+
+Proof.
+
+Write $\psi_{1}=(f_{1},\phi_{1})$ and $\psi_{2}=(f_{2},\phi_{2})$ , with notations as in Definition 2.11.
+Define a linear family
+
+$\phi^{\prime}_{2}:M_{1}\times E_{2}\rightarrow E_{3},\quad(x,v)\mapsto\phi_{2}(f_{1}(x),v).$
+
+By Lemma 2.10, this linear family is tempered. Note that
+
+$(\psi_{2}\circ\psi_{1})(x,u)=((f_{2}\circ f_{1})(x),\phi_{2}^{\prime}(x,\phi_{1}(x,u))).$
+
+Hence the lemma follows by Lemma 2.9.
+∎
+
+2.4. Tempered vector bundles
+
+Let $M$ be a Nash manifold and let $\mathsf{E}$ be a Fréchet  bundle over $M$ , namely, a topological vector bundle over $M$ such that all the fibres are Fréchet  spaces.
+A local chart of $\mathsf{E}$ is defined to be a triple $(U,E,\phi)$ , where $U$ is an open Nash submanifold of $M$ , $E$ is a fibre of
+$\mathsf{E}$ , and
+
+$\phi:U\times E\rightarrow\mathsf{E}|_{U}$
+
+is a topological isomorphism of vector bundles over $U$ , where $\mathsf{E}|_{U}$ denotes the restriction of $\mathsf{E}$ to $U$ , which is a topological vector bundle over $U$ .
+
+Definition 2.13.
+
+A tempered structure on $\mathsf{E}$ is a subset ${\mathcal{T}}_{\mathsf{E}}$ of the set of all local charts of $\mathsf{E}$ with the following properties:
+
+•
+
+every two elements $(U_{1},E_{1},\phi_{1})$ , $(U_{2},E_{2},\phi_{2})$ in ${\mathcal{T}}_{\mathsf{E}}$ are compatible in the sense that
+the map
+
+$\phi^{-1}_{2}\circ\phi_{1}:(U_{1}\cap U_{2})\times E_{1}\rightarrow(U_{1}\cap U_{2})\times E_{2}$
+
+and its inverse are both tempered bundle maps;
+
+•
+
+for every local chart of $\mathsf{E}$ , if it is compatible with all elements of ${\mathcal{T}}_{\mathsf{E}}$ , then it belongs to ${\mathcal{T}}_{\mathsf{E}}$ ;
+
+•
+
+there exists a finite family $\{(U_{i},E_{i},\phi_{i})\}_{i=1}^{k}$ ( $k\geq 0$ ) of elements of ${\mathcal{T}}_{\mathsf{E}}$ such that
+$\{U_{i}\}_{i=1}^{k}$ is a covering of $M$ .
+
+Remark.
+
+Recall that the notion of tempered bundle maps between trivial Fréchet  bundles over Nash manifolds has been defined in Definition 2.11.
+Suppose that there is a finite family $\{(U_{i},E_{i},\phi_{i})\}_{i=1}^{k}$ ( $k\geq 0$ ) of pairwise compatible local charts of $\mathsf{E}$ such that
+$\{U_{i}\}_{i=1}^{k}$ is a covering of $M$ . Then by Lemmas 2.7 and 2.12, all the local charts of $\mathsf{E}$ that are compatible with all $(U_{i},E_{i},\phi_{i})$ ’s form a tempered structure on $\mathsf{E}$ .
+
+Definition 2.14.
+
+A tempered vector bundle is a triple $(M,\mathsf{E},{\mathcal{T}}_{\mathsf{E}})$ , where $M$ is a Nash manifold, $\mathsf{E}$ is a Fréchet  bundle over $M$ and ${\mathcal{T}}_{\mathsf{E}}$ is a tempered structure on $\mathsf{E}$ .
+
+When ${\mathcal{T}}_{\mathsf{E}}$ is understood, we call $\mathsf{E}$ a tempered vector bundle over $M$ .
+Obviously every trivial Fréchet  bundle over a Nash manifold is canonically a tempered vector bundle. For every tempered vector bundle $(M,\mathsf{E},{\mathcal{T}}_{\mathsf{E}})$ and every Nash submanifold $Z$ of $M$ , $\mathsf{E}|_{Z}$ is obviously a tempered vector bundle over $Z$ .
+
+Generalizing the notion of tempered bundle maps between trivial Fréchet  bundles as given in Definition 2.11, we make the following definition.
+
+Definition 2.15.
+
+Let $(M_{1},\mathsf{E}_{1},{\mathcal{T}}_{\mathsf{E}_{1}})$ and $(M_{2},\mathsf{E}_{2},{\mathcal{T}}_{\mathsf{E}_{2}})$ be two tempered vector bundles.
+A map $f:\mathsf{E}_{1}\rightarrow\mathsf{E}_{2}$ is called a tempered bundle map if there is a Nash map $f_{0}:M_{1}\rightarrow M_{2}$ such that
+the diagram
+
+$\begin{CD}\mathsf{E}_{1}@>{f}>{}>\mathsf{E}_{2}\\
+@V{}V{}V@V{}V{}V\\
+M_{1}@>{f_{0}}>{}>M_{2}\\
+\end{CD}$
+
+commutes, and for every $(U_{1},E_{1},\phi_{1})\in{\mathcal{T}}_{\mathsf{E}_{1}}$ and $(U_{2},E_{2},\phi_{2})\in{\mathcal{T}}_{\mathsf{E}_{2}}$ with $f_{0}(U_{1})\subset U_{2}$ , the map
+
+$\phi_{2}^{-1}\circ f\circ\phi_{1}:U_{1}\times E_{1}\rightarrow U_{2}\times E_{2}$
+
+is a tempered bundle map in the sense of Definition 2.11.
+
+By Lemmas 2.7 and 2.12, Definition 2.15 agrees with Definition 2.11 for trivial Fréchet  bundles.
+
+Proposition 2.16.
+
+The composition of two tempered bundle maps between tempered vector bundles is also a tempered bundle map.
+
+Proof.
+
+This follows easily from Lemma 2.12.
+∎
+
+3. Representations and homogeneous tempered vector bundles
+
+3.1. The action of compactly supported distributions
+
+Let $G$ be a Lie group. Recall from the Introduction that $\mathfrak{g}$ denotes the complexified Lie algebra of $G$ .
+Let ${\mathrm{M}}_{c}(G)$ denote the space of compactly supported Borel measures on $G$ . It is an associative algebra under convolutions. Every representation $V$ of $G$ is naturally an ${\mathrm{M}}_{c}(G)$ -module:
+
+(23)
+
+$\mu.v:=\int_{G}g.v\,{\mathrm{d}}\mu(g),\qquad\mu\in{\mathrm{M}}_{c}(G),\,v\in V.$
+
+Let $\operatorname{D}_{c}^{-\infty}(G)$ denote the space of compactly supported distributions on $G$ . It is an associative algebra under convolutions, and contains both ${\mathrm{M}}_{c}(G)$ and $\operatorname{U}(\mathfrak{g})$ as subalgebras. Moreover, by the structure theory of compactly supported distributions, we have that
+
+(24)
+
+$\operatorname{D}_{c}^{-\infty}(G)={\mathrm{M}}_{c}(G)\cdot\operatorname{U}(\mathfrak{g})=\operatorname{U}(\mathfrak{g})\cdot{\mathrm{M}}_{c}(G).$
+
+Every smooth representation $V$ of $G$ is naturally a $\operatorname{D}_{c}^{-\infty}(G)$ -module by requiring that
+
+(25)
+
+$\lambda(\eta.v)=\langle\eta,\phi_{\lambda,v}\rangle,\qquad\eta\in\operatorname{D}_{c}^{-\infty}(G),\,v\in V,$
+
+for all continuous linear functionals $\lambda$ on $V$ . Here $\phi_{\lambda,v}\in\textit{C}^{\,\infty}(G)$ denotes the matrix coefficient $g\mapsto\lambda(g.v)$ .
+This action of $\operatorname{D}_{c}^{-\infty}(G)$ extends the existing actions of $G$ , ${\mathrm{M}}_{c}(G)$ and $\operatorname{U}(\mathfrak{g})$ on $V$ .
+
+Remark.
+
+The existence of $\eta.v\in V$ satisfying (25) follows from (24), and the previously defined actions of ${\mathrm{M}}_{c}(G)$ and $\operatorname{U}(\mathfrak{g})$ on $V$ .
+
+3.2. The category $\mathcal{S}\mathrm{mod}_{G}$
+
+In the rest of this article, suppose that $G$ is an almost linear Nash group as in the Introduction.
+
+Lemma 3.1.
+
+Let
+
+(26)
+
+$G\times E\rightarrow E,\quad(g,u)\mapsto g.u$
+
+be a linear action of $G$ on a Fréchet  space $E$ . If the map (26) is smooth, and has moderate growth as a linear family, then it is tempered as a linear family.
+
+Proof.
+
+This is known to experts. The proof follows by using the identity
+
+$(X.\phi)(g,u)=\phi(g,X.u),\quad\textrm{for all }X\in\operatorname{U}(\mathfrak{g}),\,g\in G,\,u\in E,$
+
+where $\phi$ denotes the map (26).
+∎
+
+As in the Introduction, let $\mathcal{S}\mathrm{mod}_{G}$ denote the category of smooth Fréchet  representations of $G$ of moderate growth. By Lemma 3.1, the action map of every representation in $\mathcal{S}\mathrm{mod}_{G}$ is a tempered linear family.
+
+The following lemma is easily checked.
+
+Lemma 3.2.
+
+Let $V$ be a representation in $\mathcal{S}\mathrm{mod}_{G}$ . Then all subrepresentations and quotient representations of $V$ are representations in $\mathcal{S}\mathrm{mod}_{G}$ .
+
+3.3. Homogeneous tempered vector bundles
+
+Let $M$ be a left $G$ -Nash manifold, namely, a Nash manifold carrying a left Nash action $G\times M\rightarrow M$ . By a tempered left $G$ -vector bundle over $M$ , we mean a tempered vector bundle
+$\mathsf{E}$ over $M$ , together with an action $G\times\mathsf{E}\rightarrow\mathsf{E}$ which is a tempered bundle map. Here $G\times\mathsf{E}$ is obviously viewed as a tempered vector bundle over $G\times M$ .
+
+Given a Nash subgroup $H$ of $G$ , and a representation $V_{0}$ of $H$ in the category ${\mathcal{S}}\mathrm{mod}_{H}$ , in what follows we define a canonical tempered structure ${\mathcal{T}}_{G\times^{H}V_{0}}$ on the topological vector bundle $G\times^{H}V_{0}$ over the Nash manifold
+$G/H$ . Here and as usual, $G\times^{H}V_{0}$ denotes the orbit space of the action
+
+$H\times(G\times V_{0})\rightarrow G\times V_{0},\quad(h,(g,v))\mapsto(gh^{-1},h.v).$
+
+Write $\pi:G\rightarrow G/H$ for the quotient map. It is a surjective submersive Nash map. By [3, Theorem 2.4.3], there exists a finite open cover
+
+$G/H=\cup_{i=1}^{k}U_{i}\quad(k\geq 0)$
+
+by open Nash submanifolds of $G/H$ such that $\pi$ has a Nash section $s_{i}$ on each $U_{i}$ . It is easy to check that
+the map
+
+$\begin{array}[]{rcl}\psi_{i}:U_{i}\times V_{0}&\rightarrow&(G\times^{H}V_{0})|_{U_{i}}\\
+(x,v)&\mapsto&(s_{i}(x),v)\end{array}$
+
+is a topological isomorphism of vector bundles over $U_{i}$ . For all $1\leq i,j\leq k$ , the transition map
+
+(27)
+
+$\psi_{j}^{-1}\circ\psi_{i}:(U_{i}\cap U_{j})\times V_{0}\rightarrow(U_{i}\cap U_{j})\times V_{0},$
+
+is given by
+
+$(x,v)\mapsto(x,(s_{j}(x)^{-1}s_{i}(x)).v).$
+
+By Lemmas 3.1 and 2.10, (27) is a tempered bundle map. Thus the local charts $\{(U_{i},V_{0},\psi_{i})\}_{i}$ are pairwise compatible and all the local charts of $G\times^{H}V_{0}$ that are compatible with all $(U_{i},V_{0},\psi_{i})$ ’s form a tempered structure on $G\times^{H}V_{0}$ . It is easy to see that this tempered structure is independent of the choice of the finite family $\{(U_{i},s_{i})\}_{i=1}^{k}$ . Thus $G\times^{H}V_{0}$ is canonically a tempered vector bundle over $G/H$ . Moreover, it is easily checked that $G\times^{H}V_{0}$ is in fact a tempered left $G$ -vector bundle over $G/H$ , under the obvious actions of $G$ .
+
+4. A proof of Theorem 1.4
+
+Recall that $G$ and $\mathfrak{g}$ act on ${\mathcal{S}}(G)$ by right translations.
+
+Lemma 4.1.
+
+Assume that $G$ is connected. Then
+
+$\dim\operatorname{H}_{0}(\mathfrak{g};{\mathcal{S}}(G))=1.$
+
+Proof.
+
+By Poincaré duality for Lie algebra cohomologies, we have that
+
+(28)
+
+$\operatorname{H}_{0}(\mathfrak{g};{\mathcal{S}}(G))\cong\operatorname{H}^{\dim\mathfrak{g}}(\mathfrak{g};{\mathcal{S}}(G)\otimes\wedge^{\dim\mathfrak{g}}\mathfrak{g}).$
+
+Note that
+
+${\mathcal{S}}(G)\otimes\wedge^{\dim\mathfrak{g}}\mathfrak{g}\cong{\mathcal{S}}(G)$
+
+as representations of $G$ , and hence they are isomorphic to each other as $\mathfrak{g}$ -modules. Thus
+
+(29)
+
+$\operatorname{H}^{\dim\mathfrak{g}}(\mathfrak{g};{\mathcal{S}}(G)\otimes\wedge^{\dim\mathfrak{g}}\mathfrak{g})\cong\operatorname{H}^{\dim\mathfrak{g}}(\mathfrak{g};{\mathcal{S}}(G)).$
+
+By [25, Theorem 4.3], one has that
+
+(30)
+
+$\operatorname{H}^{i}_{{\mathrm{DR}},{\mathcal{S}}}(G)\cong\operatorname{H}^{i}_{{\mathrm{DR}},c}(G),\quad\textrm{ for all $i\in\mathbb{Z}$},$
+
+where
+$\operatorname{H}^{i}_{{\mathrm{DR}},{\mathcal{S}}}(G)$ denotes the $i$ th de Rham cohomology of the Nash manifold $G$ with Schwartz coefficients and
+$\operatorname{H}^{i}_{{\mathrm{DR}},c}(G)$ denotes the $i$ th de Rham cohomology of the smooth manifold $G$ with compactly supported smooth coefficients. Poincaré duality for de Rham cohomologies implies that
+
+(31)
+
+$\dim\operatorname{H}^{\dim\mathfrak{g}}_{{\mathrm{DR}},c}(G)=1.$
+
+By comparing the complexes computing the cohomologies, one has that
+
+(32)
+
+$\operatorname{H}^{i}_{{\mathrm{DR}},{\mathcal{S}}}(G)\cong\operatorname{H}^{i}(\mathfrak{g};{\mathcal{S}}(G)).$
+
+Combining (28), (29), (30), (31) and (32), the lemma follows.
+∎
+
+Recall that $E$ is a Fréchet  space, and $G$ acts on ${\mathcal{S}}(G,E)$ by right translations.
+
+Proposition 4.2.
+
+Assume that $G$ is connected. Then
+
+$\mathfrak{g}.{\mathcal{S}}(G,E)=\left\{f\in{\mathcal{S}}(G,E):\int_{G}f(g){\mathrm{d}}_{r}g=0\right\}.$
+
+Proof.
+
+Obviously, one has that
+
+$\mathfrak{g}.{\mathcal{S}}(G,E)\subset\left\{f\in{\mathcal{S}}(G,E):\int_{G}f(g){\mathrm{d}}_{r}g=0\right\}.$
+
+Thus the integration map
+
+${\mathcal{S}}(G,E)\rightarrow E,\quad f\mapsto\int_{G}f(g){\mathrm{d}}_{r}g,$
+
+which is surjective, descends to a surjective linear map
+
+(33)
+
+$J_{E}:\operatorname{H}_{0}(\mathfrak{g};{\mathcal{S}}(G,E))\rightarrow E.$
+
+It suffices to show that the above map is a linear isomorphism.
+
+When $E=\mathbb{C}$ , the linear map (33) becomes a surjective linear map
+
+(34)
+
+$J_{\mathbb{C}}:\operatorname{H}_{0}(\mathfrak{g};{\mathcal{S}}(G))\rightarrow\mathbb{C}.$
+
+Then Lemma 4.1 implies that (34) is a linear isomorphism.
+
+In general, we have an obvious commutative diagram
+
+$\begin{CD}\operatorname{H}_{0}(\mathfrak{g};{\mathcal{S}}(G))\widehat{\otimes}E@>{J_{\mathbb{C}}\otimes 1_{E}}>{}>\mathbb{C}\otimes E\\
+@V{}V{}V@V{}V{=}V\\
+\operatorname{H}_{0}(\mathfrak{g};{\mathcal{S}}(G,E))@>{J_{E}}>{}>E,\\
+\end{CD}$
+
+where $1_{E}$ denotes the identity map of $E$ . It follows from [18, II, §2, $n^{\circ}$ 1] that the left vertical arrow of the above diagram is a linear isomorphism. Since the top horizontal arrow is also a linear isomorphism, the proposition follows.
+
+∎
+
+Similar to (9), let $\operatorname{D}_{c}^{\infty}(G)$ denote the space of compactly supported smooth densities on $G$ , equivalently,
+
+$\operatorname{D}_{c}^{\infty}(G)=\textit{C}_{c}^{\infty}(G)\cdot{\mathrm{d}}_{r}g.$
+
+It is a subalgebra of $\operatorname{D}_{c}^{-\infty}(G)$ . Dixmier–Malliavin’s Theorem [12, Theorem 3.3] asserts that
+
+$V=\operatorname{D}_{c}^{\infty}(G).V,$
+
+for every smooth Fréchet  representation $V$ of $G$ .
+
+Lemma 4.3.
+
+Assume that $G$ is connected. Then
+
+$\left\{f\in{\mathcal{S}}(G,E):\int_{G}f(g){\mathrm{d}}_{r}g=0\right\}=\sum_{g\in G}(g-1).{\mathcal{S}}(G,E).$
+
+Proof.
+
+One has that
+
+$\displaystyle\left\{f\in{\mathcal{S}}(G,E):\int_{G}f(g){\mathrm{d}}_{r}g=0\right\}$
+
+$\displaystyle=$
+$\displaystyle\mathfrak{g}.{\mathcal{S}}(G,E)\qquad\quad\textrm{by Proposition \ref{thmA100}}$
+
+$\displaystyle=$
+$\displaystyle\mathfrak{g}.(\operatorname{D}_{c}^{\infty}(G).{\mathcal{S}}(G,E))\qquad\quad\textrm{by Dixmier--Malliavin's Theorem}$
+
+$\displaystyle=$
+$\displaystyle(\mathfrak{g}\cdot\operatorname{D}_{c}^{\infty}(G)).{\mathcal{S}}(G,E))$
+
+$\displaystyle=$
+$\displaystyle\sum_{g\in G}((g-1)\cdot\operatorname{D}^{\infty}_{c}(G)).{\mathcal{S}}(G,E)\qquad\quad\textrm{by Theorem \ref{thmA0}}$
+
+$\displaystyle=$
+$\displaystyle\sum_{g\in G}(g-1).(\operatorname{D}^{\infty}_{c}(G).{\mathcal{S}}(G,E))$
+
+$\displaystyle=$
+$\displaystyle\sum_{g\in G}(g-1).{\mathcal{S}}(G,E)\qquad\quad\textrm{by Dixmier--Malliavin's Theorem.}$
+
+∎
+
+Lemma 4.3 holds without the assumption that $G$ is connected, as in the following proposition.
+
+Proposition 4.4.
+
+For every almost linear Nash group $G$ and every Fréchet  space $E$ ,
+
+(35)
+
+$\left\{f\in{\mathcal{S}}(G,E):\int_{G}f(g){\mathrm{d}}_{r}g=0\right\}=\sum_{g\in G}(g-1).{\mathcal{S}}(G,E).$
+
+Proof.
+
+Let $G^{\circ}$ denote the identity connected component of $G$ . Write
+
+$G=G^{\circ}\,\sqcup\,G^{\circ}g_{1}\,\sqcup\,\cdots\,\sqcup G^{\circ}g_{k},\qquad(k\geq 0),$
+
+where $g_{1},\cdots,g_{k}\in G$ .
+It is easy to see that the space of the left hand side of (35) equals
+
+$\left\{f\in{\mathcal{S}}(G^{\circ},E)\,:\,\int_{G}f(g){\mathrm{d}}_{r}g=0\right\}\oplus\bigoplus_{i=1}^{k}(g_{i}-1).{\mathcal{S}}(G^{\circ},E).$
+
+Here ${\mathcal{S}}(G^{\circ},E)$ is viewed as a subspace of ${\mathcal{S}}(G,E)$ , by extension by zero. Thus the proposition follows from Lemma 4.3.
+∎
+
+Lemma 4.5.
+
+Let $A\subset G$ and denote by $\langle A\rangle$ the subgroup of $G$ generated by $A$ . For every representation $V$ of $G$ ,
+
+$\sum_{a\in A}(a-1).V=\sum_{a\in\langle A\rangle}(a-1).V.$
+
+Proof.
+
+Every (non-necessarily continuous) linear functional on $V$ fixed by the subset $A\subset G$ is fixed by the subgroup $\langle A\rangle$ . This implies the lemma.
+∎
+
+Lemma 4.6.
+
+Assume that $G$ is connected. Then
+
+$\mathfrak{g}.V=\sum_{g\in G}(g-1).V,$
+
+for every representation $V$ in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+Proof.
+
+By Propositions 4.4 and 4.2,
+
+$\mathfrak{g}.{\mathcal{S}}(G,E)=\sum_{g\in G}(g-1).{\mathcal{S}}(G,E).$
+
+The lemma then follows from the observation that every representation $V$ in ${\mathcal{S}}\mathrm{mod}_{G}$
+can be realized as a quotient of ${\mathcal{S}}(G,V)$ (Here $G$ acts on ${\mathcal{S}}(G,V)$ by the right translations on the $G$ factor).
+∎
+
+Proposition 4.7.
+
+For every subset $A\subset G$ that intersects all connected components of $G$ ,
+
+$\sum_{g\in G}(g-1).{\mathcal{S}}(G,E)=\mathfrak{g}.{\mathcal{S}}(G,E)+\sum_{a\in A}(a-1).{\mathcal{S}}(G,E).$
+
+Proof.
+
+Recall that $G^{\circ}$ denotes the identity connected component of the group $G$ . By Lemmas 4.6 and 4.5,
+
+$\displaystyle\mathfrak{g}.{\mathcal{S}}(G,E)+\sum_{a\in A}(a-1).{\mathcal{S}}(G,E)$
+$\displaystyle=$
+$\displaystyle\sum_{g\in G^{\circ}\cup A}(g-1).{\mathcal{S}}(G,E)$
+
+$\displaystyle=$
+$\displaystyle\sum_{g\in G}(g-1).{\mathcal{S}}(G,E).$
+
+∎
+
+Theorem 1.4 is now proved by combining Propositions 4.4 and 4.7.
+It has the following interesting consequence.
+
+Corollary 4.8.
+
+Let $G$ be an almost linear Nash group. Then every right invariant linear functional on ${\mathcal{S}}(G)$ is automatically continuous.
+
+Proof.
+
+Every right invariant linear functional $\phi$ on ${\mathcal{S}}(G)$ factors through the coinvariant space ${\mathcal{S}}(G)_{G}$ , which is a 1-dimensional Hausdorff topological vector space by Theorem 1.4. Thus $\phi$ must be continuous.
+∎
+
+5. Schwartz homologies
+
+5.1. Relatively projective representations
+
+Recall from Definition 1.5 the notion of relatively projective representations in ${\mathcal{S}}\mathrm{mod}_{G}$ and also
+the notion of principal left (or right) $G$ -Nash bundles from Example 1.6. Let $\mathrm{d}_{l}g$ denote a fixed left invariant Haar measure on $G$ .
+
+Lemma 5.1.
+
+For every principal right $G$ -Nash bundle $M$ and every Fréchet  space $E$ , there exists a smooth function
+$\chi$ on $M$ with the following properties:
+
+•
+
+the linear map
+
+$\mathcal{S}(M,E)\rightarrow\mathcal{S}(G\times M,E),\quad f\mapsto((g,x)\mapsto\chi(xg)f(x))$
+
+is well-defined and continuous;
+
+•
+
+$\int_{G}\chi(xg)\mathrm{d}_{l}g=1$ for all $x\in M$ .
+
+Proof.
+
+We prove the trivial bundle case by assuming that $M=Y\times G$ , where $Y$ is a Nash manifold and $G$ acts on $M$ by right translations on the second factor.
+Note that the general case follows from a local trivialization technique (see, for example the proof of [5, Proposition 7]) . Take a function $f\in\mathcal{S}(G)$ with $\int_{G}f(g)\mathrm{d}_{l}g=1$ . Define $\chi(y,g):=f(g)$ . It is easy to check that $\chi$ has the two properties of the lemma.
+∎
+
+Proposition 5.2.
+
+Let $M$ be a principal right $G$ -Nash bundle and let $E$ be a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ . Then ${\mathcal{S}}(M,E)$ is a relatively projective representation in ${\mathcal{S}}\mathrm{mod}_{G}$ , with the action given by
+
+(36)
+
+$(g.f)(x):=g.f(xg),\quad\textrm{ $g\in G$, $x\in M$ and $f\in{\mathcal{S}}(M,E)$.}$
+
+Proof.
+
+It follows from [14, Propositions 1.4.4 and 1.4.5] that ${\mathcal{S}}(M,E)$ is in ${\mathcal{S}}\mathrm{mod}_{G}$ . The proof that ${\mathcal{S}}(M,E)$ is relatively projective is similar to that of [5, Theorem 6]. We just sketch it here. Let $\chi\in C^{\infty}(M)$ be as in Lemma 5.1. For each
+$f\in{\mathcal{S}}(M,E)$ , define
+
+$f_{\chi}\in{\mathcal{S}}(G\times M,E)={\mathcal{S}}(G,{\mathcal{S}}(M,E))$
+
+by
+
+$f_{\chi}(g,x):=\chi(xg)f(x),\quad g\in G,x\in M.$
+
+Let $\alpha:V_{1}\rightarrow V_{2}$ be a surjective strong homomorphism in ${\mathcal{S}}\mathrm{mod}_{G}$ , and let $\beta:{\mathcal{S}}(M,E)\rightarrow V_{2}$ be a homomorphism in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+Take a continuous linear section $\tau:V_{2}\rightarrow V_{1}$ of $\alpha$ (which may or may not be $G$ -equivariant). Define a map
+
+$\tilde{\beta}:{\mathcal{S}}(M,E)\rightarrow V_{1},\quad f\mapsto\int_{G}g.\tau(g^{-1}.\beta(f_{\chi}(g)))\mathrm{d}_{l}g.$
+
+It is easy to check that $\tilde{\beta}$ is a homomorphism in ${\mathcal{S}}\mathrm{mod}_{G}$ which lifts $\beta$ . This proves the proposition.
+∎
+
+Remark.
+
+If $M$ is a principal left $G$ -Nash bundle and $E$ is a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ , then ${\mathcal{S}}(M,E)$ is also a relatively projective representation in ${\mathcal{S}}\mathrm{mod}_{G}$ , with the action as in (3).
+
+For every Fréchet  space $E$ , write ${\mathcal{S}}(G,E)_{l}$ for the Fréchet  space ${\mathcal{S}}(G,E)$ carrying the representation of $G$ by the left translations; and write
+${\mathcal{S}}(G,E)_{r}$ for the same space carrying the representation of $G$ by the right translations.
+More generally, given a representation $E$ in ${\mathcal{S}}\mathrm{mod}_{G}$ , there are four natural actions of $G$ on the Fréchet  space ${\mathcal{S}}(G,E)$ :
+
+$(g.f)(x):=f(g^{-1}x),\,g.(f(g^{-1}x)),\,f(xg),\,\textrm{ or }\,g.(f(xg)),$
+
+for all $g,x\in G$ , $f\in{\mathcal{S}}(G,E)$ . We respectively write ${\mathcal{S}}(G,E)_{l1}$ , ${\mathcal{S}}(G,E)_{l2}$ , ${\mathcal{S}}(G,E)_{r1}$ and ${\mathcal{S}}(G,E)_{r2}$ for the resulting representations of $G$ .
+When the action of $G$ on $E$ is trivial, we have that
+
+${\mathcal{S}}(G,E)_{l1}={\mathcal{S}}(G,E)_{l2}={\mathcal{S}}(G,E)_{l}$
+
+and
+
+${\mathcal{S}}(G,E)_{r1}={\mathcal{S}}(G,E)_{r2}={\mathcal{S}}(G,E)_{r},$
+
+as representations of $G$ .
+
+Lemma 5.3.
+
+Let $E$ be a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ . Then
+
+${\mathcal{S}}(G,E)_{l1}\cong{\mathcal{S}}(G,E)_{l2}\cong{\mathcal{S}}(G,E)_{r1}\cong{\mathcal{S}}(G,E)_{r2}$
+
+as representations of $G$ , and they are relatively projective in
+${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+Proof.
+
+It is clear that
+
+${\mathcal{S}}(G,E)_{l1}\rightarrow{\mathcal{S}}(G,E)_{r1},\quad f\mapsto(g\mapsto f(g^{-1}))$
+
+is an isomorphism of representations of $G$ . Likewise,
+
+${\mathcal{S}}(G,E)_{l1}\rightarrow{\mathcal{S}}(G,E)_{l2},\quad f\mapsto(g\mapsto g.f(g)),$
+
+and
+
+${\mathcal{S}}(G,E)_{r1}\rightarrow{\mathcal{S}}(G,E)_{r2},\quad f\mapsto(g\mapsto g^{-1}.f(g)),$
+
+are also isomorphisms of representations of $G$ . This proves the first assertion of the lemma. The second assertion follows from Proposition 5.2.
+∎
+
+Lemma 5.3 and the following proposition imply that the category ${\mathcal{S}}\mathrm{mod}_{G}$ has enough relatively projective objects.
+
+Proposition 5.4.
+
+For every representation $E$ in ${\mathcal{S}}\mathrm{mod}_{G}$ ,
+
+(37)
+
+${\mathcal{S}}(G,E)_{r2}\rightarrow E,\quad f\mapsto\int_{G}f(g)\mathrm{d}_{r}g$
+
+is a surjective strong homomorphism in the category ${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+Proof.
+
+Clearly the map (37) is a surjective homorphism in ${\mathcal{S}}\mathrm{mod}_{G}$ . Pick $\phi\in{\mathcal{S}}(G)$ such that
+
+$\int_{G}\phi(g)\mathrm{d}_{r}g=1.$
+
+Then the surjective linear map (37) has a continuous linear section given by
+
+$v\mapsto(g\mapsto\phi(g)v).$
+
+∎
+
+Proposition 5.5.
+
+For every relatively projective representation $P$ and every representation $E$ in ${\mathcal{S}}\mathrm{mod}_{G}$ , the completed projective tensor product $P\widehat{\otimes}E$ is a relatively projective representation with the diagonal $G$ -action.
+
+Proof.
+
+By Proposition 5.4, every relatively projective representation $P$ is a direct summand of ${\mathcal{S}}(G,P)_{r2}$ . Since a direct summand of a relatively projective representation is relatively projective, it is enough to show that
+${\mathcal{S}}(G,P)_{r2}\widehat{\otimes}E$ is relatively projective for every representation $E$ in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+But this is obvious since
+
+${\mathcal{S}}(G,P)_{r2}\widehat{\otimes}E\cong{\mathcal{S}}(G,P\widehat{\otimes}E)_{r2}$
+
+as representations of $G$ .
+∎
+
+Proposition 5.6.
+
+A representation in ${\mathcal{S}}\mathrm{mod}_{G}$ is relatively projective if and only if it is isomorphic to a direct summand of a representation of the form
+${\mathcal{S}}(G,E)_{r}$ , where $E$ is a Fréchet  space.
+
+Proof.
+
+Since a direct summand of a relatively projective representation is relatively projective, the if part of the proposition follows from
+Lemma 5.3.
+The only if part follows from Lemma 5.3 and Proposition 5.4.
+∎
+
+The following result will be useful later.
+
+Proposition 5.7.
+
+When $G$ is compact, every representation in ${\mathcal{S}}\mathrm{mod}_{G}$ is relatively projective.
+
+Proof.
+
+This is well known. For a proof, see [11, Lemma 7] for example.
+∎
+
+5.2. The coinvariants of relatively projective representations
+
+Before going to the definition of Schwartz homology of representations in ${\mathcal{S}}\mathrm{mod}_{G}$ , we prove a remarkable property of relatively projective representations.
+
+Proposition 5.8.
+
+With the notation as in Proposition 5.2,
+
+$\sum_{g\in G}(g-1).{\mathcal{S}}(M,E)=\left\{f\in{\mathcal{S}}(M,E)\,:\,\int_{G}g.(f(xg))\mathrm{d}_{r}g=0,\textrm{ for all $x\in M$}\right\}.$
+
+Proof.
+
+When $M=G$ and the $G$ -action on $E$ is trivial, this is Theorem 1.4. For the general case, the proof is analogous to that of [5, Proposition 7]. We sketch the proof of the trivial bundle case for the convenience of the reader. So we assume that $M=Y\times G$ , where $Y$ is a Nash manifold and $G$ acts on $M$ by the right translations on the second factor.
+
+We have the topological linear isomorphisms
+
+(38)
+
+${\mathcal{S}}(M,E)\cong{\mathcal{S}}(M,E)\cong{\mathcal{S}}(G,{\mathcal{S}}(Y,E)).$
+
+Here the first isomorphism is $f\mapsto\tilde{f}$ , where
+
+$\tilde{f}(y,g)=g.f(y,g)\quad\textrm{for all }(y,g)\in M=Y\times G,$
+
+The second isomorphism is $f\mapsto\bar{f}$ , where
+
+$\bar{f}(g)(y):=f(y,g)\quad\textrm{for all }(y,g)\in Y\times G.$
+
+Let $G$ act on the first ${\mathcal{S}}(M,E)$ as in (36), act on the second ${\mathcal{S}}(M,E)$ by the right translations on $M$ , and act on
+${\mathcal{S}}(G,{\mathcal{S}}(Y,E))$ by the right translations on $G$ .
+It is easy to check that the isomorphisms in (38) are $G$ -equivariant.
+For every $f\in{\mathcal{S}}(M,E)$ , it is clear that
+
+$\int_{G}g.f(xg)\mathrm{d}_{r}g=0,\quad\textrm{for all $x\in M$}$
+
+if and only if
+
+$\int_{G}\bar{\tilde{f}}(g)\mathrm{d}_{r}g=0.$
+
+Thus the proposition (in the trivial bundle case) follows from Theorem 1.4.
+∎
+
+Remark.
+
+Proposition 5.8 will be crucial in our characterization of “Schwartz induced representations”, see Proposition 6.5.
+
+Theorem 5.9.
+
+For every relatively projective representation $V$ in ${\mathcal{S}}\mathrm{mod}_{G}$ , the coinvariant space $V_{G}$ is a Fréchet  space.
+
+Proof.
+
+By Proposition 5.6, $V$ is isomorphic to a direct summand of a representation of the form ${\mathcal{S}}(G,E)_{r}$ , where $E$ is a Fréchet  space. Theorem 1.4 implies that the coinvariant space
+
+$({\mathcal{S}}(G,E)_{r})_{G}\cong E$
+
+is Hausdorff. This implies that $V_{G}$ is also Hausdorff.
+∎
+
+In the rest of this subsection, we will give a proof of Theorem 1.7.
+Recall from (9) that $\operatorname{D}^{\varsigma}(G):={\mathcal{S}}(G){\mathrm{d}}_{r}g$ is the space of Schwartz densities on $G$ .
+For every Fréchet  space $E$ , as in (10), the induced action of $\operatorname{D}^{\varsigma}(G)$ on
+${\mathcal{S}}(G,E)_{r}$ is given by
+
+(39)
+
+$(\mu.f)(x):=\int_{G}f(xg){\mathrm{d}}\mu(g),\quad\mu\in\operatorname{D}^{\varsigma}(G),\,f\in{\mathcal{S}}(G,E)_{r},\,x\in G.$
+
+Recall that $\mathrm{I}^{\varsigma}(G):=\{\mu\in\operatorname{D}^{\varsigma}(G)\,:\,\int_{G}1\operatorname{d}\!\mu(g)=0\}.$
+
+Proposition 5.10.
+
+For every subset $A\subset G$ that intersects all connected components of $G$ ,
+
+$\mathrm{I}^{\varsigma}(G).{\mathcal{S}}(G,E)_{r}=\sum_{g\in G}(g-1).{\mathcal{S}}(G,E)_{r}=\mathfrak{g}.{\mathcal{S}}(G,E)_{r}+\sum_{a\in A}(a-1).{\mathcal{S}}(G,E)_{r}.$
+
+Proof.
+
+The second equality was already proved in Proposition 4.7.
+On the other hand, Theorem 1.4 implies that
+
+$\mathrm{I}^{\varsigma}(G)=\sum_{g\in G}\operatorname{D}^{\varsigma}(G)\cdot(g-1).$
+
+By applying the push-forward map of measures through the map $G\rightarrow G,x\mapsto x^{-1}$ , the above equality implies that
+
+$\mathrm{I}^{\varsigma}(G)=\sum_{g\in G}(g-1)\cdot\operatorname{D}^{\varsigma}(G).$
+
+Thus by
+Dixmier–Malliavin’s Theorem [12, Theorem 3.3], one has that
+
+$\displaystyle\mathrm{I}^{\varsigma}(G).{\mathcal{S}}(G,E)_{r}$
+$\displaystyle=$
+$\displaystyle\sum_{g\in G}((g-1)\cdot\operatorname{D}^{\varsigma}(G)).{\mathcal{S}}(G,E)_{r}$
+
+$\displaystyle=$
+$\displaystyle\sum_{g\in G}(g-1).{\mathcal{S}}(G,E)_{r}.$
+
+∎
+
+As in the proof of Lemma 4.6, Lemma 5.3 and Proposition 5.4 imply that every representation $V$ in ${\mathcal{S}}\mathrm{mod}_{G}$ can be realized as a quotient of ${\mathcal{S}}(G,V)_{r1}$ . Then the first assertion of Theorem 1.7 follows from Proposition 5.10. The second assertion has already been established in Theorem 5.9.
+
+5.3. Schwartz homologies
+
+In this subsection, we present a Schwartz homology theory for representations in the category ${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+Definition 5.11.
+
+For every representation $V$ in the category ${\mathcal{S}}\mathrm{mod}_{G}$ , a strong projective resolution of $V$ is an exact sequence
+
+$\cdots\rightarrow P_{2}\rightarrow P_{1}\rightarrow P_{0}\rightarrow V\rightarrow 0$
+
+in ${\mathcal{S}}\mathrm{mod}_{G}$ , where $P_{i}$ ’s are all relatively projective, and all the arrows are strong homomorphisms.
+
+The existence of strong projective resolutions of every representation in the category ${\mathcal{S}}\mathrm{mod}_{G}$ follows directly from
+Proposition 5.4.
+
+Definition 5.12.
+
+For every representation $V$ in ${\mathcal{S}}\mathrm{mod}_{G}$ and every $i\in{\mathbb{Z}}$ , the $i$ th Schwartz homology $\operatorname{H}^{{\mathcal{S}}}_{i}(G;V)$ of $V$ is defined to be the $i$ th homology of the chain complex $(P_{\bullet})_{G}$ , where $P_{\bullet}\rightarrow V\rightarrow 0$ is a strong projective resolution of $V$ .
+
+We equip the Schwartz homology $\operatorname{H}^{{\mathcal{S}}}_{i}(G;V)$ with the subquotient topology from the complex $(P_{\bullet})_{G}$ . As a locally convex topological vector spaces, it does not depend on the choice of the strong projective resolution $P_{\bullet}\rightarrow V\rightarrow 0$ of $V$ . This follows from the comparison theorem as in [21, Section 2] or [5, Section 4]. For a homomorphism
+$\alpha:V_{1}\rightarrow V_{2}$ in ${\mathcal{S}}\mathrm{mod}_{G}$ , the induced continuous linear map $\tilde{\alpha}:\operatorname{H}^{{\mathcal{S}}}_{i}(G;V_{1})\rightarrow\operatorname{H}^{{\mathcal{S}}}_{i}(G;V_{2})$ is canonically defined as done in classical homological algebra, see for
+example [21, Section 2].
+
+Proposition 5.13.
+
+For every representation $V$ in ${\mathcal{S}}\mathrm{mod}_{G}$ , $\operatorname{H}^{{\mathcal{S}}}_{0}(G;V)=V_{G}$ as topological vector spaces.
+
+Proof.
+
+Let
+
+$\cdot\cdot\cdot\rightarrow P_{1}\rightarrow P_{0}\overset{\alpha}{\rightarrow}V\rightarrow 0$
+
+be a strong projective resolution of $V$ in ${\mathcal{S}}\mathrm{mod}_{G}$ . Since taking coinvariants is right exact, we have the exact sequence
+
+$(P_{1})_{G}\rightarrow(P_{0})_{G}\overset{\tilde{\alpha}}{\rightarrow}V_{G}\rightarrow 0.$
+
+By the open mapping theorem [30, Theorem 17.1], the map $\alpha$ is open, then so is $\tilde{\alpha}$ . Now it follows easily that $\tilde{\alpha}$ induces a topological linear isomorphism from $\operatorname{H}^{{\mathcal{S}}}_{0}(G;V)$ to $V_{G}$ .
+∎
+
+6. Schwartz sections and Schwartz inductions
+
+6.1. Schwartz sections
+
+Recall that tempered vector bundles have been defined in Section 2.4.
+In this subsection, we define Schwartz sections of a tempered vector bundle. This generalizes the definition of Schwartz sections of Nash vector bundles, see [1, Section 5].
+
+Let $(M,\mathsf{E},{\mathcal{T}}_{\mathsf{E}})$ be a tempered vector bundle. Suppose that $\{(U_{i},E_{i},\phi_{i})\}_{i=1}^{k}$ ( $k\geq 0$ ) are elements of
+${\mathcal{T}}_{\mathsf{E}}$ such that $\{U_{i}\}_{i=1}^{k}$ is a covering of $M$ . Write $\Gamma^{\varsigma}(U_{i},U_{i}\times E_{i})$ for the space of the sections which correspond to Schwartz functions in
+${\mathcal{S}}(U_{i},E_{i})$ . This is obviously a Fréchet  space.
+Define
+
+$\Gamma^{\varsigma}(U_{i},\mathsf{E}|_{U_{i}}):=\{\phi_{i}\circ s\,:\,s\in\Gamma^{\varsigma}(U_{i},U_{i}\times E_{i})\},$
+
+which is also obviously a Fréchet  space.
+
+Denote by
+$\Gamma(M,\mathsf{E})$ the space of continuous sections of the bundle $\mathsf{E}$ over $M$ . Then extension by zero gives a continuous linear map
+
+(40)
+
+$\bigoplus_{i=1}^{k}\Gamma^{\varsigma}(U_{i},\mathsf{E}|_{U_{i}})\rightarrow\Gamma(M,\mathsf{E}).$
+
+Definition 6.1.
+
+With the notation as above, the Schwartz sections $\Gamma^{\varsigma}(M,\mathsf{E})$ of the tempered vector bundle $\mathsf{E}$ over the Nash manifold $M$ is defined to be the image of the map (40), equipped with the quotient topology of the domain.
+
+Proposition 6.2.
+
+The definition of $\Gamma^{\varsigma}(M,\mathsf{E})$ (as a topological vector space) does not depend on the choice of the local charts $\{(U_{i},E_{i},\phi_{i})\}_{i=1}^{k}$ .
+
+Proof.
+
+The proof is similar to that of [1, Proposition 5.1.2].
+∎
+
+Proposition 6.3.
+
+Suppose that the Nash manifold $M$ carries a left Nash $G$ -action. Let $\mathsf{E}$ be a tempered left $G$ -vector bundle over $M$ . Then for every $g\in G$ and $\phi\in\Gamma^{\varsigma}(M,\mathsf{E})$ ,
+
+(41)
+
+$\begin{array}[]{rcl}g.\phi:M&\rightarrow&\mathsf{E},\\
+x&\mapsto&g.(\phi(g^{-1}.x))\end{array}$
+
+is a section in $\Gamma^{\varsigma}(M,\mathsf{E})$ . Moreover, the Fréchet  space $\Gamma^{\varsigma}(M,\mathsf{E})$ is a representation in
+${\mathcal{S}}\mathrm{mod}_{G}$ under the action
+
+$(g,\phi)\mapsto g.\phi.$
+
+Proof.
+
+We have an obvious tempered vector bundle $G\times\mathsf{E}$ over $G\times M$ . Moreover,
+
+$\Gamma^{\varsigma}(G\times M,G\times\mathsf{E})={\mathcal{S}}(G)\widehat{\otimes}\Gamma^{\varsigma}(M,\mathsf{E}).$
+
+Write $\Gamma_{1}^{\varsigma}(G\times M,G\times\mathsf{E}):=\Gamma^{\varsigma}(G\times M,G\times\mathsf{E})$ , to be viewed as a representation of $G$ under the left translations of $G$ on ${\mathcal{S}}(G)$ . This is a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+Note that the map
+
+$G\times\mathsf{E}\rightarrow G\times\mathsf{E},\quad(g,v)\mapsto(g,g.v)$
+
+is an isomorphism of tempered vector bundles over the Nash isomorphism
+
+$G\times M\rightarrow G\times M,\quad(g,x)\mapsto(g,g.x).$
+
+Thus it induces a topological linear automorphism
+
+$\begin{array}[]{rcl}\eta:\Gamma^{\varsigma}(G\times M,G\times\mathsf{E})&\rightarrow&\Gamma^{\varsigma}(G\times M,G\times\mathsf{E}),\\
+\phi&\mapsto&((g,x)\mapsto(g,g.(\phi(g,g^{-1}.x)))).\\
+\end{array}$
+
+Write $\Gamma_{2}^{\varsigma}(G\times M,G\times\mathsf{E}):=\Gamma^{\varsigma}(G\times M,G\times\mathsf{E})$ , to be viewed as a representation of $G$ such that
+
+$\eta:\Gamma_{1}^{\varsigma}(G\times M,G\times\mathsf{E})\rightarrow\Gamma_{2}^{\varsigma}(G\times M,G\times\mathsf{E})$
+
+is an isomorphism of representations of $G$ . Then
+$\Gamma_{2}^{\varsigma}(G\times M,G\times\mathsf{E})$ is also a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+Define an action of $G$ on $\Gamma(M,\mathsf{E})$ as in (41).
+Now define a linear map
+
+$\begin{array}[]{rcl}\mathrm{J}:\Gamma_{2}^{\varsigma}(G\times M,G\times\mathsf{E})&\rightarrow&\Gamma(M,\mathsf{E}),\\
+\phi&\mapsto&\left(x\mapsto\int_{G}\phi(g,x)\operatorname{d}\!_{l}g\right),\\
+\end{array}$
+
+where $\operatorname{d}\!_{l}g$ is a fixed left invariant Haar measure on $G$ . It is clear that the map $\mathrm{J}$ is $G$ -equivariant, and its image equals $\Gamma^{\varsigma}(M,\mathsf{E})$ . Thus $\Gamma^{\varsigma}(M,\mathsf{E})$ is $G$ -stable in $\Gamma(M,\mathsf{E})$ . This proves the first assertion of the proposition.
+
+Finally, $\mathrm{J}$ induces a $G$ -equivariant linear map
+
+$\mathrm{J}:\Gamma_{2}^{\varsigma}(G\times M,G\times\mathsf{E})\rightarrow\Gamma^{\varsigma}(M,\mathsf{E}).$
+
+This map is surjective and continuous, and hence open by the open mapping Theorem. Therefore, $\Gamma^{\varsigma}(M,\mathsf{E})$ is a quotient representation of $\Gamma_{2}^{\varsigma}(G\times M,G\times\mathsf{E})$ , and it is a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ by Lemma 3.2.
+∎
+
+Let $\mathsf{E}$ be a tempered vector bundle over the Nash manifold $M$ , then for every open Nash submanifold $U$ of $M$ , $\mathsf{E}|_{U}$ is a tempered vector bundle over $U$ . The extension by zero yields a continuous linear map
+
+(42)
+
+$\mathrm{Ex}_{U}^{M}:\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\rightarrow\Gamma^{\varsigma}(M,\mathsf{E}).$
+
+The image of the map (42) may be characterized as in [1, Theorem 5.4.1]. Roughly speaking, the image consists of all the sections which vanish with all its derivatives outside $U$ . In particular, the map (42) is a closed embedding.
+
+Proposition 6.4.
+
+Let $\{U_{i}\}_{i=1}^{k}$ ( $k\geq 0$ ) be a finite cover of $M$ by its open Nash submanifolds. Then the sequence
+
+$\bigoplus_{1\leq i,j\leq k}\Gamma^{\varsigma}(U_{i}\cap U_{j},\mathsf{E}|_{U_{i}\cap U_{j}})\rightarrow\bigoplus_{1\leq i\leq k}\Gamma^{\varsigma}(U_{i},\mathsf{E}|_{U_{i}})\rightarrow\Gamma^{\varsigma}(M,\mathsf{E})\rightarrow 0$
+
+is exact. Here the first arrow is the linear map specified by requiring that
+
+$\phi\mapsto\mathrm{Ex}_{U_{i}\cap U_{j}}^{U_{i}}(\phi)-\mathrm{Ex}_{U_{i}\cap U_{j}}^{U_{j}}(\phi)$
+
+for every $\phi\in\Gamma^{\varsigma}(U_{i}\cap U_{j},\mathsf{E}|_{U_{i}\cap U_{j}})$ .
+
+Proof.
+
+The proof is similar to that of [1, Proposition 5.1.3].
+∎
+
+6.2. Schwartz inductions
+
+In this subsection, we recall the notion of Schwartz inductions in the sense of du Cloux, see [14, Section 2]. Then we show that
+they are the same to the Schwartz produced representations (12) as defined in the Introduction, up to twists by characters.
+
+Let $H$ be a Nash subgroup of $G$ and let $V_{0}$ be a smooth representation of $H$ . As in Example 1.1, viewing $V_{0}$ as a representation of $G$ with the trivial action, $\textit{C}^{\infty}(G,V_{0})$ is a smooth representation of $G$ under the left translations. Write
+
+${\mathrm{Ind}}_{H}^{G}V_{0}:=\{\varphi\in\textit{C}^{\infty}(G,V_{0})\,|\,\varphi(gh)=h^{-1}.\varphi(g),\textrm{ for all $h\in H$, $g\in G$}\}$
+
+for the unnormalized smooth induction. It is a subrepresentation of $\textit{C}^{\infty}(G,V_{0})$ .
+
+Suppose that $V_{0}$ is in ${\mathcal{S}}\mathrm{mod}_{H}$ . Define a $G$ -equivariant continuous linear map
+
+(43)
+
+$\begin{array}[]{rcl}\Phi:{\mathcal{S}}(G,V_{0})_{l}&\rightarrow&{\mathrm{Ind}}_{H}^{G}V_{0},\\
+\varphi&\mapsto&\left(g\mapsto\int_{H}h.\varphi(gh)\mathrm{d}_{l}h\right),\end{array}$
+
+where $\mathrm{d}_{l}h$ is a left invariant Haar measure on $H$ .
+Denote by ${\mathrm{ind}}_{H}^{G}V_{0}$ the image of the map (43), equipped with the quotient topology of
+the domain. Then ${\mathrm{ind}}_{H}^{G}V_{0}$ is a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ , and we call it the Schwartz induced representation of $V_{0}$ .
+
+Remarks.
+
+(See [14, Remark 2.1.4].)
+
+(a) If $G/H$ is compact, then ${\mathrm{ind}}_{H}^{G}V_{0}={\mathrm{Ind}}_{H}^{G}V_{0}$ .
+
+(b) ${\mathrm{ind}}_{H}^{G}{\mathbb{C}}={\mathcal{S}}(G/H)$ as representations of $G$ .
+
+Every homomorphism
+$\rho:V_{1}\rightarrow V_{2}$ in the category
+${\mathcal{S}}\mathrm{mod}_{H}$ induces a homomorphism
+
+${\mathrm{ind}}_{H}^{G}{\rho}:{\mathrm{ind}}_{H}^{G}V_{1}\rightarrow{\mathrm{ind}}_{H}^{G}V_{2}$
+
+in
+${\mathcal{S}}\mathrm{mod}_{G}$ . It is clear that ${\mathrm{ind}}_{H}^{G}$ is a functor from the category ${\mathcal{S}}\mathrm{mod}_{H}$ to the category ${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+As in (6), let $\delta_{H}$ denote the modular character of $H$ . Using Proposition 5.8, we have another characterization of Schwartz inductions as in the following proposition.
+
+Proposition 6.5.
+
+For every representation $V_{0}$ in ${\mathcal{S}}\mathrm{mod}_{H}$ , there is an isomorphism
+
+$({\mathcal{S}}(G,V_{0})_{l}\otimes\delta_{H}^{-1})_{H}\cong{\mathrm{ind}}_{H}^{G}V_{0}$
+
+of representations of $G$ . Here $H$ acts on ${\mathcal{S}}(G,V_{0})$ as in (4).
+
+Proof.
+
+Consider the composition of
+
+${\mathcal{S}}(G,V_{0})_{l}\otimes\delta_{H}^{-1}\xrightarrow{\varphi\otimes 1\mapsto\varphi}{\mathcal{S}}(G,V_{0})_{l}\xrightarrow{\textrm{the map \eqref{schinduced}}}{\mathrm{Ind}}_{H}^{G}V_{0}.$
+
+It follows from Proposition 5.8 that the kernel of this composition map equals
+
+$\sum_{h\in H}(h-1).({\mathcal{S}}(G,V_{0})\otimes\delta_{H}^{-1}).$
+
+Hence the proposition holds.
+∎
+
+Recall from the Introduction the Schwartz produced representation
+
+$\mathrm{pro}_{H}^{G}V_{0}=(\operatorname{D}^{\varsigma}(G)\widehat{\otimes}V_{0})_{H}.$
+
+The following result follows directly from Proposition 6.5.
+
+Proposition 6.6.
+
+For every representation $V_{0}$ in ${\mathcal{S}}\mathrm{mod}_{H}$ ,
+
+$\mathrm{pro}_{H}^{G}V_{0}\cong({\mathrm{ind}}_{H}^{G}(V_{0}\otimes\delta_{H}))\otimes\delta_{G}^{-1}$
+
+as representations of $G$ .
+
+Recall from Section 3.3 that $G\times^{H}V_{0}$ is a tempered $G$ -vector bundle
+over $G/H$ , and by Proposition 6.3, $\Gamma^{\varsigma}(G/H,G\times^{H}V_{0})$ is a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+Proposition 6.7.
+
+For every representation $V_{0}$ in ${\mathcal{S}}\mathrm{mod}_{H}$ ,
+
+$\Gamma^{\varsigma}(G/H,G\times^{H}V_{0})\cong{\mathrm{ind}}_{H}^{G}V_{0}$
+
+as representations of $G$ .
+
+Proof.
+
+As in Section 3.3, choose a finite family $\{(U_{i},s_{i})\}_{i=1}^{k}$ ( $k\geq 0$ ) such that $\{U_{i}\}_{i=1}^{k}$ is a covering of $G/H$ by its open Nash submanifolds, and $s_{i}$ is a Nash section
+of the quotient map $G\rightarrow G/H$ over $U_{i}$ . Write $G_{i}$ for the preimage of $U_{i}$ under the quotient map $G\rightarrow G/H$ . Then
+
+$G_{i}=s_{i}(U_{i})\times H,$
+
+and
+
+${\mathcal{S}}(G,V_{0})=\sum_{i=1}^{k}{\mathcal{S}}(G_{i},V_{0}).$
+
+As usual, identify ${\mathrm{Ind}}_{H}^{G}V_{0}$ with the space $\Gamma^{\infty}(G/H,G\times^{H}V_{0})$ of the smooth sections of the bundle $G\times^{H}V_{0}$ . It is clear that the image of ${\mathcal{S}}(G_{i},V_{0})$ under the map
+(43) equals
+
+$\Gamma^{\varsigma}(U_{i},(G\times^{H}V_{0})|_{U_{i}})\subset\Gamma^{\varsigma}(G/H,G\times^{H}V_{0})\subset\Gamma^{\infty}(G/H,G\times^{H}V_{0}).$
+
+Thus the image of the map (43) equals $\Gamma^{\varsigma}(G/H,G\times^{H}V_{0})$ , since
+
+$\Gamma^{\varsigma}(G/H,G\times^{H}V_{0})=\sum_{i=1}^{k}\Gamma^{\varsigma}(U_{i},(G\times^{H}V_{0})|_{U_{i}}).$
+
+In view of the open mapping theorem, this proves the proposition.
+∎
+
+6.3. Frobenious reciprocity
+
+Let $H$ be a Nash subgroup of $G$ as before. Now we prove the following version of Frobenious reciprocity, which is Theorem 1.10 of the Introduction.
+
+Theorem 6.8.
+
+Let $V_{0}$ be a representation in ${\mathcal{S}}\mathrm{mod}_{H}$ . Then the continuous linear map
+
+(44)
+
+$\operatorname{D}^{\varsigma}(G)\widehat{\otimes}V_{0}\rightarrow V_{0},\quad\mu\otimes v\mapsto\int_{G}1\operatorname{d}\!\mu(g)\cdot v$
+
+induces an identification
+
+$(\mathrm{pro}_{H}^{G}V_{0})_{G}=(V_{0})_{H}$
+
+of topological vector spaces.
+
+Proof.
+
+Theorem 1.4 implies that the map (44) descends to an identification
+
+$(\operatorname{D}^{\varsigma}(G)\widehat{\otimes}V_{0})_{G}=V_{0},$
+
+where $G$ acts on $\operatorname{D}^{\varsigma}(G)\widehat{\otimes}V_{0}$ by the left translations on $\operatorname{D}^{\varsigma}(G)$ .
+Thus we have identifications
+
+$\displaystyle(\mathrm{pro}_{H}^{G}V_{0})_{G}$
+
+$\displaystyle=$
+$\displaystyle((\operatorname{D}^{\varsigma}(G)\widehat{\otimes}V_{0})_{H})_{G}$
+
+$\displaystyle=$
+$\displaystyle((\operatorname{D}^{\varsigma}(G)\widehat{\otimes}V_{0})_{G})_{H}$
+
+$\displaystyle=$
+$\displaystyle(V_{0})_{H}.$
+
+∎
+
+Remark.
+
+Denote
+$\delta_{G/H}:=(\delta_{G})|_{H}\cdot\delta_{H}^{-1}$ . Theorem 6.8 and Proposition 6.6 imply that
+
+$({\mathrm{ind}}_{H}^{G}V_{0})_{G}\cong(V_{0}\otimes\delta_{G/H})_{H}.$
+
+7. More on Schwartz homologies
+
+In this section, we go back to the Schwartz homologies of representations of an almost linear Nash group as defined in Section 5. The main result here is Shapiro’s lemma, an important tool for computing the Schwartz homologies of Schwartz produced (induced) representations. We will also prove Theorem 1.8 and discuss the Schwartz homologies of finite dimensional representations.
+
+7.1. Schwartz induction and relatively projectiveness
+
+Recall that $G$ is an almost linear Nash group.
+Let $H$ be a Nash subgroup of $G$ , the Schwartz induction functor ${\mathrm{ind}}_{H}^{G}:{\mathcal{S}}\mathrm{mod}_{H}\rightarrow{\mathcal{S}}\mathrm{mod}_{G}$ was defined in Section 6.2.
+
+The following proposition was proved in [14, Proposition 2.2.7].
+
+Proposition 7.1.
+
+The Schwartz induction functor ${\mathrm{ind}}_{H}^{G}:{\mathcal{S}}\mathrm{mod}_{H}\rightarrow{\mathcal{S}}\mathrm{mod}_{G}$ is exact, and maps strong homomorphisms to strong homomorphisms.
+
+The following proposition was proved in [14, Lemma 2.1.6].
+
+Proposition 7.2.
+
+For every Nash subgroup $H^{\prime}$ of $H$ , and every representation $V_{0}^{\prime}$ in ${\mathcal{S}}\mathrm{mod}_{H^{\prime}}$ , there is a natural isomorphism
+
+${\mathrm{ind}}_{H}^{G}({\mathrm{ind}}_{H^{\prime}}^{H}V_{0}^{\prime})\cong{\mathrm{ind}}_{H^{\prime}}^{G}V_{0}^{\prime}$
+
+of representations of $G$ .
+
+The following proposition says that the Schwartz induction functor preserves relatively projective representations.
+
+Proposition 7.3.
+
+For every relatively projective representation $P$ in ${\mathcal{S}}\mathrm{mod}_{H}$ , ${\mathrm{ind}}_{H}^{G}P$ is relatively projective in
+${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+Proof.
+
+This follows from Propositions 5.6 and 7.2.
+∎
+
+Remark.
+
+The analogous result as in Proposition 7.3 holds in the $p$ -adic case, see [22, Lemma 4.3] for example.
+
+We shall also need the following result of Schwartz inductions.
+
+Proposition 7.4.
+
+Let $V_{0}$ and $V$ be smooth moderate growth Fréchet  representations of $H$ and $G$ , respectively. If $V$ or $V_{0}$ is nuclear, then there is an isomorphism
+
+${\mathrm{ind}}_{H}^{G}(V_{0}\widehat{\otimes}V|_{H})\cong({\mathrm{ind}}_{H}^{G}V_{0})\widehat{\otimes}V$
+
+of representations of $G$ .
+
+Proof.
+
+If $V$ is nuclear, this is [24, Lemma 3.2]. If $V_{0}$ is nuclear, this follows from the arguments of the proof of [24, Lemma 3.2], together with the following fact:
+Let $E_{1}\rightarrow E_{2}$ be an injective continuous linear map of nuclear Fréchet  spaces, and let $E_{3}$ be a Fréchet  space, then the induced map $E_{1}\widehat{\otimes}E_{3}\rightarrow E_{2}\widehat{\otimes}E_{3}$ is also injective. This fact is implied by [30, Equation (50.17)] and the fact that nuclear Fréchet  spaces are reflexive.
+∎
+
+7.2. Shapiro’s lemma
+
+In this subsection, we will prove Theorem 1.11. We restate it here for the convenience of the reader.
+
+Theorem 7.5 (Shapiro’s Lemma).
+
+Let $H$ be a Nash subgroup of an almost linear Nash group $G$ , and let $V_{0}$ be a representation in ${\mathcal{S}}\mathrm{mod}_{H}$ . Then there is an identification
+
+$\operatorname{H}_{i}^{\mathcal{S}}(G;\mathrm{pro}_{H}^{G}V_{0})=\operatorname{H}_{i}^{\mathcal{S}}(H;V_{0})$
+
+of topological vector spaces, for all $i\in\mathbb{Z}$ .
+
+Proof.
+
+Let $P_{\bullet}\rightarrow V_{0}\rightarrow 0$ be a strong projective resolution of $V_{0}$ in the category ${\mathcal{S}}\mathrm{mod}_{H}$ . By
+Propositions 6.6, 7.1 and 7.3 we conclude that
+
+$\mathrm{pro}_{H}^{G}P_{\bullet}\rightarrow\mathrm{pro}_{H}^{G}V_{0}\rightarrow 0$
+
+is a strong projective resolution of the representation $\mathrm{pro}_{H}^{G}V_{0}$ in the category ${\mathcal{S}}\mathrm{mod}_{G}$ . Now it follows from the Frobenious reciprocity ( Theorem 1.10) that
+
+$(\mathrm{pro}_{H}^{G}P_{\bullet})_{G}=(P_{\bullet})_{H}$
+
+as chain complexes, and thus the theorem follows.
+∎
+
+Remark.
+
+The smooth homology theory of smooth representations of real Lie groups was established in [5] by P. Blanc. One of the main results there is a form of Shapiro’s lemma, concerning the compactly supported smooth induced representation, see [5, Theorem 11].
+
+7.3. A resolution of the trivial representation
+
+Fix a maximal compact subgroup $K$ of $G$ . As before, denote by $\mathfrak{g}$ and $\mathfrak{k}$ the complexified Lie algebras of $G$ and $K$ , respectively.
+
+Let $X:=G/K$ , and write $\mathrm{T}^{*}X$ for its cotangent bundle. Put
+
+$\Omega_{X}^{k}:=\wedge^{k}(\mathrm{T}^{*}X\otimes_{\mathbb{R}}{\mathbb{C}}),\quad(k\in{\mathbb{Z}}).$
+
+Denote $n:=\dim X$ . Write $Or_{X}$ for the orientation line bundle of $X$ , with complex coefficients. Its fibre at $1K\in X$ equals
+
+$\wedge^{n}(\mathfrak{g}/\mathfrak{k})\otimes\lvert\wedge^{n}(\mathfrak{g}/\mathfrak{k})^{*}\rvert,\qquad(\textrm{ a superscript $*$ indicates the dual space}).$
+
+Here and as usual, for every one dimensional complex vector space $F$ , $\lvert F\rvert$ denotes a one dimensional complex vector space equipped with a nonzero map $\lvert\,\cdot\,\rvert:F\rightarrow\lvert F\rvert$ such that
+
+$\lvert a.v\rvert=\lvert a\rvert.\lvert v\rvert\quad\textrm{for all }a\in{\mathbb{C}},v\in F.$
+
+Both $\mathrm{T}^{*}X$ and $Or_{X}$ are obviously tempered left $G$ -vector bundles over $X$ , and hence so is
+$\Omega_{X}^{k}\otimes Or_{X}$ . We have the extended de Rham complex
+
+(45)
+
+$0\rightarrow\Gamma^{\varsigma}(X,\Omega_{X}^{0}\otimes Or_{X})\rightarrow\cdot\cdot\cdot\rightarrow\Gamma^{\varsigma}(X,\Omega_{X}^{n}\otimes Or_{X}){\xrightarrow{\textrm{integration}}}{\mathbb{C}}\rightarrow 0.$
+
+Note that all the arrows in (45) are homomorphisms of representations of $G$ , and
+
+(46)
+
+$\Gamma^{\varsigma}(X,\Omega_{X}^{k}\otimes Or_{X})={\mathrm{ind}}_{K}^{G}(\wedge^{k}(\mathfrak{g}/\mathfrak{k})^{*}\otimes\wedge^{n}(\mathfrak{g}/\mathfrak{k})\otimes\lvert\wedge^{n}(\mathfrak{g}/\mathfrak{k})^{*}\rvert).$
+
+By Propositions 5.7 and 7.3, the representations in (46) are relatively projective in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+The following proposition says that the sequence (45) gives a strong projective resolution of the trivial representation ${\mathbb{C}}$ in
+${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+Proposition 7.6.
+
+The sequence (45) is exact, and all the homomorphisms in the sequence are strong homomorphisms in ${\mathcal{S}}\mathrm{mod}_{G}$ .
+
+Proof.
+
+Consider the following de Rham complex with compactly supported smooth coefficients:
+
+(47)
+
+$0\rightarrow\Gamma^{\infty}_{c}(X,\Omega_{X}^{0}\otimes Or_{X})\rightarrow\cdot\cdot\cdot\rightarrow\Gamma^{\infty}_{c}(X,\Omega_{X}^{n}\otimes Or_{X}){\xrightarrow{\textrm{integration}}}{\mathbb{C}}\rightarrow 0.$
+
+Since $X$ (as a smooth manifold) is diffeomorphic to ${\mathbb{R}}^{n}$ , de Rham had constructed an explicit contracting homotopy for the complex (47), see [13, Section 5]. Note that $X$ is actually Nash diffeomorphic to ${\mathbb{R}}^{n}$ , and de Rham’s construction also applies to the de Rham complex (45) with Schwartz coefficients.
+Hence the sequence (45) is exact, and all the homomorphisms in the sequence are strong homomorphisms.
+∎
+
+7.4. Schwartz homologies and $(\mathfrak{g},K)$ -homologies
+
+In this subsection, we will show that for representations in ${\mathcal{S}}\mathrm{mod}_{G}$ , the Schwartz homologies as defined in Section 5.3 coincide with the relative Lie algebra homologies.
+
+The following Theorem is Theorem 1.8 of the Introduction.
+
+Theorem 7.7.
+
+For every representation $V$ in the category ${\mathcal{S}}\mathrm{mod}_{G}$ , there is an identification
+
+$\operatorname{H}^{{\mathcal{S}}}_{i}(G;V)=\operatorname{H}_{i}(\mathfrak{g},K;V)$
+
+of topological vector spaces, for all $i\in\mathbb{Z}$ .
+
+Proof.
+
+The argument is similar to that of [21, Theorem 6.1]. We sketch the proof for the convenience of the reader.
+By [29, Theorem 5.24], (45) induces an exact sequence
+
+(48)
+
+$0\rightarrow\Gamma^{\varsigma}(X,\Omega_{X}^{0}\otimes Or_{X})\widehat{\otimes}V\rightarrow\cdot\cdot\cdot\rightarrow\Gamma^{\varsigma}(X,\Omega_{X}^{n}\otimes Or_{X})\widehat{\otimes}V{\xrightarrow{\textrm{integration}}}V\rightarrow 0$
+
+in ${\mathcal{S}}\mathrm{mod}_{G}$ . By Proposition 7.6, we conclude that every homomorphism in the sequence (48) is strong. By
+Proposition 5.5, we know that each representation $\Gamma^{\varsigma}(X,\Omega_{X}^{k}\otimes Or_{X})\widehat{\otimes}V$ is relatively projective in ${\mathcal{S}}\mathrm{mod}_{G}$ . Thus the sequence (48) is a strong projective resolution of the representation $V$ in
+${\mathcal{S}}\mathrm{mod}_{G}$ . Now according to (46), Proposition 7.4 and Theorem 6.8, we have that
+
+(49)
+
+$(\Gamma^{\varsigma}(X,\Omega_{X}^{k}\otimes Or_{X})\widehat{\otimes}V)_{G}\cong(\wedge^{n-k}(\mathfrak{g}/\mathfrak{k})\otimes V)_{K}.$
+
+With the isomorphisms in (49), one verifies that the chain complex
+
+$\{\Gamma^{\varsigma}(X,\Omega_{X}^{n-i}\otimes Or_{X})\widehat{\otimes}V\}_{i\in{\mathbb{Z}}}$
+
+coincides with the chain complex computing the relative Lie algebra homology of $V$ . This proves the theorem.
+∎
+
+Remark.
+
+This kind of result is known as van Est theorem, see [31, Theorem 2]. Theorem 7.7 will be useful in showing vanishing of the Schwartz homologies. We will give an application of this result in the next section.
+
+Corollary 7.8.
+
+Every short exact sequence $0\rightarrow V_{1}\rightarrow V_{2}\rightarrow V_{3}\rightarrow 0$ in the category
+${\mathcal{S}}\mathrm{mod}_{G}$ yields a long exact sequence
+
+$\cdots\rightarrow\operatorname{H}^{{\mathcal{S}}}_{i+1}(G;V_{3})\rightarrow\operatorname{H}^{{\mathcal{S}}}_{i}(G;V_{1})\rightarrow\operatorname{H}^{{\mathcal{S}}}_{i}(G;V_{2})\rightarrow\operatorname{H}^{{\mathcal{S}}}_{i}(G;V_{3})\rightarrow\cdots$
+
+of (non-necessary Hausdorff) locally convex topological vector spaces.
+
+Proof.
+
+This follows from Theorem 7.7 and the corresponding result for relative Lie algebra homologies.
+∎
+
+7.5. Schwartz homology of finite dimensional representations
+
+In this subsection, we will discuss finite dimensional representations. Firstly, we recall some structure theory of almost linear Nash groups.
+
+Recall that a finite dimensional real or complex representation of a Nash group is said to be a Nash representation if the action map is a Nash map.
+A Nash group is called reductive if it has a completely reducible Nash representation with finite kernel. It is known that all Nash representations of reductive Nash groups are completely reducible. A Nash group is called unipotent if it has a faithful Nash representation such that all the group elements act as unipotent linear operators. A maximal reductive Nash subgroup of the almost linear Nash group $G$ is called a Levi component of $G$ . It is unique up to conjugation. The unipotent radical $N$ of $G$ is defined to be the largest normal unipotent Nash subgroup of $G$ . Then we have the Levi decomposition $G=L\ltimes N$ , where $L$ denotes a Levi component of $G$ . For these facts, see [28, Theorems 1.16 and 1.17].
+
+Lemma 7.9.
+
+Every finite dimensional representation of a reductive Nash group is of moderate growth.
+
+Proof.
+
+This follows from a more general result: every continuous Banach representation of a reductive group is of moderate growth. See for example [32, Section 2.2].
+∎
+
+Proposition 7.10.
+
+A finite dimensional representation $F$ of $G$ is of moderate growth if and only if every irreducible subquotient of $F|_{N}$ is unitarizable, where $N$ denotes the unipotent radical of $G$ .
+
+Proof.
+
+Firstly, from the Levi decomposition $G=LN$ and Lemma 7.9, it is enough to prove the proposition when $G$ is unipotent. Thus we assume that $G$ is unipotent.
+
+Recall from [15, Corollary 6.7] that the moderate growth property is preserved by extensions of representations and by taking subquotients. Thus, without loss of generality, we further assume that $F$ is irreducible. Now the proposition follows from [15, Theorem 5.1].
+∎
+
+Remark.
+
+As a Lie group, every unipotent Nash group is connected, simply connected and nilpotent (see [28, Theorem 1.8]). Thus we can apply the results of du Cloux [15].
+By the above proposition, a character of a unipotent Nash group is of moderate growth if and only if it is unitary.
+
+Note that $\operatorname{H}^{{\mathcal{S}}}_{p}(L^{\circ};{\mathbb{C}})$ and $\operatorname{H}^{{\mathcal{S}}}_{q}(N;{\mathbb{C}})$ are naturally Nash representations of $L$ , where $p,q\in{\mathbb{Z}}$ , $L^{\circ}$ is the identity connected component of $L$ , and ${\mathbb{C}}$ stands for the trivial representations. Therefore, $\operatorname{H}^{{\mathcal{S}}}_{p}(L^{\circ};{\mathbb{C}})\otimes\operatorname{H}^{{\mathcal{S}}}_{q}(N;{\mathbb{C}})$ is also a Nash representation of $L$ , and consequently it is completely reducible.
+
+Proposition 7.11.
+
+Let $F$ be an irreducible finite dimensional representation of $G$ of moderate growth, and let $i\in{\mathbb{Z}}$ . Assume that either the action of $N$ on $F$ is not trivial, or $N$ acts trivially on $F$ and the irreducible representation $F^{\vee}|_{L}$ (the restriction to $L$ of contragredient representation of $F$ ) does not occur in
+
+$\bigoplus_{p,q\in{\mathbb{Z}},p+q=i}\operatorname{H}^{{\mathcal{S}}}_{p}(L^{\circ};{\mathbb{C}})\otimes\operatorname{H}^{{\mathcal{S}}}_{q}(N;{\mathbb{C}}).$
+
+Then $\operatorname{H}^{{\mathcal{S}}}_{i}(G;F)=0$ .
+
+Proof.
+
+First assume that the action of $N$ on $F$ is not trivial. Then the irreducibility condition and Lie’s theorem on solvable Lie algebras imply that the representation $F|_{N}$ is a direct sum of nontrivial one-dimensional representations. By a spectral sequence argument, this implies that
+
+$\operatorname{H}^{{\mathcal{S}}}_{q}(N;F)=0\ $ for all $q\in{\mathbb{Z}}$ ,   and   $\operatorname{H}^{{\mathcal{S}}}_{i}(G;F)=0$ .
+
+Now we assume that $N$ acts trivially on $F$ . Then for all $p,q\in{\mathbb{Z}}$ ,
+
+$\displaystyle\operatorname{H}^{{\mathcal{S}}}_{p}(L;\operatorname{H}^{{\mathcal{S}}}_{q}(N;F))$
+
+$\displaystyle\cong$
+$\displaystyle\operatorname{H}^{{\mathcal{S}}}_{p}(L;\operatorname{H}^{{\mathcal{S}}}_{q}(N;{\mathbb{C}})\otimes F)$
+
+$\displaystyle\cong$
+$\displaystyle\left(\operatorname{H}^{{\mathcal{S}}}_{p}(L^{\circ};\operatorname{H}^{{\mathcal{S}}}_{q}(N;{\mathbb{C}})\otimes F)\right)_{L}\quad(\textrm{the coinvariant space})$
+
+$\displaystyle\cong$
+$\displaystyle\left(\operatorname{H}^{{\mathcal{S}}}_{p}(L^{\circ};{\mathbb{C}})\otimes\left(\operatorname{H}^{{\mathcal{S}}}_{q}(N;{\mathbb{C}})\otimes F\right)_{L^{\circ}}\right)_{L}\quad\textrm{(by \cite[cite]{[\@@bibref{}{BoW}{}{}, Chapter 1, Theorem 5.3]})}$
+
+$\displaystyle\cong$
+$\displaystyle\left(\operatorname{H}^{{\mathcal{S}}}_{p}(L^{\circ};{\mathbb{C}})\otimes\operatorname{H}^{{\mathcal{S}}}_{q}(N;{\mathbb{C}})\otimes F\right)_{L}.$
+
+This implies the proposition by a spectral sequence argument.
+∎
+
+8. Automatic extensions
+
+In this section, we will prove the automatic extensions of Schwartz homologies, namely, Theorems 1.13 and 1.15.
+The main tools are Shapiro’s lemma (Theorem 7.5), and Borel’s lemma of the following subsection.
+
+8.1. Borel’s lemma
+
+We begin with the following definition.
+
+Definition 8.1.
+
+Let $M$ a smooth manifold, and let $E$ a quasi-complete Hausdorff locally convex topological vector space over ${\mathbb{C}}$ . A $E$ -valued smooth function $f$ on $M$ is said to be $k$ -vanishing ( $k\geq 1$ ) at a point $x\in M$ if for every differential operator $D$ on $M$ of order $\leq k-1$ , $(Df)(x)=0$ .
+
+Now suppose that $M$ is a Nash manifold and $\mathsf{E}$ is a tempered vector bundle over $M$ . For every $\phi\in\Gamma^{\varsigma}(M,\mathsf{E})$ and every $x\in M$ , the notion that $\phi$ is $k$ -vanishing at $x$ is obviously defined by using Definition 8.1 and a local chart $(U,E,\psi)$ of $\mathsf{E}$ with $x\in U$ . Moreover, this notion is independent of the choice of the local chart.
+
+For each $x\in M$ , define
+
+$\Gamma^{\varsigma}(M,\mathsf{E})_{x,k}:=\{\phi\in\Gamma^{\varsigma}(M,\mathsf{E})\,:\,\phi\textrm{ is $k$-vanishing at $x$}\}.$
+
+This is a closed subspace of $\Gamma^{\varsigma}(M,\mathsf{E})$ . For convenience, write
+
+$\Gamma^{\varsigma}(M,\mathsf{E})_{x,0}:=\Gamma^{\varsigma}(M,\mathsf{E}).$
+
+Now suppose that $U$ is an open Nash submanifold of $M$ . Write $Z:=M\setminus U$ . As in (42), extension by zero yields a closed linear embedding
+
+(50)
+
+$\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\hookrightarrow\Gamma^{\varsigma}(M,\mathsf{E}),$
+
+and we identify
+$\Gamma^{\varsigma}(U,\mathsf{E}|_{U})$ with its image in $\Gamma^{\varsigma}(M,\mathsf{E})$ . Define
+
+$\Gamma_{Z}^{\varsigma}(M,\mathsf{E}):=\Gamma^{\varsigma}(M,\mathsf{E})/\Gamma^{\varsigma}(U,\mathsf{E}|_{U}).$
+
+For every $k\geq 0$ , put
+
+$\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k}:=\left(\bigcap_{x\in Z}\Gamma^{\varsigma}(M,\mathsf{E})_{x,k}\right)/\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\subset\Gamma^{\varsigma}_{Z}(M,\mathsf{E}).$
+
+This is a closed subspace of $\Gamma_{Z}^{\varsigma}(M,\mathsf{E})$ .
+
+Proposition 8.2.
+
+The natural map
+
+$\Gamma^{\varsigma}_{Z}(M,\mathsf{E})\rightarrow\varprojlim_{k}\,\Gamma_{Z}^{\varsigma}(M,\mathsf{E})/\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k}$
+
+is a topological linear isomorphism.
+
+Proof.
+
+This is a form of Borel’s lemma. See [2, Lemma A.2.8] for a proof when $\mathsf{E}$ is a Nash bundle and $Z$ is a closed Nash submanifold. When $Z$ is a closed Nash submanifold, the same proof works in our general setting of tempered vector bundles. The general case is easily reduced to this case by considering a filtration
+
+$Z=Z_{0}\supset Z_{1}\supset\cdots\supset Z_{r}\supset Z_{r+1}=\emptyset,\quad(r\geq 0)$
+
+such that for all $0\leq i\leq r$ , $Z_{i}$ is a closed semialgebraic subset of $M$ , and $Z_{i}\setminus Z_{i+1}$ is a Nash submanifold of $M$ .
+
+∎
+
+For each $k\geq 0$ and $x\in M$ , in what follows we define a bilinear map
+
+(51)
+
+$\mathcal{D}_{x}:(\otimes^{k}\mathrm{T}_{x}(M))\times\Gamma^{\varsigma}(M,\mathsf{E})_{x,k}\rightarrow\mathsf{E}_{x},$
+
+where $\mathsf{E}_{x}$ is the fibre of $\mathsf{E}$ at $x$ , and $\mathrm{T}_{x}(M)$ is the tangent space of $M$ at $x$ . Let $v_{1},v_{2},\ldots,v_{k}\in\mathrm{T}_{x}(M)$ , and $\phi\in\Gamma^{\varsigma}(M,\mathsf{E})_{x,k}$ . Take a local chart $(U,\mathsf{E}_{x},\psi)$ of $\mathsf{E}$ such that $x\in U$ and
+
+$\mathsf{E}_{x}\xrightarrow{v\mapsto(x,v)}U\times\mathsf{E}_{x}\xrightarrow{\psi}\mathsf{E}$
+
+induces an identity map of $\mathsf{E}_{x}$ . By using this local chart,
+we identify $\phi|_{U}$ with a smooth function $\phi_{U}:U\rightarrow\mathsf{E}_{x}$ .
+For each $1\leq j\leq k$ , take a vector field $Y_{j}$ on $U$ which extends $v_{j}$ . Now we define
+
+$\mathcal{D}_{x}(v_{1}\otimes v_{2}\otimes\cdots\otimes v_{k},\phi)=((Y_{1}Y_{2}\cdot\ldots\cdot Y_{k})\phi_{U})(x).$
+
+This is independent of the local chart $(U,\mathsf{E}_{x},\psi)$ and the vector fields $Y_{j}$ ’s.
+
+Remark.
+
+Obviously, the map (51) may be defined in a more general setting of smooth manifolds, smooth vector bundles, and smooth sections.
+
+If $Z$ is a closed Nash submanifold of $M$ , write
+
+$\mathrm{N}_{Z}(M):=\bigsqcup_{x\in Z}\frac{\mathrm{T}_{x}(M)}{\mathrm{T}_{x}(Z)}\otimes_{\mathbb{R}}{\mathbb{C}}$
+
+for the complexified normal bundle of $Z$ in $M$ . Write $\mathrm{N}^{*}_{Z}(M)$ for its dual bundle, which is called the complexified conormal bundle.
+
+Proposition 8.3.
+
+Suppose that $Z$ is a closed Nash submanifold of $M$ . Then the maps (51) for all $x\in Z$ induces a topological linear isomorphism
+
+$\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k}/\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k+1}\cong\Gamma^{\varsigma}(Z,{\mathrm{Sym}}^{k}(\mathrm{N}^{*}_{Z}(M))\otimes\mathsf{E}|_{Z}),$
+
+for all integers $k\geq 0$ .
+
+Proof.
+
+This is also a part of Borel’s lemma. See [2, Lemmas A.2.7] for a proof when $\mathsf{E}$ is a Nash bundle. The same proof works in our general setting of tempered vector bundles.
+∎
+
+Let $G$ be an almost linear Nash group as before. Now suppose that $M$ is a left $G$ -Nash manifold,
+$\mathsf{E}$ is a tempered left $G$ -vector bundle over $M$ , and $U$ is a $G$ -stable open Nash submanifold of $M$ .
+Then $\Gamma^{\varsigma}(M,\mathsf{E})$ is naturally a representation in ${\mathcal{S}}\mathrm{mod}_{G}$ , and $\Gamma^{\varsigma}(U,\mathsf{E}|_{U})$ is a subrepresentation of it.
+Recall that $Z:=M\setminus U$ . For each $k\geq 0$ ,
+$\Gamma^{\varsigma}_{Z}(M,\mathsf{E})_{k}$
+is also a subrepresentation of $\Gamma^{\varsigma}_{Z}(M,\mathsf{E})$ .
+
+As in the Introduction, let $\chi:G\rightarrow\mathbb{C}^{\times}$ be a character which has moderate growth.
+The following lemma is similar to
+[4, Corollary 2.3.3].
+
+Lemma 8.4.
+
+Suppose that $Z$ is a closed Nash submanifold of $M$ . Let $i\in{\mathbb{Z}}$ and assume that $\operatorname{H}_{i+1}^{\mathcal{S}}(G;(\Gamma_{Z}^{\varsigma}(M,\mathsf{E})/\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k})\otimes\chi)$ is finite dimensional for all integers $k\geq 0$ . Then the canonical map
+
+$\operatorname{H}_{i}^{\mathcal{S}}(G;\Gamma_{Z}^{\varsigma}(M,\mathsf{E})\otimes\chi)\rightarrow\varprojlim_{k}\operatorname{H}_{i}^{\mathcal{S}}(G;(\Gamma_{Z}^{\varsigma}(M,\mathsf{E})/\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k})\otimes\chi)$
+
+is a linear isomorphism.
+
+Proof.
+
+Recall that a sequence
+
+$\cdots\rightarrow V_{j+1}\rightarrow V_{j}\rightarrow\cdots\rightarrow V_{1}\rightarrow V_{0}$
+
+of complex vector spaces is called a Mittag-Leffler sequence if for each $j_{0}\geq 0$ , the image of the composition of
+
+$V_{j}\rightarrow V_{j-1}\rightarrow\cdots\rightarrow V_{j_{0}+1}\rightarrow V_{j_{0}}$
+
+is independent of $j$ whenever $j$ is sufficiently large.
+
+For simplicity, write
+
+$\Gamma_{k}:=(\Gamma_{Z}^{\varsigma}(M,\mathsf{E})/\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k})\otimes\chi,\quad k\geq 0.$
+
+Consider the sequence
+
+$\cdots\rightarrow(\wedge^{\bullet}(\mathfrak{g}/\mathfrak{k})\otimes\Gamma_{2})_{K}\rightarrow(\wedge^{\bullet}(\mathfrak{g}/\mathfrak{k})\otimes\Gamma_{1})_{K}\rightarrow(\wedge^{\bullet}(\mathfrak{g}/\mathfrak{k})\otimes\Gamma_{0})_{K}$
+
+of chain complexes.
+Obviously, at each degree, the corresponding sequence is a Mittag-Leffler sequence (since the corresponding linear maps are all surjective). The induced sequence of the homologies at the $(i+1)$ th degree is also Mittag-Leffler by the finite dimension assumption. Thus by [19, Chapter 0, Proposition 13.2.3] and Theorem 7.7, we have that
+
+$\displaystyle\operatorname{H}_{i}(G;\Gamma_{Z}^{\varsigma}(M,\mathsf{E})\otimes\chi)$
+$\displaystyle=$
+$\displaystyle\operatorname{H}_{i}(\mathfrak{g},K;\Gamma_{Z}^{\varsigma}(M,\mathsf{E})\otimes\chi)$
+
+$\displaystyle=$
+$\displaystyle\operatorname{H}_{i}((\wedge^{\bullet}(\mathfrak{g}/\mathfrak{k})\otimes\varprojlim_{k}\Gamma_{k})_{K})$
+
+$\displaystyle=$
+$\displaystyle\varprojlim_{k}\operatorname{H}_{i}((\wedge^{\bullet}(\mathfrak{g}/\mathfrak{k})\otimes\Gamma_{k})_{K})$
+
+$\displaystyle=$
+$\displaystyle\varprojlim_{k}\operatorname{H}_{i}(\mathfrak{g},K;\Gamma_{k})$
+
+$\displaystyle=$
+$\displaystyle\varprojlim_{k}\operatorname{H}_{i}(G;\Gamma_{k}).$
+
+∎
+
+8.2. A proof of Theorem 1.13
+
+We continue with the notation of the last subsection. Recall from the Introduction the complexified normal space
+
+$\mathrm{N}_{z}:=\frac{\mathrm{T}_{z}(M)}{\mathrm{T}_{z}(G.z)}\otimes_{\mathbb{R}}\mathbb{C}$
+
+and its dual space $\mathrm{N}^{*}_{z}$ .
+
+Theorem 8.5.
+
+Suppose that $Z$ has only finitely many $G$ -orbits. Let $i\in\mathbb{Z}$ . Assume that for all $z\in Z$ and all integers $k\geq 0$ ,
+
+(52)
+
+$\left\{\begin{array}[]{l}\operatorname{H}_{i+1}^{\mathcal{S}}(G_{z};\mathsf{E}_{z}\otimes{\mathrm{Sym}}^{k}(\mathrm{N}^{*}_{z})\otimes\delta_{G/G_{z}}\otimes\chi)\ \textrm{ is finite dimensional, and}\\
+\operatorname{H}_{i}^{\mathcal{S}}(G_{z};\mathsf{E}_{z}\otimes{\mathrm{Sym}}^{k}(\mathrm{N}^{*}_{z})\otimes\delta_{G/G_{z}}\otimes\chi)=0,\end{array}\right.$
+
+where ${\mathrm{Sym}}^{k}$ indicates the $k$ th symmetric power.
+Then
+
+$\operatorname{H}^{\mathcal{S}}_{i}(G;\Gamma_{Z}^{\varsigma}(M,\mathsf{E})\otimes\chi)=0.$
+
+Proof.
+
+First we assume that $Z$ is a single $G$ -orbit. In view of Proposition 6.6, Proposition 6.7, Shapiro’s Lemma (Theorem 7.5) and Proposition 8.3, (52) implies that for all integers $k\geq 0$ ,
+
+$\left\{\begin{array}[]{l}\operatorname{H}^{\mathcal{S}}_{i+1}(G;(\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k}/\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k+1})\otimes\chi)\ \textrm{ is finite dimensional, and}\\
+\operatorname{H}^{\mathcal{S}}_{i}(G;(\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k}/\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k+1})\otimes\chi)=0.\end{array}\right.$
+
+Using the long exact sequences as in Corollary 7.8, we conclude that
+for all integers $k\geq 0$ ,
+
+$\left\{\begin{array}[]{l}\operatorname{H}^{\mathcal{S}}_{i+1}(G;(\Gamma_{Z}^{\varsigma}(M,\mathsf{E})/\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k+1})\otimes\chi)\ \textrm{ is finite dimensional, and}\\
+\operatorname{H}^{\mathcal{S}}_{i}(G;(\Gamma_{Z}^{\varsigma}(M,\mathsf{E})/\Gamma_{Z}^{\varsigma}(M,\mathsf{E})_{k+1})\otimes\chi)=0.\end{array}\right.$
+
+Then Lemma 8.4 implies that
+
+$\operatorname{H}^{\mathcal{S}}_{i}(G;\Gamma_{Z}^{\varsigma}(M,\mathsf{E})\otimes\chi)=0.$
+
+In general, take a filtration
+
+$Z=Z_{0}\supset Z_{1}\supset\cdots\supset Z_{r}\supset Z_{r+1}=\emptyset,\quad(r\geq 0)$
+
+such that for all $0\leq j\leq r$ , $Z_{j}$ is a closed semialgebraic subset of $M$ , and $Z_{j}\setminus Z_{j+1}$ is a $G$ -orbit.
+Such a filtration always exists, see for example [28, Proposition 3.6]. We have an obvious exact sequence
+
+$0\rightarrow\Gamma_{Z\setminus Z_{r}}^{\varsigma}(M\setminus Z_{r},\mathsf{E}|_{M\setminus Z_{r}})\rightarrow\Gamma_{Z}^{\varsigma}(M,\mathsf{E})\rightarrow\Gamma_{Z_{r}}^{\varsigma}(M,\mathsf{E})\rightarrow 0.$
+
+By induction on the number of $G$ -orbits in $Z$ , the theorem follows by using the induced long exact sequence.
+∎
+
+To prove Theorem 1.13, we also need the following result.
+
+Lemma 8.6.
+
+Let $\phi:{\mathcal{C}}_{\bullet}\rightarrow{\mathcal{C}}^{\prime}_{\bullet}$ be a morphism of chain complexes of Fréchet  spaces. Let $i\in{\mathbb{Z}}$ . If the induced continuous linear map
+
+(53)
+
+$\phi:\operatorname{H}_{i}({\mathcal{C}}_{\bullet})\rightarrow\operatorname{H}_{i}({\mathcal{C}}^{\prime}_{\bullet})$
+
+is surjective, then it must be an open map.
+
+Proof.
+
+Write ${\mathcal{C}}_{\bullet}=\{({\mathcal{C}}_{i},\partial_{i})\}_{i\in{\mathbb{Z}}}$ . Put
+
+$\mathrm{Im}_{i}:=\partial_{i+1}({\mathcal{C}}_{i+1})\quad\textrm{and}\quad\mathrm{Ker}_{i}:=\textrm{the kernel of $\partial_{i}$}.$
+
+Then
+
+$\mathrm{Im}_{i}\subset\mathrm{Ker}_{i}\subset{\mathcal{C}}_{i}.$
+
+Here $\mathrm{Im}_{i}$ is equipped with the quotient topology of ${\mathcal{C}}_{i+1}$ and $\mathrm{Ker}_{i}$ is equipped with the subspace
+topology of ${\mathcal{C}}_{i}$ . Then both are Fréchet  spaces.
+Similarly we have spaces
+
+$\mathrm{Im}^{\prime}_{i}\subset\mathrm{Ker}^{\prime}_{i}\subset{\mathcal{C}}^{\prime}_{i}.$
+
+The commutative diagram
+
+(54)
+
+$\textstyle{\mathrm{Ker}_{i}\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$ $\scriptstyle{\phi}$ $\scriptstyle{\subset}$ $\textstyle{{{\mathrm{Ker}}}^{\prime}_{i}}$ $\textstyle{\mathrm{Ker}_{i}\oplus\mathrm{Im}^{\prime}_{i}\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$ $\scriptstyle{(u,v)\mapsto\phi(u)+v}$
+
+descends to a commutative diagram
+
+(55)
+
+$\textstyle{\frac{\mathrm{Ker}_{i}}{\mathrm{Im}_{i}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces\ignorespaces}$ $\scriptstyle{\cong}$ $\textstyle{\frac{\mathrm{Ker}^{\prime}_{i}}{\mathrm{Im}^{\prime}_{i}}}$ $\textstyle{\frac{\mathrm{Ker}_{i}\oplus\mathrm{Im}^{\prime}_{i}}{\mathrm{Im}_{i}\oplus\mathrm{Im}^{\prime}_{i}}\ignorespaces\ignorespaces\ignorespaces\ignorespaces\,.}$
+
+The surjectivity of (53) implies the surjectivity of the
+diagonal arrow of (54). Thus by the open mapping theorem [30, Theorem 17.1], this diagonal arrow must be an open map. Therefore, the
+diagonal arrow of (55) is also an open map. Since the vertical arrow of (55) is a topological linear isomorphism, the horizontal arrow of (55) is also an open map.
+This proves the lemma.
+∎
+
+Remark.
+
+Lemma 8.6 does not follow directly from the Banach Open Mapping Theorem since the homologies are not necessarily Hausdorff.
+
+In view of Theorem 8.5 and Lemma 8.6, Theorem 1.13 follows by considering the long exact sequence of the Schwartz homologies (Corollary 7.8) induced by the obvious exact sequence
+
+$0\rightarrow\Gamma^{\varsigma}(U,\mathsf{E}|_{U})\otimes\chi\rightarrow\Gamma^{\varsigma}(M,\mathsf{E})\otimes\chi\rightarrow\Gamma_{Z}^{\varsigma}(M,\mathsf{E})\otimes\chi\rightarrow 0.$
+
+Theorem 1.15 follows directly from Theorem 1.13 and Proposition 7.11.
+
+References
+
+[1]
+
+A. Aizenbud and D. Gourevitch, Schwartz functions on Nash manifolds, Int. Math. Res. Not. 2008, no.5, Art. ID rnm155.
+
+[2]
+
+A. Aizenbud and D. Gourevitch, Smooth transfer of Kloostermann integrals (The Archimedean case), American Journal of Mathematics. 135, 143–182 (2013).
+
+[3]
+
+A. Aizenbud and D. Gourevitch, The de Rham theorem and Shapiro lemma for Schwartz functions on Nash manifolds, Israel J. Math. 177, 155–188 (2010).
+
+[4]
+
+A. Aizenbud, D. Gourevitch, B. Kroetz and G. Liu, Hausdorffness for Lie algebra homology of Schwartz spaces and applications to the comparison conjecture, Math. Zeit. 283, 979–992 (2016).
+
+[5]
+
+P. Blanc, (Co)homologie différentiable et changement de groupes, Astérisque 124–125, 13–29 (1985).
+
+[6]
+
+P. Blanc and D. Wigner, Homology of Lie groups and Poincaré duality, Letters in Math. Phy. 7, 259–270 (1983).
+
+[7]
+
+N. Bourbaki, Intégration Chapitre $\mathrm{VI}$ , Intégration Vectorielle, Hermann, Paris (1959).
+
+[8]
+
+A. Borel and N. Wallach, Continuous cohomology, discrete subgroups, and representations of reductive groups, Annals of Mathematics Studies 94, 1980.
+
+[9]
+
+M. B. Can, Toroidal affine Nash groups, J. Lie Theory 26, no. 4, 1069–1077 (2016).
+
+[10]
+
+W. Casselman, H. Hecht and D. Mili $\breve{c}$ ić, Bruhat filtrations and Whittaker vectors for real groups, Proceedings of Symposia in Pure Mathematics, vol. 628, 2000.
+
+[11]
+
+W. Casselman and D. Wigner, Continuous cohomology and a conjecture of Serre’s, Inventiones Math. 25, 199–211 (1974).
+
+[12]
+
+J. Dixmier and P. Malliavin, Factorisations de fonctions et de vecteurs indéfiniment différentiables,
+Bull. Sci. Math. 2 , no. 4, 307–330 (1978).
+
+[13]
+
+G. de Rham, La théorie des formes différentielles extérieures et l’homologie des variétés différentiables, Rend. Mat. 20, 105–146 (1961).
+
+[14]
+
+F. du Cloux, Sur les représentations différentiables des groupes de Lie algébriques, Ann. Sci. Ecole Norm. Sup. 24, no. 3, 257–318 (1991).
+
+[15]
+
+F. du Cloux, Représentations tempérées des groupes de Lie nilpotents, J. Funct. Anal. 85, no. 2, 420–457 (1989).
+
+[16]
+
+Y. Fang and B. Sun, Chevalley’s theorem for affine Nash groups, J. Lie Theory 26, no. 2, 359–369 (2016).
+
+[17]
+
+H. Gl $\ddot{o}$ ckner and K. H. Neeb, Infinite-dimensional Lie groups: General Theory and Main Examples, Graduate Texts in Mathematics, Springer-Verlag.
+
+[18]
+
+A. Grothendieck, Products tensoriels topologiques et espaces nucléaires, Mem. Am. Math. Soc. 16, 331pp, 1955.
+
+[19]
+
+A. Grothendieck, Elements de geometrie algebrique. III. Etude cohomologique des faisceaux coherents. I, Inst. Hautes Etudes Sci. Publ. Math. no.11 (1961).
+
+[20]
+
+G. Hochschild, Relative Homological Algebra, Trans. Am. Math. Soc. 82, 246–269 (1956).
+
+[21]
+
+G. Hochschild and G. Mostow, Cohomology of Lie groups, Illinois Jour. of Math. 6, 367–401 (1962).
+
+[22]
+
+J. Hong and B. Sun, Generalized semi-invariant distributions on $p$ -adic spaces, Math. Ann. 1–50 (2015).
+
+[23]
+
+A. Knapp and D. Vogan, Cohomological induction and unitary representations, Princeton University Press, Princeton, NJ, 1995.
+
+[24]
+
+Y. Liu and B. Sun, Uniqueness of Fourier–Jacobi Models: the Archimedean case, J. Funct. Anal. 265, 3325–3344 (2013).
+
+[25]
+
+L. Prelli, De Rham theorem for Schwartz functions on Nash manifolds, Israel J. Math. 197, 131–137 (2013).
+
+[26]
+
+M. Shiota, Nash Manifolds, Lect. Notes Math., vol. 1269, Springer-Verlag, 1987.
+
+[27]
+
+M. Shiota, Nash Functions and Manifolds, in Lectures in Real Geometry, F. Broglia (ed.), W. de Gruyter, Berlin, New York, 1996.
+
+[28]
+
+B. Sun, Almost linear Nash groups, China. Ann. Math. Ser. B 36, 355–400 (2015).
+
+[29]
+
+J. L. Taylor, Notes on locally convex topological vector spaces, www.math.utah.edu/ $\sim\,$ taylor/LCS.pdf, 1995.
+
+[30]
+
+F. Trèves: Topological vector spaces, distributions and kernels, Academic Press, New York–London 1967.
+
+[31]
+
+W. T. van Est, On the algebraic cohomology concepts in Lie groups II, Nederl. Acad. Wetensch. Proc. Ser. A 58, 286–294 (1955).
+
+[32]
+
+N. Wallach, Asymptotic expansions of generalized matrix entries of representations of real reductive groups, in Lie group representations I(Proceedings, University of Maryland 1982–1983), Lecture Notes in Mathematics 1024 (Springer-Verlag, New York, 1983).
+
+Experimental support, please
+view the build logs
+for errors. Generated by
+
+L
+A
+T
+E
+
+xml
+
+.
+
+Instructions for reporting errors
+
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+
+Click the "Report Issue" (
+
+) button, located in the page header.
+
+Tip: You can select the relevant text first, to include it in your report.
+
+Our team has already identified the following issues. We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion, and welcome developer contributions.
+
+We gratefully acknowledge support from our major funders,
+member institutions, ,
+and all contributors.

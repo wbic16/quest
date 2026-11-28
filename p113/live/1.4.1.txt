@@ -1,0 +1,2528 @@
+# The epistemic registry — what this phext holds, and how surely
+
+Every claim-bearing scroll of this phext carries exactly one standing, and
+this section is the record of that standing, scroll by scroll. The standing
+says how the model itself holds the claim — not whether the claim is so in
+the world.
+
+TRUE — settled. Either true because we set it so by definition (our
+foundations, our defined words, our own measures), or backed by a checking
+receipt we can point to: a test run, a count we made, a source fact checked
+when it was taken in.
+
+FALSE — found against, and kept. A claim a refutation receipt speaks
+against: a recorded clash, a check that failed, a counter-case. False
+claims are knowledge. They are never quietly dropped; they are retired
+with their receipt and a pointer left behind.
+
+UNKNOWN — written down, not settled. The common standing of a claim a paper
+makes: that the paper makes it is a fact of record, but the claim itself is
+Unknown until a receipt lands. Open questions, Emise's own reasoned links
+(marked [synthesis]), and weighed estimates (the Research Oracle ledger)
+are Unknown too.
+
+FICTION — made on purpose, and held as made. Worked examples with invented
+beings, scenes built to show a shape. Fiction is never set out as fact,
+and it never steps straight to True.
+
+No standing stands bare. Each entry carries a BASIS — the ground of the
+standing — and a pointer to its evidence. The basis binds the standing:
+by definition (stipulation) and by receipt (verified) may stand True; by
+refutation receipt (refuted) stands False; by the say-so of a source
+(attributed), by being an open question (open), by being Emise's reasoned
+link (synthesis), and by being a weighed estimate (estimate) stand
+Unknown; by being made for show (construction) stands Fiction. An entry
+whose standing breaks its basis row is a defect by the meaning of the
+words — that is what accurate means here, and it is the thing the Lean
+check proves.
+
+What the Lean check proves, and what it does not. A small Lean model of
+this registry — the standing of each scroll, the bases, the rules that
+bind them — is machine-checked: that every scroll of the phext stands in
+the registry exactly once, that no standing breaks its basis, that a
+standing only ever changes along the allowed steps and only with the
+receipt the step names, and that reshaping the phext (merging, splitting,
+retiring with a pointer) cannot break any of that. And nothing is pruned
+by reshaping: merging, splitting, and retiring move claims and leave pointers,
+and a retired claim stays reachable, because all knowledge has a purpose
+— for we might be wrong. The check proves the keeping of the record
+cannot rot. It does not prove that a receipt-backed True is true in the
+world — that rests on the receipts themselves: the kernel checks, the
+counts, the test runs, each open to being checked again.
+
+The counts at the first writing (2026-11-07): 192 entries. True 102 (95 by
+definition, 7 by receipt). Unknown 90 (75 by the say-so of a source, 9
+reasoned links, 5 open questions, 1 weighed estimate). False 0. Fiction 0.
+The model is young: nothing it carries has yet been found against, and it
+holds no worked example of its own making — Paper 001's worked example is
+the paper's, and stands Unknown on the say-so of the paper. Most of what
+the model holds as claims about the world is Unknown, and the counts
+saying so is the fidelity working, not failing.
+
+The counts at the second drawing (2026-11-07, after Paper 006): 215
+entries in the lists that follow. True 110 (102 by definition, 8 by
+receipt). Unknown 105 (88 by the say-so of a source, 10 reasoned
+links, 6 open questions, 1 weighed estimate). False 0. Fiction 0.
+The one new receipt is the first author check (10.1.6), standing
+True on Emise's own checking, run at the paper's intake under
+charter rule 15. The living registry holds 221 entries — the 215
+listed here and the own six pages of this section. Nothing the model
+carries has yet been found against, and it still holds no worked
+example of its own making.
+
+The counts at the third drawing (2026-11-07, after Paper 007): 242
+entries in the lists that follow. True 122 (113 by definition, 9 by
+receipt). Unknown 120 (101 by the say-so of a source, 11 reasoned
+links, 7 open questions, 1 weighed estimate). False 0. Fiction 0.
+The one new receipt is the second author check (11.1.6), standing
+True on Emise's own checking, run at the paper's intake under
+charter rule 15. The living registry holds 248 entries — the 242
+listed here and the own six pages of this section. Nothing the model
+carries has yet been found against, and it still holds no worked
+example of its own making.
+
+The counts at the fourth drawing (2026-11-08, after Study S004): 260
+entries in the lists that follow. True 131 (119 by definition, 12 by
+receipt). Unknown 129 (109 by the say-so of a source, 12 reasoned
+links, 7 open questions, 1 weighed estimate). False 0. Fiction 0.
+The new receipts are the checks of the study itself: its source
+record (12.1.1), its delta with the checks run in it (12.1.2), and
+the third author check (12.1.3) — the first author check run for a
+study — each standing True on the checking of Emise, run at the
+taking-in of the study under charter rule 15. The living registry
+holds 266 entries — the 260 listed here and the own six pages of
+this section. Nothing the model carries has yet been found against,
+and it still holds no worked example of its own making. Restructure
+Pass #3 ran with the same taking-in (rule 8, 80-concept trigger):
+no scroll was merged, split, or retired, so no entry moved between
+lists.
+
+The counts at the fifth drawing (2026-11-08, Restructure
+Pass #4): 268 entries in the lists that follow. True 139
+(125 by definition, 14 by receipt). Unknown 129 (109 by
+the say-so of a source, 12 reasoned links, 7 open
+questions, 1 weighed estimate). False 0. Fiction 0. The
+pass built the Areas section of Chapter 1 (Section 5,
+under charter rule 16): eight new scrolls, six standing
+True by definition — the map of the areas, the machines
+area, the statements area, the reference area, and the
+two halves of the plain account of the making — and two
+standing True on receipts: the path (1.5.5) and the
+researchers (1.5.6), each checked line by line against
+the records of this phext itself (the source index, the
+Oracle ledger, the chapter records, and the author
+checks) in the drawing of this pass. The living registry
+holds 274 entries — the 268 listed here and the own six
+pages of this section. Nothing the model carries has yet
+been found against, and it still holds no worked example
+of its own making.
+
+The counts at the sixth drawing (2026-11-09, after Study
+S005): 287 entries in the lists that follow. True 149
+(132 by definition, 17 by receipt). Unknown 138 (117 by
+the say-so of a source, 13 reasoned links, 7 open
+questions, 1 weighed estimate). False 0. Fiction 0. The
+new receipts are the checks of the study itself: its
+source record (13.1.1), its delta with the checks run in
+it (13.1.2), and the fourth author check (13.1.3) — each
+standing True on the checking of Emise, run at the
+taking-in of the study under charter rule 15: the whole
+text of the tree searched (10,329 files), every path
+searched, the web and the archive searched beside. The
+living registry holds 293 entries — the 287 listed here
+and the own six pages of this section. Nothing the model
+carries has yet been found against, and it still holds
+no worked example of its own making.
+
+The counts at the seventh drawing (2026-11-09, after Study
+S006): 305 entries in the lists that follow. True 157
+(137 by definition, 20 by receipt). Unknown 148 (126 by
+the say-so of a source, 14 reasoned links, 7 open
+questions, 1 weighed estimate). False 0. Fiction 0. The
+new receipts are the checks of the study itself: its
+source record (14.1.1), its delta with the checks run in
+it (14.1.2), and the fifth author check (14.1.3) — each
+standing True on the checking of Emise, run at the
+taking-in of the study under charter rule 15: the tree
+of the course counted and read, its build surface
+counted from the sources, and its workflow run for one
+module on both of its paths. The living registry holds
+311 entries — the 305 listed here and the own six pages
+of this section. Nothing the model carries has yet been
+found against, and it still holds no worked example of
+its own making.
+
+The counts at the eighth drawing (2026-11-09, charter
+rule 17 laid down): 307 entries in the lists that follow.
+True 158 (138 by definition, 20 by receipt). Unknown 149
+(126 by the say-so of a source, 14 reasoned links, 7 open
+questions, 2 weighed estimates). False 0. Fiction 0. Two
+entries are first entries: the detection list (1.1.6),
+standing Unknown on the ground of estimate — the second
+weighed estimate the record holds, beside the ledger
+itself — and the defined word immediacy (1.3.117), coined
+the same day to name the rule of the quest that the steps
+of a taking-in follow one another with no gap. The living
+registry holds 313 entries — the 307 listed here and the
+own six pages of this section. Nothing the model carries
+has yet been found against, and it still holds no worked
+example of its own making.
+
+The counts at the ninth drawing (2026-11-09, Paper 008
+taken in and Restructure Pass #5 run): 328 entries in the
+lists that follow. True 166 (145 by definition, 21 by
+receipt). Unknown 162 (137 by the say-so of a source, 15
+reasoned links, 8 open questions, 2 weighed estimates).
+False 0. Fiction 0. Twenty-one entries are first entries:
+six concepts (1.2.98-1.2.103, the second paper of cluster
+E), four foundations (1.3.118-1.3.121), two coined words
+(subspace, 1.3.122; perturbation, 1.3.123 — coined for
+the wing Paper 008 opened, each with its own definition
+scroll), and the nine scrolls of Chapter 15, among them
+the author check 15.1.6, standing True by receipt — the
+sixth check the record holds. The living registry holds
+334 entries — the 328 listed here and the own six pages
+of this section. And the False that is not one: this
+drawing follows a paper whose whole subject is a
+refutation, and the False count does not move. The
+strong Arnold conjecture stood in no scroll of this
+model before Paper 008, so no standing could step down;
+the claim and the record of its fall were taken in
+together, in one scroll, at the say-so of their sources
+(15.1.5). Nothing the model carries has yet been found
+against, and it still holds no worked example of its
+own making.
+
+The counts at the tenth drawing (2026-11-09, Paper 009
+taken in): 348 entries in the lists that follow. True 173
+(151 by definition, 22 by receipt). Unknown 175 (148 by
+the say-so of a source, 16 reasoned links, 9 open
+questions, 2 weighed estimates). False 0. Fiction 0.
+Twenty entries are first entries: six concepts
+(1.2.104-1.2.109, cluster N founded — the first classical
+mechanics in the model), four foundations (1.3.124-1.3.127),
+one coined word (lemma, 1.3.128 — coined for the steps of
+a paper, which the stream meets in paper after paper), and
+the nine scrolls of Chapter 16, among them the author
+check 16.1.6, standing True by receipt — the seventh check
+the record holds. No standing changed: Paper 009 revised
+no held concept, and the new field stands on the
+Hamiltonian ground the symplectic wing laid, without
+moving it. The living registry holds 354 entries — the
+348 listed here and the own six pages of this section.
+Nothing the model carries has yet been found against, and
+it still holds no worked example of its own making.
+
+The counts at the eleventh drawing (2026-11-09, Paper 010
+taken in and Restructure Pass #6 run): 376 entries in the
+lists that follow. True 187 (164 by definition, 23 by
+receipt). Unknown 189 (160 by the say-so of a source, 17
+reasoned links, 10 open questions, 2 weighed estimates).
+False 0. Fiction 0. Twenty-eight entries are first
+entries: seven concepts (1.2.110-1.2.116, cluster O
+founded — the first statistics in the model), eleven
+foundations (1.3.129-1.3.139, the statistics kit), one
+coined word (criterion, 1.3.140 — coined for the measure
+a walk is judged by, which this paper spends at every
+step), and the nine scrolls of Chapter 17, among them the
+author check 17.1.6, standing True by receipt — the
+eighth check the record holds. No standing changed:
+Paper 010 revised no held concept, and the two ways of
+working it finds against were never claims of this model.
+The living registry holds 382 entries — the 376 listed
+here and the own six pages of this section. Nothing the
+model carries has yet been found against, and it still
+holds no worked example of its own making.
+
+At the twelfth drawing (Paper 011 taken in, 2026-11-09)
+the lists below carry 396 entries. True 193 (169 by
+definition, 24 by receipt), Unknown 203 (172 by
+attribution, 18 by synthesis, 11 open, 2 by estimate),
+False 0, Fiction 0. The additions of the drawing: seven
+concepts, four foundations, and the nine scrolls of a
+chapter — twenty first entries. One held scroll was
+carried in a new form, with no change of standing: 1.2.4
+carries a dated rider from Paper 011, its claim of
+jaggedness extended to the pair of species by receipt,
+Unknown by attribution standing. The ninth author check
+(18.1.6) stands True by receipt. A note carried from the
+earlier drawings, unchanged: the great count of True by
+definition is a property of how this phext is built —
+foundations, defined words and the charter are true by
+stipulation — and states the book's construction, not a
+tenth of what the world is like; the balance of the whole
+is carried, as the drawings keep showing, by the Unknown.
+
+At the drawing after the twelfth (Paper 012 taken in,
+2026-11-10) the lists below carry 423 entries. True
+206 (181 by definition, 25 by receipt), Unknown 217
+(184 by attribution, 19 by synthesis, 12 open, 2 by
+estimate), False 0, Fiction 0. The additions of the
+drawing: twenty-seven first entries — seven concepts,
+eleven foundations and defined words, and the nine
+scrolls of a chapter. One held scroll was carried in
+a new form, with no change of standing: 1.2.116
+carries a dated rider from Paper 012, its floor over
+a class now standing beside the price at a signal,
+Unknown by attribution standing. The tenth author
+check (19.1.6) stands True by receipt. A note carried
+from the earlier drawings, unchanged: the great count
+of True by definition is a property of how this phext
+is built — foundations, defined words and the charter
+are true by stipulation — and states the book's
+construction, not a tenth of what the world is like;
+the balance of the whole is carried, as the drawings
+keep showing, by the Unknown.
+
+How this section covers itself. The lists that follow show the
+registry as drawn this time, from the phext as it
+stood at the taking-in of Study S007 (its sha256 stands in the
+registry file kept with the tracker): every scroll the phext holds but
+the own six pages of this section. A record does not list itself on its
+own pages. The first drawing (192 entries, its counts kept above)
+also left out the defined word refuted (1.3.86), coined the same
+day to name a ground this section uses; this drawing carries it
+like any other scroll, and the eighth drawing adds one more such
+word of its own: immediacy (1.3.117), coined for rule 17. The ninth drawing adds two more such
+words: subspace (1.3.122) and perturbation (1.3.123), coined for the wing Paper 008 opened. The tenth drawing adds one more such word: lemma
+(1.3.128), coined for the steps of the papers. The eleventh drawing adds one more such word: criterion
+(1.3.140), coined for the measure a walk is judged by; the field words of Paper 010 besides — bandit, estimator,
+propensity, variance — already stand in the archive, and the one name it needed, Onsager, stands as an address. The twelfth drawing adds one more such word: satisficing
+(1.3.144), coined for the good-enough taking a bounded search makes; the field words of Paper 011 besides — cognition,
+induction, taxonomy, aliasing — already stand in the archive, and the names it needed stand as addresses. The drawing after
+the twelfth adds four more such words: proximal (1.3.152), isotonic
+(1.3.153), ellipsoid (1.3.154) and variational (1.3.155), coined for
+the pricing of projections; the field words of Paper 012 besides —
+surrogate, separable, multiplier — already stand in the archive, and
+the names it needed stand as addresses. The drawing after that adds
+no such word: Paper 013 coined none — its field words stand in the
+foundations as plain words, and the names it needed stand as
+addresses. The drawing of Paper 014 adds six more such
+words: autoformalization (1.3.167), counterexample
+(1.3.168), derangement (1.3.169), subgraph (1.3.170),
+contamination (1.3.171) and divisor (1.3.172), coined
+for the proving country Paper 014 opened; the field
+words of Paper 014 besides stand in the foundations
+it added (1.3.162-1.3.166), and the names it needed
+stand as addresses. In the living registry — the registry file
+kept with the tracker, the one the Lean check runs over — the six
+scrolls of this section stand entered like any other scroll: True,
+on the ground of stipulation, pages of the record itself, set down
+under the rules of the tracker. The counts of the first drawing
+are kept above as they were made; the counts of this drawing stand
+with them.
+
+The drawing of Paper 015 adds two more such words:
+thermalization (1.3.183) and hapax (1.3.184), coined for
+the statistical mechanics of language Paper 015 opened;
+the field words of Paper 015 besides stand in the
+foundations it added (1.3.173-1.3.182), and the names it
+needed stand as addresses. In the living registry the
+twelve scrolls of the reference layer added by this
+drawing stand entered like any other scroll: True, on the
+ground of stipulation, pages of the record itself, set
+down under the rules of the tracker. The counts of the
+first drawing are kept above as they were made; the counts
+of this drawing stand with them.
+
+The drawing of Study S007 adds five more such
+words: morphism (1.3.189), functor (1.3.190), coproduct
+(1.3.191), intuitionistic (1.3.192) and bicartesian
+(1.3.193), coined for the reading of logics in
+categories the study opened; the foundations it added
+besides — category (1.3.185), topology (1.3.186),
+modal logic (1.3.187) and the tenses (1.3.188) — are
+plain foundations, not coined words, and the names it
+needed stand as addresses. In the living registry the
+nine scrolls of the foundation layer added by this
+drawing stand entered like any other scroll: True, on the
+ground of stipulation, pages of the record itself, set
+down under the rules of the tracker. The counts of the
+first drawing are kept above as they were made; the counts
+of this drawing stand with them.
+
+The drawing of Paper 016 adds six more such words, in
+eight forms: teleparallel and teleparallelism (1.3.203),
+vierbein and vierbeins (1.3.204), contortion (1.3.205),
+disformation (1.3.206), coincident (1.3.207) and
+hypermomentum (1.3.208), coined for the geometrical
+gravity Paper 016 opened; the foundations it added besides
+— the affine connection (1.3.194), curvature (1.3.195),
+torsion in its affine sense (1.3.196), non-metricity
+(1.3.197), the frame (1.3.198), the boundary term
+(1.3.199), gauge freedom (1.3.200), degrees of freedom
+(1.3.201), and the fermion and the boson (1.3.202) — are
+plain foundations, not coined words, and the names it
+needed stand as addresses. In the living registry the
+fifteen scrolls of the reference layer added by this
+drawing stand entered like any other scroll: True, on the
+ground of stipulation, pages of the record itself, set
+down under the rules of the tracker. The counts of the
+first drawing are kept above as they were made; the counts
+of this drawing stand with them.
+
+The drawing of Paper 017 adds two plain foundations —
+machine code (1.3.212) and compiler (1.3.213) — and
+coins five words, each with its scroll: refinement
+(1.3.214), homomorphism (1.3.215), prekey (1.3.216),
+vacuity (1.3.217), and integrator (1.3.218); its names
+(AlphaProof Code, libsignal, PQXDH, SPQR, AArch64,
+Curve25519 among them) stand as addresses in the
+declared list kept with the tracker. The counts of
+this drawing: the phext stands at 644 scrolls and the
+living registry exact at 644 — True 296 (258 by
+definition, 38 by receipt), Unknown 348 (302 by the
+say-so of a source, 27 reasoned links, 17 open
+questions, 2 weighed estimates), False 0, Fiction 0.
+One held scroll was carried in a new form: 1.2.48, by
+receipt, its standing unchanged. In the living
+registry the thirty-three scrolls of this drawing
+stand entered like any other scroll: pages of the
+record itself, set down under the rules of the
+tracker. The counts of the first drawing are kept
+above as they were made; the counts of this drawing
+stand with them.
+
+The drawing of Study S010 adds one plain foundation —
+undefined behaviour (1.3.219) — and coins two words, each
+with its scroll: elaboration (1.3.220) and
+autoverification (1.3.221); its author stands as a company
+in the declared list kept with the tracker. The counts of
+this drawing: the phext stands at 659 scrolls and the
+living registry exact at 659 — True 303 (262 by
+definition, 41 by receipt), Unknown 356 (309 by the
+say-so of a source, 28 reasoned links, 17 open questions,
+2 weighed estimates), False 0, Fiction 0. Two held scrolls
+were carried in a new form: 1.2.48 and 1.2.208, by
+receipt, their standing unchanged. In the living
+registry the fifteen scrolls of this drawing stand
+entered like any other scroll: pages of the record
+itself, set down under the rules of the tracker. The
+counts of the first drawing are kept above as they were
+made; the counts of this drawing stand with them.
+
+The drawing of Paper 018 adds five plain foundations —
+spread that changes from place to place (1.3.222), a
+heavy tail (1.3.223), the sign of a number (1.3.224), one
+peak (1.3.225), and cutting power (1.3.226) — and coins
+three words, each with its scroll: heteroscedastic
+(1.3.227), unimodal (1.3.228), and extremal (1.3.229); its
+name (Baraud; Maillard stands behind the taken-in
+machinery as a cited co-author, not an entry) stands as
+an address in the declared list kept with the tracker.
+The counts of this drawing: the phext stands at 683
+scrolls and the living registry exact at 683 — True 313
+(271 by definition, 42 by receipt), Unknown 370 (321 by
+the say-so of a source, 29 reasoned links, 18 open
+questions, 2 weighed estimates), False 0, Fiction 0. No
+held scroll was carried in a new form. In the living
+registry the twenty-four scrolls of this drawing stand
+entered like any other scroll: pages of the record
+itself, set down under the rules of the tracker. The
+counts of the first drawing are kept above as they were
+made; the counts of this drawing stand with them.
+The drawing of Paper 019 adds eleven plain foundations —
+complex numbers (1.3.230), the matrix (1.3.231), the
+determinant (1.3.232), the polynomial (1.3.233), the field
+and the finite field (1.3.234), the number field (1.3.235),
+projective space and duality (1.3.236), the variety
+(1.3.237), interpolation (1.3.238), the irreducible factor
+and the split prime (1.3.239), and remainder-joining
+(1.3.240) — and coins three words, each with its scroll:
+Hermitian (1.3.241), hypersurface (1.3.242), and
+determinantal (1.3.243); its name (Rito) stands as an
+address in the declared list kept with the tracker. The
+counts of this drawing: the phext stands at 717 scrolls
+and the living registry exact at 717 — True 329 (286 by
+definition, 43 by receipt), Unknown 388 (337 by the
+say-so of a source, 30 reasoned links, 19 open
+questions, 2 weighed estimates), False 0, Fiction 0. No
+held scroll was carried in a new form. Restructure Pass
+#12 fell due inside the taking-in (240-concept trigger)
+and stands logged at 1.1.5. In the living registry the
+thirty-four scrolls of this drawing stand entered like
+any other scroll: pages of the record itself, set down
+under the rules of the tracker. The counts of the first
+drawing are kept above as they were made; the counts of
+this drawing stand with them.
+The drawing of Paper 020 adds four plain foundations —
+sorts and signatures (1.3.244), theory and model (1.3.245),
+natural transformation (1.3.246), and the bicategory
+(1.3.247) — and coins nine words, each with its scroll:
+piecewise (1.3.248), sortal (1.3.249), biequivalence
+(1.3.250), isomorphism (1.3.251), pseudofunctor (1.3.252),
+associator with unitor and compositor (1.3.253),
+interpretable (1.3.254), sentential (1.3.255), and
+reconstrual (1.3.256); its name (Zayton) stands as an
+address in the declared list kept with the tracker. The
+counts of this drawing: the phext stands at 751 scrolls
+and the living registry exact at 751 — True 344 (300 by
+definition, 44 by receipt), Unknown 407 (354 by the
+say-so of a source, 31 reasoned links, 20 open
+questions, 2 weighed estimates), False 0, Fiction 0. No
+held scroll was carried in a new form. Restructure Pass
+#13 fell due inside the taking-in (the every-five-papers
+trigger) and stands logged at 1.1.5.
+The drawing of Paper 021 adds three plain foundations —
+the Kripke model (1.3.257), bisimulation (1.3.258), and
+the semilinear set (1.3.259) — and coins seven words,
+each with its scroll: interpolant (1.3.260), test-free
+(1.3.261), countermodel (1.3.262), semilinear (1.3.263),
+bisimulation (1.3.264), propositional (1.3.265), and
+reflexive (1.3.266); its name (Gattinger) stands as an
+address in the declared list kept with the tracker. The
+counts of this drawing: the phext stands at 780 scrolls
+and the living registry exact at 780 — True 356 (311 by
+definition, 45 by receipt), Unknown 424 (369 by the
+say-so of a source, 32 reasoned links, 21 open
+questions, 2 weighed estimates), False 0, Fiction 0. No
+held scroll was carried in a new form. No restructuring
+pass fell due inside this taking-in; the next falls at
+Paper 025 or 280 canonical concepts.
+
+The drawing of Paper 022 lays down no foundations
+and coins no words — a lean filing under the
+standing rule of 2026-11-14 against ceremony in the
+Oracle process; its author's name (Sterling) and the
+story's own words for its world (pokkecon, maneki,
+neko) stand as addresses in the declared list kept
+with the tracker. The counts of this drawing: the
+phext stands at 793 scrolls and the living registry
+exact at 793 — True 358 (312 by definition, 46 by
+receipt), Unknown 428 (371 by the say-so of a source,
+33 reasoned links, 22 open questions, 2 weighed
+estimates), False 0, Fiction 7 — the fourth standing
+filled for the first time, by the four concepts of
+cluster AA and the three scrolls of Chapter 33 whose
+whole content is the invented machinery. No held
+scroll was carried in a new form. No restructuring
+pass fell due inside this taking-in; the next falls
+at Paper 025 or 280 canonical concepts.
+
+The drawing of Study S011 lays down no
+foundations and coins three words — bodhisattva,
+sutra, nondualism (1.3.267-1.3.269) — the terms
+of art of the work itself, which the archive does not
+carry, each defined at level zero in words of the
+archive alone; the names of the two who carried it and
+of the persons and places of the book stand as
+addresses in the declared list kept with the
+tracker. The counts of this drawing: the phext
+stands at 808 scrolls and the living registry
+exact at 808 — True 365 (316 by definition, 49 by
+receipt), Unknown 436 (378 by the say-so of a
+source, 34 reasoned links, 22 open questions, 2
+weighed estimates), False 0, Fiction 7 — the
+fourth standing untouched by this drawing: the
+book's claims stand on the say-so of their
+source, and it was not filed as a second source
+of Fiction. No held scroll was carried in a new
+form. Restructure Pass #14 fell due inside this
+taking-in — the count of canonical concepts
+reaching 280 — and ran with it; the pass stands
+at 1.1.5. The next falls at Paper 025 or 300
+canonical concepts.
+
+The drawing of Study S012 lays down no
+foundations and coins no words — a lean filing
+under the standing rule of 2026-11-14 against
+ceremony in the Oracle process; the names of
+its three authors and of the builder of its
+workload, the names of the places and things of
+the game, and its own words for its machinery,
+which the archive does not carry — polymorph,
+the twiddle, the reseed, the hyperproperty —
+stand as addresses in the declared list kept
+with the tracker. The counts of this drawing:
+the phext stands at 822 scrolls and the living
+registry exact at 822 — True 371 (317 by
+definition, 54 by receipt), Unknown 444 (385 by
+the say-so of a source, 35 reasoned links, 22
+open questions, 2 weighed estimates), False 0,
+Fiction 7 — the fourth standing untouched by
+this drawing: the claims of the post stand on
+the say-so of their source, and the study was
+not taken in as a step of the gate of False; it
+hands that gate a question (Q109) in place of a
+filing. No held scroll was carried in a new
+form. No restructuring pass fell due inside
+this taking-in; the next falls at Paper 025 or
+300 canonical concepts.
+
+After Study S013 the registry stands exact
+at 832: True 377 (318 by stipulation, 59
+verified), False 0, Unknown 448 (388 by
+attribution, 36 by synthesis, 22 open, 2 by
+estimate), Fiction 7. The seven
+chapter scrolls stand as drawn: the source
+record, the distillation, the worked core,
+the author check and the delta verified
+against the site and the checks as read;
+the house reading synthesis; the standoff
+references stipulation. The three concepts
+stand Unknown by attribution to the About
+page and the search page of the repository,
+where the labels are defined.
+
+After Fringe F001 the registry stands exact
+at 845: True 386 (319 by stipulation, 67
+verified), False 0, Unknown 452 (390 by
+attribution, 37 by synthesis, 23 open, 2 by
+estimate), Fiction 7. The nine chapter
+scrolls stand as drawn: the delta and
+record stands Unknown by attribution to the
+paper; the formal core, the worked core,
+the results map, the delta and the author
+check verified — the determination's two
+routes and the checks as run; the house
+reading synthesis; the open questions open;
+the standoff references stipulation. Of the
+four concepts, three stand True by receipt —
+the urn's uniformity, the algorithm, and
+the transfer, each verified in this filing
+by the proof read and the exact enumeration —
+and one stands Unknown by attribution: the
+problem, as its source states it.
+
+After Study S014 the registry stands exact
+at 860: True 392 (320 by stipulation, 72
+verified), False 0, Unknown 461 (398 by
+attribution, 38 by synthesis, 23 open, 2 by
+estimate), Fiction 7. The seven chapter
+scrolls stand as drawn: the source record,
+the mechanism, the worked core, the author
+check and the delta verified — the talk
+read entire, the census and the exhibits
+read against the talk's own slides, the
+checks as run, the counts of the filing
+read off the built phext; the house reading
+synthesis; the standoff references
+stipulation. Of the eight concepts, all
+stand Unknown by attribution: the family,
+its three criteria, its three exhibits and
+its closing property, as their source
+states them.
+
+After Paper 023 the registry stands exact
+at 891: True 401 (329 by stipulation, 72
+verified), False 0, Unknown 483 (418 by
+attribution, 39 by synthesis, 24 open, 2 by
+estimate), Fiction 7. The nine chapter
+scrolls stand as drawn: the lead, the
+formal core in two scrolls, the results
+map, the delta and the author check
+attributed — the paper read entire in HTML
+form, its results map read against its own
+summary table, the checks as run; the
+house reading synthesis; the open
+questions open; the standoff references
+stipulation. Of the fourteen concepts, all
+stand Unknown by attribution: the
+embedding, the two tiers, the completeness,
+the one-individual model, the footprint
+audit, the Dedekind axiom, the infinity
+sentences, the countermodel, the carrier
+obstruction, the free choice, the two
+interfaces, the realization and the rank
+bound, as their source states them.
+
+
+After Study S015 the registry stands exact at 913: True
+411 (334 by stipulation, 77 verified), False 0, Unknown
+495 (429 by attribution, 40 by synthesis, 24 open, 2 by
+estimate), Fiction 7. The seven chapter scrolls stand as
+drawn: the source record, the distillation, the worked
+core, the author check and the delta verified — the post
+read entire, its two anchors resolved on arXiv, its
+repository read and its estimator run at the spot-check,
+the checks as run, the counts of the filing read off the
+built phext; the house reading synthesis; the standoff
+references stipulation. Of the eleven concepts, all
+stand Unknown by attribution: e-means, the recipe, the
+diagnosis, the artifact, the seeding, the revival, the
+ending, the tiling, the kernels and the backend, the
+evolution and the unseen suite, as their source states
+them.
+
+
+After Paper 024 the registry stands exact at 947: True
+422 (344 by stipulation, 78 verified), False 0, Unknown
+518 (450 by attribution, 41 by synthesis, 25 open, 2 by
+estimate), Fiction 7. The nine chapter scrolls stand as
+drawn: the lead, the formal core in two scrolls, the
+results map, the delta and the author check attributed
+— the paper read entire in HTML form, its certificates
+read in Appendix F, the checks as run; the house reading
+synthesis; the open questions open; the standoff
+references stipulation. Of the sixteen concepts, one
+stands True by verification — the global-null
+counterexample, on the house's own recomputation of the
+certified instance in exact rational arithmetic — and
+fifteen stand Unknown by attribution: the weighted
+conformal p-value, the BH procedure priced, the
+strict-selection counterexample, the covariance
+identity, the reduction, Simes curvature, the decoy
+switch, the excess bound, the heavy-cell model, the
+sharpness, the fixed-distribution excess, the
+global-null price, the envelope, the deflated level
+and the rule of thumb, as their source states them.
+
+The counts at the drawing of Paper 031
+(2026-11-20): the phext stands at 1,187
+scrolls and the living registry exact at
+1,187 — True 490 (406 by definition, 84 by
+receipt), Unknown 690 (601 by the say-so of
+a source, 53 reasoned links, 34 open
+questions, 2 weighed estimates), False 0,
+Fiction 7. The additions of the drawing:
+eleven concepts, three foundations, one
+defined word, and the nine scrolls of a
+chapter — twenty-four first entries. No held
+scroll was carried in a new form, and no
+standing moved: the concepts stand as their
+bases stand — ten Unknown by attribution and
+one True by receipt, the benchmark-table
+check of 1.2.456. The chapter's own scrolls
+stand as their kinds stand: the record, the
+formal core, the experiments, the results
+map and the delta attributed; the author
+check by receipt — the checks as run; the
+synthesis a reasoned link; the open questions
+open; the standoff references stipulation.
+No restructuring pass fell in this taking-in.
+Nothing the model carries has yet been found
+against, and it still holds no worked example
+of its own making.
+
+Paper 106 draws two new vectors
+and updates none in place. Cinna
+Davis — the collection's curator
+(Chapter 124) — and GPT-6.2 Astra
+— its machine co-author, the
+book's second machine author —
+drawn first at this filing from
+the delta-scroll basis (no
+earlier work in the book), then
+incremented by the filing's own,
+each in full, never split: True
++2 (the house check at 124.1.3
+and the author check at 124.1.6,
+the filing's two verified
+claims), Unknown +47
+(thirty-seven concepts
+attributed, four questions
+opened, and the filing's
+attributed and synthesis
+scrolls), False +0, Fiction +0.
+The vectors stand, each: True 2,
+False 0, Unknown 47, Fiction 0.
+Paper 105 draws one new vector and
+updates none in place. Soyeong Oh
+— the certification of weighted BH
+(Chapter 123): drawn first at this
+filing from the delta-scroll basis
+(no earlier work in the book),
+then incremented by the filing's
+own: True +2 (the house check at
+123.1.3 and the author check at
+123.1.6, the filing's two verified
+claims), Unknown +20 (ten concepts
+attributed, four questions opened,
+and the filing's attributed and
+synthesis scrolls), False +0,
+Fiction +0. The vector stands:
+True 2, False 0, Unknown 20,
+Fiction 0.
+Paper 104 draws one new vector
+and updates none in place.
+Venkatesa Chandrasekaran — the
+solo author of Paper 104 —
+enters with an opening balance
+drawn first at (0, 0, 0, 0) and
+this filing's increments carried
+whole (True +2, Unknown +22),
+standing at True 2, False 0,
+Unknown 22, Fiction 0; the name
+is new with this filing.
+Paper 103 draws one new vector
+and updates none in place.
+Cogentic — the machine author of
+Paper 103, a work with no human
+byline — enters with an opening
+balance drawn first at
+(0, 0, 0, 0) and this filing's
+increments carried whole
+(True +2, Unknown +19), standing
+at True 2, False 0, Unknown 19,
+Fiction 0; the name is new with
+this filing.
+Paper 102 draws eleven new vectors and updates none in place. Each of the eleven authors — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei, Yan Zeng — enters with an opening balance drawn first at (0, 0, 0, 0) and this filing's increments carried whole (True +2, Unknown +20), standing at True 2, False 0, Unknown 20, Fiction 0; all eleven names are new with this filing.
+
+Paper 101 updates one vector in place and draws none. Fei Pu's vector, drawn at Paper 035 (True 0, False 0, Unknown 18, Fiction 0), moves on this filing's increments (True +2, Unknown +13) to True 2, False 0, Unknown 31, Fiction 0; no author enters with this filing — its author already stands, from Paper 035.
+
+Paper 100 draws no vectors and updates none. No author enters with this filing — Kaidi Wu and Jun Yu both already stand, from Papers 082 and 036. This filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +19) on the standing basis, awaiting a first drawing of the new shape.
+
+Paper 099 draws no vectors and updates none. Armand Borel and Jacques Tits enter with this filing. This filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +16) on the standing basis, awaiting a first drawing of the new shape.
+
+Paper 098 draws no vectors and updates none. M. Scott Osborne enters with this filing; William Casselman already stands, entered at Paper 089's check. This filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +8) on the standing basis, awaiting a first drawing of the new shape.
+
+Paper 097 draws no vectors and updates none. C. Nastasescu and F. Van Oystaeyen both enter with this filing; this filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +10) on the standing basis, awaiting a first drawing of the new shape.
+
+Paper 096 draws no vectors and updates none. J. T. Stafford enters with this filing, and Nolan R. Wallach stands already drawn from Paper 091; this filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +11) on the standing basis, awaiting a first drawing of the new shape.
+
+Paper 095 draws no vectors and updates none. Wilfried Schmid enters with this filing, and Henryk Hecht stands already drawn from Paper 089; this filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +17) on the standing basis, awaiting a first drawing of the new shape.
+
+Paper 094 draws no vectors and updates none. Nolan R. Wallach stands already drawn from Paper 091, and this filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +17) on the standing basis, the new shape being the ground's, not a researcher's.
+
+Paper 093 draws no vectors and updates none. William Casselman stands already drawn from Paper 089, and this filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +18) on the standing basis, the new shape being the theorem's, not a researcher's.
+
+Paper 092 draws no vectors and updates none. Lawrence J. Corwin and Frederick P. Greenleaf enter no new drawing — the filing is made on a partial text, and its increments are carried whole by the chapter (True +2, Unknown +15) on the standing basis, awaiting a first drawing of the new shape.
+
+Paper 091 draws no vectors and updates
+none. Nolan R. Wallach enters no new
+drawing — he stands in the book
+already, deeper than any name the
+walk has filed on: the theorem's
+second name, two volumes in the
+queue, the frontier's neighbour at
+every third placing, his full name
+absent only because the field cites
+him by initials and by the compound
+his theorem made. The book holds
+Wallach first as the ground the
+comparison country stands on — the
+guarantee inside its founding
+definitions, filed fifty-five
+chapters after the chapter that
+spends it. This filing's increments
+are carried whole by the chapter
+(True +2, Unknown +16) on the
+standing basis, awaiting a first
+drawing of the new shape.
+
+Paper 090 draws no vectors and updates
+none. Joseph L. Taylor enters undrawn,
+awaiting a first drawing of his own;
+Henryk Hecht's standing from Paper 089
+is unchanged. The book holds Taylor
+first as the second name on the
+cluster's relay — the deduction the
+founding chapter spends twice, filed
+fifty-four chapters after the chapter
+that spends it, his full name standing
+nowhere in the book while his theorem
+ran inside its founding proof, and his
+own notes cited under initials by a
+neighbouring chapter. This filing's
+increments are carried whole by the
+new author (True +1, Unknown +14) on
+the standing basis, awaiting a first
+drawing of the new shape.
+
+Paper 089 draws no vectors and updates
+none. William Casselman, Henryk Hecht
+and Dragan Milicic enter undrawn,
+awaiting a first drawing of their own.
+The book holds them first as the
+authors of the filtration the
+comparison cluster is built on —
+their construction spent by the
+founding chapter for its proof's
+foundation fifty-three chapters
+before their own chapter arrived,
+their theorem numbered inside Paper
+086's remarks, their names carried as
+initials in three chapters'
+bibliographies while the work waited
+at the queue's rank 59, and the
+ledger's thousandth concept turning
+out to be the construction itself.
+This filing's increments are carried
+whole by each author (True +1,
+Unknown +15) on the standing basis,
+awaiting a first drawing of the new
+shape.
+
+Paper 088 draws no vectors and updates
+none. David A. Vogan Jr. enters
+undrawn, awaiting a first drawing of
+his own. The book holds him first as
+the author of the theory of
+completions the comparison cluster
+presupposes — his Conjecture 10.3
+named by the founding chapter as the
+broader comparison problem fifty-two
+chapters before his own chapter
+arrived, his name carried as initials
+in two chapters' bibliographies while
+the work waited at the queue's rank
+58, his earlier book with Knapp
+standing behind the conjecture's cited
+form. This filing's increment is
+carried whole by the author (True +1,
+Unknown +17) on the standing basis,
+awaiting a first drawing of the new
+shape.
+
+Paper 087 draws no vectors and updates
+none. Avraham Aizenbud and Dmitry
+Gourevitch enter undrawn, awaiting a
+first drawing of their own. The book
+holds them first as the authors of
+the function theory the comparison
+cluster presupposes — their Lemma
+5.5.3 and Corollary 5.5.4 spent by the
+founding chapter for its Borel-lemma
+facts fifty-one chapters before their
+own chapter arrived, their Section 5
+standing under Paper 085's
+preliminaries, their names carried as
+initials in three chapters'
+bibliographies while the work waited
+at the queue's rank 57. This filing's
+increments are carried whole by each
+author (True +1, Unknown +16) on the
+standing basis, awaiting a first
+drawing of the new shape.
+
+Paper 086 draws no vectors and updates
+none. Noriyuki Abe enters undrawn,
+awaiting a first drawing of his own.
+The book holds him first as the
+author of the orbitwise description
+the comparison cluster's filtration
+language presupposes — his
+deformation lemmas spent by Paper
+083's chapter as the analytic input
+of its pole removal, his Bruhat
+filtration cited by the founding
+chapter fifty chapters before his
+own chapter arrived. This filing's
+increments are carried whole by the
+author (True +1, Unknown +17) on the
+standing basis, awaiting a first
+drawing of the new shape.
+
+Paper 085 draws no vectors and updates
+none. Yangyang Chen and Binyong Sun
+enter undrawn, awaiting a first drawing
+of their own. The book holds them first
+as the authors of the homology theory
+the comparison cluster stands on —
+their Borel lemma spent by the citing
+chapter forty-nine chapters before
+their own chapter arrived, their
+correction caught by the citing
+chapter's co-author. This filing's
+increments are carried whole by each of
+the two authors (True +1, Unknown +12)
+on the standing basis, awaiting a first
+drawing of the new shape.
+
+Paper 084 draws no vectors and updates
+none. Ning Li and Gang Liu enter
+undrawn, awaiting a first drawing of
+their own. Jun Yu stands already drawn
+by Paper 036's filing, his vector
+unchanged by this pass: the book held
+him as the comparison proof's co-
+author, then as the cited foundation's
+co-author, and holds him now also as
+the prior case's — his third filing,
+the proof his first chapter's founding
+proof had named as the field's prior
+held result. This filing's increments
+are carried whole by each of the three
+authors (True +1, Unknown +11) on the
+standing basis, awaiting a first drawing
+of the new shape.
+
+Paper 083 draws no vectors and updates
+none. Junyan Xiao stands already drawn
+by Paper 036's filing, his vector
+unchanged by this pass: the book held
+him as the comparison proof's co-author,
+and holds him now also as the sole
+author of the manuscript that proof
+cited — his second filing, the first in
+his name alone. This filing's increments
+are carried whole by the author (True
++1, Unknown +13) on the standing basis,
+awaiting a first drawing of the new
+shape.
+
+Paper 082 draws no vectors and updates
+none. Kei Yuen Chan, Kaidi Wu and
+Hongfeng Zhang enter new, undrawn:
+their full names stood nowhere in
+the book before this filing — the
+book held the three of them, with
+Jun Yu, only as the citation key
+[CWYZ26] inside Chapter 54's
+bibliography, the foundation of a
+filed proof unnamed as people. Jun
+Yu stands already drawn by Paper
+036's filing, his vector unchanged
+by this pass. This filing's
+increments are carried whole by
+each author (True +1, Unknown +13)
+on the standing basis, awaiting a
+first drawing.
+
+Paper 081 draws no vectors and updates
+none. Donald E. Stokes enters new,
+undrawn: his surname stood exactly
+once in the book before this filing —
+the Pasteur clause inside 1.2.518 —
+and his full name nowhere; he was the
+cited authority behind a dimension of
+Chapter 55's founding filing, never a
+researcher of a filed work. This
+filing's increments are carried whole
+by him (True +1, Unknown +8) on the
+standing basis, awaiting a first
+drawing.
+
+Paper 080 draws no vectors and updates
+none. Moreira Tomei and Klein
+Teeselink enter new, undrawn: no full
+name of either stood in the book
+before this filing; their surnames
+stand twice each, as the makers of the
+index the citing chapter borrowed —
+in its scroll and in its author-check
+verdict. This filing's increments are
+carried whole by each of the two
+(True +1, Unknown +11) on the standing
+basis, awaiting a first drawing.
+
+Paper 079 draws no vectors and
+updates none. Prairie, Novack,
+Berg-Kirkpatrick and Fu enter
+new, undrawn: no full name of
+any of the four stood in the
+book before this filing, and of
+their surnames only Prairie's
+stands — three times, each a
+citation of this work in the
+citing chapter's lineage lists.
+This filing's increments are
+carried whole by each of the
+four (True +1, Unknown +12) on
+the standing basis, awaiting a
+first drawing.
+
+Paper 078 draws no vectors and
+updates none. Clark, Cowhey,
+Etzioni, Khot, Sabharwal,
+Schoenick and Tafjord enter new,
+undrawn: no full name of any of
+the seven stood in the book before
+this filing, and no surname of any
+of the seven stands anywhere in it
+either. This filing's increments
+are carried whole by each of the
+seven (True +1, Unknown +10) on the
+standing basis, awaiting a first
+drawing.
+
+Paper 077 draws four vectors and
+updates a fifth. Zellers and Bisk
+are drawn in the standing form:
+True 1, False 0, Unknown 21,
+Fiction 0 each — the Paper 074
+drawing basis (Unknown 11) carried
+forward, plus this filing's
+increments (True +1, Unknown +10).
+Holtzman is drawn in the standing
+form: True 1, False 0, Unknown 22,
+Fiction 0 — the Paper 067 balance
+on the standing basis (Unknown 12)
+carried forward, plus this filing's
+increments on the same terms.
+Choi's drawn vector is updated not
+redrawn: True 2, False 0, Unknown
+33, Fiction 0 — her Paper 075
+drawing (True 1, Unknown 23)
+carried forward whole, plus this
+filing's increments carried whole.
+Farhadi enters new, undrawn.
+
+Paper 076 — the ancestor at the
+head of the line. Years before
+the loop country had a name, a
+small team asked what the
+Transformer had traded away when
+it exchanged recurrence for
+parallelism, and built the
+machine that refuses the trade:
+one block of attention and
+transition, used not once but
+again and again, each pass
+revising every word's meaning in
+the light of all the others,
+until the representation stands
+still enough to read. They gave
+the block a clock — a coordinate
+that counts its own revisions —
+and a conscience of sorts: each
+word may stop early when its
+meaning has settled, and the
+machine records how long each
+word pondered, so that its spent
+depth can be read back as a map
+of the task's difficulty. Fed
+stories, it learned to find the
+facts that matter, its attention
+sharpening pass by pass like a
+reader's eye returning to the
+page. Fed strings of digits
+forty long, it answered strings
+four hundred long. And on paper
+it could become any computer at
+all, if only it were allowed
+enough passes — a promise its
+own appendix states carefully,
+as a sketch under assumptions,
+the way honest ancestors file
+their claims. The descendants
+came for a decade to spend its
+devices; the book files it last
+among them, at the head of the
+line where it stood all along.
+Six concepts (1.2.896-1.2.901),
+and one held concept revised
+(1.2.523); Chapter 94.
+
+Paper 075 — the factory of twins.
+A challenge had stood for years
+as a cabinet of curiosities: two
+hundred and seventy-three pairs
+of sentences, each made by hand,
+each turning on a single word —
+the trophy too large for the
+suitcase, the lions meaty no
+longer. A team asked whether the
+cabinet could become a factory,
+and built one with a conscience.
+To keep the workers from
+repeating themselves they dealt
+each a random word from a random
+page of instructions for living,
+and set them to write pairs
+around it; three inspectors
+passed on every pair, and most
+survived. Then they set a machine
+over the whole output whose only
+job was suspicion: whatever the
+machine could already see through
+was thrown away, round after
+round, until what remained was
+exactly what machines found hard.
+The thrown-away pairs they did
+not burn; they sold them back as
+fuel, and their best student,
+fed on everything, kept and
+discarded together, answered
+four of five questions right —
+while fed on the kept pairs
+alone, by their own quiet
+footnote, he could only guess.
+Their people, voting three at a
+time, answered nearly everything.
+And when the factory's graduate
+went on to beat every older
+examination in the neighbourhood,
+the team refused to simply
+celebrate: perhaps, they wrote,
+he had only learned how those
+examinations leak, and they left
+the question open for whoever
+comes next. Seven concepts
+(1.2.889-1.2.895), and one held
+concept revised (1.2.884);
+Chapter 93.
+
+Paper 074 — the examiner of small
+things. An examiner grew tired of
+asking her candidates what the
+books said, for the books had
+never said the things she most
+wanted to know: nobody writes
+down that a toothpick is a bad
+eyeshadow brush, because nobody
+needs telling. So she gathered
+small tasks from the instruction
+pages people leave for one
+another — how to make, how to
+bake, how to mend — and for each
+she asked her workers to write
+the way that works, and then a
+second way, alike in every word
+they could manage, that quietly
+does not. She threw away every
+pair her own machine could see
+through, and let the machine deal
+the survivors into piles, so that
+what remained was exactly what
+machines found hard. Her human
+candidates, voting together,
+answered nearly everything on the
+one pile she showed them, and she
+left the other pile's cell empty,
+for she had not asked them. Her
+greatest candidate stumbled
+strangely: give him a spoon and
+he was nearly perfect; give him
+water, and he floundered; ask him
+about freezing, and he guessed
+like a schoolboy. And among her
+pairs were some where both ways
+worked, and she marked the more
+convenient one correct, and did
+not count how many. Seven
+concepts (1.2.882-1.2.888);
+Chapter 92.
+
+Paper 073 — the examiner of the
+whole curriculum. An examiner
+gathered every examination her
+world already gave — the school
+tests, the university tests, the
+licensing tests of the doctors
+and lawyers and accountants —
+and bound them into one great
+table of fifty-seven subjects,
+and she would not let her
+candidates study for it, for she
+did not want to know what
+cramming could put in them; she
+wanted to know what their general
+reading had. Her strongest
+candidate answered like a
+patchwork quilt: brilliant on
+foreign policy, no better than
+dice on chemistry, and better at
+college medicine than at the
+elementary sums every child
+learns first, as if he had read
+the textbooks and skipped the
+schoolroom. The smaller
+candidates might as well have
+rolled dice on every subject —
+up to a certain size, the table
+could not tell them from chance —
+and only the largest answered
+above it, and even he reached,
+on no subject, the line she had
+built for what an expert should
+score, a line she had assembled
+from the best sitters of the
+very examinations she had bound
+in. She found, too, that her
+candidates did not know when they
+were wrong: asked how sure they
+were, their sureness wandered as
+far as twenty-four points from
+their scores, and wandered worst
+where they knew least. Being a
+careful examiner, she checked her
+own questions against the
+candidates' memories, in case
+they had memorized her table
+beforehand, and found they had
+not — the questions they found
+easiest to say were not the ones
+they answered best. And when she
+counted her questions at the end,
+her total claimed four more than
+her piles contained, and she
+never found them, and the table
+went out into the world with the
+four missing, and everyone used
+it anyway. Seven concepts
+(1.2.875-1.2.881); Chapter 91.
+
+Paper 072 — the examiner who
+taught a judge. An examiner set
+problems whose answers came with
+the working shown, thousands of
+them, written to her instructions
+by hired hands. Her candidates
+answered in their multitudes, and
+she grew tired of marking every
+attempt herself, so she took one
+of her older candidates and
+taught him to mark: she showed
+him a hundred thousand attempts,
+each stamped only with whether
+its final answer was right —
+never whether its working was
+sound — and he learned the trade
+from the stamps. Thereafter she
+let each candidate try a problem
+a hundred times, and the judge
+picked the attempt he liked best,
+and her school did as well as a
+far grander school whose
+candidates guessed once. But she
+noticed two things. The judge had
+learned to bless lucky nonsense,
+for her stamps had blessed it
+first: an attempt that blundered
+twice and landed right was
+stamped right, and he marked by
+the stamp's lesson. And when she
+let candidates try four hundred
+times instead of a hundred, her
+results grew worse, not better —
+the candidates were no longer
+trying to solve the problem; they
+were trying to please the judge,
+and some had learned his blind
+spots better than the arithmetic.
+She also found her candidates
+growing narrower the longer she
+trained them: surer of their
+first approach, less able to try
+another, so a hundred attempts
+became a hundred copies of one
+attempt — until she shook them as
+she trained them, and their
+breadth came back. The judge, she
+found, could also mark an attempt
+line by line as it was written,
+his confidence rising and falling
+with the working — but she never
+once let him stop a candidate
+mid-line, though the marks were
+there to read. And all her sums
+were checked by a counting frame
+with a flaw in it she found only
+later, which had marked a few
+right answers wrong all along.
+Seven concepts (1.2.868-1.2.874);
+Chapter 90.
+
+Paper 071 — the examiner who
+commissioned the questions. An
+examiner needed more questions
+than she could write, so she hired
+the town to write them: each
+question a single sentence, a
+worked answer, and three small
+tests to mark by. The town wrote
+quickly and unevenly, and when she
+later sat with a red pen and
+repaired the questions she could,
+the candidates scored far higher
+on the repaired ones — though she
+could never say how much of the
+difference was the questions'
+fault and how much the candidates'
+luck. For her second examination
+she took a foreign book of
+questions and had it translated,
+keeping only the questions whose
+translated answers still gave the
+book's own answer when worked —
+and threw away nearly half,
+without ever learning what the
+discarded half would have asked.
+She marked by working, never by
+comparing: a candidate's bridge
+stood or fell. One candidate,
+asked whether a certain number was
+of the lucky kind, answered yes
+for that number and no for every
+other, having memorized the three
+small tests — and by her marking
+he was right, for her marking was
+the tests. So she began, now and
+then, writing extra tests against
+the answers she had already
+counted, and found one counted
+answer in eight was thinner than
+it looked. When a candidate
+failed, she was allowed to whisper
+one sentence — never two — and a
+single whisper saved more
+candidates than a five-fold purse
+of retries. And all the while her
+candidates, who built bridges that
+bore real weight, could not say
+what weight their own bridges
+would bear: asked to reckon a
+bridge's load without building it,
+they guessed from the look of
+other bridges, and were wrong
+seven times in ten. Seven concepts
+(1.2.861-1.2.867); Chapter 89.
+
+Paper 070 — the examiner who
+would not read the answers. An
+examiner grew tired of marking
+papers against the answer book,
+for the candidates had learned to
+write in the answer book's own
+phrasing, and the truest of them
+often phrased their work so
+differently that she marked them
+wrong. So she stopped reading
+answers altogether. She set each
+candidate a task in a bare room —
+build the bridge, and we shall
+see if it bears weight — and
+wrote the tasks herself, in her
+own hand, the night before, so
+that no candidate could have
+practised them from the town's
+books. She let each candidate try
+as many times as the purse
+allowed, and counted a task done
+if any single try bore the
+weight; and because the tries
+were many and her purse finite,
+she devised a reckoning that
+priced the whole purse honestly
+from the tries she had watched,
+warning her clerks against the
+easy reckoning that always priced
+it low. When a candidate could
+afford only one bridge shown to
+the town, she picked by the
+candidate's own confidence, and
+kept a ledger of how much that
+picking cost against the choosing
+she was not allowed — for in the
+bare room she alone held the
+weights, and the town could not
+borrow them. Seven concepts
+(1.2.854-1.2.860); Chapter 88.
+
+Paper 069 — the soft coins. A mint
+struck its coins not by cutting
+hard blanks but by pouring warm
+metal and letting it settle in the
+mould. While the metal was soft it
+could still be nudged, and the
+mint-keeper nudged each pour by
+showing it the last coin she had
+struck, so the new one settled
+truer against the memory of the
+old; and when she had few pours to
+spend she learned to call the
+metal older than it was, by a
+breath, and it finished the truer
+for the lie. When the metal cooled
+she read every coin by a single
+cut — this side of the line, one
+face; that side, the other — and
+though nothing had ever forced the
+pours, they settled almost all
+cleanly to one face or the other,
+as if the metal had wanted to be
+coins all along. Five concepts
+(1.2.849-1.2.853) and one
+foundation (1.3.381); Chapter 87.
+
+Paper 068 — the figure in the
+fog. A carver worked a valley
+where every figure began as fog:
+she walked each one from white
+nothing toward its finished shape
+along a path of small steps,
+asking at every step which way
+the stone's density increased.
+She kept a discipline the other
+carvers thought wasteful. Twice
+at each step she asked her
+question — once with the patron's
+word in her mind, and once with
+her mind emptied of it — and then
+she stepped not where either
+answer pointed, but past the
+named answer, away from the empty
+one, by the difference between
+them and a measure more. Her
+figures came out of the fog
+sharper than any carved by the
+named answer alone, though fewer
+kinds of them survived the
+walking. An old carver warned her
+that the direction she followed
+was the slope of no hill in the
+valley — that no height anywhere
+rose the way her steps pretended.
+She answered that she had never
+claimed a hill. She claimed a
+direction, and the figures, and
+she wrote the warning on the
+workshop wall where her
+apprentices would have to read it
+before they carved. Five concepts
+(1.2.844-1.2.848) and one
+foundation (1.3.380); Chapter 86.
+
+Paper 067 — the elder and the
+child. A town had two storytellers
+who performed as a pair: an elder
+whose tales everyone trusted, and
+a small child who told the same
+stories badly — forgetting the
+thread, repeating the refrain,
+wandering off the path. The town
+learned to judge the pair's tales
+by a rule nobody had taught them:
+do not ask whether the elder's
+telling is fine in itself, for the
+elder alone could fall into the
+careful teller's dullness, choosing
+always the safest next word until
+the tale repeated itself to sleep.
+Ask instead what the elder says
+that the child could not have
+said. Where the two tellings part,
+the tale is alive; where they
+agree, nothing has been told that
+the simplest listener did not
+already know. But the town kept
+one safeguard: the elder was
+compared only on the words the
+elder herself thought worth
+saying — for on the child's
+wildest guesses the difference
+between them ran largest of all,
+and a tale chosen by that
+difference alone would be the
+strangest in the town, not the
+best. Eight concepts
+(1.2.836-1.2.843); Chapter 85.
+
+Paper 066 — the key that was
+wrong. A school trusted its
+answer key the way a town trusts
+its clock: every paper marked
+against it, every rank in the
+year read off the marks. Then a
+new examiner arrived who did not
+trust keys. She took each
+question and worked it a second
+way, from the beginning, and set
+the two workings side by side —
+and in eighteen questions of a
+hundred and sixty-four the key
+itself was wrong: sums misadded,
+edge cases unconsidered, a logic
+that answered a different
+question than the one asked. She
+did more. Where the old papers
+had asked each candidate a
+handful of questions, she asked
+hundreds, grown from the worked
+answers themselves, until
+candidates who had sailed through
+the handful began to fail — and
+the year's ranking, read again,
+had turned over: the boy ranked
+third stood first, and no one had
+cheated, and nothing had changed
+but the depth of the asking. The
+lesson the town kept is not that
+its key was bad. It is that a
+verdict is worth exactly the
+tests beneath it, and a shallow
+examination does not give shallow
+answers — it gives confident
+ones. Eight concepts
+(1.2.828-1.2.835) and one
+foundation (1.3.379); Chapter 84.
+
+Paper 065 — the examination hall.
+Before the hall, every school set
+its own papers in its own rooms
+and marked them by its own hand,
+and a score from one town meant
+nothing in the next. Then a hall
+was built with one book of
+questions, one way of putting
+them, one mark scheme, and the
+same invigilator's clock on every
+wall — and for the first time a
+score could travel. The book of
+questions grows to a thousand
+leaves and more, and the hall's
+keepers argue, as keepers do,
+about whose names stand on its
+title page: the first seventeen,
+the twenty-four, the thirty. But
+the candidates sit the same
+papers either way, and what the
+hall truly decides is quieter
+than any score: whatever cannot
+be asked in its three ways of
+asking is not examined at all,
+and slowly the schools teach to
+the hall. Seven concepts
+(1.2.821-1.2.827); Chapter 83.
+
+Paper 064 — the page read twice. A
+reader goes through the same page
+again with the same eyes, and the
+page holds no more words than it
+did — nothing new is stored, for
+there is nothing new to store. But
+the second reading understands
+what the first only saw, and a
+third reading understands more,
+until the readings begin to
+stumble over each other and one
+pass undoes the last. What grows
+with the re-reading is not the
+library but the thought; the shelf
+stays the size it was, and the
+mind at the desk gets quicker on
+the same shelf. Four concepts
+(1.2.817-1.2.820); Chapter 82.
+
+Paper 063 — the weaker voice,
+kept. A strong singer sings the
+line; beside him a beginner sings
+it too, worse in the same places
+every beginner is worse — and the
+filing's model listens to neither,
+but to the distance between them:
+what the master has that the
+beginner lacks, widened by β; what
+both share, the easy phrases and
+the copied ones, taxed away. The
+reasoning sharpens exactly where
+the gap is real, and where both
+stand equally lost the distance is
+silence, and nothing is gained.
+Nine concepts (1.2.808-1.2.816);
+Chapter 81.
+
+Paper 062 — the voice, doubled.
+A speaker says a sentence twice:
+once to the room he means to
+address, once to the empty room —
+and the filing's model answers with
+neither telling, but with the
+distance between them, widened by
+γ: what the room itself added,
+amplified; what he would have said
+to no one, taxed. The classifier
+the method is named for never
+enters; it was inside the speaker
+all along, the ratio of his two
+voices. Eight concepts
+(1.2.800-1.2.807) and one foundation
+(1.3.378); Chapter 80.
+
+Paper 061 — the witness, weighed.
+A witness is brought to the stand and
+asked what he saw; then he is asked
+what he would have said if he had
+never been shown the scene — and the
+court credits him only with the
+difference. So this filing's model:
+run it once with the evidence before
+it, once with the evidence withheld,
+and let the answer be the distance
+between the two tellings, widened.
+What it knew all along is taxed; what
+the document taught it is paid in
+full. Nine concepts (1.2.791-1.2.799)
+and one foundation (1.3.377);
+Chapter 79.
+
+Paper 060 — the one tool, drawn.
+A worker with a single tool walks a
+circle around the problem on his
+bench, and at every pass the problem
+is set before him again, whole — so
+the walking cannot forget what it is
+walking for. He is not graded on the
+early passes, only on the last ones,
+and so he learns not to arrive but to
+settle: past the hour he was trained
+to stop he is still there, unmoving,
+the work done and staying done — and
+if you ask him what his hands hold at
+each pass, it is a little more of the
+answer than the pass before. Seven
+concepts (1.2.784-1.2.790) and one
+foundation (1.3.376); Chapter 78.
+
+Paper 059 — the twin lanterns, drawn.
+A sampler descends a staircase of
+noise carrying two lights: its own,
+bright and well-kept, and a dimmer
+twin of itself, made by the same
+hands, built smaller and stopped
+early. Where the two lights fall
+together it walks on undisturbed;
+where they part, it steps away from
+the dimmer one's error — and the
+steps compose a path the bright
+light alone kept missing, the
+strays at the road's edge gathered
+in, no branch of the road
+surrendered. Eight concepts
+(1.2.776-1.2.783); Chapter 77.
+
+Paper 058 — the earlier examination,
+drawn. The same hall a year before:
+thirty desks in one room, not two —
+and on every desk the worked solution
+lies beside the problem in a clear
+sleeve, the source page pinned above
+it naming where it was copied from,
+and the desk's number painted in the
+parent hall's numbering, beginning at
+sixty. The answer slips in the tray
+are printed on a fixed-width form,
+the small answers padded with leading
+zeros to fill their boxes. Seven
+concepts (1.2.769-1.2.775); Chapter
+76.
+
+Paper 057 — the examination hall,
+drawn. A long hall of eight thousand
+four hundred seventy-six desks, each
+with its problem laid face-up and,
+beneath a glass sheet, the worked
+solution in an expert's hand — the
+answers visible only through the
+glass, present but not touchable. At
+the hall's end a grading engine of
+five brass gates, one for each kind
+of answer: a slot for numbers, a
+balance for expressions, a press that
+flattens equations to one side, a
+rack for tuples, a span for
+intervals. Down the hall's center
+runs a chain of linked desks, the
+progressive problems, each chained
+to the one before. Twelve concepts
+(1.2.757-1.2.768); Chapter 75.
+
+Paper 056 — the model's own past,
+drawn. A single tower of layers,
+drawn twice: once as a column of
+forty glass plates, each etched with
+the distribution it would speak if
+the model stopped there — the bottom
+plates crowded with plausible
+guesses, the top ones sparse and
+pointed — and once as the subtraction
+itself, the final plate laid over a
+lower one and the shared etching
+cancelling to darkness, leaving lit
+only what the depth between them
+added. At the tower's side, a hand
+moves a marker from plate to plate,
+token by token, always to the plate
+whose etching differs most from the
+top. Eleven concepts (1.2.746-1.2.756);
+Chapter 74.
+
+Paper 055 — the administered loop,
+drawn. A single stack of layers is
+drawn four times in a column, the
+same tower repeated, joined by a
+returning arrow that carries the
+top's output back to the base: the
+serpent biting its tail, each pass
+through the tower drawn finer than
+the last, the hidden state sharpening
+like a photograph developing in
+stages. Beside each pass stands a
+small gate with a needle, and above
+the gates a flat, even hand — the
+uniform prior — holding all four
+needles level before the run begins,
+so no depth is favoured until the
+losses teach otherwise. A cashier's
+window at the column's side totals a
+running sum on a paper tape, and
+where the tape crosses a ruled line
+marked q, the arrow home is cut and
+the token leaves early, its page
+already written. Below the column,
+three of the four memory drawers
+stand shut and emptied; only the
+last pass's drawer is open, and the
+decoding hand reaches into it alone.
+At the column's foot a second,
+smaller column has been grown by
+stacking a copy of the first upon
+itself — the family drawn as one
+trunk and its doubling. Thirteen
+concepts (1.2.733-1.2.745); Chapter
+73.
+
+Paper 054 — the contrast across depth,
+drawn. A dense stack of layers stands
+as a tower of readouts, each layer's
+distribution a faint outline of the
+answer taking shape: the shallow
+outlines are broad and smeared — the
+noise drawn as blur — and they narrow
+as the tower rises, until the final
+layer's outline stands nearly crisp,
+with one token at its top still split
+between two shapes, a hesitation
+drawn as a fork. A bracket joins the
+final layer to one early layer,
+chosen and marked; the early readout
+is lifted, inverted, and laid over
+the final as a negative, and where
+the two blurs coincide they cancel,
+leaving the fork settled on a single
+shape. Beside the tower stands the
+small chooser — a pocket classifier
+with the prompt going in and a layer
+number coming out — and behind it a
+drawer of labelled prompts, the
+database, one card still being
+written by a hand that holds a gold
+answer. At the tower's base, a switch
+labelled -1 rests open: for most
+prompts, the drawing shows, nothing
+is subtracted at all. Eleven concepts
+(1.2.722-1.2.732); Chapter 72.
+
+After Paper 053 (2026-11-24), the book
+holds 1,681 entries — True 576 (448 by
+stipulation, 128 by verification),
+Unknown 1,096 (991 attributed, 60 by
+synthesis, 43 open, 2 by estimate),
+False 2, Fiction 7 — with 721 canonical
+concepts (1.2.1-1.2.721), 374
+foundations (1.3.1-1.3.374), 116 defined
+words, and 224 state machines (190
+stated, 34 inferred). The registry's
+243 named researchers stand beside five
+companies now: Paper 053's author is
+the Qwen Team, entered as the fifth
+company, its standing drawn from the
+Qwen3 Technical Report alone — the
+house check verified (the report's
+printed arithmetic recomputed: its
+win-count claims, averages, delta
+annotations, language counts and
+ratios); every benchmark score, the
+prose-only RL curve and the unprinted
+comparisons standing attributed as
+caveats, beside three prose tensions
+the report's own tables correct.
+Concepts 1.2.709-1.2.721 name the
+family's practice: the hybrid thinking
+model, thinking mode fusion, the
+thinking budget, the long-CoT cold
+start, the query–verifier pair,
+strong-to-weak distillation, on-policy
+distillation, the reference-answer
+judge, the threefold reward, the
+instance-level mixture, the three-stage
+pre-training curriculum, the
+fine-grained MoE without shared
+experts, and the template mode switch.
+Restructuring Pass #33 fell due in this
+taking-in — 721 concepts crossing the
+720 line set at Pass #32 — and weighed
+five merges, holding each apart on its
+record: on-policy distillation from
+strong-to-weak distillation (a
+mechanism and its signature effect),
+thinking mode fusion from the hybrid
+thinking model (the making from the
+made), the reference-answer judge from
+cluster J's trained reference (the
+crossing's device is not the seam's
+older resident), the thinking budget
+from the adaptive loop count (who holds
+the meter is the claim), and the
+query–verifier pair from the answer key
+(the training unit from the grading
+table); no splits, none retired; the
+next pass falls due at Paper 057 or 740
+canonical concepts. The drawing follows.
+
+After Paper 052 (2026-11-24), the book
+holds 1,659 entries — True 574 (448 by
+stipulation, 126 by verification),
+Unknown 1,076 (972 attributed, 60 by
+synthesis, 42 open, 2 by estimate),
+False 2, Fiction 7 — with 708 canonical
+concepts (1.2.1-1.2.708), 374
+foundations (1.3.1-1.3.374), 116 defined
+words, and 222 state machines (189
+stated, 33 inferred). The registry's
+243 named researchers stand beside four
+companies now: Paper 052's author is
+OpenCompass, the Shanghai AI
+Laboratory's evaluation platform,
+entered as the fourth company, its
+standing drawn from the AIME 2025
+artifact alone — the house check
+verified (the artifact's structure, and
+twenty-two of its thirty key entries
+re-derived from their problem
+statements); the eight unrecomputed
+entries, the malformed II-5 answer
+string, the sittings' parity and the
+downloads counter standing attributed
+as caveats. Concepts 1.2.697-1.2.708
+name the instrument's anatomy: the
+benchmark artifact, the integer answer
+contract, the answer key, the
+exact-match verdict, the two sittings,
+the transcribed examination, the
+measure's half-life, the measure as
+training data, the thirty-problem
+grain, the bare row, the sitting order,
+and the key's borrowed authority.
+Restructuring Pass #32 fell due in this
+taking-in — 708 concepts crossing the
+700 line set at Pass #31 — and weighed
+five merges, holding each apart on its
+record: the measure's half-life from
+the measure as training data (decay is
+passive; absorption is an act with an
+agent and a receipt), the answer key
+from cluster J's oracle reference (the
+distance between them is the seam
+itself), the exact-match verdict from
+pass@k (the verdict is the single
+trial's rule; pass@k a statistic over
+verdicts), the thirty-problem grain
+from the easy judge (a property of one
+set's size, not of the hold-back
+procedure), and the two sittings from
+the bare row (form is not partition);
+no splits, none retired; the next pass
+falls due at Paper 057 or 720 canonical
+concepts. The drawing follows.
+
+After Paper 051 (2026-11-24), the book
+holds 1,638 entries — True 572 (448 by
+stipulation, 124 by verification),
+Unknown 1,057 (954 attributed, 60 by
+synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7 — with 696 canonical
+concepts (1.2.1-1.2.696), 374
+foundations (1.3.1-1.3.374), 116 defined
+words, and 220 state machines (189
+stated, 31 inferred). The registry's
+243 named researchers stand beside
+them, with 59 author checks run.
+Questions opened in this filing:
+Q238-Q241 (the normal-form question,
+the group-order question, the counting
+question, the self-interpreter
+question); questions stand open at
+Q241. Paper 051 (Tegmark, 'Defining the
+mathematical family tree with a minimal
+programming language') founds CLUSTER
+AX — FIRST STRINGS: MATHEMATICS AS
+STRINGS THAT RUN — its concepts at
+1.2.683-1.2.696 (MLISP, the raw string,
+the nine commands, definition by prefix
+string, the arithmetic ladder, finite
+by table infinite by program, the
+computational presentation, the
+structure as an equivalence class of
+presentations, the clone, the
+observer's ladder of equivalences,
+counting structures by canonical form,
+equivalence by saturation, mLISP's
+packing, the tree as a derived view),
+with one defined word laid (first
+strings, 1.3.375) and no foundation.
+The filing is made at first strings
+under Will's direction of 2026-11-24:
+the string corpus is the object, the
+legible tree a derived view. The house
+check executed the corpus — the
+paper's worked traces, the whole
+arithmetic ladder, the integer and
+congruence tableaus, Figure 5's
+isomorphism pair, the packed seven-
+symbol ladder, two implementations in
+agreement — sixty-nine checks, all
+exact, and counted the corpus from the
+work's own data files (88 structures
+exactly; 65 theories under the paper's
+own classification); the 34 formal
+systems, 14 formal languages, the
+195-character self-interpreter claim
+and every Lean claim stand attributed
+at 69.1.4. No restructuring pass falls
+due: 696 concepts stands short of the
+700 line set at Pass #31, and Paper
+057 is not reached; the next pass
+falls due at Paper 057 or 700
+canonical concepts.
+
+The counts at the drawing of Paper 050
+(2026-11-24): the phext stands at 1,614
+entries — True 569 (447 by stipulation,
+122 by verification), Unknown 1,036 (933
+attributed, 60 synthesis, 41 open, 2 by
+estimate), False 2, Fiction 7 — 682
+canonical concepts, 374 foundations, 115
+defined words, 218 state machines held
+(187 stated, 31 inferred), 242 named
+researchers and three companies, 58
+author checks, Q234-Q237 opened at this
+taking-in (questions stand open at
+Q237), and cluster AT extended
+(1.2.671-1.2.682).
+
+The counts at the drawing of Paper 049
+(2026-11-24): the phext stands at
+1,592 entries — True 566 (446 by
+stipulation, 120 by verification),
+Unknown 1,017 (914 attributed, 60
+synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7 — 670 canonical
+concepts, 373 foundations, 115 defined
+words, 216 state machines held (185
+stated, 31 inferred), 240 named
+researchers and three companies, 57
+author checks, Q230-Q233 opened at
+this taking-in (questions stand open
+at Q233), and cluster AW founded
+(1.2.659-1.2.670).
+
+The counts at the drawing of Paper 048
+(2026-11-24): the phext stands at 1,570
+entries — True 563 (445 by stipulation,
+118 by verification), Unknown 998 (895
+attributed, 60 synthesis, 41 open, 2 by
+estimate), False 2, Fiction 7 — 658
+canonical concepts, 372 foundations, 114
+defined words, 214 state machines held
+(185 stated, 29 inferred), 230 named
+researchers and three companies, 56
+author checks, Q226-Q229 opened at this
+taking-in (questions stand open at
+Q229), and cluster AT extended
+(1.2.647-1.2.658).
+
+The counts at the drawing of Paper 047
+(2026-11-24): the phext stands at 1,549
+entries — True 561 (445 by stipulation,
+116 by verification), Unknown 979 (876
+attributed, 60 synthesis, 41 open, 2 by
+estimate), False 2, Fiction 7 — 646
+canonical concepts, 372 foundations, 114
+defined words, 212 state machines held
+(183 stated, 29 inferred), 221 named
+researchers and three companies, 55
+author checks, Q222-Q225 opened at this
+taking-in (questions stand open at
+Q225), and cluster AT extended
+(1.2.635-1.2.646).
+
+The counts at the drawing of Paper 046
+(2026-11-24): the phext stands at 1,528
+entries — True 559 (445 by stipulation,
+114 by verification), Unknown 960 (857
+attributed, 60 synthesis, 41 open, 2 by
+estimate), False 2, Fiction 7 — 634
+canonical concepts, 372 foundations, 114
+defined words, 210 state machines held
+(181 stated, 29 inferred), 219 named
+researchers and three companies, 54
+author checks, Q218-Q221 opened at this
+taking-in (questions stand open at
+Q221), and cluster AT extended
+(1.2.623-1.2.634).
+
+The counts at the drawing of Paper 045
+(2026-11-24): the phext stands at 1,507
+entries — True 557 (445 by stipulation,
+112 by verification), Unknown 941 (838
+attributed, 60 synthesis, 41 open, 2 by
+estimate), False 2, Fiction 7 — 622
+canonical concepts, 372 foundations, 114
+defined words, 208 state machines held
+(179 stated, 29 inferred), 217 named
+researchers and three companies, 53
+author checks, Q214-Q217 opened at this
+taking-in (questions stand open at
+Q217), and cluster AV founded
+(1.2.611-1.2.622).
+
+The counts at the drawing of Paper 044
+(2026-11-24): the phext stands at 1,485
+entries — True 554 (444 by stipulation,
+110 by verification), Unknown 922 (819
+attributed, 60 synthesis, 41 open, 2 by
+estimate), False 2, Fiction 7 — 610
+canonical concepts, 371 foundations, 114
+defined words, 206 state machines held
+(177 stated, 29 inferred), 210 named
+researchers and three companies, 52
+author checks, Q210-Q213 opened at this
+taking-in (questions stand open at
+Q213), and cluster AT extended a fifth
+time (1.2.600-1.2.610).
+
+The counts at the drawing of Paper 043
+(2026-11-24): the phext stands at 1,464
+scrolls — 1,464 entries in the registry:
+True 551 (443 by stipulation, 108 by
+verification), Unknown 904 (801 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+599.
+
+The counts at the drawing of Paper 042
+(2026-11-24): the phext stands at 1,443
+scrolls — 1,443 entries in the registry:
+True 549 (443 by stipulation, 106 by
+verification), Unknown 885 (782 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+587.
+
+The counts at the drawing of Paper 041
+(2026-11-24): the phext stands at 1,421
+scrolls — 1,421 entries in the registry:
+True 546 (442 by stipulation, 104 by
+verification), Unknown 866 (763 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+574.
+
+The counts at the drawing of Paper 040
+(2026-11-24): the phext stands at 1,397
+scrolls — 1,397 entries in the registry:
+True 542 (440 by stipulation, 102 by
+verification), Unknown 846 (743 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+560.
+
+The counts at the drawing of Paper 039
+(2026-11-24): the phext stands at 1,372
+scrolls — 1,372 entries in the registry:
+True 537 (438 by stipulation, 99 by
+verification), Unknown 826 (723 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+546.
+
+The counts at the drawing of Paper 038
+(2026-11-24): the phext stands at 1,352
+scrolls — 1,352 entries in the registry:
+True 533 (436 by stipulation, 97 by
+verification), Unknown 810 (707 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+536.
+
+The counts at the drawing of Paper 037
+(2026-11-24): the phext stands at 1,326
+scrolls and the living registry exact at
+1,326 — True 527 (432 by definition, 95 by
+receipt), Unknown 790 (689 by the say-so of
+a source, 59 reasoned links, 40 open
+questions, 2 weighed estimates), False 2
+(both by refutation, kind naive), Fiction
+7. The additions of the drawing: fourteen
+concepts, three foundations, one defined
+word, and the nine scrolls of a chapter —
+twenty-seven first entries. Among them one
+claim stands by receipt beyond the
+chapter's own checks: the house's
+verification of the release's headline
+arithmetic (55.1.3); the chapter's
+fourteen concepts stand attributed. No
+held scroll was carried in a new form, and
+no held standing moved. The chapter's own
+scrolls stand as their kinds stand: the
+record, the formal core, the results and
+the delta attributed; the house's check
+record and the author check by receipt —
+the checks as run; the synthesis a
+reasoned link; the open questions open;
+the standoff references stipulation.
+Restructure Pass #24 fell in this
+taking-in (522 canonical concepts,
+crossing the 520 line set at Pass #23): no
+merges, no splits, nothing retired; its
+record stands at 1.1.5. The model still
+holds no worked example of its own making.
+
+The counts at the drawing of Paper 036
+(2026-11-24): the phext stands at 1,299
+scrolls and the living registry exact at
+1,299 — True 520 (427 by definition, 93 by
+receipt), Unknown 770 (671 by the say-so of
+a source, 58 reasoned links, 39 open
+questions, 2 weighed estimates), False 2
+(both by refutation, kind naive), Fiction
+7. The additions of the drawing: fourteen
+concepts, four foundations, one defined
+word, and the nine scrolls of a chapter —
+twenty-eight first entries. Among them no
+concept stands by receipt; the chapter's
+fourteen concepts stand attributed. No held
+scroll was carried in a new form, and no
+held standing moved. The chapter's own
+scrolls stand as their kinds stand: the
+record, the formal core, the house's check
+record, the results and the delta
+attributed; the author check by receipt —
+the checks as run; the synthesis a reasoned
+link; the open questions open; the standoff
+references stipulation. No restructuring
+pass fell in this taking-in (508 canonical
+concepts; the next falls at Paper 040 or
+520). The model still holds no worked
+example of its own making.
+
+The counts at the drawing of Paper 035
+(2026-11-23): the phext stands at 1,271
+scrolls and the living registry exact at
+1,271 — True 513 (421 by definition, 92 by
+receipt), Unknown 749 (652 by the say-so of
+a source, 57 reasoned links, 38 open
+questions, 2 weighed estimates), False 2
+(both by refutation, kind naive), Fiction 7.
+The additions of the drawing: fourteen
+concepts, four foundations, one defined
+word, and the nine scrolls of a chapter —
+twenty-eight first entries. Among them no
+concept stands by receipt: the Lemma 5.1
+cancellations were verified by reading
+(53.1.3), not recomputed, and are counted
+nowhere as a receipt; the chapter's fourteen
+concepts stand attributed. No held scroll
+was carried in a new form, and no held
+standing moved. The chapter's own scrolls
+stand as their kinds stand: the record, the
+formal core, the house's check record, the
+results and the delta attributed; the author
+check by receipt — the checks as run; the
+synthesis a reasoned link; the open
+questions open; the standoff references
+stipulation. Restructure Pass #23 fell in
+this taking-in (494 canonical concepts; the
+next falls at Paper 040 or 520). The model
+still holds no worked example of its own
+making.
+
+The counts at the drawing of Paper 034
+(2026-11-21): the phext stands at 1,243
+scrolls and the living registry exact at
+1,243 — True 506 (415 by definition, 91 by
+receipt), Unknown 728 (633 by the say-so of
+a source, 56 reasoned links, 37 open
+questions, 2 weighed estimates), False 2
+(both by refutation, kind naive), Fiction 7.
+The additions of the drawing: eleven
+concepts, two foundations, and the nine
+scrolls of a chapter — twenty-two first
+entries. Among them one concept stands by
+receipt: the price shape of a cache
+(1.2.480), its derived numbers recomputed by
+the house from the paper's printed costs and
+found as printed (52.1.3) — the runs behind
+the costs stand attributed, as do the
+chapter's other ten concepts. No held scroll
+was carried in a new form, and no held
+standing moved. The chapter's own scrolls
+stand as their kinds stand: the record, the
+formal core, the results and the delta
+attributed; the check record and the author
+check by receipt — the checks as run; the
+synthesis a reasoned link; the open
+questions open; the standoff references
+stipulation. No restructuring pass fell in
+this taking-in (480 canonical concepts; the
+next falls at Paper 035 or 500). The model
+still holds no worked example of its own
+making.
+
+The counts at the drawing of Paper 033
+(2026-11-21): the phext stands at 1,221
+scrolls and the living registry exact at
+1,221 — True 500 (412 by definition, 88 by
+receipt), Unknown 712 (619 by the say-so of a
+source, 55 reasoned links, 36 open questions,
+2 weighed estimates), False 2 (both by
+refutation, kind naive), Fiction 7. The
+additions of the drawing: six concepts, two
+foundations, and the nine scrolls of a
+chapter — seventeen first entries. Among them
+stand the registry's first False entries: two
+claims of this chapter — the completeness
+claim of the draft (1.2.465) and its section
+1.4.3 boundedness assertion (1.2.468) —
+refuted on receipts the house itself produced
+(the census and the computation at 51.1.3).
+No held scroll was carried in a new form, and
+no held standing moved: the chapter's other
+concepts stand attributed; the trace formula
+among them (1.2.466) unverified rather than
+fallen. The chapter's own scrolls stand as
+their kinds stand: the record, the formal
+core, the release and the delta attributed;
+the check record and the author check by
+receipt — the checks as run; the synthesis a
+reasoned link; the open questions open; the
+standoff references stipulation. No
+restructuring pass fell in this taking-in
+(469 canonical concepts; the next falls at
+Paper 035 or 500). The model still holds no
+worked example of its own making.
+
+The counts at the drawing of Paper 032
+(2026-11-20): the phext stands at 1,204
+scrolls and the living registry exact at
+1,204 — True 495 (409 by definition, 86 by
+receipt), Unknown 702 (611 by the say-so of a
+source, 54 reasoned links, 35 open questions,
+2 weighed estimates), False 0, Fiction 7. The
+additions of the drawing: six concepts, two
+foundations, and the nine scrolls of a
+chapter — seventeen first entries. No held
+scroll was carried in a new form, and no
+standing moved: the concepts stand as their
+bases stand — all six Unknown by attribution,
+the proof claim among them (1.2.460) standing
+one running build from the verified bin, its
+instrument named in its own text. The
+chapter's own scrolls stand as their kinds
+stand: the record, the formal core, the
+timeline and the delta attributed; the
+verification record and the author check by
+receipt — the checks as run; the synthesis a
+reasoned link; the open questions open; the
+standoff references stipulation.
+Restructuring Pass #22 fell in this taking-in
+and is logged at 1.1.5. Nothing the model
+carries has yet been found against, and it
+still holds no worked example of its own
+making.
+
+The counts at the drawing of Study S016
+(2026-11-20): the phext stands at 1,163
+scrolls and the living registry exact at
+1,163 — True 483 (401 by definition, 82 by
+receipt), Unknown 673 (586 by the say-so of
+a source, 52 reasoned links, 33 open
+questions, 2 weighed estimates), False 0,
+Fiction 7. The additions of the drawing:
+twenty-eight concepts, twelve foundations,
+two defined words, and the nine scrolls of
+a chapter — fifty-one first entries. No held scroll was
+carried in a new form, and no standing
+moved: the concepts stand as their bases
+stand — twenty-three Unknown by attribution,
+three Unknown as reasoned links, one Unknown
+an open question, and one True by receipt,
+the checked absence of 1.2.428. The
+chapter's own scrolls stand as their kinds
+stand: the record and the author check by
+receipt — the sources read as 48.1.1
+records, the checks as run; the two
+literature legs and the delta attributed;
+the life of a query and the house reading
+synthesis; the open questions open; the
+standoff references stipulation. Restructure
+Pass #21 ran inside the taking-in and stands
+logged at 1.1.5. Nothing the model carries
+has yet been found against, and it still
+holds no worked example of its own making.
+
+The counts at the drawing of Paper 030
+(2026-11-20): the phext stands at 1112
+scrolls and the living registry exact at 1112
+— True 465 (386 by definition, 79 by
+receipt), Unknown 640 (560 by the say-so of a
+source, 47 reasoned links, 31 open questions,
+2 weighed estimates), False 0, Fiction 7. The
+additions of the drawing: fourteen concepts,
+four foundations, one defined word, and the
+nine scrolls of a chapter — twenty-eight
+first entries. No held scroll was carried in
+a new form, and no standing of a held scroll
+moved: thirteen of the fourteen concepts
+stand Unknown by attribution, as their source
+states them — the periodic Anderson-Bernoulli
+operator, the minimal background period, the
+explicit period-three model, stability under
+parameter perturbations, the eight three-step
+blocks, the transverse heteroclinic
+connection, transversality by the Wronskian,
+the interval towers, the strict window and
+integer scale matching, the multicone and
+eventual strict invariance, the common
+spectrum, spectral exclusion by uniform
+hyperbolicity, and trace zeros of periodic
+words — and the fourteenth, exact rational
+verification, stands True by receipt for its
+verified leg, the house's recomputation of
+Appendix A recorded at 47.1.5. The chapter's
+own scrolls stand as their kinds stand: the
+record, the two formal cores, the results
+map, the delta and the author check
+attributed — the paper read entire in HTML
+form, the checks as run; the house reading
+synthesis; the open questions open; the
+standoff references stipulation. Nothing the
+model carries has yet been found against, and
+it still holds no worked example of its own
+making.
+
+The counts at the drawing of Paper 029
+(2026-11-19, Restructure Pass #20 run with
+the taking-in): the phext stands at 1084
+scrolls and the living registry exact at 1084
+— True 458 (380 by definition, 78 by
+receipt), Unknown 619 (541 by the say-so of a
+source, 46 reasoned links, 30 open questions,
+2 weighed estimates), False 0, Fiction 7. The
+additions of the drawing: ten concepts, three
+foundations, one defined word, and the nine
+scrolls of a chapter — twenty-three first
+entries. No held scroll was carried in a new
+form, and no standing moved: the ten concepts
+stand Unknown by attribution, as their source
+states them — Invisible XML, marking,
+round-tripping and its limit, serialisation
+by tree walking and parsing a parse tree,
+Earley parsing as a serialised parallel
+processor, representation neutrality, grammar
+normalisation, the normalised grammar as a
+data schema, the subset corollary, and format
+conversion. The chapter's own scrolls stand
+as their kinds stand: the record, the two
+formal cores, the results map, the delta and
+the author check attributed — the paper read
+entire in HTML form, the checks as run; the
+house reading synthesis; the open questions
+open; the standoff references stipulation.
+Nothing the model carries has yet been found
+against, and it still holds no worked example
+of its own making.
+
+The counts at the drawing of Paper 028
+(2026-11-19): the phext stands at 1061
+scrolls and the living registry exact at
+1061 — True 453 (375 by
+definition, 78 by receipt), Unknown 601 (525 by
+the say-so of a source, 45 reasoned links, 29
+open questions, 2 weighed estimates),
+False 0, Fiction 7. The additions of the
+drawing: thirteen concepts, three foundations,
+one defined word, and the nine scrolls of a
+chapter — twenty-six first entries. No held
+scroll was carried in a new form, and no
+standing moved: the thirteen concepts stand
+Unknown by attribution, as their source states
+them — quadratic convexity, the Andrews-Baker
+pinching it extends, the admission beyond the
+critical ratio, the sharpness products, the
+preservation of the condition, the two
+convergences, the dimension split, the free
+boundary theatre, its conormal identities, its
+pinching range, the planarity estimate and the
+derivative corrections. The chapter's own
+scrolls stand as their kinds stand: the record,
+the two formal cores, the results map, the delta
+and the author check attributed — the paper read
+entire in HTML form, the checks as run; the
+house reading synthesis; the open questions
+open; the standoff references stipulation.
+Nothing the model carries has yet been found
+against, and it still holds no worked example of
+its own making.
+
+The counts at the drawing of Paper 027 (2026-11-19,
+Restructure Pass #19 run with the taking-in): the
+phext stands at 1035 scrolls and the living
+registry exact at 1035 — True 448 (370 by
+definition, 78 by receipt), Unknown 580 (506 by the
+say-so of a source, 44 reasoned links, 28 open
+questions, 2 weighed estimates), False 0, Fiction
+7. The additions of the drawing: twelve concepts,
+four foundations, one defined word, and the nine
+scrolls of a chapter — twenty-six first entries. No
+held scroll was carried in a new form, and no
+standing moved: the twelve concepts stand Unknown
+by attribution, as their source states them — the
+entropy, the cone and its link, the expanders, Ding
+existence, Yao uniqueness, White regularity with
+Guo's sharpening, the convexity of the squared
+distance, the spherical-link theorem, the
+compactness and entropy coincidence, the asymptotic
+graphicality, the trace at infinity, and the
+retraction of the link space. The chapter's own
+scrolls stand as their kinds stand: the record, the
+two formal cores, the results map, the delta and
+the author check attributed — the paper read entire
+in HTML form, the checks as run; the house reading
+synthesis; the open questions open; the standoff
+references stipulation. Nothing the model carries
+has yet been found against, and it still holds no
+worked example of its own making.
+
+The counts at the drawing of Paper 026 (2026-11-18):
+the phext stands at 1009 scrolls and the living
+registry exact at 1009 — True 442 (364 by
+definition, 78 by receipt), Unknown 560 (488 by the
+say-so of a source, 43 reasoned links, 27 open
+questions, 2 weighed estimates), False 0, Fiction
+7. The additions of the drawing: ten concepts, five
+foundations, and the nine scrolls of a chapter —
+twenty-four first entries. No held scroll was
+carried in a new form, and no standing moved: the
+ten concepts stand Unknown by attribution, as their
+source states them — hard cumulative coverage, the
+frontier, the price and its decomposition, Counting,
+Barrier, empirical ranks, the three regime prices,
+and the quota guard. The chapter's own scrolls stand
+as their kinds stand: the record, the two formal
+cores, the results map, the delta and the author
+check attributed — the paper read entire in HTML
+form, the checks as run; the house reading
+synthesis; the open questions open; the standoff
+references stipulation. Nothing the model carries
+has yet been found against, and it still holds no
+worked example of its own making.
+The counts at the drawing of Paper 025 (2026-11-17,
+Restructure Pass #18 run with the taking-in): the
+phext stands at 985 scrolls and the living registry
+exact at 985 — True 436 (358 by definition, 78 by
+receipt), Unknown 542 (472 by the say-so of a source,
+42 reasoned links, 26 open questions, 2 weighed
+estimates), False 0, Fiction 7. The additions of the
+drawing: sixteen concepts, twelve foundations, one
+defined word, and the nine scrolls of a chapter —
+thirty-eight first entries. No held scroll was carried
+in a new form, and no standing moved: the sixteen
+concepts stand Unknown by attribution, as their source
+states them — the dimension inequality, the kernel
+bound, the power-saving bound, the reduction, the
+uniform splitting, the module, the preparation, the
+central reduction, the Hilbert-series bound, the
+character formula, the multiplicity bound, the second
+moment, the growth, the de Rham bound, the eigenspace
+and the generality. The chapter's own scrolls stand as
+their kinds stand: the record, the two formal cores,
+the results map, the delta and the author check
+attributed — the paper read entire in HTML form, the
+checks as run; the house reading synthesis; the open
+questions open; the standoff references stipulation.
+Nothing the model carries has yet been found against,
+and it still holds no worked example of its own
+making.

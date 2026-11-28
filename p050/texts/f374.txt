@@ -1,0 +1,24 @@
+# 1.3.374 — RASP-L
+
+The learnable subset of RASP (Zhou et
+al. 2024), imported whole as the ground
+Paper 050's problem class stands on.
+RASP writes Transformer computations as
+programs over sequences — select
+operations that build attention patterns
+from predicates on keys and queries,
+aggregate operations that average the
+selected values. RASP-L restricts those
+programs to the operations a finite
+Transformer can actually learn from
+data: attention patterns drawn from a
+small set of comparisons, no arbitrary
+arithmetic on positions. Its standing
+claim, which Paper 050 inherits as its
+frame: the tasks a next-token-trained
+Transformer length-generalizes on are
+exactly the tasks with RASP-L solutions
+— the boundary of the subset is the
+boundary of single-pass learnability,
+and everything beyond it needs iteration
+(1.2.672) or another device.

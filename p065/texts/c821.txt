@@ -1,0 +1,40 @@
+# 1.2.821 — the evaluation harness
+
+The framework itself (Gao et al.,
+Paper 065): a single apparatus that
+stands between every benchmark and
+every model, so that a score is a
+property of the pair (task, model)
+and not of the laboratory that ran
+it. Its one construction is an
+interface with two sides. On the
+model side, three requests and no
+more (1.2.823): any model that can
+answer them can be measured. On the
+task side, a configuration and no
+code (1.2.822): any benchmark that
+can be stated as data can be run.
+Between the sides, the harness
+builds the prompts (1.2.825),
+collects the answers, scores them
+by the task's own rule, and reports
+each score with its error bar
+(1.2.827). What the construction
+buys is comparability: two scores
+from two groups differ, when they
+differ, in the model or the task —
+the procedure between them is the
+same procedure, held in one
+codebase, versioned as one deposit.
+What it costs is filed at 83.1.4:
+the procedure's choices — template,
+normalization, seed — become part
+of every number it issues, and the
+deposit's own citation apparatus
+cannot agree on which version of
+the procedure a citation names.
+The book's examinations (cluster
+AY) are this instrument's heaviest
+material; the filing extends that
+cluster, on the ground stated at
+83.2.2. (Paper 065, Chapter 83.)

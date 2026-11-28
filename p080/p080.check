@@ -1,0 +1,97 @@
+# House check for Paper 080 (Moreira Tomei & Klein
+# Teeselink, 'What Jobs Can AI Learn? Measuring
+# Exposure by Reinforcement Learning',
+# arXiv:2605.02598v2), against the held text. Declared
+# before integration; every number below is drawn from
+# the held text's tables and prose. The tables arm
+# returned every cell empty on this dialect (backlog
+# #5), so table contents stand on the hand script
+# (verify_tables.py) and only table shapes are
+# declared here. The bibliography is unnumbered
+# author-year (backlog #1): the refs leg returned
+# zero and the frontier stands on the named hand
+# fallback recorded at 98.3.1.
+# -- Coverage arithmetic (Sections 1, 2.1; App A, C, D) --
+arith 17951 - 58 == 17893 tol 0
+arith 8 + 50 == 58 tol 0
+arith 17951 - 4 == 17947 tol 0
+arith 17951 - 24 == 17927 tol 0
+arith 17893 - 10045 == 7848 tol 0
+ratio 7848 / 17893 == 0.4386 tol 0.001
+arith 10045 * 52.0 / 17893 == 29.2 tol 0.1
+arith 58 + 4 + 24 == 86 tol 0
+arith 17951 - 17866 == 85 tol 0
+arith 894 - 888 == 6 tol 0
+# -- PCA (App C.1, Table 5): eigenvalues sum to 8 --
+arith 5.521 + 1.054 + 0.583 + 0.266 + 0.218 + 0.174 + 0.120 + 0.065 == 8.001 tol 0.01
+ratio 5.521 / 8 * 100 == 69.0 tol 0.05
+ratio 1.054 / 8 * 100 == 13.2 tol 0.05
+arith 69.0 + 13.2 + 7.3 + 3.3 + 2.7 + 2.2 + 1.5 + 0.8 == 100.0 tol 0.05
+arith 69.0 + 13.2 == 82.2 tol 0.05
+# -- Seniority peaks (Section 2.2 from Table 2) --
+arith 35.043 / 2 / 4.844 == 3.6 tol 0.05
+arith 20.504 / 2 / 3.426 == 3.0 tol 0.05
+# -- Table 10 quadrant sums (App E) --
+arith 393 + 48 + 48 + 399 == 888 tol 0
+arith 16.1 + 5.4 + 3.3 + 75.2 == 100.0 tol 0.05
+arith 17.0 + 5.4 + 3.4 + 74.2 == 100.0 tol 0.05
+arith 5.1 + 3.1 == 8.2 tol 0.05
+# -- Designed fragments, verbatim --
+present p080-paper.txt power plant operators, railroad conductors, and aircraft cargo handling supervisors score high on RL feasibility but low on general AI exposure, while musicians, chief executives, and microbiologists show the reverse
+present p080-paper.txt The RL Feasibility Index for task $i$ is:
+present p080-paper.txt 43.9% fail the physical feasibility gate and receive a score of zero; the 10,045 scored gate-passing tasks have a conditional mean of 52.0
+present p080-paper.txt Eight tasks have no recorded gate decision, and 50 tasks pass the gate but lack a complete set of dimension scores
+present p080-paper.txt Gemini 3.8 Flash returns valid scores for 17,893 tasks; 58 tasks have no valid score
+present p080-paper.txt GPT-5.6 Luna and GLM-5.3 have 4 and 24 missing task scores, respectively
+present p080-paper.txt the common sample of 17,866 tasks with valid scores from all three annotators
+present p080-paper.txt physical-gate decisions agree for 93.6–95.3% of tasks
+present p080-paper.txt an occupation-level mean of 33.1 compared with 29.0 for Gemini 3.8 Flash and 29.3 for GPT-5.6 Luna
+present p080-paper.txt their conditional mean is 59.6, compared with 52.0 and 52.1 for the other models
+present p080-paper.txt Forty-seven occupations tie at zero
+present p080-paper.txt Exposure rises from 34.2 in the lowest decile to a peak of 42.7 in the eighth decile, then declines to 39.0 in the highest decile
+present p080-paper.txt Exposure rises from entry-level (37.0) through mid-level positions (42.9), then declines to its minimum at the executive level (34.2)
+present p080-paper.txt The fitted peaks occur at mean seniority levels of 3.6 and 3.0
+present p080-paper.txt Computer and Mathematical occupations (SOC 15) have the highest mean (56.1)
+present p080-paper.txt Construction (7.6), Farming, Fishing, and Forestry (11.0), and Installation and Maintenance (11.7) score lowest
+present p080-paper.txt output tangibility and tool accessibility score highest, whereas task variability and verification score lowest
+present p080-paper.txt while PC2 explains 13.2% and is dominated by tool accessibility
+present p080-paper.txt PC2 loads almost entirely on tool access (0.95)
+present p080-paper.txt The first principal component has an eigenvalue of 5.521 and accounts for 69.0% of total variance
+present p080-paper.txt The RL median rises from 28.9 to 56.4 because gate-failing tasks no longer contribute zeros, and the $\beta$ median rises from 0.36 to 0.53
+present p080-paper.txt Under $\gamma$ , 294 occupations reach the maximum of 1
+present p080-paper.txt Under $\gamma$ , 80 occupations reach the maximum of 1
+present p080-paper.txt 183 occupations score exactly zero and the median is 0.095
+present p080-paper.txt only 17 of the 150 occupations in the low-exposure, high-RL quadrant and 16 of the 150 in the high-exposure, low-RL quadrant occupied the same quadrant in the full sample
+present p080-paper.txt Fifty-one occupations sit in the low-exposure, high-RL quadrant under all four measures and 35 in the high-exposure, low-RL quadrant
+present p080-paper.txt the importance-weighted and unweighted occupation-level means correlate at 0.9995
+present p080-paper.txt it still amounts to 8.2 million positions
+present p080-paper.txt 93,698,554 records
+present p080-paper.txt Chief executives, who account for 45.8% of the positions in this quadrant
+present p080-paper.txt the correlation is 0.379 among occupations built from tasks that pass the physical-feasibility screen
+present p080-paper.txt medical transcriptionists move into the low-exposure, high-RL quadrant, because the human annotators rate their exposure at 0.23 against 0.87 for GPT-4
+present p080-paper.txt We treat physical embodiment as a binary gate rather than a continuous dimension because RL environments exist in software
+present p080-paper.txt when the predicted binding constraint does not match the actual lowest-scoring dimension, it flags potentially inconsistent reasoning
+present p080-paper.txt All eight dimensions receive equal weight (1/8 each)
+present p080-paper.txt using 50 parallel requests via asynchronous HTTP
+present p080-paper.txt Failed requests are attempted up to 3 times with exponential backoff
+present p080-paper.txt taking three values: 0 (not exposed), 0.5 (exposed with additional software), and 1 (exposed to standalone LLMs
+present p080-paper.txt D1 (Verification Method Spectrum)
+present p080-paper.txt D8 (Output Tangibility)
+present p080-paper.txt Tasks requiring substantial physical embodiment fail the gate and receive an RL index of 0 without further scoring
+count p080-paper.txt Osborne == 4
+count p080-paper.txt 17,951 >= 5
+numblock p080-paper.txt after Panel A: Highest RL Feasibility take 10 sorted desc
+# -- Table shapes from the tables arm (cells empty) --
+tables-count p080-paper.html.tables.json 0 == 1
+tables-count p080-paper.html.tables.json 1 == 1
+tables-count p080-paper.html.tables.json 2 == 23
+tables-count p080-paper.html.tables.json 3 == 15
+tables-count p080-paper.html.tables.json 4 == 3
+tables-count p080-paper.html.tables.json 5 == 9
+tables-count p080-paper.html.tables.json 6 == 9
+tables-count p080-paper.html.tables.json 7 == 10
+tables-count p080-paper.html.tables.json 8 == 7
+tables-count p080-paper.html.tables.json 9 == 8
+tables-count p080-paper.html.tables.json 10 == 7
+tables-count p080-paper.html.tables.json 11 == 11
+tables-count p080-paper.html.tables.json 12 == 15

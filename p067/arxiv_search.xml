@@ -1,0 +1,560 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ptWZoooJfBIaxght3nqdTWqYr9Y</id>
+  <title>arXiv Query: search_query=ti:"contrastive decoding"&amp;id_list=&amp;start=0&amp;max_results=20</title>
+  <updated>2026-11-25T08:22:05Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22contrastive+decoding%22&amp;start=0&amp;max_results=20&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>94</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2311.08981v2</id>
+    <title>Speculative Contrastive Decoding</title>
+    <updated>2024-03-13T17:32:50Z</updated>
+    <link href="https://arxiv.org/abs/2311.08981v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.08981v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models~(LLMs) exhibit exceptional performance in language tasks, yet their auto-regressive inference is limited due to high computational requirements and is sub-optimal due to the exposure bias. Inspired by speculative decoding and contrastive decoding, we introduce Speculative Contrastive Decoding~(SCD), a straightforward yet powerful decoding approach that leverages predictions from smaller language models~(LMs) to achieve both decoding acceleration and quality improvement. Extensive evaluations and analyses on four diverse language tasks demonstrate the effectiveness of SCD, showing that decoding efficiency and quality can compatibly benefit from one smaller LM.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-15T14:15:30Z</published>
+    <arxiv:comment>Revised version</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hongyi Yuan</name>
+    </author>
+    <author>
+      <name>Keming Lu</name>
+    </author>
+    <author>
+      <name>Fei Huang</name>
+    </author>
+    <author>
+      <name>Zheng Yuan</name>
+    </author>
+    <author>
+      <name>Chang Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.14874v2</id>
+    <title>Distillation Contrastive Decoding: Improving LLMs Reasoning with Contrastive Decoding and Distillation</title>
+    <updated>2024-08-23T07:31:42Z</updated>
+    <link href="https://arxiv.org/abs/2402.14874v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.14874v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a straightforward approach called Distillation Contrastive Decoding (DCD) to enhance the reasoning capabilities of Large Language Models (LLMs) during inference. In contrast to previous approaches that relied on smaller amateur models or analysis of hidden state differences, DCD employs Contrastive Chain-of-thought Prompting and advanced distillation techniques, including Dropout and Quantization. This approach effectively addresses the limitations of Contrastive Decoding (CD), which typically requires both an expert and an amateur model, thus increasing computational resource demands. By integrating contrastive prompts with distillation, DCD obviates the need for an amateur model and reduces memory usage. Our evaluations demonstrate that DCD significantly enhances LLM performance across a range of reasoning benchmarks, surpassing both CD and existing methods in the GSM8K and StrategyQA datasets.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-21T17:20:38Z</published>
+    <arxiv:comment>Under Review</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Phuc Phan</name>
+    </author>
+    <author>
+      <name>Hieu Tran</name>
+    </author>
+    <author>
+      <name>Long Phan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.05337v1</id>
+    <title>VACoDe: Visual Augmented Contrastive Decoding</title>
+    <updated>2024-07-26T15:49:31Z</updated>
+    <link href="https://arxiv.org/abs/2408.05337v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.05337v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the astonishing performance of recent Large Vision-Language Models (LVLMs), these models often generate inaccurate responses. To address this issue, previous studies have focused on mitigating hallucinations by employing contrastive decoding (CD) with augmented images, which amplifies the contrast with the original image. However, these methods have limitations, including reliance on a single augmentation, which is restrictive for certain tasks, as well as the high cost of using external knowledge. In this study, we address these limitations by exploring how to utilize multiple image augmentations. Through extensive experiments, we observed that different augmentations produce varying levels of contrast depending on the task. Based on this observation, we introduce a novel method called VACoDe, Visual Augmented Contrastive Decoding. This method adaptively selects the augmentation with the highest contrast for each task using the proposed softmax distance metric. Our empirical tests show that \alg outperforms previous methods and improves output quality in various vision-language tasks. Additionally, VACoDe can be universally applied across different model types and sizes without additional training or the use of external models and data.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-26T15:49:31Z</published>
+    <arxiv:comment>10 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Sihyeon Kim</name>
+    </author>
+    <author>
+      <name>Boryeong Cho</name>
+    </author>
+    <author>
+      <name>Sangmin Bae</name>
+    </author>
+    <author>
+      <name>Sumyeong Ahn</name>
+    </author>
+    <author>
+      <name>Se-Young Yun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.06947v1</id>
+    <title>Parameter-Efficient Detoxification with Contrastive Decoding</title>
+    <updated>2024-01-13T01:46:20Z</updated>
+    <link href="https://arxiv.org/abs/2401.06947v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.06947v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The field of natural language generation has witnessed significant advancements in recent years, including the development of controllable text generation techniques. However, controlling the attributes of the generated text remains a challenge, especially when aiming to avoid undesirable behavior such as toxicity. In this work, we introduce Detoxification Generator (DETOXIGEN), an inference-time algorithm that steers the generation away from unwanted styles. DETOXIGEN is an ensemble of a pre-trained language model (generator) and a detoxifier. The detoxifier is trained intentionally on the toxic data representative of the undesirable attribute, encouraging it to generate text in that style exclusively. During the actual generation, we use the trained detoxifier to produce undesirable tokens for the generator to contrast against at each decoding step. This approach directly informs the generator to avoid generating tokens that the detoxifier considers highly likely. We evaluate DETOXIGEN on the commonly used REALTOXICITYPROMPTS benchmark (Gehman et al., 2020) with various language models as generators. We find that it significantly outperforms previous approaches in detoxification metrics while not compromising on the generation quality. Moreover, the detoxifier is obtained by soft prompt-tuning using the same backbone language model as the generator. Hence, DETOXIGEN requires only a tiny amount of extra weights from the virtual tokens of the detoxifier to be loaded into GPU memory while decoding, making it a promising lightweight, practical, and parameter-efficient detoxification strategy.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-13T01:46:20Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Tong Niu</name>
+    </author>
+    <author>
+      <name>Caiming Xiong</name>
+    </author>
+    <author>
+      <name>Semih Yavuz</name>
+    </author>
+    <author>
+      <name>Yingbo Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.21086v1</id>
+    <title>Multi-Amateur Contrastive Decoding for Text Generation</title>
+    <updated>2025-06-22T15:36:27Z</updated>
+    <link href="https://arxiv.org/abs/2507.21086v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.21086v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Contrastive Decoding (CD) has emerged as an effective inference-time strategy for enhancing open-ended text generation by exploiting the divergence in output probabilities between a large expert language model and a smaller amateur model. Although CD improves coherence and fluency, its dependence on a single amateur restricts its capacity to capture the diverse and multifaceted failure modes of language generation, such as repetition, hallucination, and stylistic drift. This paper proposes Multi-Amateur Contrastive Decoding (MACD), a generalization of the CD framework that employs an ensemble of amateur models to more comprehensively characterize undesirable generation patterns. MACD integrates contrastive signals through both averaging and consensus penalization mechanisms and extends the plausibility constraint to operate effectively in the multi-amateur setting. Furthermore, the framework enables controllable generation by incorporating amateurs with targeted stylistic or content biases. Experimental results across multiple domains, such as news, encyclopedic, and narrative, demonstrate that MACD consistently surpasses conventional decoding methods and the original CD approach in terms of fluency, coherence, diversity, and adaptability, all without requiring additional training or fine-tuning.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-22T15:36:27Z</published>
+    <arxiv:comment>This paper has been accepted for oral presentation and publication in the proceedings of the IEEE I2ITCON 2025. The conference will be organized in Pune, India, from July 4 to 5, 2025. This is the accepted version of the paper and NOT the final camera-ready version. The paper is 11 pages long and contains 5 figures and 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jaydip Sen</name>
+    </author>
+    <author>
+      <name>Subhasis Dasgupta</name>
+    </author>
+    <author>
+      <name>Hetvi Waghela</name>
+    </author>
+    <arxiv:doi>10.1109/I2ITCON65200.2025.11210654</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/I2ITCON65200.2025.11210654" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.13255v6</id>
+    <title>Policy Contrastive Decoding for Robotic Foundation Models</title>
+    <updated>2026-04-24T03:20:34Z</updated>
+    <link href="https://arxiv.org/abs/2505.13255v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.13255v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robotic foundation models, or generalist robot policies, hold immense potential to enable flexible, general-purpose and dexterous robotic systems. Despite their advancements, our empirical experiments reveal that existing robot policies are prone to learning spurious correlations from pre-training trajectories, adversely affecting their generalization capabilities beyond the training data. To tackle this, we propose a novel Policy Contrastive Decoding (PCD) approach, which redirects the robot policy's focus toward object-relevant visual clues by contrasting action probability distributions derived from original and object-masked visual inputs. As a training-free method, our PCD can be used as a plugin to improve different types of robot policies without needing to finetune or access model weights. We conduct extensive experiments on top of three open-source robot policies, including the autoregressive policy OpenVLA and the diffusion-based policies Octo and $π_0$. The obtained results in both simulation and real-world environments prove PCD's flexibility and effectiveness, e.g., PCD enhances the state-of-the-art policy $π_0$ by 8.9% in the simulation environment and by 108% in the real-world environment. Code and demos are publicly available at: https://koorye.github.io/PCD.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-19T15:39:08Z</published>
+    <arxiv:comment>ICLR 2026. Project website: https://koorye.github.io/PCD/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Shihan Wu</name>
+    </author>
+    <author>
+      <name>Xu Luo</name>
+    </author>
+    <author>
+      <name>Ji Zhang</name>
+    </author>
+    <author>
+      <name>Junlin Xie</name>
+    </author>
+    <author>
+      <name>Jingkuan Song</name>
+    </author>
+    <author>
+      <name>Heng Tao Shen</name>
+    </author>
+    <author>
+      <name>Lianli Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.13538v2</id>
+    <title>Synthesizing Instruction-Tuning Datasets with Contrastive Decoding</title>
+    <updated>2026-08-26T12:45:14Z</updated>
+    <link href="https://arxiv.org/abs/2604.13538v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.13538v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Using responses generated by high-performing large language models (LLMs) for instruction tuning has become a widely adopted approach. However, the existing literature overlooks a property of LLM-generated responses: they conflate world knowledge acquired during pre-training with instruction-following capabilities acquired during post-training. We hypothesize that disentangling the instruction-following capabilities from pre-trained knowledge improves the effectiveness of instruction tuning. To this end, we propose CoDIT, a method that applies contrastive decoding between a post-trained model and its pre-trained counterpart during response generation. The method suppresses pre-trained knowledge shared between the two models while amplifying the instruction-following behavior acquired via post-training, resulting in responses that more purely reflect instruction-following capabilities. Experiment results demonstrate that models trained on datasets constructed via CoDIT consistently outperform those trained on directly generated responses. Training on our datasets also yields better performance than on existing publicly available instruction-tuning datasets across multiple benchmarks. Furthermore, we theoretically and empirically show that CoDIT can be interpreted as distilling the chat vector from parameter space to text space, enabling the transfer of instruction-tuning capabilities across models of different architectures.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-15T06:37:26Z</published>
+    <arxiv:comment>26 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Tatsuya Ichinose</name>
+    </author>
+    <author>
+      <name>Youmi Ma</name>
+    </author>
+    <author>
+      <name>Masanari Oi</name>
+    </author>
+    <author>
+      <name>Ryuto Koike</name>
+    </author>
+    <author>
+      <name>Naoaki Okazaki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.12913v2</id>
+    <title>Decoupled Contrastive Decoding via Expert-Aligned Drafting</title>
+    <updated>2026-09-17T07:20:23Z</updated>
+    <link href="https://arxiv.org/abs/2608.12913v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.12913v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Contrastive Decoding (CD) improves generation quality, but its amateur-model pass makes decoding expensive. Accelerating CD with speculative decoding raises a proposal-alignment question: should the contrastive signal shape the drafter, or should it remain only in verification? We study this question in the lightweight feature-level drafter regime. Two controlled diagnostics, matched Cross-alpha training and an Approximate Dual-Drafter decomposition, give the same diagnosis: contrastive-aware drafting does not consistently improve over expert-aligned drafting because the contrastive correction is usually weaker than drafter error, and reconstruction can amplify that error. We introduce Decoupled Contrastive Decoding (DCD), which drafts with an expert-aligned lightweight proposer and applies the amateur only in unchanged CD verification. Standard speculative verification preserves the vanilla-CD output distribution. Across the main 8B settings, EAGLE3-based DCD achieves average greedy speedups of 1.65 to 1.95x over vanilla CD and reduces MMLU proposal-path latency by about 5 to 12x relative to amateur-coupled proposal paths.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-13T07:56:16Z</published>
+    <arxiv:comment>28 pages, 11 figures, 20 tables. Code: https://github.com/chadlzx/dcd Accepted to EMNLP 2026 (Main Conference)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zhixuan Liu</name>
+    </author>
+    <author>
+      <name>Zhichen Dong</name>
+    </author>
+    <author>
+      <name>Yuanfu Wang</name>
+    </author>
+    <author>
+      <name>Chao Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.00361v1</id>
+    <title>Octopus: Alleviating Hallucination via Dynamic Contrastive Decoding</title>
+    <updated>2025-03-01T06:00:34Z</updated>
+    <link href="https://arxiv.org/abs/2503.00361v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.00361v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Vision-Language Models (LVLMs) have obtained impressive performance in visual content understanding and multi-modal reasoning. Unfortunately, these large models suffer from serious hallucination problems and tend to generate fabricated responses. Recently, several Contrastive Decoding (CD) strategies have been proposed to alleviate hallucination by introducing disturbed inputs. Although great progress has been made, these CD strategies mostly apply a one-size-fits-all approach for all input conditions. In this paper, we revisit this process through extensive experiments. Related results show that hallucination causes are hybrid and each generative step faces a unique hallucination challenge. Leveraging these meaningful insights, we introduce a simple yet effective Octopus-like framework that enables the model to adaptively identify hallucination types and create a dynamic CD workflow. Our Octopus framework not only outperforms existing methods across four benchmarks but also demonstrates excellent deployability and expansibility. Code is available at https://github.com/LijunZhang01/Octopus.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-01T06:00:34Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Wei Suo</name>
+    </author>
+    <author>
+      <name>Lijun Zhang</name>
+    </author>
+    <author>
+      <name>Mengyang Sun</name>
+    </author>
+    <author>
+      <name>Lin Yuanbo Wu</name>
+    </author>
+    <author>
+      <name>Peng Wang</name>
+    </author>
+    <author>
+      <name>Yanning Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.12097v1</id>
+    <title>UCD: Unlearning in LLMs via Contrastive Decoding</title>
+    <updated>2025-06-12T16:02:26Z</updated>
+    <link href="https://arxiv.org/abs/2506.12097v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.12097v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine unlearning aims to remove specific information, e.g. sensitive or undesirable content, from large language models (LLMs) while preserving overall performance. We propose an inference-time unlearning algorithm that uses contrastive decoding, leveraging two auxiliary smaller models, one trained without the forget set and one trained with it, to guide the outputs of the original model using their difference during inference. Our strategy substantially improves the tradeoff between unlearning effectiveness and model utility. We evaluate our approach on two unlearning benchmarks, TOFU and MUSE. Results show notable gains in both forget quality and retained performance in comparison to prior approaches, suggesting that incorporating contrastive decoding can offer an efficient, practical avenue for unlearning concepts in large-scale models.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-12T16:02:26Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vinith M. Suriyakumar</name>
+    </author>
+    <author>
+      <name>Ayush Sekhari</name>
+    </author>
+    <author>
+      <name>Ashia Wilson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.10795v1</id>
+    <title>Multilingual Contrastive Decoding via Language-Agnostic Layers Skipping</title>
+    <updated>2024-07-15T15:14:01Z</updated>
+    <link href="https://arxiv.org/abs/2407.10795v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.10795v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decoding by contrasting layers (DoLa), is designed to improve the generation quality of large language models (LLMs) by contrasting the prediction probabilities between an early exit output (amateur logits) and the final output (expert logits). However, we find that this approach does not work well on non-English tasks. Inspired by previous interpretability work on language transition during the model's forward pass, we discover that this issue arises from a language mismatch between early exit output and final output. In this work, we propose an improved contrastive decoding algorithm that is effective for diverse languages beyond English. To obtain more helpful amateur logits, we devise two strategies to skip a set of bottom, language-agnostic layers based on our preliminary analysis. Experimental results on multilingual reasoning benchmarks demonstrate that our proposed method outperforms previous contrastive decoding baselines and substantially improves LLM's chain-of-thought reasoning accuracy across 11 languages. The project will be available at: https://github.com/NJUNLP/SkipLayerCD.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-15T15:14:01Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Wenhao Zhu</name>
+    </author>
+    <author>
+      <name>Sizhe Liu</name>
+    </author>
+    <author>
+      <name>Shujian Huang</name>
+    </author>
+    <author>
+      <name>Shuaijie She</name>
+    </author>
+    <author>
+      <name>Chris Wendler</name>
+    </author>
+    <author>
+      <name>Jiajun Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.18862v1</id>
+    <title>DoubtLess: Training-Free Contrastive Decoding for Efficient Reasoning</title>
+    <updated>2026-10-13T17:59:32Z</updated>
+    <link href="https://arxiv.org/abs/2610.18862v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.18862v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reasoning models achieve strong performance through long chains of thought (CoT), but often spend more tokens than needed to solve a problem. Existing ways to shorten the CoT require additional training for each model, add a fixed steering vector to the model's hidden states, or use decoding heuristics such as stopping early or banning words like "wait", which can reduce accuracy. We propose DoubtLess, a training-free decoding method in which a much smaller reasoning model steers the large one towards brevity. The small model reads the large model's CoT so far twice, once prompted to be brief (the brief thinker) and once prompted to be verbose (the verbose thinker), and the difference between its two logit vectors, scaled by a strength, is added to the large model's logits at every step of the CoT. On seven benchmarks of competition mathematics, graduate-level science and competitive programming, DoubtLess shortens the CoT of Qwen3-32B by 31% with unchanged accuracy, outperforming five inference-time baselines. We also show that DoubtLess reduces thinking tokens per turn by 20% in a self-debugging coding agent with unchanged task performance. It also generalizes to two other model families with unchanged accuracy. When combined with training-based compression, it further shortens the CoT of a model already trained for brevity. Ablations and behavioral analysis show that DoubtLess reduces repeated checking, with most token savings coming after the correct answer first appears in the CoT. Our code is available at https://github.com/leoluolol/DoubtLess.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-13T17:59:32Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Minghao Luo</name>
+    </author>
+    <author>
+      <name>Liang Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.09117v2</id>
+    <title>Contrastive Decoding Improves Reasoning in Large Language Models</title>
+    <updated>2023-09-29T15:11:49Z</updated>
+    <link href="https://arxiv.org/abs/2309.09117v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.09117v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We demonstrate that Contrastive Decoding -- a simple, computationally light, and training-free text generation method proposed by Li et al 2022 -- achieves large out-of-the-box improvements over greedy decoding on a variety of reasoning tasks. Originally shown to improve the perceived quality of long-form text generation, Contrastive Decoding searches for strings that maximize a weighted difference in likelihood between strong and weak models. We show that Contrastive Decoding leads LLaMA-65B to outperform LLaMA 2, GPT-3.5 and PaLM 2-L on the HellaSwag commonsense reasoning benchmark, and to outperform LLaMA 2, GPT-3.5 and PaLM-540B on the GSM8K math word reasoning benchmark, in addition to improvements on a collection of other tasks. Analysis suggests that Contrastive Decoding improves over existing methods by preventing some abstract reasoning errors, as well as by avoiding simpler modes such as copying sections of the input during chain-of-thought. Overall, Contrastive Decoding outperforms nucleus sampling for long-form generation and greedy decoding for reasoning tasks, making it a powerful general purpose method for generating text from language models.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-17T00:29:32Z</published>
+    <arxiv:comment>9 figures, 11 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Sean O'Brien</name>
+    </author>
+    <author>
+      <name>Mike Lewis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.00570v1</id>
+    <title>Dual-Confidence Contrastive Decoding for Retrieval-Augmented Generation</title>
+    <updated>2026-07-01T07:55:21Z</updated>
+    <link href="https://arxiv.org/abs/2607.00570v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.00570v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation (RAG) increasingly requires models to answer questions from multiple retrieved documents, where only some sources are relevant and the retrieved bundle may contain stale, noisy, or conflicting evidence. Existing contrastive decoding methods primarily focus on resolving conflicts between the model's internal memory and the retrieved context. In contrast, we study the complementary problem of intra-context conflict in multi-document RAG. To evaluate this setting, we introduce DRQA, a factual-conflict question answering benchmark derived from enterprise deep-research scenarios, where answers are grounded in synthetic enterprise-specific facts that are designed not to be recoverable from the model's internal memory. We further propose Dual-Confidence Contrastive Decoding (DCCD), a training-free decoding method that combines document-level confidence, which estimates whether a document appears sufficient for answering the question, with token-level confidence, which estimates whether that document supports a confident next-token prediction. DCCD selects positive and negative document-conditioned streams using these dual-confidence signals and scales a document-level contrast by their confidence margin. Across DRQA and standard multi-document QA benchmarks, DCCD achieves the best average performance among full-context and contrastive decoding baselines, with the largest gains on DRQA. These results highlight the importance of source-aware, confidence-gated decoding when retrieved evidence is internally conflicting.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-01T07:55:21Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Raymond Li</name>
+    </author>
+    <author>
+      <name>Md Tawkat Islam Khondaker</name>
+    </author>
+    <author>
+      <name>Amirhossein Abaskohi</name>
+    </author>
+    <author>
+      <name>Gabriel Murray</name>
+    </author>
+    <author>
+      <name>Giuseppe Carenini</name>
+    </author>
+    <author>
+      <name>Issam H. Laradji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.15097v2</id>
+    <title>Contrastive Decoding: Open-ended Text Generation as Optimization</title>
+    <updated>2023-07-10T06:08:55Z</updated>
+    <link href="https://arxiv.org/abs/2210.15097v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.15097v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given a language model (LM), maximum probability is a poor decoding objective for open-ended generation, because it produces short and repetitive text. On the other hand, sampling can often produce incoherent text that drifts from the original topics. We propose contrastive decoding (CD), a reliable decoding approach that optimizes a contrastive objective subject to a plausibility constraint. The contrastive objective returns the difference between the likelihood under a large LM (called the expert, e.g. OPT-13B) and a small LM (called the amateur, e.g. OPT-125M), and the constraint ensures that the outputs are plausible. CD is inspired by the fact that the failures of larger LMs (e.g., repetition, incoherence) are even more prevalent in smaller LMs, and that this difference signals which texts should be preferred. CD requires zero additional training, and produces higher quality text than decoding from the larger LM alone. It also works across model scales (OPT-13B and GPT2-1.5B) and significantly outperforms four strong decoding algorithms (e.g., nucleus, top-k) in automatic and human evaluations across wikipedia, news and story domains.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-27T00:58:21Z</published>
+    <arxiv:comment>Main conference long paper at ACL 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Xiang Lisa Li</name>
+    </author>
+    <author>
+      <name>Ari Holtzman</name>
+    </author>
+    <author>
+      <name>Daniel Fried</name>
+    </author>
+    <author>
+      <name>Percy Liang</name>
+    </author>
+    <author>
+      <name>Jason Eisner</name>
+    </author>
+    <author>
+      <name>Tatsunori Hashimoto</name>
+    </author>
+    <author>
+      <name>Luke Zettlemoyer</name>
+    </author>
+    <author>
+      <name>Mike Lewis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.01740v3</id>
+    <title>MACD: Model-Aware Contrastive Decoding via Counterfactual Data</title>
+    <updated>2026-06-05T17:33:12Z</updated>
+    <link href="https://arxiv.org/abs/2602.01740v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.01740v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Video language models (Video-LLMs) are prone to hallucinations, generating plausible but ungrounded content when visual evidence is weak, ambiguous, or biased. Existing methods, such as contrastive decoding (CD), rely on random perturbations to construct contrastive data for hallucination mitigation, but often fail to target the visual cues that drive hallucination or align with model weaknesses. We propose Model-Aware Counterfactual Data based Contrastive Decoding (MACD), an inference strategy that combines model-guided counterfactual construction with contrastive decoding. MACD uses the Video-LLM's own feedback to identify object regions most responsible for hallucination, generating targeted object-level counterfactual inputs rather than arbitrary frame or temporal modifications. These counterfactual inputs are integrated into CD to enforce evidence-grounded token selection during decoding. Experiments on EventHallusion, MVBench, Perception-test, and Video-MME show that MACD consistently reduces hallucination while maintaining or improving task accuracy across diverse Video-LLMs, including Qwen and InternVL, with especially strong gains in scenarios involving small, occluded, or co-occurring objects.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-02T07:21:02Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Qixin Xiao</name>
+    </author>
+    <author>
+      <name>Kun Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.09232v2</id>
+    <title>How Contrastive Decoding Enhances Large Audio Language Models</title>
+    <updated>2026-09-13T17:35:01Z</updated>
+    <link href="https://arxiv.org/abs/2603.09232v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.09232v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While Contrastive Decoding (CD) has been proposed to enhance Large Audio Language Models (LALMs), it has not been evaluated at scale, and the underlying mechanisms driving its success remain unclear. This study systematically evaluates four distinct CD strategies across diverse LALM architectures. We identify Audio-Aware Decoding and Audio Contrastive Decoding as the most effective methods. However, their impact varies significantly across models. To explain this variability, we profile the baseline error composition of each model and measure how readily contrastive decoding corrects each error type. Our analysis demonstrates that CD reliably rectifies errors in which models falsely claim an absence of audio or resort to uncertainty-driven guessing, but is relatively poor at correcting flawed reasoning or confident misassertions. Crucially, CD's benefit closely tracks the composition of a model's baseline error profile: when errors caused by audio ignorance or uncertainty-driven guessing constitute only a small fraction of a model's errors, gains are marginal or even negative. A token-level analysis reveals the underlying mechanism: when the amateur's output is dominated by hesitation markers, CD's suppression naturally targets uncertainty-driven errors while having limited effect on confident misassertions.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-10T06:05:51Z</published>
+    <arxiv:comment>Accepted at IEEE SLT 2026. Code is available at: https://github.com/nervjack2/LALM-Contrastive-Decoding-Error-Profiles</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Tzu-Quan Lin</name>
+    </author>
+    <author>
+      <name>Wei-Ping Huang</name>
+    </author>
+    <author>
+      <name>Yi-Cheng Lin</name>
+    </author>
+    <author>
+      <name>Hung-yi Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.25177v1</id>
+    <title>Mitigating Hallucination in Multimodal LLMs with Layer Contrastive Decoding</title>
+    <updated>2025-09-29T17:59:16Z</updated>
+    <link href="https://arxiv.org/abs/2509.25177v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.25177v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal Large Language Models (MLLMs) have shown impressive perception and reasoning capabilities, yet they often suffer from hallucinations -- generating outputs that are linguistically coherent but inconsistent with the context of the input image, including inaccuracies in objects, attributes, and relations. To address this challenge, we propose a simple approach called Layer Contrastive Decoding (LayerCD). Our design is motivated by the observation that shallow visual features are much more likely than deep visual features to cause an MLLM to hallucinate as they only capture biased, low-level information that is insufficient for high-level reasoning. Therefore, LayerCD aims to filter out hallucinations by contrasting the output distributions generated from visual features of different levels, specifically those from the shallow and deep layers of the vision encoder, respectively. We conduct extensive experiments on two hallucination benchmarks and show that LayerCD significantly outperforms current state-of-the-art. The code for LayerCD is available at https://github.com/maifoundations/LayerCD .</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-29T17:59:16Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Bingkui Tong</name>
+    </author>
+    <author>
+      <name>Jiaer Xia</name>
+    </author>
+    <author>
+      <name>Kaiyang Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.20696v1</id>
+    <title>PromptCD: Test-Time Behavior Enhancement via Polarity-Prompt Contrastive Decoding</title>
+    <updated>2026-02-24T08:56:52Z</updated>
+    <link href="https://arxiv.org/abs/2602.20696v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.20696v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reliable AI systems require large language models (LLMs) to exhibit behaviors aligned with human preferences and values. However, most existing alignment approaches operate at training time and rely on additional high-quality data, incurring significant computational and annotation costs. While recent work has shown that contrastive decoding can leverage a model's internal distributions to improve specific capabilities, its applicability remains limited to narrow behavioral scopes and scenarios. In this work, we introduce Polarity-Prompt Contrastive Decoding (PromptCD), a test-time behavior control method that generalizes contrastive decoding to broader enhancement settings. PromptCD constructs paired positive and negative guiding prompts for a target behavior and contrasts model responses-specifically token-level probability distributions in LLMs and visual attention patterns in VLMs-to reinforce desirable outcomes. This formulation extends contrastive decoding to a wide range of enhancement objectives and is applicable to both LLMs and Vision-Language Models (VLMs) without additional training. For LLMs, experiments on the "3H" alignment objectives (helpfulness, honesty, and harmlessness) demonstrate consistent and substantial improvements, indicating that post-trained models can achieve meaningful self-enhancement purely at test time. For VLMs, we further analyze contrastive effects on visual attention, showing that PromptCD significantly improves VQA performance by reinforcing behavior-consistent visual grounding. Collectively, these results highlight PromptCD as a simple, general, and cost-efficient strategy for reliable behavior control across modalities.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-24T08:56:52Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Baolong Bi</name>
+    </author>
+    <author>
+      <name>Yuyao Ge</name>
+    </author>
+    <author>
+      <name>Shenghua Liu</name>
+    </author>
+    <author>
+      <name>Yuchen He</name>
+    </author>
+    <author>
+      <name>Siqian Tong</name>
+    </author>
+    <author>
+      <name>Lizhe Chen</name>
+    </author>
+    <author>
+      <name>Lingrui Mei</name>
+    </author>
+    <author>
+      <name>Zehao Li</name>
+    </author>
+    <author>
+      <name>Yiwei Wang</name>
+    </author>
+    <author>
+      <name>Yujun Cai</name>
+    </author>
+    <author>
+      <name>Ming-Hsuan Yang</name>
+    </author>
+    <author>
+      <name>Xueqi Cheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.04404v2</id>
+    <title>LayerCake: Token-Aware Contrastive Decoding within Large Language Model Layers</title>
+    <updated>2025-10-03T11:24:43Z</updated>
+    <link href="https://arxiv.org/abs/2507.04404v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.04404v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) excel at natural language understanding and generation but remain vulnerable to factual errors, limiting their reliability in knowledge-intensive tasks. While decoding-time strategies provide a promising efficient solution without training, existing methods typically treat token-level and layer-level signals in isolation, overlooking the joint dynamics between them. In this work, we introduce a token-aware, layer-localized contrastive decoding method that aligns specific token types with their most influential transformer layers to improve factual generation. Through empirical attention analysis, we identify two key patterns: punctuation tokens receive dominant attention in early layers, while conceptual tokens govern semantic reasoning in intermediate layers. By selectively suppressing attention to these token types at their respective depths, we achieve the induction of controlled factual degradation and derive contrastive signals to guide the final factual decoding. Our method requires no additional training or model modification, and experiments demonstrate that our method consistently improves factuality across multiple LLMs and various benchmarks.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-06T14:35:43Z</published>
+    <arxiv:comment>The submission was made before undergoing the required review by the co-authors' affiliated institutions. We are withdrawing the paper to allow for the completion of the institutional review process</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jingze Zhu</name>
+    </author>
+    <author>
+      <name>Yongliang Wu</name>
+    </author>
+    <author>
+      <name>Wenbo Zhu</name>
+    </author>
+    <author>
+      <name>Jiawang Cao</name>
+    </author>
+    <author>
+      <name>Yanqiang Zheng</name>
+    </author>
+    <author>
+      <name>Jiawei Chen</name>
+    </author>
+    <author>
+      <name>Xu Yang</name>
+    </author>
+    <author>
+      <name>Bernt Schiele</name>
+    </author>
+    <author>
+      <name>Jonas Fischer</name>
+    </author>
+    <author>
+      <name>Xinting Hu</name>
+    </author>
+  </entry>
+</feed>

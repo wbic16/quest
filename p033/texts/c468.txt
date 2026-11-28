@@ -1,0 +1,44 @@
+
+
+Concept: the uniform boundedness assertion of
+section 1.4.3 of the draft — filed REFUTED as
+stated, failure kind naive. The assertion:
+the Archimedean integrals of the geometric
+side of the trace formula, taken over the
+holomorphic family of the draft of test
+functions (section 1.4.2: the one-sided
+functions t to the minus z, mollified and cut
+off), are bounded above by a common constant
+A greater than 0, independent of z in a
+compact set K and independent of the specific
+test function; on this bound the draft rests
+its use of Montel's theorem to extract a
+holomorphic limit, and on that limit its
+deduction (section 1.4.5) that the
+logarithmic derivative of the finite Hecke
+L-function is holomorphic to the right of the
+line — the route of the overview to the
+zeros' location. The assertion is false for
+the family of the draft itself. Take F = Q,
+the trivial character, the real place, z = 2:
+the approximants are nonnegative and converge
+pointwise to t to the minus 2 on (1, 2), and
+the real-place integral dominates a constant
+times the integral from 1 to 2 of t to the
+minus 5/2 over (t minus 1), which diverges,
+since t to the minus 5/2 stays above 2 to the
+minus 5/2 on the interval while the integral
+of 1 over (t minus 1) diverges at 1. By
+Fatou's lemma the integrals are unbounded
+along the family; no common A exists. The
+house ran this computation itself (51.1.3);
+the same obstruction was published
+independently twice on the day of the
+release, by Nielsen and by Zeraoulia. The
+failure is a broken step, honestly come by —
+the kind is naive. What falls with the
+assertion is the deduction as sketched in the
+overview; the trace formula itself (1.2.466)
+is a separate filing and does not stand or
+fall here. Source: Paper 033. NEW in Paper
+033.

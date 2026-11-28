@@ -1,0 +1,34 @@
+# 1.2.838 — the failure-mode mirror
+
+The founding paper's premise, stated
+as its first move: the failure modes
+of open-ended generation — repetition,
+incoherence, topic drift — are the
+same under a small model as under a
+large one, only more prevalent. The
+small model is therefore a mirror in
+which the large model's weaknesses
+appear enlarged, and the difference
+of the two log-probabilities reads
+the expert's quality off the mirror:
+what the expert knows that the
+amateur does not is what survives
+the subtraction. The paper's
+appendix prices the premise on one
+passage three ways: scored by
+likelihood alone, a repetitive
+continuation beats the human
+reference (-0.79 against -3.20 per
+token); scored by the contrast, the
+reference wins (0.62 against 0.21).
+The premise is also the method's
+boundary: where the two models'
+failures stop rhyming — a trigram
+amateur, or a task whose modes are
+both good (Q306) — the mirror shows
+nothing and the subtraction has
+nothing to spend. Every contrast
+filed in this book spends this
+premise; the founding paper is the
+one that states it. (Paper 067,
+Chapter 85.)

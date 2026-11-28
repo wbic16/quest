@@ -1,0 +1,24 @@
+Concept: position-search overfitting.
+The evaluation trap Paper 040's protocol
+is built around: searching loop-window
+positions against a screening suite
+finds windows that beat the screen by
++0.9 to +1.3 points and then regress by
+-1.0 to -1.4 on held-out evaluation — at
+the sub-point scale of the gains on
+offer, the screen's noise is larger than
+the effect, and a search over positions
+manufactures its own winners. The
+paper's defences are its two-stage
+protocol (screen, then re-validate the
+leaders on a large held-out set, keeping
+only configurations non-negative on
+both) and, stronger, the depth fraction
+rule (1.2.556), which removes position
+from the search entirely. The concept
+generalises past this paper: any
+inference-time intervention whose gains
+are smaller than its selection suite's
+noise is exposed to the same
+manufacture. Source: Paper 040
+(Appendices G.5, P).

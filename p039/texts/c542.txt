@@ -1,0 +1,29 @@
+Concept: the deliberately confused
+reference. Paper 039's way of obtaining
+the weak pole that contrastive decoding
+(1.2.525) requires: not a second model,
+not an earlier layer, not a perturbed
+prompt, but the same model reading a
+context in which the high-confidence
+tokens — the semantic anchors (1.2.541)
+— have been replaced by a semantically
+minimal placeholder symbol (the paper
+uses special tokens such as <endoftext>),
+which preserves the sequence's positions
+and structure while removing the dominant
+semantic content. The reference is
+deliberately confused: it is the main
+model with its load-bearing context
+knocked out, so its distribution is
+flatter and less sure (1.2.545), and
+subtracting it at a low-confidence
+position sharpens the main prediction
+exactly where sharpening is needed. The
+reference is manufactured per trace,
+inside a parallel cache (1.2.544), and
+it diverges further from the real
+context with every anchor substituted —
+a confusion that compounds along the
+trace, which the paper does not measure.
+Source: Paper 039 (Sections 2.3, 2.5,
+3.3).

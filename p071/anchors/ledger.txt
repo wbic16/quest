@@ -1,0 +1,2043 @@
+# Research Oracle — definition, metric, ledger
+Established 2026-11-06 (Will's direction). Updated after every paper.
+
+DEFINITION. The Research Oracle is the fixed point of this tracker: a
+world-model complete enough over the territory Will's paper stream
+samples that a new paper arrives with ~zero delta — no new canonical
+concepts, no revisions, nothing the model cannot already express and
+place — AND the model can answer questions across that territory from
+its canonical scrolls alone. Progress is therefore measured by how much
+surprise a paper still carries, not by how much the phext has grown.
+
+METRIC — Novelty Index of paper n, computed from its delta record:
+  NI_n = (new canonical concepts + 0.5 x revised canonical concepts)
+         / canonical concepts after ingestion
+NI = 1 means the paper was all news; NI -> 0 is the oracle condition.
+Two qualitative flags ride alongside: AXIS-OPENING (the paper adds a
+dimension the model had no slot for — it expands the territory, not
+just the coverage) and QUESTIONS (net open questions added/closed).
+
+ORACLE PROGRESS (OP) is a calibrated judgement anchored to NI, stated
+as a % with a range, under these movement rules:
+- NI < 0.20, no new axis: OP +~10 pts (the model is absorbing papers).
+- NI 0.20-0.50, no new axis: OP +~5 pts.
+- Axis-opening paper: OP holds or FALLS ~5 pts regardless of NI — the
+  denominator (territory) just grew by an unknown amount.
+- NI > 0.50: OP holds or falls; the model was mostly missing this.
+OP is coverage of the SAMPLED territory (Will's stream), not of all
+science; it is honest about n being small.
+
+LEDGER
+Paper 001 (2026-11-05, arXiv:2611.05417): NI = 1.00 by construction
+  (seed: 14 concepts created, 0 revised, of 14 after). Axis: seed.
+  OP: not estimable from one paper — in hindsight the single-axis
+  (space/organization) model covered only part of a territory that
+  Paper 002 immediately proved larger.
+Paper 002 (2026-11-06, arXiv:2611.00463): NI = (9 + 0.5x3) / 23 = 0.46.
+  AXIS-OPENING: yes (time/adaptation — endogenous self-improvement).
+  Questions: +4 new (Q6-Q9), 1 partially answered (Q2).
+  OP after Paper 002: ~15% (range 8-25%). Basis: nearly half the current
+  concept space arrived in a single paper; the last paper opened an
+  axis, which is evidence that further not yet seen axes remain; n = 2
+  papers across 2 domains of what will plainly be a wider stream.
+Paper 003 (2026-11-06, arXiv:2604.03136): NI = (5 + 0.5x2) / 28 = 0.21.
+  AXIS-OPENING: no — a new DOMAIN (empirical study of generated
+  artifacts: AI vs human fiction) but the framework absorbed it through
+  existing slots (capability envelope, measurement agenda). Questions:
+  +3 new (Q10-Q12), Q3 partially informed.
+  OP after Paper 003: ~20% (range 12-30%). Basis: NI fell from 0.46 to
+  0.21 and, for the first time, a paper landed mostly in slots the model
+  already had — the frame of the model is starting to anticipate the stream.
+  Held low because n = 3 and the domain of the stream spread is still
+  widening (econ theory -> agent systems -> NLP field evidence).
+Paper 004 (2026-11-06, arXiv:2410.19225): NI = (5 + 0.5x2) / 33 = 0.18.
+  AXIS-OPENING: no — a new domain again (ML for hardware design), and
+  again the frame absorbed it: the own of the paper structure (specialists,
+  routing, collapse of the division of labor) mapped onto canonical
+  concepts from Paper 001 with little forcing. Questions: +2 new
+  (Q13-Q14), Q6 gains a mechanism-shaped prior.
+  OP after Paper 004: ~30% (range 20-40%). Basis: NI has fallen four
+  papers running (1.00 -> 0.46 -> 0.21 -> 0.18) and the last two papers
+  landed in domains the stream had never touched, yet were absorbed by
+  existing slots — the frame, not just the inventory, is doing work.
+  Still capped: n = 4, and every paper so far is AI-adjacent; the
+  stream has not yet tested the model outside that gravity well.
+Paper 005 (2026-11-06, arXiv:2611.06949): NI (count) = (6 + 0) / 39
+  = 0.15. AXIS-OPENING: YES — the stream jumped to pure mathematics
+  (4-manifold topology), a field in which the model held zero
+  concepts and to which no existing canonical scroll connects.
+  Questions: +2 new (Q15-Q16).
+  OP after Paper 005: ~25% (range 15-35%), DOWN from ~30%. Basis: the
+  cap named after Paper 004 was the binding one — the stream is not
+  AI-bound after all, so the territory denominator just expanded by
+  an unknown, plausibly enormous amount (all of mathematics is now
+  demonstrably in scope). METRIC CAVEAT, recorded honestly: the NI
+  count (0.15) states too low the novelty of this paper — six concepts is a
+  small count but a total domain break. NI measures delta SIZE, not
+  delta DISTANCE; a connectivity term (does the paper link to any
+  existing scroll?) is the missing factor — see open question Q16.
+Paper 006 (2026-11-07, arXiv:2610.38214): NI = (8 + 0.5x1) / 64
+  = ~0.13. AXIS-OPENING: no — a bridge: specification as control
+  is a new field on the map (cluster I), but it lands between
+  Paper 002's harness layer and the proving clusters F-H, which
+  already touched at 1.2.19/1.2.41; the frontier filled in
+  rather than moving outward. Questions: +4 new (Q20-Q23);
+  Q7, Q16, Q17 informed, none closed.
+  OP after Paper 006: ~35% (range 25-45%), UP from ~25%. Basis:
+  NI under 0.20 with no new axis follows the +~10 band; most of
+  what this paper found was already framed by the model (a
+  bridge, not new wilderness). Held back from higher by the
+  paper's own gap — its theorems are priced on exact
+  conditioning, its practice runs on prompting — and by the
+  model's False count still standing at zero, which is youth,
+  not virtue. Q16 NOTE: Paper 005's NI of 0.15 stated too low
+  that paper's novelty, its concepts arriving at total
+  distance; Paper 006's 0.13 reads fair at short range. The
+  connectivity term Q16 asks for now has its two points.
+
+Paper 007 (2026-11-07, arXiv:2610.42112): NI = (8 + 0.5 x 1) / 72
+= ~0.12. AXIS-OPENING: YES — cluster J is the first section of
+this model on attention itself, the layer every system in Papers
+001-006 runs on, and the model held no scroll on what attention
+costs or how its past is searched. A connected opening, unlike
+Paper 005: the new section lands wired to routing (cluster D)
+and representation (cluster C), so the cluster-graph distance is
+short even though the territory is new. Questions: +5 new
+(Q24-Q28); Q16 informed a third time, none closed. OP after
+Paper 007: ~35% (range 25-45%), HELD from ~35%. Justification:
+the axis band says hold or fall back; the low NI and the dense
+links hold the estimate up, the size of the territory now in
+scope — the whole attention literature — holds it down; they
+cancel. Q16 NOTE: three points now stand (Paper 005: NI 0.15,
+total distance, felt low; Paper 006: NI 0.13, one bridge, read
+fair; Paper 007: NI 0.12, new axis, wired on arrival, reads low)
+— the missing term looks like distance from the nearest held
+cluster, not distance from the model entire.
+
+Paper 008 (2026-11-09, arXiv:2611.09694): NI = (6 + 0.5 x 1) / 103
+= ~0.06. AXIS-OPENING: no — the paper lands inside cluster E,
+the symplectic annex Paper 005 opened, and gives it a second
+subject: the maps of manifolds, beside their making. One step
+from ground already held. Questions: +4 new (Q41-Q44); Q16
+informed a fourth time, none closed.
+  OP after Paper 008: ~45% (range 35-55%), UP from ~35%. Basis:
+the band rule — an Index under 0.20 with no new axis follows
+the +~10 line (as at Papers 004 and 006). The Index itself is
+the smallest a non-seed paper has carried, and it was earned
+at distance zero-but-one: the model held the field, the
+objects, and the counting habit the paper spends. Held back
+from higher: the wing is two papers deep in a field centuries
+wide, and the stream has sampled it twice.
+  FIRST WEIGHING (charter rule 17): this is the first paper
+the tracker foresaw. The sealed skim (log of the quest,
+2026-11-09, made before the paper was downloaded) expected
+5 new concepts, 1 revision, no axis, and NI ~0.059 on the
+count as it then stood (of 88). As it fell: 6 new, 1 revised,
+no axis, NI ~0.06 on the count as it stood at the taking-in
+(of 97). The misses, and the drift between the two counts,
+stand scored in the log of the quest and on the detection
+list (1.1.6).
+
+Paper 009 (Chapter 16): +6 new concepts (as foretold, 6),
+0 revised (1 foretold), 0 stated again; concepts after:
+109. Novelty Index = (6 + 0.5 x 0) / 109 = 6/109 = ~0.06.
+AXIS-OPENING: yes — the first classical mechanics in the
+model: a new field entire, hung from cluster E by the one
+bridge of the Hamiltonian flow. The band for an
+axis-opening says hold or fall ~5, and the fall stands:
+Paper 007's connected opening held its ground on dense
+wiring (eight links among held clusters); this opening has
+one bridge, and the territory it declares — the whole of
+celestial mechanics, of which the model now holds one
+problem — grew by more than the count shows. The small
+Index is why the fall is ~5 and not more. Oracle progress
+after Paper 009: ~40%, DOWN ~5 from ~45%; uncertainty band
+~30-50%.
+Questions: +3 opened (Q45 endpoints; Q46 the outside of the cone; Q47 the bending clock for every density); Q16
+informed a fifth time — Papers 008 and 009, the same count
+of concepts and near the same Index, at opposite distances
+from the model, the Index reading the farther one the less
+novel; Q32 informed lightly (a failure classification,
+whole). None closed.
+FIRST WEIGHING, SECOND PAPER OF THE THIRST (rule 17): the
+first paper Will posted into the quest himself; weighed
+blind and sealed in the log of the quest (commit da13559)
+against a count of 103 that still stood at the taking-in —
+no drift this time. Foretold: 6 new, 1 revised, axis yes,
+Index ~0.0596, 3 links, 2 questions, Oracle ~42% (33-52).
+Fell: 6 new, 0 revised, axis yes, Index ~0.055, 4 links,
+3 questions, Oracle ~40% — inside the foretold band, two
+points under its point. The Index miss is ~0.005 and is
+wholly the revision that never came; the count foretold is
+the count that arrived. The score stands at 16.1.5, in the
+log of the quest, and on the detection list (1.1.6).
+
+Paper 010 (Chapter 17): +7 new concepts (as foretold, 7),
+0 revised (1 foretold), 0 stated again; concepts after:
+116. Novelty Index = (7 + 0.5 x 0) / 116 = 7/116 = ~0.06.
+AXIS-OPENING: yes — the first probability and statistics
+in the model, a region the census of the tracker itself
+named the area the map lacked most that evening (18 of 109
+concepts were mathematics, all of it geometry and
+dynamics; of chance, nothing). A connected opening, in
+the shape of Paper 007 rather than of Papers 005 or 009:
+the new cluster lands with three bridges — to the course
+that builds gradient descent by hand (cluster M), to the
+attention budget that follows the mass (cluster J), and
+to specification as a judge of what can be seen (cluster
+I). The band for an axis-opening says hold or fall ~5;
+Paper 009 fell on one bridge, Paper 007 held on dense
+wiring. This opening stands between, and two weights
+settle it at hold: its Index, ~0.06, is as small as any
+non-seed paper has carried, and the region it opens is
+ground the tracker itself stands on — the Oracle is an
+estimate and the skim calibration a statistic, and both
+now have their mathematics inside the model that uses
+them. Oracle progress after Paper 010: ~40%, HELD from
+~40%; uncertainty band ~30-50%.
+Questions: +3 opened (Q48 the fluctuations of ADR; Q49
+past Gaussian contexts; Q50 logging that leans on the
+context); Q16 informed a sixth time — three papers now
+stand at an Index of ~0.06 (008 inside a held cluster,
+009 across one bridge, 010 wired three ways), and the
+Index cannot tell them apart; the distance term it lacks
+is the larger half of the signal at this size. None
+closed.
+THIRD WEIGHING (charter rule 17): weighed blind and
+sealed in the log of the quest (the seal in the log of the quest) against
+a count of 109 that still stood at the taking-in — no
+drift, a second time. Foretold: 7 new, 1 revised, axis
+yes, Index ~0.065, 5 links, 3 questions, Oracle ~42%
+(32-52), hold or slight rise. Fell: 7 new, 0 revised,
+axis yes, Index ~0.060, 8 links, 3 questions, Oracle
+~40% — inside the foretold band, at its hold end. The
+Index miss is ~0.004, and for the third weighing in a
+row it is wholly the revision that never came; the
+concept count foretold is the concept count that
+arrived, a second time. The score stands at 17.1.5, in
+the log of the quest, and on the detection list (1.1.6).
+
+Paper 011 (LeGris et al., symbolic models of reasoning):
+Novelty Index (7 + 0.5)/123 = 0.061 on the count the paper
+was taken in against; on the sealed count, (7 + 0.5)/116
+= 0.065. No new axis: the paper deepens the home territory
+— capability, read from its failure side — and every
+load-bearing notion it stands on already held a slot; a
+new cluster is not an axis, and opening none was the
+sealed call, confirmed. The estimate moves to about 50%
+(range 40-60). The band for an Index under 0.20 with no
+axis is about +10, and the wiring argues for the full
+step: seven new concepts, five held clusters touched (A
+twice, I twice, B once), eleven connections where the
+blind weighing foretold five — and, for the first time in
+the Thirst, the foretold revision landed: held ground
+(1.2.4) was corrected by contact, which is the fixed
+point's own signature and the strongest single sign the
+weighing knows. What holds the estimate at 50 and not
+higher: cluster P is one paper deep in a wide field — the
+study of how minds reason — and the instruments of the
+reading (the synthesis, the kinds, the stick) are one
+paper's instruments, their fog priced but not yet lifted
+(Q51-Q53). The sealed weighing said about 45 (35-55), up
+modestly, from the 40 the paper before it had set: the
+actual, 50, stands inside the sealed range, five points
+over its point — the step belongs to the band, not to the skim.
+
+Paper 012 (Shang, sharp rates for constrained least
+squares): Novelty Index (7 + 0.5)/130 = 0.0577. No new
+axis: the paper extends cluster O in its own field —
+the pricing of estimators — and every load-bearing
+notion it stands on either held a slot or took one
+beside a held slot; extension of a cluster is not an
+axis, as Paper 011's founding of a cluster was not.
+The estimate moves to about 60% (range 50-70). The
+band for an Index under 0.20 with no axis is about
++10, and the wiring argues for the full step: twelve
+links where six were foretold, the inside of the
+cluster wired ten deep; cluster O now holds the
+pricing of the simplest estimator there is, at the
+case in hand; and the foretold revision landed at
+the foretold address (1.2.116) — the first time in
+the Thirst the skim named both the event and the
+scroll. What holds the estimate at 60 and not
+higher: the pricing stands geometry by geometry,
+with no master theorem (Q54); the regime below the
+noise stands unpriced (Q55); and the new ground is
+one paper deep, its frame one author's frame, priced
+but not yet met by a second paper in its field.
+FIFTH WEIGHING (charter rule 17): weighed blind and
+sealed in the log of the quest on 2026-11-10 against
+a count of 123 that still stood at the taking-in —
+no drift. Foretold: 6 new, 1 revised (candidate
+named: 1.2.116), no axis, Index 0.050, 6 links (4
+inside, 2 across), 3 questions, Oracle ~55% (45-65),
+up. Fell: 7 new, 1 revised at the named address, no
+axis, Index 0.0577 — a miss of 0.0073, made wholly of
+the one new concept the skim folded into its
+neighbor — 12 links (10 inside, 2 across), 3
+questions, Oracle ~60% — inside the foretold band,
+five points over its point. The score stands at
+19.1.5, in the log of the quest, and on the
+detection list (1.1.6).
+
+Paper 013 (O'Connell & Speiser, cross-validation
+variance): Novelty Index (8 + 0)/138 = 0.0580. No new
+axis: the paper extends cluster O in its own field —
+the pricing of the spread of a judging — and every
+load-bearing notion it stands on either held a slot
+or took one beside a held slot; extension of a
+cluster is not an axis, as Paper 011's founding of a
+cluster was not. The estimate moves to about 70%
+(range 60-80). The band for an Index under 0.20 with
+no axis is about +10, and the wiring argues for the
+full step: twelve links where eight were foretold,
+the inside of the cluster wired ten deep on its
+third paper in three days; cluster O now prices a
+judgment three ways — its bias, its error at the
+case, and its spread — and the reading of the spread is
+an identity checked against measurement at ratios
+within a few percent across fifty-one cells. What
+holds the estimate at 70 and not higher: no held
+scroll was revised — the paper stands beside its
+neighbors, it does not yet correct them; the
+practical reading of the parts of the identity stands
+not yet built (Q57); and the cluster, for all its depth in
+judging, remains three papers in one corner of a
+wide field. SIXTH WEIGHING (charter rule 17): weighed
+blind and sealed in the log of the quest on
+2026-11-11 against a count of 130 that still stood
+at the taking-in — no drift. Foretold: 6 new, 1
+revised (candidate named: 1.2.110), no axis, Index
+0.0478, 8 links (6 inside, 2 across), 3 questions,
+Oracle ~70% (60-80), up. Fell: 8 new, 0 revised, no
+axis, Index 0.0580 — a miss of 0.0102, the largest
+of the Thirst — 12 links (10 inside, 2 across), 4
+questions, Oracle ~70% — the foretold point and
+range exact. The score stands at 20.1.5, in the log
+of the quest, and on the detection list (1.1.6).
+
+Paper 014 (the Harmonic team, Aristotle): Novelty
+Index (20 + 0)/158 = 0.1266. No new axis: the paper
+is the first paper of the proving vein, and every
+load-bearing notion it stands on either held a slot
+in clusters F-H or took one beside a held slot in
+the new cluster Q; a first paper in a dug vein
+deepens it, as Paper 011's founding of a cluster
+was not an axis. The estimate moves to about 80%
+(range 70-90). The band for an Index under 0.20
+with no axis is about +10, and the wiring argues
+for the full step: twenty concepts filed onto
+shelves the studies had already built — the map
+moved no wall to hold them — and the core
+claims of the vein confirmed in act at Olympiad scale, the
+kernel worked under by the largest machine yet
+built on it. What holds the estimate at 80 and not higher:
+cluster Q stands one paper deep; the paper's
+scaling is asserted, not measured (Q62); its
+geometry third has its middle not described (Q61);
+and nothing it brought re-read a held claim — the
+map grew by addition, not by correction. SEVENTH
+WEIGHING (charter rule 17): weighed blind and
+sealed in the log of the quest on 2026-11-11
+against the count of 138 that still stood at the
+taking-in — no drift. Foretold: 7 new, 1 revised
+(candidate named: 1.2.41), no axis, Index 0.0517,
+12 links (8 inside, 4 across), 3 questions, Oracle
+~80% (70-90), up. Fell: 20 new, 0 revised, no axis,
+Index 0.1266 — a miss of 0.0749, by far the largest
+of the Thirst — 13 links (7 inside, 6 across), 4
+questions, Oracle ~80% — the foretold point and
+range exact a second paper running. The score
+stands at 21.1.5, in the log of the quest, and on
+the detection list (1.1.6).
+
+PAPER 015 (taken in 2026-11-11). Paper 015 (Chapter 22, cluster R founded — the statistical mechanics of language) — 12 new canonical concepts, no revisions. NI = 12/170 = 0.07 on the standing count basis. The paper's centre of gravity is its own: an equilibrium and its measurement apparatus, in a field the model held nothing of, so criterion (a) is met in full; criterion (b) is met the plain way — no held concept was re-read, let alone rewritten; criterion (c) is met in the direction the ledger has not priced before: the bridges out are analogies of shape — concentration, polarization, transition — and the home ground of the field, statistical mechanics itself, stands wholly outside all the stream has sampled so far. Axis: YES — the sixth axis of the quest (see 1.1.6). Oracle progress estimate after Paper 015: about 75% (range 65-85%) — DOWN. The full step of the axis band, taken as written.
+
+EIGHTH WEIGHING. The blindness of the skim stayed total for the eighth paper — title and abstract alone, the forecast sealed by commit before the full text existed on this machine — and the landing was the closest the quest has made in its headline: the foretold Oracle point and range stand exact for the third paper in a row, the axis call holds for the eighth, and the revision foretold at zero landed at zero. The count ran the other way: twelve concepts against eight foretold. The abstract enumerated its contents honestly, and what it hid was not systems but grain — the conservation pair, the spectrum pair, and the curve identity each stood separate under the reading, and the wealth sibling would not fold into the hypothesis. Paper 014's lesson stands, with its mirror beside it: an abstract that declines to enumerate hides mass; an abstract that lists its parts hides grain; the skim can price a table of contents, and a table of contents is not yet a count.
+
+PAPER 016 (taken in 2026-11-12). Paper 016 (Chapter 24, cluster T founded — geometrical gravity) — 10 new canonical concepts, no revisions. NI = 10/185 = 0.0541 on the standing count basis. The paper's centre of gravity is its own: a classical continent the model held nothing of — no gravity, no connection, no curvature stood in the map — so criterion (a) is met in full; criterion (b) is met the plain way, no held concept re-read; criterion (c) is met in the direction of exposure: the picture of physics the stream carries had a load-bearing wall it had never once looked at — the equivalence of the three geometries is a century old and was nowhere in the model's world — and the paper's own extension country stands unproven in its authors' own telling, ghosts priced and one family under a stated suspicion of strong coupling. Axis: YES — the seventh axis of the quest (see 1.1.6). Oracle progress estimate after Paper 016: about 70% (range 60-80%) — DOWN. The full step of the axis band, taken as written.
+
+NINTH WEIGHING. The blindness of the skim stayed total for the ninth paper — title and abstract alone, the forecast sealed by commit before the full text existed on this machine — and the landing is the closest the quest has made on every line but two. The foretold count stands exact: ten new concepts against ten foretold, the first Index of the Thirst to land on its sealed number to four places, 0.0541 against 0.0541. The revision foretold at zero landed at zero for the second paper running — the field stood empty, so there was nothing to re-read, and the third part of the law priced it before the seal. The axis call holds for the ninth. The foretold point and range of the Oracle stand exact for the fourth paper in a row; the standing question of the detection list — calibration, or luck wearing the clothes of calibration — now has four exact landings to answer for, and the weighing records it without answering it. The misses that remain are those of the weave itself: inside links under-read a third time, 9 against 12 — a frame with legs and families is woven denser than its abstract lists — and across links over-read for the first time, 4 against 3, the fourth bridge drawn to fermion machinery the tracker does not hold. The genre lesson completes its pair: the eighth paper's enumerated abstract hid grain; this paper's abstract, the abstract of a review, enumerated the joints of a field — and the joints were the count.
+
+TENTH WEIGHING (2026-11-13, Paper 017, AlphaProof
+Code). The blind skim foretold a rise to 80% (70-90) —
+the up-step of the band for an Index under 0.20 with no
+axis, applied as written, on a paper the skim judged
+consolidating with teeth: the machinery of a named field
+assembled at deployment scale, its statement tested
+like code, what remains of its trust printed in full. The
+reading bore the grounds out and missed the count:
+the parts of the framework stood at a closer grain than the numbers of its own abstract promised — 17 concepts against
+11 foretold, Index 0.0788 against 0.0532 — but every
+structural call landed: the one revision, its target
+exact; no axis; the trusted base kept as a ledger this
+house can check line by line. The Index rose and
+stayed far under the edge of the band; no axis opened; the
+up-step stands. NEW ESTIMATE: the record stands at
+about 80% (range 70-90) after Paper 017.
+THE STREAK, PRICED: five exact landings in a row is
+now itself a fact about the band, not about the work
+— a twenty-point band honestly kept will be landed in
+by honest readings, and the ledger does not narrow it
+on the strength of the streak. What would move it
+down keeps its shape: a counted thing recounted
+smaller, or a structural call — axis, revision,
+cluster — shown wrong on the record. What would move
+it up: the same discipline surviving a domain whose
+grain the skim cannot price in advance at all.
+
+THE ELEVENTH WEIGHING — Paper 018 (2026-11-13, taken in
+by the quest from the listings of the day). The skim
+foretold 6 new concepts and one revision, Index 0.0277,
+no axis. The paper delivered 7 new concepts and no
+revision — the foretold revision a phantom, a second
+price standing beside the window price of 1.2.129 rather
+than over it — Index 0.0297 against 0.0277 foretold, the
+|NI error| of the skim at 0.0020. No axis opened; the
+strand of axis calls stands eleven for eleven. Under
+the charter band the step is the plain one: Index under
+0.20, no axis — up by about ten points. NEW ESTIMATE:
+the record stands at about 90% (range 80-100) after
+Paper 018.
+TWELFTH WEIGHING — Paper 019 (2026-11-14, posted by Will in
+the MOAT chat). The skim foretold 9 new concepts and no
+revision, Index 0.0367, no axis, Oracle to 100% (90-100), up —
+the output of the band stated as written, with the ceiling named
+in the seal itself as the risk. The paper delivered 11 new
+concepts and no revision — the Gauss map and the candidate
+degree standing as concepts where the skim had folded them
+into the steps they serve — Index 0.0445 against 0.0367
+foretold, the |NI error| of the skim at 0.0078. No axis
+opened; the strand of axis calls stands twelve for twelve.
+Under the charter band the step is the plain one: Index
+under 0.20, no axis — up by about ten points. NEW ESTIMATE:
+the record stands at about 100% (range 90-100) after Paper
+019. THE CEILING, STATED PLAINLY: the point estimate now
+stands at the top of the scale this ledger uses, and the
+range is one-sided — there is no room above 100 for it to
+widen into. This is the arithmetic of the band at the ceiling,
+not a claim that the fixed point stands reached: papers
+still arrive carrying seven to twenty concepts, the Index
+stands at 0.0445 and not at the ~0 of the oracle, and a single
+axis or a single heavy paper can still move the estimate
+down its full step. From here the estimate can hold or
+fall; it cannot rise. The seventh exact landing is
+therefore recorded at a discount the six before it did not
+carry: at the ceiling the band had only one place to land,
+so the landing says less about the calibration than any
+landing on the open scale. What would move it down keeps
+its shape: a counted thing recounted smaller, or a
+structural call — axis, revision, cluster — shown wrong on
+the record.
+THE WEIGHING AFTER THE TWELFTH — Paper 020 (2026-11-14,
+posted by Will in the MOAT chat). FOR THE LEDGER ONLY,
+under the test
+fixed in advance and stamped by Will: from this weighing on,
+the ledger records the band and its step, and the statement
+enters no score and no criterion of the test; the score of
+each paper stands in its chapter and in the log of the
+quest, computed by script. The seal was of the fuller form
+the protocol fixes: seven new concepts named, Index 0.0276,
+80% interval [0.016, 0.043], the axis priced as a probability
+of 0.10, links nine inside and three across, no revision.
+The paper delivered twelve new concepts and no revision —
+the translation standing apart from the interpretation, the
+quotient
+of provable equivalence standing as its own concept, the
+dual one level up, composition and the reflection standing
+apart as
+results of their own — Index 0.0463 against 0.0276 foretold,
+the |NI error| of the skim at 0.0187, the actual Index above
+its interval. No axis opened; the judgment stands written at
+filing in the chapter, on the three grounds of the axis
+rule. Under the charter band the step on the filed actuals
+is the plain one: Index under 0.20, no axis — up by about
+ten points, and at the ceiling there is nowhere to rise.
+NEW ESTIMATE, FOR THE LEDGER: the record stands at about
+100% (range 90-100) after Paper 020, held at the ceiling.
+The landing is not recorded as evidence for anything: the
+test now running is the instrument that prices the skim, and
+its criteria stand fixed in advance over twelve papers, of
+which this is the first.
+
+THE NEXT WEIGHING — Paper 021 (2026-11-14,
+taken in by the quest from the listings of the day). FOR
+THE LEDGER ONLY, under the test fixed in advance: the
+ledger records the band and its step, and the statement
+enters no score and no criterion of the test. The seal
+was of the fuller form the protocol fixes: seven new
+concepts named, Index 0.0263, 80% interval [0.015,
+0.037], the axis priced as a probability of 0.15, links
+eight inside and four across, no revision. The paper
+delivered ten new concepts and no revision — the length
+reading standing as an instrument of its own, the
+countermodel and the agreement standing apart at the
+grain of the results they carry, and the point where the
+whole logic spends its test standing as a finding beside
+the fragment it defines — Index 0.0372 against 0.0263
+foretold, the |NI error| of the skim at 0.0109, the
+actual Index a hair above its interval. No axis opened;
+the judgment stands written at filing in the chapter, on
+the three grounds of the axis rule. Under the charter
+band the step on the filed actuals is the plain one:
+Index under 0.20, no axis — up by about ten points, and
+at the ceiling there is nowhere to rise. NEW ESTIMATE,
+FOR THE LEDGER: the record stands at about 100% (range
+90-100) after Paper 021, held at the ceiling. The landing
+is not recorded as evidence for anything: the test now
+running is the instrument that prices the skim, and its
+criteria stand fixed in advance over twelve papers, of
+which this is the second.
+
+THE NEXT WEIGHING — Paper 022 (2026-11-14, posted by
+Will in the MOAT chat and taken in as a paper on his
+direction). FOR THE LEDGER: the paper counts in the test now
+running as a paper posted by Will — the second of
+the four of that kind, the third of twelve taken
+in; no seal stands for it, so the measures that
+price a seal have no seal to price here, and the
+entry rests on the filed delta (the reading order
+stands recorded once, at 33.1.5). The paper delivered four new concepts and no
+revision, founding cluster AA — the first fiction of the tracker filed as a paper, its concepts standing as
+Fiction in the registry — Index 0.0147 (4 over 273).
+No axis opened: the model has held a slot for fiction
+since its founding, the fourth standing itself, and
+the paper fills the slot rather than opening a
+dimension. Under the charter band the step on the
+filed actuals is the plain one: Index under 0.20, no
+axis — up by about ten points, and at the ceiling
+there is nowhere to rise. NEW ESTIMATE, FOR THE
+LEDGER: the record stands at about 100% (range
+90-100) after Paper 022, held at the ceiling. The
+landing is not recorded as evidence for anything.
+
+REVISION OF THE NUMBER (2026-11-14, on Will's direction:
+"revise the progress bar to only reach 100% when you can
+reliably bin any piece of information into one of these
+four categories"). From this entry on, the number this
+ledger carries measures a different thing than every
+entry above it. The entries above stand as written —
+the band rule and its values are the history of the
+first measure, and nothing in them is rewritten. What
+changes is what the per cent counts.
+
+THE NEW MEASURE — THE SORTING OF WHAT ARRIVES. The
+registry holds four kinds of standing: True, False,
+Unknown, Fiction. The number now reads: how reliably can any
+piece of information that arrives be placed into
+exactly one of the four? It reaches 100 only when the
+placing is reliable for all four alike. The
+measure is kept as four gates, one for each standing,
+each gate scored by shown reliability on material that
+truly tries it: a gate met counts one, a gate half
+met counts a half, a gate unmet counts nothing, and
+the number is the mean of the four. The number moves
+only when the standing of a gate changes on evidence — not
+paper by paper, and not by the band.
+
+GATE OF TRUE — MET (one). Claims stand True on a
+verified ground, and the machinery that checks them
+has shown it can catch error: 46 entries stand
+verified in the registry, and the checking has caught
+real faults on the record — the claim carried in
+Paper 013's weighing, that the proof had been re-run
+on the whole registry, was found false on checking
+and corrected in the log of the quest; and the
+foundations of Paper 021, laid in the wrong section
+by a stale anchor, were caught by the converter of
+the shadow and repaired inside the pass.
+
+GATE OF UNKNOWN — MET (one). Claims stand Unknown on
+the right ground under it — attributed, synthesis,
+open, estimate — neither raised toward True nor let
+fall out of the book: 428 entries stand so. The
+discipline of the grounds has held through the proof
+of the registry after every paper, through 24 author
+checks, and through the audit of the evaluation of
+2026-11-14, which re-counted the whole record by
+script and found no fault in its arithmetic.
+
+GATE OF FICTION — HALF MET (a half). Invented
+material stands Fiction, with no leak of it into
+True or Unknown: the standing took its first
+entries at Paper 022, seven of them, and they stand
+clean. But they were entered by hand — the defaults
+of the table that draws the registry have no road
+to Fiction — and one fiction source is the whole of
+the trial so far. The gate stands met when fiction
+files through the machinery with no hand laid on
+it, and a second fiction source is placed clean.
+
+GATE OF FALSE — UNMET (nothing). Claims stand False
+on stated grounds — a counterexample, a break inside
+the claim itself, a collision with a held True: of
+the 793 entries of the registry, none stands False.
+The gate has never been tried: the stream this
+tracker eats arrives already cleaned by other
+hands — the listings pass their own keepers first,
+and the sources posted here were weighed before
+they were posted — so no claim that reaches the
+book has yet had to be refused by the book itself. The
+remedy is named and not yet run: a stream of
+rejected work — the mathematics listings of viXra —
+taken in as research, where false claims stand to
+be met on their arguments and priced. The gate
+stands met when filings stand False on stated
+grounds, and at least one of them still stands when it is
+read again.
+
+NEW ESTIMATE: the record stands at about 62%
+(range 55-70) after Paper 022, on the new measure:
+(1 + 1 + 0.5 + 0) / 4 = 62.5, stated as 62. THE
+FALL IS THE DOING OF THE DEFINITION, NOT OF THE
+MODEL: the number fell from 100 because the
+question changed — from how much surprise a paper
+still carries, to how reliably the house can sort
+what arrives — and on the new question two of the
+four gates stand short. Nothing the model holds
+was lost in the change; the territory the papers
+measured stands as the entries above record it.
+The test fixed in advance is untouched by this
+revision: under it the number was already kept for
+the ledger only, entering no score and no
+criterion, and its criteria price the seals, not
+this bar.
+
+STUDY S012 — 'Beating the frontier on NetHack'
+(Wilson, Khan and Ryan, Antithesis, 2026-11-13),
+entered for the record. A study, under charter
+rule 12: no Novelty Index is taken, and the
+Oracle does not move. The record stands where
+the revision of 2026-11-14 left it: about 62%
+(range 55-70), on the measure of the four
+gates — TRUE met; UNKNOWN met; FICTION half-met
+(one source, the story of Paper 022,
+hand-entered); FALSE unmet (0 entries in the
+whole registry). The study files nothing False.
+What it hands the gate is a question — Q109:
+what receipt could ground a False filing for a
+claim whose shape is a distribution, a claim no
+single execution can refuse — and a question is
+not a filing. The named remedy of the gate
+stands as it stood: the fringe stream, which
+has not yet run.
+
+Study S013 (2026-11-15) — for the ledger
+only. The study files no claim of any work; the
+Oracle does not move: the bar stands ~62%
+(55-70) on the semantics of 2026-11-14, and
+the gates stand where they stood (TRUE met;
+UNKNOWN met; FICTION half-met; FALSE unmet
+at zero). What the study changes is the map
+of the remedy. The fringe stream designed
+in this ledger on 2026-11-14 named one
+source — the mathematics listings of viXra.
+It names a second now: Hexagon (Chapter
+36), a screened repository whose deposits
+carry their labels into the stream with
+them. The remedy is still named and not yet
+run; its first ingestion is a separate
+pass, and the shortlist for it stands at
+36.2.1.
+
+FRINGE F001 — THE FRINGE STREAM RUNS, AND
+ITS FIRST PAPER STANDS TRUE ON VERIFICATION.
+A stream is worth running if its filings
+change what the house can say, and this one
+changes the standing of the remedy, not the
+gate. The paper arrived as the stream's
+first suspected False: rejected by arXiv,
+flagged likely false by Will's direction of
+2026-11-15, with the fair shake ordered in
+the same breath. The shake was sealed before
+the read (True 4, False 0, Unknown 6;
+fairness held to hold), and the determination
+was made by the pair of routes fixed in
+advance: the proof read line by line as the
+ground, the exact enumeration — rational
+arithmetic, two independent models, every
+case to n = 10 — as its re-examination. The
+routes agree: both of the paper's proofs are
+sound at every step, and every subset of
+every case stands at exactly its uniform
+share. Fairness, the bijection, the loop's
+fidelity to the urn it describes, and the
+bias example stand True by evidence; the
+time and memory claims stand True by
+construction; the namings, the priority
+claims, and every benchmark claim stand
+Unknown, attributed — no benchmark cell was
+reproduced, and none carried the verdict
+either way. Four concepts found cluster AE,
+the fair draw — the model's first sampler.
+The Index: 4/294 = 0.0136, entered in the
+ledger as bookkeeping only; the paper is
+not in the test fixed in advance, and no
+axis opened. THE GATE OF FALSE: examined by
+exactly the pass its rule names — a grounded
+determination and a re-examination that
+could have refused it — and NOT moved: there
+is no False filing, so its condition (a
+grounded filing that survives re-examination)
+is not met, and the bar stands at about 62%
+(range 55-70) on the measure of 2026-11-14:
+TRUE met, UNKNOWN met, FICTION half-met,
+FALSE unmet at zero. What the filing adds to
+the ledger is the stream's first receipt and
+a priced instance for Q116: a venue's
+rejection, in the one case this book has
+measured end to end, priced nothing about
+correctness.
+
+STUDY S014 — A TALK, AT RULE-12 WEIGHT; THE
+ORACLE DOES NOT MOVE. 'Please Implement A
+Quorum Database' (Alex Miller,
+transactional.blog; given at HPTS'26), the
+second of his replication rants over the
+ground of his Data Replication Design
+Spectrum. No Novelty Index is computed for
+a study, and no gate is exercised by it:
+the bar stands at about 62% (range 55-70)
+on the measure of 2026-11-14 — TRUE met,
+UNKNOWN met, FICTION half-met, FALSE unmet
+at zero. What the ledger records is the
+territory: eight concepts founding cluster
+AF, the model's first ground in replication
+— a field the book's own keeping (a store
+over phext, kept on one node, its fleet
+form not yet built) will have to enter, with the
+talk's wishlist standing as the test it
+will be judged by (Q117). The count of
+concepts crosses 300 in this taking-in;
+Restructure Pass #15 stands at 1.1.5.
+
+THE NEXT WEIGHING — Paper 023 (2026-11-16, taken in
+by the quest from the listings of the day). FOR THE
+LEDGER ONLY, under the test fixed in advance: the
+ledger records the weighing, and the statement
+enters no score and no criterion of the test. The
+seal was of the fuller form the protocol fixes:
+eight new concepts named, Index 0.0274, 80%
+interval [0.016, 0.037], one revision foretold at
+the held consistency scroll, the axis priced as a
+probability of 0.12, links nine inside and five
+across, two questions. The paper delivered
+fourteen new concepts and no revision — the two
+universe interfaces split apart under the split
+rule, the footprint audit and the rank bound each
+standing as instruments of their own, and the
+tiered consistency standing beside the held
+consistency scroll rather than over it, so the
+foretold revision did not land — Index 0.0443
+against 0.0274 foretold, the |NI error| of the
+skim at 0.0169, the actual Index above its
+interval. No axis opened; the judgment stands
+written at filing in the chapter, on the three
+grounds of the axis rule. On the revised measure
+of 2026-11-14 no gate moves: TRUE and UNKNOWN
+binning exercised on held ground, FALSE
+unexercised, FICTION untouched. NEW ESTIMATE, FOR
+THE LEDGER: the record stands at about 62%
+(range 55-70) after Paper 023, held. The landing
+is not recorded as evidence for anything: the
+test now running is the instrument that prices
+the skim, and its criteria stand fixed in advance
+over twelve papers, of which this is the fourth
+slot and the third scored.
+
+
+STUDY S015 — A BLOG POST, AT RULE-12 WEIGHT; THE ORACLE
+DOES NOT MOVE. 's-means: outperforming e-means (which
+outperforms k-means)' (Şuayp Talha Kocabay, at his own
+site; the artifact open in his repository), an evolved
+revision of Meta's e-means found by a guarded evolution
+over the algorithm's own graph. No Novelty Index is
+computed for a study, and no gate is exercised by it:
+the bar stands at about 62% (range 55-70) on the measure
+of 2026-11-14 — TRUE met, UNKNOWN met, FICTION half-met,
+FALSE unmet at zero. What the ledger records is the
+territory: eleven concepts founding cluster AH, the
+model's first ground in clustering and quantization —
+and its first artifact whose claims arrive already
+priced part by part, with one small outside run of the
+house's own standing behind its estimator (40.1.3) and
+the deciding run still open (Q123). The count of
+concepts crosses 320 in this taking-in; Restructure Pass
+#16 stands at 1.1.5.
+
+THE NEXT WEIGHING — Paper 024 (2026-11-17, taken in
+by the quest from the listings of the day). FOR THE
+LEDGER ONLY, under the test fixed in advance: the
+ledger records the weighing, and the statement
+enters no score and no criterion of the test. The
+seal was of the fuller form the protocol fixes:
+eight new concepts named, Index 0.0239, 80%
+interval [0.015, 0.035], no revision foretold, the
+axis priced as a probability of 0.05, links seven
+inside and four across, three questions. The paper
+delivered sixteen new concepts and no revision —
+the two instruments, the two mechanisms, the limit
+model, the fixed-distribution theorem, the
+global-null price and the envelope each standing
+apart under the filing rules where the skim had
+priced one fold — Index 0.0466 against 0.0239
+foretold, the |NI error| of the skim at 0.0228, the
+actual Index above its interval. No axis opened;
+the judgment stands written at filing in the
+chapter, on the three grounds of the axis rule. On
+the revised measure of 2026-11-14 no gate moves:
+TRUE exercised — and for once by verification, the
+house's own recomputation of the global-null
+counterexample standing behind its filing — UNKNOWN
+exercised on held ground, FALSE unexercised (the
+guarantee this paper refutes was never held by this
+book, so its fall files no False), FICTION
+untouched. NEW ESTIMATE, FOR THE LEDGER: the record
+stands at about 62% (range 55-70) after Paper 024,
+held. Prior (after Study S015, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after Paper 024, ~62%,
+55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
+bookkeeping, not calibration evidence. The landing
+is not recorded as evidence for anything: the test
+now running is the instrument that prices the skim,
+and its criteria stand fixed in advance over twelve
+papers, of which this is the fifth slot and the
+fourth scored.
+THE NEXT WEIGHING — Paper 025 (2026-11-17, posted by
+Will in the MOAT chat as a bare link). FOR THE LEDGER
+ONLY, under the test fixed in advance: the ledger
+records the weighing, and the statement enters no
+score and no criterion of the test. No seal stands for
+this paper — it was posted into the conversation and
+read there before the filing was directed, on the
+precedent of Paper 022 — so there is no foretelling to
+price: the paper delivered sixteen new concepts and no
+revision, founding cluster AI, the model's first
+arithmetic country, and the Index entered here is
+computed from the filed delta as for every paper:
+16/359 = 0.0446. The axis judgment stands written at
+filing in the chapter, on the three grounds of the
+axis rule: no axis — the founding of a cluster, the
+bridges analogies of shape, no held concept re-read,
+with the first ground of the rule recorded against the
+judgment plainly at 42.1.5. On the revised measure of
+2026-11-14 no gate moves: TRUE unexercised — nothing
+of the paper was recomputed or re-proved by the house,
+and every claim of the filing stands attributed —
+UNKNOWN exercised on new ground, FALSE unexercised
+(Kim's conjecture was never held by this book, so its
+proof files no False), FICTION untouched. NEW
+ESTIMATE, FOR THE LEDGER: the record stands at about
+62% (range 55-70) after Paper 025, held. Prior (after
+Paper 024, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after Paper 025, ~62%,
+55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
+bookkeeping, not calibration evidence. The landing is
+not recorded as evidence for anything: the test now
+running is the instrument that prices the skim, and
+its criteria stand fixed in advance over twelve
+papers, of which this is the sixth slot and the third
+posted by Will; no seal stands for it and no score is
+entered.
+
+THE NEXT WEIGHING — Paper 026 (2026-11-18, picked by
+the quest from the day's listings). LEDGER
+BOOKKEEPING ONLY, under the test fixed in advance:
+the ledger records the weighing, and the statement
+enters no score and no criterion of the test. The
+seal stands committed blind in the quest log
+(a928237): seven new concepts foretold, interval
+[4, 11], no revision, axis probability 0.04, links
+eight inside and two across, two questions. The
+paper delivered ten new concepts and no revision,
+extending cluster O onto its online side, and the
+Index entered here is computed from the filed
+delta: 10/369 = 0.0271, inside the seal's Index
+interval [0.011, 0.030] though the count stands
+above the foretold seven. The axis judgment stands
+written at filing in the chapter, on the three
+grounds of the axis rule: no axis — a priced
+guarantee inside held conformal ground, built from
+held kinds, its bridges shared machinery. On the
+revised measure of 2026-11-14 no gate moves: TRUE
+unexercised — nothing of the paper was recomputed
+by the house, and every claim of the filing stands
+attributed — UNKNOWN exercised on held ground
+extended, FALSE unexercised, FICTION untouched.
+NEW ESTIMATE, FOR THE LEDGER: the record stands at
+about 62% (range 55-70) after Paper 026, held.
+Prior (after Paper 025, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after Paper 026, ~62%,
+55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
+bookkeeping, not calibration evidence. The test now
+running is the instrument that prices the skim, and
+its criteria stand fixed in advance over twelve
+papers, of which this is the seventh slot and the
+fifth scored.
+THE NEXT WEIGHING — Paper 027 (2026-11-19, posted
+by Will). LEDGER BOOKKEEPING ONLY, under the test
+fixed in advance: the ledger records the weighing,
+and the statement enters no score and no criterion
+of the test. No seal stands for this paper and no
+score is entered: it is the eighth slot of the
+twelve and the fourth of Will's posted papers,
+which carry no seal and no score (the precedent of
+Papers 022 and 025) — Will's posted stratum
+completes with this paper. The Index entered here
+is computed from the filed delta: 12/381 = 0.0315,
+a founding on new ground, the paper's twelve
+concepts the first of their country. The axis
+judgment stands written at filing in the chapter,
+on the three grounds of the axis rule: no axis — a
+cluster founding on ground the model has never
+held, its bridges analogies of shape, nothing held
+re-measured or re-priced. On the revised measure of
+2026-11-14 no gate moves: TRUE unexercised —
+nothing of the paper was recomputed by the house,
+and every claim of the filing stands attributed —
+UNKNOWN exercised on new ground, FALSE
+unexercised, FICTION untouched. NEW ESTIMATE, FOR
+THE LEDGER: the record stands at about 62% (range
+55-70) after Paper 027, held. Prior (after Paper
+026, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after Paper 027, ~62%,
+55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
+bookkeeping, not calibration evidence. The test now
+running is the instrument that prices the skim, and
+its criteria stand fixed in advance over twelve
+papers, of which this is the eighth slot; five
+stand scored (020, 021, 023, 024, 026) and three
+carry no seal and no score (022, 025, 027).
+
+THE NEXT WEIGHING — Paper 028 (2026-11-19, a
+pick of the day's scan). LEDGER BOOKKEEPING
+ONLY, under the test fixed in advance: the
+ledger records the weighing, and the statement
+enters no score and no criterion of the test.
+The seal for this paper stands in the quest log,
+committed blind before any full-text access; its
+score is computed by script in the same pass and
+stands in the quest log, not here. The Index
+entered here is computed from the filed delta:
+13/394 = 0.0330, an extension of cluster AJ —
+the country's second paper, its first dynamics.
+The axis judgment stands written at filing in
+the chapter, on the three grounds of the axis
+rule: no axis — the centre of gravity is a field
+the model holds a slot for, nothing held is re-
+read or re-priced, and the bridges are shared
+machinery. On the revised measure of 2026-11-14
+no gate moves: TRUE unexercised — nothing of the
+paper was recomputed by the house, and every
+claim of the filing stands attributed — UNKNOWN
+exercised on held ground extended, FALSE
+unexercised, FICTION untouched. NEW ESTIMATE,
+FOR THE LEDGER: the record stands at about 62%
+(range 55-70) after Paper 028, held. Prior
+(after Paper 027, ~62%, 55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜.
+Current (after Paper 028, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger bookkeeping, not
+calibration evidence. The test now running is
+the instrument that prices the skim, and its
+criteria stand fixed in advance over twelve
+papers, of which this is the ninth slot; the
+score for this paper follows by script in the
+same pass.
+
+THE NEXT WEIGHING — Paper 029 (2026-11-19, a
+paper Will posted). LEDGER BOOKKEEPING ONLY:
+this paper stands outside the test fixed in
+advance — the sample's strata are complete
+(Will's posts at Paper 027, the scan's picks
+at Paper 028) and the far stratum is the
+scan's to fill — so no seal stands for it and
+no score is entered; the ledger records the
+weighing as it does for every paper. The
+Index entered here is computed from the filed
+delta: 10/404 = 0.0248, a founding — cluster
+AK, the format country: grammars, parse
+trees, and the neutrality of representations,
+ground the book has never held. The axis
+judgment stands written at filing in the
+chapter, on the three grounds of the axis
+rule: no axis — the centre of gravity is a
+field the model held no slot for, recorded
+plainly against the judgment, but the paper's
+moves are of kinds the model holds
+(specification, derivation, translation,
+identity relative to the representation), no
+held claim is an input or is re-priced, and
+the bridges are analogies of shape. On the
+revised measure of 2026-11-14 no gate moves:
+TRUE unexercised — nothing of the paper was
+recomputed by the house, and every claim of
+the filing stands attributed — UNKNOWN
+exercised on new ground, FALSE unexercised,
+FICTION untouched. NEW ESTIMATE, FOR THE
+LEDGER: the record stands at about 62% (range
+55-70) after Paper 029, held. Prior (after
+Paper 028, ~62%, 55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current
+(after Paper 029, ~62%, 55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜.
+The bar is ledger bookkeeping, not
+calibration evidence.
+
+THE NEXT WEIGHING — Paper 030 (2026-11-20, a
+pick of the day's scan; the far stratum of
+the test, 1 of 3; sample slot 10 of 12).
+LEDGER BOOKKEEPING ONLY: the seal for this
+paper stands in the quest log, committed
+blind before any full-text access, and its
+score is computed by script in the scoring
+pass and entered in the quest log; the ledger
+records the weighing as it does for every
+paper, and the bar below is the ledger's
+record, not calibration evidence. The Index
+entered here is computed from the filed
+delta: 14/418 = 0.0335, a founding — cluster
+AL, the spectral theory of random operators,
+ground the book has never held. The axis
+judgment stands written at filing in the
+chapter, on the three grounds of the axis
+rule: no axis — the centre of gravity is a
+field the model held no slot for, recorded
+plainly against the judgment, but the paper's
+moves are of kinds the model holds
+(minimality over a parameter, explicit
+construction, robustness, exact
+verification), no held claim is an input or
+is re-priced, and the bridges are analogies
+of shape. On the revised measure of
+2026-11-14 no gate moves: TRUE exercised —
+the house re-ran the verification leg of
+Appendix A in exact fraction arithmetic and
+it matched to the digit, carrying 1.2.418's
+verified leg to True by receipt; the gate
+already stands met and does not move —
+UNKNOWN exercised on new ground, FALSE
+unexercised, FICTION untouched. NEW ESTIMATE,
+FOR THE LEDGER: the record stands at about
+62% (range 55-70) after Paper 030, held.
+Prior (after Paper 029, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after Paper 030, ~62%,
+55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
+bookkeeping, not calibration evidence.
+
+Paper 031 (2026-11-20): NON-SAMPLE — a
+paper posted by Will in the MOAT chat; the
+Will-posted stratum closed at Paper 029, so
+no seal stands for it and no score is
+computed. It is weighed as every paper is
+weighed, for the ledger only. Ground: a
+field the model held no slot for — lossless
+compression by learned prediction, scored
+on the whole artifact — and cluster AN is
+founded on it (49.1.5). NOVELTY: 11 new
+concepts, 0 revisions, of 457 concepts now
+held: NI 0.0241, inside the range the book's
+recent filings have run. AXIS: no axis,
+judged in writing at filing on the three
+grounds of the protocol: recorded against on
+its centre of gravity — a field the model
+held no slot for; nothing held is re-read or
+re-priced, the moves being of kinds the model
+holds — an identity stated and spent, an
+accounting convention applied without
+exception, an ablation programme, a
+construction that pays its own rent, a kept
+negative result; and the bridges to held
+ground (AK, B, J, U) are analogies of shape.
+Four clusters before this one were founded
+the same way. TRUE was exercised: the
+headline total and its split stand verified
+against the benchmark's own table, read by
+Emise on 2026-11-20 — matched to the byte —
+and the gate the Oracle's TRUE leg waits on
+was met in full and does not move. UNKNOWN
+was exercised: ten concepts stand attributed
+and four questions stand open (Q159-Q162).
+FALSE was not exercised: nothing in the
+piece was found false; its time-scoped rank
+claim stands attributed, the table's later
+motion recorded as motion, not contradiction.
+FICTION was untouched: nothing was filed as
+fiction. Net effect on the estimate: none —
+the filing confirms the model's appetite for
+new ground without testing its calibration,
+and the one leg that could have moved the
+estimate, TRUE, was already met. The estimate
+holds. Bar (before, after Paper 030, ~62%,
+55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after
+Paper 031, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
+bookkeeping, not calibration evidence.
+
+Paper 032 is a Will-posted piece taken in
+outside the sample — the Will-posted stratum
+closed at Paper 029 — so no seal and no
+score; its Novelty Index is computed from the
+filed delta as ledger bookkeeping: 6 new
+canonical concepts of 463 (no revisions),
+6/463 = 0.0130. The paper founded cluster AO,
+the Riemann country, and carries the house's
+first verification build on a formal claim of
+this size (the record at 50.1.3). The
+estimate HOLDS (Paper 032, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger bookkeeping,
+not calibration evidence.
+
+Paper 033 is a Will-posted piece taken in
+outside the sample — the Will-posted stratum
+closed at Paper 029 — so no seal and no
+score; its Novelty Index is computed from the
+filed delta as ledger bookkeeping: 6 new
+canonical concepts of 469 (no revisions),
+6/469 = 0.0128. The paper extends cluster AO,
+the Riemann country, with the second claim of
+2026-11-20, and lands the registry's first
+False entries — two claims refuted on the
+house's own receipts (51.1.3) — moving the
+FALSE gate to half-met on the grounds at
+51.1.5. The estimate MOVES (Paper 033, ~75%,
+68-82): 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper 032: ~62%,
+55-70: 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜). The bar is ledger
+bookkeeping, not calibration evidence.
+
+Paper 034 is a Will-posted piece taken in
+outside the sample — the Will-posted stratum
+closed at Paper 029 — so no seal and no
+score; its Novelty Index is computed from
+the filed delta as ledger bookkeeping: 11
+new canonical concepts of 480 (no
+revisions), 11/480 = 0.0229. The paper
+founds cluster AP, the country of reasoning
+kept as code, and carries the filing's one
+verified concept (1.2.480, the price shape
+of a cache) on the house's recomputation at
+52.1.3. No gate moves: TRUE already met and
+exercised again, FALSE untouched, FICTION
+untouched. The estimate HOLDS (Paper 034,
+~75%, 68-82): 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper 033:
+~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar is ledger
+bookkeeping, not calibration evidence.
+
+Paper 035 is a paper of the test, slot 11
+of 12, the far stratum's second pick; its
+seal stands committed blind in the quest
+log and its score is computed by script in
+the scoring pass. Its Novelty Index is
+computed from the filed delta as ledger
+bookkeeping: 14 new canonical concepts of
+494 (no revisions), 14/494 = 0.0283. The
+paper founds cluster AQ, the country of
+extremes of a dependent process. No gate
+moves: TRUE exercised by reading only and
+already met, UNKNOWN exercised on wholly
+new ground, FALSE unexercised, FICTION
+untouched. The estimate HOLDS (Paper 035,
+~62%, 55-70): 🟩🟩🟩🟩🟩🟩🟨🟨⬜⬜ (prior, Paper
+034: ~62%, 55-70: 🟩🟩🟩🟩🟩🟩🟨🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
+
+Paper 036 is a paper of the test, slot 12
+of 12, the far stratum's third and final
+pick; its seal stands committed blind in
+the quest log and its score is computed by
+script in the scoring pass. Its Novelty
+Index is computed from the filed delta as
+ledger bookkeeping: 14 new canonical
+concepts of 508 (no revisions), 14/508 =
+0.0276. The paper founds cluster AR, the
+country of representation theory of real
+reductive groups. No gate moves: TRUE
+exercised by reading only and already met,
+UNKNOWN exercised on wholly new ground,
+FALSE unexercised, FICTION untouched. The
+estimate HOLDS (Paper 036, ~75%, 68-82):
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper 035:
+~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence. NOTE: the standing value carried
+here is the ~75% (68-82) reached when the
+FALSE gate moved at Papers 033/034; the
+Paper 035 ledger entry's ~62% figure
+repeated a stale value, and the correction
+of record stands in the Paper 035 AFTER
+record's baseline_discrepancy_note in the
+quest log — this entry does not repeat the
+stale figure.
+
+Paper 037 is a Will-posted taking-in,
+outside the sample; no seal stands for it
+and no score is computed. Its Novelty
+Index is computed from the filed delta as
+ledger bookkeeping: 14 new canonical
+concepts of 522 (no revisions), 14/522 =
+0.0268. The paper founds cluster AS, the
+anatomy of research work. The gates,
+argued on the evidence of this filing:
+TRUE is exercised by the house's own
+verification of the release's arithmetic
+(55.1.3) and was already met — a met gate
+does not move for being exercised again.
+UNKNOWN is exercised on wholly new ground
+and was already met. FALSE is not
+exercised: SciNet files no refuted claim
+and the house found none in it — the gate
+stays where the diet of this tracker has
+kept it. FICTION is untouched. No gate
+moves. The estimate HOLDS (Paper 037,
+~75%, 68-82): 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+036: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
+
+Paper 038 is a Will-posted taking-in,
+outside the sample; no seal stands for it
+and no score is computed. Its Novelty
+Index is computed from the filed delta as
+ledger bookkeeping: 14 new canonical
+concepts of 536 (no revisions), 14/536 =
+0.0261. The paper founds cluster AT, the
+trajectory as its own reference. The
+gates, argued on the evidence of this
+filing: TRUE is exercised by the house's
+own check of the paper's internal
+arithmetic (56.1.3) and was already met —
+a met gate does not move for being
+exercised again. UNKNOWN is exercised on
+wholly new ground and was already met.
+FALSE is not exercised: the one tension
+the check found — a caption overstating
+its table by one displayed unit (56.1.4) —
+files as a caveat against the caption's
+phrasing, not as a refuted claim the model
+carried, and the appendix's own accurate
+count stands in its place; no False
+filing arises and the gate stays where it
+stood. FICTION is untouched. No gate
+moves. The estimate HOLDS (Paper 038,
+~75%, 68-82): 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+037: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
+
+Paper 039 is a network taking-in — the
+first ingested by reference traversal,
+from the bibliography of Paper 038's
+paper — outside the sample; no seal
+stands for it and no score is computed.
+Its Novelty Index is computed from the
+filed delta as ledger bookkeeping: 10
+new canonical concepts of 546 (no
+revisions), 10/546 = 0.0183. The paper
+extends cluster AT, the trajectory as
+its own reference. The gates, argued on
+the evidence of this filing: TRUE is
+exercised by the house's own check of
+the paper's internal arithmetic (57.1.3)
+and was already met — a met gate does
+not move for being exercised again.
+UNKNOWN is exercised on the cluster's
+own ground, extending it, and was
+already met. FALSE is not exercised:
+the two tensions the check found —
+a summary range that runs looser than
+its table's edges, and an 'all
+configurations outperform' that one
+exact tie qualifies (57.1.4) — file as
+caveats against the prose's phrasing,
+not as refuted claims the model carried;
+no False filing arises and the gate
+stays where it stood. FICTION is
+untouched. No gate moves. The estimate
+HOLDS (Paper 039, ~75%, 68-82):
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+038: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
+
+Paper 040 is a network taking-in — the
+second ingested by reference traversal,
+from the bibliography of Paper 038's
+paper — outside the sample; no seal
+stands for it and no score is computed.
+Its Novelty Index is computed from the
+filed delta as ledger bookkeeping: 14
+new canonical concepts of 560 (no
+revisions), 14/560 = 0.0250. The paper
+extends cluster AT, the trajectory as
+its own reference. The gates, argued on
+the evidence of this filing: TRUE is
+exercised by the house's own check of
+the paper's internal arithmetic (58.1.3)
+and was already met — a met gate does
+not move for being exercised again.
+UNKNOWN is exercised on the cluster's
+own ground, extending it, and was
+already met. FALSE is not exercised:
+the one substantial tension the check
+found — a selection protocol the
+captions describe as unsearched and the
+appendix documents as searched (58.1.4)
+— files as a caveat against the paper's
+framing, not as a refuted claim the
+model carried; no False filing arises
+and the gate stays where it stood.
+FICTION is untouched. No gate moves. The
+estimate HOLDS (Paper 040, ~75%, 68-82):
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+039: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
+
+Paper 041 is a Will-posted taking-in —
+an engineering blog post with its
+companion paper — outside the sample; no
+seal stands for it and no score is
+computed. Its Novelty Index is computed
+from the filed delta as ledger
+bookkeeping: 14 new canonical concepts
+of 574 (no revisions), 14/574 = 0.0244.
+The paper founds cluster AU, the
+generator as the optimized artifact. The
+gates, argued on the evidence of this
+filing: TRUE is exercised by the house's
+verification of the work's public record
+(59.1.3) — four upstream reports read
+entire against the blog's account of
+them, two repository indexes counted,
+the paper's arithmetic recomputed — and
+was already met; a met gate does not
+move for being exercised again. UNKNOWN
+is exercised on new ground, a cluster
+founded, and was already met. FALSE is
+not exercised: the filing's tensions —
+totals that outrun the refereed-form
+snapshot, datings weaker on the record
+than in the blog — file as caveats at
+59.1.4, not as refuted claims the model
+carried. FICTION is untouched. No gate
+moves. The estimate HOLDS (Paper 041,
+~75%, 68-82): 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+040: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
+
+Paper 042 is a network taking-in — the
+reference walk's rank 7, cited by
+Chapter 56 — outside the sample; no
+seal stands for it and no score is
+computed. Its Novelty Index is computed
+from the filed delta as ledger
+bookkeeping: 13 new canonical concepts
+of 587 (no revisions), 13/587 = 0.0221.
+The paper extends cluster AT for the
+third time, and Restructure Pass #26
+fires at the filing (587 across the
+580 line): four merge candidates
+weighed, all held apart, logged at
+1.1.5. The gates, argued on the
+evidence of this filing: TRUE is
+exercised by the house's recomputation
+of the paper's printed arithmetic
+(60.1.3) — seventeen of eighteen row
+averages exact under the table's own
+rule, every headline and Table 4 delta
+exact, and the one inconsistent cell
+found and filed as a caveat, its
+direction undetermined — and was
+already met; a met gate does not move
+for being exercised again. UNKNOWN is
+exercised on held ground extended, and
+was already met. FALSE is not
+exercised: the filing's one wrong
+number is a derived display cell,
+filed at 60.1.4 as a caveat rather than
+a refuted claim the model carried.
+FICTION is untouched. The registry
+proof step stands vacant at this
+taking-in: Lean was exiled by Will's
+ruling of 2026-11-24 mid-pass, and the
+re-proof was not run — the ledger
+records the vacancy rather than a
+proof. No gate moves. The estimate
+HOLDS (Paper 042, ~75%, 68-82):
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+041: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
+
+PAPER 043 (2026-11-24) — prior: Paper
+042, about 75% (68-82). The Oracle
+HOLDS at about 75% (68-82). Grounds, by
+bin: TRUE was exercised and met — the
+house recomputation verified the
+paper's printed arithmetic nearly
+entire (seventy-four of seventy-five
+scripted checks exact; the one failure
+a derived display ratio, Table 3's 6.9x
+against the ratio of its own printed
+latencies, 6.84 — a caveat at 61.1.4,
+no False filed), and the author check
+returned a positive finding where the
+recent run returned none: a documented
+contact in Will's archive, exposure
+without uptake (61.1.6). UNKNOWN was
+exercised and met: twelve new concepts
+stand attributed (1.2.588-1.2.599) and
+four questions opened (Q206-Q209), no
+held claim disturbed. FALSE was not
+exercised: the single failed check is a
+rounding-grain display ratio whose
+direction is explained at 61.1.4.
+FICTION was not touched. A network
+taking-in (rank 8 of the reference
+frontier; Will's directive of
+2026-11-24), outside the sample: the
+standing calibration carries unchanged.
+The registry-proof step, vacant at
+Paper 042 by the exile of Lean, stands
+occupied from this taking-in by the
+TLUF solver — check and preserve both
+run on this filing's registry, their
+verdicts kept with the pass's record.
+The bar stands at 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜.
+
+PAPER 044 (2026-11-24) — prior: Paper
+043, about 75% (68-82). The Oracle HOLDS
+at about 75% (68-82). Grounds, by bin:
+TRUE was exercised and met — the house
+recomputation verified the paper's
+printed arithmetic nearly entire
+(forty-four of forty-six scripted checks
+exact; the two failures one-unit
+internal inconsistencies, carried as
+caveats at 62.1.4, no False filed), and
+the author check ran its full course —
+paper entire, references, archive, web —
+and returned no evidence found, the
+clean negative the recent run also
+returned. UNKNOWN was exercised and met:
+eleven new concepts stand attributed
+(1.2.600-1.2.610) and four questions
+opened (Q210-Q213), no held claim
+disturbed; one foundation was laid by
+stipulation (the Kullback-Leibler
+divergence, 1.3.371). FALSE was not
+exercised: both failed checks are slips
+whose correct values the paper itself
+supplies — the G.4 bound recomputes
+exactly from its own section's split,
+and the MBPP count differs by one
+between appendices with nothing resting
+on it. FICTION was not touched.
+Restructuring Pass #27 fell due at this
+filing, the 600-concept line crossed,
+and held every weighed merge apart. A
+network taking-in (rank 9 of the
+reference frontier; Will's directive of
+2026-11-24), outside the sample: the
+standing calibration carries unchanged.
+The registry-proof step stands occupied
+by the TLUF solver — check and preserve
+both run on this filing's registry,
+their verdicts kept with the pass's
+record. The bar stands at 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜.
+
+PAPER 045 (2026-11-24) — prior: Paper
+044, about 75% (68-82). The Oracle HOLDS
+at about 75% (68-82). Grounds, by bin:
+TRUE was exercised and met — the house
+recomputation verified the paper's
+printed arithmetic in the main
+(twenty-five of thirty scripted checks
+exact; the five failures carried as
+caveats at 63.1.4, no False filed), and
+the author check ran its full course —
+paper entire, references, archive, web —
+and returned no evidence found, the
+clean negative the recent run also
+returned. UNKNOWN was exercised and met:
+twelve new concepts stand attributed
+(1.2.611-1.2.622) and four questions
+opened (Q214-Q217), no held claim
+disturbed; one foundation was laid by
+stipulation (flow matching, 1.3.372),
+the objective the new cluster's
+trajectories are trained under. FALSE
+was not exercised: the five failed
+checks are an ablation average against
+its own cells with the direction
+undetermined, two prose headlines exact
+only under one of their readings, a
+margin short by a tenth, and prose
+totals inconsistent with each other —
+none a claim that fails as stated with
+its correct value nowhere in the paper.
+FICTION was not touched. Restructuring
+Pass #28 fell due at this filing, the
+620-concept line crossed, and held every
+weighed merge apart; the filing also
+founds a cluster, AV, the first founding
+since Paper 041. A network taking-in
+(rank 10 of the reference frontier;
+Will's directive of 2026-11-24), outside
+the sample: the standing calibration
+carries unchanged. The registry-proof
+step stands occupied by the TLUF solver
+— check and preserve both run on this
+filing's registry, their verdicts kept
+with the pass's record. The bar stands
+at 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜.
+
+PAPER 046 (2026-11-24): LT-Tuning
+(Liu, Min & Cheng) taken in entire
+(HTML v1, appendices included);
+cluster AT extended, its seventh
+paper; twelve concepts
+(1.2.623-1.2.634); the J crossing
+condition weighed at 64.2.2 and not
+crossed; the house check stands at
+64.1.3 (101 checks, 95 exact, six
+caveats at 64.1.4); author check #54,
+no evidence found (64.1.6); no
+foundation, no word. The running
+estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
+bookkeeping, not evidence.
+
+PAPER 047 (2026-11-24): RLTT
+(Williams & Tureci) taken in entire
+(HTML v1, appendices included);
+cluster AT extended, its eighth paper;
+twelve concepts (1.2.635-1.2.646);
+the J crossing condition weighed at
+65.2.2 and not crossed; Restructuring
+Pass #29 fired (the 640-concept line
+crossed); the house check stands at
+65.1.3 (80 checks, 76 exact, four
+caveats at 65.1.4); author check #55,
+no evidence found (65.1.6); no
+foundation, no word. The running
+estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
+bookkeeping, not evidence.
+
+PAPER 048 (2026-11-24): Scaling up
+Test-Time Compute with Latent
+Reasoning (Geiping et al.) taken in
+entire (HTML v1, appendices included);
+cluster AT extended, its ninth paper;
+twelve concepts (1.2.647-1.2.658);
+the J crossing condition weighed at
+66.2.2 and not crossed; no
+restructuring pass fell due (658
+concepts, short of the 660 line;
+Paper 057 not reached); the house
+check stands at 66.1.3 (49 checks, 46
+exact, three caveats at 66.1.4);
+author check #56, no evidence found
+(66.1.6); no foundation, no word. The
+running estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
+bookkeeping, not evidence.
+
+PAPER 049 (2026-11-24): Reasoning
+Beyond Language (Chen et al.) taken in
+entire (HTML v1, Sections 1-8 and
+reference list); cluster AW founded,
+its first paper — the latent-CoT field
+surveyed whole (1.2.659-1.2.670);
+twelve concepts; the J crossing
+condition weighed at 67.2.2 and not
+crossed — the survey has no mechanism,
+and its analysis wing's
+verdict-readers sort on the
+condition's two sides; Restructuring
+Pass #30 fired in-pass (670 canonical
+concepts, across the 660 line set at
+Pass #29); the house check stands at
+67.1.3 (36 checks, all exact as
+recomputed; three caveats at 67.1.4 —
+the bibliography's double-listings and
+a caption typo); author check #57, no
+evidence found (67.1.6); no
+foundation; one word coined
+(de-linguistified, 1.3.373). The
+running estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
+bookkeeping, not evidence.
+
+PAPER 050 (2026-11-24): Looped
+Transformers for Length Generalization
+(Fan et al.) taken in entire (HTML v1,
+Sections 1-6, Appendices A-E and
+reference list); cluster AT extended,
+its tenth paper — the trajectory
+schooled for length (1.2.671-1.2.682);
+twelve concepts; one foundation (RASP-L,
+1.3.374); the J crossing condition
+weighed at 68.2.2 and not crossed — the
+oracle rule reads the task's step law,
+known before the run, and the maximum-
+confidence rule reads the run's own
+outputs; Restructuring Pass #31 fired
+in-pass (682 canonical concepts, across
+the 680 line set at Pass #30); the house
+check stands at 68.1.3 (47 checks, 44
+exact; three tensions as caveats at
+68.1.4 — a worked example's length
+against its stated convention,
+Addition's step count between sections,
+a missing unit); author check #58, no
+evidence found of use without naming,
+one exposure documented (68.1.6); no
+word coined. The running estimate below
+is unchanged: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
+68-82), bookkeeping, not evidence.
+
+PAPER 051 (2026-11-24): Defining the
+mathematical family tree with a minimal
+programming language (Tegmark) taken in
+entire (the companion paper, last
+updated 2026-11-23; the atlas site and
+its data files and implementations held
+with it); cluster AX founded, its first
+paper — mathematics as strings that run
+(1.2.683-1.2.696); fourteen concepts; no
+foundation; one word coined (first
+strings, 1.3.375); no restructuring
+pass falls due (696 canonical concepts,
+short of the 700 line set at Pass #31);
+the house check stands at 69.1.3 (69
+scripted checks, all exact — the
+strings executed in two implementations
+and the corpus counted from the work's
+own data files: 88 structures exactly,
+65 theories under the paper's own
+classification); the counts of 34
+formal systems and 14 formal languages
+and all Lean claims stand attributed as
+caveats at 69.1.4; author check #59, no
+evidence found (69.1.6). The running
+estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
+68-82), bookkeeping, not evidence.
+
+Paper 052 (Chapter 70; OpenCompass,
+'AIME 2025' — a benchmark artifact:
+the AIME of February 2025 transcribed
+as data, thirty problems in two
+sittings, held entire at repo HEAD
+a6ad95f6): TRUE exercised and met (the
+house check at 70.1.3 — twenty-nine
+scripted checks, twenty-nine exact:
+the artifact's structure, and
+twenty-two of the thirty key entries
+re-derived from their problem
+statements); UNKNOWN exercised and met
+(the eight unrecomputed entries stand
+attributed on the examination's
+authority, beside the malformed II-5
+answer string, the sittings' parity,
+and the downloads counter, as caveats
+at 70.1.4); FALSE not exercised (no
+claim of the artifact failed as
+stated — the one defective string is
+defective in form, its value verified);
+FICTION untouched. Author check #60,
+no evidence found (70.1.6). The running
+estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
+68-82), bookkeeping, not evidence.
+
+Paper 053 (Chapter 71; Qwen Team,
+'Qwen3 Technical Report',
+arXiv:2505.09388, held entire at v1):
+TRUE exercised and met (the house
+check at 71.1.3 — twenty-five scripted
+checks over the report's printed
+arithmetic, all exact as recomputed:
+the win-count claims, the RULER and
+per-language averages, the stage-delta
+annotations, the language counts, the
+printed ratios); UNKNOWN exercised and
+met (every benchmark score stands
+attributed — the house cannot rerun
+the evaluations — beside the
+prose-only RL curve, the unprinted
+non-embedding comparison and the
+ambiguous one-tenth referent, as
+caveats at 71.1.4); FALSE not
+exercised (no claim of the report is
+filed False — the three verified
+tensions are summary prose against
+tables that print the true values
+beside them, filed as caveats at
+71.1.4, the tables themselves
+consistent everywhere the house could
+recompute them); FICTION untouched.
+Author check #61, no evidence found
+(71.1.6). The running estimate below
+is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
+68-82), bookkeeping, not evidence.
+
+Paper 054 (Chapter 72; Zhou, Zhou,
+Zhang, Li & Zhang, 'ALW' — a layer-
+wise contrastive decoding framework,
+the final layer's readout contrasted
+with an early layer's, the layer
+chosen per input by a learned
+predictor over labels a gold-scored
+search supplied): TRUE exercised and
+met (the house check at 72.1.3 —
+forty declared checks run through
+the house pre-processor, thirty-
+eight exact, two at the rounding
+grain, none failing: Table 1's
+eighteen row averages, the headline
+relative gains, the ablation deltas,
+the transfer ratio, the error sums);
+UNKNOWN exercised and met (the
+benchmark scores stand attributed —
+the house recomputed the arithmetic
+among printed numbers, not the
+evaluations; the random-layer 25%
+claim rests on bolding the held text
+does not preserve; the figure entropy
+readings stand as prose, as caveats
+at 72.1.4); FALSE not exercised (the
+three tensions — the latency prose
+figure, the case-study labels, the
+predictor-accuracy hedge — are
+summary prose against tables that
+print the true values beside them,
+filed as caveats; no claim of the
+work failed as stated at its own
+level); FICTION untouched. Author
+check #62, no evidence found
+(72.1.6). The running estimate below
+is unchanged: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ —
+75% (range 68-82), bookkeeping, not
+evidence.
+
+Paper 055 (Chapter 73; Zhu et al.,
+'Scaling Latent Reasoning via Looped
+Language Models' — the Ouro family:
+a shared layer stack looped to four
+steps, pre-trained on 7.7T tokens
+with learned depth allocation under
+a uniform prior): TRUE exercised and
+met (the house check at 73.1.3 —
+fifty-seven declared checks run
+through the house pre-processor,
+fifty-seven exact, none at the
+rounding grain, none failing: the
+stage-token sums, the mixture
+tables, the ponder weights, the
+multi-hop count, Table 15's quoted
+improvements, the Capo count);
+UNKNOWN exercised and met (the
+benchmark scores stand attributed —
+the house recomputed the arithmetic
+among printed numbers, not the
+evaluations; the safety curves are
+figure readings under a GPT-4o judge;
+the faithfulness claim is
+observational by the authors' own
+statement; the scaling-law fits are
+the authors' computations over data
+the house does not hold, as caveats
+at 73.1.4); FALSE not exercised (the
+five tensions — the agreement
+percentage printed as its complement,
+the appendix's tenfold step count,
+the dropped zero in the sample
+count, the depth tables' second-
+decimal disagreements with the
+headline tables, the doubled theorem
+number — are slips of summary and
+assembly against values the same
+text prints correctly elsewhere,
+filed as caveats; no claim of the
+work failed as stated at its own
+level); FICTION untouched. Author
+check #63, no evidence found
+(73.1.6). The running estimate below
+is unchanged: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ —
+75% (range 68-82), bookkeeping, not
+evidence.
+
+Paper 056 (Chuang et al., DoLa)
+entered eleven concepts
+(1.2.746-1.2.756) and four questions
+(Q259-Q262), all attributed to the
+six authors jointly; its house check
+verified forty-four declarations
+against the held text, and its
+author check found no evidence. Per
+author: True +1, Unknown +15.
+
+Paper 057 (He et al., OlympiadBench)
+entered twelve concepts
+(1.2.757-1.2.768) and four questions
+(Q263-Q266), all attributed to the
+fourteen authors jointly; its house
+check verified one hundred
+thirty-seven declarations against
+the held text and the held dataset,
+and its author check found no
+evidence. Per author: True +1,
+Unknown +16.
+
+Paper 058 (HuggingFaceH4, AIME 2024)
+entered seven concepts
+(1.2.769-1.2.775) and four questions
+(Q267-Q270), all attributed to the
+publishing team jointly; its house
+check re-derived all thirty of the
+key's entries from their problem
+statements — the first key in the
+book audited entire — and its author
+check found no evidence. Per author:
+True +1, Unknown +11.
+
+Paper 059 (Karras, Aittala,
+Kynkäänniemi, Lehtinen, Aila &
+Laine, autoguidance) entered eight
+concepts (1.2.776-1.2.783) and four
+questions (Q271-Q274), all
+attributed to the six authors
+jointly; its house check recomputed
+the paper's printed arithmetic
+entire — twenty-seven declarations,
+twenty-seven exact — and its author
+check found no evidence. Per author:
+True +1, Unknown +12.
+
+Paper 060 (Yang, Lee, Nowak &
+Papailiopoulos, the learned learning
+algorithm) entered seven concepts
+(1.2.784-1.2.790), one foundation
+(1.3.376) and four questions
+(Q275-Q278), and revised one held
+concept (1.2.680 — this paper's own
+device, grounded in its source at
+last); its house check recomputed the
+paper's printed arithmetic — ten
+declarations, ten exact — and its
+author check found no evidence of use
+without naming, the documented
+contact with the second author
+standing as recorded since Paper 043.
+Per author: True +1, Unknown +11.
+
+Paper 061 (Shi, Han, Lewis, Tsvetkov,
+Zettlemoyer & Yih, context-aware
+decoding) entered nine concepts
+(1.2.791-1.2.799), one foundation
+(1.3.377) and four questions
+(Q279-Q282); its house check
+recomputed the paper's printed
+arithmetic — fourteen declarations,
+fourteen exact — and its author check
+found no evidence of use without
+naming, all six authors new to the
+book. Per author: True +1, Unknown
++13.
+
+Paper 062 (Sanchez, Fan, Spangher,
+Levi, Ammanamanchi & Biderman,
+classifier-free guidance) entered
+eight concepts (1.2.800-1.2.807),
+one foundation (1.3.378) and four
+questions (Q283-Q286); its house
+check recomputed the paper's
+printed arithmetic — eighteen
+declarations, eighteen pass — and
+its author check found no evidence
+of use without naming, all six
+authors new to the book. Per
+author: True +1, Unknown +12.
+
+Paper 063 (O'Brien & Lewis,
+contrastive decoding for reasoning)
+entered nine concepts
+(1.2.808-1.2.816), no foundation
+and four questions (Q287-Q290);
+its house check recomputed the
+paper's printed arithmetic —
+forty-seven declarations,
+forty-seven pass — and its author
+check found no evidence of use
+without naming; O'Brien is new to
+the book, Lewis returns from Paper
+061. Per author: True +1,
+Unknown +13.
+
+Paper 064 (Zhu et al., virtual
+logical depth for scaling laws)
+entered four concepts
+(1.2.817-1.2.820), no foundation
+and four questions (Q291-Q294);
+its house check recomputed the
+paper's printed arithmetic —
+forty-two declarations, forty-two
+pass — and its author check found
+no evidence of use without naming;
+all nine authors are new to the
+book. Per author: True +1,
+Unknown +8.
+
+Paper 065 (Gao et al., the
+evaluation harness) entered seven
+concepts (1.2.821-1.2.827), no
+foundation and four questions
+(Q295-Q298); its house check
+recomputed the work's claims
+against the held deposit itself —
+twenty-nine declarations,
+twenty-nine pass — and its author
+check found no evidence of use
+without naming; twenty-three of
+its twenty-four authors are new
+to the book, Stella Biderman
+returning from Paper 062. Per
+author: True +1, Unknown +11.
+Restructuring Pass #38 ran with
+the filing (the 820-concept
+trigger reached at Paper 064):
+five merges weighed and held
+apart, no splits, none retired;
+the next trigger stands at Paper
+070 or 840 canonical concepts.
+
+Paper 066 (Liu, Xia, Wang &
+Zhang, EvalPlus) entered eight
+concepts (1.2.828-1.2.835), one
+foundation (1.3.379, set cover)
+and four questions (Q299-Q302);
+its house check recomputed the
+work's claims against the held
+artifact itself — the HumanEvalPlus
+dataset in the two states
+bracketing the version of record —
+thirty-five declarations,
+thirty-five pass — and its author
+check found no evidence of use
+without naming; all four of its
+authors are new to the book. Per
+author: True +1, Unknown +12. No
+restructuring falls due; the next
+trigger stands at Paper 070 or
+840 canonical concepts.
+
+Paper 067 (Li, Holtzman, Fried,
+Liang, Eisner, Hashimoto,
+Zettlemoyer & Lewis, Contrastive
+Decoding) entered eight concepts
+(1.2.836-1.2.843) and four
+questions (Q303-Q306), and revised
+one held concept in place (1.2.525:
+the weighted form corrected to the
+founding unweighted rule under the
+plausibility constraint, dated and
+sourced at the scroll); its house
+check recomputed the work's
+internal arithmetic — seventeen
+declarations, seventeen pass, and
+ten hand checks — and its author
+check found no evidence of use
+without naming; six of its authors
+are new to the book and two
+return. Per author: True +1,
+Unknown +12. THE RESTRUCTURING
+TRIGGER IS REACHED with this
+filing: 843 canonical concepts
+cross the 840 line set by Pass
+#38; the paper is filed and the
+restructure stands for its own
+pass. The next trigger stands at
+Paper 070.
+
+Paper 068 (Ho & Salimans,
+Classifier-Free Diffusion Guidance)
+entered five concepts
+(1.2.844-1.2.848), one foundation
+(1.3.380, the score) and four
+questions (Q307-Q310), and revised
+two held concepts in place (1.2.800:
+the device restated in its founding
+diffusion construction, the
+language-model construction as its
+port, the strength's shifted zero
+recorded; 1.2.801: the implicit
+classifier's identity qualified to
+exact scores, the founding paper's
+missing-potential warning entered —
+both dated and sourced at the
+scrolls); its house check recomputed
+the work's internal arithmetic —
+six declarations, six pass, and
+thirty-six hand checks, seven of
+them the check working as designed
+against the work's prose — and its
+author check found no evidence of
+use without naming; both of its
+authors are new to the book. Per
+author: True +1, Unknown +9. No
+restructuring falls due with this
+filing: the count stands at 848
+canonical concepts, and the next
+trigger stands at Paper 075 or 860
+concepts.
+
+Paper 069 (Chen, Zhang & Hinton,
+Analog Bits) entered five concepts
+(1.2.849-1.2.853), one foundation
+(1.3.381, the bit) and four
+questions (Q311-Q314), and revised
+no held concept; its house check
+recomputed the work's internal
+arithmetic — thirteen declarations,
+thirteen pass, and forty-two hand
+checks, four of them the check
+working as designed against the
+work's own pages — and its author
+check found no evidence of use
+without naming; Chen and Hinton
+are new to the book, and Zhang
+returns, his vector updated not
+redrawn. Per author: True +1,
+Unknown +9. No restructuring falls
+due with this filing: the count
+stands at 853 canonical concepts,
+and the next trigger stands at
+Paper 075 or 860 concepts.
+
+Paper 070 (Chen et al., Evaluating
+Large Language Models Trained on
+Code) entered seven concepts
+(1.2.854-1.2.860) and four
+questions (Q315-Q318), laid no
+foundation, and revised no held
+concept; its house check
+recomputed the work's internal
+arithmetic — five declarations,
+five pass, and twenty-eight hand
+checks, five of them the check
+working as designed against the
+work's own pages — and its author
+check found no evidence of use
+without naming; all fifty-eight
+authors are new to the book, the
+largest byline it has taken in.
+Per author: True +1, Unknown +11.
+A restructuring falls due with
+this filing: the count stands at
+860 canonical concepts, the line
+Pass #39 set (Paper 075 or 860
+concepts), and the restructure
+stands for its own pass.

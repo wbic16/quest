@@ -1,0 +1,87 @@
+# 73.1.2 — State machines
+
+M1, the two-stage gate-training
+machine [stated]: the life of the
+exit gates. In Stage I the gates and
+the language model train JOINTLY
+under the expected loss minus beta
+times the entropy of the exit
+distribution, the uniform prior
+(1.2.735) holding the distribution
+BROAD — every depth explored, none
+favoured. In Stage II the language
+model is FROZEN in effect and the
+gates train ALONE, their targets
+computed from the model's own
+detached per-step losses: the
+distribution SHARPENS onto the steps
+where another loop measurably helps
+(1.2.738). The deployed gate is the
+Stage-II state of a distribution
+Stage I kept honest. NAMED GAPS: no
+transition back — a gate sharpened
+wrong is never re-broadened, and the
+machine has no state in which Stage
+II's targets are audited; and the
+targets are the model's own losses,
+so a step the model cannot improve
+and a step it need not take present
+identically to the gate. Home:
+73.1.2; concepts 1.2.735, 1.2.736,
+1.2.738. [stated]
+
+M2, the staged pipeline with its
+stability governor [stated]: the
+family's making. A common trunk runs
+WARMUP into a first STABLE phase —
+3T tokens at eight recurrent steps —
+where INSTABILITY presents (loss
+spikes, gradient oscillation); the
+governor answers by hand: steps CUT
+to four, batch RAISED from 4M to 8M
+tokens, the KL coefficient HALVED
+(0.1 to 0.05). The trunk SPLITS —
+one branch KEPT at 24 layers, one
+UPCYCLED to 48 (1.2.744) — and each
+branch runs the same remaining line:
+a second STABLE phase (3T), CT
+ANNEALING (1.4T), LONGCT (20B) and
+MID-TRAINING (300B), before SFT
+makes the Thinking variants. NAMED
+GAPS: the governor is the authors'
+hand, not a mechanism — instability
+is detected by observation ('we
+observed'), with no threshold state
+that fires the response; and the
+eight-step configuration the governor
+retired is never revisited at the
+larger size, where the instability
+might not have followed. Home:
+73.1.2; concepts 1.2.733, 1.2.744.
+[stated]
+
+M3, the inference depth machine
+[stated]: one token's passage through
+the deployed model. The token ENTERS
+the loop; at each step the gate READS
+the hidden state and the CDF
+ACCUMULATES (1.2.736); the token
+EXITS at the first step where the
+accumulated mass reaches the
+threshold q (1.2.737), or FALLS BACK
+to the maximum step if it never
+does. In decoding, the token's past
+is served from the LAST step's KV
+cache alone (1.2.745) — the earlier
+steps' caches are DISCARDED, at a
+quarter of the naive memory. NAMED
+GAPS: the threshold is set outside
+the machine, per deployment, and no
+state records what a different q
+would have bought on the same input;
+and the discarded caches are
+unrecoverable within the run — a
+token that exited early cannot be
+deepened afterwards, only recomputed.
+Home: 73.1.2; concepts 1.2.736,
+1.2.737, 1.2.745. [stated]

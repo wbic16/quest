@@ -1,0 +1,18 @@
+Concept: early-loop competence. Paper
+047's loop-level finding: a policy
+trained with trajectory-level credit
+(1.2.637) is more accurate than the
+terminal-only policy at every loop
+count evaluated, and the margin is
+already large at one and two loops —
+the early members of the trajectory
+(1.2.636) have themselves been trained,
+not merely traversed on the way to the
+terminal state. Competence is
+distributed along the trajectory
+instead of concentrated at its end,
+which is what makes the policy robust
+when the loop budget is cut at
+inference. Builds on 1.2.636 and
+1.2.637. Source: Paper 047, Appendix
+A.6.

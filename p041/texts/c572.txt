@@ -1,0 +1,27 @@
+Concept: constant folding through a
+narrower type. A defect class in provers
+and analyzers: the front end reads
+source constants into an internal type
+narrower than the source's — QED, a
+prover of SQL query equivalence, reads
+every decimal constant as a 32-bit float
+— so distinct constants that round to
+the same internal value become
+indistinguishable to the reasoning
+downstream, and the prover certifies
+equivalences that are false: 0.1 and
+0.100000001, different in the
+DECIMAL(20,10) column they are compared
+against, are one float32, and the
+queries over them are pronounced
+provably equivalent. The unsoundness is
+silent and total within its grain: no
+proof step is wrong; the loss happened
+before reasoning began, at the reading.
+The class generalizes wherever a checker
+parses its subject's literals into a
+lossy representation — the proof is only
+ever about the representation. Source:
+Paper 041 (blog; the QED report is named
+there, qed-solver/prover issue 13, and
+was not read by the house).

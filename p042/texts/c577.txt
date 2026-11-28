@@ -1,0 +1,19 @@
+Concept: cross-loop parallelism (CLP).
+The offset mechanism of the parallel
+loop Transformer (1.2.576): before loop
+r >= 2, the loop's input is rebuilt as
+B^(r) = Embed(x) + shift(h^(r-1)) — the
+token embeddings plus the previous
+loop's hidden states right-shifted by
+one position (the paper's Equation 2).
+Token i at loop r therefore receives
+its neighbour i-1's previous state
+rather than its own, and the direct
+same-token dependency between loops is
+gone: loop r of token i can be computed
+concurrently with loop r+1 of token
+i-1 inside a single forward pass. The
+parallelism is bought with a per-token
+positional mismatch at every loop
+boundary, priced at 1.2.582. Source:
+Paper 042 (Section 2.2).

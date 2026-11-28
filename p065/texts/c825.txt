@@ -1,0 +1,39 @@
+# 1.2.825 — the seeded few-shot draw
+
+How the examples before the
+question are chosen (Gao et al.,
+Paper 065): a task's few-shot
+context is drawn from its fewshot
+split by a sampler whose randomness
+is a constant of the code —
+random.Random(1234) in the task's
+context builder, and the evaluator
+seeding its generators (0, 1234,
+1234) before any run. The draw is
+therefore not a property of the
+run but of the task: the same
+task, the same number of shots,
+the same examples, in the same
+order, for every model and every
+laboratory. The concept's claim is
+that a few-shot score names a
+(model, task, draw) triple, and
+the harness makes the third member
+a fixed one so the first two can
+be compared. Its limit is the
+same fact read from the other
+side: one draw, however fairly
+fixed, is still one draw — the
+machine carries no state that
+prices how much of a score is the
+draw's luck, and a task whose
+examples happen to flatter or
+mislead will do so identically
+for everyone, invisibly. The
+book's examinations fix their
+tables entire (cluster AY); this
+device is the prompt-side form of
+the same discipline — the context
+fixed as the table is fixed, so
+that what varies is only the
+candidate. (Paper 065, Chapter 83.)

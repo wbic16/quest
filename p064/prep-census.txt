@@ -1,0 +1,25 @@
+file: /home/wbic16/p064-paper.txt
+  bytes: 67674
+  sha256: 6c1e39b671ae5c0a6be031f03beeefe314201b6dab86bc872c7eacee45894a63
+  lines: 1554
+  kind: text
+  sections:
+    L64: 1. Knowledge capacity vs. parameters. At a fixed parameter count, VLD leaves knowledge capacity nearly unchanged (with only minor variance), while across models knowledge capacity scales with the number of parameters;
+    L65: 2. Reasoning vs. reuse. Properly implemented VLD substantially improves reasoning ability without increasing parameter count, decoupling reasoning from sheer model size. This provides a new possibility for scaling besides the current token-wise test-time scaling used by most reasoning models.
+    L66: 3. Robustness and generality. The trend of improved reasoning persist across architectures and configurations (e.g., different reuse schedules and step counts), indicating that VLD captures a general scaling behavior.
+    L73: 1 Introduction
+    L94: 2 Related Work
+    L104: 3 Virtual Logical Depth
+    L116: 3.1 Measurement of Knowledge Capacity
+    L149: 3.2 Measurement of Reasoning Capability
+    L153: 3.2.1 Synthetic Data
+    L168: 3.2.2 Real-World Data Evaluation
+    L174: 4 Experiments
+    L190: 4.1 Knowledge Capacity Experiments
+    L403: 4.2 Reasoning Capability Experiments
+    L407: 4.2.1 Pretraining Setting
+    L417: 4.2.2 Post-Training Setting
+    L432: 4.3 Experiment Results and Findings
+    L455: 5 Conclusion
+    L1324: 8 GPUs
+  numbers: 205 distinct literals

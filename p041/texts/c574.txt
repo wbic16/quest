@@ -1,0 +1,24 @@
+Concept: the closed-loop campaign.
+Agentic testing with the human outside
+the loop: an agent controller (the
+paper's ephyra-agent) is given a system,
+a fixed budget and a short description,
+and itself writes the harness and the
+generators, runs the optimization loop
+(1.2.564), and triages, deduplicates and
+writes up what it finds — the blog's
+form of the same point: the engineer can
+choose to remain entirely outside while
+the agent selects new regions and
+features to cover. Its contrast is the
+open loop, an interactive session where
+a human steers the generator's growth.
+The paper's closed loop ran five systems
+in parallel for about eight hours at a
+$100 budget each — $330 all-in by its
+Table 1 — and the accounting, setup and
+triage and write-up priced separately,
+is part of the concept: autonomy here is
+a budgeted, costed mode of testing, not
+a demonstration. Source: Paper 041
+(blog; companion paper, Section 4.2).

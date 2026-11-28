@@ -1,0 +1,15 @@
+# Paper 070 house check (harness leg) — Chen et al.,
+# 'Evaluating Large Language Models Trained on Code',
+# arXiv:2107.03374v2. Table shapes in the extraction (rows,
+# header included): the held HTML holds five tables; the
+# arm emptied every cell on this dialect (backlog #5), so
+# the declarations assert shapes only, and the numeric
+# census runs entire as named hand work against the held
+# text (verify_tables.py). Index 1 is the work's Table 1
+# (header + 14 model rows); the five shapes agree with the
+# held HTML's own row counts entire (1, 15, 9, 3, 5).
+tables-count paper.html.tables.json 0 == 1
+tables-count paper.html.tables.json 1 == 15
+tables-count paper.html.tables.json 2 == 9
+tables-count paper.html.tables.json 3 == 3
+tables-count paper.html.tables.json 4 == 5

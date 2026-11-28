@@ -1,0 +1,18 @@
+Concept: adaptive test-time compute by
+denoising steps. LaDiR's compute dial:
+the number of denoising steps spent
+forming each block, traded directly
+against accuracy — the paper reports
+accuracy rising with steps across its
+math benchmarks (the prose totals of
+that rise are mutually inconsistent, a
+caveat at 63.1.4; the direction is the
+figure's and is not in dispute). Where
+the recurrent line spends test-time
+compute as depth — more loops of one
+block — this method spends it as
+resolution: more steps along the forming
+path of each thought. The paper names
+the policy the dial invites: more steps
+for harder queries. Source: Paper 045,
+Section 4.4 and Figure 5.

@@ -1,0 +1,20 @@
+Foundation: flow matching. A way of
+training a generative model over
+continuous states: choose a path between
+noise and data — in the straight-line
+form, z_t = (1-t)z_0 + t*eps for t in
+[0,1] — and train a network to predict
+the path's velocity (the constant
+direction eps - z_0 in the straight-line
+case) from the current point and the
+time. Generation runs the learned field
+backwards from a noise draw, stepping
+the velocity into a sample. It stands in
+this book as the objective LaDiR's
+denoising trajectories (1.2.615) are
+trained under; the paper's ablation
+ranks it above the mean-squared-error,
+x_0-prediction, epsilon-prediction and
+v-prediction objectives it compares
+against. Builds on: probability
+distribution. Source: Paper 045.

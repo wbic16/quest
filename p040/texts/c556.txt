@@ -1,0 +1,24 @@
+Concept: the depth fraction rule.
+Paper 040's placement law for the loop
+window: across the checkpoint families
+it tests, the optimal window's centre
+sits in a narrow band of fractional
+depth — about 0.45 to 0.60 of the
+network's depth for most, with the full
+observed range wider (0.43-0.71 for
+models above 1.7B parameters) and
+systematically earlier for sub-1B and
+distilled checkpoints (0.25-0.56), whose
+late layers carry a larger specialized
+share and tolerate re-application worse.
+The rule is what makes the wrapper a
+recipe rather than a search: fix the
+window by the fraction, three to four
+layers wide at the centre, and the
+remaining choices are few. Its evidence
+is a nine-checkpoint sweep (the paper's
+Appendix Q): seven of nine optima inside
+the 0.45-0.60 band, the two outside it
+named — Llama-3.2-1B earlier,
+Qwen1.5-MoE-A2.7B later. Source: Paper
+040 (Section 3.2, Appendix Q).

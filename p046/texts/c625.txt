@@ -1,0 +1,19 @@
+Concept: the predictive component. In
+Paper 046's fusion (1.2.624), the
+forward-looking half of a latent step:
+the model's own output distribution at
+the previous position, temperature-
+scaled, top-p filtered, masked of the
+thinking token and renormalized, then
+projected onto the vocabulary embedding
+matrix — e_pred = sum over w of P(w) *
+E(w) — a single vector in the input
+embedding space that carries what the
+model was about to say. It is the
+ingredient Soft-Thinking feeds raw;
+this paper's claim is that it works
+only as one half of a fusion, the
+contextual hidden state supplying what
+the distribution forgets. Builds on
+1.2.624. Source: Paper 046, Section
+4.3.

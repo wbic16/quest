@@ -1,0 +1,34 @@
+file: /home/wbic16/p059-paper.txt
+  bytes: 77780
+  sha256: f8868cc5a3081eef1f00a814ea7fd7e54dbeb1945fc9209b3634f28f6b378255
+  lines: 1960
+  kind: text
+  sections:
+    L34: 1 Introduction
+    L35: 2 Background
+    L40: 3 Why does CFG improve image quality?
+    L46: 4 Our method
+    L50: 5 Results
+    L52: 5.1 Ablations
+    L53: 5.2 Qualitative results
+    L55: 6 Discussion and Future work
+    L113: 1 Introduction
+    L163: 2 Background
+    L271: 3 Why does CFG improve image quality?
+    L411: 4 Our method
+    L480: 5 Results
+    L805: 5.1 Ablations
+    L840: 5.2 Qualitative results
+    L893: 6 Discussion and Future work
+    L1581: # Download EDM2 source code.
+    L1599: # Patch the sampler so that class labels are passed in to the guiding network.
+    L1609: # Download the necessary EDM2 models.
+    L1631: # Reconstruct the corresponding post - hoc EMA models.
+    L1653: # Generate 50,000 images using 8 GPUs.
+    L1671: # Calculate FID.
+    L1725: # Unconditional EDM2 - S with ImageNet - 512, used as a main model in Table 1.
+    L1743: # Unconditional EDM2 - XS with ImageNet - 64, used as a guiding model in Table 1.
+    L1761: # Conditional EDM2 - XS with ImageNet - 64, used as a guiding model in Table 1.
+    L1779: # Conditional EDM2 - XXS with ImageNet - 512, used as a guiding model in Figure 3b.
+  references: 58 entries, seq 1..58
+  numbers: 222 distinct literals

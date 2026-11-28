@@ -1,0 +1,40 @@
+# 1.2.834 — the fallible ground truth
+
+The reference implementation
+treated as a program under
+suspicion. Every verdict of the
+differential oracle (1.2.828) is
+an agreement with the ground
+truth, so the ground truth's own
+correctness is the load the whole
+examination stands on — and when
+the authors set their
+re-implementation of HumanEval's
+solutions against the originals,
+differentially, the originals
+failed: eighteen defects across
+the 164 ground truths, eleven
+percent of the key. Five are
+unhandled edge cases, ten are bad
+logic — the reference computing
+something other than the intent —
+and three are performance failures
+on reasonable inputs. The repairs
+are not an appendix to the work;
+they are inside it, since
+HumanEval+'s canonical solutions
+are the re-implemented, re-tested
+ones. In the answer-key country
+every score's authority traces
+back to a reference table or
+program, and those authorities
+have been filed as borrowed
+(1.2.708); this concept is the
+borrowing priced: a reference
+has a defect rate, it can be
+measured, and the only instrument
+that measures it is another
+implementation of the same
+intent — which is the regress
+Q299 leaves open. (Paper 066,
+Chapter 84.)

@@ -1,0 +1,26 @@
+PASS table1 rows (8)
+PASS table1 header 
+PASS random (['', '50.0', '50.0'])
+PASS majority (['', '50.5', '50.4'])
+PASS gpt 124M (['124M', '70.9', '69.2'])
+PASS bert 340M (['340M', '67.1', '66.8'])
+PASS roberta 355M (['355M', '79.2', '77.1'])
+PASS human row: validation only, no test cell (['', '94.9'])
+PASS bert worst of three, validation 
+PASS bert worst of three, test 
+PASS abstract human 95 vs printed 94.9 
+PASS abstract model ~77 vs roberta test 77.1 
+PASS 8pt gain at rounding grain (test) (7.8999999999999915)
+PASS roughly 18 points short (test) (17.80000000000001)
+PASS DESIGNED NEGATIVE caption 'roughly 20 absolute points' (largest printable gap 17.80000000000001; caption claims ~20)
+PASS DESIGNED NEGATIVE 3.7M lexical tokens (50.4 words/pair x 16,000 = 806,400; claim 3,700,000; ratio 4.59)
+PASS DESIGNED NEGATIVE 'twice the parameters' (355/124 = 2.86)
+PASS majority above random both splits 
+PASS pivot accuracies printed: water 75 
+PASS pivot accuracies printed: spoon 90 freeze 66 
+PASS human majority vote on development data 
+PASS splits printed as round numbers only 
+PASS six instructables categories 
+PASS qualification thresholds 80 and 90 
+
+24 PASS, 0 FAIL

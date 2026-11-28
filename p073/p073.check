@@ -1,0 +1,32 @@
+# Paper 073 house check — declarations over the held text and its
+# extracted tables. Designed negative: the work's printed total
+# (15,908) does not equal the sum of its printed splits (15,904);
+# the gap is declared as arithmetic below and recorded at 91.1.4.
+tables-count paper.html.tables.json 1 == 10
+tables-contains paper.html.tables.json 1 43.9
+tables-mean paper.html.tables.json 1 tol 0.5
+arith 57 * 5 == 285 tol 0
+arith 285 + 1540 + 14079 == 15904 tol 0
+arith 15908 - 15904 == 4 tol 0
+arith 43.9 - 25.0 == 18.9 tol 0.001
+arith 285 + 1540 == 1825 tol 0
+ratio 14079 / 57 == 247 tol 0
+present paper.txt collected $15908$ questions in total
+present paper.txt test set has $14079$ questions
+present paper.txt expert-level accuracy is approximately $89.8
+present paper.txt obtain $34.5\%$ accuracy
+present paper.txt up to $24\%$
+present paper.txt RMS calibration error of 19.4%
+present paper.txt $r=0.81$
+present paper.txt $r=0.63$
+present paper.txt $r=-0.43$
+present paper.txt $r=-0.56$
+present paper.txt attained $32.8\%$ test accuracy
+present paper.txt only attained $36.1\%$ accuracy
+present paper.txt attains $43.7\%$
+present paper.txt zero-shot accuracy of about $37.7\%$
+present paper.txt which is also the number of Atari games
+present paper.txt Each subject contains $100$ test examples at the minimum
+present paper.txt that it attains $48.9\%$ accuracy
+present paper.txt with an accuracy of $82.5\%$
+present paper.txt to $26\%$ for College Chemistry

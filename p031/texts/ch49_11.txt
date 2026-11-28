@@ -1,0 +1,57 @@
+
+
+# Paper 031 — tufazip: Learning to Compress a Billion Bytes of Wikipedia (He)
+
+Source: Tufa Labs research post, published
+2026-10-14 (tufalabs.ai/research/tufazip);
+read in full on its own page 2026-11-20. One
+author: Tommy He, of Tufa Labs (Zürich) —
+the post is written in the first person, and
+the lab's research index and the author's
+own page name him. The artifact it reports
+is public code (the tufazip repository,
+linked from the post), and its result stands
+on Matt Mahoney's Large Text Compression
+Benchmark, running for over twenty years.
+Taken in as Paper 031, posted by Will in the
+MOAT chat 2026-11-20 — outside the test of
+the skim fixed in advance: the Will-posted
+stratum of that sample closed at Paper 029,
+so no seal stands for this paper and no
+score is computed. The filing is made in the
+ordinary way; its axis judgment stands
+written at filing in the chapter (49.1.5),
+and its Novelty Index is computed from the
+filed delta and entered in the ledger, as
+every paper's is.
+
+THE PIECE. It asks how far one simple
+Transformer can go as the sole predictor of
+a compressor, and answers with an artifact:
+enwik9, the first billion bytes of
+Wikipedia, held losslessly in 105,388,353
+bytes, decoder and offline-trained weights
+included (1.2.456). The system is a 12-layer,
+163M-parameter decoder-only Transformer —
+rotary position embeddings, SwiGLU
+feed-forward layers, RMSNorm, normalized
+attention queries and keys — driving an
+arithmetic coder and learning as it goes:
+encoder and decoder repeat the same
+deterministic training, so the learned
+weights are never transferred (1.2.449).
+Replay of already-decoded text is its
+strongest lever (1.2.450); a small vocabulary
+beats larger ones (1.2.451); size itself
+turns against the payload past a point
+(1.2.452). An offline-trained initialization
+is then admitted only under audit — it must
+pay for its own bytes (1.2.453) — and
+exactly one construction passes: two trained
+blocks, stored once, copied into twelve
+layers that specialize online (1.2.454),
+while a better-predicting prior fails the
+audit on its bundle's size (1.2.455). The
+framing is Mahoney's — compression as a
+measure of captured structure — held with
+the author's own Goodhart rider (1.2.457).

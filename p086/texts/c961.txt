@@ -1,0 +1,45 @@
+# 1.2.961 — The vanishing criterion for finite-dimensional representations
+
+Proposition 7.11 of the work, its
+Section 7.5. Let F be an irreducible
+finite-dimensional representation of
+the almost linear Nash group G of
+moderate growth — by Proposition
+7.10, F is of moderate growth if and
+only if every irreducible subquotient
+of F|_N, N the unipotent radical, is
+unitarizable. Write G = L ⋉ N for a
+Levi decomposition. If the action of
+N on F is nontrivial, Lie's theorem
+splits F|_N into nontrivial
+characters and every H^S_i(G; F)
+vanishes. If N acts trivially, the
+criterion is avoidance: when the
+dual F^∨|_L does not occur in
+
+⊕_{p+q=i} H^S_p(L°; C) ⊗ H^S_q(N; C),
+
+then H^S_i(G; F) = 0 — the
+representation's dual must be absent
+from the group's own homology with
+trivial coefficients, the two factors
+computed by the theory itself
+(1.2.954) and completely reducible as
+Nash representations of L. The proof
+runs the Hochschild–Serre package
+for L ⋉ N inside Schwartz homology.
+This proposition is the engine under
+the finite-rank automatic extension
+theorem (1.2.960, Theorem 1.15,
+which 'follows directly from Theorem
+1.13 and Proposition 7.11'), and it
+is one of the two results the
+version of record corrects: the
+arXiv record for v2 states that
+mistakes in Theorem 1.15 and
+Proposition 7.11 of the published
+version are fixed there, and the
+work's acknowledgements thank Jun Yu
+— the citing chapter's co-author —
+for pointing the mistakes out
+(103.1.4). (Paper 085, Chapter 103.)

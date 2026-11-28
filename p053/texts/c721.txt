@@ -1,0 +1,20 @@
+# 1.2.721 — the template mode switch
+
+The chat template as a mode control:
+the flags /think and /no_think in the
+user's turn select the regime of the
+hybrid model (1.2.709); a non-thinking
+response still opens and immediately
+closes an empty thinking block, so
+both regimes share one surface
+grammar; in a multi-turn conversation
+the last instruction governs; and with
+no instruction the default is thought.
+The switch is a convention of the
+template, not a parameter of the
+weights — the same weights under
+another template would have no switch
+to flip — which makes the template
+part of the model's interface
+contract, as load-bearing as its
+tokenizer.

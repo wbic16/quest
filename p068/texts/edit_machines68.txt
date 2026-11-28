@@ -1,0 +1,27 @@
+Paper 068's machines (Chapter 86):
+the joint training machine
+[stated] — SAMPLE a data pair,
+DISCARD the conditioning with
+probability p_uncond, SAMPLE a log
+signal-to-noise ratio and a noise,
+CORRUPT the sample, TAKE A GRADIENT
+STEP on the noise-prediction loss,
+repeat to convergence. Its named
+gaps: no state sets p_uncond, and
+no state measures the two branches'
+relative fit. The classifier-free
+sampling machine [stated] — DRAW
+noise at the lowest ratio, EVALUATE
+the denoiser twice per step (on the
+conditioning and on the null), FORM
+the guided score (1+w)·cond −
+w·uncond, CONVERT to a clean-sample
+estimate, STEP the ancestral
+transition, RETURN the final
+estimate. Its named gaps: no state
+sets w, no state counts the doubled
+price per step, and no state checks
+the guided field for a potential.
+Home: 86.1.2; concepts 1.2.800,
+1.2.844, 1.2.846, 1.2.847, 1.2.848.
+[stated]

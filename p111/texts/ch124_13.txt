@@ -1,0 +1,92 @@
+# 124.1.3 — House check: the
+audit's checkable verdicts
+
+The check runs on the audit's
+own text (AUDIT.md, held entire;
+the per-result records behind
+it), at exactly the scope the
+audit reached. Thirty-eight
+declarations in p111.check —
+thirty-eight pass.
+
+HYGIENE, repo-wide, by the
+audit's two instruments (local
+full-family scans; GitHub code
+search over all Lean files,
+incomplete_results false on
+every query): sorry in 0 files;
+native_decide in 0 code uses —
+exactly two mentions in the
+tree, both comments disavowing
+it; admit in 9 files, every one
+the English verb in a doc
+comment, verified in context;
+axiom in 130 files, every hit
+prose or the repo's own
+#print-axioms audit machinery —
+zero axiom declarations. The
+caveat files with the result
+(124.1.4): code-search
+tokenization is not raw grep,
+and the full 6,513-file tree was
+not fetched file-by-file; the
+conclusion is "no violation
+found by either instrument,"
+with local scans as the
+instrument of record.
+
+THE RECOMPUTATIONS (the
+evaluator's own work, from the
+per-result records). Erdős 607:
+two independent routes agree
+exactly, F(1..24) identical to
+OEIS A401948's b-file, prefactor
+agreement to 16 digits.
+Burstein: three independent
+routes agree. Li: coefficients
+29/83/−6304/−6800/−8384 and the
+CPET count 6,842 types
+reproduced independently.
+Kauers–Koutschan: operator
+identical to the OEIS printing,
+recomputation exact. War: an
+independent simulator reproduces
+90/180/19320 exactly. Batista:
+86 exceptions recomputed,
+exactly the b-file. Johnson:
+Pfaffian trials 300/300 and
+300/300, the log-concave control
+failing 238/300. Steinke: the
+constant arithmetic
+hand-verified entire. Nathanson:
+the checkers' counts as
+advertised, the statement
+strictly stronger than the
+source's.
+
+F1's STATEMENT COMPARISON, read
+off the held records: Written on
+the Wall II #318 as maintained
+by DeLaViña reads max disteven(v)
+≥ |E(G)|; the repo proves and
+formalizes max dist_even(v) ≥
+|E(Ḡ)|. The divergence is in the
+audit's table in one line —
+"hypothesis changed from |E(G)|
+to |E(Ḡ)| between source and
+repo" — and in full at
+graffiti-pc-318.md.
+
+THE STAR. The catalogue's only
+★, Németh–Seberry–Shu: the audit
+verified the external audit
+genuine at its linked page —
+"★ external audit verified
+genuine; 🟡 matches partial
+Lean."
+
+TRUE/VERIFIED AT THIS SCOPE:
+the audit's verdicts are as
+stated, on the texts named. No
+claim of the collection is
+verified here beyond them.

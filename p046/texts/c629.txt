@@ -1,0 +1,25 @@
+Concept: feature collapse of latent
+tokens. The failure Paper 046 exists
+to repair: as a latent recurrence
+proceeds, the latent tokens of
+different inputs converge toward
+nearly identical vectors, so the steps
+stop carrying sample-specific
+information and the reasoning they
+were meant to hold drains out of them.
+The paper exhibits it geometrically —
+principal-component projections in
+which the raw-recurrence baseline's
+tokens from twenty different problems
+have collapsed onto one another after
+two steps at 8B, the unfused variant
+collapses gradually, and the fused
+construction still holds its samples
+apart at step six — and in accuracy,
+where the baseline's 8B average falls
+below explicit chain-of-thought.
+Collapse is the symptom; the
+distribution mismatch (1.2.630) is the
+cause the paper names. Builds on
+1.2.630. Source: Paper 046, Sections
+1, 5.3 and 6.

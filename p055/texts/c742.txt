@@ -1,0 +1,27 @@
+# 1.2.742 — the depth-extrapolation split
+
+The divergence the paper measures
+past the trained depth: run beyond
+the four steps of training, to five
+through eight, and the two families
+of measurement part. Benchmark
+performance peaks at the trained
+depth and degrades — gently for the
+base models, steeply for the Thinking
+models on competition mathematics
+(Tables 10-13) — while safety on
+HEx-PHI keeps improving into the
+extrapolated regime, the
+representations of benign and harmful
+prompts separating further with every
+added step (Section 7.1). Depth past
+training is thus not simply more of
+the same computation: whatever the
+extra loops refine, it is not task
+skill, and it is not nothing — the
+same steps that cost points buy
+safety. No earlier filing in the
+cluster holds the two curves
+together; the split is this work's
+own observation, and its explanation
+is open (Q255).

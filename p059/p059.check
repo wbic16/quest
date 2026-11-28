@@ -1,0 +1,62 @@
+# Paper 059 house check — Karras et al., autoguidance
+# (arXiv:2406.02507v3). Declarations in the moat-prep harness
+# shapes over the held text (paper.txt — the text layer of the
+# held HTML). Every check recomputes a relation among the
+# paper's own printed numbers: Table 1's deltas and ablation
+# costs, the synthetic-degradation study's recovery, the toy
+# example's component census, Algorithm 1's EMA arithmetic,
+# Appendix B.1's energy bookkeeping, and the added-training
+# cost. The FID/FD scores themselves are generations of
+# 50,000 images on A100 clusters — not rerunnable from this
+# desk; they stand attributed at 77.1.1 and are named as such
+# at 77.1.3.
+
+# The held text is the v3 paper, and its reproduction script
+# carries the Table 1 guidance weight
+present paper.txt arXiv:2406.02507v3
+present paper.txt guidance =2.10
+
+# Table 1, ImageNet-512, EDM2-S: the guidance ladder
+arith 2.56 - 1.34 == 1.22 tol 0.005
+arith 2.56 - 2.23 == 0.33 tol 0.005
+arith 2.56 - 1.68 == 0.88 tol 0.005
+arith 1.68 - 1.34 == 0.34 tol 0.005
+arith 68.64 - 36.67 == 31.97 tol 0.005
+
+# Table 1 ablations against the headline 1.34
+arith 1.53 - 1.34 == 0.19 tol 0.005
+arith 1.51 - 1.34 == 0.17 tol 0.005
+arith 2.13 - 1.34 == 0.79 tol 0.005
+arith 2.23 - 2.13 == 0.10 tol 0.005
+
+# Table 1, ImageNet-512, EDM2-XXL: the records
+arith 1.91 - 1.25 == 0.66 tol 0.005
+arith 29.16 - 24.18 == 4.98 tol 0.005
+
+# Table 1, unconditional EDM2-S: guidance where CFG cannot go
+arith 11.67 - 3.86 == 7.81 tol 0.005
+arith 209.53 - 90.39 == 119.14 tol 0.005
+ratio 3.86 / 11.67 == 0.3308 tol 0.001
+
+# Table 1, ImageNet-64: the 1.01 record
+arith 1.58 - 1.01 == 0.57 tol 0.005
+arith 1.23 - 1.01 == 0.22 tol 0.005
+arith 58.52 - 31.85 == 26.67 tol 0.005
+
+# Section 4's synthetic degradations: matched pairs recover
+arith 2.56 - 2.55 == 0.01 tol 0.005
+arith 15.00 - 4.98 == 10.02 tol 0.005
+
+# Appendix C's toy census
+arith 127 * 8 == 1016 tol 0
+arith 1016 * 2 == 2032 tol 0
+
+# Algorithm 1: the guiding snapshot stands at T/16
+ratio 134217 / 2147483 == 0.0625 tol 0.001
+
+# Appendix B.1: the search's energy bookkeeping closes
+arith 30000 * 2 == 60000 tol 0
+arith 30000 * 5 == 150000 tol 0
+
+# Section 5.1: the +11% added training cost, recomputed
+ratio 1 / 9.45 == 0.1058 tol 0.001

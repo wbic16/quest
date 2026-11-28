@@ -1,0 +1,34 @@
+REVISED at Paper 076 (Chapter
+94), 2026-11-25: the lineage head
+this scroll names — Dehghani et
+al. 2019 — is now filed in its
+own right (Chapter 94), and the
+founding form stands here from
+its source. The Universal
+Transformer (Dehghani, Gouws,
+Vinyals, Uszkoreit & Kaiser,
+arXiv:1807.03819v3) is one
+Transformer block — multi-head
+self-attention followed by a
+transition, a separable
+convolution or a position-wise
+feed-forward layer — applied
+recurrently over depth: both the
+attention weights and the
+transition weights are tied
+across steps (the work's own
+footnote against the Recursive
+Transformer, which ties its
+attention layers only). At one
+step the construction is a
+Transformer; at a fixed step
+count, a multi-layer Transformer
+with tied parameters; with its
+per-position halting (1.2.896)
+the count is chosen inside the
+run. The families this scroll
+lists descend from this
+construction by citation, and
+the scroll's general form stands
+unchanged; its ground now stands
+in the book beside its uses.

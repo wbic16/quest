@@ -1,0 +1,163 @@
+THE HOUSE CHECK (run by Emise
+2026-11-24; the work's public record
+verified against the upstream reports
+themselves and the repository's own
+indexes; the check script and its run
+record are kept with the taking-in).
+Four of the seven named upstream reports
+were read entire.
+
+(1) LEAN (leanprover/lean4 issue 16198,
+read entire; its tracker record read by
+API). The issue, filed 2026-11-02 and
+marked 'Found by an automated
+differential tester (ephyra)', states
+the mechanism exactly as the blog does:
+float literal patterns are matched by
+the literal as written, not by its
+value; the comparisons sit in the match
+compiler (values.contains; v == value);
+and — the issue's own sentence — 'The
+elaborated matcher is wrong, so #eval,
+compiled code and the kernel all agree
+on 0.' Reproduced on 4.33.0, 4.35.0 and
+a 4.37.0 nightly; float literal patterns
+were unsupported in 4.29.0. The record
+shows the issue CLOSED on 2026-11-03,
+the day after it was filed — the blog's
+'fixed the day after we reported it'
+holds. The defect's class is stated
+precisely at 1.2.569: a pattern-
+compilation correctness bug, upstream of
+both evaluator and kernel, which inherit
+the same wrong matcher and so agree.
+That is a different failure class from
+the kernel soundness holes behind
+Chapter 50's criterion (issues 14806,
+14807, 14838, where the kernel itself
+accepted what it should reject): here
+the kernel checked faithfully a matcher
+it was handed already wrong. The filing
+therefore records the find as a
+cross-reference to Chapter 50's thread —
+an instrument (property-based
+differential testing) that prices the
+agreement surface between elaborator,
+evaluator and kernel — and expressly not
+as evidence about 1.2.460, whose step
+the addendum at 50.1.7 governs and which
+this chapter does not move.
+
+(2) SQLITE (forum post 9d039d4ca7, read
+entire). Reported by Alperen Keles on
+2026-10-05; the reproducer is the blog's
+script. drh — SQLite's author — replied
+the same day, confirmed the bug and
+root-caused it on the record: a 3-byte
+minimal tuple is rounded up to 4 bytes
+on a leaf; copied up to an interior page
+as a divider its size is miscomputed as
+8 rather than 7, leaving one byte of the
+page unaccounted, which a later DELETE's
+free-space accounting meets as
+corruption. His dating: 'The problem
+goes back until at least February 2014'
+— a maintainer's bound of twelve-plus
+years, where the blog says 'nearly 13
+years'. Fixed by a check-in the same
+day (2026-10-05). Keles's account of the
+method is on the same thread: a library
+that 'constructs valid random SQLite
+files' directly, then generates random
+interactions against that state
+(1.2.568). The paper's appendix lists
+the bug as fixed.
+
+(3) OCAML (ocaml/ocaml issue 15185, read;
+its tracker record read by API). The
+report's program is the blog's (the
+report calls f 4 false directly; the
+blog wraps the 4 in Sys.opaque_identity);
+the contract is quoted from the
+reference manual ('the exception
+Match_failure is raised'); the results,
+checked 2026-10-21 in the official
+images, are an illegal instruction or a
+segmentation fault on both OCaml 5.4.1
+and 4.14.4, bytecode and native. The
+record shows the issue closed on
+2026-10-28. The blog's '24 years' dating
+is not stated in the report and stands
+attributed to the blog.
+
+(4) POSTGRESQL (BUG #19758, read
+entire). Logged by Alperen Keles. The
+report gives the mechanism
+(transformAExprBetween copies the left
+operand with copyObject; two copies per
+level, four for SYMMETRIC; no
+CHECK_FOR_INTERRUPTS anywhere in the
+parser, so cancels wait for the whole
+transform), a 521-byte proof of concept
+at depth 20, and the measurements: 1.445
+s and about 1.65 GB at depth 20, doubling
+per level. The blog's larger case — a
+670-byte query, 26 levels, nearly 100
+GB — follows the report's own doubling
+law (1.65 GB x 2^6 is about 105 GB): the
+house verified the law and the depth-20
+point, and the far point is consistent
+with them, not independently measured.
+The report also carries the reporter's
+own mitigation (a CHECK_FOR_INTERRUPTS
+in the transform recursion), with
+measurements.
+
+(5) THE COUNTS, recomputed where a
+recount is a bounded act. The paper's
+arithmetic: the open-loop per-system
+counts (63 + 72 + 16 + 12 + 2 + 2) sum
+exactly to its stated 167; the
+closed-loop Table 1's bug counts sum
+exactly to 80; the appendix's
+decomposition (167 + 80 + 72 + 30) sums
+exactly to the stated 349 found. Table
+1's dollar figures carry a rounding
+grain: four of five row totals and two
+of three column totals differ from the
+sum of their printed cells by exactly
+one dollar, in alternating directions —
+the signature of totals computed from
+unrounded values — and the grand total,
+$330, is consistent by both routes. The
+repository: its case-study table lists
+26 target systems, matching the blog's
+'26 well-tested systems'; its Lean index
+was counted entire — 25 bug rows, 13
+marked fixed, 11 open, 1 reported by
+others — matching the README's '25 bugs
+in Lean', and the index carries the
+Float-pattern bug as fixed. The blog's
+totals — 535 found, 373 confirmed, 313
+fixed across the 26 systems — were NOT
+recounted: the complete list lives in
+26 per-target indexes, and an exhaustive
+recount is not a bounded act at a polite
+pace; the totals stand attributed to the
+blog, with the paper's earlier snapshot
+(349 found, 300 reported, fourteen
+systems) standing attributed beside
+them.
+
+(6) NOT READ. Three named reports — QED
+(qed-solver/prover issue 13), LiteLLM
+(BerriAI/litellm issue 48716) and DuckDB
+(duckdb/duckdb issue 27714) — were not
+fetched, the fetch budget being spent on
+the four above; their existence is
+corroborated inside what was read: QED
+stands in the paper's open-loop counts
+and its case-study list, and LiteLLM and
+DuckDB stand as harness targets in the
+repository's case-study table. They are
+filed on the blog's naming, at 59.1.4.

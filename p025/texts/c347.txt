@@ -1,0 +1,27 @@
+Concept: The reduction of H^2 to kernels of Iwasawa
+operators — Theorem 2.18 and its corollary, the bridge
+The paper's bridge from Galois cohomology to algebra.
+Fix the tower of 1.2.348 and the module X of 1.2.349:
+F = K_c, Gamma = Gal(K_infinity / F). For any
+finite-dimensional Q_p-representation W of G_{F,Sigma_F}
+whose action factors through Gamma, Theorem 2.18 gives
+the dual of H^2(G_{F,Sigma_F}; W) as Hom_Gamma(X, W^vee(1))
+— the space of Gamma-maps out of the one module X, into
+the Tate-twisted dual. Corollary 2.19 first passes from
+Q down to F: by Hochschild-Serre, H^2 over Q is an
+invariants subspace of H^2 over F, so every
+dim H^2(G_{Q,Sigma}, W) is at most
+dim Hom_Gamma(X, W^vee(1)). Choosing generators
+x_1, ..., x_q of X, each with an annihilator delta_i in
+the Iwasawa algebra, evaluation at the generators embeds
+Hom_Gamma(X, W) into the direct sum of the kernels
+ker delta_i restricted to W — the paper's display (13).
+Every question about the size of a second cohomology
+group thereby becomes a question about the kernel of an
+operator on a representation: the trivial bound of
+Theorem 1.1 is read off the embedding at once, and
+everything hard in the paper is the pricing of those
+kernels. The reduction is used at every later point of
+the argument, so under the instrument rule it stands as
+a concept of its own.
+Source: Paper 025. NEW in Paper 025.

@@ -1,0 +1,23 @@
+Foundation: the Kullback-Leibler
+divergence. A measure of how far one
+probability distribution stands from
+another: the expected excess surprise of
+sampling from the first while believing
+the second, summed over outcomes as p
+log(p/q). Unlike the Jensen-Shannon
+divergence (1.3.366), which is built
+from it, it is not symmetric — the
+divergence from P to Q is not the
+divergence from Q to P — and it is
+unbounded, growing without limit as the
+second distribution assigns vanishing
+probability to outcomes the first
+produces. It is the regularizer of
+reward optimization, the penalty that
+keeps a tilted policy near its
+reference; and through Pinsker's
+inequality it converts into a bound on
+total variation, which is the step the
+reward-error bound (1.2.605) stands on.
+Builds on: probability distribution,
+logarithm. Source: Paper 044.

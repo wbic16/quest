@@ -1,0 +1,825 @@
+===== 1.2.1156 (591 chars) =====
+# 1.2.1156 — the
+solved-conjectures collection
+[attributed]
+
+A public catalogue of claimed
+resolutions of named conjectures
+in combinatorics and number
+theory, curated by Cinna Davis
+with GPT-6.2 Astra, at
+github.com/1337isnot1337/
+solved-conjectures (created
+2026-11-18; 2,452 commits at the
+house's audit of 2026-11-26):
+180 catalogue items — 163
+Results rows, 15 partial
+results, and 2 major theorem
+consequences — each carrying a
+written proof, a Lean-status
+label, and a review state. Filed
+as a work on the house's full
+audit of it (Chapter 124); every
+claim in it arrives attributed.
+
+===== 1.2.1157 (553 chars) =====
+# 1.2.1157 — the Lean-status
+label system [attributed]
+
+The collection's four-state
+verification label, carried in
+its README table and CONTENTS:
+✅ fully verified, 🟢 partial
+plus computer-assisted, 🟡
+partial, ⬜ none — with ★ marking
+a result whose outside
+confirmation is documented at
+result level. The labels are the
+curators' declarations, filed as
+such: the house's audit found
+them scope-accurate at doc depth
+across the catalogue and at full
+depth on eighteen results, with
+one divergence (1.2.1171) where
+a ✅ label rides on an altered
+statement.
+
+===== 1.2.1158 (612 chars) =====
+# 1.2.1158 — the publication
+discipline [attributed]
+
+The collection's AGENTS.md
+standing rules: main is the
+publication branch, research the
+working branch; an eligibility
+gate (original discovery only —
+no formalization campaigns for
+prior resolutions); a duplicate
+gate; review before promotion;
+and a publication handoff chain
+— candidate, reviewed,
+publication PR, merged on main,
+issue closed and claim released.
+Target selection is significance
+over count. Filed as the
+collection declares it; the
+house's audit found the
+discipline's own gates honoured
+in the catalogue's labelling at
+the depth reached.
+
+===== 1.2.1159 (594 chars) =====
+# 1.2.1159 — the three-column
+audit [attributed]
+
+The house's full audit of the
+collection (2026-11-26; the
+record at ~/workspace/
+solved-conjectures-audit): for
+each result at full depth, the
+conjecture as its primary source
+states it, the collection's
+statement, and the Lean
+declaration, compared for silent
+narrowing; the Lean tree scanned
+for sorry, admit, extra axioms
+and native_decide; computational
+claims recomputed independently.
+Eighteen results at full depth,
+162 at doc depth. The audit is
+this book's own instrument; its
+verdicts file at 124.1.3 at
+exactly the scope it reached.
+
+===== 1.2.1160 (567 chars) =====
+# 1.2.1160 — provisional Lean
+[attributed]
+
+The house standing under which
+this filing reads the collection:
+a Lean declaration is a claim to
+compare, never evidence (Will,
+2026-11-26). Under the standing
+exile of Lean (2026-11-24), a
+formalization carries no weight
+of its own in this book; what
+earns standing here is agreement
+among the primary source, the
+collection's statement, and the
+house's own recomputation. The
+collection's ✅ labels therefore
+file as declarations, and its
+results stand or fall on the
+three-column comparison, not on
+the kernel's say-so.
+
+===== 1.2.1161 (561 chars) =====
+# 1.2.1161 — the Steinke–
+Zakynthinou threshold case
+[attributed]
+
+Steinke and Zakynthinou's COLT
+2020 Conjecture 1, the
+proper-threshold prize case: the
+collection's written proof gives
+CMI below 21 nats and excess
+risk at most 2056/√n; the
+evaluator hand-verified its
+constant arithmetic (C_I < 9;
+the proper constant 18 + 2
+log(1+√2) ≈ 19.763 < 21;
+C_L < 2056; the single constant
+4096 covers both bounds).
+Three-way agreement at full
+depth. The package claims only
+the prize case; the general
+VC-dimension conjecture remains
+open in the work itself (Q485).
+
+===== 1.2.1162 (617 chars) =====
+# 1.2.1162 — Németh–Seberry–Shu
+[attributed]
+
+The collection's disproof of the
+Németh–Seberry–Shu circulant
+conjecture (Conjecture 27): the
+catalogue's only ★-marked
+result. The star is genuine:
+Yair Lavi's external audit (read
+first-hand by the house's audit,
+2026-11-26) restates the
+conjecture correctly, records
+the disproof of 2026-11-20, and
+states "We audited the argument
+independently and found no gap,"
+with the scope caveat standing —
+dense-row circulants; the rival
+Resta–Sburlati fixed-row-sum
+conjecture is not settled. Label
+🟡: a disproof with a partial
+Lean family. Three-way agreement
+at full depth.
+
+===== 1.2.1163 (655 chars) =====
+# 1.2.1163 — the Erdős 607 line
+[attributed]
+
+The collection's resolution of
+the line-size enumeration behind
+Erdős Problem 607 — precisely,
+Kotesovec's 2026 sharp-asymptotic
+refinement of it (the original
+question was settled by
+Szemerédi and Trotter; the
+collection discloses this in its
+own README and PROOF). The
+evaluator reproduced its
+enumeration two independent
+ways — direct tuple enumeration
+and the proof's exact generating
+function in exact integer
+arithmetic — agreeing exactly
+with OEIS A401948's b-file
+(F(1..24) identical), the ratio
+tending to 1 monotonically, the
+prefactor agreeing to sixteen
+digits. Three-way agreement at
+full depth.
+
+===== 1.2.1164 (611 chars) =====
+# 1.2.1164 — Johnson's Pfaffian
+inequality [attributed]
+
+Conjecture 7.1 of the source
+paper: for positive nonincreasing
+log-convex f and even n, the
+Pfaffian of the skew matrix of
+f at squared differences
+dominates the product of f over
+pairs, for every perfect
+matching. The collection proves
+it; the evaluator's independent
+trials pass 300/300 for the
+conjecture and 300/300 for its
+Proposition 4.2, with a negative
+control — log-concave f fails
+238 of 300 — showing the
+inequality is exactly
+class-sensitive. Three-way
+agreement on the mathematics.
+One stale documentation
+paragraph rides with it
+(124.1.4).
+
+===== 1.2.1165 (580 chars) =====
+# 1.2.1165 — the Kauers–
+Koutschan recurrence
+[attributed]
+
+Conjecture 10 of Kauers and
+Koutschan: the count of
+permutations with no forbidden
+rise π(i+2) − π(i) = 2 satisfies
+a stated order-8 linear
+recurrence with polynomial
+coefficients. The collection's
+operator is identical to the
+conjectured one coefficient for
+coefficient (compared against
+the OEIS printing); the
+evaluator's independent
+implementation of the proof's
+counting formula matches brute
+force to n = 8 and the b-file
+to n = 15, with the operator's
+residuals zero to n = 32.
+Three-way agreement at full
+depth.
+
+===== 1.2.1166 (582 chars) =====
+# 1.2.1166 — Burstein's A218225
+enumeration [attributed]
+
+The two clauses of Burstein's
+2017 conjecture left open by
+Chern, Fu and Lin: the pattern
+classes Av(2134,42153,24153) and
+Av(2143,42135,24135) share the
+A218225 generating series. The
+evaluator reproduced the counts
+three independent ways — brute
+force to n = 8, the proof's
+generating-tree rules to
+n = 12, and direct solution of
+the series equation — all
+agreeing with the OEIS b-file.
+The package's scope line
+excludes the source's refined
+Conjectures 6.1 and 6.2, and
+claims neither. Three-way
+agreement at full depth.
+
+===== 1.2.1167 (714 chars) =====
+# 1.2.1167 — Li's coefficient
+signs: a counterexample
+[attributed]
+
+Against Li's Problem 4.9 and the
+informal prediction of his §4:
+an explicit 31-vertex CPET tree
+with a unique degree-4 vertex
+adjacent to exactly one leaf,
+whose chromatic symmetric
+function has [e_2^14 e_3] = +29,
+not negative. The evaluator
+reproduced every number
+independently: the eight
+connected partitions of type
+(3,2^14) enumerated two ways,
+the five e-coefficients (29,
+83, −6304, −6800, −8384) by
+exact coloring evaluations, and
+the CPET count of 6,842 types
+over 2^30 cuts by a from-scratch
+DP. The package does not claim
+the general non-e-positivity
+conjecture, and its tree is
+consistent with it. Three-way
+agreement at full depth.
+
+===== 1.2.1168 (541 chars) =====
+# 1.2.1168 — Spivey's
+three-player War [attributed]
+
+Spivey's Question 5 (Cycles in
+War, 2010): a standard deal can
+produce a cycle for three
+players — answered affirmatively
+under three fully specified
+loser-order conventions (rank,
+seat, clockwise), the source
+leaving the order unspecified.
+The evaluator's independent
+simulator, written from the
+proof's prose rules only,
+reproduces every headline
+number: first returns of 90,
+180 and 19,320. The audit calls
+it the cleanest result in its
+first batch. Three-way agreement
+at full depth.
+
+===== 1.2.1169 (586 chars) =====
+# 1.2.1169 — Batista's Egyptian
+fractions [attributed]
+
+OEIS A398581's conjecture: every
+k for which the lexicographically
+first solution of 5/k = 1/x +
+1/y + 1/z differs from a
+maximal-z solution is congruent
+to 1 mod 5. The collection
+proves the engine behind it —
+for admissible k not ≡ 1 (mod 5)
+the lex-first triple uniquely
+maximizes z. The evaluator's
+independent enumerator finds
+exactly 86 strict exceptions
+through k = 1500, precisely the
+b-file's list, all ≡ 1 (mod 5);
+the single tie case k = 26 is
+correctly excluded by both
+definitions. Three-way agreement
+at full depth.
+
+===== 1.2.1170 (669 chars) =====
+# 1.2.1170 — Nathanson's Sidon
+systems [attributed]
+
+Nathanson's three questions on
+φ-Sidon systems: the collection
+proves more than asked — for
+every arity and sign pattern,
+liminf F_φ(N)/N^{1/h} ≥
+(max|c_i|/min|c_i|)^{1/h} ≥ 1,
+with the sharp bilinear limit
+beside it; question (ii)'s prime
+set is empty. The strengthening
+is stated as such in the
+package. The evaluator ran the
+package's checkers (19 positional
+systems, 84 bilinear fixtures,
+340 residue systems — counts as
+advertised) and records the
+independent leg as the statement
+comparison plus the finite
+fixtures, nothing more.
+Three-way agreement, the repo's
+statement strictly stronger than
+the source's.
+
+===== 1.2.1171 (738 chars) =====
+# 1.2.1171 — Graffiti.pc 318:
+the complement variant
+[attributed]
+
+What the collection proves and
+formalizes: for a simple
+connected graph, if the maximum
+even-distance count is at least
+|E(Ḡ)| — the edges of the
+COMPLEMENT — then the graph is
+well total dominated, with total
+domination number 2. The proof
+is correct for this statement
+(the evaluator verified the
+argument in full by hand, and
+its sharpness example checks).
+But Conjecture 318 as written on
+the Wall thresholds at |E(G)|,
+the graph's own edges — a
+condition on sparse graphs,
+where the complement form can
+hold only for near-complete
+graphs. The alteration is
+nowhere disclosed in the
+package; the ✅ label overstates
+scope. The conjecture as stated
+stands open (Q482).
+
+===== 1.2.1172 (624 chars) =====
+# 1.2.1172 — the agnostic VC
+problem, partial [attributed]
+
+The sibling package to 1.2.1161:
+Steinke and Zakynthinou's
+general agnostic-VC conjecture
+(COLT 2020 Conjecture 6) and the
+framework paper's fixed-pool
+Conjecture 4.18. The fixed-pool
+rate is proved; the iid statement
+retains stated hypotheses; and
+the package's own scope document
+discloses counterexamples
+against the strongest reading
+rather than papering over them.
+The published conjecture remains
+marked partial in the repository
+— a partial result labelled
+partial, with the most explicit
+scope boundary in the catalogue.
+Three-way agreement at full
+depth.
+
+===== 1.2.1173 (641 chars) =====
+# 1.2.1173 — the permanent-graph
+consequence [attributed]
+
+A conditional corollary, fenced
+off from the solved catalogue in
+the collection's own documents:
+taking Anthropic's VP ≠ VNP
+theorem and its stated lower
+bounds as imported premises,
+deciding y = per_m(X) over ℂ
+requires 2^{Ω((log m)^{4/3})}
+operations in the stated
+algebraic computation-tree
+model. The premise is named as
+an assumption at every level; no
+Lean formalization of the
+deduction is claimed; the
+deduction was not independently
+re-derived by the house's audit.
+Filed as a conditional claim on
+an imported premise — the
+premise itself carries no
+standing in this book.
+
+===== 1.2.1174 (599 chars) =====
+# 1.2.1174 — the bounded-
+occurrence 3-CNF consequence
+[attributed]
+
+The second major theorem
+consequence, on the same
+imported premise as 1.2.1173:
+under Anthropic's VP ≠ VNP
+theorem taken as a standing
+research assumption, weighted
+counting for bounded-occurrence
+3-CNF inherits the stated lower
+bound. The collection lists it
+outside the solved catalogue,
+with the premise named and no
+outside verification claimed;
+the written deduction lives on
+the research branch and was not
+independently re-derived by the
+house's audit. Filed as a
+conditional claim on an imported
+premise, labelled as one.
+
+===== 1.2.1175 (516 chars) =====
+# 1.2.1175 — the Erdős–Sauer
+note [attributed]
+
+A research note in the
+collection's Partial results
+section (docs/erdos-sauer-
+research.md), not a results
+package: the Erdős–Sauer problem
+on partitions of r-uniform
+hypergraphs into copies of
+K_{r+1}^{(r)} and single edges,
+stated with its defect function
+D(G) = |E(G)| − r·ν(G). No solved
+claim, no Lean label; the
+catalogue places it outside the
+Results table. The house's audit
+checked it at doc depth: nothing
+in the catalogue documents
+represents it as solved.
+
+===== 1.2.1176 (507 chars) =====
+# 1.2.1176 — the Bollobás–
+Erdős–Tuza note [attributed]
+
+A research note in the Partial
+results section: the Erdős–
+Gallai–Tuza problem (1992) —
+τ(G) = o(n) for c-hollow graphs.
+The note is careful to
+distinguish the maximal-
+independent-set version (its
+subject) from the separate
+maximum-independent-set
+conjecture of the same name, and
+records Cooper and Hollars's
+lower bound with its exact
+scope. No solved claim, no Lean
+label. Doc-depth check: the
+note's own distinctions match
+the sources it cites.
+
+===== 1.2.1177 (446 chars) =====
+# 1.2.1177 — the Erdős
+essential-component note
+[attributed]
+
+A research note in the Partial
+results section: Ruzsa's 1999
+question whether adjoining the
+set A = {2^m 3^n} ∪ {0} strictly
+raises Schnirelmann density,
+σ(A + (B ∪ {0})) > σ(B) for
+every B with 0 < σ(B) < 1. The
+note records the question, the
+equivalent expansion at half
+density, and that searches
+revealed no full answer. No
+solved claim, no Lean label.
+Checked at doc depth only.
+
+===== 1.2.1178 (411 chars) =====
+# 1.2.1178 — the Erdős–Oler log
+[attributed]
+
+A research log in the Partial
+results section: the Erdős–Oler
+packing problem — packings of
+unit-diameter disks in an
+equilateral triangle of side
+L + √3, and the conjectured
+extremal counts. The log
+documents work on the problem
+under an explicitly partial
+heading; no solved claim and no
+Lean label anywhere in the
+catalogue documents. Checked at
+doc depth only.
+
+===== 1.2.1179 (775 chars) =====
+# 1.2.1179 — the lonely-runner
+family [attributed]
+
+Fourteen catalogue items on the
+lonely runner conjecture and its
+speed cases, filed at doc depth:
+the random-runners resolution
+(cat. 132) and the fixed-speed
+cases — eight-speed (138),
+seven-speed (140), six-speed
+(142), five-speed (144), the
+Oravcová–Soták distance cases
+(146), Zhang's Question 8.4 on
+deletion values (148), the
+11–14 runner cases
+(150), ten runners (152), nine
+runners (154), eight runners
+(156), the tight six-speed case
+(158) — with two partials
+riding: shifted-runner
+counterexamples (168) and the
+two-insertion cases (171). Each
+item's label agreed with its
+package's stated scope on the
+audit's doc-depth reading; none
+is dressed as three-column
+verification. Membership as
+enumerated at 124.1.2.
+
+===== 1.2.1180 (413 chars) =====
+# 1.2.1180 — the Lüroth family
+[attributed]
+
+Five catalogue items on Lüroth
+series and their Diophantine
+approximation, filed at doc
+depth: the revised Tan–Zhou case
+(cat. 63) and the four
+Gravgaard–Lee cases — mixed
+growth (65), large digits (67),
+the diameter formula (69), and
+the upper/lower dichotomy (71).
+Each label agreed with its
+package's stated scope at doc
+depth. Membership as enumerated
+at 124.1.2.
+
+===== 1.2.1181 (433 chars) =====
+# 1.2.1181 — the D'Arcais
+family [attributed]
+
+Four catalogue items on the
+D'Arcais polynomials and plane
+partitions, filed at doc depth:
+the Heim–Neuhauser Turán-type
+inequalities (cat. 48), their
+polynomization route (50), the
+ordinary D'Arcais root
+conjecture (52, 🟢), and
+Charlton's zeros of the
+D'Arcais-like polynomials (54).
+Each label agreed with its
+package's stated scope at doc
+depth. Membership as enumerated
+at 124.1.2.
+
+===== 1.2.1182 (402 chars) =====
+# 1.2.1182 — the Pantone–Bóna
+terminal family [attributed]
+
+Four catalogue items on the
+Pantone–Bóna conjectures, filed
+at doc depth: the asymptotic
+counts (cat. 72, ⬜), the
+second-largest-terminal case
+(74, 🟡), the third-largest-
+terminal case (76, ⬜), and the
+second-smallest-terminal case
+(78, ⬜). Each label agreed with
+its package's stated scope at
+doc depth. Membership as
+enumerated at 124.1.2.
+
+===== 1.2.1183 (395 chars) =====
+# 1.2.1183 — the Ferreira–Simon
+family [attributed]
+
+Four catalogue items on the
+Ferreira–Simon conjectures,
+filed at doc depth: the diagonal
+Mittag–Leffler case (cat. 96,
+🟡), stochastic order (121, ⬜),
+the Ferreira–Simon conjecture
+itself (123, ⬜), and the Wright
+log-concavity case (129, ✅).
+Each
+label agreed with its package's
+stated scope at doc depth.
+Membership as enumerated at
+124.1.2.
+
+===== 1.2.1184 (491 chars) =====
+# 1.2.1184 — the circular-
+chromatic-index family
+[attributed]
+
+Six catalogue items on circular
+chromatic index, filed at doc
+depth: complete graphs minus an
+edge (cat. 126, the Mazák–
+Zrubák case, 🟡), minus a few
+edges (128, 🟡), circulants with
+index in the upper half (130,
+🟡), and the three partial delta
+cases — the remaining deltas
+(165), delta ≡ 2 mod 4 (166),
+delta ≡ 3 mod 4 (167). Each
+label agreed with its package's
+stated scope at doc depth.
+Membership as enumerated at
+124.1.2.
+
+===== 1.2.1185 (360 chars) =====
+# 1.2.1185 — the Athanasiadis–
+Chapoton family [attributed]
+
+Three catalogue items on
+Athanasiadis and Chapoton's
+conjectures, filed at doc depth:
+the q-zeta values (cat. 2, ⬜),
+the transmuted M-triangulations
+(4, ⬜), and the polar preorder
+duality (163, ✅). Each label
+agreed with its package's stated
+scope at doc depth. Membership
+as enumerated at 124.1.2.
+
+===== 1.2.1186 (343 chars) =====
+# 1.2.1186 — the Alexandersson
+family [attributed]
+
+Three catalogue items on
+Alexandersson's conjectures,
+filed at doc depth: the
+Fuss–Catalan case (cat. 116, ✅),
+parking-function excedance
+(122, ✅), and
+the transportation polytope
+(124, ⬜). Each label agreed with
+its package's stated scope at
+doc depth. Membership as
+enumerated at 124.1.2.
+
+===== 1.2.1187 (385 chars) =====
+# 1.2.1187 — the Gawron–Ulas
+family [attributed]
+
+Three catalogue items on the
+Gawron–Ulas line, filed at doc
+depth: Thue–Morse valuation
+growth with Miska (cat. 24, ✅),
+partition-sign nonperiodicity
+with
+Sobolewski (28, ⬜), and the
+Gawron–Miska–Ulas sign-density
+conjecture (30, ✅). Each label
+agreed with its package's stated
+scope at doc depth. Membership
+as enumerated at 124.1.2.
+
+===== 1.2.1188 (275 chars) =====
+# 1.2.1188 — the CUT family
+[attributed]
+
+Two catalogue items on the CUT
+conjectures, filed at doc depth:
+CUT family B (cat. 134, ✅) and
+CUT arithmetic periodicity (136,
+✅). Each label agreed with its
+package's stated scope at doc
+depth. Membership as enumerated
+at 124.1.2.
+
+===== 1.2.1189 (468 chars) =====
+# 1.2.1189 — the Ferroni-school
+Ehrhart family [attributed]
+
+Four catalogue items on the
+Ferroni school's Ehrhart and
+real-rootedness conjectures,
+filed at doc depth: Caiolo–
+Ferroni–Hoster (cat. 25, ✅),
+Ferroni–Pagaria–Vecchi's type-B
+real-rootedness (27, ⬜),
+Ferroni–Higashitani's first-three
+interior Ehrhart question
+(60, ✅), and Ferroni–
+Morales–Panova (62, 🟡). Each
+label agreed with its package's
+stated scope at doc depth.
+Membership as enumerated at
+124.1.2.
+
+===== 1.2.1190 (767 chars) =====
+# 1.2.1190 — doc-depth graph
+theory and combinatorics
+[attributed]
+
+Thirty-four catalogue items in
+graph theory and combinatorics,
+filed at doc depth as one group:
+among them Dukes's revstack
+conjecture (cat. 16), the
+DBGPS derangement pair (32, 34),
+the Erdős–Gyárfás case (81), the
+Horňák–Woźniak spider case (82,
+the spider half of Li's story at
+1.2.1167), distance graphs
+(100), Gyárfás's degree-
+repetition problem
+(111), and the partials — wild
+number complete graphs (164),
+Frankl generator families (170),
+Erdős–Gyárfás abelian covers
+(173), and the Hadamard 2396
+case (174). Each item's label
+agreed with its package's stated
+scope on the audit's doc-depth
+reading; none is dressed as
+three-column verification. The
+full membership is enumerated
+at 124.1.2.
+
+===== 1.2.1191 (680 chars) =====
+# 1.2.1191 — doc-depth number
+theory, analysis and
+probability [attributed]
+
+Forty-eight catalogue items in
+number theory, analysis and
+probability, filed at doc depth
+as one group: among them
+Nuttall's cumulant case (cat. 5),
+Sokal's Apéry case (8, 🟡), the
+Dilcher–Kidwai–Tomkins Stern
+case (14, 🟢), the Kovalev line
+(36, 43, 95), the Benfield–
+Lippard pair (44, 46), the
+Hajdu–Sárközy pair (47, 49), the
+Steinerberger line (55, 115,
+117), and the Erdős–Granville–
+Pomerance–Spira partial (172).
+Each item's label agreed with
+its package's stated scope on
+the audit's doc-depth reading;
+none is dressed as three-column
+verification. The full membership
+is enumerated at 124.1.2.
+
+===== 1.2.1192 (599 chars) =====
+# 1.2.1192 — doc-depth algebraic
+combinatorics and geometry
+[attributed]
+
+Twenty-eight catalogue items in
+algebraic combinatorics and
+geometry, filed at doc depth as
+one group: among them Gessel–
+Zhuang pinnacle sets (cat. 6),
+the Braun–Bruegge pair (64, 66),
+Higashitani–Kummer–Michałek
+(103), the Chern–Fu–Lin pair
+(153, 155 — the citing paper of
+1.2.1166, here as claimant), and
+the Sagan–Wilson pair (159,
+161). Each item's label agreed
+with its package's stated scope
+on the audit's doc-depth
+reading; none is dressed as
+three-column verification. The
+full membership is enumerated
+at 124.1.2.
+

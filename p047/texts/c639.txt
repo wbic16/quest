@@ -1,0 +1,20 @@
+Concept: loop weighting. Paper 047's
+apportionment device: non-negative
+weights omega_t, summing to one over
+the loops, fixing how strongly each
+member of the latent thought
+distribution trajectory (1.2.636) is
+credited in RLTT's gradient (1.2.637).
+Three deterministic schemes are named:
+uniform (every loop an equally valid
+draft), progressive (later loops
+weighted as t^alpha, refinements
+nearer the truth), and exit-probability
+weighting (1.2.640). The paper's
+sensitivity analysis finds the choice
+second-order: the gains survive all
+three, which it reads as the exposure
+of the trajectory, not the schedule,
+doing the work. Builds on 1.2.637.
+Source: Paper 047, Sections 4.1 and
+A.3.

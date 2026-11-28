@@ -1,0 +1,48 @@
+# Paper 038 — the formal core: the loop, the contrast, and the machines it runs
+
+THE OBJECT. A looped Transformer (1.2.523)
+applies one shared block f for R recurrent
+iterations: h_0 -> h_1 -> ... -> h_R, and
+the final state is read out through the
+coda and head, z_R = lm_head(coda(h_R)),
+p_R = softmax(z_R) (the paper's Eq. 1).
+Every intermediate state can be read out
+the same way; standard decoding discards
+all but h_R. The states form the recurrent
+trajectory (1.2.524).
+
+THE METHOD. LoopCD (1.2.526) takes the
+first state h_1 as an aligned weak
+reference for the final state and
+extrapolates away from it, in the line of
+contrastive decoding (1.2.525). In hidden
+space (Eq. 2): h' = h_R + w(h_R - h_1),
+then one pass through coda and head —
+LoopCD-Hidden (1.2.528). In logit space
+(Eq. 3): z_1 and z_R both read out, and
+z' = z_R + w(z_R - z_1), at the price of
+one extra readout — LoopCD-Logits
+(1.2.527); its probability form is
+p'(v) proportional to p_s(v) (p_s(v) /
+p_w(v))^w (Appendix A.3). The strength w
+(1.2.529) is fixed per setting, or, for
+the logit form, adaptive (Eq. 4):
+w = w_max [1 - (p_(1) - p_(2))], from the
+unguided prediction's top-two margin.
+
+THE MACHINES (charter rule 13). Two
+machines are stated in the work, drawn at
+1.5.2: the LoopCD decoding loop — iterate,
+read out, contrast, gate, emit, per token;
+and the depth-halving substitution of
+Section 4.3 — run at half the iterations
+under guidance, and account the saved
+FLOPs. The analysis chapters state the
+dynamics the machines run on: the
+weak-to-strong trajectory (1.2.530), the
+contrast's two parts (1.2.531), the
+concentration on close decisions
+(1.2.532), coda attenuation (1.2.534), the
+completed-iteration boundary (1.2.535),
+and burn-in under noise initialization
+(1.2.536).

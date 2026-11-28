@@ -1,0 +1,19 @@
+model-size configs paired: 26
+unpaired: []
+pass@1*: max relative drop 23.27% (InCoder [18] 6.7B: 15.9 -> 12.2); 2nd 19.50% (CodeGen2 [45] 3B); 3rd 18.54% (CodeGen [46] 16B)
+pass@1: max relative drop 21.00% (InCoder [18] 1.3B: 10.0 -> 7.9); 2nd 20.51% (InCoder [18] 6.7B); 3rd 17.93% (CodeGen [46] 2B)
+pass@10: max relative drop 23.73% (GPT-Neo [5] 2.7B: 11.8 -> 9.0); 2nd 22.55% (PolyCoder [70] 2.7B); 3rd 19.86% (InCoder [18] 6.7B)
+pass@100: max relative drop 24.68% (StableLM [60] 7B: 15.8 -> 11.9); 2nd 20.47% (PolyCoder [70] 2.7B); 3rd 18.84% (GPT-Neo [5] 2.7B)
+
+printed percentages in section 3 text (relative drop of pass@1*):
+  CodeGen [46] 16B: base 32.9 -> extra 26.8; recomputed 18.54% vs printed 18.5%
+  CodeLlama [54] 34B: base 51.8 -> extra 42.7; recomputed 17.57% vs printed 17.6%
+  StarCoder [13] 15B: base 34.1 -> extra 29.3; recomputed 14.08% vs printed 14.1%
+  ChatGPT [48] N/A: base 73.2 -> extra 63.4; recomputed 13.39% vs printed 12.6%
+  GPT-4 [49] N/A: base 88.4 -> extra 76.2; recomputed 13.80% vs printed 13.1%
+
+mis-ranking pairs (pass@1*):
+  WizardCoder-CodeLlama [38]: base 73.2 vs ChatGPT 73.2; +extra 64.6 vs 63.4
+  Phind-CodeLlama [52]: base 71.3 vs ChatGPT 73.2; +extra 67.1 vs 63.4
+  SantaCoder-1.1B vs InCoder-6.7B: base 14.6 vs 15.9; +extra 12.8 vs 12.2
+  Vicuna-7B vs InCoder-1.3B: base 11.6 vs 12.2; +extra 11.0 vs 10.4

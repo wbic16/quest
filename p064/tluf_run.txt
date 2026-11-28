@@ -1,0 +1,31 @@
+TLUF solver leg for Paper 064 (run on ni-knight, 2026-11-25).
+Input identities verified by sha256 on the node before the run:
+before = p064-before.phext, sha256
+9818e200e88c6045931eddeda20d3388616e13b78bbfce83458b9060bf53fd24
+(the P063 close, verified first-hand at the snapshot);
+after = the post-064 research.phext, sha256
+5eb1cbbe40d08cbfc18f507039e58c68f03a05c71b424c84c86eb22d71ded8dc.
+
+=== CHECK ===
+mode: check
+input: /home/wbic16/p064-after.phext (4150892 bytes, xxh64 bfbff30bd137f5d6)
+scrolls: 1882
+registry: section 1.1.1/1.1.1/1.4. — 1876 listed entries + 6 section pages (True/stipulation by self-entry)
+counts: True 601 (stipulation 451, verified 150); False 2 (refuted 2); Unknown 1272 (attributed 1156, open 54, synthesis 60, estimate 2); Fiction 7 (construction 7)
+verdict: ACCURATE
+assumptions: none
+check exit: 0
+
+=== PRESERVE ===
+mode: preserve
+before: /home/wbic16/p064-before.phext (4111333 bytes, xxh64 0bf66d8f4c082d05) — 1869 scrolls, 1869 entries; counts: True 599 (stipulation 451, verified 148); False 2 (refuted 2); Unknown 1261 (attributed 1146, open 53, synthesis 60, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/p064-after.phext (4150892 bytes, xxh64 bfbff30bd137f5d6) — 1882 scrolls, 1882 entries; counts: True 601 (stipulation 451, verified 150); False 2 (refuted 2); Unknown 1272 (attributed 1156, open 54, synthesis 60, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 13 additions, 0 legal transitions, 1869 unchanged
+verdict: ACCURATE
+assumptions: none
+preserve exit: 0
+
+=== ARITH AFTER (moat-prep, same pair) ===
+delta: additions 13, deletions 0, transitions 0;
+new concepts 4 / 820 — NI = 0.0049.

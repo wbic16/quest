@@ -1,0 +1,72 @@
+
+
+# Paper 031 — the formal core: the equivalence, the shared training, and the machines
+
+THE EQUIVALENCE (concept 1.2.447;
+foundations 1.3.342, 1.3.343). Fix the
+tokenization. The model's loss on the text,
+summed in bits, is the ideal compressed
+length; arithmetic coding (1.3.342) spends
+those probabilities as interval cuts, so the
+predictor's quality and the artifact's size
+are one number read two ways.
+
+THE SHARED TRAINING (concept 1.2.449). Both
+sides start from identical weights — random,
+for the online run — and step together:
+(1) predict the next token's probabilities
+from the text both sides already hold;
+(2) the encoder writes the token under those
+probabilities, the decoder recovers it from
+the stream; (3) both apply the same training
+update. Then repeat. The learned weights
+exist on the decoder's side because the
+decoder re-ran the learning, not because
+anything carried them.
+
+MACHINE M1 — the shared predict-code-learn
+loop [stated in the piece]. States: PREDICT;
+CODE; LEARN; and, nested in LEARN, REPLAY —
+extra passes over a window of already-decoded
+text (1.2.450). Moves: CODE follows PREDICT
+on the same probabilities; LEARN follows
+CODE once both sides hold the token; PREDICT
+resumes on the updated weights. The gap
+named for the machine is its silent one: the
+two runs must stay bit-identical —
+probabilities and updates fully
+deterministic, as the piece requires — and
+nothing in the stream checks that they have.
+A drift between the encoder's weights and
+the decoder's is invisible until the decode
+fails, and the machine has no state for 'the
+two sides have quietly become different
+models'.
+
+THE PRIOR AND ITS EXPANSION (concepts
+1.2.453, 1.2.454). Offline, a compact model
+is trained and quantized; its stored blocks
+are laid into a twelve-layer frame —
+repeated, in Cycle2's cycle, or padded with
+identity blocks that at first pass their
+input through unchanged. Online, each placed
+block becomes an independent layer and
+specializes.
+
+MACHINE M2 — the expansion of a shared prior
+[stated in the piece]. States: STORED
+SHARED (each block held once, its weights
+tied across the frame); EXPANDED (copies
+placed in the twelve layer slots);
+SPECIALIZING (the copies train independently
+and their weights diverge). Moves: expansion
+fires once, at the start of the run,
+identically on both sides; specialization is
+the ordinary online learning of M1 acting on
+untied copies. The gap named for the machine:
+after expansion the stored form no longer
+describes the running model — the 4.33 MB
+buys a starting point whose descendants it
+does not contain, and the artifact's
+accounting (1.2.448) charges the ancestor,
+never the descendants.

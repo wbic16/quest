@@ -1,0 +1,57 @@
+# 72.1.2 — State machines
+
+M1, the quantification-and-decoding
+pipeline [stated]: the method's two
+lives, joined at the database. In its
+offline life a training prompt is
+SCORED under every candidate contrast
+of the noisy half (1.2.731); the
+winning layer is LABELLED, or the
+prompt is labelled NO-CONTRAST where
+the final layer already suffices
+(1.2.728); the pairs ACCUMULATE into
+the prompt–layer database (1.2.726);
+a lightweight classifier is TRAINED
+on the pairs (1.2.727). In its
+inference life each new prompt is
+CLASSIFIED (or matched by similarity,
+1.2.729); the forward pass runs once;
+where the label is a layer, the two
+readouts are CONTRASTED under the
+plausibility gate and the token is
+DECODED from the difference; where
+the label is -1 the final layer
+decodes alone. NAMED GAPS: no
+transition from inference back to
+labelling — a prompt the predictor
+mislabels is never re-quantified, and
+the database does not grow from use;
+and no state records which prompts
+the gate, rather than the contrast,
+decided. Home: 72.1.2; concepts
+1.2.725, 1.2.726, 1.2.727, 1.2.728.
+[stated]
+
+M2, the hesitation machine
+[synthesis]: the life of one token
+inside the contrast. The final layer
+stands CONFIDENT or HESITANT (1.2.730)
+over its next token. HESITANT, the
+shallow readout's lean can tip it:
+the subtraction REMOVES the shallow
+candidate's support and the token
+SETTLES on the deep one. CONFIDENT,
+the subtraction passes through
+without effect — the ranking is
+unchanged whether the confidence is
+right or wrong. NAMED GAPS: no state
+for a token made hesitant by the
+contrast itself — the subtraction can
+create the near-tie it then settles,
+and the machine does not distinguish
+a found hesitation from a made one;
+and conviction has no appeal — a
+confident error exits the machine
+exactly as a confident truth does
+(1.2.732). Home: 72.1.2; concepts
+1.2.730, 1.2.722. [synthesis]

@@ -1,0 +1,20 @@
+Concept: recurrence collapse. The
+failure family of recurrent-depth
+pretraining, in the two species the
+paper's failed runs exhibit.
+Hidden-state collapse: the states of
+different tokens grow correlated
+toward 1.0 early in training and
+reasoning dies with them; it is cured
+by the initialization and the
+sandwich norms that keep the state's
+scale governed. State-ignoring
+collapse: the model learns to not
+read its own state at all — training
+looks healthy, but nothing improves
+with more recurrences at test time;
+it is cured by the random initial
+state and the input injected at every
+step, which make the state impossible
+to route around. Source: Paper 048,
+Section 4.3.

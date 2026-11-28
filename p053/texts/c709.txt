@@ -1,0 +1,21 @@
+# 1.2.709 — the hybrid thinking model
+
+A single set of weights that runs in
+two regimes — an explicit
+chain-of-thought regime and a
+direct-answer regime — the regime
+selected per query rather than per
+checkpoint. Before this family the
+regimes were different models, an
+instruct model and a reasoning model;
+the hybrid makes the regime a property
+of the conversation, not of the
+artifact. The two regimes share one
+vocabulary, one template and one
+training history (1.2.710), and the
+report's tables print them as two
+columns of one model. The book's
+looped-Transformer line (Chapters
+56-68) varies depth inside one regime;
+the hybrid varies whether depth is
+spent in the open at all.

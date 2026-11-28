@@ -1,0 +1,90 @@
+
+
+# Paper 034 — reasoning, kept as code: CPU-ARC (Belcak, Heinrich, Muralidharan, Diao, Molchanov)
+
+Source: CPU-ARC: Agentic Reasoning Caching
+for on-CPU Reasoning Reuse, by Peter Belcak,
+Greg Heinrich, Saurav Muralidharan, Shizhe
+Diao, and Pavlo Molchanov, of NVIDIA
+Research — arXiv:2611.09891, first version
+posted 2026-11-06, in the arXiv class for
+artificial intelligence. The piece carries
+two links of its own: the laboratory's page,
+and the page of Project Moonshot: Local
+Frontier Intelligence at NVIDIA Research,
+the effort under which the work is listed.
+Taken in as Paper 034 at Will's posting of
+the bare link in the MOAT chat, 2026-11-21 —
+outside the test of the skim fixed in
+advance: the Will-posted stratum of that
+sample closed at Paper 029, so no seal
+stands for this paper and no score is
+computed. The filing is made in the ordinary
+way; its axis judgment stands written at
+filing in the chapter (52.1.5), and its
+Novelty Index is computed from the filed
+delta and entered in the ledger, as every
+paper's is.
+
+THE READING. The piece was read entire in
+its HTML form at its arXiv address: the four
+sections, the eighteen references, and the
+four appendices — among them the two worked
+examples carried end to end (an ideal-gas
+problem and a thermodynamics problem, each
+shown as question, source trace, cache
+entry, compiled entry, and output), the
+per-role cost tables for all eight benchmark
+sets, and the account of how the small
+target model was made. The house's checks on
+the piece's own numbers are recorded at
+52.1.3; what was not checked is stated there
+too.
+
+THE SHAPE OF THE WORK. The piece opens from
+a single observation, drawn on a benchmark
+problem in its first table: a model's
+reasoning over a problem barely changes when
+the problem's wording changes, and changes
+only in its arithmetic when the problem's
+values change — yet the model pays the full
+price of reasoning on every instance, as if
+nothing had been solved before. The work
+that follows is the building of the thing
+that pays once: a cache whose entries are
+programs (1.2.471), addressed by description
+rather than by name (1.2.474), built by a
+five-phase construction (1.2.475), served
+through a gate that falls through to the
+full model on any miss or failure (1.2.476),
+and priced by the split between what an
+entry costs to build and what it costs to
+invoke (1.2.480). The proving ground is
+chosen hard on purpose: not the repetitive
+agent traffic the method is aimed at, but
+six difficult benchmarks of mathematics and
+science — five hundred competition problems,
+three years of an invitational examination,
+a graduate-level science set, a school word
+problem set, a broad knowledge set, and a
+university science set, eight sets in all —
+on the stated reasoning that a method which
+can cache the intelligence those sets
+measure can plausibly cache the easier
+intelligence of agent work.
+
+THE RUNS, AS REPORTED. In the paper's
+experiments the source and the builder are
+one model (a frontier model with extended
+thinking, named in the piece), the generator
+of test changes is the same model, and every
+judging committee is two instances of it,
+deciding by unanimity. The target is first a
+small frontier model and then the fine-tuned
+one-billion-parameter model of the paper's
+own making (1.2.479); the likeness search
+runs on a small embedding model's vectors
+over a flat index, on the CPU. The results
+stand at 52.1.4, as the paper's claims; the
+chapter's own verified ground is smaller
+and stands at 52.1.3.

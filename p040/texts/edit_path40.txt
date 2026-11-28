@@ -1,0 +1,53 @@
+PAPER 040 (2026-11-24) — Training-Free
+Looped Transformers (Chen, Li, Liang,
+Lao, Liu), an inference-time wrapper
+that loops a frozen checkpoint's
+mid-stack block without any training:
+the block read as one forward Euler step
+on its own residual field, the loop run
+as a finer integration of the same
+trained endpoint, by damped sub-stepping
+or an anchored Runge-Kutta blend.
+Chapter 58. Cluster AT extended — the
+trajectory as its own reference: the
+training-free loop wrapper; the window
+residual field; the block as a forward
+Euler step; endpoint preservation;
+damped sub-stepping; the anchored
+Runge-Kutta blend; block-mode iteration;
+layer-mode iteration; routing thrash;
+the depth fraction rule; non-contraction
+of the looped block; the snapshot/restore
+cache protocol; the frozen-knowledge
+refiner; position-search overfitting.
+One foundation laid down: an explicit
+Runge-Kutta method (1.3.369). No word
+filed by the tracker. No revision of
+held concepts — the looped Transformer
+(1.2.523) confirmed in its assertions,
+its own lineage having named this paper,
+not changed. One claim stands by
+receipt: the house's check of the
+paper's internal arithmetic (58.1.3).
+Questions Q194-Q197 opened; none closed.
+The pass also carries the Chapter 50
+addendum (50.1.7): the step for 1.2.460
+tightened to independent-kernel checking
+on a post-fix toolchain, the build leg's
+clean completion recorded, the claim
+standing attributed. A network taking-in
+— the second by reference traversal: no
+seal, no score, the pre-registered
+sample untouched (it closed at Paper
+036). The Novelty Index stands at 0.0250
+and the Oracle holds, about 75%, entered
+in the ledger only, on the grounds at
+1.1.4. Its author check stands at
+58.1.6. Restructuring Pass #25 fell due
+in this taking-in — the count, 560,
+reached the line set at Pass #24 — and
+ran; its log stands at 1.1.5.
+
+NEXT: the next restructuring pass falls due
+at Paper 045 or 580 canonical concepts;
+questions stand open at Q197.

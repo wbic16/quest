@@ -1,0 +1,16 @@
+Foundation: the Jensen-Shannon divergence.
+A measure of how far apart two probability
+distributions stand: take their average
+distribution, measure each one's
+Kullback-Leibler divergence from that
+average, and halve the sum. Unlike the
+Kullback-Leibler divergence it is
+symmetric — the distance from P to Q
+equals the distance from Q to P — and
+bounded: at most 1 bit when logarithms are
+base 2, so it reads as a fraction of one
+yes-no question. Paper 038 uses it as the
+ruler for how far an intermediate
+prediction stands from the final one.
+Builds on: probability distribution,
+logarithm. Source: Paper 038.

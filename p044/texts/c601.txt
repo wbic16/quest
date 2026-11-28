@@ -1,0 +1,24 @@
+Concept: the latent reward model (LRM).
+A lightweight classifier over latent
+trajectories, trained on the base
+model's own sampled trajectories
+labelled by whether their answers were
+correct, and then spent as a reward
+model: its correctness probability for a
+trajectory is the reward that selection
+(1.2.600) and voting (1.2.610) spend.
+The instrument is the paper's discovery
+made usable — because correct and
+incorrect trajectories are separable
+(1.2.602), a probe can price a thought
+before its answer exists. It is trained
+once, per domain or across domains
+(1.2.608), by ordinary supervised
+fitting. It is not a verifier and checks
+nothing: it reads the trajectory's own
+geometry and dynamics, which is why its
+signal is available mid-thought
+(1.2.606) and for trajectories whose
+answers cannot be checked at all. Builds
+on 1.2.602 and 1.2.606. Source: Paper
+044, Sections 3.3 and 5.

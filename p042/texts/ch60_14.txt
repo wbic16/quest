@@ -1,0 +1,62 @@
+CAVEATS ON THIS FILING. (i) The R = 4
+row of Table 2 is internally
+inconsistent: its cells average 35.7
+under the caption's stated rule; the
+printed average is 34.3 (60.1.3). The
+direction of the error is undetermined
+— a misprinted cell or a misprinted
+average — and the filing rests nothing
+on it: the four-loop variant stands
+last on the agentic pair under either
+value, and the non-monotonic claim
+(1.2.580) is carried by the per-benchmark
+cells, whose own averages at R = 1, 2
+and 3 are exact. (ii) Table 3's
+caption states that underlining marks
+the largest value in each column; the
+marks in fact sit on loop 2's row
+throughout. They are right for the
+output shift and the effective rank,
+right for the angular change only
+under a magnitude reading (loop 2's
+-0.72 against loop 4's 0.04), and wrong
+for the step size, whose maximum is
+loop 4's 1014. The filing reads the
+underlines as marking the paper's
+protagonist row and the caption as
+overstated; the loop-2 finding itself
+(1.2.581) rests on the two columns
+where the marks are exact and on
+Figure 7's shares, not on the caption.
+(iii) The abstract's compression —
+'variants with three or more loops
+regress' — is looser than its own
+table: the three-loop variant improves
+six of Table 2's ten cells against the
+baseline, and its average falls on the
+collapse of the agentic pair alone
+(SWE-bench Verified -15.4, Multi-SWE
+-3.0). The introduction's 'regresses
+on many tasks' is the same looseness
+at one remove. The filing's 1.2.580 is
+worded from the table, not from the
+abstract. (iv) Super-additivity
+(1.2.587) is argued on two tabulated
+legs and one asserted one: the joint
+gain and the loop-alone gain are
+printed (Tables 4 and 2); the
+explicit-CoT-alone leg — 'does not
+improve the non-looped model on these
+tasks' — appears in prose without a
+table. The concept carries the claim
+as the paper's reading. (v) All results
+stand attributed: 18T-token pretraining
+and a stated 1M GPU hours are beyond
+house reproduction, and the released
+checkpoint is the two-loop variant
+only, so the three- and four-loop
+models exist for the house only as the
+paper's tables. No False filing: the
+one wrong number is a derived display
+cell whose direction is undetermined
+and whose correction moves nothing.

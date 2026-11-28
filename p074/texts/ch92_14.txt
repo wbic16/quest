@@ -1,0 +1,57 @@
+# 92.1.4 — Caveats
+
+The splits are printed as round
+numbers only. Over 16,000
+training pairs, ~2K validation,
+~3K test — no exact count stands
+anywhere in the work, so no
+per-split arithmetic can be
+closed against it, and the token
+question (Q331) cannot be settled
+from the work's own pages either:
+the derivable total assumes the
+printed 16,000.
+
+The human score is a validation
+score. Human performance was
+measured on development data, by
+majority vote of annotators
+qualified at 90 percent, and the
+table's human test cell is empty;
+every human–model gap the work
+headlines therefore crosses
+splits — the caption's 'roughly
+20 absolute points' crosses them
+and overstates besides (92.1.3).
+
+The token total does not follow.
+'Over 3.7 million lexical tokens
+in the training data' exceeds
+what the work's own averages and
+count produce by 2,893,600
+(92.1.3); what counting reaches
+it — all splits, subwords, the
+pre-filter pool — the work does
+not say. The filed figure is the
+derivable one.
+
+The reported scores are
+best-of-search. Fine-tuning was
+often unstable, some
+configurations at chance,
+particularly for BERT; the work
+reports the best-scoring
+configuration on validation for
+each model. The filed scores are
+the work's, as printed, and
+cannot be re-run from this desk.
+
+The key carries unmeasured noise
+of its own. The work's manual
+inspection finds some scored
+'mistakes' actually correct, but
+needing a web search to verify;
+it prints no error rate for the
+key, and its convenience class
+(1.2.888) keys preference as
+correctness without a count.

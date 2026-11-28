@@ -1,0 +1,65 @@
+# Paper 054 house check — ALW (Zhou et al., Findings of ACL 2025)
+# Declarations in the moat-prep harness shapes; values read from the
+# held text (alw-flow.txt / alw.txt). tables.json idx 0 = Table 1,
+# hand-extracted from the PDF text (no HTML source exists for this
+# paper) and cross-verified between Table 1 and Table 7.
+
+# Table 1: every row's printed Average is the mean of its eight cells
+tables-mean tables.json 0 tol 0.1
+
+# The headline gains (abstract + section 4.2.1)
+arith 20.1 - 13.6 == 6.5 tol 0.05
+ratio 6.5 / 13.6 == 0.478 tol 0.01
+arith 41.7 - 32.6 == 9.1 tol 0.05
+ratio 9.1 / 32.6 == 0.279 tol 0.01
+arith 55.3 - 50.8 == 4.5 tol 0.05
+ratio 4.5 / 50.8 == 0.089 tol 0.01
+arith 43.1 - 37.9 == 5.2 tol 0.05
+
+# Table 4's transfer claim: MMLU-trained, BBH tested, 96% of in-domain
+ratio 40.4 / 41.7 == 0.969 tol 0.01
+
+# Figure 4 latency ratios (vanilla 151.25 ms/token)
+ratio 161.57 / 151.25 == 1.068 tol 0.005
+ratio 165.83 / 151.25 == 1.096 tol 0.01
+ratio 207.08 / 151.25 == 1.369 tol 0.01
+
+# Table 9 error proportions sum to their printed totals (132 questions)
+arith 6.1 + 30.3 == 36.4 tol 0.05
+arith 36.4 + 42.4 == 78.8 tol 0.05
+arith 78.8 + 7.6 == 86.4 tol 0.05
+arith 5.3 + 30.3 == 35.6 tol 0.05
+arith 35.6 + 40.9 == 76.5 tol 0.05
+arith 76.5 + 3.0 == 79.5 tol 0.05
+
+# Table 3 ablation deltas against the RoBERTa-base row (36.3/29.8/41.7)
+arith 36.3 - 0.2 == 36.1 tol 0.05
+arith 29.8 + 1.6 == 31.4 tol 0.05
+arith 41.7 - 1.2 == 40.5 tol 0.05
+arith 36.3 - 8.9 == 27.4 tol 0.05
+arith 29.8 - 13.3 == 16.5 tol 0.05
+arith 41.7 - 1.0 == 40.7 tol 0.05
+
+# Table 6 most-frequent-layer deltas against the predictor's results
+arith 20.1 - 8.0 == 12.1 tol 0.05
+arith 78.1 - 0.1 == 78.0 tol 0.05
+arith 70.3 - 5.2 == 65.1 tol 0.05
+arith 55.3 - 3.0 == 52.3 tol 0.05
+arith 81.3 - 0.8 == 80.5 tol 0.05
+
+# Table 8 random-layer deltas against the predictor's results
+arith 20.1 - 8.7 == 11.4 tol 0.05
+arith 29.8 - 3.4 == 26.4 tol 0.05
+arith 50.4 - 11.6 == 38.8 tol 0.05
+arith 40.4 - 2.5 == 37.9 tol 0.05
+
+# Small counts the prose builds on
+arith 32 + 1 == 33 tol 0
+arith 17 + 1 == 18 tol 0
+arith 8524 - 8506 == 18 tol 0
+ratio 7000 / 110 == 63.6 tol 0.5
+count alw.txt 5,621 == 1
+present alw.txt 147 times
+
+# Table 14 (Appendix K): the two prose averages claimed for BBH sub-tasks
+tables-mean tables.json 1 tol 0.1

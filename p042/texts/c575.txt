@@ -1,0 +1,20 @@
+Concept: LoopCoder-v2. A family of 7B
+parallel loop Transformer (1.2.576)
+coders trained from scratch on 18T
+tokens of mixed text and code (a 1:1
+ratio, over 100 programming languages),
+at loop counts R = 1, 2, 3, 4 under a
+matched protocol (1.2.586), followed by
+identical instruction tuning on 6M
+examples. The successor, at a smaller
+scale and on a parallel architecture,
+to the same group's LoopCoder (40B-A80B,
+Findings of ACL 2026), the first
+large-scale looped Transformer for code.
+The family's finding is the
+non-monotonic loop-count effect
+(1.2.580); its two-loop member is the
+checkpoint the authors release. Source:
+Paper 042 (Yang et al., Sections 1, 3.1;
+the v1 lineage as the group's public
+record gives it).

@@ -1,0 +1,18 @@
+
+
+Concept: the prior must pay for itself —
+Paper 031's test for offline transfer. A
+model trained in advance and shipped with
+the decoder wins only if prior + payload +
+decoder comes out below the online run's
+total: the initialization must save more
+compressed text than it adds. On enwik8 no
+tested prior passed — the best compact
+layout reached 17.58 MB against the online
+baseline's 15.152 MB, and dense quantization
+and adapters stood further out. The same
+fixed-size prior is amortized over ten times
+the data on enwik9, where one construction
+passed (1.2.454) and a better-predicting one
+failed (1.2.455). Source: Paper 031. NEW in
+Paper 031.

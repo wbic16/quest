@@ -1,0 +1,51 @@
+# 120.1.4 — Caveats
+
+(1) The scaling headline stands on
+a figure alone: Section 4.5's
+claim — the best final Task
+Average under the unified
+generative protocol, at budgets to
+about 2000 EFLOPs — is carried by
+Figure 10 entire; the text prints
+no final numbers for the
+three-family comparison, so the
+claim files attributed, and the
+missing numbers stand as Q462.
+(2) The internal evidence (RQ1–RQ3)
+runs on three benchmarks only
+(LAMBADA, MMLU, SIQA), on sampled
+subsets of their test sets, under
+a strict-string-matching generative
+protocol whose absolute scores the
+paper itself calls low; figure-read
+values (the timeshift peaks, the
+CFG and step curves) file
+attributed, not recomputed. (3)
+The baselines are the authors' own
+retrainings under matched settings
+(the paper's stated protocol);
+no external checkpoint of AR or
+LLaDA is scored, and LLaDA's
+denoising length is set to the
+generation length by the protocol's
+own choice. (4) The multimodal
+extension (Section 5.5) is a
+preliminary prototype on internal
+data, qualitative only, by the
+paper's own statement; it files as
+the paper's direction, not as a
+result (Q466). (5) The held text
+is the arXiv v1 HTML; the crude
+tag-strip triples displayed
+formulas in TeX dress, and table
+cells were verified against the
+source rendering wherever a filed
+number rests on one (Tables 2, 3,
+5, 6 recompute entire — 120.1.3).
+(6) The paper's Afterword (Section
+8) argues a broader
+model-environment programme; the
+filing files the construction and
+its evidence, and the Afterword's
+programme stands as the authors'
+framing, not as filed claims.

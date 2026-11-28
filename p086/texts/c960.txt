@@ -1,0 +1,54 @@
+# 1.2.960 — The automatic extension theorems
+
+Theorems 1.12, 1.13 and 1.15 of the
+work, proved in its Section 8. Let M
+be a G-Nash manifold, E a tempered
+G-vector bundle, U a G-stable open
+Nash submanifold, Z = M ∖ U with
+finitely many G-orbits, and
+Γ^ς_Z = Γ^ς(M, E) / Γ^ς(U, E|_U) the
+boundary quotient. Theorem 8.5 (the
+engine, stated as Theorem 1.12): if
+at every z in Z and every k ≥ 0 the
+stabilizer homology
+H^S_{i+1}(G_z; E_z ⊗ Sym^k(N*_z) ⊗
+δ_{G/G_z} ⊗ χ) is finite dimensional
+and H^S_i of the same vanishes, then
+H^S_i(G; Γ^ς_Z ⊗ χ) = 0 — the
+boundary contributes nothing in
+degree i. Theorem 1.13 reads it as
+extension: extension by zero induces
+an injective map on H^S_{i−1} and a
+surjective OPEN map on H^S_i from
+the open part to the whole (openness
+by Lemma 8.6, the work's own lemma:
+a surjective map on Frechet-complex
+homology is open), an isomorphism
+under the same vanishing one degree
+down. Theorem 1.15 is the finite-rank
+form: for finite-dimensional fibres
+the stabilizer conditions become a
+subquotient-avoidance test on the
+Levi factor's homology, through the
+vanishing criterion 1.2.961. The
+proof is the Borel filtration
+machine: Borel's lemma (1.2.959)
+filters the quotient by vanishing
+order, Shapiro's lemma (1.2.957)
+moves each graded piece to a
+stabilizer, and a Mittag-Leffler
+limit (Lemma 8.4) assembles the
+degrees. Its examples are Tate's
+thesis (Example 1.16) and the
+uniqueness of Whittaker models
+(Example 1.17). Filed as the homology
+theory's form of the cluster's
+recurring shape: extension across a
+stable open, priced at the boundary —
+Xiao's extension theorem (1.2.939) is
+the same shape for distributions
+themselves. Theorem 1.15 is one of
+the two results the version of
+record corrects against the
+published version (103.1.4).
+(Paper 085, Chapter 103.)

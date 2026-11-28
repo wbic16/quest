@@ -1,0 +1,30 @@
+# 1.2.808 — contrastive decoding for reasoning
+
+Li et al.'s contrastive decoding
+(1.2.525) carried out of open-ended
+generation into reasoning (O'Brien &
+Lewis, Paper 063): under
+chain-of-thought prompting, the
+expert–amateur contrast improves on
+greedy decoding across the LLaMA
+family, on arithmetic generation
+and multiple-choice ranking alike.
+Generation had been split by custom
+— sampling for open text, greedy
+for reasoning, each risking the
+other's failure — and the paper's
+claim is that one decoding method
+serves both: the same contrast that
+kept open text from its degenerate
+modes keeps a reasoning chain from
+its abstract errors and its copying
+(1.2.816). The headline gains are
+real but smaller than printed:
+GSM8K rises 7.8 points at 30B where
+the paper claims 8.1 (81.1.4). The
+gains have a condition the
+generation work never had to state:
+the reasoning must be externalized
+first — without chain-of-thought
+the contrast finds no gap to spend
+(1.2.811). (Paper 063, Chapter 81.)

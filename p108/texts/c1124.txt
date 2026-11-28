@@ -1,0 +1,30 @@
+Concept: the Rademacher stability
+example — Paper 103's §1.2 witness
+that degree-1 methods cannot beat
+the square-root barrier. On
+X = Y = {−1,+1}^r under the
+uniform product measure, the
+biased Rademacher inner-product
+matrix A_Rad(x, y) = μ0 +
+√(1−μ0²) · ⟨x, y⟩/r (μ0 ∈ (0, 1/2])
+has rank r + 1, expectation μ0,
+unit row and column L2 norms, and
+r equal centered singular values
+≍ r^{−1/2}; and it is two-sided
+KL-stable at the square-root
+scale: |E_{νX×νY}[A_Rad] − μ0| ≤
+r^{−1/2} (DKL(νX∥μX) +
+DKL(νY∥μY)) for all product
+measures. Changing its rectangle
+average by Ω(1) therefore costs
+KL divergence Ω(√r) — rectangles
+of measure 2^{−Ω(√r)} only. The
+example meets every hypothesis
+the γ2 and discrepancy arguments
+use except one: it is not
+pointwise Boolean. Booleanity,
+S(x, y)^2 = 1, is the only
+hypothesis left to spend, and
+1.2.1128 is the spending of it.
+Source: Paper 103. NEW in
+Paper 103.

@@ -1,0 +1,18 @@
+Concept: latent trajectory geometries.
+The shapes a recurrent trajectory
+(1.2.524) takes in state space, as
+they emerge at scale. Most tokens
+converge plainly toward a fixed
+point. Some — arithmetic tokens, and
+tokens where the model appears to
+deliberate — travel in orbits:
+sustained rotations that return near
+their start, the paper's candidate
+mechanism for counting and iterated
+operations. Others slide: a steady
+drift along one direction, a
+candidate counter. The geometries are
+observed, by PCA projection, not yet
+explained; they are path-independent
+(1.2.651), the same from any start.
+Source: Paper 048, Section 7.

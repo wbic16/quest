@@ -1,0 +1,37 @@
+Paper 065's machines (Chapter 83):
+the evaluation machine [stated] —
+ENUMERATE tasks against a model,
+BUILD each document's context,
+CONSTRUCT requests of the task's
+output type, DISPATCH to the
+model's three methods, SCORE by
+process_results, AGGREGATE, REPORT
+with bootstrap standard error. Its
+named gaps: no state verifies a
+config against the benchmark's
+official procedure, no state runs
+decontamination, and the machine
+believes the model's returns
+entire. The few-shot assembly
+machine [stated] — DRAW examples
+from the fewshot split by the
+seeded sampler, FORMAT by
+doc_to_text, JOIN ahead of the
+target document. Its named gaps:
+the seed is one constant for every
+task, and no state prices the
+draw. The decontamination machine
+[stated] — BUILD the test
+documents' word 13-grams, INDEX
+the training corpus against them,
+CUT a 200-character window around
+each hit, DROP documents past the
+dirtiness cutoff of ten, EMIT the
+cleaned corpus. Its named gaps: it
+sees only exact thirteen-word
+runs, its index is built outside
+it, and no run records whether it
+was ever run.
+Home: 83.1.2; concepts 1.2.821,
+1.2.822, 1.2.823, 1.2.825, 1.2.826,
+1.2.827. [stated]

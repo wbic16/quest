@@ -1,0 +1,28 @@
+# 1.2.945 — Pole removal along the orbit filtration
+
+Propositions 8.1-8.2 of the work, the
+bad-parameter argument. Deform a bad
+parameter along the transverse line
+lambda_0 + tau nu_0 (1.2.944): the
+regularized pairings give a meromorphic
+family of extensions, and its Laurent
+coefficients at tau = 0 are themselves
+I_N-finite tempered distributions —
+supported, by Proposition 8.1, on the
+union of strictly smaller orbits, the
+boundary strata of the orbit filtration.
+Each coefficient is therefore already
+extended by the induction hypothesis;
+subtract the extended coefficients and
+the pole order drops. Descending
+induction on the finite orbit filtration
+removes every pole, and the value at tau
+= 0 is the extension at the bad
+parameter. The move follows Abe's Lemmas
+4.5-4.6 for minimal Q (the work's
+reference [1], queue rank 56) into the
+general case: existence at the bad
+parameters is proved by descent, not by
+a formula — the construction gives no
+pairing there (Q371). (Paper 083,
+Chapter 101.)

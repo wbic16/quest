@@ -1,0 +1,64 @@
+Concept: the RL feasibility index — one
+number per task for how practical it
+would be to train an AI system on that
+task by reinforcement learning, founded
+by Moreira Tomei and Klein Teeselink
+(Paper 080, Chapter 98) over the whole
+of O*NET: 17,951 occupation–task pairs
+across 894 occupations. The founding
+construction runs in three stages: a
+binary physical feasibility gate
+(1.2.922) sets every task that
+irreducibly requires a body to zero,
+unscored; structured task reasoning
+(1.2.923) precedes the scores; and the
+eight-dimension rubric (1.2.921) —
+verification, simulability, state
+observability, task variability,
+sequential decision depth, feedback
+density, tool accessibility, output
+tangibility — is averaged at equal
+weight and rescaled, RL_i = ((S̄ − 1)/9)
+× 100. Occupation scores are
+importance-weighted means over the
+occupation's tasks. The index measures
+learnability exposure (1.2.924), not
+present capability; its founding run
+puts the occupation mean at 29.0, with
+43.9% of scored tasks at zero behind
+the gate, and its comparison with the
+capability-exposure family collapses
+when the shared zero block is removed
+(1.2.925).
+
+The port this book filed first, at
+Paper 037 (TASK_DIMENSIONS.md), takes
+three of the eight dimensions —
+verification, simulability, feedback
+density — and combines them not by the
+mean but by their first principal
+component (weights 0.557, 0.532,
+0.638; 79.2% of the variance),
+rescaled to mean 0, standard deviation
+1 over SciNet's 7,262 tasks; the gate
+is kept as a separate measure there,
+where the original spends it as a
+zero. The port's constants are
+released so it can be recomputed; per
+subfield it is averaged over tasks
+weighted by hours per year. Its
+documentation states what it is not:
+not a measure of AI use, nor of
+productivity.
+
+Revised at Paper 080 (2026-11-25),
+when the founding work was filed as
+Chapter 98: before this filing the
+scroll stated the port's construction
+under the index's name; the founding
+construction now stands first, the
+port as its descendant form. The
+scroll's head — and with it the claim
+the registry carries — stands as
+filed at Paper 037; the restatement
+is in the body, dated here.

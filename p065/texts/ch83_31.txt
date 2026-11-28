@@ -1,0 +1,83 @@
+# 83.3.1 — References
+
+Leo Gao, Jonathan Tow, Baber
+Abbasi, Stella Biderman, Sid
+Black, Anthony DiPofi, Charles
+Foster, Laurence Golding, Jeffrey
+Hsu, Alain Le Noac'h, Haonan Li,
+Kyle McDonell, Niklas
+Muennighoff, Chris Ociepa, Jason
+Phang, Laria Reynolds, Hailey
+Schoelkopf, Aviya Skowron,
+Lintang Sutawika, Eric Tang,
+Anish Thite, Ben Wang, Kevin Wang
+& Andy Zou, 'A framework for
+few-shot language model
+evaluation' — the Language Model
+Evaluation Harness, Zenodo
+deposit v0.4.0, DOI
+10.5281/zenodo.10256836
+(deposited 2023-12-04) — the held
+artifact, read entire: the
+deposit's zip (1,805,987 bytes,
+md5 1edd09dc16ff3deda2f77b9efdd
+d670, the checksum the Zenodo
+record itself states; sha256
+a0cbd6cd184b8c3f1b2b8c8a69c04518
+c0aef6e4524488874d255ad038d07f14),
+extracted to 2,442 files; its
+text of record the README
+(17,711 bytes, sha256
+76c67c941633d69dbeebf9b4b3dbb91
+0ff4c0f23d27f5a880ba50af2b4a923ec),
+read entire, with the interface
+and task documentation and the
+core code — the model API, the
+task API, the evaluator, the
+janitor — read at the places
+83.1.2 and 83.1.3 name. The
+byline is the README's citation
+block's; the deposit's other two
+forms disagree with it and with
+each other (83.1.4). The queue
+record: rank 29 of the reference
+frontier, cited by Chapter 56's
+paper (LoopCD) in its bibliography
+as reference [14] — the citation
+that carried the work into the
+walk's queue at leg 1; the
+record's fields stand completed
+at the marking with the deposit's
+DOI. Imports: GSM8K (Cobbe et
+al. 2021; queue rank 36), present
+in the library as a task;
+'Language Models are Few-Shot
+Learners' (Brown et al. 2020),
+the procedure the README's
+priority list holds first among
+equals; the Pile (Gao et al.
+2020), the byline's sibling work,
+whose corpus the deposit's
+decontamination examples were
+built against; and the Open LLM
+Leaderboard, the instrument's
+heaviest consumer, named in its
+README. The filing's frontier:
+the pre-processor's references
+leg returned 0 — the README
+carries no numbered bibliography
+— and the work's references are
+its library, classified by hand:
+of the queue's three adjacencies,
+GSM8K (rank 36) stands
+implemented, HumanEval (rank 34)
+and MBPP (rank 35) stand absent
+from this version entire
+(83.1.3); the library's remaining
+1,456 task names are examinations
+whose source papers are frontier
+nodes in bulk, unenumerated by
+this filing — the deposit is a
+library, and the walk's
+connection to it is inbound, from
+Chapter 56.

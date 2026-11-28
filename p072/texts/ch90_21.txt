@@ -1,0 +1,61 @@
+# 90.2.1 — Synthesis: the key that teaches a judge
+
+[synthesis] The work's move is to
+split the solver in two and train
+the second half to judge the
+first. Generation had been priced
+by counting (1.2.855): draw many,
+and an oracle's pick among them
+is worth orders of magnitude.
+This work asks what the oracle
+costs to approximate, and answers
+with a training run: sample the
+solver against a table whose key
+is worked (1.2.868), label the
+samples by their answers alone
+(1.2.872), and fit a judge to the
+labels (1.2.869). The selection
+that spends the judge (1.2.870)
+then cashes a real share of the
+counted oracle's value — a small
+generator judged well stands
+where a giant guessing once
+stands — and the work is honest
+about the exchange rate's limit:
+search past a few hundred
+candidates and the judge, not the
+solver, becomes the binding
+constraint, its error surface
+mined by the very search it
+guides.
+
+Read against the book, the
+chapter is the examination
+country growing an organ it did
+not have. The country's tables
+had keys and graders; this one
+trains a grader into a model and
+hands it to the solver at test
+time, so the examination's
+standard leaves the examination
+and rides along with the examined.
+It is also the book's clearest
+early statement that judgment is
+cheaper than generation — that a
+model too small to solve a
+problem reliably can still be
+taught to know a solution when it
+sees one, and that the knowing,
+spent on selection, is worth more
+than the solving it replaces. The
+costs are filed with it: the
+judge learns from labels that
+bless lucky reasoning, the
+generator's breadth is spent by
+the training that sharpens it
+(1.2.873), and the judge's finest
+instrument — a verdict at every
+token (1.2.871) — is built,
+measured, and left unspent, the
+chapter's loose thread carried as
+Q323.

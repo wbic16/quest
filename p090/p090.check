@@ -1,0 +1,76 @@
+# House check for Paper 088 (David A. Vogan Jr.,
+# 'Unitary representations and complex analysis', in
+# Representation Theory and Complex Analysis, Lecture
+# Notes in Math. 1931, Springer, Berlin, 2008,
+# pp. 259-344), against the held text (p090-paper.txt),
+# the citing chapter's held text (p090-citing036.txt)
+# and Paper 084's held text (p090-citing084.txt).
+# Declared before integration.
+# HELD SCOPE: ENTIRE — the author's final version of
+# 2 January 2008 (veniceCORR.pdf from the author's MIT
+# papers page, the text of the published LNM 1931
+# chapter), fetched once over plain HTTP after two
+# HTTPS attempts on this VM returned empty replies and
+# two on ni-knight failed on certificates, and
+# extracted whole with pdftotext -layout (218,697
+# bytes, 4,229 lines). The refs leg returned 0 on the
+# alpha-keyed bibliography (moat-prep backlog #1's
+# dialect), so the bibliography was read entire by
+# hand and the frontier hand-verified entire against
+# the queue: 2 in-queue, 0 already filed, 22 new.
+# -- Identity: the version of record stamps itself --
+present p090-paper.txt Unitary Representations and Complex Analysis
+present p090-paper.txt David A. Vogan, Jr
+present p090-paper.txt dav@math.mit.edu
+present p090-paper.txt DMS-9721441
+present p090-paper.txt 22E46
+# -- The citing records: Chapter 54's spend, Paper 084 --
+present p090-citing036.txt The broader comparison problem for canonical globalizations is discussed in
+present p090-citing036.txt Vog08
+present p090-citing036.txt David Vogan
+present p090-citing084.txt Unitary representations and complex analysis. Representation theory and complex analysis, 259-344, Lecture Notes in Math., 1931, Springer, Berlin, 2008
+# -- The theorems and the machinery --
+present p090-paper.txt Problem 1.2
+present p090-paper.txt Theorem 1.5
+present p090-paper.txt Theorem 1.7
+present p090-paper.txt Theorem 2.3
+present p090-paper.txt Theorem 4.13
+present p090-paper.txt Theorem 4.17
+present p090-paper.txt Theorem 4.18
+present p090-paper.txt Theorem 4.20
+present p090-paper.txt Proposition 5.11
+present p090-paper.txt Theorem 6.3
+present p090-paper.txt Proposition 6.9
+present p090-paper.txt Proposition 6.11
+present p090-paper.txt Proposition 7.19
+present p090-paper.txt Theorem 7.21
+present p090-paper.txt Theorem 7.27
+present p090-paper.txt Theorem 8.13
+present p090-paper.txt Corollary 8.14
+present p090-paper.txt Corollary 8.15
+present p090-paper.txt Theorem 9.3
+present p090-paper.txt Theorem 9.8
+present p090-paper.txt Lemma 9.9
+present p090-paper.txt Theorem 9.16
+present p090-paper.txt Corollary 9.18
+present p090-paper.txt Corollary 9.20
+present p090-paper.txt Question 10.1
+present p090-paper.txt Question 10.2
+present p090-paper.txt Conjecture 10.3
+present p090-paper.txt Conjecture 10.4
+present p090-paper.txt Shapovalov form
+# -- Designed items: the held text's own slips --
+present p090-paper.txt coholomogy
+present p090-paper.txt continous
+present p090-paper.txt The the space
+present p090-paper.txt Dolbealt
+present p090-paper.txt minimal globalization (the case g = ∞)
+# -- Filing arithmetic (the preregistration's sums) --
+arith 984 + 12 == 996 tol 0
+arith 2256 + 21 == 2277 tol 0
+arith 335 + 5 == 340 tol 0
+arith 2 + 0 + 22 == 24 tol 0
+arith 456 + 1 == 457 tol 0
+arith 484 + 1 == 485 tol 0
+# -- The queue stands preserved --
+jsonl-rows p090-queue.jsonl == 624

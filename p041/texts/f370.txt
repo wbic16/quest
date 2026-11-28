@@ -1,0 +1,24 @@
+Foundation: property-based testing. A
+testing technique (Claessen and Hughes,
+QuickCheck, 2000): instead of example
+inputs with expected outputs, the
+engineer states a property — a general
+claim that must hold for every input of
+a kind, such as that sorting a list
+orders it and preserves every element —
+and the framework generates random
+inputs from a generator and checks the
+property against each. A violation is
+shrunk to a minimal counterexample
+(1.2.566) and reported. The technique's
+three working parts are the property
+(the specification, human-written), the
+generator (the distribution over inputs,
+historically hand-written at real cost)
+and the shrinker (the reducer that makes
+failures legible). Paper 041's filing
+turns on what changes when the second
+part is written and improved by coding
+agents. Source: the definition as Paper
+041 uses it (blog; companion paper,
+Sections 1-2).

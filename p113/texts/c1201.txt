@@ -1,0 +1,32 @@
+Concept: the conservative
+constants — the bound's stated
+looseness at working settings.
+Theorem 1's factor F is free of
+m, but at the paper's own
+simulated settings it is not yet
+a working price: at α = 0.1 and
+π0 = 1 (§3, envelope attained,
+20,000 replications) the bound
+separates from the Benjamini-
+Yekutieli bound between m = 2^13
+and 2^14 and then stays flat at
+0.97 to 0.98 (ε = 1) and at 0.996
+to the trivial 1 (ε = 0.5), while
+the empirical FDR of BH lies
+between 0.09 and 0.11 throughout
+and shows no growth in m. Table
+1's F values run from 27.79 down
+to 2.48 across its grid; the new
+term binds only where H_m crosses
+F, so at α = 0.01 (F ≈ 27.8) the
+crossover dimension is of order
+e^{27}. The paper says so itself:
+the closed-form constants A and B
+'are only for demonstration
+purposes but are conservative',
+and in practice F is to be
+computed numerically from (7).
+What the theorem settles is the
+shape — no growth in m — not yet
+the size. Source: Paper 107, §§2.2,
+3, Table 1. NEW in Paper 107.

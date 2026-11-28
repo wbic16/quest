@@ -1,0 +1,23 @@
+Concept: layer states read as a latent
+chain. The paper's portability move: a
+general LLM performs no explicit latent
+thinking, but its per-layer hidden
+representations across a forward pass
+can be read as a chain of latent
+thoughts — the depth axis standing in
+for the time axis of a recurrent
+reasoner. Under that reading the whole
+apparatus transfers: trajectories are
+sampled by drawing a different
+in-context demonstration for each run, a
+probe is trained on the layer-state
+chains, and latent thinking optimization
+(1.2.600) improves all four general
+models tested, in all twenty
+model-dataset cells, by up to 103
+percent relative. The concept is the
+identification itself: a latent thought
+names a position in a computation,
+temporal or laminar, not a feature of
+one model family. Source: Paper 044,
+Section 4 and Appendix D.3.

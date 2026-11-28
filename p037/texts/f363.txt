@@ -1,0 +1,13 @@
+Foundation: the first principal component.
+Given several scored measures of the same
+things, standardize each (subtract its
+mean, divide by its spread), then take the
+one weighted sum of them along which the
+things vary most: its weights come from
+how the measures move together, and the
+share of the total variation it captures
+says how much of them it speaks for. It is
+how several scores are honestly made into
+one number. Builds on: mean, standard
+deviation, correlation. Source: Paper 037
+(TASK_DIMENSIONS.md).

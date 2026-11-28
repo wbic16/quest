@@ -1,0 +1,71 @@
+
+
+# Paper 029 — Data Just Wants to Be
+Format-Neutral (Pemberton)
+
+Source: Steven Pemberton, "Data Just Wants to
+Be Format-Neutral", Proc. XML Prague 2016,
+Prague, Czech Republic, pp. 109-120, ISBN
+978-80-906259-0-7; the full text as posted by
+the author at
+homepages.cwi.nl/~steven/Talks/2016/02-12-prague/data.html,
+read entire from that page 2026-11-19 (a
+proceedings PDF stands at
+archive.xmlprague.cz; the posted HTML is the
+primary source). One author: Steven
+Pemberton, of CWI, Amsterdam — the Dutch
+national research centre for mathematics and
+informatics. Taken in as Paper 029: a paper
+Will posted in the MOAT chat, outside the
+test of the skim fixed in advance — the
+sample stands at nine of its twelve slots,
+the stratum of Will's posts completed at
+Paper 027 and the scan's picks at Paper 028,
+so no seal stands for this paper and no score
+is entered; the filing is an ordinary
+taking-in under the charter. The Novelty
+Index is computed from the filed delta and
+entered in the ledger, as every paper's is;
+the axis judgment stands written at filing in
+the chapter (46.1.5), on the three grounds of
+the axis rule. Not an arXiv paper and not
+mathematics proper: a paper of formats and
+parsing, filed in its own terms, neither
+apologised for nor forced into a mathematical
+mould.
+
+THE PAPER. Its claim is that a format is its
+grammar. Invisible XML (ixml), the author's
+technique first presented at Balisage in
+2013, treats any parsable format as if it
+were XML: parse the document with a grammar
+of the format — a 1-level van Wijngaarden
+grammar, the author's own notation of 1982 —
+and serialise the parse tree as XML, keeping
+only the nodes the grammar marks. The parse
+can be undone, so data round-trips between
+its own clothing and the XML pipeline. From
+that one construction the paper draws its
+consequences in order: round-tripping is
+semantically identical but not
+character-identical where elided material
+went unrecorded; Earley parsing is a
+serialised parallel processor of forked,
+position-queued, parent-sharing processes;
+any representation with the same parse tree
+is equivalent, so the external form is
+relatively unimportant; a grammar normalised
+by deleting implicit terminals, expanding
+refinements and deleting unused rules is a
+data schema — unions, structs and lists; a
+subset of normalised grammars with the same
+root is one-way compatibility; and conversion
+between compatible formats is parsing with
+one grammar and serialising with another. The
+references are five: the author's own ixml
+paper of 2013 and two-level-grammar paper of
+1982, BNF, the Earley algorithm, and Aho and
+Ullman's parsing text of 1972. The paper's
+claims rest on its worked constructions, and
+the delta (46.1.5) prices each at the basis
+it actually carries.

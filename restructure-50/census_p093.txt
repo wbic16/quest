@@ -1,0 +1,401 @@
+===== 1.2.1034 (971 chars) =====
+Concept: moderate growth, the paper's
+form — the growth condition of Paper
+093 (its Introduction, p. 385). A
+continuous representation of G on a
+Frechet space V is of moderate growth
+if for every semi-norm p on V there
+exist a positive integer N and a
+semi-norm v with p(pi(g)v) bounded by
+||g||^N v(v) for all v in V and g in
+G, where ||g|| is the Banach norm of
+an algebraic embedding of G in a
+matrix algebra. The condition is the
+paper's ground: the representations
+it builds all live under it, any
+Banach-space representation satisfies
+it, and Paper 086 spends this paper
+at p. 391 for the class it defines
+its Jacquet modules over — finite-
+length moderate growth Frechet
+representations. Filed in the paper's
+own seminorm form, beside the
+exposition's form at 1.2.1022 (which
+runs through U(g)-translates and
+carries the category HF^mod(G)); the
+two forms are one condition, and
+neither scroll states the other's
+construction.
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.1035 (971 chars) =====
+Concept: the Harish-Chandra
+representation of G — the category
+Paper 093 proposes (its Introduction
+and Section 2). A Harish-Chandra
+representation of G is a smooth
+representation of G of moderate
+growth (1.2.1034) whose underlying
+(g, K)-module of K-finite vectors is
+a finitely generated Harish-Chandra
+module — 'Harish-Chandra
+representations of G' is the name the
+paper itself proposes for the
+G-spaces its theorem produces. The
+proposal answers the fault the paper
+opens with: the theory works with
+(g, K)-modules because a module of
+finite length underlies many distinct
+continuous G-representations, and the
+paper's category is the class of
+overlying representations the module
+determines uniquely (1.2.1042). The
+class Paper 036 quantifies over as
+the Casselman-Wallach representations
+(1.2.496) is this category under the
+name the citing literature settled
+on; this scroll files the founding
+paper's own name and definition.
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.1036 (1146 chars) =====
+Concept: readability — a Harish-
+Chandra module has matrix
+coefficients (Paper 093, Section 3).
+A module (pi, V) is realizable if it
+underlies some continuous
+representation of G. It has matrix
+coefficients if there is a map c from
+V tensor its contragredient to the
+smooth functions on G satisfying the
+four conditions (M1)-(M4): covariance
+under G on the left and on the right,
+covariance under U(g) on each side,
+and c(v, lambda)(1) = (v, lambda).
+The conditions pin the coefficient
+down uniquely — analytic, hence fixed
+by its Taylor series at 1, and K
+meets every component — so the
+coefficient does not depend on the
+choice of realization. Lemma 3.1: a
+finitely generated module is
+realizable if and only if it has
+matrix coefficients. Theorem 3.2:
+every Harish-Chandra module has
+matrix coefficients — in its
+realizability form 'apparently due
+originally' to Prischepionok (the
+paper's reference [33], a 1976
+Doklady note), with the direct proof
+sketched through the regular
+singularities of the coefficient
+system at infinity. The readability
+is what Section 8's extensions are
+built from (1.2.1043).
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.1037 (1175 chars) =====
+Concept: the n-adic completion and
+its dual — the algebraic engine of
+Paper 093 (its Section 5). For a
+parabolic P with unipotent radical's
+algebra n, and a finitely generated
+Harish-Chandra module V, the
+completion V[n] is the projective
+limit of the quotients V/n^k V — each
+finite-dimensional, since V is
+finitely generated over U(n) — or
+equivalently the tensor product of V
+with the completion of U(n) at its
+augmentation ideal; it is at once a
+module over g, over P, and over the
+completed ring. Its n-adic dual
+V[n]-dual is the union of the
+subspaces annihilated by some n^k:
+the n-torsion in the algebraic dual
+of V. Proposition 5.5: both functors
+are exact, by the Artin-Rees lemma.
+Proposition 5.6: the canonical map
+from a non-trivial V into V[n] is an
+injection (the elegant proof of
+V/nV's non-triviality is credited to
+Beilinson and Bernstein, reference
+[3]). Corollary 5.7: for large k the
+projection to V/n^k V embeds V in the
+representation induced from it —
+the embedding every extension in
+Sections 7-8 is built on. Corollary
+5.8: every Harish-Chandra module has
+finite length, proved through the
+completion's duality.
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.1038 (1070 chars) =====
+Concept: the large G-extension — the
+closure construction of Paper 093
+(its Section 7). Embed a finitely
+generated Harish-Chandra module V in
+the induced representation
+Ind(V/n^k V | P, G) for k large
+(Corollary 5.7), and take the closure
+of its canonical image in the
+smoothly induced representation: the
+result is independent of k, by
+Proposition 7.1 — credited in the
+paper to Wallach: for k beyond a
+bound set by the annihilating ideal,
+the canonical surjection between the
+smooth inductions at successive k
+induces an isomorphism between the
+two closures. The assignment V to its
+large extension is functorial and
+left exact (Proposition 7.2), and the
+extension is the largest Frobenius
+extension of V (Corollary 7.5,
+1.2.1040). It is one of the paper's
+several functors from Harish-Chandra
+modules to smooth representations of
+moderate growth, and the one the
+main theorem is stated through:
+regularity (1.2.1041) is the property
+that this extension is already the
+whole story — that the small
+extension (1.2.1039) reaches it.
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.1039 (1090 chars) =====
+Concept: the small G-extension and
+the canonical injection — the
+quotient construction of Paper 093
+(its Section 7). Present a Harish-
+Chandra module V as a quotient of
+representations induced from a
+minimal parabolic P; smooth induction
+of the presentation, with the
+automatic continuity of Theorem 7.6
+(1.2.1040), yields a second functorial
+extension V-small of V, and the
+automatic continuity theorem gives a
+canonical continuous injection kappa
+from V-small into the large extension
+(1.2.1038). V is dense in its small
+extension, and kappa is the unique
+continuous extension of that density.
+The small extension is contravariant
+in its construction where the large
+is covariant — it is built from the
+contragredient of the large extension
+of the contragredient — and it is a
+Frobenius extension of V. Whether
+kappa is surjective is the paper's
+whole question, named regularity
+(1.2.1041); Proposition 7.10 settles
+the induced case: for V itself
+induced from a finite-dimensional
+(p, K(P))-module, the small extension
+is the smooth induction itself.
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.1040 (1406 chars) =====
+Concept: Frobenius extensions — the
+criterion class of Paper 093 (its
+Section 7). A smooth extension of a
+Harish-Chandra module V to G is a
+Frobenius extension if the continuous
+G-morphisms out of it into
+representations smoothly induced from
+a minimal parabolic are the same as
+the (g, K)-morphisms out of V itself;
+equivalently, if the module's n-adic
+completion (1.2.1037) is isomorphic
+to the extension's topological n-adic
+completion, the projective limit of
+its quotients by the closures of
+n^k V. Both of the paper's principal-
+series extensions are Frobenius, and
+the large extension is the largest
+Frobenius extension (Corollary 7.5).
+Theorem 7.6, the class's keystone:
+smooth induction Ind-sm(sigma | P, G)
+is a Frobenius extension of the
+algebraic induction — restated as
+Corollary 7.7, every algebraic
+(g, K)-morphism between two induced
+representations extends to a
+continuous G-morphism between the
+smoothly induced ones. The paper
+records the theorem's history in its
+own voice: conjectured in the course
+of correspondence between the author
+and M. S. Osborne, as early as 1975;
+proved by the author in the spring
+of 1978, at the start of the
+collaboration with Wallach, the
+written proof being Wallach's
+(reference [38]); and proved
+independently, in the n-trivial case,
+by Kashiwara, by hyperfunctions —
+unpublished, as far as the author
+knows (Q419).
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.1041 (1050 chars) =====
+Concept: regularity — the predicate
+of Paper 093's main theorem (defined
+in its Introduction and Section 7).
+A Harish-Chandra module V is regular
+if the canonical injection kappa from
+its small G-extension into its large
+G-extension (1.2.1039, 1.2.1038) is
+surjective, hence an isomorphism: the
+two constructions of a G-representation
+over V agree. The paper gives the
+predicate three equivalent forms: the
+concrete assertion that any
+continuous G-map between two
+Harish-Chandra representations
+induced from P has closed range; the
+exactness of the functor assigning to
+V its large extension; and, through
+Lemma 7.15, a two-of-three property
+in short exact sequences — if the
+outer terms are regular, so is the
+middle — with finite direct sums
+regular exactly when each summand is
+(Lemma 7.16), and quotients of
+regular modules regular (Lemma 10.3).
+This is the concept the concept
+ledger's 1,040 line falls on: the
+eighth concept of this filing is the
+predicate the filing's theorem
+(1.2.1042) proves universal.
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.1042 (1742 chars) =====
+Concept: the main theorem — every
+Harish-Chandra module is regular
+(Paper 093, Theorem 10.4). Hence the
+several functors the paper constructs
+from finitely generated Harish-
+Chandra modules to smooth
+representations of G of moderate
+growth — the large and small
+principal-series extensions
+(1.2.1038, 1.2.1039) and the matrix-
+coefficient extensions (1.2.1043) —
+all agree: up to canonical
+topological isomorphism there is
+exactly one smooth representation of
+moderate growth over a given module,
+the assignment is functorial and
+exact, and its image class is the
+Harish-Chandra representations
+(1.2.1035) — the Casselman-Wallach
+globalization the book holds at
+1.2.500, proved here in the founding
+paper's own form. Corollary 10.5,
+the theorem's working face — the
+automatic continuity theorem in
+full: any (g, K)-map between the
+K-finite subspaces of two smooth
+Frechet moderate-growth
+representations whose K-finite side
+is a Harish-Chandra module extends
+uniquely to a continuous G-map, and
+the extension's image has closed
+range. The proof runs in the two
+halves the introduction lays out:
+essentially tempered modules are
+regular, through Section 8's matrix-
+coefficient argument (Corollary 8.12
+with Lemma 10.1 and Proposition 4.5);
+and the general case follows by
+induction on the Langlands rank,
+through Section 9's algebraic
+reading of the meromorphicity of
+intertwining operators — the
+'thickened principal series'
+argument. The paper is a report on
+work 'to a great extent joint with
+Nolan Wallach', a sequel to his
+reference [38]; Chapter 54 spends
+exactly this theorem, cited as
+[Cas89] with [Wal92, Chapter 11], for
+the existence and uniqueness of the
+globalization its comparison runs
+on.
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.1043 (1247 chars) =====
+Concept: the matrix-coefficient
+extensions — the second pair of
+functors of Paper 093 (its Section
+8, 'results due almost entirely to
+Wallach', his reference [38]'s proofs
+rearranged). From a Harish-Chandra
+representation's matrix coefficients
+— whose growth the section first
+bounds: Lemma 8.1 gives a norm and an
+exponent n with |(pi(g)v, w)| bounded
+by C||g||^n||v||, depending a priori
+on the extension, and the section's
+work shows the exponent may be chosen
+from the underlying module alone —
+two further G-extensions of a module
+V are built: the smallest smooth
+extension and the largest Harish-
+Chandra extension, standing in the
+paper's chain of inclusions with the
+principal-series pair. The section's
+asymptotic analysis of the
+coefficients (Lemma 8.4: along a
+minimal parabolic's split torus they
+are asymptotic to finite sums of
+terms f(a) a^s log^k(a), with
+continuous bilinear coefficients)
+drives the comparison of the two, and
+its conclusion is Corollary 8.12:
+every essentially square-integrable
+Harish-Chandra module is regular —
+the first half of the main theorem's
+proof (1.2.1042), the discrete-series
+side settled by coefficients where
+the principal-series side is settled
+by induction.
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.1044 (1130 chars) =====
+Concept: the asymptotic expansion of
+matrix coefficients — the application
+Paper 093 closes with (its Section
+11). For a Harish-Chandra
+representation and a K-finite vector
+in its contragredient, the matrix
+coefficients carry asymptotic
+expansions toward the corners of the
+Oshima compactification of G (the
+partial compactification of Section
+3, 'attributed to Oshima', for which
+the author knows 'only the partial
+reference [32]' — Q422): the local
+model spaces A_{S,m} of functions on
+a corner cube expressible as finite
+sums of smooth terms times z^s
+log^k(z), made Frechet by semi-norms
+on their uniquely determined strong
+asymptotic series. The section's
+description is stated to be new, and
+under a weaker hypothesis than
+Section 8's or Wallach's: the second
+vector may lie in the contragredient
+Harish-Chandra representation
+itself, not merely among its K-finite
+vectors. The introduction names the
+technique 'a typical way to apply the
+main theorem' — the uniqueness of the
+extension is what lets the
+coefficients of the representation be
+read from the module's data at the
+boundary.
+Source: Paper 093. NEW in Paper 093.
+

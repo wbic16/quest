@@ -1,0 +1,49 @@
+# 67.1.2 — State machines
+
+(M1) THE FOUR-PERSPECTIVE SORTING
+MACHINE (inferred from the survey's
+Sections 2-6; the survey states no
+machine of its own) [synthesis].
+States: a candidate work, unread; the
+four bins — token-wise strategies,
+internal mechanisms, analysis and
+interpretability, applications; the
+placed work, printed in the taxonomy's
+tree. Transitions: READ — the work is
+read once, for what it does; PLACE —
+it is set in the bin its act belongs
+to, cross-cut by the
+horizontal–vertical axis (1.2.661)
+inside the first two bins; FILE — the
+placement is printed, and the survey's
+tables score the placed works side by
+side. The gap named for the machine:
+it has no bin for a work that both
+performs on a trajectory and reads it
+— the configuration the walk's later
+arrivals keep presenting — and no
+failure state for a work that fits
+nowhere; the survey reports none
+unplaced.
+
+(M2) THE LIVING-BIBLIOGRAPHY MACHINE
+(inferred from the survey's abstract
+and Section 1) [synthesis]. States:
+the field's literature, growing; the
+maintained repository the paper names
+(EIT-NLP/Awesome-Latent-CoT), at some
+state of completeness. Transitions:
+COLLECT — new latent-CoT work is
+gathered; SORT — each arrival is
+placed by the sorting machine (M1);
+PUBLISH — the repository is updated,
+the paper promising the relevant
+papers will be regularly updated
+there; REVISE — the survey itself is
+re-issued over its own map, as the v2
+and v3 standing on its listing already
+show. The gap named for the machine:
+it has no stopping state and no stated
+cadence — its liveness is a promise,
+and its only trace is the version
+history.

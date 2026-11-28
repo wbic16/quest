@@ -1,0 +1,131 @@
+# 102.3.1 — References and the frontier
+
+PROVENANCE. The work: Ning Li, Gang
+Liu and Jun Yu, 'A proof of Casselman's
+comparison theorem', arXiv:2102.03204
+— v1 submitted February 5, 2021; v2
+revised August 25, 2021 ('Fill in
+details of proofs of several lemmas in
+Section 3'), the version of record and
+the latest the arXiv record shows; the
+journal form, Represent. Theory 25
+(2021), 994-1020, is the form Chapter
+54's bibliography cites as [LLY21].
+Queue rank 53 is a mention record
+(m:liu||2021) mined from Chapter 54's
+ground: mentions.json holds one
+Chapter 54 mention (surname Liu, year
+2021); Paper 036's held text holds
+exactly one Liu-authored work — this
+one, its bibliography entry [LLY21],
+spent at its line 161; the tracker's
+researchers record for Jun Yu names
+'the 2021 comparison theorem, with Li
+and Liu' a cited work, not ingested.
+The same work stands queued at rank 55
+under its bibliography key (w:li|2021);
+that record is untouched by this pass
+and will resolve as this work's
+duplicate when reached. Held texts:
+the arXiv HTML of v2, fetched once
+(891,305 bytes, sha256 eb11a318...),
+and its extraction (paper.txt, 93,953
+bytes, 1,788 lines, sha256 a6c9f886...),
+the house check's ground.
+
+THE REFERENCES LEG WORKED — NO FALLBACK
+NEEDED. The work's bibliography is
+numbered ([1]-[22]), the dialect
+moat-prep's refs arm reads: all 22
+entries parsed and keyed against the
+queue. The frontier tool's own
+classification — none in-queue, three
+probable, nineteen new — did not
+survive hand-verification entire, and
+the corrected frontier is what stands
+here: the tool keys references by
+citation fragments, while the queue's
+Chapter 54 block keys the same works
+by their titles.
+
+THE FRONTIER: 22 REFERENCES — 9 IN-
+QUEUE, NONE ALREADY FILED, 13 NEW.
+The in-queue nine are the citing
+chapter's own canon, queued by its
+frontier at the founding of the
+cluster: [1] Abe, generalized Jacquet
+modules (rank 56); [7] Casselman,
+canonical extensions (rank 63); [8]
+Casselman-Hecht-Milicic, Bruhat
+filtrations and Whittaker vectors
+(rank 59); [9] Casselman-Osborne, the
+restriction of admissible
+representations to n (rank 68); [10]
+Hecht-Schmid, characters, asymptotics
+and n-homology (rank 65); [12]
+Hecht-Taylor, a remark on Casselman's
+comparison theorem (rank 60); [19]
+Vogan, unitary representations and
+complex analysis (rank 58); [20]
+Wallach, Real Reductive Groups I
+(rank 64); and [21] Wallach, Real
+Reductive Groups II (rank 61). The 13 new stand at would-
+be ranks 625-637, in bibliography
+order: 625 [2] Bernstein-Kroetz,
+smooth Frechet globalizations of
+Harish-Chandra modules (2014) — the
+account of the globalization theory
+this work's categories rest on; 626
+[3] Bierstone-Milman, semianalytic and
+subanalytic sets (1988) — the same
+work Paper 083's frontier also found
+new, at the same would-be rank; 627
+[4] Bratten, a comparison theorem for
+Lie algebra homology groups (1998);
+628 [5] Bunke-Olbrich, cohomological
+properties of the canonical
+globalizations (1997); 629 [6]
+Casselman, Jacquet modules for real
+reductive groups (the 1978 ICM
+address, printed 1980) — the functor's
+founding announcement; 630 [11]
+Hecht-Taylor, a comparison theorem
+for n-homology (1993) — the minimal-
+globalization comparison [12] later
+remarked on; 631 [13] Kashiwara-
+Schmid, quasi-equivariant D-modules
+(1994); 632 [14] Knapp, representation
+theory of semisimple groups (1986,
+reprinted 2001); 633 [15] Schaefer,
+topological vector spaces (1966); 634
+[16] Schmid, boundary value problems
+for group invariant differential
+equations (1985); 635 [17] Schmid-
+Wolf, geometric quantization and
+derived functor modules (1990); 636
+[18] Schwartz, theorie des
+distributions (1966); 637 [22]
+Wallach, Frechet completions of
+moderate growth (arXiv:1403.3658) —
+the presentation the work's
+introduction says it mainly follows.
+Three near-misses were checked and set
+aside: rank 68's Casselman-Osborne
+(1978) is this work's [9], not its [6]
+— Casselman's solo ICM address is a
+different work of the same surname
+years; the queue's Jacob Bernstein
+records (ranks 423-428) are a
+differential geometer, not [2]'s
+Joseph Bernstein; and rank 462's
+Wolfowitz is a probabilist's surname
+inside a compound, not [17]'s Joseph
+Wolf. The frontier's shape: a
+bibliography that is nearly half the
+book's own family — the citing
+chapter's canon entire — with the
+globalization shelf (Bernstein-Kroetz,
+Bunke-Olbrich, Wallach's completions)
+and the D-module shelf (Kashiwara-
+Schmid, Schmid, Schmid-Wolf) as the
+genuinely new ground.

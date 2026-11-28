@@ -1,0 +1,32 @@
+# 1.2.777 — the bad version of itself
+
+The guiding model of autoguidance
+(1.2.776): a denoiser trained on the
+main model's own task, conditioning
+and data, and made deliberately
+worse — smaller, or trained for a
+fraction of the main model's
+training, or both. In the paper's
+headline configurations it is one
+capacity step down and a sixteenth
+of the training (EDM2-XS at T/16
+guiding EDM2-S), or two steps down
+at T/3.5 (EDM2-M guiding EDM2-XXL);
+the added training cost is +3.6%
+and +11% respectively. The twin is
+not a teacher and not a critic: it
+is never consulted for a judgment,
+and nothing about it is right that
+the main model needs. Its whole
+value is that its errors are the
+main model's errors, amplified —
+which is what makes the pair's
+difference a usable signal
+(1.2.778), and what its manufacture
+must preserve: a twin degraded in
+some other way than the main model's
+own weaknesses is useless (1.2.779).
+The paper's suggested practical
+source: an early snapshot of a
+smaller model (1.2.783). (Paper 059,
+Chapter 77.)

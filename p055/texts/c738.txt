@@ -1,0 +1,29 @@
+# 1.2.738 — improvement-matched gate training
+
+The second training stage for the
+exit gates, run with the language
+model's representations left alone:
+for each token and step, measure the
+actual loss improvement of one more
+loop from the model's own detached
+losses, I(t) = max(0, L(t-1) - L(t)),
+turn it into an ideal continuation
+probability through a steep sigmoid
+(slope 50, threshold 0.005), and
+train the gate by weighted cross-
+entropy to match that ideal. The loss
+penalizes both failure modes by name
+— underthinking, stopping where the
+improvement was real, and
+overthinking, continuing where it had
+stagnated. The gate is thereby taught
+from measured improvement rather than
+from the prior's shape: on MMLU the
+specially trained gate beats the
+pretraining gate by two to three
+points at every compute budget
+(Section 5.4.1). It stands beside
+1.2.640, exit-probability weighting,
+as the second device in the book that
+trains a trajectory's exit from the
+trajectory's own losses.

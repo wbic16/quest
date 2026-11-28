@@ -1,0 +1,89 @@
+# 94.1.2 — State machines
+
+M1, the universal recurrence
+machine: the work's Section 2.1.
+INITIALIZE the state with the
+symbols' embeddings, H^0; at
+each step ADD the two-dimensional
+coordinate embedding (1.2.898);
+ATTEND — every position reads
+every position's previous state
+by multi-head self-attention;
+TRANSITION — one shared
+position-wise function, a
+separable convolution or a
+two-layer feed-forward network,
+applied to each position
+independently; wrap both
+sub-steps in residual connections
+and layer normalization; REPEAT
+for T steps; READ the final
+state H^T. The decoder runs the
+same machine over the output
+positions, additionally attending
+to the encoder's final state,
+and generates autoregressively
+under a leftward mask. NAMED
+GAPS: the step count T arrives
+from outside the machine — fixed
+when the run is configured, or
+delegated to M2 — and the block
+can tell its steps apart only
+through the coordinate embedding,
+the state itself carrying no
+step mark.
+M2, the dynamic halting machine:
+the work's Section 2.2 and its
+Appendix C, the founding of
+per-position halting (1.2.896).
+At each step, for every position
+still running: PREDICT a halting
+probability from the position's
+state (a sigmoid over one learned
+projection); ACCUMULATE it; where
+the accumulated sum crosses the
+threshold, HALT the position —
+complete its probability mass
+with the remainder, and BLEND
+its output state by the
+remainder-weighted rule
+(1.2.899); COPY halted positions'
+states forward unchanged; STOP
+when every position has halted
+or the maximum step count is
+reached. NAMED GAPS: the
+threshold is a hyperparameter,
+set outside the run and nowhere
+derived; in this synchronous
+form a halted position still
+occupies its step — the saving
+is representational, in what the
+later steps must carry, not in
+steps skipped; and the machine
+is optional in its own paper —
+the translation headline runs
+without it (94.1.4).
+M3, the universality reduction:
+the work's Section 4 and
+Appendix B. PARAMETERIZE the
+self-attention, with its
+residual connection, to the
+identity function; SET the
+transition to a convolution; SET
+the step count T equal to the
+input's length — the result is
+exactly a Neural GPU, a machine
+already known universal; the
+work argues the same reach
+toward the Neural Turing
+Machine, whose single read and
+write operations its global
+parallel revisions can express.
+NAMED GAP: the reduction runs
+over parameterizations, not over
+any trained instance — the step
+count that carries the argument
+must be supplied as a function
+of the input's length, and no
+experiment in the work supplies
+it so (Q341).

@@ -1,0 +1,63 @@
+file: /home/wbic16/p060-paper.txt
+  bytes: 82570
+  sha256: 4f717441e69421be2605c6ff5e07018bac373e0e90da642d05e47698c0e68442
+  lines: 3907
+  kind: text
+  sections:
+    L232: . Here
+    L279: . This is attributed to the increased number of layers and heads required in the inverse operation
+    L371: . We train a
+    L408: . These sequence models reuse the weights in the direction of sequence processing, enabling possibly infinite lengths of sequence inputs. The transformer model
+    L430: . Moreover, several works
+    L464: . This is a special case of using the recurrent model to solve math tasks, as we will examine more closely in the next paragraph.
+    L563: . Let
+    L578: . A random learning
+    L678: . Let
+    L846: . The output of the
+    L983: . This truncated loss is inspired by the truncated backpropagation through time
+    L1075: . Several studies
+    L1303: . Nevertheless, it fails to replicate the performance of the standard (unlooped) transformer.
+    L1309: . This saturation of the fixed-point solution occurs due to the loss objective, which requires the looped transformer to match the target within
+    L1321: . For instance, training with
+    L1374: . The parameters are sampled from
+    L1456: . More details can be found in Appendix
+    L1493: . The results are presented in Fig.
+    L1495: . Due to the fewer parameters in the looped transformer, it is able to learn the function with fewer distinct prompts/functions compared to the standard transformer. More results regarding different problem dimensions are presented in Appendix
+    L1524: . We now evaluate it on: a) inputs with skewed covariance, b) inputs with noise, and c) in-context example inputs and query inputs that lie in different orthants. The result is shown in Fig.
+    L1679: . Reusing some notation, we represent the output of the standard transformer’s
+    L1689: . An MLP model is trained on
+    L1709: . While standard transformers initially capture representations relevant to
+    L1739: . Contrasting with the standard transformer, which decodes the target probe optimally around the 10-th layer, the
+    L1775: . When holding
+    L1815: . This definition implies a trade-off in the transformer between the number of heads and the per-head embedding dimension as
+    L1877: . This setup follows the methodology described in
+    L1882: . We also conduct experiments on OpenML datasets, which better represents practical scenarios. Details of experiment setup and results for OpenML
+    L2004: . Specifically, for data generated from a) sparse linear functions, we use
+    L2039: . Of all the tasks we examine, the
+    L2117: . As presented in Fig.
+    L2130: . We examine sparsity levels
+    L2219: . Specifically,
+    L2240: . Instead, opting for a larger
+    L2591: . Inputs
+    L2635: . This coordinate is chosen uniformly at random. The leaf nodes are initialized following a normal distribution
+    L2644: . The evaluation of an input
+    L2891: . For all tasks, we investigate
+    L2903: . Larger
+    L3061: . In this section, we extend the results to include (1)
+    L3081: . It is important to note that all experiments were conducted without the use of curriculum learning for
+    L3087: . For the looped transformer, we set
+    L3135: . Across different problem dimensions, the looped transformer demonstrated better sample efficiency compared to the vanilla transformer.
+    L3179: . Here
+    L3190: . We now evaluate these models on:
+    L3271: . As illustrated in the figure, the looped transformer demonstrates a performance comparable to that of the standard transformer with fewer layers. For instance, when
+    L3367: . In this section, we investigate the impact of this scheduling during training. Specifically, we compare the looped transformer training on the four function classes: a) linear function; b) sparse linear function; c) decision tree; d) 2-layer ReLU neural network, when trained with and without the scheduling. When training, we adhere to the selected
+    L3375: . Results are presented in Fig.
+    L3377: . As indicated in the figure, in most cases, the looped transformer’s performance does not differ when trained with or without the scheduling. However, for the decision tree task, the looped transformer trained with scheduling exhibits better performance compared to when trained without scheduling. Therefore, throughout our experiments, we opt to use scheduling for the loop iterations.
+    L3452: . For simplicity, we omit the batch size.
+    L3530: . For each layer’s output, and each in-context length, we train a distinct
+    L3557: . We optimize the probing model with Adam optimizer and learning rate
+    L3579: . In this case, the probing model will only learn the statistics of the input
+    L3612: # Numerical Features
+    L3613: # Instances
+    L3876: . We appreciate your time reviewing and reporting rendering errors we
+  numbers: 180 distinct literals

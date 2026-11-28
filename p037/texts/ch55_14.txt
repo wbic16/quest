@@ -1,0 +1,52 @@
+# Paper 037 — the results, as claimed, and where the work places itself
+
+THE THESIS (the site's About, the authors'
+own words in substance). AI is
+transforming scientific research faster
+than it can be measured; to know which
+researchers and fields will benefit, and
+where bottlenecks and inequalities will
+emerge, the question must be asked of
+specific tasks within specific domains,
+not of science as a monolith — a
+cardiologist and a cosmologist are both
+scientists and spend their days on
+fundamentally different activities. SciNet
+is built to make that task-level analysis
+rigorous: which tasks are augmented or
+automated, where the gains concentrate,
+what follows for careers, specialization,
+and the distribution of discovery.
+
+THE VALIDATIONS, AS REPORTED
+(METHODOLOGY.md Section 6). Ratings
+against O*NET's expert ratings, on 425
+tasks of 40 scientific occupations:
+correlations 0.66 (importance), 0.63
+(relevance), 0.75 (frequency). Times
+against protocols.io: 26,404 protocols;
+on 769 exact matches covering 383 SciNet
+steps, the elapsed-time estimates
+correlate with protocol durations at
+0.53 — against 0.44 for one protocol
+predicting others, and 0.55 for the
+estimates predicting them, the difference
+not statistically significant: the
+estimates agree with protocols about as
+well as protocols agree with each other.
+The task list against the papers: the
+prevalence measurement itself (1.2.516),
+with its quote audit clean. The dimension
+prompts against O*NET's measures (1.2.518)
+and the Elo's internal consistency
+(1.2.520) stand as reported there.
+
+ADOPTION, AS REPORTED ELSEWHERE. The
+SciNet taxonomy is already in use as
+another instrument's skeleton: Anthropic's
+'AI for Scientific Discovery' report
+(2026-11-05) classifies 207,049 Claude and
+Claude Code research sessions by SciNet
+field, subfield and task — an external
+report, recorded here as its authors
+state it, not verified by the house.

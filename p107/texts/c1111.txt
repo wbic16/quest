@@ -1,0 +1,27 @@
+Concept: the unified Markov-path
+view — Paper 102's comparison
+frame (Section 3.3.1, Table 1):
+every process-based text model is
+written as one outer form, an
+integral over a stochastic path
+(3.22), and the models are told
+apart by the path's STATE SPACE
+and its SEMANTIC ROLE. A path over
+text or near-lossless text-aligned
+representations is an observation
+path; a path used only to generate
+a latent prior is a prior path.
+Under the frame: AR's path is the
+prefix expansion itself; LLaDA's
+is a discrete corruption-recovery
+trajectory; Plaid's is a continuous
+token-aligned recovery trajectory;
+Cola DLM's is a prior-transport
+path over compressed latent
+sequences, the only one of the
+four with an explicit latent
+variable. The frame's claim: the
+common outer form determines
+nothing — the nature of a model is
+where its path lives. Source:
+Paper 102. NEW in Paper 102.

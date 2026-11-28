@@ -1,0 +1,29 @@
+after transferred (attempt 1)
+binary: /home/wbic16/tluf-solver-build/target/release/tluf-solver
+92e1bc7e797284e8c3eafb507c2c62fa42b715cc985f7722450da55a94579daf  /home/wbic16/p058-before.phext
+bcdefb07cf317e32352a7664109a6cb200cd07c717b5052a53bc36bacca22442  /home/wbic16/p058-after.phext
+=== CHECK ===
+mode: check
+input: /home/wbic16/p058-after.phext (3897894 bytes, xxh64 74e745ae761967ff)
+scrolls: 1780
+registry: section 1.1.1/1.1.1/1.4. — 1774 listed entries + 6 section pages (True/stipulation by self-entry)
+counts: True 586 (stipulation 448, verified 138); False 2 (refuted 2); Unknown 1185 (attributed 1075, open 48, synthesis 60, estimate 2); Fiction 7 (construction 7)
+verdict: ACCURATE
+assumptions: none
+check exit: 0
+=== PRESERVE ===
+mode: preserve
+before: /home/wbic16/p058-before.phext (3859876 bytes, xxh64 c56e773d4e0b27d3) — 1764 scrolls, 1764 entries; counts: True 584 (stipulation 448, verified 136); False 2 (refuted 2); Unknown 1171 (attributed 1062, open 47, synthesis 60, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/p058-after.phext (3897894 bytes, xxh64 74e745ae761967ff) — 1780 scrolls, 1780 entries; counts: True 586 (stipulation 448, verified 138); False 2 (refuted 2); Unknown 1185 (attributed 1075, open 48, synthesis 60, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 16 additions, 0 legal transitions, 1764 unchanged
+verdict: ACCURATE
+assumptions: none
+preserve exit: 0
+=== ARITH AFTER ===
+/home/wbic16/p058-after.phext:
+  scrolls: 1780
+  entries: 1780
+  by status: True 586, False 2, Unknown 1185, Fiction 7
+  by basis: stipulation 448, verified 138, refuted 2, attributed 1075, open 48, synthesis 60, estimate 2, construction 7
+  concepts: 775

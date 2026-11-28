@@ -1,0 +1,24 @@
+
+
+Concept: the subset corollary — the paper's
+compatibility test between formats. A
+corollary of representation neutrality
+(1.2.400): if a format has a normalised
+grammar that is a subset of another format's
+normalised grammar, and the two have the same
+root node, then the first language is
+compatible with the second — but not the
+other way round. Compatibility is one-way
+inclusion of parse-tree definitions: every
+tree the smaller grammar licenses is a tree
+the larger one licenses, so data written in
+the first can be received as data of the
+second, and the reverse direction is exactly
+what the asymmetry denies. The corollary
+prices formats against each other without any
+document changing hands: the comparison is
+made on the normalised grammars — the schemas
+of 1.2.402 — alone. The paper states the
+corollary without a procedure for deciding
+the subset relation (Q147). Source: Paper
+029. NEW in Paper 029.

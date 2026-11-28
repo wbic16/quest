@@ -1,0 +1,51 @@
+QUESTIONS OPENED AT THIS CHAPTER.
+Q190: the two gates of cluster AT — do
+they mark the same positions? Paper
+038's adaptive form sets its strength
+from the unguided prediction's top-two
+margin (1.2.529); Paper 039 gates on the
+mean confidence of the top-k over a
+sliding window (1.2.543). Where the two
+signals disagree about a position, which
+gate is right — and does a gated
+trajectory contrast (LoopCD fired only
+at low-confidence positions) keep its
+gains at still lower cost? Q191: the
+anchor account (1.2.545) is tested in
+one direction only — masking anchors in
+the reference helps. The same account
+predicts that masking them in the MAIN
+branch should hurt, by the same
+mechanism. The paper does not run that
+control; until someone does, the anchor
+theory rests on the direction that
+flatters it. Q192: does the method's
+gain survive off mathematics — code,
+factual question-answering, open-ended
+reasoning? The paper names the question
+itself as its first limitation; its
+thresholds and its placeholder are
+tuned on competition mathematics, and
+nothing in the filing answers for other
+ground. Q193: the widened trace-level
+confidence separation (1.2.546) is
+offered by the paper as a signal for
+downstream verification and reranking,
+and not used for either in the paper.
+Does selecting on post-intervention
+confidence beat DeepConf-style filtering
+on the confidence of the unintervened
+trace — the comparison that would make
+the separation a tool rather than an
+observation?
+
+NOVELTY BY AUTHOR. Each of the seven
+authors carries this filing's increments
+in full: True +1 (the house's verified
+check of the paper's internal
+arithmetic, 57.1.3 — one claim carried
+whole), False +0, Unknown +14 (the ten
+new concepts standing attributed,
+1.2.537-1.2.546, and the four questions,
+Q190-Q193), Fiction +0. The running
+vectors stand at 1.5.6.

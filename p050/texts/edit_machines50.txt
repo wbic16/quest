@@ -1,0 +1,33 @@
+M1 — the step-supervised loop machine
+(the work's Section 4.2). States: the
+carried embedding after each application
+of the single block, the input re-
+injected at every application; across
+the mixed-length dataset, the same block
+at every depth the lengths contain.
+Transitions: APPLY (the block runs once
+more); GRADE (at exactly the state the
+task's step law numbers, the decoded
+answer is compared to the target and the
+loss taken; every other state passes
+ungraded). The gap named for the
+machine: it has no failure state for its
+middle — no intermediate state is ever
+marked wrong. Home: 68.1.2; concepts
+1.2.674, 1.2.675, 1.2.680. [stated]
+
+M2 — the adaptive-halting machine (the
+work's Section 4.3). States: a run in
+progress at step t, holding the decoded
+outputs and confidences of every step so
+far. Transitions: RUN (apply the block
+again); READ (decode the current output
+and score its confidence); HALT (stop at
+the step the task's law names, supplied
+from outside; or, at the cap, keep the
+step of maximum confidence). The gap
+named for the machine: it has no state
+for 'no step was right' — the confidence
+rule returns the best of what ran. Home:
+68.1.2; concepts 1.2.676, 1.2.677,
+1.2.678. [stated]

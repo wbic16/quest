@@ -1,0 +1,36 @@
+# 1.2.845 — the missing potential
+
+The founding paper's twice-stated
+warning about its own instrument.
+The score estimate ε_θ is the output
+of an unconstrained neural network,
+so there need not exist any scalar
+potential whose gradient it is: the
+field the sampler follows may have
+no height function, no density it is
+the true score of (1.3.380). The
+paper draws the consequences
+itself. The guided combination
+ε̃_θ is not, in general, the
+classifier-guided score for any
+classifier — the implicit
+classifier's identity (1.2.801) is
+exact for exact scores and only
+inspires the combination for the
+estimates anyone runs. And a step
+along ε̃_θ cannot be interpreted as
+a gradient-based adversarial attack
+on a classifier, since no
+classifier's gradient is being
+followed. The device therefore
+stands in the book as a mechanism
+whose algebra is exact in a limit
+it never reaches and whose warrant
+is its tables: it works, and the
+founding text declines to pretend
+the working is a theorem. Every
+later reading of the device — the
+quality-gap reading of Chapter 77
+(1.2.780) among them — is a reading
+of a field with a missing
+potential. (Paper 068, Chapter 86.)

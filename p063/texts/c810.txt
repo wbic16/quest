@@ -1,0 +1,27 @@
+# 1.2.810 — the ratio form
+
+The probabilistic reading of the
+contrast (O'Brien & Lewis, Paper
+063, Section 2.2): after the
+softmax, and apart from the
+α-mask, the distribution contrastive
+decoding samples from is the
+expert's own distribution perturbed
+by its distinguishability from the
+amateur — p_CD proportional to
+p_e · (p_e / p_a)^β. The two ends
+of the strength are the two papers
+of the device: as β tends to 0 the
+penalty disappears and the expert
+stands untouched; as β tends to
+infinity the distribution collapses
+to the argmax of the ratio p_e/p_a,
+which is Li et al.'s original
+objective, recovered as the limit
+of the reformulation (1.2.809). A
+token is promoted exactly to the
+extent that the expert believes it
+and the amateur does not: the
+device's whole content is the
+ratio, and β is only its gain.
+(Paper 063, Chapter 81.)

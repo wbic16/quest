@@ -1,0 +1,149 @@
+PAPER 102 PRE-REGISTRATION — written before Phase A (the skim is done;
+the split below is computed from the classifier's bytes, read from
+~/workspace/research-tracker/epistemic/extract_registry.py, whose
+behaviour on the predecessor chapters stands verified mechanically
+at Papers 100-101).
+
+THE PAPER. Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu,
+Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and
+Yan Zeng, 'Continuous Latent Diffusion Language Model' (Cola DLM),
+arXiv:2605.06548v1 [cs.CL], submitted 7 May 2026 — 99 pages, 31
+figures, 9 tables (the arXiv record's own comments). A Will-posted
+ingestion (the PDF link posted in the MOAT chat, 2026-11-25): no
+blind seal, no queue rank; the queue is untouched by this leg.
+Text held entire from arXiv's HTML (v1, the only version):
+paper.html 1,577,917 B (sha256 a63150c0...), paper.txt 372,268 B
+(sha256 613a0978..., crude tag-strip, math in TeX alttext dress),
+abs.html 44,466 B (sha256 507ed6b4...). NO partial-text clause.
+
+THE SKIM (held text read entire). A hierarchical latent diffusion
+language model: a causal Text VAE learns a stable text-to-latent
+mapping (reconstruction + BERT-style masking + KL, (3.16)); a
+block-causal DiT learns a continuous normalizing-flow prior over
+the latent by flow matching, the prior factorizing block-causally
+(3.3); generation is prefix encoding, block-wise prior transport
+(3.20), conditional decoding (3.21). The paper's central
+distinction: its diffusion path performs LATENT PRIOR TRANSPORT,
+not token-level observation recovery — against AR (prefix path),
+LLaDA (discrete observation recovery) and Plaid (continuous
+token-aligned observation recovery) under a unified Markov-path
+view (Table 1). Theory: the ELBO decomposition (3.5) into
+reconstruction, mutual information and prior matching; the total
+statistical burden and unified criterion (Proposition 3.1); the
+applicability boundary of three governing curves (3.35).
+Experiments: four research questions over LAMBADA/MMLU/SIQA
+internally and eight benchmarks for the scaling comparison,
+against strictly matched ~2B AR and LLaDA baselines, scaling
+curves to about 2000 EFLOPs (Figure 10, figure-only). Findings
+filed: the optimal-timeshift drift with latent dimension (RQ1);
+joint latent evolution from a stable initialization (RQ2); block
+size 16, schedule loc=1, 8-10 denoising steps recovering most of
+the gain, moderate CFG (RQ3); the likelihood-generation gap
+(Section 5.1); clean condition repaint (Table 5); latent
+compression by patch size 2 collapsing on odd prompt lengths and
+competing on even ones (Table 6).
+
+THE FILING PLAN. Chapter 120. Thirteen concepts (1.2.1107-1.2.1119):
+1107 Cola DLM itself; 1108 latent prior transport; 1109 the Text
+VAE; 1110 the block-causal latent prior; 1111 the unified
+Markov-path view; 1112 the ELBO decomposition; 1113 the total
+statistical burden; 1114 the three governing curves; 1115 the
+likelihood-generation gap; 1116 joint latent evolution; 1117 the
+optimal-timeshift drift; 1118 clean condition repaint; 1119 latent
+compression and its boundary failure. No foundation (flow matching
+stands at 1.3.372; the rate-distortion function files inside
+1.2.1114). Five questions (Q462-Q466). Two state machines STATED
+(the block-wise generation workflow of Section 3.2.3; the
+probability-estimation procedure of Algorithms 1-2) -> machines
+370 held (333 stated, 37 inferred, on the areas' drawing corrected
+at Pass #52). Author check #110: all eleven authors NEW by full
+name (0 standings each in the entering book on the raw basis);
+researchers 498 -> 509 named, 470 -> 481 across the papers (tally
+basis); the 1.5.6 count line's basis 468 -> 479 across 102 papers.
+Chapter increments on the standing researcher basis: True +2 (the
+two checks), Unknown +20 (13 concepts + 5 questions + 2 machines),
+carried whole by each of the eleven authors, their opening
+balances drawn first at (0, 0, 0, 0) on the standing basis.
+
+CLUSTER CALL. Cluster AV extends to five papers — weighed from the
+work's own construction: AV's arrangement is a sample formed from
+noise in a space learned for the purpose, each block decodable as
+it forms; Cola's latent is learned for the purpose (the Text VAE),
+its blocks form from noise under the flow prior, and each block is
+decoded by the conditional decoder. What differs — the path
+transports a prior rather than recovering an observation — files
+inside the cluster as 1.2.1108, the same shape of difference the
+cluster already carries (the image sampler's path at Paper 059;
+the guided combination at Paper 068). AT held apart: no state is
+recomputed at growing depth; the block-causal factorization is a
+factorization of the prior, not a recurrence. AW held apart: this
+is a construction, not a survey of the field. J WEIGHED A 49TH
+TIME, DECLINED: CFG at inference steers the denoising (77.2.2's
+own steering side of the line); the CNF density evaluation scores
+the judged object by its own model's density; no mechanism
+consults a reference distinct from the judged object for a verdict
+spent inside a computation (Q323's shape not met).
+INFRASTRUCTURE FOUNDING DECLINED A 33RD TIME under Ch 84's
+restated condition (a research paper, not an apparatus).
+
+REVISIONS WEIGHED AND HELD (0): 1.2.615 (the denoising trajectory
+— Cola's path is a prior transport, filed beside it as 1.2.1108;
+615's statement of LaDiR's trajectory stands as filed); 1.2.612
+(the learned latent thought space — a space learned for reasoning;
+Cola's semantic prior space files as its own concepts); 1.2.800
+and 1.2.801 (the CFG founding and its implicit-classifier
+qualification — this paper spends CFG as an inference-time scale
+and files no construction of it); 1.2.663 (continuous tokens —
+Cola's latents are not tokens and are never decoded token-aligned;
+the distinction is the paper's own Table 1 point against Plaid).
+
+FRONTIER (109 entries, author-year bibliography — the refs leg
+returned 0 on the unnumbered dialect, backlog #1; the frontier
+tool likewise 0/0/0; hand fallback entire). Hand-verified against
+the queue, the filed book and the would-be pool: 2 ALREADY FILED
+— Hendrycks et al. 2020 (MMLU) as Paper 073, and Zellers et al.
+2019 (HellaSwag) as Paper 077; 1 IN-QUEUE — Chollet 2019, 'On the
+measure of intelligence', at queue rank 358 (a Chapter 49 mention
+record whose title this bibliography completes); 0 pool-standing;
+106 NEW at would-be ranks 890-995 in bibliography order.
+Near-misses kept apart: Austin et al. 2021 in this bibliography
+is the D3PM paper (structured denoising diffusion in discrete
+state-spaces), not Paper 071's Austin et al. 2021 (program
+synthesis) — same first author, same year, different work;
+Holtzman et al. 2019 here is the neural-text-degeneration paper,
+not the HellaSwag filing where Holtzman stands as co-author.
+
+CHECKS. House check: 24 harness declarations + the hand script's
+assertion groups, all PASS. Recomputed on the held bytes: all
+eighteen printed table averages of Tables 2, 3, 5 and 6 close
+within print rounding (two at one-decimal rounding: Table 2's
+d=128 average 11.83 printed 11.8; Table 5's left-pad average 15.97
+printed 16.0); the sequential-depth claim (16 tokens per block at
+8-10 steps = 1.6-2.0x) closes exactly; the parameter accounting
+closes on the paper's own numbers (Cola 0.5B VAE + 1.8B DiT =
+2.3B; baselines 0.4B embedding + 1.8B backbone = 2.2B — 'roughly
+2B' both ways, as stated). Designed caveat: the RQ4 scaling
+headline ('best average performance') stands on Figure 10 alone —
+the text prints no final numbers for the scaling comparison.
+
+PREDICTED SPLIT (from the classifier's bytes, on the predecessor
+chapters' verified behaviour):
+- 13 concepts -> Unknown/attributed +13
+- no foundation
+- 120.1.1 attributed; 120.1.2 attributed; 120.1.3 OVERRIDE
+  True/verified (house check); 120.1.4 attributed; 120.1.5 open
+  (heading carries 'Open questions'); 120.1.6 OVERRIDE
+  True/verified (author check); 120.2.1 synthesis (heading
+  carries '[synthesis]'); 120.2.2 attributed; 120.3.1 attributed
+  (heading '# 120.3.1 — References and the frontier')
+Itemized: attributed +18 (13 concepts + 120.1.1, 120.1.2, 120.1.4,
+120.2.2, 120.3.1); open +1 -> 92; synthesis +1 -> 83; estimate 2.
+Unknown +20 -> 1,837 (attributed 1,660, open 92, synthesis 83,
+estimate 2). True +2 -> 681 (stipulated 455, verified 226).
+False 2; Fiction 7. Additions 22; registry 2,505 + 22 = 2,527.
+NI = 13/1119 = 0.0116.
+
+TRIGGER. Concepts stand at 1,106; this filing brings 1,119 — ONE
+SHORT of the 1,120 line Pass #52 set. The trigger is NOT crossed;
+no restructuring pass falls due. The walk's next paper, if it
+resumes, stands at queue rank 77 (the Ferrari mention).

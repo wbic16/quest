@@ -1,0 +1,52 @@
+# The standoff — Paper 042 (Chapter 60) against the book
+
+Paper 042 extends cluster AT for the
+third time, and the standoff is first
+inside the cluster, now four papers
+wide. The three earlier members each
+spend the trajectory (1.2.524): LoopCD
+reads its states as predictions of
+rising strength and contrasts them at
+decode (1.2.526, 1.2.530); CCD damages
+the context to make a second reference
+and gates the contrast by confidence
+(1.2.537, 1.2.543); Paper 040's wrapper
+manufactures the trajectory on a frozen
+checkpoint and integrates it to its
+trained endpoint (1.2.547, 1.2.550).
+This paper spends nothing. It trains
+the trajectory's architecture for
+parallelism and then audits the
+trajectory loop by loop — what each
+pass adds, what each pass costs — and
+its yield is a law about the
+trajectory's length rather than a use
+of it: refinement concentrates at the
+first extra loop and the rest is tax
+and oscillation (1.2.581, 1.2.582,
+1.2.584). [synthesis] The cluster's
+centre of gravity moves again: two
+papers on reading the trajectory, one
+on making it, and now one on pricing
+it. And the pricing retro-reads the
+others: the founding papers' depth
+halving at held accuracy (1.2.533) and
+the wrapper's depth fraction rule both
+assume the useful trajectory is short;
+this filing measures why, on a
+neighbour-shifted trajectory, short is
+where the gain lives. The composition
+nobody has run grows by one term: a
+PLT trajectory, manufactured
+training-free, read contrastively —
+three of the cluster's four mechanisms
+stacked, each now with a measured
+price. The offset cost is also the
+first per-step price the cluster has
+held for a trajectory: the earlier
+trajectories were same-token, their
+steps free of structural mismatch, and
+their costs were compute. PLT's steps
+are neighbour-token, and the mismatch
+is intrinsic — parallelism itself is
+what is priced.

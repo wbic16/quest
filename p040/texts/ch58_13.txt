@@ -1,0 +1,56 @@
+THE HOUSE CHECK (run by Emise
+2026-11-24; the paper's printed
+arithmetic recomputed from its printed
+tables; the check script and its run
+record are kept with the taking-in).
+Table 3 (the main results, thirteen
+cells): eight printed deltas are exact
+at printed precision, and five differ by
+exactly one displayed unit — Qwen3-4B
+MMLU-Pro computes +2.65 against the
+printed +2.64, its GPQA +2.00 against
++2.01, Llama-3B MMLU-Pro +0.72 against
++0.71, its MMLU +0.73 against +0.72,
+Qwen1.5-MoE ARC-Challenge +2.31 against
++2.30 — the uniform signature of deltas
+computed from unrounded values, not of
+error. Table 4 (the leakage-free
+transfer table): all eighteen printed
+deltas are exact, the sixteen accuracy
+differences and the two LAMBADA
+perplexity differences among them.
+Section 3.5's percentages are
+consistent: 27 of 45 cells is 60.0%, 12
+of 45 is 26.7% printed as 27%, and the
+positive-or-neutral share, 39 of 45, is
+86.7% printed as 87%. Appendix E's
+Table 9 (the accelerator bench against
+its 56.113 reference): eleven of
+fourteen deltas exact, three off by
+exactly 0.001, the table's own grain.
+Appendix H's subject table: three of
+five deltas exact, two off by one
+displayed unit. Appendix G.2's cache
+numbers: the MBPP delta -23.40 is exact;
+the MMLU-Pro delta computes -8.85
+against the printed -8.86; and G.2's
+MMLU-Pro base, 57.14, is Table 3's
+0.5714 exactly. Appendix I's wall-clock
+overheads all match at printed precision
+(-1.5%, -1.0%, +4.6%, +21.6%). The
+abstract's and introduction's headline
+numbers (+2.64 MMLU-Pro, +2.01 GPQA,
++2.30 ARC-Challenge, +1.14
+CommonsenseQA at 30B, +1.20 OpenBookQA)
+each match the printed delta of the
+table they cite. The two proofs the
+method rests on were read: Appendix
+B.1's telescoping of the window field
+(Eq. 9) is sound, and Appendix B.2's
+stage-weight computation re-derives the
+blend of Eq. 16 as printed, with one
+cosmetic typo (F^(k) for F^(K) inside
+the proof's display). The paper's claims
+agree with its tables at every point
+checked, bar the framing tensions
+recorded at 58.1.4.

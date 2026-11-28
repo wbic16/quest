@@ -1,0 +1,22 @@
+Concept: Filip's character formula for the graded
+pieces — Theorem 4.7, the analytic handle on L_n
+The character of L_n, restricted to the compact
+symplectic group USp(2g), is computed from the character
+of the standard representation V alone: chi_n(u) =
+(1/n) sum over d dividing n of mu(n/d) P_d(chi_V(u^{n/d})),
+where mu is the Moebius function and P_d(x) =
+((x + sqrt(x^2 - 4))/2)^d + ((x - sqrt(x^2 - 4))/2)^d is
+a rescaled Chebyshev polynomial (Filip, cited as Theorem
+4.7 of the paper). The graded piece L_n is the n-th
+piece of the free Lie algebra on V, modulo the single
+quadratic relation dual to the Weil pairing (Corwin-
+Zehavi, cited), and the formula is the paper's one
+analytic handle on it: a character sum with cancellation
+built in. It is used at two distinct points of the
+argument — the multiplicity bound (1.2.354), by
+orthogonality of characters on the compact group, and
+the conjugation eigenspace (1.2.358), by the trace at
+complex conjugation — so under the instrument rule it
+stands as a concept of its own, not as a step inside
+either proof.
+Source: Paper 025. NEW in Paper 025.

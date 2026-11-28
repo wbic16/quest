@@ -1,0 +1,25 @@
+Concept: Ternary Logic Partitioning. A
+metamorphic property of SQL's
+three-valued logic, prior art by Manuel
+Rigger and Zhendong Su (2020), used by
+this work as a ready-made oracle for
+five database systems: take a query and
+a predicate; every row falls into
+exactly one of three classes — the
+predicate is TRUE for it, FALSE for it,
+or NULL for it — so the query restricted
+to each class, taken together, must
+return exactly the query's unrestricted
+result. Any mismatch is a bug in the
+engine, found without knowing the
+correct answer in advance: the property
+is the oracle. Its sibling in the same
+literature, NoREC, compares a query's
+result against its unoptimized
+re-execution. The filing credits the
+property to its makers; the work's
+contribution is running it under
+agent-improved generators (1.2.564).
+Source: Paper 041 (blog; companion
+paper, Section 4.1); the property
+itself, Rigger and Su (2020).

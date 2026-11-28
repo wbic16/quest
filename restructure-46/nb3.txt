@@ -1,0 +1,452 @@
+===== 1.1.1/1.1.1/1.2.947 =====
+# 1.2.947 — Casselman's comparison theorem at the minimal parabolic
+
+Theorem 5.2 of the work, with Theorem
+5.1 as its principal-series case. Let P
+be a minimal parabolic subgroup of a
+real linear reductive group G, n its
+nilradical, and V an admissible finitely
+generated moderate growth smooth
+Frechet representation of G. Then the
+inclusion V_K -> V induces isomorphisms
+H_i(n, V_K) = H_i(n, V) for every i >=
+0, and the inclusion V' -> V_K^*
+induces isomorphisms H^i(n, V') =
+H^i(n, V_K^*) for every i >= 0: the
+nilradical homology of the smooth
+representation is already computed by
+its Harish-Chandra module, with no
+completion taken on either side. This
+is the minimal-parabolic case of the
+comparison (1.2.495) — the case 1.2.495's
+own closing clause names as the field's
+prior held result, '(Hecht-Taylor;
+Li-Liu-Yu)' — filed here at its source,
+five years before the general case. Its
+proof is the filing's spine: duality
+identifies the homological and
+cohomological forms ([8, Lemma 5.11]);
+Hecht-Taylor's reduction ([12,
+Proposition 3]) and a resolution by
+principal series bring the general V
+down to I(sigma); and there the
+two-filtration descent (1.2.952),
+the Jacquet module's exactness
+(1.2.950) and its regular-density form
+(1.2.951) reduce the theorem to the
+scalar comparison on a nilpotent
+homogeneous space (1.2.953). The proof
+uses distribution theory alone — none
+of the D-module machinery of the
+minimal-globalization proofs ([11],
+[5], [4]) — and the authors say so:
+'more elementary and much easier'.
+(Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.948 =====
+# 1.2.948 — The closedness theorem: n^k V is closed
+
+Theorem 5.4 of the work, with Corollary
+5.3. For V as in 1.2.947 and every k >=
+0, the subspace n^k V — the span of
+k-fold n-actions inside V, taken without
+closure — is already a closed subspace
+of V, and the inclusion induces an
+isomorphism V_K / n^k V_K = V / n^k V.
+Casselman's automatic continuity
+theorem had stated the equality with
+the closure taken on the right,
+V_K / n^k V_K = V / closure(n^k V); this
+work removes the closure bar, and says
+of the removal that it is new: 'The
+closedness of n^k V and the isomorphism
+... shown in this paper are new.' The
+mechanism is finite codimension: the
+comparison (1.2.947) makes n^k V finite-
+codimensional in V, and a continuous
+linear map of Frechet spaces with
+finite-codimensional image has closed
+image ([8, Lemma A.1]). Corollary 5.3
+carries the same closedness into the
+Koszul complexes: every boundary image
+in the chain complex of V is a closed
+NF subspace, and dually DNF for the
+cochain complex of V'. Filed apart from
+1.2.504 — Paper 036's closedness of
+u^k M inside the (co)chain spaces at a
+general parabolic: this is closedness
+inside the representation itself, at
+the minimal parabolic, and it is the
+form the automatic continuity theorem
+always wanted. (Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.949 =====
+# 1.2.949 — The Casselman-Jacquet module: the locally nilpotent part
+
+Section 3 of the work, following Abe
+(the work's reference [1]). For a
+nilpotent complex Lie algebra n' and a
+U(n')-module U, the Casselman-Jacquet
+module of U is its locally nilpotent
+part U^[n'] = {v in U : n'^k . v = 0
+for some k >= 1} — the space the work
+calls, in its Section 3 head, 'the
+space of nilpotent elements in U'. For
+a U(p)-module V the same construction
+gives V^[n], still a U(p)-module (and a
+U(g)-module when V is one), on which n
+acts locally nilpotently: every cyclic
+submodule U(n).v is finite-dimensional.
+Lemma 3.1 gives the equivalent form —
+v is annihilated by a power of the
+augmentation kernel ker eta — and Lemma
+3.2 its tensor behaviour: the nilpotent
+part of a tensor product is computed
+factor by factor when one factor is
+wholly nilpotent. The functor V |-> V^[n]
+is left exact, and not right exact in
+general; the work's Section 3 is the
+proof that it is exact where its
+argument needs it (1.2.950). Filed
+apart from the quotient-side functors
+the book already holds — 1.2.507's
+completion lim<- V / u^k V and the
+smooth pair of 1.2.931, both defined by
+dividing out: this construction divides
+nothing out. It takes the part of a
+dual module that the nilradical already
+kills at finite order, and it is the
+object Paper 036's orbit comparison
+(1.2.508) spends under the notation
+D^[u] without pausing to define.
+(Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.951 =====
+# 1.2.951 — The regular-density form of the cell's Jacquet module
+
+Lemmas 3.3 and 3.4 of the work. The
+Casselman-Jacquet module (1.2.949) of
+the distributions on a Bruhat cell is
+not an analytic object at all: it is
+the regular functions on the cell,
+times the invariant measure. Lemma 3.4:
+S(C(w), E(sigma))'^[n] = (R(C(w)) tensor
+V_sigma^*) delta_{C(w)} — every
+n-nilpotent tempered
+E(sigma)-distribution on the cell is a
+regular function on the cell tensored
+with a dual coefficient, against the
+N-invariant volume density delta_{C(w)}.
+The scalar heart is Lemma 3.3, on a
+nilpotent homogeneous space N/U: a
+distribution killed by n^k is a regular
+function of bounded degree times
+delta_{N/U}, and every such density is
+killed by some n^k — on N/U the notions
+'polynomial' and 'regular function'
+coincide, and S(N/U)'^[n] = R(N/U)
+delta_{N/U}. The general coefficient
+case is reached by a composition series
+of V_sigma: N acts trivially on each
+graded piece, each piece contributes
+its regular densities, and nilpotence
+at finite order survives the finite
+assembly. This identity is the bottom
+of the whole proof: it is what the
+exactness (1.2.950) is computed from,
+and what the scalar comparison
+(1.2.953) is stated about. (Paper 084,
+Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.954 =====
+# 1.2.954 — Schwartz homology
+
+Section 5.3 of the work, with the
+Introduction's Section 1.4. For a
+representation V in the category
+Smod_G (1.2.956) of an almost linear
+Nash group G, take a strong projective
+resolution P. -> V -> 0 — relatively
+projective terms, strong arrows — and
+let V_G = V / I^ς(G).V be its
+coinvariants, the quotient by the
+augmentation ideal of the Schwartz
+density algebra D^ς(G) = S(G) d_r g
+acting by (10). The i-th Schwartz
+homology H^S_i(G; V) is the i-th
+homology of the complex (P.)_G; it is
+independent of the resolution, carries
+the subquotient topology, and may or
+may not be Hausdorff. In degree zero
+it is the coinvariants themselves
+(Proposition 5.13): H^S_0(G; V) = V_G.
+The theory is the Schwartz form of
+Blanc and Wigner's smooth homology:
+Theorem 1.8 identifies the two as
+topological vector spaces, and by
+Theorem 7.7 both are the relative Lie
+algebra homology, H^S_i(G; V) =
+H_i(g, K; V) — the homology the
+comparison theorems of this cluster
+(1.2.495, 1.2.498) are stated in,
+computed here from the analytic side.
+Finite-dimensional homology is
+Hausdorff (Proposition 1.9); in
+general Hausdorffness is not given,
+and the work's vanishing and
+finiteness criteria (1.2.960, 1.2.961)
+are its tools for buying it back case
+by case. (Paper 085, Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.955 =====
+# 1.2.955 — The coinvariant identity for Schwartz functions
+
+Theorem 1.4 of the work, proved in
+its Section 4. For an almost linear
+Nash group G and a Frechet space E,
+the Schwartz functions on G with
+vanishing integral are exactly the
+coinvariant relations:
+
+{f in S(G, E) : ∫_G f(g) d_r g = 0}
+  = Σ_{g in G} (g − 1).S(G, E)
+  = g.S(G, E) + Σ_{a in A} (a − 1).S(G, E)
+
+for every A meeting every component
+of G — the Schwartz analogue of
+Blanc and Wigner's Theorem 1.2 for
+compactly supported functions, and
+the identity the whole homology
+theory (1.2.954) stands on. Its proof
+is a dimension count: for connected
+G, H_0(g; S(G)) is one-dimensional
+(Lemma 4.1, by Poincare duality and
+the de Rham cohomology of G with
+Schwartz coefficients), so the
+integration map on coinvariants is an
+isomorphism; the tensor identity
+S(G, E) = S(G) ⊗̂ E carries it to
+every E; Dixmier–Malliavin converts
+the g-action into (g − 1)-sums; and
+the components are split off one at
+a time. Theorem 1.7 is its module
+form: for every V in Smod_G,
+I^ς(G).V = Σ (g − 1).V, and the sum
+is closed when V is relatively
+projective — which is why the
+coinvariants of a resolution are
+Frechet spaces and the homology of
+1.2.954 is well housed. Corollary 4.8
+reads it backwards: every right
+invariant linear functional on S(G)
+is automatically continuous.
+(Paper 085, Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.958 =====
+# 1.2.958 — Tempered vector bundles and their Schwartz sections
+
+Sections 2.2–2.4, 3.3 and 6.1 of the
+work. A linear family φ: M × E_1 ->
+E_2 over a Nash manifold is of
+moderate growth when its seminorms
+are bounded by positive Nash
+functions, and tempered when it is
+smooth and every Nash derivative of
+it is still of moderate growth
+(Definitions 2.2–2.8); a tempered
+vector bundle is a Frechet bundle
+whose charts are glued by tempered
+bundle maps (Definitions 2.13–2.15).
+The homogeneous bundle G ×^H V_0 over
+G/H carries a canonical tempered
+structure, built from Nash sections
+of the quotient map (Section 3.3),
+and the action map of every
+representation in Smod_G is itself a
+tempered linear family (Lemma 3.1) —
+the category and the geometry are
+made of the same material. The
+Schwartz sections Γ^ς(M, E) are the
+image of the local Schwartz functions
+under extension by zero, with the
+quotient topology (Definition 6.1);
+for a tempered G-vector bundle they
+form a representation in Smod_G
+(Proposition 6.3), extension by zero
+from an open Nash submanifold is a
+closed embedding, and the sections
+over a finite open cover satisfy the
+exact sequence of Proposition 6.4.
+This is the geometric substrate the
+homology theory computes on: the
+bundle Xiao's extension theorem
+(1.2.939) is stated over is this
+chapter's object at work — here the
+bundle theory is built from the
+linear families up, at its source in
+this work's Sections 2–3. (Paper 085,
+Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.959 =====
+# 1.2.959 — Borel's lemma for Schwartz sections
+
+Propositions 8.2 and 8.3 of the work,
+its Section 8.1. Let U be an open
+Nash submanifold of M, Z = M ∖ U, and
+Γ^ς_Z(M, E) = Γ^ς(M, E) /
+Γ^ς(U, E|_U) the quotient of the
+Schwartz sections by extension by
+zero. Filter the quotient by order of
+vanishing along Z: Γ^ς_Z(M, E)_k is
+the image of the sections k-vanishing
+at every point of Z. Proposition 8.2:
+the natural map
+
+Γ^ς_Z(M, E) -> lim←_k Γ^ς_Z(M, E) /
+Γ^ς_Z(M, E)_k
+
+is a topological linear isomorphism —
+a section on the quotient is its
+compatible family of jets along Z,
+and a section vanishing to every
+order along Z is already supported in
+U: the filtration is exhaustive.
+Proposition 8.3: when Z is a closed
+Nash submanifold, the graded pieces
+are Schwartz sections over Z itself,
+
+Γ^ς_Z,k / Γ^ς_Z,k+1 ≅ Γ^ς(Z,
+Sym^k(N*_Z(M)) ⊗ E|_Z),
+
+the k-th jet across Z being a section
+of the k-th symmetric power of the
+conormal bundle. Both are Borel's
+lemma transported to tempered
+bundles, after Aizenbud–Gourevitch
+[2]; the general Z is reached by a
+semialgebraic stratification. THIS IS
+THE PIECE THE BOOK ALREADY SPENDS:
+Paper 036's Section 3 grounds the
+exhaustivity of its orbit filtration
+and its normal-symbol sequence on
+'Borel's lemma; see [CS21,
+Propositions 8.2–8.3]' — the citation
+verified against this text at 103.1.3,
+the propositions standing in v2
+exactly where the journal form's
+numbering puts them. (Paper 085,
+Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.960 =====
+# 1.2.960 — The automatic extension theorems
+
+Theorems 1.12, 1.13 and 1.15 of the
+work, proved in its Section 8. Let M
+be a G-Nash manifold, E a tempered
+G-vector bundle, U a G-stable open
+Nash submanifold, Z = M ∖ U with
+finitely many G-orbits, and
+Γ^ς_Z = Γ^ς(M, E) / Γ^ς(U, E|_U) the
+boundary quotient. Theorem 8.5 (the
+engine, stated as Theorem 1.12): if
+at every z in Z and every k ≥ 0 the
+stabilizer homology
+H^S_{i+1}(G_z; E_z ⊗ Sym^k(N*_z) ⊗
+δ_{G/G_z} ⊗ χ) is finite dimensional
+and H^S_i of the same vanishes, then
+H^S_i(G; Γ^ς_Z ⊗ χ) = 0 — the
+boundary contributes nothing in
+degree i. Theorem 1.13 reads it as
+extension: extension by zero induces
+an injective map on H^S_{i−1} and a
+surjective OPEN map on H^S_i from
+the open part to the whole (openness
+by Lemma 8.6, the work's own lemma:
+a surjective map on Frechet-complex
+homology is open), an isomorphism
+under the same vanishing one degree
+down. Theorem 1.15 is the finite-rank
+form: for finite-dimensional fibres
+the stabilizer conditions become a
+subquotient-avoidance test on the
+Levi factor's homology, through the
+vanishing criterion 1.2.961. The
+proof is the Borel filtration
+machine: Borel's lemma (1.2.959)
+filters the quotient by vanishing
+order, Shapiro's lemma (1.2.957)
+moves each graded piece to a
+stabilizer, and a Mittag-Leffler
+limit (Lemma 8.4) assembles the
+degrees. Its examples are Tate's
+thesis (Example 1.16) and the
+uniqueness of Whittaker models
+(Example 1.17). Filed as the homology
+theory's form of the cluster's
+recurring shape: extension across a
+stable open, priced at the boundary —
+Xiao's extension theorem (1.2.939) is
+the same shape for distributions
+themselves. Theorem 1.15 is one of
+the two results the version of
+record corrects against the
+published version (103.1.4).
+(Paper 085, Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.961 =====
+# 1.2.961 — The vanishing criterion for finite-dimensional representations
+
+Proposition 7.11 of the work, its
+Section 7.5. Let F be an irreducible
+finite-dimensional representation of
+the almost linear Nash group G of
+moderate growth — by Proposition
+7.10, F is of moderate growth if and
+only if every irreducible subquotient
+of F|_N, N the unipotent radical, is
+unitarizable. Write G = L ⋉ N for a
+Levi decomposition. If the action of
+N on F is nontrivial, Lie's theorem
+splits F|_N into nontrivial
+characters and every H^S_i(G; F)
+vanishes. If N acts trivially, the
+criterion is avoidance: when the
+dual F^∨|_L does not occur in
+
+⊕_{p+q=i} H^S_p(L°; C) ⊗ H^S_q(N; C),
+
+then H^S_i(G; F) = 0 — the
+representation's dual must be absent
+from the group's own homology with
+trivial coefficients, the two factors
+computed by the theory itself
+(1.2.954) and completely reducible as
+Nash representations of L. The proof
+runs the Hochschild–Serre package
+for L ⋉ N inside Schwartz homology.
+This proposition is the engine under
+the finite-rank automatic extension
+theorem (1.2.960, Theorem 1.15,
+which 'follows directly from Theorem
+1.13 and Proposition 7.11'), and it
+is one of the two results the
+version of record corrects: the
+arXiv record for v2 states that
+mistakes in Theorem 1.15 and
+Proposition 7.11 of the published
+version are fixed there, and the
+work's acknowledgements thank Jun Yu
+— the citing chapter's co-author —
+for pointing the mistakes out
+(103.1.4). (Paper 085, Chapter 103.)
+
+

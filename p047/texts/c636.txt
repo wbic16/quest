@@ -1,0 +1,18 @@
+Concept: the latent thought
+distribution trajectory. Paper 047's
+object: for one token position, the
+sequence of next-token distributions a
+looped model produces as its loops
+refine the hidden state —
+P^(1) -> ... -> P^(Tmax) — each the
+model's own LM head read at that loop.
+Generation samples only the terminal
+member; the earlier members are
+normally unobserved computation. The
+paper's move is to treat the whole
+sequence as one credit-bearing object:
+what RLTT rewards (1.2.635), what loop
+weighting apportions (1.2.639), and
+what the uncertainty cost averages
+(1.2.642). Builds on 1.2.524. Source:
+Paper 047, Section 3.1.

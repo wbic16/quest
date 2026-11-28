@@ -1,0 +1,21 @@
+
+
+Foundation: the Gumbel distribution. One of
+the three limit laws of classical
+extreme-value theory: the law with
+distribution function exp(-e^{-z}), for z
+real. It is the limit that centred and
+scaled maxima of independent draws obey when
+the underlying tail is light (exponential
+in shape): the maximum, recentred at the
+level exceeded about once in N draws and
+rescaled by the tail's local slope, settles
+to this fixed shape instead of escaping or
+collapsing. Paper 035's theorem (1.2.483)
+is that the same law governs a maximum with
+no independence at all, once the dependence
+is proved to die fast enough at the extreme
+scale. Builds on: chance and probability,
+expectation, and the bell law (the
+foundations of Paper 010). Source: Paper
+035.

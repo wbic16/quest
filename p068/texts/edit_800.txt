@@ -1,0 +1,62 @@
+# 1.2.800 — classifier-free guidance
+
+Ho & Salimans' guidance device,
+founded for diffusion models (Paper
+068) and filed in this book first in
+its language-model construction
+(Sanchez et al., Paper 062). One
+network is trained to be two models
+— with the conditioning c, and with
+the null token ∅ in its place, the
+conditioning dropped on a random
+share of training steps (1.2.844) —
+and at sampling time the two score
+estimates (1.3.380) are combined:
+ε̃ = (1+w)·ε_θ(z, c) − w·ε_θ(z, ∅).
+At w = 0 the combination is plain
+conditional sampling; as w grows,
+what the conditioning adds is
+amplified and what the model would
+say without it is taxed — the
+negative term (1.2.846) doing the
+taxing. No classifier is trained and
+none is consulted: the model's own
+two runs supply both sides of the
+contrast, by the identity at 1.2.801
+— exact for exact scores, and for
+the estimates anyone runs an
+inspiration the founding paper is
+careful to qualify (1.2.845). The
+device is the contrast line's
+ancestor and its seventh shape of
+reference (80.2.2): every later
+member of the line contrasts states,
+depths or inputs of one run; this
+one contrasts conditionings. The
+book has presupposed it since Paper
+038, where the canonical
+contrastive-decoding scroll (1.2.525)
+names it kin, and Chapter 77 filed a
+concept inside it (1.2.780) a paper
+before the device itself arrived.
+Its strength is the guidance
+strength (1.2.529): in the founding
+paper the name is w, counted from
+plain sampling at zero; in the
+language-model port the name is γ,
+counted from one — γ = 1 + w — so
+one numeral names two doses across
+the two literatures. The text is
+corrected here from the founding
+paper (Paper 068, Chapter 86,
+2026-11-25): as first filed, the
+scroll stated the device in its
+port's construction — next-token
+logits under a dropped prefix — and
+the founding construction, jointly
+trained score estimates combined
+over a denoising trajectory, now
+stands first, the port stated as
+the port. Source: Paper 068 (the
+founding text); the port as Paper
+062 states it.

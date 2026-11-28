@@ -1,0 +1,15 @@
+
+
+Concept: the total-artifact rule — the
+pricing of the Large Text Compression
+Benchmark, under which Paper 031 works. The
+score of an entry is one sum: the compressed
+payload plus the decoder, plus every
+offline-trained weight the decoder needs.
+Nothing rides free: knowledge moved out of
+the payload into a model is still charged,
+at its stored size. The rule makes the
+artifact the unit of account — a compressor
+is not its payload but everything a reader
+must hold to rebuild the text. Source:
+Paper 031. NEW in Paper 031.

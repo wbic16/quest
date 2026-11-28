@@ -1,0 +1,58 @@
+# Concept: Capability profile, capability envelope, mosaic intelligence
+Source: Paper 001, §§2.1-2.2, 3.1.
+
+Capability profile: the vector of an agent y = (y1, y2, ..., y*) — task skills
+plus a coordination coordinate. Human profiles are jagged: strong in one
+domain, weak in another, differing person to person.
+
+Capability envelope E(A): the closed convex hull of the profiles of a set
+of agents A — every mean profile a team drawn from A can assemble.
+
+Mosaic intelligence: because the straight of the envelope boundary cuts across
+the curved competence contours, mixing complementary specialists reaches
+interior mean profiles with competence far above the standalone of any member
+competence. In the worked example, coder (9,1) + writer (1,9) teams reach
+L = 5 vs 1.8 solo — a near-3x gain with no individual improving at all.
+Copies of one AI model share the SAME jaggedness, so replication alone
+creates no mosaic; that asymmetry is structural, not a skill gap.
+
+Revision 2026-11-06 (Paper 004): the mosaic also exists INSIDE one
+trained network, learned from inside itself. In Paper 004's mixture of
+experts (scroll 1.2.29), expert networks develop jagged, complementary
+profiles on their own — in the block-level mixture, one expert takes
+large parallel factors (81% of its weight), another takes loop tiling
+and running in a pipeline — and a gating network assembles the mixture per input.
+Unlike Paper 001's firms, where profiles are starting gifts sorted by a
+market, here the profiles and the sorting are both TRAINED, together.
+The mosaic is also fragile in a way Paper 001's is not: gating tends to
+collapse onto the single best expert (polarization, scroll 1.2.31),
+melting away the envelope back to one profile unless actively prevented.
+
+Revision 2026-11-06 (Paper 003): first EMPIRICAL sighting of an envelope,
+in output space. Paper 003 embeds 61,608 stories (one human + five LLMs
+per prompt) in a 304-feature narrative space (scroll 1.2.25): the five
+AI sources form one tight cluster — mean AI-AI centroid distance 4.3 vs
+human-AI 6.6, and even the CLOSEST human-AI pair is farther apart than
+the most distant AI-AI pair — while human stories are 22% more dispersed
+around their own centroid. Read through this scroll: different AI
+MODELS, not just copies of one, share narrative jaggedness — the AI
+envelope in this domain is narrow and shared, the human envelope broad.
+Replication and even cross-lab diversity, so far, do not manufacture
+mosaic diversity in narrative choice. Per-model outer reaches are nonetheless
+distinguishable (fingerprint features, scroll 1.2.26) — profiles differ
+within the cluster.
+
+Rider (2026-11-09, Paper 011). The jaggedness of this
+scroll was measured on one species at a time — profiles of
+models, the shared shape of copies of one model. Paper 011
+measures the pair at once, in the reasoning field: task by
+task, people's success agrees with each machine setting
+only weakly, while the machine settings agree with each
+other far more (1.2.122). The machines share a jaggedness —
+and it is measurably not the human one: same signatures of
+failure, different ground failed on, and the stronger the
+machine, the less its errors can be told from people's.
+The claim this scroll holds is extended, not replaced: a
+capability profile is jagged, and copies share a shape —
+but a family's shared shape is that family's, and no
+family's shape is the shape of capability itself.

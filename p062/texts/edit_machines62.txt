@@ -1,0 +1,28 @@
+Paper 062's machines (Chapter 80):
+the classifier-free guidance
+decoding machine [stated] — at each
+token RUN the model twice, once on
+the conditioning prompt and once on
+the reference conditioning, COMBINE
+the logit streams as reference +
+γ·(conditional − reference), SAMPLE
+from the combined distribution. Its
+named gaps: no state sets γ, no
+state fixes the reference branch's
+seed, and no state measures whether
+adherence improved. The
+paired-preference study machine
+[stated] — ENUMERATE system prompts
+against user prompts, SAMPLE
+combinations, GENERATE a paired
+completion for each (γ = 1 against
+a γ drawn at random from 1 to 6),
+COLLECT blind human votes on two
+questions, AGGREGATE preference by
+γ. Its named gaps: most sampled
+pairs were never judged and the
+per-γ vote counts are unreported,
+and the random dose mixes the dose
+with the effect.
+Home: 80.1.2; concepts 1.2.800,
+1.2.802, 1.2.803. [stated]

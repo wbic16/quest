@@ -1,0 +1,106 @@
+# 82.1.3 — The house check
+
+THE HOUSE CHECK — the paper's
+printed arithmetic, recomputed:
+forty-two declarations through
+the pre-processor's harness
+(p064.check), forty-two PASS, no
+tension, no failure. The
+declarations are two-term chains
+throughout, under the standing
+rule from leg 24: the harness's
+arith parser is positional, so a
+multi-term sum is not checked as
+written; every sum below therefore
+stands as a chain of two-term
+steps, each partial sum declared
+in turn. The results themselves —
+training runs over GPT-2 and
+LLaMA-3.2-3B — are not rerunnable
+from this desk and stand
+attributed at 82.1.1; what stands
+verified here is every relation
+the paper prints among its numbers
+that its own tables can judge.
+
+The chains close entire. Table 3's
+fourteen dataset rows sum by
+category — natural language 984.9,
+code 397.98, mathematics 1,021.8 —
+and in total to 2,404.68 million
+tokens (the printed '2.3 billion'
+is carried as a caveat at 82.1.4).
+Table 2's five deltas recompute
+exactly as signed: Math500 +5.00,
+GPQA +2.52, AIME +3.34, HumanEval
++1.73, MBPP +1.86. Table 1's
+load-bearing relations hold: the
+headline gain 70.7 − 46.3 = 24.4;
+the conceded dip 62.1 − 61.6 =
+0.5; and the harms the prose does
+not quote — 46.3 − 43.9 = 2.4,
+21.2 − 15.8 = 5.4, 60.5 − 53.3 =
+7.2, 60.5 − 59.2 = 1.3, 21.2 −
+18.2 = 3.0 — each exact against
+its cells (82.1.4). Table 7's
+placement differences hold: 64.2 −
+62.0 = 2.2 and 60.5 − 54.2 = 6.3.
+The capacity design identities
+close at the printed precision:
+640,000 × 15.6 = 9,984,000 against
+the stated ten million bits, and
+2 × 5,000,000 = 10,000,000; the
+LoRA share divides as a bare ratio
+— 6,078,464 of 3,218,828,288 is
+0.1888%, the printed 0.19%.
+
+Three pieces of work were made by
+hand over the held text, outside
+the harness, and are recorded as
+hand work. The full recomputation
+record (p064/verify_tables.py)
+carries what the declarations do
+not: Table 1's monotonicity audit
+entire — the cycle pattern's op15
+series 54.9, 62.1, 61.6, 65.7,
+70.7 is not monotone, and six
+cells of the table fall below
+their own baselines; the exact
+entropy values behind the printed
+roundings (log2 of 50,257 is
+15.6170; the corpus entropy is
+9,994,904 bits); Table 2's
+small-denominator readings (AIME's
+3.33 to 6.67 is one problem of
+thirty becoming two; Math500's
+scores are 152 and 177 of 500
+exact; GPQA's are consistent with
+the 198-question diamond subset,
+59 to 64); and both worked
+examples recomputed step by step
+in their mod-23 arithmetic — the
+Section 3.2.1 example and Appendix
+E.2's long chain, every step
+exact, the answers 8 and 8 as
+printed (domain computation, the
+pre-processor SPEC's named
+boundary). The bibliography holds
+fifty references, parsed and
+classified by a held script (p064/
+refs_frontier.py — the
+pre-processor's references leg
+returned 0 on this unnumbered
+author–year list, its standing
+shape; the script's header pattern
+needed the text layer's
+non-breaking spaces normalized
+before it would read the 'et al.'
+headers, an adaptation recorded in
+the script itself), its probable
+tier verified by hand against
+title identity, both matches true.
+And the tables were read from the
+held HTML's own extraction entire
+— twelve tables, the seven real
+ones at indices 5, 6, 7, 8, 9, 10
+and 11.

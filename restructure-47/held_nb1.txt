@@ -1,0 +1,255 @@
+===== 1.1.1/1.1.1/1.2.940 =====
+# 1.2.940 — The normal presentation
+
+Sections 3.3-3.5 of the work: along a
+Q-orbit, a supported I_N-finite tempered
+distribution is a finite sum of normal
+derivatives of distributions supported
+on the orbit itself. The normal-jet
+filtration F_r grades a distribution by
+its transverse order along the orbit;
+the local normal decomposition
+(Proposition 3.7) splits each graded
+piece in adapted charts; the global
+normal presentation (Theorem 3.9)
+assembles the charts with compatible
+local sections s_r (Remark 3.15), and
+I_N-finiteness survives the
+decomposition (Lemma 3.8). Its working
+consequence is Proposition 3.10:
+extension from an orbit reduces to
+normal order zero — extend the order-
+zero pieces, then differentiate. The
+tangential directions along the orbit
+and the normal directions across it are
+priced separately from here on: the
+orbit direction by induction on the
+orbit filtration, the normal direction
+by the fibre analysis of 1.2.941. (Paper
+083, Chapter 101.)
+
+
+===== 1.1.1/1.1.1/1.2.941 =====
+# 1.2.941 — Polynomial densities on the fibre
+
+Proposition 4.2 of the work, with
+Proposition 9.3 as its general-
+coefficient form. A Q-orbit is a bundle
+whose fibre F_w is a unipotent group
+orbit direction; the I_N-action along
+the fibre is by translations, and its
+finite vectors among tempered
+distributions are exactly the polynomial
+densities: S'(F_w)^{I_N^k} = P_k(F_w),
+the polynomials of degree bounded by k
+against the invariant density — a
+finite-dimensional space. Proposition
+9.3 carries the same regularity to
+general Casselman-Wallach coefficients:
+a supported I_N-finite distribution on
+an orbit is a distribution coefficient
+on the base tensored with a polynomial
+density along the fibre. The fibre
+direction, where the action is
+unipotent, carries no transcendental
+distributions at all — which is why the
+extension problem, after the normal
+presentation (1.2.940), has only
+finitely many scalar integrals left to
+continue (1.2.943). (Paper 083, Chapter
+101.)
+
+
+===== 1.1.1/1.1.1/1.2.942 =====
+# 1.2.942 — The comparison factor
+
+Lemma 5.7 of the work, the hinge between
+its geometry and its analysis. Resolve
+the closure of a Q-orbit equivariantly
+(Theorem 5.1, by Kollar's functorial
+resolution and principalization); in the
+adapted charts of the resolution, the
+frame pulled back from the resolution
+and the orbit's own frame differ by the
+comparison factor A_v = (prod_k |chi_k o
+Lambda-bar_v|^{lambda_k}) . m_v, where
+the chi_k are characters of the
+resolution's torus action, the lambda_k
+their exponents, and m_v a bounded Nash
+matrix-valued function. And the
+Jacobian-type factor Delta_0 o Lambda-
+bar_v — the character that measures the
+orbit frame's degeneration — vanishes to
+strictly positive order along EVERY
+boundary component of the resolution.
+The positivity is the convergence
+engine: it is what makes the Mellin
+pairing of 1.2.943 converge for Re s
+large, and what makes the single
+direction nu_0 = dDelta_0 transverse to
+every bad hyperplane at once (1.2.944).
+One character, vanishing on the whole
+boundary, prices the entire boundary.
+(Paper 083, Chapter 101.)
+
+
+===== 1.1.1/1.1.1/1.2.945 =====
+# 1.2.945 — Pole removal along the orbit filtration
+
+Propositions 8.1-8.2 of the work, the
+bad-parameter argument. Deform a bad
+parameter along the transverse line
+lambda_0 + tau nu_0 (1.2.944): the
+regularized pairings give a meromorphic
+family of extensions, and its Laurent
+coefficients at tau = 0 are themselves
+I_N-finite tempered distributions —
+supported, by Proposition 8.1, on the
+union of strictly smaller orbits, the
+boundary strata of the orbit filtration.
+Each coefficient is therefore already
+extended by the induction hypothesis;
+subtract the extended coefficients and
+the pole order drops. Descending
+induction on the finite orbit filtration
+removes every pole, and the value at tau
+= 0 is the extension at the bad
+parameter. The move follows Abe's Lemmas
+4.5-4.6 for minimal Q (the work's
+reference [1], queue rank 56) into the
+general case: existence at the bad
+parameters is proved by descent, not by
+a formula — the construction gives no
+pairing there (Q371). (Paper 083,
+Chapter 101.)
+
+
+===== 1.1.1/1.1.1/1.2.949 =====
+# 1.2.949 — The Casselman-Jacquet module: the locally nilpotent part
+
+Section 3 of the work, following Abe
+(the work's reference [1]). For a
+nilpotent complex Lie algebra n' and a
+U(n')-module U, the Casselman-Jacquet
+module of U is its locally nilpotent
+part U^[n'] = {v in U : n'^k . v = 0
+for some k >= 1} — the space the work
+calls, in its Section 3 head, 'the
+space of nilpotent elements in U'. For
+a U(p)-module V the same construction
+gives V^[n], still a U(p)-module (and a
+U(g)-module when V is one), on which n
+acts locally nilpotently: every cyclic
+submodule U(n).v is finite-dimensional.
+Lemma 3.1 gives the equivalent form —
+v is annihilated by a power of the
+augmentation kernel ker eta — and Lemma
+3.2 its tensor behaviour: the nilpotent
+part of a tensor product is computed
+factor by factor when one factor is
+wholly nilpotent. The functor V |-> V^[n]
+is left exact, and not right exact in
+general; the work's Section 3 is the
+proof that it is exact where its
+argument needs it (1.2.950). Filed
+apart from the quotient-side functors
+the book already holds — 1.2.507's
+completion lim<- V / u^k V and the
+smooth pair of 1.2.931, both defined by
+dividing out: this construction divides
+nothing out. It takes the part of a
+dual module that the nilradical already
+kills at finite order, and it is the
+object Paper 036's orbit comparison
+(1.2.508) spends under the notation
+D^[u] without pausing to define.
+(Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.951 =====
+# 1.2.951 — The regular-density form of the cell's Jacquet module
+
+Lemmas 3.3 and 3.4 of the work. The
+Casselman-Jacquet module (1.2.949) of
+the distributions on a Bruhat cell is
+not an analytic object at all: it is
+the regular functions on the cell,
+times the invariant measure. Lemma 3.4:
+S(C(w), E(sigma))'^[n] = (R(C(w)) tensor
+V_sigma^*) delta_{C(w)} — every
+n-nilpotent tempered
+E(sigma)-distribution on the cell is a
+regular function on the cell tensored
+with a dual coefficient, against the
+N-invariant volume density delta_{C(w)}.
+The scalar heart is Lemma 3.3, on a
+nilpotent homogeneous space N/U: a
+distribution killed by n^k is a regular
+function of bounded degree times
+delta_{N/U}, and every such density is
+killed by some n^k — on N/U the notions
+'polynomial' and 'regular function'
+coincide, and S(N/U)'^[n] = R(N/U)
+delta_{N/U}. The general coefficient
+case is reached by a composition series
+of V_sigma: N acts trivially on each
+graded piece, each piece contributes
+its regular densities, and nilpotence
+at finite order survives the finite
+assembly. This identity is the bottom
+of the whole proof: it is what the
+exactness (1.2.950) is computed from,
+and what the scalar comparison
+(1.2.953) is stated about. (Paper 084,
+Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.952 =====
+# 1.2.952 — The transversal degree filtration and the Bruhat filtration of I(sigma)
+
+Sections 1 and 2 of the work, reviewing
+and refining Casselman-Hecht-Milicic
+(the work's reference [8]). On the
+flag variety X = G/P of a minimal
+parabolic, the Bruhat cells C(w) =
+N w-dot P/P are subanalytic submanifolds;
+T(C(w), E(sigma)) is the space of
+tempered E(sigma)-distributions on a
+subanalytic neighbourhood of the cell
+with support in the cell — independent
+of the neighbourhood chosen (Lemma
+1.2). The transversal degree filtration
+F_p T(C(w), E(sigma)) is the annihilator
+of the sections vanishing to order p+1
+along the cell: distributions of
+transverse order at most p. Its graded
+form is algebraic (Lemma 2.5): Gr^p
+T(C(w), E(sigma)) is isomorphic, as a
+U(p)-module, to L_p(w) tensor_{R(C(w))}
+S(C(w), E(sigma))', where L_p(w) is the
+dual of the p-th graded piece of the
+cell's defining ideal; and L_p(w) in
+turn carries a finite filtration whose
+graded pieces are R(C(w)) itself
+(Lemma 2.6), so each Gr^p admits a
+finite filtration with graded pieces
+S(C(w), E(sigma))' (Corollary 2.7).
+Above the cells, the Bruhat filtration
+of I(sigma) — sections vanishing with
+all derivatives along the closed unions
+Z_k of the k smallest cells — has the
+cell spaces as its graded pieces on the
+dual side, I_{k,sigma} / I_{k-1,sigma} =
+T(C(w_k), E(sigma)) (Lemma 2.1). The
+work refines [8] twice and says so: the
+stratification is ordered one cell at a
+time by dimension, where [8]'s was
+coarser, and the coefficient module
+V_sigma is allowed a nontrivial N-action,
+where [8] assumed it trivial. The two
+filtrations together — Bruhat across
+cells, transversal within a cell — are
+the descent the comparison (1.2.947) is
+proved by. (Paper 084, Chapter 102.)
+
+

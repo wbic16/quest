@@ -1,0 +1,48 @@
+file: /home/wbic16/p071-paper.txt
+  bytes: 120252
+  sha256: 613cd83f4cedd4e7c7f7a0d99b4dce80922b044880a5409741d8b052702caf62
+  lines: 2595
+  kind: text
+  sections:
+    L96: 1 Introduction
+    L200: 2 Datasets
+    L204: 2.1 Mostly Basic Programming Problems
+    L230: 2.2 MathQA-Python
+    L257: 3 Model and Methods
+    L282: 4 MBPP Synthesis Results
+    L308: 4.1 Synthesis Performance Improves as Model Size Increases
+    L327: 4.2 Synthesis Performance is Insensitive to Number of Test Cases in Prompt
+    L329: # of Prompt Examples
+    L361: 4.3 Performance is Sensitive to Prompt Examples
+    L381: 4.4 Solutions Typically Generalize to Held-Out Test Cases
+    L397: 4.5 Programs Sometimes Overfit to Assert Statements
+    L410: 4.6 Sampling Strategy is Critical for Good Performance
+    L416: 4.7 Synthesis Performance Correlates Poorly with BLEU Score
+    L426: 4.8 Pre-train / Test Overlap Seems to be Minimal
+    L447: 4.9 Comparing Performance Between the Original and Edited Questions
+    L571: 4.10 Qualitative Analysis of Error Modes
+    L593: 5 Human-Model Collaboration Results
+    L616: 5.1 Human Feedback Improves Synthesis Performance
+    L640: 5.2 Qualitative Analysis of Human-Model Dialogs
+    L661: 6 Program Execution Results
+    L692: 6.1 Few-Shot Execution Performance is Poor
+    L722: 6.2 Fine-tuning on Execution Slightly Improves Execution Performance
+    L803: 6.3 Fine-tuning on Execution has a Small Effect on Synthesis Performance
+    L813: 7 MathQA Results
+    L895: 8 Related Work
+    L901: 8.1 Machine Learning for Program Synthesis
+    L939: 8.2 Machine Learning for Software Engineering
+    L970: 8.3 Benchmarks for Machine Learning over Source Code
+    L1014: 9 Risks and Limitations
+    L1061: 10 Conclusion
+    L1759: 2016. Association for Computing Machinery.
+    L1930: 2020. Association for Computing Machinery.
+    L2207: 1. Well-defined, unambiguous question and test case:
+    L2210: 2. No special conditions:
+    L2212: 3. Function signature looks "normal" (inputs and outputs):
+    L2214: 4. Make sure the return values are well-specified:
+    L2217: 5. Test cases are accurate:
+    L2219: 6. Float comparisons are handled correctly:
+    L2225: 7. Questions asking for $n$ elements of a list may not specify an expected order: disambiguate or adjust tests.
+    L2227: 8. Consider whether using sets (set()) in the asserts is the right way to test results
+  numbers: 300 distinct literals

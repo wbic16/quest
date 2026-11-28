@@ -1,0 +1,29 @@
+Paper 042: LoopCoder-v2 — Jian Yang and
+eighteen colleagues at Beihang, IQuest,
+Langboat and Renmin, reached by the
+reference walk from Chapter 56: a 7B
+parallel loop Transformer coder trained
+from scratch at four loop counts under
+one protocol, and opened loop by loop
+to ask what each loop buys and what it
+costs. The answer is a law with a
+mechanism: the second loop does the
+productive refinement — the average
+rises from 38.0 to 46.5, SWE-bench
+Verified from 43.0 to 64.4 — and every
+loop past it pays a roughly fixed
+positional tax, the offset that makes
+the loops parallel, against a gain that
+has already collapsed, so the curve
+turns down and the third loop's model
+falls below the baseline it started
+from. The house recomputed the paper's
+tables: seventeen of eighteen row
+averages exact, the four-loop row's
+printed average inconsistent with its
+own cells by 1.4 points and resting on
+nothing. Filed as Chapter 60, extending
+cluster AT for the third time — the
+trajectory priced, after two papers
+reading it and one manufacturing it.
+Author check: no evidence.

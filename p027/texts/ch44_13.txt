@@ -1,0 +1,52 @@
+
+# Paper 027 — the formal core: the two theorems and
+their proofs
+
+THEOREM 1.1 (concept 1.2.377). There is epsilon(n)
+> 0 such that every regular cone C in R^{n+1} with
+lambda(C) < 1 + epsilon(n) has link diffeomorphic
+to S^{n-1} — the theorem's statement; the abstract
+and section 3 say a topological sphere, and the
+difference stands as Q137. Proof. Let Sigma be the
+cone's unique expander (1.2.374). STEP 1: ||A_Sigma||
+is below any prescribed kappa, for epsilon small —
+by contradiction: a sequence with entropy tending
+to 1 and curvature at least kappa somewhere,
+translated to put the bad point at the origin,
+subconverges by compactness (1.2.378) and White
+regularity (1.2.375); Huisken's monotonicity forces
+the limit flow's entropy to be exactly 1, the limit
+a hyperplane, its curvature zero. STEP 2: the
+squared distance f = |x|^2 on Sigma has Hessian at
+least (2 - 4 kappa |H|), strictly positive for kappa
+small: f is strictly convex and proper, with
+exactly one critical point, its global minimum
+(1.2.376; foundation 1.3.312). STEP 3: by the Morse
+lemma the level sets of f are spheres from the
+minimum out to infinity, and the link at infinity
+is one of them.
+
+THEOREM 1.2 (concept 1.2.381; foundation 1.3.311).
+For epsilon small, L(epsilon) retracts onto the
+equatorial spheres E, homeomorphic to RP^n, and the
+inclusion (L(epsilon), E) into (H, E) induces the
+zero map on pi_N for all N >= 1. Proof. For a link
+L, let E(L) be the unique expander, translated so
+its squared-distance minimum sits at the origin,
+and L^r its section by the sphere of radius r. Set
+Psi(L, t) = L^{r/(1-t)} for t < 1 and Psi(L, 1) = L.
+The flat cone's expander is a hyperplane, whose
+sections are equators at every radius: E is fixed
+pointwise, and Psi is a retraction onto E once it
+is continuous. At interior t, continuity is
+Bernstein-Wang compactness plus the entropy
+coincidence (1.2.378). At t = 1 the sections escape
+to infinity; the asymptotic graphicality (1.2.379)
+and the trace-at-infinity theory (1.2.380) identify
+the link as the expander's own trace at infinity,
+and the sections converge to it. The relative
+homotopy vanishing follows: the inclusion factors
+through the retraction's homotopy. The paper's
+closing remark asks whether Psi(·, t) stays in
+L(epsilon) for 0 < t < 1 — a deformation retraction
+— and leaves it open (Q138).

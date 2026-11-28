@@ -1,0 +1,14 @@
+Defined word: coda. The word as the
+looped-Transformer literature uses it,
+filed by the tracker at Paper 038: the
+fixed layers that stand after a recurrent
+block and before the output head — the
+readout a looped model's states must cross
+to become predictions. Its partner word is
+prelude, the fixed layers before the
+block. A model's coda depth prices what a
+signal injected before it keeps (1.2.534),
+and whether an early state can be read out
+at all for the logit form of LoopCD
+(1.2.527) is set by what its coda costs.
+Source: Paper 038.

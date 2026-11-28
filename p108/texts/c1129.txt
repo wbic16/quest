@@ -1,0 +1,34 @@
+Concept: bulk singular-vector
+regularization — Proposition 4.3
+of Paper 103, the proof's hygiene
+step. On the primary singular
+modes I0 and the wider bulk I1,
+some unit directions carry
+oversized third-moment quadratic
+forms or heavy fourth-moment
+tails; the proposition removes a
+subspace of dimension r^{1−Ω(ε)}
+containing them all, so every
+surviving bulk direction has
+bounded third-moment forms and
+controlled tails. Its instruments
+are new to the book: a level-1
+Efron–Stein correlation bound for
+bounded matrices of controlled
+distributional trace norm,
+derived from Chebyshev's endpoint
+derivative inequality (Lemma
+4.1); and exact-product Bernoulli
+chains thinned to a common rate,
+coupling each heavy shell to a
+companion negative drift on the
+other side that one-sided KL
+stability forces (Lemma 4.2).
+Feeding the fourth-moment bound
+back into the Boolean cubic
+identity (1.2.1128) then
+bootstraps every surviving
+direction to (λ, ψ)-isotropic
+sub-exponential tails at scale
+ψ = r^{1/8+O(ε)}. Source:
+Paper 103. NEW in Paper 103.

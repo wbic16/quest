@@ -1,0 +1,45 @@
+# 66.2.1 — The ground arrives last
+
+THE GROUND ARRIVES LAST. [synthesis]
+Cluster AT's members before this one
+use the trajectory: they read its
+states, gate its contrasts, audit its
+loops, align its steps, price its
+prefixes, build its steps, reward it
+whole. This paper does none of those
+things. It manufactures the conditions
+under which there is a trajectory
+worth using — and the standoff it
+records is that the trajectory's
+gifts are nobody's objective. The
+training machine (66.1.2, M2)
+optimizes ordinary next-token loss at
+sampled depths; nothing in the
+objective asks for readable per-loop
+distributions, for convergence a
+halting rule can read, for states
+that carry across tokens, or for
+orbits. All of it arrives as a side
+effect of the regime — sampled depths
+(1.2.648), a state the model cannot
+route around (1.2.652), a core never
+told its step (1.2.651) — and the
+whole later cluster lives off the
+side effects. The mirror standoff is
+the paper's own Table 4: at a single
+pass the model is frozen between
+180B and 795B tokens (its GSM8K CoT
+stays at zero), so everything the
+extra 615B tokens bought lives in the
+iterations — the prelude and coda
+learned nothing the r = 1 readout can
+spend. The honest edge: this is one
+run of one model, on the third
+attempt, after two collapses the
+paper is candid about; the data
+mixture is unablated by the authors'
+own account, and nothing here shows
+the recipe, as against this instance
+of it, is what scales. Q229 asks what
+of it the descendants actually
+inherited.

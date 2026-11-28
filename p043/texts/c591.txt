@@ -1,0 +1,23 @@
+Concept: step-aligned parallel
+supervision. Paper 043's grounding
+move: after the final loop iteration,
+each latent position (i, j) is scored
+by cross-entropy, through the base LM
+head, against the gold token T_{i,j} of
+its block's CoT step — all Kc positions
+in one batched loss (the paper's
+Equation 3), weighted lambda_step =
+0.05 beside the answer loss. Three
+properties the paper names: direct (the
+target is scored through the same head
+that produces the answer), parallel
+(all blocks supervised simultaneously),
+post-loop (the readout reads h^(R),
+after the last iteration). It replaces
+the prior latent methods' indirect
+groundings — a distilled teacher hidden
+state (CODI), a compressed teacher
+KV cache (KaVa) — with the same
+position-aligned token target explicit
+CoT itself trains on. Source: Paper
+043 (Sections 1, 3.3).

@@ -1,0 +1,108 @@
+
+
+# Paper 033 — the formal core: what the draft states, and the machines it runs
+
+THE MAIN THEOREM, AS STATED. Theorem 12.5.1.1
+(Trace Formula): for a number field F and a
+test function on the idele class group
+(1.3.347) vanishing on its norm-one part, the
+geometric side of the trace — a sum over all
+places of F, the real places contributing
+(1/2) times a principal-value integral of the
+test function weighted by |g| to the 1/2 over
+|1 minus g|, the complex places the same with
+1 over 2 pi, the finite places a sum weighted
+by log(q_v) — equals the Mellin transform of
+the test function at |.| to the 1/2 and at
+|.| to the minus 1/2, minus a sum over the
+zeros c of the Hecke L-function in the strip
+around the line, each weighted by its
+multiplicity N(c) and by the Mellin transform
+at c. The theorem is filed as a concept
+(1.2.466); the draft argues it in its twelfth
+chapter out of the machinery of the eleven
+before it.
+
+THE ROUTE OF THE OVERVIEW TO THE ZEROS. The
+introduction (its section 1.4) sketches how
+the zeros' location was to follow. Take the
+holomorphic family of one-sided test
+functions, t to the minus z for t above 1 and
+0 below, mollified and cut off (section
+1.4.2); the finite-place sum then tends to
+the logarithmic derivative of the finite
+Hecke L-function. Section 1.4.3 asserts the
+Archimedean integrals over this family are
+uniformly bounded and applies Montel's
+theorem to extract a holomorphic limit (the
+assertion is refuted at 1.2.468). Section
+1.4.5 draws the consequence: the logarithmic
+derivative is holomorphic wherever the real
+part exceeds 0, the point 1/2 excepted for
+the principal character — so the L-function
+has no zeros to the right of the line, and by
+the functional equation none to the left.
+This completes the overview of how to deduce
+the main results, the draft writes. The
+formal deduction was reserved to the
+thirteenth chapter, whose main theorem is not
+in the document (1.2.465).
+
+THE RESTATED FORMULA AND THE CAP. Chapter 13
+states the trace formula again as its Theorem
+13.3.1.1 with one change that carries a
+concept (1.2.469): the spectral sum counts
+each zero not by its multiplicity N(c) but by
+the capped count min of N(c) and [F : Q]. The
+hypotheses of the restatement add a family of
+vanishing conditions on the test function,
+one for each derivative order up to [F : Q]
+minus 1, at each character's central point.
+
+MACHINE M1 — the trace-formula machine
+[stated in the draft]. States: a smoothened
+geometric kernel on the idele class group;
+its trace computed along the diagonal in two
+forms — GEOMETRIC (orbital integrals, place
+by place) and SPECTRAL (the zeros, weighted)
+— the machine's output being their identity.
+Moves: smoothen the kernel along the
+diagonal; differentiate in the sense of
+Lebesgue along it; deconstruct the global
+kernel into its S-local pieces; compute the
+S-local trace; put the whole back together.
+The gap named for the machine: its identity
+is proved for test functions in a coarse
+topology and vanishing on the norm-one part —
+the machine's output speaks about the zeros
+only through the test functions it can be
+fed, and the feeding of the one family that
+would locate the zeros is M2's business,
+where the break is filed (1.2.468). Home:
+here; concept 1.2.466.
+
+MACHINE M2 — the step-by-step degeneration
+[stated in the draft]. States: the global
+convolution operator; the same operator after
+k Euler factors have been removed, one place
+at a time, by replacing the factor 1 at a
+place outside S with the unit-circle factor;
+and at the limit, the S-local operator of
+Connes' calculation. Moves: one replacement
+at a time, the loss of information accounted
+at each step, against the earlier method's
+single infinite iteration in a topology fine
+enough to make the infinite product converge.
+The gap named for the machine, in the framing
+of the draft itself: the fine topology that
+makes the limit easy also makes every zero's
+point-mass continuous, and the machine's
+output collapses to Weil's explicit formulas
+— the whole design of the draft is to walk
+the same path in a coarse topology and keep
+the spectral side selective (1.2.467). And
+the machine has a state it cannot pass, found
+by the house's check: at a real Archimedean
+place, as the cutoff approaches the identity,
+the integrals the walk must carry diverge
+(1.2.468). Home: here; concept 1.2.467.

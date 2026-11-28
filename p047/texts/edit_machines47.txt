@@ -1,0 +1,38 @@
+(M1) The RLTT training machine (Paper
+047, its Algorithm 1 and Section 4.2):
+SAMPLE (g rollouts per prompt under
+the terminal-loop policy); SCORE (each
+rollout's binary outcome reward
+against the ground truth); NORMALIZE
+(group advantages from the rollout
+rewards); CREDIT (the per-loop
+log-probability of every emitted token
+recorded at every loop; the
+trajectory-weighted objective formed
+with the loop weights and the KL
+term); STEP (one optimizer update).
+The gap named for the machine: its
+credit is exactly as fine as its
+weights and no finer — one bit of
+reward per rollout, and nothing
+distinguishes a trajectory that
+reasoned to its answer from one that
+stumbled into it. Home: 65.1.2;
+concepts 1.2.637, 1.2.639. [stated]
+
+(M2) The LoopLM generation machine
+(Paper 047, its Section 3.1): LOOP
+(the shared blocks re-applied to the
+hidden state; a next-token
+distribution readable at every loop;
+the exit head quoting a halting
+probability per loop); EMIT (the next
+token sampled from the terminal
+loop's distribution alone). The gap
+named for the machine: generation
+discards what it computes — the
+intermediate distributions are
+produced and thrown away at inference,
+and only the training machine ever
+sees the trajectory. Home: 65.1.2;
+concepts 1.2.636, 1.2.640. [stated]

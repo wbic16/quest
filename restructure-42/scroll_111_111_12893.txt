@@ -1,0 +1,50 @@
+# 1.2.893 — the wrong-reasons score
+
+A score that prices artifact
+exploitation as capability. The
+work's founding suspicion: the
+era's models stand near 90
+percent on the Winograd variants
+not because they have acquired
+commonsense but because the
+tables leak their keys — word
+association, annotation
+artifacts, dataset-specific
+biases — and a model can solve
+the problems right, in the
+work's own phrase, for wrong
+reasons. The score itself cannot
+confess which kind it is: a
+wrong-reasons score and an
+earned one are the same number
+in the same cell, separable only
+by construction (a filter that
+removes what a model can already
+see through) or by diagnosis (a
+local-context baseline that
+falls to chance when the leak is
+closed). Its delta is against
+the chance floor (1.2.878). The
+floor prices an absence in the
+weights — knowledge the model
+does not hold at any scale. The
+wrong-reasons score prices a
+presence in the data that
+impersonates knowledge: the
+deficit is in the table, not
+the model, and more scale makes
+it worse, not better, since the
+larger model exploits the
+artifact more completely. The
+work turns the instrument on
+itself: its transfer gains on
+five neighbouring benchmarks
+may be wrong-reasons scores of
+those benchmarks — the
+improvement measuring the
+target's bias as readily as the
+resource's knowledge — and it
+leaves the separation as a
+future research question, filed
+here as Q339. (Paper 075,
+Chapter 93.)

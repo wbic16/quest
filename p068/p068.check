@@ -1,0 +1,13 @@
+# Paper 068 house check (harness leg) — Ho & Salimans,
+# 'Classifier-Free Diffusion Guidance', arXiv:2207.12598v1.
+# Table shapes in the extraction (rows, header included): the two
+# results tables of the held HTML.
+tables-count paper.html.tables.json 10 == 18
+tables-count paper.html.tables.json 11 == 21
+# Named cells standing in the extraction (the arm shifts or empties
+# some cells on this dialect — backlog #5; the full numeric census
+# runs as named hand work against the held text, verify_tables.py).
+tables-contains paper.html.tables.json 11 2.97
+tables-contains paper.html.tables.json 11 253
+tables-contains paper.html.tables.json 10 26.22
+tables-contains paper.html.tables.json 11 421.03

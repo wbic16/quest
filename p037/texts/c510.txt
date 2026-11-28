@@ -1,0 +1,19 @@
+Concept: the SciNet taxonomy of science —
+the map the database hangs on. Three
+levels: 6 domains (Formal Sciences,
+Physical Sciences, Life Sciences, Health
+Sciences, Social Sciences, Arts &
+Humanities), 34 fields, 318 subfields.
+Drafted by prompting a language model to
+divide each field as its own researchers
+would recognize — divisions of comparable
+scope, covering the field without overlap
+— then corrected by hand, many corrections
+coming from researchers who reviewed their
+own areas. The topics of OpenAlex are
+mapped onto it (4,481 topics), and that
+mapping decides which papers are sampled
+for a subfield. Every task, rating, time
+and count in the release is addressed by
+a cell of this taxonomy. Source: Paper
+037 (METHODOLOGY.md Section 1).

@@ -1,0 +1,173 @@
+# 73.1.5 — Open questions, and novelty by author
+
+Q254. THE PRIOR-AT-SCALE QUESTION.
+The uniform prior (1.2.735) was
+validated against geometric priors at
+776M parameters on 20B tokens
+(Appendix A); the production run
+kept the entropy term through 7.7T
+tokens with its coefficient halved
+once, for stability. Does the prior's
+advantage survive to production
+scale, or does the term become the
+one-to-five-percent passenger
+Appendix D.3 measures in the finished
+objective — kept because removing it
+was never tried? The paper ablates
+the prior only where the run is
+cheap, and the question of what the
+prior buys at scale is the difference
+between a design principle and a
+small-model finding.
+
+Q255. THE EXTRAPOLATION QUESTION.
+Past the trained depth, benchmark
+performance degrades while safety
+keeps improving (1.2.742). What is
+being refined in the extra loops, if
+not task skill? Is the safety gain
+the same computation read on a
+different axis — the benign/harmful
+separation of Section 7.1 sharpening
+because classification is the kind of
+manipulation loops improve — or a
+second process the benchmarks do not
+see? The paper prints both curves
+and explains neither's divergence;
+an account that predicted where the
+split appears would settle what
+depth past training is for.
+
+Q256. THE GATE-AND-REWARD QUESTION.
+The work's RLVR attempts failed on
+infrastructure — rollouts with
+variable-depth exits could not feed
+the update — and one observation was
+left unexplained: a model trained by
+RL at a fixed four steps still used
+fewer steps at inference, 'behaving
+as incentivized by the RL objective'
+for reasons 'currently unknown'. If
+the run is made — variable-depth
+rollouts, verdicts from a reference
+of the kind cluster J holds at
+1.2.716 — does the gate learn depth
+from outcome reward, or does reward
+training flatten the very adaptivity
+Stage II built? The question joins
+this chapter's gate to Chapter 65's
+rewarded trajectory and Chapter 71's
+judge.
+
+Q257. THE CONSTRUCTION'S USE
+QUESTION. Reachability by repeated
+squaring (1.2.741) proves a looped
+model can search a knowledge graph
+by doubling; the manipulation
+advantage (1.2.740) shows trained
+models do manipulate better. Whether
+the construction describes the
+trained model's actual procedure is
+unmeasured: do the intermediate
+states of a trained LoopLM on
+multi-hop questions encode
+reachability at doubling radii, as
+the construction's induction would
+leave them? A probe study in the
+shape of Section 7.2's — reading
+2^i-hop reachability off step i —
+would answer it, and would either
+promote the construction from
+expressivity bound to mechanism or
+leave the advantage unexplained by
+its own theorem.
+
+Q258. THE CROSSOVER QUESTION.
+Appendix D.1 finds the standard model
+ahead of the LoopLM at equal size and
+steps in every small-scale run, the
+gap growing with steps and shrinking
+with size; the headline tables find
+the LoopLM matching dense models two
+to three times its size at 1.4B and
+2.6B. The two regimes are reconciled
+by scale in the paper's telling, but
+the crossover is nowhere located:
+at what size, data volume, or step
+count does the looped model's
+efficiency become real? Until it is
+located, the third axis's fitted laws
+(1.2.734) describe the looped side
+only, and the comparison the field
+will actually make — which side of
+the crossover a given budget falls
+on — has no instrument.
+
+NOVELTY BY AUTHOR — Rui-Jie Zhu: True
++1, False +0, Unknown +18, Fiction
++0. Zixuan Wang: True +1, False +0,
+Unknown +18, Fiction +0. Kai Hua:
+True +1, False +0, Unknown +18,
+Fiction +0. Tianyu Zhang: True +1,
+False +0, Unknown +18, Fiction +0.
+Ziniu Li: True +1, False +0, Unknown
++18, Fiction +0. Haoran Que: True +1,
+False +0, Unknown +18, Fiction +0.
+Boyi Wei: True +1, False +0, Unknown
++18, Fiction +0. Zixin Wen: True +1,
+False +0, Unknown +18, Fiction +0.
+Fan Yin: True +1, False +0, Unknown
++18, Fiction +0. He Xing: True +1,
+False +0, Unknown +18, Fiction +0.
+Lu Li: True +1, False +0, Unknown
++18, Fiction +0. Jiajun Shi: True +1,
+False +0, Unknown +18, Fiction +0.
+Kaijing Ma: True +1, False +0,
+Unknown +18, Fiction +0. Shanda Li:
+True +1, False +0, Unknown +18,
+Fiction +0. Taylor Kergan: True +1,
+False +0, Unknown +18, Fiction +0.
+Andrew Smith: True +1, False +0,
+Unknown +18, Fiction +0. Xingwei Qu:
+True +1, False +0, Unknown +18,
+Fiction +0. Mude Hui: True +1, False
++0, Unknown +18, Fiction +0. Bohong
+Wu: True +1, False +0, Unknown +18,
+Fiction +0. Qiyang Min: True +1,
+False +0, Unknown +18, Fiction +0.
+Hongzhi Huang: True +1, False +0,
+Unknown +18, Fiction +0. Xun Zhou:
+True +1, False +0, Unknown +18,
+Fiction +0. Wei Ye: True +1, False
++0, Unknown +18, Fiction +0. Jiaheng
+Liu: True +1, False +0, Unknown +18,
+Fiction +0. Jian Yang: True +1, False
++0, Unknown +18, Fiction +0. Yunfeng
+Shi: True +1, False +0, Unknown +18,
+Fiction +0. Chenghua Lin: True +1,
+False +0, Unknown +18, Fiction +0.
+Enduo Zhao: True +1, False +0,
+Unknown +18, Fiction +0. Tianle Cai:
+True +1, False +0, Unknown +18,
+Fiction +0. Ge Zhang: True +1, False
++0, Unknown +18, Fiction +0. Wenhao
+Huang: True +1, False +0, Unknown
++18, Fiction +0. Yoshua Bengio: True
++1, False +0, Unknown +18, Fiction
++0. Jason Eshraghian: True +1, False
++0, Unknown +18, Fiction +0. (Each
+author's increments in full, per the
+house rule: the house check at 73.1.3
+for the True; the thirteen concepts
+1.2.733-1.2.745 and Q254-Q258 for the
+Unknown.) All thirty-three are new
+to the book; their vectors are drawn
+fresh at 1.5.6. One name required
+care: this paper's Jian Yang, of
+M-A-P, is entered apart from Paper
+042's Jian Yang, the Beihang lead
+author of LoopCoder-v2 — the same
+name over different affiliations and
+no shared co-author between the two
+bylines; the book does not merge on
+a name.

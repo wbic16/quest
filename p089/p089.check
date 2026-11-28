@@ -1,0 +1,73 @@
+# House check for Paper 087 (Avraham Aizenbud and Dmitry
+# Gourevitch, 'Schwartz functions on Nash manifolds',
+# Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155,
+# 37 pp.), against the held text (p089-paper.txt), the
+# citing chapter's held text (p089-citing036.txt) and
+# Papers 083 and 085's held texts (p089-citing083.txt,
+# p089-citing085.txt). Declared before integration.
+# HELD SCOPE: ENTIRE — the arXiv PDF of the version of
+# record (arXiv:0704.2891v3 [math.AG] 5 Dec 2007, the
+# final arXiv version, the text of the journal article
+# all three citing records cite), fetched once from
+# arXiv and extracted whole with pdftotext -layout
+# (88,541 bytes, 1,622 lines). The refs leg returned 0
+# on the alpha-keyed bibliography (moat-prep backlog #1's
+# dialect), so the bibliography was read entire by hand
+# and the frontier hand-verified entire against the
+# queue: 2 in-queue, 0 already filed, 11 new.
+# -- Identity: the version of record stamps itself --
+present p089-paper.txt arXiv:0704.2891v3 [math.AG] 5 Dec 2007
+present p089-paper.txt Schwartz functions on Nash manifolds
+present p089-paper.txt Avraham Aizenbud and Dmitry Gourevitch
+present p089-paper.txt The Weizmann Institute of Science
+present p089-paper.txt aizenr@yahoo.com
+present p089-paper.txt guredim@yahoo.com
+present p089-paper.txt Joseph Bernstein
+# -- The citing records: Chapter 54's spend, Papers 083/085 --
+present p089-citing036.txt Art. ID rnm155, 37
+present p089-citing036.txt including exhaustivity, follow from the Borel lemma
+present p089-citing036.txt Lemma 5.5.3 and Corollary 5.5.4
+present p089-citing083.txt Schwartz functions on Nash manifolds
+present p089-citing083.txt Art. ID rnm155, 37
+present p089-citing085.txt Art. ID rnm155
+present p089-citing085.txt Schwartz functions on Nash manifolds with values in
+# -- The theorems and the machinery --
+present p089-paper.txt Definition 3.2.1
+present p089-paper.txt Lemma 3.5.5
+present p089-paper.txt Theorem 3.6.2
+present p089-paper.txt Corollary 3.6.3
+present p089-paper.txt Definition 4.1.1
+present p089-paper.txt Proposition 4.1.1
+present p089-paper.txt Corollary 4.1.3
+present p089-paper.txt Definition 4.2.1
+present p089-paper.txt Proposition 4.2.1
+present p089-paper.txt Lemma 4.3.2
+present p089-paper.txt Proposition 4.3.1
+present p089-paper.txt Theorem 4.4.1
+present p089-paper.txt Theorem 4.5.1
+present p089-paper.txt Theorem 4.5.2
+present p089-paper.txt Theorem 4.6.1
+present p089-paper.txt Theorem 4.6.2
+present p089-paper.txt Theorem 5.2.1
+present p089-paper.txt Theorem 5.3.1
+present p089-paper.txt Theorem 5.4.1
+present p089-paper.txt Theorem 5.4.3
+present p089-paper.txt Corollary 5.4.4
+present p089-paper.txt Lemma 5.5.3
+present p089-paper.txt Corollary 5.5.4
+present p089-paper.txt Proposition A.3.4
+# -- Designed items: the held text's own slips --
+present p089-paper.txt reprsentations diffrentiables
+present p089-paper.txt math.AG/0505498
+present p089-paper.txt We do not know whether the sets MF
+present p089-paper.txt lies out of the scope of this paper
+present p089-paper.txt unpublished work [Cas2]
+# -- Filing arithmetic (the preregistration's sums) --
+arith 973 + 11 == 984 tol 0
+arith 2236 + 20 == 2256 tol 0
+arith 330 + 5 == 335 tol 0
+arith 2 + 0 + 11 == 13 tol 0
+arith 454 + 2 == 456 tol 0
+arith 482 + 2 == 484 tol 0
+# -- The queue stands preserved --
+jsonl-rows p089-queue.jsonl == 624

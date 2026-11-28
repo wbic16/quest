@@ -1,0 +1,21 @@
+
+
+Foundation: the alpha-mixing coefficient.
+For a process indexed along a line, the
+alpha-mixing coefficient at separation d is
+the largest difference the process can make
+between the chance of two events and the
+product of their chances, over all events
+that depend only on what happens up to some
+point and all events that depend only on
+what happens at least d further along. It is
+the standard single number for how much a
+dependent process forgets: alpha(d) small
+means the far future is nearly independent
+of the past at that separation. A process
+whose alpha(d) dies like e^{-c d^3}, as
+Paper 035's does (1.2.493), forgets faster
+than any exponential in the separation
+itself. Builds on: chance and probability,
+a sample and independence (the foundations
+of Paper 010). Source: Paper 035.

@@ -1,0 +1,25 @@
+# 1.2.744 — layer-stack upcycling
+
+The making of the family's second
+size: after the first stable phase,
+the 24-layer trunk is duplicated to
+48 layers to form the 2.6B model,
+which then runs the identical
+remaining pipeline beside the kept
+1.4B. The paper's point is the
+smoothness: upcycling a dense model
+ordinarily risks instability at the
+seam, but a looped stack's weights
+are already shared across iterations,
+so a duplicated stack is a thing the
+recurrence has, in effect, been
+training all along — the new layers
+enter a regime the optimization
+already knows. One trunk thereby
+yields a family: 7.7 trillion tokens
+of pipeline are spent once in common
+and once per branch, and the two
+sizes' comparison (Tables 7 and 8)
+is a comparison of depth at fixed
+recipe, the cleanest size contrast
+the cluster's family papers offer.

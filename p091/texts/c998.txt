@@ -1,0 +1,40 @@
+# 1.2.998 — Tempered distributions supported on a submanifold, and the transversal degree
+
+The work's second construction
+(Section 2). For Y a closed subanalytic
+submanifold of the ambient manifold X,
+T(Y, E) is the space of tempered
+E-distributions on X supported on Y —
+defined first on a subanalytic
+neighbourhood U of Y in X, and
+independent of the choice: Lemmas
+2.5-2.6 show the natural maps between
+the candidates are isomorphisms,
+because a tempered distribution
+supported on Y is determined near Y.
+The space carries the filtration
+F_p T(Y, E) by transversal degree —
+the order of the normal derivatives
+needed to write the distribution,
+defined by duality against the flat
+sections of 1.2.997: F_p is the
+annihilator of the sections flat to
+order p+1 along Y. Lemma 2.7 and
+Proposition 2.8: the filtration is
+exhaustive, T(Y, E) the union of its
+steps; Lemma 2.10: each step is a
+filtered right module over the ring
+Diff(E) of E-valued differential
+operators. The model case (2.11) makes
+it concrete: for Y = {x_n = 0} in R^n,
+F_p T(Y) is exactly {T : x_n^{p+1} T =
+0}, and T(Y) is the direct sum over i
+of the i-th normal derivatives of
+F_0 T(Y) — a distribution supported on
+a hyperplane is a sum of layers, each
+a distribution on the hyperplane
+differentiated transversally. The
+transversal degree is the local
+invariant the Bruhat filtration
+(1.2.1000) globalizes along the cells.
+(Paper 089, Chapter 107.)

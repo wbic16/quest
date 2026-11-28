@@ -1,0 +1,36 @@
+# Paper 074 house check — declarations over the held text and its
+# extracted tables. Designed negatives: (1) the first table's
+# caption claims a gap of "roughly 20 absolute points" between
+# human and model performance; the largest gap the printed cells
+# support is 17.8 (94.9 human, validation only, against 77.1 test),
+# an overshoot of 2.2, declared below. (2) The statistics section's
+# "over 3.7 million lexical tokens in the training data" does not
+# follow from the work's own printed averages and count: a goal at
+# 7.8 words and two solutions at 21.3 words each give 50.4 words a
+# pair, and 50.4 x 16,000 = 806,400 -- the claim exceeds the
+# derivable total by 2,893,600, declared below. (3) The results
+# prose's "twice the number of parameters" for RoBERTa against GPT
+# is 355/124 = 2.8629 on the work's own printed sizes.
+tables-count paper.html.tables.json 0 == 8
+tables-contains paper.html.tables.json 0 77.1
+tables-contains paper.html.tables.json 0 94.9
+tables-contains paper.html.tables.json 0 69.2
+tables-contains paper.html.tables.json 0 50.5
+arith 77.1 - 69.2 == 7.9 tol 0.001
+arith 94.9 - 77.1 == 17.8 tol 0.001
+arith 94.9 - 79.2 == 15.7 tol 0.001
+arith 20 - 17.8 == 2.2 tol 0.001
+arith 7.8 + 21.3 + 21.3 == 50.4 tol 0.001
+arith 50.4 * 16000 == 806400 tol 0
+arith 3700000 - 806400 == 2893600 tol 0
+ratio 355 / 124 == 2.8629 tol 0.001
+arith 6881 + 2493 + 2263 + 604 == 12241 tol 0
+arith 50.5 - 50.0 == 0.5 tol 0.001
+arith 50.4 - 50.0 == 0.4 tol 0.001
+present paper.txt roughly 60% of the dataset in both validation and training
+present paper.txt 300 training examples wherein
+present paper.txt truncated examples at 150 tokens, which affects 1% of the data
+present paper.txt use 5,000 examples from the original dataset to fine-tune BERT-Large
+present paper.txt at least an 85% overlap
+present paper.txt Annotator pay averaged
+present paper.txt six categories (costume, outside, craft, home, food, and workshop)

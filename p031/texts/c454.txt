@@ -1,0 +1,18 @@
+
+
+Concept: shared blocks, copied apart — the
+Cycle2 construction that carries Paper 031's
+final result. Two Transformer blocks are
+trained offline and stored once each — a
+34M-parameter model quantized to a 4.33 MB
+prior — standing in the offline model as a
+repeating cycle, ABABABABABAB. At decode
+time the two blocks are copied into twelve
+independent layers, which then learn online
+and specialize apart: the stored form shares
+weights, the running form does not. The
+copies' divergence is bought with
+computation, not bytes — the transferred
+model stays 4.33 MB however far the twelve
+layers travel from their two parents.
+Source: Paper 031. NEW in Paper 031.

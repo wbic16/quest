@@ -1,0 +1,38 @@
+# 1.2.843 — the likelihood trap
+
+The problem the founding paper
+exists to escape, stated as a trap
+with two jaws. For open-ended text,
+the most probable continuation is
+degenerate — short, repetitive,
+tedious: the paper's appendix
+counts 71 percent repeated 4-grams
+in greedy GPT-2 XL text, 40 percent
+in GPT-3's — yet sampling from the
+same distribution, the field's
+escape, drifts: incoherent,
+off-topic, its human-judged
+coherence barely past half. Between
+the jaws there is no decoding of
+the single distribution that serves:
+maximization walks into repetition
+and sampling walks off the topic,
+because the distribution itself
+ranks the degenerate text first
+(1.2.838). The contrast is the
+paper's way out — a second
+distribution, spent as a mirror, so
+the choice is made by a difference
+neither jaw governs. The price is
+printed in its appendix: two models
+run at every token, one 256-token
+continuation in eight seconds on
+one accelerator, batch one. Every
+contrast filed in this book lives
+in the space this trap defines; the
+trap, and the admission that a
+single model's distribution cannot
+be decoded into good open text by
+any rule applied to it alone, are
+the founding paper's first gift to
+the line. (Paper 067, Chapter 85.)

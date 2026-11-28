@@ -1,0 +1,349 @@
+===== 1.1.1/1.1.1/1.2.943 =====
+# 1.2.943 — Mellin continuation with Nash coefficients
+
+Theorem 6.1 of the work. Pair a
+polynomial density mu on the fibre
+(1.2.941) against |Delta_0|^s times a
+Nash density, in the adapted charts of
+the resolution: the pairing, holomorphic
+for Re s large by the comparison
+factor's positivity (1.2.942), extends
+meromorphically to all s, with poles on
+finitely many affine hyperplane families
+<a_nu, s> + j + 1 = 0 — the a_nu read
+off the resolution's character
+exponents, j a non-negative integer. The
+coefficients are Nash, not merely
+smooth: the continuation is uniform over
+exactly the data the gluing of Section 7
+consumes, and the local regularized
+pairing it defines (Definition 6.5) is
+the extension at good parameters.
+Atiyah's 1970 division-of-distributions
+argument (the work's reference [3], new
+to the queue at this filing) is the
+ancestor construction; the Nash form,
+and the finiteness of the pole families,
+are this work's. (Paper 083, Chapter
+101.)
+
+
+===== 1.1.1/1.1.1/1.2.944 =====
+# 1.2.944 — Good parameters
+
+Theorem 6.3 of the work. For principal-
+series coefficients E_lambda, call a
+parameter lambda GOOD if no local
+regularized pairing poles there. The bad
+set is small and structured: for each
+orbit w it is a locally finite union H_w
+of proper affine hyperplanes l(lambda) =
+N, with l integral linear forms and N an
+integer — the pole families of 1.2.943
+read in the parameter instead of in s.
+Off H_w, Theorem C's extension is given
+directly by the regularized pairing,
+glued and pushed forward along the
+resolution (Section 7; the extension is
+equivariant, Proposition 7.3, and
+restricts back to the given
+distribution, Proposition 7.4). And one
+direction serves every orbit at once:
+nu_0 = dDelta_0, the differential of the
+comparison factor's vanishing character,
+is transverse to every hyperplane in
+every H_w (Remark 6.4) — the deformation
+line of 1.2.945 exists because this
+direction does. Bad parameters are not
+exceptions to the theorem; they are its
+deferred cases. (Paper 083, Chapter
+101.)
+
+
+===== 1.1.1/1.1.1/1.2.945 =====
+# 1.2.945 — Pole removal along the orbit filtration
+
+Propositions 8.1-8.2 of the work, the
+bad-parameter argument. Deform a bad
+parameter along the transverse line
+lambda_0 + tau nu_0 (1.2.944): the
+regularized pairings give a meromorphic
+family of extensions, and its Laurent
+coefficients at tau = 0 are themselves
+I_N-finite tempered distributions —
+supported, by Proposition 8.1, on the
+union of strictly smaller orbits, the
+boundary strata of the orbit filtration.
+Each coefficient is therefore already
+extended by the induction hypothesis;
+subtract the extended coefficients and
+the pole order drops. Descending
+induction on the finite orbit filtration
+removes every pole, and the value at tau
+= 0 is the extension at the bad
+parameter. The move follows Abe's Lemmas
+4.5-4.6 for minimal Q (the work's
+reference [1], queue rank 56) into the
+general case: existence at the bad
+parameters is proved by descent, not by
+a formula — the construction gives no
+pairing there (Q371). (Paper 083,
+Chapter 101.)
+
+
+===== 1.1.1/1.1.1/1.2.946 =====
+# 1.2.946 — Coefficient lifting with support
+
+Proposition 9.1 of the work, the
+reduction that carries the minimal case
+to all of Theorem A. Given an embedding
+of coefficient modules — a closed
+embedding F -> F' of Casselman-Wallach
+representations of L_P — every supported
+I_N-finite tempered distribution with
+coefficients in F lifts to one with
+coefficients in F', with its support and
+its normal order preserved. Two
+reductions spend it. Casselman's
+subrepresentation theorem embeds a
+general coefficient module into a
+principal-series one, carrying Theorem B
+(minimal P) to general coefficients; and
+induction in stages, with the strict
+exactness of the smooth Casselman-
+Jacquet functor consumed from the work's
+reference [10] (filed at 1.2.935),
+carries the minimal parabolic to a
+general P. The lifting is the filing's
+closing joint: what was proved for
+principal series at the minimal
+parabolic stands, by this proposition,
+for every coefficient module at every
+parabolic. (Paper 083, Chapter 101.)
+
+
+===== 1.1.1/1.1.1/1.2.950 =====
+# 1.2.950 — Exactness of the Casselman-Jacquet functor on the Bruhat sequences
+
+Lemmas 3.5-3.10 of the work. The
+Casselman-Jacquet functor (1.2.949) is
+only left exact in general; on the
+short exact sequences the comparison
+proof is built from, this work proves
+it exact, by computing the nilpotent
+part at every graded piece. Lemma 3.5:
+T(C(w), E(sigma))^[n] = J_{w,sigma} —
+the span of the derivatives, under the
+left action of U(n^{ww_0} cap n-bar),
+of the regular densities (1.2.951).
+Lemma 3.6: the transversal filtration
+is respected degree by degree,
+F_p T(C(w), E(sigma))^[n] = J_{p,w,sigma}.
+Lemma 3.7: the graded pieces commute
+with the functor, Gr^p T(C(w),
+E(sigma))^[n] = J_{p,w,sigma} /
+J_{p-1,w,sigma} — so Lemma 3.8's
+sequence 0 -> F_{p-1}^[n] -> F_p^[n] ->
+(Gr^p)^[n] -> 0 is exact, and Lemma 3.9
+lifts the exactness up the Bruhat
+filtration, 0 -> I_{k-1,sigma}^[n] ->
+I_{k,sigma}^[n] -> (I_k/I_{k-1})^[n] ->
+0. Lemma 3.10 closes the coefficient
+direction: a short exact sequence
+0 -> sigma_1 -> sigma_2 -> sigma_3 -> 0
+of coefficient modules induces a short
+exact sequence of the induced
+representations' Jacquet modules
+0 -> I(sigma_1)'^[n] -> I(sigma_2)'^[n]
+-> I(sigma_3)'^[n] -> 0. The proofs run
+on the H-grading where Abe's ran on
+backward induction, and use only the
+left action of U(g) by differential
+operators where Abe defined a right
+action as well — the work names both
+simplifications itself. (Paper 084,
+Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.952 =====
+# 1.2.952 — The transversal degree filtration and the Bruhat filtration of I(sigma)
+
+Sections 1 and 2 of the work, reviewing
+and refining Casselman-Hecht-Milicic
+(the work's reference [8]). On the
+flag variety X = G/P of a minimal
+parabolic, the Bruhat cells C(w) =
+N w-dot P/P are subanalytic submanifolds;
+T(C(w), E(sigma)) is the space of
+tempered E(sigma)-distributions on a
+subanalytic neighbourhood of the cell
+with support in the cell — independent
+of the neighbourhood chosen (Lemma
+1.2). The transversal degree filtration
+F_p T(C(w), E(sigma)) is the annihilator
+of the sections vanishing to order p+1
+along the cell: distributions of
+transverse order at most p. Its graded
+form is algebraic (Lemma 2.5): Gr^p
+T(C(w), E(sigma)) is isomorphic, as a
+U(p)-module, to L_p(w) tensor_{R(C(w))}
+S(C(w), E(sigma))', where L_p(w) is the
+dual of the p-th graded piece of the
+cell's defining ideal; and L_p(w) in
+turn carries a finite filtration whose
+graded pieces are R(C(w)) itself
+(Lemma 2.6), so each Gr^p admits a
+finite filtration with graded pieces
+S(C(w), E(sigma))' (Corollary 2.7).
+Above the cells, the Bruhat filtration
+of I(sigma) — sections vanishing with
+all derivatives along the closed unions
+Z_k of the k smallest cells — has the
+cell spaces as its graded pieces on the
+dual side, I_{k,sigma} / I_{k-1,sigma} =
+T(C(w_k), E(sigma)) (Lemma 2.1). The
+work refines [8] twice and says so: the
+stratification is ordered one cell at a
+time by dimension, where [8]'s was
+coarser, and the coefficient module
+V_sigma is allowed a nontrivial N-action,
+where [8] assumed it trivial. The two
+filtrations together — Bruhat across
+cells, transversal within a cell — are
+the descent the comparison (1.2.947) is
+proved by. (Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.953 =====
+# 1.2.953 — The scalar comparison on a nilpotent homogeneous space
+
+Proposition 4.3 of the work, its
+Section 4 entire. For every Zariski
+closed linear subgroup U of the
+unipotent group N, the inclusion
+R(N/U) delta_{N/U} -> S(N/U)' — the
+regular densities (1.2.951) inside all
+tempered distributions on the affine
+variety N/U — induces isomorphisms
+H^i(n, R(N/U) delta_{N/U}) = H^i(n,
+S(N/U)') for every i >= 0: on a
+nilpotent homogeneous space, Lie
+algebra cohomology cannot tell the
+regular distributions from all of them.
+The proof is induction on dim N, in
+the manner of [8, Section 5]: a
+one-dimensional central subgroup C of
+N is split off; Lemma 4.1 computes the
+c-cohomology of both sides (the
+distributions on the smaller quotient
+N/V, V = CU, in degree 0 and nothing
+above, and the same with R in place of
+S); Lemma 4.2 settles the abelian case,
+where both cohomologies collapse to
+C delta_D in degree 0; and the
+Hochschild-Serre spectral sequences
+for the two sides degenerate in
+parallel, so the five lemma carries
+the isomorphism up each dimension.
+This is the scalar case the whole
+comparison (1.2.947) is reduced to —
+the bottom of the two-filtration
+descent (1.2.952), where the bundle
+E(sigma) has shrunk to a point's worth
+of coefficients and the flag variety
+to one cell's homogeneous model.
+(Paper 084, Chapter 102.)
+
+
+===== 1.1.1/1.1.1/1.2.956 =====
+# 1.2.956 — The category Smod_G and its relatively projective representations
+
+Sections 1.3 and 5.1 of the work,
+with du Cloux's category [14] as its
+source. For an almost linear Nash
+group G — a Nash group admitting a
+Nash homomorphism with finite kernel
+to some GL_k(R) — a representation is
+of moderate growth when every
+seminorm of the action is bounded by
+a positive Nash function on G against
+another seminorm; Smod_G is the full
+subcategory of the smooth
+representations on the smooth Frechet
+representations of moderate growth.
+It is the growth-priced universe the
+homology theory (1.2.954) is built
+in: filed beside, not merged with,
+the Casselman–Wallach class (1.2.496)
+— that class is one reductive group's
+analytic-algebraic correspondence,
+while this category runs over every
+almost linear Nash group and prices
+growth by Nash functions alone. Its
+homological engine is relative
+projectivity (Definition 1.5):
+lifting against surjective STRONG
+homomorphisms — those with a
+continuous linear section. The
+Schwartz functions on a principal
+Nash bundle are relatively projective
+(Proposition 5.2, by the averaging
+cutoff of Lemma 5.1); the four
+translation actions on S(G, E) are
+all isomorphic and relatively
+projective (Lemma 5.3); the
+integration map S(G, E)_r2 -> E is a
+surjective strong homomorphism
+(Proposition 5.4), so every object
+has a strong projective resolution;
+and a representation is relatively
+projective if and only if it is a
+direct summand of some S(G, E)_r
+(Proposition 5.6). Theorem 5.9 closes
+the package: the coinvariants of a
+relatively projective representation
+are a Frechet space. (Paper 085,
+Chapter 103.)
+
+
+===== 1.1.1/1.1.1/1.2.957 =====
+# 1.2.957 — Shapiro's lemma for Schwartz homology
+
+Theorems 1.10 and 1.11 of the work,
+proved as Theorems 6.8 and 7.5. For a
+Nash subgroup H of G and V_0 in
+Smod_H, the Schwartz produced
+representation is the coinvariants
+pro_H^G V_0 = (D^ς(G) ⊗̂ V_0)_H — by
+Proposition 6.6 du Cloux's Schwartz
+induction up to character twists,
+pro V_0 ≅ (ind (V_0 ⊗ δ_H)) ⊗ δ_G^{−1},
+and by Proposition 6.7 the Schwartz
+sections of the homogeneous tempered
+bundle G ×^H V_0 over G/H (1.2.958).
+Frobenius reciprocity (Theorem 1.10)
+is the degree-zero identity: the
+integration map induces an
+identification (pro_H^G V_0)_G =
+(V_0)_H of topological vector spaces.
+Shapiro's lemma is its derived form:
+H^S_i(G; pro_H^G V_0) = H^S_i(H; V_0)
+for every i — proved by producing a
+strong projective resolution of V_0
+termwise, which stays a resolution
+because Schwartz induction is exact,
+takes strong homomorphisms to strong
+ones, and preserves relative
+projectivity (Propositions 7.1,
+7.3), and then reading the two
+coinvariant complexes as one by
+Frobenius reciprocity. It is the
+computation tool of the theory
+(1.2.954): homology over the big
+group of anything induced is homology
+over the subgroup, and the automatic
+extension theorems (1.2.960) spend it
+at every stratum's stabilizer.
+(Paper 085, Chapter 103.)
+
+

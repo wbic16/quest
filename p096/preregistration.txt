@@ -1,0 +1,105 @@
+PREREGISTRATION — Paper 094 (Wallach 1988, Real
+Reductive Groups I), written EE 749, before Phase A.
+Predicted registry split, in the classifier's own
+terms, itemized per scroll; the summary is recomputed
+from the itemization. The classifier's rules are read
+from its bytes (extract_registry.py, classify()): a
+paper chapter's scroll files Unknown / attributed by
+default, evidence CHAPTER_SOURCE[chapter]; Unknown /
+synthesis only where the heading carries '[synthesis]'
+or '— synthesis'; Unknown / open where the heading
+carries 'Open questions'; True / verified only by
+OVERRIDES entry (the house check and the author
+check, added by this pass's extractor patch);
+concepts (Chapter 1, Section 2) always Unknown /
+attributed.
+
+Ground: the partial-text clause (Papers 081, 090,
+091, 092). Held entire: the book's printed record
+(book-record.txt — the bibliographic form in four
+citing witnesses and the book's own title page; the
+catalogue data; the printed contents entire at
+section level, from the book's front matter,
+frontmatter.txt 5,428 B); the published review's
+account (review.txt — Collingwood, Bull. AMS 22
+(1990), from the reviewer's own copy); the author's
+own exposition of the second volume's central
+chapter (exposition.txt, arXiv:1403.3658v2, 69,088 B,
+held at Paper 091), which spends this volume for its
+ground at four named places; and the three citing
+records entire (citing036.txt, citing082.txt,
+citing086.txt), which spend the book at four named
+places (Proposition 4.2.3; Section 2.A.2; Chapter 4;
+Proposition 7.2's four properties under Abe's
+citation). The book's body, its preface and
+introduction texts, and its own bibliography are not
+held; every concept files attributed. Identification
+closed on held records entire before any fetch.
+Revision weighing on the bytes (1.2.496, 1.2.500,
+1.2.1009, 1.2.1017, 1.2.1019, 1.2.1022, 1.2.1023,
+1.2.1034 read entire at drafting): every held scroll
+states its own paper's construction truly and names
+this book only as a citation target — its definition,
+its norms, its Jacquet module, and its classification
+are nowhere stated in a held scroll. Zero revisions.
+
+CHAPTER 112 SCROLLS (9 additions):
+112.1.1 Unknown / attributed (chapter head;
+  partial-text scope stated plainly at its head —
+  no [synthesis] marker in the heading)
+112.1.2 Unknown / attributed (formal core)
+112.1.3 True / verified (house check, by override)
+112.1.4 Unknown / attributed (caveats)
+112.1.5 Unknown / open (questions Q423-Q427;
+  heading carries 'Open questions')
+112.1.6 True / verified (author check #102, by
+  override)
+112.2.1 Unknown / synthesis (heading carries
+  [synthesis])
+112.2.2 Unknown / attributed (cluster placement)
+112.3.1 Unknown / attributed (references and the
+  frontier)
+
+CONCEPTS (10 additions, 1.2.1045-1.2.1054, all
+Unknown / attributed):
+1.2.1045 a real reductive group, the book's
+  definition
+1.2.1046 norms on a real reductive group
+1.2.1047 the Jacquet module of an admissible
+  (g, K)-module
+1.2.1048 the embedding coresolution
+  (Proposition 4.2.3, as spent)
+1.2.1049 the asymptotic arc of matrix coefficients
+1.2.1050 finite generation and finite length
+1.2.1051 the duality properties of the Jacquet
+  functors
+1.2.1052 the Langlands classification
+1.2.1053 the fundamental series
+1.2.1054 the two-volume design
+
+EDITS (17 anchored edits to standing scrolls; every
+one keeps its scroll's status and basis — the tally
+and standoff replacements keep True / verified or
+stipulation under the standing overrides, the path
+replacement keeps Unknown / attributed): registry
+delta zero in every bucket.
+
+SUMMARY (recomputed from the itemization):
+Additions 19. True +2 (verified +2: 112.1.3,
+112.1.6). Unknown +17 (attributed +15: 112.1.1,
+112.1.2, 112.1.4, 112.2.2, 112.3.1, ten concepts;
+synthesis +1: 112.2.1; open +1: 112.1.5).
+Post-filing registry: 2,389 entries — True 664
+(stipulation 454, verified 210), Unknown 1,716
+(attributed 1,555, open 84, synthesis 75, estimate
+2), False 2, Fiction 7. Concepts 1,054 — the 1,060
+line is NOT crossed (six short); the Paper 125 arm
+stands. State machines 360 (323 stated, 37
+inferred): the Jacquet-module functor, the
+Zuckerman cohomological induction, the
+Harish-Chandra transform on cusp forms, and the
+Dirac-operator criterion, all stated in the book's
+printed contents. Researchers: 491 named (no new
+name — Nolan R. Wallach already stands, entered at
+Paper 091's filing), 463 across the 94 papers on
+the tally's basis.

@@ -1,0 +1,24 @@
+
+Concept: Bernstein-Wang compactness and the entropy
+coincidence — limits of expanders stay expanders,
+at the same entropy
+Two cited facts of the Bernstein-Wang theory, filed
+together because the paper's continuity arguments
+spend them as one tool. Compactness (Theorem 2.3 of
+the filing): a sequence of self-expanders
+asymptotic to regular cones of bounded entropy has
+a subsequence converging to a self-expander
+asymptotic to the limit cone — the space of
+expanders over low-entropy cones is closed under
+the limits the arguments take. Entropy coincidence
+(Lemma 3.5 of the cited work): a cone and the
+expander asymptotic to it have the same entropy,
+lambda(C) = lambda(Sigma) — so a limit taken on the
+expander side stays inside the low-entropy class on
+the cone side, and the class L(epsilon) of links
+(1.2.381) is carried along. The retraction's
+continuity at interior times is exactly these two
+facts spent together; Step 1 of Theorem 1.1 spends
+the compactness half against White regularity
+(1.2.375).
+Source: Paper 027. NEW in Paper 027.

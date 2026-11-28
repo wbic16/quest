@@ -1,0 +1,29 @@
+Concept: the three governing
+curves — Paper 102's applicability
+boundary (3.35): a latent diffusion
+language model is advantageous
+exactly when three curves behave —
+the representation rate-distortion
+curve D(R) (3.33) is already small
+at low rate R, meaning the data
+admits a low-rate informative
+global representation; the family
+approximation error decreases; and
+the inference gap stays
+controllable. Behind the first
+curve stands the
+structured-generation assumption
+(3.34): a global variable G with
+H(X | G) far below H(X) and
+dimension far below the text's
+embedding dimension. The boundary
+is the paper's own honesty device:
+continuity and diffusion guarantee
+nothing — the benefit exists only
+where text actually has
+low-dimensional global semantics
+under high-dimensional local
+realization. Whether D(R) for
+text is measured anywhere stands
+open (Q463). Source: Paper 102.
+NEW in Paper 102.

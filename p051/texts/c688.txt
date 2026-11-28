@@ -1,0 +1,33 @@
+# 1.2.688 — finite by table, infinite by program
+
+The corpus's two modes of definition,
+and the line between them. A finite
+structure's functions are given by
+lookup tables: grids of digits, the
+tableau of a Klein 4-group or a
+rock-paper-scissors magma, complete
+because the set is finite and every
+input stands in the grid. A countably
+infinite structure cannot be tabled,
+and the work refuses the usual escape
+— the tableau with triple dots, which
+it calls unacceptable because it
+relies on unspecified human intuition
+to guess how to fill the indicated
+parts. In its place: the infinite
+structure's functions are given by
+halting MLISP strings (1.2.683), short
+programs that compute each entry the
+table would have held. The split is
+not finite versus infinite objects but
+two kinds of string: a table is a
+string of digits that is read, a
+program a string of commands that is
+run — and the second kind is demanded
+exactly where the first runs out, so
+that no definition in the corpus ever
+trails off into dots. Filed from Paper
+051, whose house check worked both
+sides of the line: the tables counted
+in the model atlas (1.2.693) and the
+programs executed (69.1.3).

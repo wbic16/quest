@@ -1,0 +1,34 @@
+== tree ==
+total files: 2442
+ext .yaml: 1503
+ext .json: 342
+ext .py: 115
+ext .md: 72
+ext .pkl: 23
+ext .yml: 3
+== task library ==
+task YAML files: 1501
+task YAML files unparseable by a plain YAML reader (Jinja templates): 69
+distinct task names: 1459
+distinct group names: 65
+task directories: 67
+task files matching 'gsm8k': 3
+task files matching 'aime': 0
+task files matching 'humaneval': 0
+task files matching 'mbpp': 0
+task files matching 'olympiad': 0
+== code surface ==
+model backend modules: 7 ['anthropic_llms.py', 'dummy.py', 'gguf.py', 'huggingface.py', 'openai_completions.py', 'textsynth.py', 'vllm_causallms.py']
+test modules: 7
+model.py 'def loglikelihood' occurrences: 2
+model.py 'def generate_until' occurrences: 1
+task.py 'OUTPUT_TYPE' occurrences: 19
+task.py 'np.argmax(results / completion_len)' occurrences: 1
+janitor.py 'ngram_n: int = 13' occurrences: 1
+== citation forms ==
+README cite-block authors: 24
+CITATION.bib authors: 17
+Zenodo record creators: 30
+Zenodo version: v0.4.0 | date: 2023-12-04
+Zenodo file: EleutherAI/lm-evaluation-harness-v0.4.0.zip 1805987 md5:1edd09dc16ff3deda2f77b9efdddd670
+jsonl indexes written

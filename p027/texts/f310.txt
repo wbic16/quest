@@ -1,0 +1,17 @@
+
+Foundation: smooth submanifold
+A subset of Euclidean space that is locally, near
+each of its points, the graph of a smooth function
+over its tangent plane — equivalently a smoothly
+embedded manifold of some dimension k <= n. A
+hypersurface is the codimension-one case, k = n in
+R^{n+1}: the case that carries a unit normal, a
+second fundamental form and a mean curvature
+(1.3.309). Properly embedded means the submanifold
+meets every compact set in a compact piece of
+itself, so its ends go to infinity and stay there;
+the paper's hypersurfaces, cones and expanders are
+all properly embedded in this sense.
+Builds on: subset; graph of a function; tangent
+space.
+Source: Paper 027.

@@ -1,0 +1,36 @@
+Paper 064's machines (Chapter 82):
+the VLD scaling machine [stated] —
+TAKE a base transformer, APPLY a
+reuse pattern at a repetition
+factor, TRAIN from scratch or by
+fine-tuning, MEASURE absorbed
+entropy and exact-answer accuracy.
+Its named gaps: no state chooses
+pattern or factor, no state
+watches the dose for
+non-monotonicity, and its two
+measures never meet inside the
+machine. The capacity-measurement
+machine [stated] — BUILD a corpus
+of uniform random tokens, TRAIN
+the model to remember it, READ the
+summed entropy of its own
+next-token distributions, SUBTRACT
+from the corpus's known entropy:
+ΔH. Its named gaps: its verdict in
+this work is a figure, not
+numbers, and it carries no state
+distinguishing a fact stored from
+a noise token stored. The iGSM
+reasoning-measurement machine
+[stated] — GENERATE problems at
+controlled operation counts, TRAIN
+at fifteen or fewer, GENERATE
+solutions greedily, GRADE final
+answers by exact match. Its named
+gaps: the grading stands outside
+the run, and the census reads
+final answers only.
+Home: 82.1.2; concepts 1.2.817,
+1.2.818, 1.2.819, 1.2.820.
+[stated]

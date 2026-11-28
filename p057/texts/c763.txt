@@ -1,0 +1,21 @@
+# 1.2.763 — the difficulty gradient
+
+The benchmark's sources are arranged
+as a designed slope: Gaokao mock
+examinations (5,607 rows) at the
+base, regional and national
+competitions in the middle, the
+international olympiads (within the
+2,869 competition rows) at the top —
+'a smooth difficulty transition
+curve', so that models of different
+strength separate along the slope
+instead of piling at a floor, and so
+that the curve itself can guide
+scaling decisions for specialized
+models. The gradient is carried in
+the artifact as a two-valued
+difficulty field — Gaokao against
+competition — a coarse shadow of the
+three-tier design. (Paper 057,
+Chapter 75.)

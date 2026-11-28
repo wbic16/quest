@@ -1,0 +1,37 @@
+before transferred (attempt 1)
+post068 transferred (attempt 1)
+binary: /home/wbic16/tluf-solver-build/target/release/tluf-solver
+09b027900c2fdfc7e8bf02c36a3e9086dca985932738e968658431e6a3931f30  /home/wbic16/p068-before.phext
+65f3ec89f4dbe4f10c929681e80c0c5489e07c6c8c7f8f2a6084a74f25455224  /home/wbic16/p068-post068.phext
+=== CHECK ===
+mode: check
+input: /home/wbic16/p068-post068.phext (4350420 bytes, xxh64 a3c245ae2cde6f51)
+scrolls: 1948
+registry: section 1.1.1/1.1.1/1.4. — 1942 listed entries + 6 section pages (True/stipulation by self-entry)
+counts: True 611 (stipulation 453, verified 158); False 2 (refuted 2); Unknown 1328 (attributed 1208, open 58, synthesis 60, estimate 2); Fiction 7 (construction 7)
+verdict: ACCURATE
+assumptions: none
+check exit: 0
+=== PRESERVE (paper filing) ===
+mode: preserve
+before: /home/wbic16/p068-before.phext (4305154 bytes, xxh64 796ca198ee62040b) — 1933 scrolls, 1933 entries; counts: True 608 (stipulation 452, verified 156); False 2 (refuted 2); Unknown 1316 (attributed 1197, open 57, synthesis 60, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/p068-post068.phext (4350420 bytes, xxh64 a3c245ae2cde6f51) — 1948 scrolls, 1948 entries; counts: True 611 (stipulation 453, verified 158); False 2 (refuted 2); Unknown 1328 (attributed 1208, open 58, synthesis 60, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 15 additions, 0 legal transitions, 1933 unchanged
+verdict: ACCURATE
+assumptions: none
+preserve exit: 0
+=== ARITH BEFORE ===
+/home/wbic16/p068-before.phext:
+  scrolls: 1933
+  entries: 1933
+  by status: True 608, False 2, Unknown 1316, Fiction 7
+  by basis: stipulation 452, verified 156, refuted 2, attributed 1197, open 57, synthesis 60, estimate 2, construction 7
+  concepts: 843
+=== ARITH AFTER ===
+/home/wbic16/p068-post068.phext:
+  scrolls: 1948
+  entries: 1948
+  by status: True 611, False 2, Unknown 1328, Fiction 7
+  by basis: stipulation 453, verified 158, refuted 2, attributed 1208, open 58, synthesis 60, estimate 2, construction 7
+  concepts: 848

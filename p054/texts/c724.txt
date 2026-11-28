@@ -1,0 +1,23 @@
+# 1.2.724 — the optimal contrastive layer
+
+For one input, the early layer whose
+subtraction from the final layer most
+raises the probability of the correct
+continuation: a property of the pair
+(prompt, task), not of the model. It
+is found by search — every candidate
+layer in the first half of depth is
+tried against the reference answer,
+and the layer whose denoised score
+crowns the gold token (or, for a
+choice, the gold option) is the label.
+Two boundary facts give the concept
+its shape: the optimum moves with the
+input (a fixed layer loses to it
+everywhere it was measured), and on
+many inputs the optimum is that there
+be no contrast at all (1.2.728). The
+concept is the paper's unit of
+supervision: everything else in the
+filing exists to predict this layer
+without the reference answer in hand.

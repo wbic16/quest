@@ -1,0 +1,22 @@
+Concept: the gain-cost view of loop
+count. This paper's frame for choosing
+how many times a parallel loop
+Transformer (1.2.576) should loop: each
+additional loop couples two opposed
+quantities — a marginal refinement
+gain, the useful change the loop works
+in the states, the routing and the
+output distribution, and a structural
+cost, the positional mismatch the CLP
+offset (1.2.577) injects at the loop
+boundary, priced by the intrinsic
+offset cost (1.2.582). Neither side is
+read off benchmark scores: both are
+measured inside the run by the per-loop
+diagnostic lenses (1.2.585). The best
+loop count is the crossing point, where
+the shrinking gain stops covering the
+roughly fixed cost — a diagnosis in
+place of an exhaustive sweep over
+trained variants. Source: Paper 042
+(Sections 2.3, 4.2, 5).

@@ -1,0 +1,33 @@
+
+
+REVISED at Paper 077 (Chapter 95),
+2026-11-25: the parent algorithm is
+now filed from its own founding
+work, standing between the two forms
+already held. As its inventors ran
+it (Appendix A of the founding
+work): at each iteration the dataset
+is re-split 80/20 into the
+discriminator's train and test
+portions; the discriminator is
+re-initialized from its pretrained
+checkpoint and finetuned; each
+context is assigned k generated
+negatives (k=9 for ActivityNet,
+k=5 for WikiHow); the multi-way
+training signal is subsampled to the
+four-way form the examination will
+use; and replacement runs until the
+discriminator's held-out accuracy
+converges, contexts that never
+converge keeping their generations
+unreplaced. The discriminator's
+hyperparameters are randomized per
+iteration (Appendix D), so no single
+discriminator's portrait governs the
+whole set. The gap the concept
+carries — whose portrait the removed
+bias is — stands, narrowed but not
+closed: the hand holding the brush
+is re-rolled at every pass, within
+the one model family.

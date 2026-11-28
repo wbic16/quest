@@ -1,0 +1,74 @@
+[PASS] arith 14.23 - 13.59 == 0.64 tol 0.005: 14.23 - 13.59 = 0.6400000000000006
+[PASS] ratio 0.64 / 14.23 * 100 == 4.50 tol 0.01: 0.64 / 14.23 * 100 = 4.497540407589599
+[PASS] arith 10.76 - 10.09 == 0.67 tol 0.005: 10.76 - 10.09 = 0.6699999999999999
+[PASS] ratio 0.67 / 10.76 * 100 == 6.23 tol 0.01: 0.67 / 10.76 * 100 = 6.226765799256507
+[PASS] arith 63.27 - 60.33 == 2.94 tol 0.005: 63.27 - 60.33 = 2.940000000000005
+[PASS] ratio 2.94 / 63.27 * 100 == 4.65 tol 0.01: 2.94 / 63.27 * 100 = 4.6467520151730675
+[PASS] arith 41.31 - 37.53 == 3.78 tol 0.005: 41.31 - 37.53 = 3.780000000000001
+[PASS] ratio 3.78 / 41.31 * 100 == 9.15 tol 0.01: 3.78 / 41.31 * 100 = 9.15032679738562
+[PASS] arith 27.16 + 17.66 + 42.38 + 59.14 + 51.35 + 72.50 == 270.19 tol 0.01: 27.16 + 17.66 + 42.38 + 59.14 + 51.35 + 72.5 = 270.19
+[PASS] ratio 270.19 / 6 == 45.03 tol 0.01: 270.19 / 6 = 45.031666666666666
+[PASS] arith 27.18 + 18.09 + 43.10 + 59.30 + 61.83 + 71.50 == 281.00 tol 0.01: 27.18 + 18.09 + 43.1 + 59.3 + 61.83 + 71.5 = 281
+[PASS] ratio 281.00 / 6 == 46.83 tol 0.01: 281 / 6 = 46.833333333333336
+[PASS] arith 28.55 + 20.90 + 47.26 + 61.75 + 61.53 + 76.70 == 296.69 tol 0.01: 28.55 + 20.9 + 47.26 + 61.75 + 61.53 + 76.7 = 296.69
+[PASS] ratio 296.69 / 6 == 49.45 tol 0.01: 296.69 / 6 = 49.44833333333333
+[PASS] arith 29.23 + 21.08 + 48.78 + 62.08 + 60.73 + 78.80 == 300.70 tol 0.01: 29.23 + 21.08 + 48.78 + 62.08 + 60.73 + 78.8 = 300.7
+[PASS] ratio 300.70 / 6 == 50.12 tol 0.01: 300.7 / 6 = 50.11666666666667
+[PASS] arith 46.83 - 45.03 == 1.80 tol 0.005: 46.83 - 45.03 = 1.7999999999999972
+[PASS] arith 50.12 - 49.45 == 0.67 tol 0.005: 50.12 - 49.45 = 0.6699999999999946
+[PASS] arith 28.44 - 25.45 == 2.99 tol 0.005: 28.44 - 25.45 = 2.990000000000002
+[PASS] arith 17.08 - 15.90 == 1.18 tol 0.005: 17.08 - 15.9 = 1.179999999999998
+[PASS] arith 25.07 - 22.42 == 2.65 tol 0.005: 25.07 - 22.42 = 2.6499999999999986
+[PASS] arith 21.48 - 19.06 == 2.42 tol 0.005: 21.48 - 19.06 = 2.4200000000000017
+[PASS] ratio 2.42 / 21.48 * 100 == 11.27 tol 0.01: 2.42 / 21.48 * 100 = 11.266294227188082
+[PASS] arith 15.79 - 14.49 == 1.30 tol 0.005: 15.79 - 14.49 = 1.299999999999999
+[PASS] ratio 1.30 / 15.79 * 100 == 8.23 tol 0.01: 1.3 / 15.79 * 100 = 8.233058898036733
+[PASS] arith 13.08 - 12.49 == 0.59 tol 0.005: 13.08 - 12.49 = 0.5899999999999999
+[PASS] ratio 0.59 / 13.08 * 100 == 4.51 tol 0.01: 0.59 / 13.08 * 100 = 4.510703363914373
+[PASS] arith 11.95 - 11.42 == 0.53 tol 0.005: 11.95 - 11.42 = 0.5299999999999994
+[PASS] ratio 0.53 / 11.95 * 100 == 4.44 tol 0.01: 0.53 / 11.95 * 100 = 4.435146443514645
+[PASS] arith 9.67 - 8.80 == 0.87 tol 0.005: 9.67 - 8.8 = 0.8699999999999992
+[PASS] arith 11.71 - 8.80 == 2.91 tol 0.005: 11.71 - 8.8 = 2.91
+[PASS] ratio 0.87 / 2.91 * 100 == 29.90 tol 0.01: 0.87 / 2.91 * 100 = 29.896907216494846
+[PASS] arith 14.04 - 13.00 == 1.04 tol 0.005: 14.04 - 13 = 1.0399999999999991
+[PASS] arith 17.46 - 13.00 == 4.46 tol 0.005: 17.46 - 13 = 4.460000000000001
+[PASS] ratio 1.04 / 4.46 * 100 == 23.32 tol 0.01: 1.04 / 4.46 * 100 = 23.318385650224215
+[PASS] arith 25.45 - 22.42 == 3.03 tol 0.005: 25.45 - 22.42 = 3.0299999999999976
+[PASS] ratio 2.65 / 3.03 * 100 == 87.46 tol 0.01: 2.65 / 3.03 * 100 = 87.45874587458746
+[PASS] arith 15.19 - 14.20 == 0.99 tol 0.005: 15.19 - 14.2 = 0.9900000000000002
+[PASS] arith 15.90 - 14.20 == 1.70 tol 0.005: 15.9 - 14.2 = 1.700000000000001
+[PASS] ratio 0.99 / 1.70 * 100 == 58.24 tol 0.01: 0.99 / 1.7 * 100 = 58.235294117647065
+[PASS] arith 144323136 - 143141184 == 1181952 tol 0: 144323136 - 143141184 = 1181952
+[PASS] ratio 1181952 / 143141184 * 100 == 0.83 tol 0.01: 1181952 / 143141184 * 100 = 0.8257246216434817
+[PASS] arith 388003328 - 385903104 == 2100224 tol 0: 388003328 - 385903104 = 2100224
+[PASS] ratio 2100224 / 385903104 * 100 == 0.54 tol 0.01: 2100224 / 385903104 * 100 = 0.5442360992255714
+[PASS] arith 776655680 - 773375040 == 3280640 tol 0: 776655680 - 773375040 = 3280640
+[PASS] ratio 3280640 / 773375040 * 100 == 0.42 tol 0.01: 3280640 / 773375040 * 100 = 0.4241978122283336
+[PASS] arith 1338591744 - 1333868544 == 4723200 tol 0: 1338591744 - 1333868544 = 4723200
+[PASS] ratio 4723200 / 1333868544 * 100 == 0.35 tol 0.01: 4723200 / 1333868544 * 100 = 0.3540978622852958
+[PASS] arith 382765056 - 378558464 == 4206592 tol 0: 382765056 - 378558464 = 4206592
+[PASS] present p079-paper.txt constrains the spectral norm of the injection parameters via discretization of a negative diagonal: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt achieves up to 6.3% lower validation perplexity over prior large-scale looped models: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt up to 6.2 % and 9.1 %: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt reduces validation perplexity by 4.3–9.2%: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt divergent runs learn a spectral radius of: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt six different recurrent depth models, pretrained on 10 billion tokens: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt and a fixed $\mu_{\text{bwd}}=4$: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt translates to 1.2-2.0 points higher Core scores: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt achieving a relative quality of up to 87.5% a Transformer twice the size: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt increasing total wall clock time for pretraining by 1.8%: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt We make the same change to RDMs in the main body: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt predicts test-time loss within 0.85-1.31% average error: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt achieving 1.3% and 0.8% error at 140M and 370M, respectively: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt matching Transformers up to twice the size: found in /home/wbic16/p079-paper.txt
+[PASS] present p079-paper.txt 2.99 and 1.18 points on Core and Core-Extended: found in /home/wbic16/p079-paper.txt
+[PASS] count p079-paper.txt are better at learning learning algorithms == 2: count 2 == 2
+[PASS] count p079-paper.txt like-init [27] == 2: count 2 == 2
+[PASS] tables-count p079-paper.html.tables.json 2 == 4: table 2: 4 rows == 4
+[PASS] tables-count p079-paper.html.tables.json 3 == 6: table 3: 6 rows == 6
+[PASS] tables-count p079-paper.html.tables.json 5 == 5: table 5: 5 rows == 5
+[PASS] tables-count p079-paper.html.tables.json 7 == 9: table 7: 9 rows == 9
+[PASS] tables-count p079-paper.html.tables.json 10 == 20: table 10: 20 rows == 20
+[PASS] tables-count p079-paper.html.tables.json 26 == 5: table 26: 5 rows == 5
+
+72 checks: 72 PASS, 0 TENSION, 0 FAIL

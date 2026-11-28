@@ -1,0 +1,29 @@
+Concept: one-sided
+Kullback–Leibler stability — the
+equilibrium condition at the
+centre of Paper 103's proof. A
+μ-doubly-centered matrix A
+satisfies it at scale κ+ when
+E_{νX×νY}[A] ≤ κ+ (DKL(νX∥μX) +
+DKL(νY∥μY)) for every pair of
+product perturbations (νX, νY):
+no cheap change of measure buys
+a large positive average. Lemma
+2.3 draws its consequences: a
+reflection principle (testing
+against complementary densities
+controls negative expectations
+weighted by bounded functions,
+giving sub-Gaussian tails for
+row and column profiles); the
+operator bound ∥A∥_{op,μ} ≤ κ+;
+and row-average bounds in L1 and
+L2. One-sidedness is the point:
+the condition is what minimizing
+a potential with a concave bias
+penalty produces (§3.1), and it
+is strong enough to contradict
+the slice energy the Boolean
+cubic identity forces (1.2.1130).
+Source: Paper 103. NEW in
+Paper 103.

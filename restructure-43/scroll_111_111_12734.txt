@@ -1,0 +1,27 @@
+# 1.2.734 — the LoopLM scaling laws
+
+The fitted pair of laws the paper
+derives for the looped family, in the
+Chinchilla form (foundation 1.3.281):
+a total-loss law in model size,
+training tokens and maximum recurrent
+step, fitted at R² = 0.9596; and a
+step-wise law in size, tokens and the
+current step, fitted at R² = 0.8898,
+0.8146 and 0.795 for maximum steps of
+2, 4 and 8 — each shown to generalize
+to held-out sizes, data fractions and
+steps in Appendix E. The two laws are
+not independent: substituting the
+step-wise law into the training
+objective returns the total law's
+form, the gate's distribution and the
+entropy term collapsing to a near-
+constant once training stabilizes
+(the entropy term measured at one to
+five percent of the total loss).
+Where 1.2.658 names recurrence a
+third scaling axis beside stored
+parameters and training tokens, this
+concept is the axis's first fitted
+form: the axis made predictable.

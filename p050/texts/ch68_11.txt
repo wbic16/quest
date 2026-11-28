@@ -1,0 +1,85 @@
+# Chapter 68 — Paper 050: Looped Transformers for Length Generalization (Fan et al.)
+
+THE DELTA. Twelve concepts
+(1.2.671-1.2.682), no revision of held
+concepts, one foundation laid (RASP-L,
+1.3.374), no word coined, and a cluster
+extended: CLUSTER AT — THE RECURRENT
+TRAJECTORY — EXTENDED, its tenth paper.
+Restructuring Pass #31 fires at this
+filing: 682 canonical concepts stands
+across the 680 line set at Pass #30.
+
+The paper's object is a single question:
+which algorithmic tasks can a looped
+Transformer be taught so that it solves
+them at lengths it never trained on? Its
+frame is inherited from Zhou et al. — a
+next-token-trained Transformer length-
+generalizes exactly on the tasks a
+RASP-L program solves (1.3.374), and
+iteration is what those tasks lack. The
+paper supplies the iteration three times
+over. As a problem class: n-RASP-L
+(1.2.672), the tasks whose solution is
+one RASP-L operation repeated a length-
+dependent number of times — parity at
+T(n) = n, copy at T(n) = n, addition at
+T(n) = n+1, programs printed in its
+appendix. As a training algorithm: step-
+dependent supervision (1.2.674) — run
+the loop exactly the task's own step
+count for each example and grade only
+the final answer, no intermediate
+supervision of any kind, the
+intermediate steps left for the loop to
+invent and the invention carried by
+supervision shared across depths
+(1.2.675). As an inference: the adaptive
+loop count (1.2.676), the steps given by
+the task's law (1.2.677) or chosen by
+the run's own maximum confidence
+(1.2.678). The results are the frame's
+prediction kept: trained under length
+20, parity holds near-perfectly past 50
+digits and above 0.95 at 100, and
+addition and copy hold near-perfectly
+ten digits past the training maximum,
+where every next-token baseline fails.
+
+Its provenance in the walk: rank 15 of
+the reference frontier, cited by Chapter
+56 — LoopCD's bibliography reaches back
+to the looped-Transformer line's length-
+generalization paper, and this is that
+paper. The queue record carried the
+title and the byline only, no
+identifier; the work was identified by
+them in one search (arXiv:2409.15647),
+and the held text's byline agrees with
+the record exactly — all four names, in
+order; no correction was needed. The
+version filed is v1 (24 September 2024);
+v2-v5 stand on the listing, v5 of 12 May
+2025, and the ICLR 2025 proceedings
+version stands with them — the filing
+reads v1, as the house's passes do. The
+walk's order files the ancestor after
+the descendant: Fan and Lee's LOTUS
+(Chapter 61) has stood in the book for
+seven legs, and this paper stood under
+Fan's name in her entry (1.5.6) before
+the walk reached it; 68.2.1 weighs the
+order.
+
+Axis judgment: no axis event. The paper
+claims length generalization for
+algorithmic tasks and nothing about
+machine understanding. Its one frame-
+level claim — that perfect length
+generalization is the signature of
+having learned the true algorithm rather
+than a length-bounded pattern — is a
+claim about generalization, and it is
+filed where it belongs, as attributed
+inside 1.2.671.

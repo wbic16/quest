@@ -1,0 +1,36 @@
+Concept: the degree-2 Gaussian
+tilt — the device by which Paper
+103 escapes the square-root
+barrier (1.2.1123). A degree-1
+tilt fails by arithmetic: its
+signal is linear in the amplitude
+λ while its Kullback–Leibler cost
+is quadratic, and AM–GM caps the
+ratio at (r′)^{−1/2}. Tilting μX
+instead by the even density
+cosh(λ⟨g, w(x)⟩) e^{−λ^2∥w(x)∥^2/2}
+for g ∼ N(0, I_d) kills the
+degree-1 term by symmetry; the
+signal — a degree-2
+expectation shift of order
+λ^2 ∥L_y^{(w)}∥_F T, conditioning
+Y on a quadratic-chaos tail event
+at level T — and the X-side KL
+cost (1/2)λ^2 τ_w now scale
+identically in λ, so λ cancels
+and choosing T = r^{Ω(ε)} large
+enough beats κ+ = r^{−1/2+ε},
+violating one-sided KL stability
+(1.2.1126). The degree-≥4 Hermite
+tail of cosh is suppressed by
+Bonami–Beckner hypercontractivity
+(Beckner [1], Bonami [3] of the
+paper's bibliography); the
+operator-norm control the
+argument needs comes from Pisier's
+degree-(1,1) chaos inequality
+(Lemma 6.1, proved from the
+Fejér–Bernstein bound) and a
+Slepian–John-ellipsoid packing.
+Source: Paper 103. NEW in
+Paper 103.

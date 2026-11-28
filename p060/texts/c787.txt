@@ -1,0 +1,26 @@
+# 1.2.787 — loop budget as a difficulty measure
+
+Yang et al.'s proposal (Paper 060,
+Section 6): the minimal pair (b, T) —
+training loop count and loss window
+(1.2.785) — at which a looped
+transformer finds a fixed point that
+survives past its horizon (1.2.786)
+prices the task's difficulty for the
+transformer. The paper's own table of
+the measure: linear regression needs
+(20, 15); sparse linear regression
+(20, 10); decision trees (70, 15); a
+2-layer ReLU network only (12, 5).
+The measure is the transformer's
+own, not the task's: the network
+class carries 2,100 parameters
+against linear regression's 20 and
+needs the smaller budget — a
+counterexample the paper prints
+inside its own proposal, and leaves
+standing (Q276). What the budget
+prices, if not the function's size,
+is the depth of iteration the fit
+demands of this architecture.
+(Paper 060, Chapter 78.)

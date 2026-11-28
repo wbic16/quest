@@ -1,0 +1,49 @@
+# 1.2.921 — the eight-dimension rubric
+
+The decomposition by which a task's
+feasibility for reinforcement-learning
+training is scored, in the founding
+work of the RL feasibility index
+(1.2.519): eight properties, each
+scored 1 to 10 by an annotator
+conditioned on the task's occupation.
+D1, verification method — where the
+task falls between a deterministic
+check and contested professional
+judgment. D2, environment
+simulability — whether the setting can
+be cheaply replicated digitally. D3,
+state observability — whether the
+task-relevant information is available
+in structured digital form. D4, task
+variability — how varied the instances
+are and how broad the expertise they
+demand. D5, sequential decision depth
+— how many counterfactual-sensitive
+decisions chain together. D6, feedback
+density and decomposability — how
+frequent and how specific the
+performance signals are. D7, tool and
+interface accessibility — whether the
+task runs through programmatic
+interfaces rather than graphical ones.
+D8, output tangibility and
+gradeability — whether the task leaves
+a concrete artifact that can be graded
+independently of its making. The
+eight group into five roles — reward
+signal (D1), prerequisite (D2), MDP
+structure (D3-D5), training signal
+(D6), practical barriers (D7-D8) —
+and enter the index at equal weight,
+by the work's stated argument: each
+captures a conceptually distinct
+aspect, and a perfectly verifiable but
+non-simulable task is no more amenable
+than its mirror. Distinct from the
+index the rubric feeds, and from
+SciNet's task dimensions (1.2.518),
+which describe what research work is;
+the rubric scores any task for one
+purpose — whether it can be trained.
+(Paper 080, Chapter 98.)

@@ -1,0 +1,16 @@
+ac2709ef3f35a09b5e9166e0df21091f4f46e93fcf1a4defa6ff22b9ee4b3133  /home/wbic16/p085-before.phext
+443c88d7c3aa6db80aec628d3af1c881e79b816ec18553d6dc381ce6a963baf7  /home/wbic16/p085-after.phext
+mode: check
+input: /home/wbic16/p085-after.phext (5103989 bytes, xxh64 72974ba9f9197c68)
+scrolls: 2198
+registry: section 1.1.1/1.1.1/1.4. — 2192 listed entries + 6 section pages (True/stipulation by self-entry)
+counts: True 644 (stipulation 454, verified 190); False 2 (refuted 2); Unknown 1545 (attributed 1404, open 74, synthesis 65, estimate 2); Fiction 7 (construction 7)
+verdict: ACCURATE
+assumptions: none
+mode: preserve
+before: /home/wbic16/p085-before.phext (5054598 bytes, xxh64 4bbe1c2f7ace1c7e) — 2182 scrolls, 2182 entries; counts: True 642 (stipulation 454, verified 188); False 2 (refuted 2); Unknown 1531 (attributed 1392, open 73, synthesis 64, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/p085-after.phext (5103989 bytes, xxh64 72974ba9f9197c68) — 2198 scrolls, 2198 entries; counts: True 644 (stipulation 454, verified 190); False 2 (refuted 2); Unknown 1545 (attributed 1404, open 74, synthesis 65, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 16 additions, 0 legal transitions, 2182 unchanged
+verdict: ACCURATE
+assumptions: none

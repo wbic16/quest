@@ -1,0 +1,56 @@
+# House check for Paper 081 (Donald E. Stokes,
+# 'Pasteur's Quadrant: Basic Science and Technological
+# Innovation', Brookings Institution Press, 1997),
+# against the held text (p082-paper.txt). Declared before
+# integration. HELD SCOPE: the book's body text is not
+# publicly readable (the Archive's scan is
+# loan-restricted); the held text is the publisher's
+# description, the book's contents, its catalogue record,
+# three verbatim fragments quoted with page anchors in
+# citing scholarship, the citing record's operative
+# statement, and the quadrant table as rendered in the
+# reference literature. The refs leg returned zero (the
+# held record carries no bibliography; the book's own
+# bibliography stands at its pp. 153-173, inside the
+# restricted text) and the frontier stands at 99.3.1 as
+# un-walked for this filing.
+# -- Identity and structure (Parts A, B, C) --
+present p082-paper.txt Release Date: August 1, 1997
+present p082-paper.txt professor of politics and public affairs in the Woodrow Wilson School
+present p082-paper.txt 1. Stating the Problem
+present p082-paper.txt 2. The Rise of the Modern Paradigm
+present p082-paper.txt 3. Transforming the Paradigm
+present p082-paper.txt 4. Renewing the Compact between Science and Government
+present p082-paper.txt 5. Basic Science and American Democracy
+present p082-paper.txt Includes bibliographical references (p. 153-173) and index
+present p082-paper.txt Washington, DC: Brookings Institution Press, 1997
+present p082-paper.txt died January 26, 1997, aged 69
+arith 173 - 153 + 1 == 21 tol 0
+arith 5 + 2 == 7 tol 0
+# -- The argument as the publisher states it (Part A) --
+present p082-paper.txt asserted a dichotomy between basic and applied science
+present p082-paper.txt the fundamental yet use-inspired studies by which Louis Pasteur laid the foundations of microbiology
+present p082-paper.txt we can frame a new compact between science and government
+present p082-paper.txt technology has been increasingly science-based
+arith 1997 - 1945 == 52 tol 0
+# -- Verbatim fragments of the work's text (Part D) --
+present p082-paper.txt more realistic view of the relationship between basic research and technology policies
+present p082-paper.txt the applied investigator wholly uninterested in the deeper scientific implication of his discoveries
+present p082-paper.txt Edison gave five years to creating his utility empire, but no time at all to the basic physical phenomena
+present p082-paper.txt the success of research directed towards social goals broadened the support for the pure research
+# -- The citing record's operative statement (Part E) --
+present p082-paper.txt After Stokes (1997)
+present p082-paper.txt is Bohr (understanding 4 or 5, use below 4), Edison (the reverse), Pasteur (both 4 or 5), neither (both below 4)
+present p082-paper.txt Pasteur's quadrant (Stokes 1997): how far the served research seeks understanding and use
+# -- The model as rendered (Part F) --
+present p082-paper.txt Quest for fundamental understanding?
+present p082-paper.txt Considerations of use?
+present p082-paper.txt Use-inspired basic research
+arith 2 * 2 == 4 tol 0
+arith 4 - 3 == 1 tol 0
+# -- The records disagree on the book's length (Part C) --
+present p082-paper.txt cites the book at p. 196
+present p082-paper.txt retail records give 200 pages
+present p082-paper.txt give 180 pages
+# -- The queue stands preserved --
+jsonl-rows p082-queue.jsonl == 624

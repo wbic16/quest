@@ -1,0 +1,464 @@
+===== 1.1.1/1.1.1/1.2.962 =====
+# 1.2.962 — The generalized Jacquet modules
+
+Definition 2.1 of the work (stated
+first as Definition 1.1). Let V be a
+moderate growth Frechet representation
+of the connected semisimple linear Lie
+group G (or a (g, K)-module), and eta
+a character of the nilpotent algebra
+n_0 of a minimal parabolic. The
+generalized Jacquet modules are the
+two spaces of generalized
+eta-eigenvectors for n_0:
+J^eta_0(V) = {x in V' : (X - eta(X))^k
+x = 0 for some k >= 1, every X in
+n_0}, inside the continuous dual, and
+J^eta_*(V) the same condition inside
+(V_{K-finite})*, the algebraic dual of
+the K-finite part. By Remark 2.2 the
+condition is one condition: x is
+annihilated by some power (Ker eta)^k
+of the ideal Ker eta in U(n_0). At
+eta = 0 the construction is
+conservative at its origin: J^0_0(V)
+is Casselman's Jacquet module J*(V)
+itself, by Wallach's automatic
+continuity theorem [Wal83, Theorem
+4.8] — the generalization adds the
+character and loses nothing at zero.
+The work's title object: the two
+variants, Frechet dual and K-finite
+dual, run in parallel through every
+section that follows, and the induced
+case I(sigma, lambda) is the theory's
+test object (1.2.963-1.2.972).
+(Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.963 =====
+# 1.2.963 — The Bruhat filtration by support
+
+Section 2 of the work. Let
+I(sigma, lambda) = C^infinity-Ind
+from a parabolic P containing the
+minimal P_0, and enumerate the Weyl
+coset representatives W(M) = {w_1,
+..., w_r} so that the Bruhat cells
+O_i = N_0 w_i P/P of G/P ascend in
+dimension. With U_i the complement of
+the closed union Z_{i-1} of the
+smaller cells and Res_i the
+restriction of distributions to U_i,
+the Bruhat filtration is the chain of
+submodules I_i of I(sigma, lambda)
+whose elements are the distributions
+supported on the closed unions:
+Res_i maps I_i injectively into the
+tempered distributions on U_i
+supported on the closed cell O_i-bar.
+Each step isolates one cell; the
+quotient I_i/I_{i-1} is the cell's own
+contribution, and the filtration is
+the skeleton the whole description
+hangs on — the model of each step
+(1.2.964), its analytic construction
+(1.2.965, 1.2.966), its pricing
+(1.2.967) and its algebraic form
+(1.2.969). The filtration is the
+distribution-valued sibling of the
+smooth Bruhat filtration of Paper 036
+(1.2.505): the same Bruhat order, run
+on the induced representation itself
+rather than on the Jacquet functor's
+domain, and the construction Paper
+083's chapter cites this work for
+('Abe used the Bruhat filtration to
+study generalized Jacquet modules').
+(Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.964 =====
+# 1.2.964 — The orbitwise model
+
+Section 2 of the work. On the i-th
+Bruhat cell O_i, with N_i its
+unipotent parametrization and delta_i
+the cell's base distribution, the
+model space I_i^0 is the image under
+the normal-derivative operator E of
+the polynomial densities on the cell
+valued in the Levi side's own
+generalized Jacquet module:
+I_i^0 = E((P(N_i) eta_i^{-1} tensor
+J^{w_i^{-1} eta}_0(sigma tensor
+e^{lambda+rho})) delta_i), where
+eta_i is the character transported to
+the cell. Lemma 2.9 places the
+filtration inside the model: the
+restriction Res_i of every element of
+I_i is such a normal derivative —
+Im Res_i is contained in I_i^0. The
+description is recursive in the
+work's own sense: a Bruhat cell's
+content is not a function space but
+the smaller Levi group's generalized
+Jacquet module at the twisted
+character w_i^{-1} eta, spread over
+the cell as polynomial densities and
+lifted off it by normal derivatives.
+That the model exhausts the quotient
+is not Section 2's claim — it is
+Theorem 4.7's (1.2.967), reached by
+the analytic machinery of Section 4
+(1.2.965, 1.2.966). The local fact
+beneath the model — a distribution
+annihilated by a power of Ker eta is
+a polynomial density — is the
+appendix's characterization
+(1.2.973). (Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.965 =====
+# 1.2.965 — The pairing integral's meromorphic continuation
+
+Proposition 4.4 of the work, the
+analytic input of Section 4. For a
+model element x = E((f eta_i^{-1}
+tensor u^0) delta_i) of I_i^0
+(1.2.964), the pairing of x against
+the induced representation's sections
+over the cell is the integral
+I_{f, u^0}(phi_lambda), taken over
+N_i. It converges absolutely when
+<alpha-check, Re lambda> is large for
+every simple root outside the Levi,
+and it extends to a meromorphic
+function of lambda on all of a*. Two
+holomorphicity statements price the
+poles: at the top cell (i = r) the
+extension is holomorphic when the
+support of eta is all of Pi; and at a
+given lambda it is holomorphic when
+<alpha-check, lambda + nu> avoids the
+non-positive integers for every
+exponent nu of the Levi side's
+generalized Jacquet module — the
+poles that remain are those of the
+Knapp-Stein intertwining operators
+[KS80]. The integral is the bridge
+between the model, which is written
+at one lambda, and the module, which
+lives at every lambda: elements are
+reached from the region where the
+integral converges by continuation,
+and the deformation of Lemma 4.5
+(1.2.966) is this continuation read
+along the line lambda + t rho.
+(Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.966 =====
+# 1.2.966 — The deformation and pole removal
+
+Lemmas 4.5 and 4.6 of the work.
+Lemma 4.5 deforms: every x in I_i^0
+extends to a family x_t in
+I_i(lambda + t rho), meromorphic in
+t, holomorphic as a distribution on
+the open cell U_i, restricting to x
+at t = 0 — and the deformation
+respects the equations: Ex = 0
+implies Ex_t = 0 for every E in
+U(g). Lemma 4.6 removes the poles:
+under the criterion's three
+conditions (eta unitary; eta zero on
+Ad(w_i)n intersect n_0; the Levi
+side's generalized Jacquet module
+nonzero), the deformation can be
+chosen holomorphic at t = 0. The
+mechanism is an induction on the
+pole order: the Laurent coefficients
+of any meromorphic deformation lie
+one filtration step down, in
+I_{i-1}(lambda); by induction on i
+each coefficient is itself deformed
+holomorphically; subtracting the
+deformed coefficients drops the pole
+order, and induction on the order
+closes at a holomorphic deformation.
+This is the move the cluster already
+runs on: Paper 083's pole removal
+along the orbit filtration (1.2.945)
+names this work's Proposition 4.4
+and Lemmas 4.5-4.6 as the analytic
+input it follows — filed here at its
+source. (Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.967 =====
+# 1.2.967 — The nonvanishing criterion
+
+Theorem 4.7 of the work (Theorem
+1.2(1)-(2)), standing on Section 3's
+vanishing lemma. The lemma first:
+every element of the model I_i^0 is
+annihilated by a power of Ker eta',
+where eta' is eta modified to be
+trivial on the cell direction
+w_i N w_i^{-1} intersect N_0 (Lemma
+3.1) — the necessary condition, read
+off the cell's own geometry. The
+criterion then prices the Bruhat
+quotients exactly: I_i/I_{i-1} is
+nonzero if and only if (a) eta is
+unitary, (b) eta vanishes on
+Ad(w_i)n intersect n_0, and (c) the
+Levi side's generalized Jacquet
+module J^{w_i^{-1} eta}_0(sigma
+tensor e^{lambda+rho}) is nonzero —
+and when the three hold, the quotient
+is the model itself: I_i/I_{i-1} is
+isomorphic to I_i^0 (1.2.964). The
+global clause stands beside the
+cell-wise one: if eta is not unitary,
+J^eta_0(I(sigma, lambda)) = 0 entire
+— no cell contributes. Unitarity,
+vanishing on the cell's nilpotent
+intersection, and the Levi side's
+nonvanishing: the filtration's pieces
+are present exactly where the three
+agree, and the criterion is what
+turns Section 2's inclusion (Lemma
+2.9) into Section 4's identification.
+(Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.968 =====
+# 1.2.968 — The generalized twisting functor
+
+Section 5 of the work. For w in
+W(M) and a character eta, take a
+root-vector basis e_1, ..., e_m of
+Ad(w)u_0 intersect u_0 ordered so the
+partial sums span an ideal chain, and
+localize the enveloping algebra at
+the shifted root vectors
+e_j - eta(e_j). The bimodule
+S_{w, eta} is the tensor product over
+j of the quotient rings
+U(g)_{e_j - eta(e_j)}/U(g); it does
+not depend on the chosen basis or its
+ordering (Proposition 5.1). The
+generalized twisting functor is
+T_{w, eta} V = S_{w, eta} tensor_{U(g)}
+wV, the twist of the module by w
+followed by the localized tensor.
+Arkhipov's twisting functor T_w
+[Ark04] is the unshifted case: at eta
+trivial every localization point
+e_j - eta(e_j) is e_j itself. The
+character's whole effect on the
+algebra is that shift — the points at
+which the algebra is allowed to
+invert move by eta along each root
+vector. The functor is the algebraic
+form the Bruhat quotients take
+(1.2.969): what analytic continuation
+builds in Section 4, localization
+names in Section 5. (Paper 086,
+Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.969 =====
+# 1.2.969 — The successive-quotient theorem
+
+Theorem 6.1 of the work (Theorem
+1.2(3), proved in the section headed
+'The module I_i/I_{i-1}'). Under the
+nonvanishing criterion's conditions
+(1.2.967), each successive quotient
+of the Bruhat filtration is a twisted
+induction of the Levi side's
+generalized Jacquet module:
+I_i/I_{i-1} is isomorphic to
+T_{w_i, eta}(U(g) tensor_{U(p)} J_i),
+where J_i = J^{w_i^{-1} eta}_0(sigma
+tensor e^{lambda+rho}) carries the
+trivial action of n. The quotient
+therefore has the character of an
+induced representation — it is built
+from J_i by induction U(g)
+tensor_{U(p)} — and a different
+module structure: the generalized
+twisting functor (1.2.968) is applied
+after the induction, and the twist is
+exactly the difference between the
+quotient and the induced module it
+resembles. With Theorem 4.7's
+identification of the quotient with
+the orbitwise model (1.2.964), the
+work's description of J^eta_0 of an
+induced representation stands in
+three registers at once: geometric
+(the model on the cell), analytic
+(the continuation that reaches it),
+and algebraic (the twisted
+induction). (Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.970 =====
+# 1.2.970 — The dual transport
+
+Section 7 of the work (Proposition
+7.1 and Theorem 7.5, the latter being
+Theorem 1.3). Three functors mediate
+between the Jacquet module and its
+generalization on the K-finite dual
+side: J(V) = (lim<- V/n_0^k V) with
+its a-finite part taken, the
+inverse-limit Jacquet module;
+Gamma_eta(V) = {v : (Ker eta)^k v = 0
+for some k}, the eta-torsion functor;
+and C(V) = ((V*)_{h-finite})*, the
+double dual over h-finite vectors.
+Proposition 7.1 identifies the second
+generalized Jacquet module (1.2.962)
+through them: J^eta_*(V) is
+isomorphic to Gamma_eta(J(V)*) and to
+Gamma_eta(C(J*(V))) — proved by
+reducing a general eta to Matumoto's
+nondegenerate case [Mat90, Theorem
+4.9.2] through the parabolic P_eta of
+the support of eta. Theorem 7.5
+transports the filtration: the
+transported filtration I-tilde_i =
+Gamma_eta(C(I_i)) of J^eta_*(I(sigma,
+lambda)) has successive quotients
+Gamma_eta(C(T_{w_i}(U(g) tensor_{U(p)}
+J*(sigma tensor e^{lambda+rho})))) —
+the untwisted theory's quotients,
+carried across Gamma_eta after C. The K-finite-dual
+theory is not rebuilt; it is the
+eta = 0 theory transported.
+(Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.971 =====
+# 1.2.971 — The Whittaker dimension formulas
+
+Theorems 8.8 and 8.16 of the work
+(Theorem 1.4(1)-(2)). Whittaker
+vectors are the eta-eigenvectors of
+Definition 3.9: Wh_eta(V) = {v in V :
+Xv = eta(X)v for every X in n_0}.
+Theorem 8.8 counts them on the
+Frechet dual side: under (a) the
+exponent-avoidance condition
+<alpha-check, lambda + nu> not in
+Z_{<=0} for the Levi side's exponents
+and (b) an infinitesimal-character
+separation between distinct cells,
+dim Wh_eta(I(sigma, lambda)') equals
+the sum over w in W(M) with eta
+trivial on wNw^{-1} intersect N_0 of
+dim Wh_{w^{-1} eta}((sigma tensor
+e^{lambda+rho})'). Theorem 8.16
+counts them on the K-finite dual
+side, under the separation hypothesis
+alone: dim Wh_eta((I(sigma,
+lambda)_{K-finite})*) equals the sum
+over w in W(M) of dim Wh_{w^{-1}
+eta}((sigma_{M intersect
+K-finite})*). The induced
+representation's Whittaker vectors
+are counted cell by cell from the
+Levi side's, the admissible cells
+being exactly the criterion's cells
+(1.2.967(b)); on the model, the
+vectors themselves are the pure
+tensors (eta_i^{-1} tensor u^0)
+delta_i with u^0 a Levi-side
+Whittaker vector (Proposition 8.7).
+(Paper 086, Chapter 104.)
+
+
+===== 1.1.1/1.1.1/1.2.972 =====
+# 1.2.972 — The finite-dimensional collapse
+
+Theorem 8.20 of the work (Theorem
+1.5), stated in the Introduction as
+'the following theorem announced by
+T. Oshima' — from a talk at the
+National University of Singapore,
+January 11, 2006 — and proved in
+Section 8 as a corollary of Theorems
+8.8 and 8.16. When sigma is the
+irreducible finite-dimensional
+representation of M of highest weight
+nu-hat, the cell-by-cell sums of the
+Whittaker dimension formulas
+(1.2.971) collapse to a product: dim
+Wh_eta(I(sigma, lambda)') =
+#W(supp eta, Theta) x dim_{M_0}
+(lambda + nu-hat), where W(Theta_1,
+Theta_2) counts the Weyl elements
+carrying one support set clear of the
+other (Definition 8.17) and
+dim_{M_0} is the dimension of the
+finite-dimensional irreducible of
+M_0 A_0 at the shifted weight; and
+the K-finite dual count is the same
+product with one further factor,
+#W_{supp eta}. The Levi side's
+Whittaker spaces are then
+one-dimensional-or-zero by Lemma
+8.19's highest-weight computation,
+so nothing remains to sum: the count
+is a Weyl-group cardinality times a
+single dimension. The statement is
+the work's only result it credits to
+another's announcement; its proof is
+the work's own. (Paper 086, Chapter
+104.)
+
+
+===== 1.1.1/1.1.1/1.2.973 =====
+# 1.2.973 — The polynomial-density characterization
+
+Appendix A of the work (Proposition
+A.4 and Corollary A.5, over the
+L-distribution apparatus of A.1-A.2).
+Let N be a connected nilpotent Lie
+group, eta a character of its Lie
+algebra, and V a Frechet space. A
+tempered L-distribution on N
+annihilated by some power (Ker eta)^k
+is a polynomial density: it has the
+form (P(N) eta^{-1} tensor V') delta,
+a polynomial on N times the character
+density, valued in V'; and every such
+density is so annihilated. Corollary
+A.5 adds the descent: membership in
+the distribution space D^0(U, L) is
+inherited through the annihilation —
+a distribution annihilated into the
+space was already of the polynomial
+form. This is the local fact the
+whole orbitwise description stands
+on: applied cell by cell, it is why
+the model of a Bruhat quotient
+(1.2.964) consists of polynomial
+densities valued in the Levi side's
+Jacquet module, and why the model's
+elements are finite-order normal
+derivatives rather than arbitrary
+distributions. The appendix states it
+at the generality the cells need —
+any nilpotent group, any character —
+and the work's Remark A.1 leaves the
+tempered spaces' dependence on the
+chosen compactification open (Q384).
+(Paper 086, Chapter 104.)
+
+

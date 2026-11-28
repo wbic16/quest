@@ -1,0 +1,39 @@
+# 1.2.975 — Tempered functions on a Nash manifold
+
+A smooth function alpha on an affine
+Nash manifold M is tempered when,
+for every Nash differential operator
+D, the function D alpha is
+majorated by a Nash function on M:
+there is a Nash function f with
+|D alpha| at most f pointwise
+(Definition 4.2.1). The tempered
+functions form a unitary algebra
+T(M) (Lemma 4.2.3), and they act on
+the Schwartz space: for alpha
+tempered and phi Schwartz, the
+product alpha phi is Schwartz
+(Proposition 4.2.1) — T(M) is the
+multiplier ring the whole theory is
+a module over, and the tempered
+partition of unity (1.2.981) is
+built inside it. On an abstract Nash
+manifold temperedness is tested
+locally, over a finite
+trivialization cover (Section 5.1),
+and the tempered sections of a Nash
+bundle are defined the same way.
+The name is a warning as much as a
+definition: this tempered is not
+Harish-Chandra's — the work's Remark
+1.6.1 records that its Schwartz
+space does not coincide with the
+Harish-Chandra Schwartz space even
+for the multiplicative group.
+Whether temperedness can instead be
+characterized by the multiplier
+property itself — alpha smooth with
+alpha S(M) inside S(M) — the work
+asserts provable and neither uses
+nor proves (Q390). (Paper 087,
+Chapter 105.)

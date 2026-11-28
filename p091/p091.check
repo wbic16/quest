@@ -1,0 +1,79 @@
+# House check for Paper 089 (W. Casselman, H. Hecht
+# and D. Milicic, 'Bruhat filtrations and Whittaker
+# vectors for real groups', in The Mathematical
+# Legacy of Harish-Chandra (Baltimore, MD, 1998),
+# Proc. Sympos. Pure Math., vol. 68, Amer. Math.
+# Soc., Providence, RI, 2000, pp. 151-190), against
+# the held text (p091-paper.txt), the citing
+# chapter's held text (p091-citing036.txt) and
+# Paper 083's held text (p091-citing083.txt).
+# Declared before integration.
+# HELD SCOPE: ENTIRE — the published version itself
+# (the proceedings text, (c) 2000 American
+# Mathematical Society), fetched once from the
+# first author's own UBC papers page and extracted
+# whole with pdftotext -layout (139,805 bytes,
+# 2,118 lines). The refs leg yielded all thirty
+# references (numbered bibliography); the frontier
+# tool returned 0 in-queue / 0 probable / 30 new on
+# noisy keys, and the frontier was hand-verified
+# entire against the queue: 3 in-queue, 0 already
+# filed, 27 new.
+# -- Identity: the version of record stamps itself --
+present p091-paper.txt Proceedings of Symposia in Pure Mathematics
+present p091-paper.txt Volume 68, 2000
+present p091-paper.txt Bruhat filtrations and Whittaker vectors for real groups
+present p091-paper.txt William Casselman, Henryk Hecht
+present p091-paper.txt Primary 22E46, Secondary 11F70
+present p091-paper.txt cass@math.ubc.ca
+present p091-paper.txt hecht@math.utah.edu
+present p091-paper.txt milicic@math.utah.edu
+# -- The citing records: Chapter 54's two spends, --
+# -- Paper 083's sentence --
+present p091-citing036.txt gave a direct proof using distributions and the Bruhat and transverse-order filtrations, building on [ CHM00 ]
+present p091-citing036.txt and [ CHM00 , Section 2]
+present p091-citing036.txt Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, 151–190
+present p091-citing083.txt developed the Bruhat filtration for Schwartz sections and tempered distributions and applied it to Whittaker functionals and the holomorphic continuation of Jacquet integrals [8]
+# -- The theorems and the machinery --
+present p091-paper.txt Lemma 2.2
+present p091-paper.txt Lemma 2.6
+present p091-paper.txt Proposition 2.8
+present p091-paper.txt Theorem 3.1
+present p091-paper.txt Theorem 3.4
+present p091-paper.txt Theorem 4.1
+present p091-paper.txt Lemma 4.3
+present p091-paper.txt Proposition 5.4
+present p091-paper.txt Theorem 5.6
+present p091-paper.txt Theorem 5.12
+present p091-paper.txt Proposition 5.13
+present p091-paper.txt Corollary 5.14
+present p091-paper.txt Theorem 6.1
+present p091-paper.txt Theorem 6.2
+present p091-paper.txt Lemma 6.3
+present p091-paper.txt Theorem 7.1
+present p091-paper.txt Theorem 7.2
+present p091-paper.txt Whittaker functor
+present p091-paper.txt Theorem 8.2
+present p091-paper.txt Corollary 8.3
+present p091-paper.txt Theorem 9.1
+present p091-paper.txt Theorem 9.2
+present p091-paper.txt Lemma A.1
+present p091-paper.txt Lemma B.1
+present p091-paper.txt Bruhat filtration of the smooth principal series
+# -- Designed items: the held text's own slips --
+present p091-paper.txt a a local property
+present p091-paper.txt In the eight section
+present p091-paper.txt T a strict morphism if and only if
+present p091-paper.txt closed in W
+present p091-paper.txt which as so far been
+present p091-paper.txt covartiant
+# -- Filing arithmetic (the preregistration's sums) --
+arith 996 + 11 == 1007 tol 0
+arith 2277 + 20 == 2297 tol 0
+arith 340 + 6 == 346 tol 0
+arith 3 + 7 + 20 == 30 tol 0
+arith 457 + 3 == 460 tol 0
+arith 485 + 3 == 488 tol 0
+arith 190 - 151 + 1 == 40 tol 0
+# -- The queue stands preserved --
+jsonl-rows p091-queue.jsonl == 624

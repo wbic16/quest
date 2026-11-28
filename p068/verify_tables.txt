@@ -1,0 +1,38 @@
+PASS grid-14 
+PASS IS-monotone-T1-0.1 
+PASS IS-monotone-T1-0.2 
+PASS IS-monotone-T1-0.5 
+PASS IS-monotone-T2-128 
+PASS IS-monotone-T2-256 
+PASS IS-monotone-T2-1024 
+PASS FID-argmin-T1-0.1 w=0.1 FID=1.55
+PASS FID-argmin-T1-0.2 w=0.1 FID=1.62
+PASS FID-argmin-T1-0.5 w=0.1 FID=1.91
+PASS FID-argmin-T2-128 w=0.4 FID=3.02
+PASS FID-argmin-T2-256 w=0.3 FID=2.43
+PASS FID-argmin-T2-1024 w=0.3 FID=2.43
+FAIL FID-monotone-decreasing-T1-0.1 (prose claim) FID(w=0)=1.8 FID(w=4)=26.22
+FAIL FID-monotone-decreasing-T1-0.2 (prose claim) FID(w=0)=1.8 FID(w=4)=23.84
+FAIL FID-monotone-decreasing-T1-0.5 (prose claim) FID(w=0)=2.21 FID(w=4)=21.48
+FAIL FID-monotone-decreasing-T2-128 (prose claim) FID(w=0)=8.11 FID(w=4)=21.55
+FAIL FID-monotone-decreasing-T2-256 (prose claim) FID(w=0)=7.27 FID(w=4)=21.53
+FAIL FID-monotone-decreasing-T2-1024 (prose claim) FID(w=0)=7.22 FID(w=4)=21.45
+FAIL w0.3-beats-ADMG-T128 FID=3.04 vs 2.97
+PASS w0.3-beats-ADMG-T256 FID=2.43 vs 2.97
+PASS w0.3-beats-ADMG-T1024 FID=2.43 vs 2.97
+PASS w4-beats-BigGANmaxIS-T128 FID=21.55 IS=422.29
+PASS w4-beats-BigGANmaxIS-T256 FID=21.53 IS=421.03
+PASS w4-beats-BigGANmaxIS-T1024 FID=21.45 IS=419.06
+PASS fig6a 
+PASS fig6b 
+PASS fig6c 
+PASS fig7a 
+PASS fig7b 
+PASS fig7c 
+PASS p05-frontier-dominated undominated=[]
+PASS p05-IS-worse-all-cells exceptions=[]
+PASS T256-vs-T1024-close max FID diff 0.21000000000000085 over 14 strengths
+PASS sec3.1-identity worst deviation 2.22e-16 over 2000 draws
+PASS eq6-implicit-classifier-algebra worst 7.11e-15
+
+29/36 PASS

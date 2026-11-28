@@ -1,0 +1,88 @@
+# 89.1.4 — Caveats
+
+The work's most-quoted number
+wears the wrong dataset's name.
+The abstract: 'On the
+MathQA-Python dataset, the largest
+fine-tuned model achieves 83.8
+percent accuracy.' Section 1's
+second contribution repeats the
+assignment. Table 6's MathQA-Python
+fine-tuned cell for the largest
+model is 81.2; the 83.8 is the
+DSL-formatted dataset's cell — as
+Section 7 itself states correctly,
+'our best-performing model (137B
+on the DSL dataset) achieves an
+accuracy of 83.8 percent'. The
+paper thus contradicts itself
+between its front and its body:
+the body and the table agree, and
+the abstract and the introduction
+— the sentences a reader carries
+away — assign the native form's
+score to the translated
+examination (1.2.862), overstating
+it by 2.6 points in the comparison
+the abstract exists to make.
+
+Section 4.2's prose wears a point
+difference as a problem count.
+'Interestingly, the model provided
+with three asserts solved only 3
+extra problems than when provided
+with 1 assert statement.' Table 1
+prints 58.4 percent against 55.2 —
+a difference of 3.2 points over
+the five-hundred-problem test set,
+which is sixteen problems, not
+three. The prose's 3 is the point
+gap rounded, wearing the problem
+count's clothes; the section's
+conclusion, insensitivity, survives
+either way, but a reader quoting
+the sentence understates the
+diet's last step five-fold
+(1.2.863).
+
+Section 6.2's summary does not
+survive its own table. 'There is a
+positive difference between
+fine-tuned and few-shot
+performance only for prompts which
+contain source code but do not
+contain test cases.' Table 5 holds
+three cells with test cases where
+fine-tuning improves — code with
+examples at two test cases, 11.6
+to 12.0; description with examples,
+12.8 to 13.0; examples alone, 10.2
+to 13.0 — and one cell of the
+favoured shape where it declines:
+code with description at two test
+cases, 9.0 to 8.2. The summary is a
+fair reading of the table's centre
+of mass and a false reading of its
+cells; the execution gap's
+fine-tuning moral is narrower than
+its sentence (1.2.867).
+
+Smaller print, recorded. The
+translated examination's size
+cannot be rebuilt from the paper:
+the forty-five percent removed at
+its construction is printed, the
+count it was removed from is not,
+so 23,914 stands as the survivor
+count of an unstated whole
+(1.2.862). Table 4, the failure
+themes, prints categories without
+counts — nothing there is
+checkable, and nothing is claimed
+from it. And the edited
+examination's sixteen-point lift
+(63 to 79) rests on the one
+hundred problems standing in both
+sets — a small room, exactly
+counted, whose size the paper
+states and the reader should keep.

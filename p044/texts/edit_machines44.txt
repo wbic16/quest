@@ -1,0 +1,38 @@
+M1 — the LTO sampler (the work's
+Algorithm 1). States: PROPOSE (N
+trajectories drawn from the reference
+policy and scored by the latent reward
+model, the pool's maximum reward
+recorded); FILTER (candidates drawn
+uniformly from the pool and accepted
+with probability exp((r - r_max)/beta)
+until M stand accepted); ANSWER (the
+answer decoded from an accepted
+trajectory). The gap named for the
+machine: it has no repair state — a
+rejected trajectory is discarded whole,
+never edited or continued; the machine
+can only thin the pool it was given,
+which is the selection ceiling (1.2.609)
+as a machine property. Home: 62.1.2;
+concepts 1.2.600, 1.2.603, 1.2.604.
+[stated]
+
+M2 — the latent correctness probe (the
+work's Sections 3.3 and 5, Appendix D).
+States: SAMPLE (trajectory-answer pairs
+drawn from the base model on training
+problems); LABEL (each trajectory
+labelled by its own answer's
+correctness); FIT (the sequence
+classifier trained by binary
+cross-entropy on trajectory prefixes).
+The gap named for the machine: its
+labels are outcome labels — the probe
+learns whatever in the trajectory
+correlates with the final answer, the
+problem's difficulty included; nothing
+in the machine separates signal about
+the thinking from signal about the
+question (Q210). Home: 62.1.2; concepts
+1.2.601, 1.2.606. [stated]

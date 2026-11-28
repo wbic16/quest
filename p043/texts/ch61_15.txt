@@ -1,0 +1,65 @@
+QUESTIONS OPENED AT THIS CHAPTER.
+Q206: the transfer question — the
+paper's own stated limitation. LOTUS
+bridges the gap on math, where the gold
+chain has a fixed step structure the
+blocks can be pinned to. Does
+step-aligned supervision (1.2.591)
+bridge it where AT's other members
+live — on code, where the gold chain
+would be an execution trace or a
+program's derivation — or on any domain
+whose reasoning has no canonical step
+segmentation to pin blocks against? The
+recipe presupposes the segmentation;
+which domains have one is not known.
+Q207: the dropped dependence's address.
+Parallel chain likelihood (1.2.592)
+drops the chain's internal dependence
+from the loss, and the paper's lens
+stores it in the shared latent
+computation. Can the carried dependence
+be priced — does the gap between the
+PCL and autoregressive NLL floors
+(Appendix E) close as R grows, loop by
+loop, measuring how much joint
+structure each iteration adds — or does
+'carried by the computation' name a
+place the argument keeps what it cannot
+yet show? Q208: the tail past K. Chains
+longer than the block budget fall back
+to autoregressive completion, and as
+step counts grow the fallback eats the
+latency gain the method exists for. Is
+there a composition — blocks over
+blocks, a second latent level — that
+keeps the thought phase sublinear in
+chain length, or is the fixed budget
+the method's ceiling, the padded prefix
+(1.2.590) a workspace that cannot grow
+itself? Q209: the auxiliary routing's
+small-scale failure. LOTUS-aux matches
+the direct routing at 3B and collapses
+at GPT-2 (35.5 against 44.1). Two
+causes are live: the gradient path its
+extra decoder lengthens (the paper's
+own suggestion, from the schedule
+finding, 1.2.596), and the teacher-
+forcing train/inference mismatch the
+direct routing never has. Which is the
+cause — would a free-running-trained
+auxiliary decoder hold at small scale,
+or is the auxiliary path itself what a
+small backbone cannot afford?
+
+NOVELTY BY AUTHOR. Each of the three
+authors carries this filing's
+increments in full: True +1 (the
+house's verified recomputation of the
+paper's printed arithmetic, 61.1.3 —
+one claim carried whole), False +0,
+Unknown +16 (the twelve new concepts
+standing attributed, 1.2.588-1.2.599,
+and the four questions, Q206-Q209),
+Fiction +0. The running vectors stand
+at 1.5.6.

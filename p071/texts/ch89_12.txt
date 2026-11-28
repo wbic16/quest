@@ -1,0 +1,69 @@
+# 89.1.2 — State machines
+
+M1, the sampling-and-filtering
+grading machine: the work's
+Sections 3 and 4. ASSEMBLE each
+problem into a prompt — its
+description and, as the diet
+varies (1.2.863), a stated number
+of its asserts; SAMPLE eighty
+completions at temperature 0.5;
+EXECUTE each against the problem's
+three asserts; COUNT two measures
+— the problems any sample solves,
+and the samples that solve — and
+REPORT both against model size.
+NAMED GAPS: no state chooses the
+temperature or the sample budget —
+both are set outside the machine,
+and Section 4.6 shows the budget's
+best temperature moving with it;
+and no state audits the tests — a
+problem whose asserts are wrong
+grades wrong, silently, the same
+gap the founding sibling's machine
+carries (88.1.2), priced here by
+the work's own challenge tests
+(1.2.864). Home: 89.1.2; concepts
+1.2.854, 1.2.861, 1.2.863.
+[stated]
+
+M2, the dialog repair machine: the
+work's Section 5. PRESENT a
+problem the model has failed, with
+its failed attempt; ACCEPT from a
+human partner a hint of one
+sentence; RESAMPLE under the
+enriched prompt; REPEAT to at most
+four turns, the hint ration fixed
+in advance. NAMED GAPS: no state
+chooses the hint — its content is
+the human's whole contribution and
+the machine cannot request a
+better one, only another; and the
+machine keeps no memory across
+problems, so a misunderstanding
+corrected on one problem is met
+fresh on the next. Home: 89.1.2;
+concepts 1.2.866. [stated]
+
+M3, the execution-prediction
+machine: the work's Section 6.
+PRESENT a ground-truth program —
+with, as the configuration varies,
+its description, its example test
+cases, both or neither — and a
+test input; PREDICT the program's
+output on that input; SCORE the
+prediction by exact match against
+the true execution. NAMED GAP: the
+machine's score cannot say how the
+prediction was reached — the
+work's own table shows the
+examples outscoring the code
+(1.2.867), so a high score may
+certify pattern-matching where it
+appears to certify simulation, and
+no state in the machine separates
+the two. Home: 89.1.2; concepts
+1.2.867. [stated]

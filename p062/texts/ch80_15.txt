@@ -1,0 +1,105 @@
+# 80.1.5 — Open questions, novelty
+
+Q283, THE STUB QUESTION. The
+reference classifier-free guidance
+taxes is supposed to be the model
+with its conditioning removed —
+but the paper's benchmark
+implementation seeds the
+unconditional branch with the
+prompt's last token (1.2.803), so
+the taxed distribution is a
+one-token-conditioned stub of the
+prompt, not its absence. How much
+of the measured guidance is
+contrast against the prompt-free
+model, and how much against the
+stub? The seed is an implementation
+economy, chosen for the KV cache;
+whether the device's gains survive
+a truly empty reference — or partly
+are the stub's own contribution —
+is nowhere measured.
+
+Q284, THE EXCHANGE QUESTION. The
+doubling exchange (1.2.804) splits
+its nine tasks five indistinguishable,
+two for guidance, two for size.
+What property of a task settles its
+side? The split invites a reading —
+guidance wins where the task is
+bound by adherence to the prompt,
+size wins where it is bound by
+knowledge the prompt cannot supply
+(TriviaQA, the size-favoured task,
+is also the grid's net-negative for
+guidance, 80.1.4) — but nine tasks
+cannot carry the law. Does the
+reading survive a wider task set,
+and can a task's side be predicted
+before either doubling is spent?
+
+Q285, THE TAIL QUESTION. Guidance
+zeroes some tasks' small nonzero
+success rates outright (1.2.806):
+the tail where rare correct samples
+live is spent buying the head. Is
+the tail recoverable — by mixing
+guided and unguided samples, by
+annealing γ across the sample
+budget, by guiding the first tokens
+only — or is the zeroing the same
+fact as the sharpening, so that any
+recovery returns the head's gains
+with it? The paper reports the
+inversion between pass@1 and
+pass@100 and leaves the recovery
+unasked.
+
+Q286, THE AMPLIFIED-INSTRUCTION
+QUESTION. The paper's own
+limitations name the shadow: a
+device that amplifies adherence to
+a prompt amplifies adherence to any
+part of it, including instructions
+injected by a third party or set
+against the deployment's alignment —
+and the authors advocate standard
+risk benchmarks for the failure
+without running one. Does guidance
+multiply an injected instruction's
+success by the same factor it
+multiplies a benign instruction's
+adherence — is γ a volume knob on
+the whole prompt, the malicious
+part included — or does the
+amplification discriminate in ways
+the adherence numbers would show?
+The contrast line's trust question
+(Q279) asks the sibling question of
+context; this one asks it of the
+instruction itself.
+
+NOVELTY BY AUTHOR — Guillaume
+Sanchez: True +1 (the house check,
+80.1.3), False +0, Unknown +12 (the
+eight concepts 1.2.800-1.2.807, and
+Q283-Q286), Fiction +0.
+NOVELTY BY AUTHOR — Honglu Fan:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Alexander
+Spangher: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Elad Levi:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Pawan Sasanka
+Ammanamanchi: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Stella
+Biderman: True +1, False +0,
+Unknown +12, Fiction +0.
+All six authors are new to the book
+and their vectors are drawn fresh
+at 1.5.6 (80.1.6).

@@ -1,0 +1,59 @@
+# House check for Paper 083 (Junyan Xiao, 'Equivariant
+# extension of I_N-finite tempered distributions on real
+# flag varieties', arXiv:2611.27202v1), against the held
+# text (p084-paper.txt) and the citing chapter's held
+# text (p084-citing036.txt). Declared before integration.
+# HELD SCOPE: ENTIRE — the arXiv HTML of the version of
+# record (v1, submitted 2026-11-20), fetched once and
+# extracted whole (132,762 bytes, 1,847 lines). The refs
+# leg WORKED on the numbered bibliography (16 references,
+# no fallback needed); the frontier was then
+# hand-verified entire against the queue — the tool's
+# own classification (1 probable, 15 new) corrected to
+# 6 in-queue, 2 already filed, 8 new.
+# -- Identity: the version of record stamps itself --
+present p084-paper.txt arXiv:2611.27202v1 [math.RT] 20 Nov 2026
+present p084-paper.txt Equivariant extension of $I_{N}$ -finite tempered distributions on real flag varieties
+present p084-paper.txt Junyan Xiao
+present p084-paper.txt School of Mathematical Sciences, Peking University
+present p084-paper.txt jyxiao25@stu.pku.edu.cn
+present p084-paper.txt Primary 22E45; Secondary 46F05, 14P20
+# -- The citing record: Chapter 54 spends this work --
+present p084-citing036.txt arXiv:2611.25367v1 [math.RT] 19 Nov 2026
+present p084-citing036.txt is given in [ Xiao26 ]
+present p084-citing036.txt manuscript, 2026
+# -- The theorems and the machinery --
+present p084-paper.txt Theorem A
+present p084-paper.txt Theorem B
+present p084-paper.txt Theorem C
+present p084-paper.txt contravariantly exact
+present p084-paper.txt Proposition 3.7 (local normal decomposition)
+present p084-paper.txt Lemma 3.8 (preservation of $I_{N}$ -finiteness)
+present p084-paper.txt Theorem 3.9
+present p084-paper.txt Proposition 4.2
+present p084-paper.txt Theorem 5.1
+present p084-paper.txt Lemma 5.7
+present p084-paper.txt Theorem 6.1 (Mellin continuation with Nash coefficients)
+present p084-paper.txt locally finite union of proper affine hyperplanes
+present p084-paper.txt Definition 6.5 (local regularized pairing)
+present p084-paper.txt Theorem 7.5
+present p084-paper.txt Proposition 8.2
+present p084-paper.txt Proposition 9.1
+present p084-paper.txt polynomial densities
+present p084-paper.txt normal presentation
+present p084-paper.txt Kollár
+# -- The work's own disclosure --
+present p084-paper.txt GPT-6 Astra
+present p084-paper.txt takes full responsibility for the mathematical content
+# -- Designed items: the held text's own slips --
+present p084-paper.txt temperd distributions
+present p084-paper.txt scalar integrals above gives
+present p084-paper.txt into sequence of basis ordered by
+# -- Filing arithmetic (the preregistration's sums) --
+arith 938 + 8 == 946 tol 0
+arith 2165 + 17 == 2182 tol 0
+arith 311 + 4 == 315 tol 0
+arith 6 + 2 + 8 == 16 tol 0
+arith 448 + 1 == 449 tol 0
+# -- The queue stands preserved --
+jsonl-rows p084-queue.jsonl == 624

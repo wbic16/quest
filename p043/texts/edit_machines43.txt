@@ -1,0 +1,39 @@
+CHAPTER 61 (Paper 043 — LOTUS)
+
+M1 — the looped latent computation (the
+work's Section 3.2 and Figure 2).
+States: PREFIX (the question encoded
+once; its KV cache C_pre frozen for the
+run); ITERATE (the latent grid refined
+by the input-injected recurrence,
+t = 1..R, every iteration attending to
+the frozen cache); READOUT (the
+post-loop states tapped twice — by the
+step loss through the LM head, and
+inserted at the latent rows of the
+final forward the answer loss scores).
+The gap named for the machine: its
+READOUT is the machine's only window on
+its own trajectory — at inference the
+tap is removed and nothing in the run
+can tell whether the latents held the
+chain; the legibility the work measures
+(1.2.597) is an analysis-time property,
+not a run-time guard. Home: 61.1.2;
+concepts 1.2.590, 1.2.594. [stated]
+
+M2 — the staged latent curriculum (the
+work's Appendix D). States: STAGE (at
+epoch e, the first K_e CoT steps stand
+as latent blocks and the rest remain
+visible tokens, the loop depth coupled
+to the width at R_e = r * K_e);
+SATURATE (K_e = K and R = 6, the full
+latent machine). The gap named for the
+machine: its staging is open-loop — the
+schedule advances by epoch count, not
+by any measure of the latents'
+readiness; a step is made latent when
+the calendar says so, ready or not.
+Home: 61.1.2; concepts 1.2.590, 1.2.591.
+[stated]

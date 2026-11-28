@@ -1,0 +1,57 @@
+# Paper 076 house check — declarations over the held text and its
+# extracted tables. Designed negatives: (1) Table 2's printed
+# delta row gives the one-attractor gap as -0.008; the row's own
+# cells derive -0.010 (0.969 against the best previous 0.979),
+# declared below -- the other five deltas recompute exact.
+# (2) Section 3.5's sentence sends Tables 5 and 6 to "the program
+# evaluation and memorization tasks, respectively"; the tables'
+# own captions stand the other way (Table 5 Memorization,
+# Table 6 Program Evaluation) -- carried by the hand check.
+# Tables arm gaps (backlog #5): Table 1's halting row values,
+# Table 3 entire, Tables 5/6's UT rows and Table 7's 28.9 were
+# dropped or emptied by the extraction and are read against the
+# held text by the hand check (verify_tables.py).
+tables-count paper.html.tables.json 6 == 11
+tables-count paper.html.tables.json 7 == 11
+tables-count paper.html.tables.json 8 == 6
+tables-count paper.html.tables.json 9 == 5
+tables-count paper.html.tables.json 10 == 5
+tables-count paper.html.tables.json 11 == 5
+tables-count paper.html.tables.json 15 == 25
+tables-count paper.html.tables.json 16 == 24
+tables-contains paper.html.tables.json 6 0.23 (0/20)
+tables-contains paper.html.tables.json 6 8.50 (8/20)
+tables-contains paper.html.tables.json 7 0.992
+tables-contains paper.html.tables.json 7 -0.008
+tables-contains paper.html.tables.json 8 0.91
+tables-contains paper.html.tables.json 11 28.4
+tables-contains paper.html.tables.json 15 4.55
+tables-contains paper.html.tables.json 15 7.78
+arith 28.9 - 28.0 == 0.9 tol 0.001
+arith 28.9 - 28.4 == 0.5 tol 0.001
+arith 0.994 - 0.994 == 0 tol 0.001
+arith 0.969 - 0.979 == -0.01 tol 0.001
+arith 0.967 - 0.965 == 0.002 tol 0.001
+arith 0.944 - 0.935 == 0.009 tol 0.001
+arith 0.932 - 0.916 == 0.016 tol 0.001
+arith 0.907 - 0.880 == 0.027 tol 0.001
+arith 0.4 + 0.4 + 0.6 + 2.8 == 4.2 tol 0.001
+ratio 4.2 / 20 == 0.21 tol 0.001
+arith 1.2 + 1.2 + 0.2 + 3.1 == 5.7 tol 0.001
+ratio 5.7 / 20 == 0.285 tol 0.001
+arith 3.7 + 5.8 + 32.0 + 47.1 + 2.4 == 91.0 tol 0.001
+ratio 91.0 / 20 == 4.55 tol 0.001
+arith 0.5 + 5.4 + 0.5 + 0.5 + 3.2 + 1.6 + 0.2 + 0.4 + 0.1 + 0.6 + 3.8 + 5.9 + 15.4 + 42.9 + 4.1 + 68.2 + 2.4 == 155.7 tol 0.001
+ratio 155.7 / 20 == 7.785 tol 0.001
+present paper.txt 0.21 (0/20)
+present paper.txt 4.55 (3/20)
+present paper.txt 7.78 (5/20)
+present paper.txt 28.9
+present paper.txt a 0.9 BLEU improvement over Transformers on the WMT14 En-De dataset
+present paper.txt train the models on sequences of length 40 and evaluated on sequences of length 400
+present paper.txt if we limited the recurrent steps to one, it would be a Transformer
+present paper.txt dynamic halting may act as a useful regularizer
+present paper.txt the program evaluation and memorization tasks, respectively
+present paper.txt adjusts the number of processing steps with the number of supporting facts required
+present paper.txt without ACT improves by 0.9 BLEU over a Transformer and 0.5 BLEU over a Weighted Transformer
+present paper.txt under certain assumptions UTs can be shown to be Turing-complete

@@ -1,0 +1,115 @@
+# 93.1.5 — Open questions, novelty
+
+Q335, THE TEN PROBLEMS. The work
+divides DPR's original training
+set, stated at 1,332 problems,
+into a training split of 1,200
+and a development split of 122 —
+which sum to 1,322 (93.1.3). Ten
+problems are unaccounted in
+print: a third portion unstated,
+a rounding in the stated total,
+a transcription? The work does
+not say, and the transfer
+results of its fifth section are
+computed over the divided set.
+
+Q336, THE RESIDUE QUESTION. The
+filter removes 31,690 problems
+as too biased to examine with,
+and the work releases them as
+training data (1.2.892); the
+headline models train on the
+union, and the work's ninth
+footnote reports chance-level
+performance from the debiased
+training set alone. What does
+the kept 9,248 teach, that its
+own baselines cannot rise off
+chance on it — and is the
+table's difficulty then a
+property of its test split only,
+its training split a resource
+whose value arrives only when
+the discards are readmitted?
+
+Q337, THE EXTRAPOLATION
+QUESTION. Human-level performance
+is placed at 'over 118K training
+instances', from a development
+learning curve whose largest
+trained size is 40,938 and whose
+last quadrupling bought 4.4
+points (74.7 to 79.1). What
+functional form carries the
+extension across the remaining
+14.9 points, and does the curve
+the work prints support it — or
+does the figure assume a regime
+the printed points have already
+left?
+
+Q338, THE BROKEN-TWIN QUESTION.
+About a third of the debiased
+questions stand without their
+twin, the filter having removed
+one member and shipped the other
+(1.2.891). Do singletons price
+differently from intact twins —
+easier, their surviving member
+being the one the embeddings
+could not read, or harder,
+stripped of the pairing that
+made the item fair? And is a
+singleton, its flip never
+shipped, still a Winograd schema
+in the challenge's own sense?
+The work prints no per-class
+split.
+
+Q339, THE TRANSFER QUESTION. The
+work's own closing question,
+filed as it left it: the
+transfer gains on five
+neighbouring benchmarks may
+measure those benchmarks' biases
+as readily as this resource's
+knowledge (1.2.893) — 'we leave
+it as a future research question
+to further investigate how much
+of our improvements are due to
+dataset biases of the existing
+benchmarks as opposed to true
+strides in improving commonsense
+intelligence.' The book files it
+open on the work's own
+authority.
+
+NOVELTY BY AUTHOR — Keisuke
+Sakaguchi: True +1 (the house
+check, 93.1.3), False +0,
+Unknown +12 (the seven concepts
+1.2.889-1.2.895, and Q335-Q339),
+Fiction +0.
+NOVELTY BY AUTHOR — Ronan Le
+Bras: True +1, False +0, Unknown
++12, Fiction +0.
+NOVELTY BY AUTHOR — Chandra
+Bhagavatula: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Yejin Choi:
+True +1, False +0, Unknown +12,
+Fiction +0.
+One held concept is revised by
+this filing (1.2.884, the
+adversarial filter, founded here
+as AfLite); the revision is
+counted in the Novelty Index at
+half weight and adds no author's
+Unknown, the concept already
+standing. Sakaguchi and
+Bhagavatula are new to the book;
+Le Bras and Choi return from
+Paper 074, and their vectors are
+drawn in this chapter's
+researchers entry (93.1.6).

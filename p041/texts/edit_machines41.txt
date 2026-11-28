@@ -1,0 +1,42 @@
+CHAPTER 59 (Paper 041 — Ephyra)
+
+M1 — the property run (the library's
+composed runner; the work's blog and
+paper, Sections 1-3). States: GENERATE
+(an input drawn from the generator);
+EXECUTE (the property checked against
+the system under test); SHRINK (on
+violation, the input reduced to its
+minimal reproducer); RECORD (the failure
+remembered by seed in the regression
+file, replayed first on the next run).
+The gap named for the machine: its
+verdict is exactly as sound as the
+property and the reading of the inputs —
+a wrong property blesses wrong code, and
+the machine cannot tell a defect of the
+system from a defect of its own oracle;
+the QED find (1.2.572) is a checker whose
+reading of constants was itself the
+fault. Home: 59.1.2; concepts 1.2.561,
+1.2.566. [stated]
+
+M2 — the generator-optimization loop
+(the work's blog and paper, Sections 2.3
+and 4). States: WRITE (a generator
+authored, by the engineer or by the
+agent from a short description); MEASURE
+(code coverage and input statistics
+collected from the executions); REWRITE
+(the generator changed against the
+measurements — a feature added to its
+vocabulary, a weighting moved); RE-RUN.
+Steering is the engineer's in the open
+loop and the agent's own in the closed
+loop. The gap named for the machine, by
+the work itself: reward hacking
+(1.2.573) — the loop climbs the metric
+it is steered by, and nothing inside the
+loop prices the testing power the metric
+stands for. Home: 59.1.2; concepts
+1.2.562, 1.2.564, 1.2.574. [stated]

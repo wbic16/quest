@@ -1,0 +1,60 @@
+PASS T1 best is LTO on GSM8K :: best=LTO-LRM 0.385
+PASS T1 best baseline on GSM8K is WMV-LRM
+     LTO-Base GSM8K: +0.059 (18.1% rel)
+PASS T1 best is LTO on GSM-Symbolic :: best=LTO-LRM 0.305
+PASS T1 best baseline on GSM-Symbolic is WMV-LRM
+     LTO-Base GSM-Symbolic: +0.040 (15.1% rel)
+PASS T1 best is LTO on SVAMP :: best=LTO-LRM 0.538
+PASS T1 best baseline on SVAMP is WMV-LRM
+     LTO-Base SVAMP: +0.021 (4.1% rel)
+PASS T1 best is LTO on CommonsenseQA :: best=LTO-LRM 0.517
+PASS T1 best baseline on CommonsenseQA is WMV-LRM
+     LTO-Base CommonsenseQA: +0.017 (3.4% rel)
+PASS T1 best is LTO on MBPP :: best=LTO-LRM 0.299
+PASS T1 best baseline on MBPP is WMV-LRM
+     LTO-Base MBPP: +0.021 (7.6% rel)
+PASS T2 LTO best OLMo-7B/GSM8K
+PASS T2 LTO best OLMo-7B/GSM-Symbolic
+PASS T2 LTO best OLMo-7B/SVAMP
+PASS T2 LTO best OLMo-7B/CommonsenseQA
+PASS T2 LTO best OLMo-7B/MBPP
+PASS T2 LTO best Llama-2-7B/GSM8K
+PASS T2 LTO best Llama-2-7B/GSM-Symbolic
+PASS T2 LTO best Llama-2-7B/SVAMP
+PASS T2 LTO best Llama-2-7B/CommonsenseQA
+PASS T2 LTO best Llama-2-7B/MBPP
+PASS T2 LTO best Llama-2-13B/GSM8K
+PASS T2 LTO best Llama-2-13B/GSM-Symbolic
+PASS T2 LTO best Llama-2-13B/SVAMP
+PASS T2 LTO best Llama-2-13B/CommonsenseQA
+PASS T2 LTO best Llama-2-13B/MBPP
+PASS T2 LTO best Mistral-7B/GSM8K
+PASS T2 LTO best Mistral-7B/GSM-Symbolic
+PASS T2 LTO best Mistral-7B/SVAMP
+PASS T2 LTO best Mistral-7B/CommonsenseQA
+PASS T2 LTO best Mistral-7B/MBPP
+     max relative gain over base: 103.2% at OLMo-7B/GSM8K
+PASS S6.2 'up to 103%' claim :: max=103.23%
+PASS A3 32-step Base == T1 Base
+PASS A3 32-step MV == T1 MV
+     A3 32-step LTO vs T1 LTO: [-0.007, -0.002, 0.001, 0.003, -0.004] (differs; A3 protocol trains the LRM on mixed-step trajectories)
+PASS G.4 16-step split sums to 1000
+PASS G.4 16-step bound (437+136)/1000=0.573
+PASS G.4 24-step split sums to 1000
+PASS G.4 24-step bound from split (468+86)/1000=0.554
+FAIL G.4 24-step printed formula (468+85)/1000=0.554 :: printed formula gives 0.553
+PASS G.4 32-step split sums to 1000
+PASS G.4 32-step bound (486+60)/1000=0.546
+FAIL MBPP train count consistent (F.1 374 vs F.2 373) :: F.1 says 374 training problems; F.2 says 'only 373 training problems'
+     A5 ratio GSM8K: 520x
+PASS A5 ratio >= 50x on GSM8K
+     A5 ratio GSM-Symbolic: 566x
+PASS A5 ratio >= 50x on GSM-Symbolic
+     A5 ratio SVAMP: 80x
+PASS A5 ratio >= 50x on SVAMP
+     A5 ratio CommonsenseQA: 97x
+PASS A5 ratio >= 50x on CommonsenseQA
+     A5 ratio MBPP: 268x
+PASS A5 ratio >= 50x on MBPP
+
+FAILS: 2 ['G.4 24-step printed formula (468+85)/1000=0.554', 'MBPP train count consistent (F.1 374 vs F.2 373)']

@@ -1,0 +1,28 @@
+Paper 079's machines (Chapter
+97): the Parcae forward machine
+(a normalized prelude output
+injected into a spectrally
+constrained loop, its transition
+discretized from a negative
+diagonal); the per-sequence
+depth-sampling machine (a depth
+drawn per sequence, the batch
+run to its maximum, staggered
+lead-ins holding the late
+sequences still); the faithful
+truncated sampler (the total
+depth drawn from the law at its
+full mean, the backward window
+falling out of the draw); the
+isoFLOP frontier machine
+(budgets swept over mean
+recurrence, parabolic minima
+read per budget, power laws and
+the parametric form fitted over
+the minima); the unified-fit
+machine (saturating exponentials
+fitted per test-time curve,
+floors read against the trained
+depths, the unified law fitted
+jointly and validated on
+held-out models).

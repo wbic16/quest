@@ -1,0 +1,34 @@
+Concept: the truncated Hermite
+expansion of the exceedance
+indicators — the paper's key
+instrument. The exceedance
+indicator 1{X > z} of a standard
+normal expands in the
+probabilists' Hermite polynomials
+with coefficients c_k(z) =
+φ(z)He_{k-1}(z)/k! (Lemma 4); the
+two-sided indicator keeps only
+the even orders. The expansion is
+truncated at a chosen order k*:
+the low orders k < k* are split
+off and priced apart (their total
+price is the paper's Λ), and the
+tail k ≥ k* is carried as the
+remainder Q_i(w) of each centered
+exceedance count. The truncation
+is what makes the proof's two
+regimes possible: the finitely
+many low orders are few enough to
+control exactly, and the tail's
+covariances carry the factor
+|r|^{k*}, small enough across the
+many weakly correlated pairs to
+sum without inflating in m
+(1.2.1199). The exceedance
+covariance itself is summed by
+the same series: R(r,z) =
+φ(z)² Σ_k He_{k-1}(z)² r^k / k!,
+with Plackett's integral as its
+closed form. Source: Paper 107,
+§§2.2, 4.2-4.3 (Lemmas 4-6,
+Proposition 1). NEW in Paper 107.

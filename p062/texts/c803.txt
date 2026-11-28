@@ -1,0 +1,23 @@
+# 1.2.803 — the dropped prefix
+
+How an autoregressive language model
+supplies classifier-free guidance's
+unconditional branch (1.2.800)
+without any training: the conditioning
+is a prefix, and a finite context
+window makes a prefix a removable
+segment — drop it, and the same
+model runs unconditioned. Diffusion
+models must be trained with
+conditioning dropout to own the same
+branch; the language model owns it
+by construction, which is why the
+paper can report the device working
+out of the box. In the paper's
+benchmark implementation the branch
+is not even empty: it is seeded with
+the prompt's last token, for KV-cache
+efficiency — so the reference the
+contrast taxes is a one-token stub
+of the prompt, not its absence
+(Q283). (Paper 062, Chapter 80.)

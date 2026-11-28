@@ -1,0 +1,36 @@
+PASS T1 avg LLaDA Base :: cells mean 29.043 vs printed 29.0
+PASS T1 avg LLaDA CoT SFT :: cells mean 35.829 vs printed 35.8
+PASS T1 avg Sol-Only SFT :: cells mean 12.200 vs printed 12.2
+PASS T1 avg CoT SFT :: cells mean 40.443 vs printed 40.4
+PASS T1 avg iCoT :: cells mean 31.857 vs printed 31.8
+PASS T1 avg Pause Token :: cells mean 34.286 vs printed 34.2
+PASS T1 avg Coconut :: cells mean 31.900 vs printed 31.9
+PASS T1 avg Discrete Latent :: cells mean 40.829 vs printed 40.8
+PASS T1 avg LaDiR :: cells mean 41.786 vs printed 41.8
+FAIL T1 avg w/o Stage 2 :: cells mean 27.971 vs printed 32.6
+PASS T1 LaDiR best average
+     LaDiR over best prior latent (Discrete Latent 40.8): +1.0 points, +2.45% relative
+FAIL S4.1 '2%' as points :: points reading gives 1.0
+PASS S4.1 '2%' as relative :: relative reading gives 2.45%
+PASS S4.1 stage-2 improves all benchmarks (cells)
+PASS S4.2 CD-4 P@1 '>25 points over LLaMA SFT' :: 29.9
+PASS S4.2 CD-4 P@1 '>20 points over LLaDA SFT' :: 25.4
+PASS S4.2 CD-4 best P@100
+FAIL S4.2 CD-4 diversity 'over two points higher than any baseline' :: LaDiR 7.3 vs best baseline 5.4 = +1.9
+PASS S4.2 CD-5 P@1 'nearly 30 points' over LLaMA SFT :: 29.6
+PASS S4.2 CD-5 P@100 'over 30 points' over LLaMA SFT :: 59.8
+PASS S4.2 CD-5 highest diversity
+PASS T2 CD-5 P@1: MGDM (task-specific) above LaDiR, AR claim unaffected
+     abstract gains vs LLaMA 8B SFT: P@1 29.9/29.6, P@100 31.1/59.8
+     abstract gains vs Dream 7B Base: P@1 60.6/34.3, P@100 71.7/64.9
+FAIL Abstract '>30 both' vs LLaMA SFT (same backbone) :: P@1 gains are +29.9 and +29.6
+PASS Abstract '>30 both' vs Dream 7B Base
+FAIL S4.4 prose totals consistent (9.8 at 50 steps >= 16.5 implied at 30) :: printed totals: +11.7 at 10, +16.5 implied at 30, +9.8 total at 50
+PASS T4 objectives monotone, flow matching best
+     T4 flow-matching 73.5 vs T2 LaDiR CD-4 P@1 76.6 (ablation config not claimed identical)
+PASS T3 ground-truth line arithmetically exact
+     trace equations arithmetically wrong: [('t=0.7', '54-25=28')]
+PASS T3 final decode equals ground truth
+PASS T3 exactly one wrong equation in the trace (the model's own mid-refinement error) :: [('t=0.7', '54-25=28')]
+
+FAILS: 5 ['T1 avg w/o Stage 2', "S4.1 '2%' as points", "S4.2 CD-4 diversity 'over two points higher than any baseline'", "Abstract '>30 both' vs LLaMA SFT (same backbone)", 'S4.4 prose totals consistent (9.8 at 50 steps >= 16.5 implied at 30)']

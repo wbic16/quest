@@ -1,0 +1,25 @@
+Concept: direct state construction. A
+generation strategy that builds the
+system under test's valid states
+directly — here, valid random SQLite
+files constructed from scratch — and
+then generates interactions against the
+constructed state, instead of reaching
+states by interacting from an empty
+start. The reachable-state gap is the
+point: sequences of ordinary operations
+concentrate on the states ordinary use
+produces, and the faults that live in
+unvisited layouts — a two-level index
+b-tree whose divider is a minimal cell,
+in the found case — wait for a state no
+interaction path assembles. The strategy
+is the generator-side form of synthesis
+against a validity predicate (1.2.565):
+the predicate says what a valid state
+is; construction samples the whole of
+that space, not the path-connected part.
+Recorded in the finder's own words on
+the upstream thread. Source: Paper 041
+(the SQLite forum thread; companion
+paper, Sections 2.1 and 4.1).

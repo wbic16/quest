@@ -1,0 +1,757 @@
+===== 1.2.1107 (851 chars) =====
+Concept: Cola DLM — the continuous
+latent diffusion language model of
+Paper 102: a hierarchical
+latent-variable language model in
+which a Text VAE (1.2.1109) learns
+a stable mapping between text and
+a continuous latent, a block-causal
+DiT learns a flow prior over that
+latent (1.2.1110), and a conditional
+decoder realizes text from sampled
+latents. The generative model is
+the factorization p(x, z_0) =
+p_theta(x | z_0) p_psi(z_0) (3.1);
+the encoder is inference machinery
+only, not part of the generative
+model. Its diffusion path performs
+latent prior transport (1.2.1108),
+never token-level observation
+recovery — the paper's founding
+distinction, drawn against AR,
+LLaDA and Plaid in one table
+(1.2.1111). Trained at roughly 2B
+parameters (0.5B VAE, 1.8B DiT)
+against strictly matched AR and
+LLaDA baselines. Source: Paper
+102. NEW in Paper 102.
+
+===== 1.2.1108 (822 chars) =====
+Concept: latent prior transport —
+Paper 102's central distinction:
+a diffusion or flow path whose
+work is to transport a latent
+PRIOR — carrying a base Gaussian
+to the learned distribution of a
+semantic latent variable — rather
+than to recover an observation.
+In Cola DLM the path runs
+z_1 ~ N(0, I) to z_0 under the
+learned vector field (3.2), and
+text is then drawn from the
+conditional decoder; at no point
+does the path denoise a corrupted
+text or a token-aligned code.
+Filed against the two recovery
+shapes the paper names: LLaDA's
+discrete observation recovery and
+Plaid's continuous token-aligned
+observation recovery — same
+machinery family, different object
+transported. The distinction is
+what lets the latent carry global
+semantics while the decoder owns
+local realization. Source: Paper
+102. NEW in Paper 102.
+
+===== 1.2.1109 (802 chars) =====
+Concept: the Text VAE — Paper
+102's first stage: a strictly
+causal variational autoencoder
+that learns the stable
+text-to-latent mapping Cola DLM's
+prior will model. Its objective
+(3.16) sums reconstruction, a
+KL pull toward a base prior, and
+a BERT-style masking loss that
+keeps the encoder from collapsing
+semantically while the decoder
+memorizes surface text; in the
+experiments it does not compress
+sequence length (patch size 1;
+compression is weighed separately
+at 1.2.1119). Causality in both
+encoder and decoder prevents
+information leakage and permits
+streaming generation. The stage's
+product is not the generative
+prior — it is the stabilized
+interface the prior is learned
+over, and its smoothness is a
+measured design axis (the VAE
+logSNR of Table 3). Source: Paper
+102. NEW in Paper 102.
+
+===== 1.2.1110 (814 chars) =====
+Concept: the block-causal latent
+prior — Paper 102's prior
+factorization: the latent sequence
+is split into blocks and the prior
+factorizes block-causally,
+p_psi(z_0) = p(z_0^(1)) prod_b
+p(z_0^(b) | z_0^(<b)) (3.3), so
+dependence across blocks is causal
+while formation within a block is
+parallel. A DiT parameterizes the
+vector field; its visible set for
+block b is the stop-gradient clean
+history plus the current noisy
+block (3.17), enforcing
+bidirectional attention inside the
+block and causal dependence across
+blocks. The field is learned by
+conditional flow matching (3.7) —
+flow matching stands as the prior's
+solver, not the model's definition
+— inside a stage-2 objective that
+keeps the VAE trainable under a
+reference-encoder KL that
+suppresses latent drift (3.18).
+Source: Paper 102. NEW in Paper
+102.
+
+===== 1.2.1111 (874 chars) =====
+Concept: the unified Markov-path
+view — Paper 102's comparison
+frame (Section 3.3.1, Table 1):
+every process-based text model is
+written as one outer form, an
+integral over a stochastic path
+(3.22), and the models are told
+apart by the path's STATE SPACE
+and its SEMANTIC ROLE. A path over
+text or near-lossless text-aligned
+representations is an observation
+path; a path used only to generate
+a latent prior is a prior path.
+Under the frame: AR's path is the
+prefix expansion itself; LLaDA's
+is a discrete corruption-recovery
+trajectory; Plaid's is a continuous
+token-aligned recovery trajectory;
+Cola DLM's is a prior-transport
+path over compressed latent
+sequences, the only one of the
+four with an explicit latent
+variable. The frame's claim: the
+common outer form determines
+nothing — the nature of a model is
+where its path lives. Source:
+Paper 102. NEW in Paper 102.
+
+===== 1.2.1112 (872 chars) =====
+Concept: the ELBO decomposition —
+Paper 102's reading of its own
+training bound (3.5): the expected
+ELBO of a hierarchical latent model
+splits into three named terms —
+expected reconstruction under the
+encoder's joint, minus the mutual
+information I_q(X; Z_0) the latent
+carries about the text, minus the
+KL from the aggregated posterior
+to the learned prior. Text
+modeling thereby separates into
+conditional reconstruction,
+information compression, and prior
+matching, each term a distinct
+job with a distinct owner: the
+decoder, the bottleneck, the flow
+prior. When encoder and decoder
+are fixed, prior learning reduces
+to minimizing that KL (3.6) — the
+form in which the paper states
+what its DiT is actually fitting.
+The same decomposition, restated
+for the joint text-image state,
+carries the multimodal extension
+of Section 5.5. Source: Paper 102.
+NEW in Paper 102.
+
+===== 1.2.1113 (801 chars) =====
+Concept: the total statistical
+burden — Paper 102's unified
+criterion (Section 3.3.2,
+Proposition 3.1): a latent model
+pays two costs, its family
+approximation error E(M) — the
+best KL from the data distribution
+to any member of the family — and
+its variational inference gap
+G_infer, the expected KL from the
+encoder to the model's true
+posterior. The burden is their
+sum, R = E(M_ColaDLM) +
+inf G_infer (3.31), and at the
+population level the latent model
+outperforms a comparison model if
+and only if its burden is smaller
+(3.32) — against AR, whose risk is
+its approximation error alone.
+The criterion is stated as a
+tautology-grade yardstick: it
+prices the latent bottleneck's
+extra term openly instead of
+letting the factorization's
+elegance argue for free. Source:
+Paper 102. NEW in Paper 102.
+
+===== 1.2.1114 (901 chars) =====
+Concept: the three governing
+curves — Paper 102's applicability
+boundary (3.35): a latent diffusion
+language model is advantageous
+exactly when three curves behave —
+the representation rate-distortion
+curve D(R) (3.33) is already small
+at low rate R, meaning the data
+admits a low-rate informative
+global representation; the family
+approximation error decreases; and
+the inference gap stays
+controllable. Behind the first
+curve stands the
+structured-generation assumption
+(3.34): a global variable G with
+H(X | G) far below H(X) and
+dimension far below the text's
+embedding dimension. The boundary
+is the paper's own honesty device:
+continuity and diffusion guarantee
+nothing — the benefit exists only
+where text actually has
+low-dimensional global semantics
+under high-dimensional local
+realization. Whether D(R) for
+text is measured anywhere stands
+open (Q463). Source: Paper 102.
+NEW in Paper 102.
+
+===== 1.2.1115 (883 chars) =====
+Concept: the likelihood-generation
+gap — Paper 102's Section 5.1
+finding: for a latent diffusion
+language model, likelihood-derived
+perplexity and generation quality
+measure two different smoothnesses
+and need not move together.
+Generation quality tracks the
+SEMANTIC smoothness of the latent
+space; perplexity tracks the
+smoothness of the latent
+PROBABILITY space, which the VAE
+logSNR shapes. Lower logSNR flattens
+the local density landscape and
+improves pointwise likelihood while
+blurring local semantic structure
+toward generic continuations;
+Table 4 shows the split at token
+level — direct training with much
+worse PPL sometimes preserving the
+semantically right token. The
+paper's consequence, filed as its
+own claim: generation-oriented
+evaluation and scaling trends are
+the informative measures for this
+model class, likelihood is not.
+Source: Paper 102. NEW in Paper
+102.
+
+===== 1.2.1116 (860 chars) =====
+Concept: joint latent evolution —
+Paper 102's RQ2 answer (Section
+4.3): the latent space of a latent
+diffusion language model should
+EVOLVE with its prior model,
+continuously and at full update
+strength, from a stable pretrained
+initialization — neither frozen
+nor trained from scratch. Five
+strategies compared at matched
+compute: a fixed pretrained VAE
+saturates early; joint training
+from scratch is worst throughout
+(its latent space collapses, only
+partly relieved by dimension);
+weak joint updates (0.01x) and
+interval freezing both land
+between. The winning shape, Joint
+DiT x1, starts from the pretrained
+VAE and co-adapts it with the DiT
+under a reference-encoder leash.
+Filed with its condition: the
+benefit depends on the
+initialization and on semantic
+guidance (the BERT-style loss),
+not on trainability alone. Source:
+Paper 102. NEW in Paper 102.
+
+===== 1.2.1117 (867 chars) =====
+Concept: the optimal-timeshift
+drift — Paper 102's RQ1 evidence
+(Section 4.2): as the latent
+dimension grows, the noise
+schedule's optimal location drifts
+systematically — best loc about
+1.0 at d=16, about 1.7 at d=64,
+about 2.3 at d=128 — consistently
+across LAMBADA, MMLU, SIQA and
+their average, with empirical
+peaks close to the paper's
+theoretical predictions. The paper
+reads the drift through its
+contrapositive (Implication 1 of
+Section 4.2): if the latent were
+purely local and fully separable,
+the optimal timeshift would show
+no stable drift with dimension;
+the observed drift therefore
+evidences cross-dimensional SHARED
+structure in the latent, and its
+concentration in semantic metrics
+marks the structure as semantic.
+Filed as the paper's evidence —
+the peaks and predictions stand in
+its Figure 2 and Appendix 13.
+Source: Paper 102. NEW in Paper
+102.
+
+===== 1.2.1118 (821 chars) =====
+Concept: clean condition repaint —
+Paper 102's first-block
+conditioning result (Section 5.2,
+Table 5): in block-causal
+generation the first generated
+block is a mixed region, prompt
+latents beside unknown latents,
+and the strategy that wins is to
+hold the known region FIXED as
+clean guidance through the whole
+denoising trajectory. Against it:
+partial repaint, which injects
+timestep-matched noisy guidance
+over part of the trajectory,
+collapses the average (8.4 against
+24.6 at the full guidance fraction)
+and gains nothing stable from more
+repetitions; left and right padding
+sit between, beating partial
+repaint but clearly below the clean
+condition. The filed shape: for
+mixed denoising, strong persistent
+conditioning beats partial noisy
+correction and positional layout
+alike. Source: Paper 102. NEW in
+Paper 102.
+
+===== 1.2.1119 (818 chars) =====
+Concept: latent compression and
+its boundary failure — Paper 102's
+Section 5.3 result (Table 6): a
+Text VAE with patch size 2, packing
+two tokens into one latent, loses
+heavily overall (average 9.13
+against 15.87 at patch size 1) —
+and the loss is almost entirely a
+BOUNDARY failure, not a compression
+failure. Split by prompt-length
+parity, patch 2 collapses on
+odd-length prompts (average 0.26,
+two tasks at exactly 0.00) while
+on even lengths it matches or
+beats patch 1 (18.12 against
+17.31): odd prompts force padding
+or incomplete groups, the prompt
+latent shifts semantically, and
+because that latent is the clean
+condition for all later blocks the
+error propagates through
+generation. Filed with its upside:
+aligned compression doubles the
+tokens a denoising block covers.
+Source: Paper 102. NEW in Paper
+102.
+
+===== 1.2.1120 (627 chars) =====
+Concept: the log-rank conjecture —
+Lovász and Saks's 1988 conjecture
+that deterministic communication
+complexity is polynomially bounded
+by the logarithm of rank: for every
+Boolean matrix M of real rank
+r ≥ 2, D^cc(M) ≤ (log2 r)^{O(1)}.
+The standing gap it asserts does
+not occur: log2 r ≤ log2 χ(M) ≤
+D^cc(M) ≤ r + 1, the lower end a
+counting bound, the upper end a
+trivial protocol. On the
+lower-bound side, Göös, Pitassi
+and Watson's matrices force
+D^cc = Ω̃((log2 r)^2); on the
+upper-bound side the field's best
+stood at the square-root line
+(1.2.1123) until Paper 103 claimed
+past it. Source: Paper 103. NEW
+in Paper 103.
+
+===== 1.2.1121 (752 chars) =====
+Concept: deterministic
+communication complexity and the
+partition number — Yao's two-party
+model: Alice holds x ∈ X, Bob
+holds y ∈ Y, and a deterministic
+protocol is a rooted binary tree
+whose internal nodes query a
+{0,1}-valued function of x or of
+y and whose leaves output values;
+D^cc(M) is the least depth of a
+protocol computing M. The
+partition number χ(M) is the
+least number of M-monochromatic
+combinatorial rectangles (product
+sets on which M is constant)
+partitioning X × Y. The chain that
+frames the whole country:
+log2 rank_R(M) ≤ log2 χ(M) ≤
+D^cc(M) ≤ rank_R(M) + 1 — a
+depth-d protocol partitions into
+at most 2^d leaf rectangles, and
+each 1-monochromatic rectangle
+contributes at most 1 to the rank.
+Source: Paper 103. NEW in
+Paper 103.
+
+===== 1.2.1122 (677 chars) =====
+Concept: monochromatic rectangle
+density — the currency the
+log-rank upper-bound field trades
+in. By the Nisan–Wigderson
+reduction (1995), if every Boolean
+matrix of real rank 1 ≤ r′ ≤ r
+contains a monochromatic
+combinatorial rectangle of uniform
+density at least 2^{−f(r′)} for a
+nondecreasing f, then
+D^cc(M) ≤ O((log2 r)^2 +
+Σ_k f(r/2^k)) over
+k = 0..⌊log2 r⌋ — one large
+rectangle at each rank scale,
+spent recursively by rank-halving.
+Every upper bound in the country
+is therefore stated twice: once
+as a density, once as the
+complexity the density buys
+(Proposition A.3 of Paper 103
+makes the conversion explicit,
+with constant 750). Source:
+Paper 103. NEW in Paper 103.
+
+===== 1.2.1123 (856 chars) =====
+Concept: the square-root barrier —
+the exponent 1/2 as the ceiling of
+the γ2-factorization and
+discrepancy methods for the
+log-rank conjecture. Lovett (STOC
+2014; JACM 2016) proved
+D^cc(M) ≤ O(√r log r) by Gaussian
+hyperplane rounding of the γ2
+factorization; Sudakov and Tomon
+(2023; Mathematical Programming
+2025) removed the logarithm by
+matrix discrepancy, D^cc(M) ≤
+O(√r). Both probe the factorization
+through degree-1 (linear) Gaussian
+test functions, and Paper 103's
+§1.2 prices that linearity exactly:
+per unit of Kullback–Leibler
+divergence spent, a linear tilt's
+shift is capped at (r′)^{−1/2} by
+the arithmetic–geometric mean
+inequality — the shift grows
+linearly in the tilt amplitude
+while its KL cost grows
+quadratically. The barrier is a
+property of the methods, and
+1.2.1124 shows it is tight for
+them. Source: Paper 103. NEW in
+Paper 103.
+
+===== 1.2.1124 (903 chars) =====
+Concept: the Rademacher stability
+example — Paper 103's §1.2 witness
+that degree-1 methods cannot beat
+the square-root barrier. On
+X = Y = {−1,+1}^r under the
+uniform product measure, the
+biased Rademacher inner-product
+matrix A_Rad(x, y) = μ0 +
+√(1−μ0²) · ⟨x, y⟩/r (μ0 ∈ (0, 1/2])
+has rank r + 1, expectation μ0,
+unit row and column L2 norms, and
+r equal centered singular values
+≍ r^{−1/2}; and it is two-sided
+KL-stable at the square-root
+scale: |E_{νX×νY}[A_Rad] − μ0| ≤
+r^{−1/2} (DKL(νX∥μX) +
+DKL(νY∥μY)) for all product
+measures. Changing its rectangle
+average by Ω(1) therefore costs
+KL divergence Ω(√r) — rectangles
+of measure 2^{−Ω(√r)} only. The
+example meets every hypothesis
+the γ2 and discrepancy arguments
+use except one: it is not
+pointwise Boolean. Booleanity,
+S(x, y)^2 = 1, is the only
+hypothesis left to spend, and
+1.2.1128 is the spending of it.
+Source: Paper 103. NEW in
+Paper 103.
+
+===== 1.2.1125 (958 chars) =====
+Concept: biased KL-stable sign
+matrices — the object Paper 103's
+Theorem 3.1 proves does not exist
+at high rank, and from whose
+nonexistence Theorem 1.1 follows.
+Fix ε = 5×10^{−6},
+R0 = ⌈e^{4×10^6}⌉, B0 = r^{3ε},
+κ+ = r^{−1/2+ε}. For integer
+r ≥ R0 there are no finite
+nonempty X, Y, no full-support
+product measure μ = μX × μY, and
+no sign matrix S ∈ {−1,+1}^{X×Y}
+of real rank ≤ r + 1 satisfying
+all four: (1) positive bias
+μ0 = E_μ[S] ∈ [3 r^{−1.6ε},
+1 − 2 r^{−3.2ε}]; (2) (S, μ)
+B0-Bregman regular (1.2.1127);
+(3) sub-Gaussian marginals,
+(E_ν[cX])^2 ≤ 4κ+ DKL(ν∥μX) and
+likewise on Y; (4) one-sided KL
+stability of the doubly-centered
+part A_dc at scale κ+ (1.2.1126).
+§3.1 of the paper builds such a
+tuple from any high-rank Boolean
+matrix lacking a large
+monochromatic rectangle, so the
+impossibility is the theorem.
+Filed attributed: the proof of
+the impossibility (§§4–6) stands
+unchecked by the house (121.1.3).
+Source: Paper 103. NEW in
+Paper 103.
+
+===== 1.2.1126 (866 chars) =====
+Concept: one-sided
+Kullback–Leibler stability — the
+equilibrium condition at the
+centre of Paper 103's proof. A
+μ-doubly-centered matrix A
+satisfies it at scale κ+ when
+E_{νX×νY}[A] ≤ κ+ (DKL(νX∥μX) +
+DKL(νY∥μY)) for every pair of
+product perturbations (νX, νY):
+no cheap change of measure buys
+a large positive average. Lemma
+2.3 draws its consequences: a
+reflection principle (testing
+against complementary densities
+controls negative expectations
+weighted by bounded functions,
+giving sub-Gaussian tails for
+row and column profiles); the
+operator bound ∥A∥_{op,μ} ≤ κ+;
+and row-average bounds in L1 and
+L2. One-sidedness is the point:
+the condition is what minimizing
+a potential with a concave bias
+penalty produces (§3.1), and it
+is strong enough to contradict
+the slice energy the Boolean
+cubic identity forces (1.2.1130).
+Source: Paper 103. NEW in
+Paper 103.
+
+===== 1.2.1127 (970 chars) =====
+Concept: the distributional trace
+norm and square-root Bregman
+regularity — Paper 103's §2
+machinery for doing singular-value
+calculus under a product measure.
+For A ∈ R^{X×Y} and μ = μX × μY,
+∥A∥_{tr,μ} :=
+∥diag(μX)^{1/2} A diag(μY)^{1/2}∥_{S1}
+and ∥A∥_{op,μ} likewise with the
+operator norm; a μ-normalized SVD
+writes A(x, y) = Σ_i σ_i a_i(x)
+b_i(y) with the singular vectors
+orthonormal in L2(μX), L2(μY).
+The matrix square-root Bregman
+divergence D_sr(P∥Σ²) :=
+tr(Σ) − tr(P^{1/2}) +
+(1/2) tr(Σ^{−1}(P − Σ²)) is, by
+Lemma 2.1's polar identity,
+exactly the second-order remainder
+of ∥A∥_{tr,·} around μ (the
+leverage-centered trace defect),
+is independent of the SVD chosen,
+and passes to subsets of singular
+modes by pinching. (A, μ) is
+B-Bregman regular when both
+sides' remainders are at most
+B · DKL — the regularity the
+variational step of §3.1 buys and
+Lemma 2.2 spends as quadratic
+MGF, cubic Bessel and Bures trace
+bounds. Source: Paper 103. NEW
+in Paper 103.
+
+===== 1.2.1128 (1039 chars) =====
+Concept: the Boolean cubic
+identity — the identity on which
+Paper 103's whole proof turns.
+Write the sign matrix in deflated
+form S = s1 u1 v1 + A⊥,
+A⊥ = Σ_k σ_k a_k b_k. Pointwise
+Booleanity S(x, y)^2 = 1,
+projected against b_k in L2(μY),
+expresses each linear singular
+coordinate as a quadratic form in
+the weighted singular vectors
+â = Σ^{1/2} a: −2 s1 v̄1 u1(x)
+σ_k a_k(x) equals
+⟨â(x), M̂^Y_k â(x)⟩ minus its
+expectation, plus scalar terms
+and the error L^{E^Y}_k(x) —
+equation (3.3) — where the
+third-moment matrices
+(M̂^Y_k)_{i,j} :=
+(σ_i σ_j)^{1/2} E_{μY}[b_k b_i b_j]
+vanish identically for the
+Rademacher example (1.2.1124),
+whose third moments are zero. The
+identity converts Booleanity into
+quadratic structure: singular
+coordinates become quadratic
+slices (1.2.1130), and quadratic
+structure is what degree-2 tilts
+can price (1.2.1131). Its error
+terms E^Y are bounded in Lemma
+3.4(3), whose stated bounds and
+derived bounds disagree in their
+exponents — the mismatch stands
+open as Q467. Source: Paper 103.
+NEW in Paper 103.
+
+===== 1.2.1129 (1041 chars) =====
+Concept: bulk singular-vector
+regularization — Proposition 4.3
+of Paper 103, the proof's hygiene
+step. On the primary singular
+modes I0 and the wider bulk I1,
+some unit directions carry
+oversized third-moment quadratic
+forms or heavy fourth-moment
+tails; the proposition removes a
+subspace of dimension r^{1−Ω(ε)}
+containing them all, so every
+surviving bulk direction has
+bounded third-moment forms and
+controlled tails. Its instruments
+are new to the book: a level-1
+Efron–Stein correlation bound for
+bounded matrices of controlled
+distributional trace norm,
+derived from Chebyshev's endpoint
+derivative inequality (Lemma
+4.1); and exact-product Bernoulli
+chains thinned to a common rate,
+coupling each heavy shell to a
+companion negative drift on the
+other side that one-sided KL
+stability forces (Lemma 4.2).
+Feeding the fourth-moment bound
+back into the Boolean cubic
+identity (1.2.1128) then
+bootstraps every surviving
+direction to (λ, ψ)-isotropic
+sub-exponential tails at scale
+ψ = r^{1/8+O(ε)}. Source:
+Paper 103. NEW in Paper 103.
+
+===== 1.2.1130 (1055 chars) =====
+Concept: hollow quadratic slices —
+the battleground on which Paper
+103's proof closes. For a
+variance-weighted map
+w : X → R^d and the doubly-centered
+matrix A_dc, the quadratic slice
+at y is L_y^{(w)} :=
+E_{x∼μX}[A_dc(x, y) w(x) w(x)^T],
+and its hollow part L̊_y^{(w)} is
+the off-diagonal part. Section 5
+extracts such a map on the
+transposed side — Proposition
+5.3: a variance-weighted
+sub-exponential wY : Y → R^d of
+total variance τ_w ≤ r^{1/2−Ω(ε)}
+whose hollow slices of A_dc^T
+carry mean-square Frobenius
+energy at least r^{−O(ε)},
+built by χ²-closeness of typical
+columns to biased Rademacher
+products, a self-normalized
+matrix Khintchine lift through
+tensor powers (Lemma 5.1), and a
+(3,3,3)-Hölder trace inequality
+(Lemma 5.2). Section 6 annihilates
+the same quantity — Proposition
+6.3: for every such map of trace
+less than r^{1/2−760ε}, one-sided
+KL stability forces
+E_{μY}[∥L̊_y^{(w)}∥_F^2] ≤
+r^{−3400ε}. Extraction and
+annihilation contradict each
+other, and the contradiction is
+Theorem 3.1 (1.2.1125). Source:
+Paper 103. NEW in Paper 103.
+
+===== 1.2.1131 (1084 chars) =====
+Concept: the degree-2 Gaussian
+tilt — the device by which Paper
+103 escapes the square-root
+barrier (1.2.1123). A degree-1
+tilt fails by arithmetic: its
+signal is linear in the amplitude
+λ while its Kullback–Leibler cost
+is quadratic, and AM–GM caps the
+ratio at (r′)^{−1/2}. Tilting μX
+instead by the even density
+cosh(λ⟨g, w(x)⟩) e^{−λ^2∥w(x)∥^2/2}
+for g ∼ N(0, I_d) kills the
+degree-1 term by symmetry; the
+signal — a degree-2
+expectation shift of order
+λ^2 ∥L_y^{(w)}∥_F T, conditioning
+Y on a quadratic-chaos tail event
+at level T — and the X-side KL
+cost (1/2)λ^2 τ_w now scale
+identically in λ, so λ cancels
+and choosing T = r^{Ω(ε)} large
+enough beats κ+ = r^{−1/2+ε},
+violating one-sided KL stability
+(1.2.1126). The degree-≥4 Hermite
+tail of cosh is suppressed by
+Bonami–Beckner hypercontractivity
+(Beckner [1], Bonami [3] of the
+paper's bibliography); the
+operator-norm control the
+argument needs comes from Pisier's
+degree-(1,1) chaos inequality
+(Lemma 6.1, proved from the
+Fejér–Bernstein bound) and a
+Slepian–John-ellipsoid packing.
+Source: Paper 103. NEW in
+Paper 103.
+

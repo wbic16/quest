@@ -1,0 +1,39 @@
+# 1.2.854 — the executed verdict
+
+Correctness decided by running, not
+by matching. A candidate program is
+executed against a set of unit
+tests; passing them is the whole
+of correctness, and no reference
+text is consulted. The verdict this
+displaces is the match — exact
+equality against a stored answer
+(1.2.700), or a fuzzy score against
+a reference solution, BLEU its
+named form — and the displacement
+is argued from the shape of the
+domain: the space of programs
+functionally equivalent to a
+reference is large and complex, so
+a match counts most correct
+programs wrong, and the founding
+work shows the failure in its own
+samples — programs guaranteed
+functionally inequivalent to the
+reference, wrong on some input by
+construction, regularly outscore
+functionally equivalent ones under
+BLEU. The executed verdict is also
+the human practice the work cites:
+test-driven development defines
+success as a program that passes
+tests written from the requirement.
+Its price is the tests themselves:
+the verdict sees only what the
+tests probe, which is why the size
+and honesty of the tried set is
+the measure's real claim (1.2.835),
+and why a later audit could deepen
+the same examination eighty-fold
+without changing its form
+(1.2.828). (Paper 070, Chapter 88.)

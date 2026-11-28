@@ -1,0 +1,28 @@
+Paper 047 (Chapter 65, RLTT, read
+entire 2026-11-24) — CLUSTER AT
+EXTENDED, its eighth paper. Jonathan
+Williams and Esin Tureci train the
+trajectory itself: one outcome reward,
+earned by the whole rollout, is
+distributed across every loop of a
+looped model's latent thought
+trajectory, repairing the terminal-only
+credit they diagnose as the reason RL
+had failed on looped models. The J
+condition is weighed at 65.2.2 and not
+crossed — the reward inspects the
+answer, never a latent state, and the
+trajectory is credited as one object —
+and Q222 keeps the seam open. The
+house check stands at 65.1.3 (80
+checks, 76 exact, four tensions
+carried as caveats at 65.1.4, among
+them an appendix delta that misses
+its own table and a training-time
+row that does not reconcile). Author
+check #55 (65.1.6): no evidence found.
+Twelve concepts (1.2.635-1.2.646); NI
+0.0186; no axis event. Restructuring
+Pass #29 fell due at this filing —
+the 640-concept line crossed — and is
+logged at 1.1.5.

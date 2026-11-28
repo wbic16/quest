@@ -1,0 +1,83 @@
+PREREGISTRATION — Paper 092 (Corwin & Greenleaf
+1990), written EE 741, before Phase A. Predicted
+registry split, in the classifier's own terms,
+itemized per scroll; the summary is recomputed from
+the itemization. The classifier's rules are read from
+its bytes (extract_registry.py, classify()): a paper
+chapter's scroll files Unknown / attributed by
+default, evidence CHAPTER_SOURCE[chapter]; Unknown /
+synthesis only where the heading carries '[synthesis]'
+or '— synthesis'; Unknown / open where the heading
+carries 'Open questions'; True / verified only by
+OVERRIDES entry (the house check and the author check,
+added by this pass's extractor patch); concepts
+(Chapter 1, Section 2) always Unknown / attributed.
+
+Ground: the partial-text clause (Papers 081, 090,
+091). Held entire: the book's record
+(book-record.txt — the publisher's description
+entire, the bibliographic form in the citing
+witnesses, the catalogue and series witnesses, the
+authors' companion account, the structural
+witnesses), and the two citing records entire
+(citing036.txt, citing086.txt). The book's body,
+its contents at chapter level, and its bibliography
+are not held; every concept files attributed.
+Revision weighing on the bytes (1.2.958, 1.2.959
+read entire at drafting): no held scroll states
+this work's constructions or the reverse — zero
+revisions.
+
+CHAPTER 110 SCROLLS (9 additions):
+110.1.1 Unknown / attributed (chapter head;
+  partial-text scope stated plainly at its head —
+  no [synthesis] marker in the heading)
+110.1.2 Unknown / attributed (formal core)
+110.1.3 True / verified (house check, by override)
+110.1.4 Unknown / attributed (caveats)
+110.1.5 Unknown / open (questions Q413-Q417;
+  heading carries 'Open questions')
+110.1.6 True / verified (author check #100, by
+  override)
+110.2.1 Unknown / synthesis (heading carries
+  [synthesis])
+110.2.2 Unknown / attributed (cluster placement)
+110.3.1 Unknown / attributed (references and the
+  frontier)
+
+CONCEPTS (8 additions, 1.2.1026-1.2.1033, all
+Unknown / attributed):
+1.2.1026 ordered exponential coordinates and the
+  algebraic section
+1.2.1027 Malcev bases, strong and weak
+1.2.1028 the polynomial ring P(N)
+1.2.1029 Kirillov theory: the orbit correspondence
+1.2.1030 the parametrization of coadjoint orbits
+1.2.1031 rational structures and uniform subgroups
+1.2.1032 the Plancherel formula and Fourier
+  inversion
+1.2.1033 the projected second volume
+
+EDITS (17 anchored edits to standing scrolls; every
+one keeps its scroll's status and basis — the tally
+and standoff replacements keep True / verified or
+stipulation under the standing overrides, the path
+replacement keeps Unknown / attributed): registry
+delta zero in every bucket.
+
+SUMMARY (recomputed from the itemization):
+Additions 17. True +2 (verified +2: 110.1.3,
+110.1.6). Unknown +15 (attributed +13: 110.1.1,
+110.1.2, 110.1.4, 110.2.2, 110.3.1, eight concepts;
+synthesis +1: 110.2.1; open +1: 110.1.5).
+Post-filing registry: 2,350 entries — True 660
+(stipulation 454, verified 206), Unknown 1,681
+(attributed 1,524, open 82, synthesis 73, estimate
+2), False 2, Fiction 7. Concepts 1,033 — the 1,040
+line is NOT crossed (seven short); the Paper 120
+arm stands. State machines 352 (315 stated, 37
+inferred): the orbit parametrization procedure,
+stated in the publisher's description of the book.
+Researchers: 491 named (two new — Lawrence J.
+Corwin and Frederick P. Greenleaf), 463 across the
+92 papers.

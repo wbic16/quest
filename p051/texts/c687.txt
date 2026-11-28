@@ -1,0 +1,42 @@
+# 1.2.687 — the arithmetic ladder
+
+The first seventeen definitions of the
+corpus, the paper's Table 3: the
+strings from which natural-number
+arithmetic is built, each a prefix
+definition (1.2.686) spending only the
+rungs below it. The constants 1 (00c)
+and 2 (01c, the pair of the atom and
+1); equality e, a 21-character string,
+the ladder's longest; successor
+(0ic — pair the atom with the input);
+minus (jibjbfid — walk both inputs
+down together until the second is the
+atom); plus (iib0jcfjd — recurse on
+the second input's spine, consing the
+atom at each step); times, power and
+factorial, each a recursion over plus
+or times; the Boolean rung (not, and,
+or) written over the same two values
+that are the naturals 0 and 1; less-
+than, remainder, divisibility; and at
+the top P (indivisible by all of
+2..j) and the prime test, a
+four-character string (iibP) standing
+on the whole ladder beneath it. Body
+lengths run from 3 to 21 characters:
+the bootstrap distance from the nine
+commands (1.2.685) to 'is prime' is
+seventeen prefixes and never more than
+21 characters a step. The ladder's
+stated edges are part of it: the prime
+test is defined for inputs of 2 and
+above, and below that its string
+applies b to the atom and returns no
+value. Filed from Paper 051; the house
+executed every rung — the paper's two
+worked traces, the full battery of
+arithmetic, logic, order, remainder,
+divisibility and primality at 69.1.3 —
+and found the strings compute what
+the table says.

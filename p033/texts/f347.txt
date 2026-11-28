@@ -1,0 +1,28 @@
+
+
+Foundation: the idele class group. Start with
+a number field F — a finite extension of the
+rationals. At each place of F (each way of
+measuring size on F: one for each prime
+ideal, and the ordinary absolute values at
+the infinite places) F can be completed, as
+the rationals complete to the real numbers or
+to the p-adic numbers. The adeles of F are
+the choices of one element from every
+completion at once, held together by the rule
+that almost every choice must be a whole
+element at its place. The ideles are the
+adele choices that can be divided by — no
+coordinate zero. F's own nonzero elements sit
+inside the ideles along the diagonal, the
+same field element at every place. The idele
+class group is what remains when those
+diagonal elements are divided out: the ideles
+modulo the field itself. It is the stage on
+which the characters of the next foundation
+live, and the group over which the trace
+formula of Paper 033 (1.2.466) is computed.
+Builds on: the counting numbers, the primes,
+the rationals and their completions, and the
+everyday notions of quotient and diagonal.
+Source: Paper 033.

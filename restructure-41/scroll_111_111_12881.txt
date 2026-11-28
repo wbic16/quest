@@ -1,0 +1,46 @@
+# 1.2.881 — the contamination audit
+
+The table audits its own key
+against the examined's memory.
+The breadth examination's
+questions were collected from
+public sources, so a model might
+have memorized them in
+pretraining and answer from
+recall rather than knowledge; the
+work's Appendix B.2 tests exactly
+that. For each task it computes
+the examined model's mean
+log-probability of the questions
+— how expected the questions
+themselves are — and correlates
+it with the task's accuracy.
+Memorization predicts a pairing:
+questions the model finds most
+predictable should be the ones it
+answers best. The correlation
+runs the other way — r = -0.43
+zero-shot, r = -0.56 few-shot —
+so the audit files the key as
+unmemorized, and the work further
+announces that the questions'
+sources will be published, so
+that future leakage can be
+detected against them. Its delta
+is against the book's held
+decontamination (1.2.826), which
+guards a training set: there the
+builders scrub their own corpus
+of a table's questions. Here the
+vector is the examined's memory,
+the instrument is the examiners',
+and the audit is run after the
+fact, on the scores themselves —
+an examination certifying its own
+cleanliness from the pattern of
+its results. The audit's bound is
+named at 91.1.2: it reads the
+questions only, and verbatim
+memorization only; a paraphrased
+leak is invisible to it. (Paper
+073, Chapter 91.)

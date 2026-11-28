@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Paragraph rule for Restructuring Pass #41: grep-verify every
+anchored edit's marker sentence in the built phext (after.phext),
+print the per-edit table. Markers that repeat across passes are
+anchored on this pass's own continuation."""
+import sys
+sys.path.insert(0, "/home/hatch/workspace/phext")
+from parse_phext import parse
+
+scrolls = dict(parse("/home/hatch/workspace/thirst-quest/restructure-41/after.phext"))
+log = scrolls["1.1.1/1.1.1/1.1.5"]
+path = scrolls["1.1.1/1.1.1/1.5.5"]
+
+checks = [
+    ("E1 record head", log, "- Pass #41 (2026-11-25; standalone", 1),
+    ("E1 weighing (i)", log, "(i) 1.2.864, the challenge tests,", 1),
+    ("E1 weighing (ii)", log, "(ii) 1.2.869,\nthe trained verifier, into", 1),
+    ("E1 weighing (iii)", log, "(iii) 1.2.881, the\ncontamination audit, into 1.2.826,", 1),
+    ("E1 weighing (iv)", log, "(iv) 1.2.861, the\ncrowd-written examination, into", 1),
+    ("E1 weighing (v)", log, "(v) 1.2.870, the ranked selection,\ninto 1.2.855, pass@k", 1),
+    ("E1 splits (pass-own continuation)", log, "of the twenty-one (1.2.861-1.2.881)", 1),
+    ("E1 areas line", log, "State machines stand at\n275 (238 stated, 37 inferred),", 1),
+    ("E1 next trigger", log, "Next\nrestructuring pass due at Paper\n085 or 900 canonical concepts.", 1),
+    ("E2 path entry head", path, "Restructuring Pass #41 — run as", 1),
+    ("E2 nearest pair named", path, "the challenge\ntests against the differential\noracle — the nearest pair the pass\nweighed", 1),
+    ("E2 new NEXT", path, "NEXT: the next restructuring\npass falls due at Paper 085 or\n900 canonical concepts; questions\nstand open at Q330.", 1),
+    ("E2 old NEXT removed", path, "the count stands at 881", 0),
+    ("E2 registry line", path, "stands at 2,027 entries and 881\nconcepts, unchanged in standing", 1),
+]
+ok = True
+for name, text, marker, want in checks:
+    n = text.count(marker)
+    status = "ok" if n == want else "FAIL"
+    if n != want:
+        ok = False
+    print(f"{status} {name}: count={n} (want {want})")
+# newest-first order in the log: #41 < #40 < #39
+i41 = log.find("- Pass #41 (2026-11-25"); i40 = log.find("- Pass #40 (2026-11-25"); i39 = log.find("- Pass #39 (2026-11-25")
+order_ok = -1 < i41 < i40 < i39
+print(("ok" if order_ok else "FAIL") + f" log order #41<#40<#39: {i41}<{i40}<{i39}")
+ok = ok and order_ok
+# operative NEXT is the path scroll's last NEXT
+last_next = path.rfind("NEXT:")
+operative_ok = path[last_next:].startswith("NEXT: the next restructuring")
+print(("ok" if operative_ok else "FAIL") + " operative NEXT is the scroll's last NEXT")
+ok = ok and operative_ok
+print("PARAGRAPH RULE:", "PASS" if ok else "FAIL")
+sys.exit(0 if ok else 1)

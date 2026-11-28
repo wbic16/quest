@@ -1,0 +1,138 @@
+file: /home/wbic16/p070-paper.txt
+  bytes: 167315
+  sha256: 48eaa07b83890dae995226399b78d466593cdae3e7dade7acaf3c4a63c6f0fb2
+  lines: 3837
+  kind: text
+  sections:
+    L342: 1 Introduction
+    L360: 2 Evaluation Framework
+    L364: 2.1 Functional Correctness
+    L405: 2.2 HumanEval: Hand-Written Evaluation Set
+    L412: 2.3 Sandbox for Executing Generated Programs
+    L420: 3 Code Fine-Tuning
+    L424: 3.1 Data Collection
+    L428: 3.2 Methods
+    L438: 3.3 Results
+    L462: 3.4 Comparative Analysis of Related Models and Systems
+    L544: 3.5 Results on the APPS Dataset
+    L607: 4 Supervised Fine-Tuning
+    L613: 4.1 Problems from Competitive Programming
+    L619: 4.2 Problems from Continuous Integration
+    L631: 4.3 Filtering Problems
+    L637: 4.4 Methods
+    L643: 4.5 Results
+    L656: 5 Docstring Generation
+    L684: 6 Limitations
+    L718: 7 Broader Impacts and Hazard Analysis
+    L731: 7.1 Over-reliance
+    L737: 7.2 Misalignment
+    L749: 7.3 Bias and representation
+    L753: 7.4 Economic and labor market impacts
+    L761: 7.5 Security implications
+    L783: 7.6 Environmental impacts
+    L796: 7.7 Legal implications
+    L806: 7.8 Risk mitigation
+    L814: 8 Related Work
+    L834: 9 Conclusion
+    L906: 2015. PMLR.
+    L934: 2021 IEEE/ACM 43rd International Conference on Software
+    L1355: 2009 IEEE 17th International Conference on Program
+    L1996: ### COMPLETION 1 (CORRECT): ###
+    L2022: ### COMPLETION 2 (WRONG): ###
+    L2026: ### COMPLETION 3 (WRONG): ###
+    L2036: ### COMPLETION 4 (WRONG): ###
+    L2038: # Split the string into words
+    L2042: # Remove any whitespace around each element
+    L2046: # Return an array of the words in the string
+    L2050: ### COMPLETION 5 (WRONG): ###
+    L2054: ### COMPLETION 6 (WRONG): ###
+    L2058: ### COMPLETION 7 (WRONG): ###
+    L2062: ### COMPLETION 8 (WRONG): ###
+    L2100: ### COMPLETION 1 (WRONG): ###
+    L2110: ### COMPLETION 2 (WRONG): ###
+    L2120: ### COMPLETION 3 (WRONG): ###
+    L2122: # TODO: implement this function
+    L2126: ### COMPLETION 4 (CORRECT): ###
+    L2136: ### COMPLETION 5 (WRONG): ###
+    L2140: # check if an odd number is multiple of any integer up to the square root of the number
+    L2142: # if this is true, n is not prime
+    L2152: # if helper returns true, then n is prime, else n is not prime
+    L2162: ### COMPLETION 6 (CORRECT): ###
+    L2178: ### COMPLETION 7 (WRONG): ###
+    L2188: ### COMPLETION 8 (CORRECT): ###
+    L2246: ### COMPLETION 1 (WRONG): ###
+    L2250: ### COMPLETION 2 (WRONG): ###
+    L2264: ### COMPLETION 3 (WRONG): ###
+    L2282: ### COMPLETION 4 (WRONG): ###
+    L2298: ### COMPLETION 5 (CORRECT): ###
+    L2316: ### COMPLETION 6 (WRONG): ###
+    L2320: ### COMPLETION 7 (WRONG): ###
+    L2324: ### COMPLETION 8 (WRONG): ###
+    L2364: ### COMPLETION 1 (WRONG): ###
+    L2378: ### COMPLETION 2 (WRONG): ###
+    L2392: ### COMPLETION 3 (WRONG): ###
+    L2406: ### COMPLETION 4 (WRONG): ###
+    L2410: ### COMPLETION 5 (WRONG): ###
+    L2424: ### COMPLETION 6 (WRONG): ###
+    L2430: ### COMPLETION 7 (WRONG): ###
+    L2442: ### COMPLETION 8 (WRONG): ###
+    L2476: ### COMPLETION 1 (WRONG): ###
+    L2494: ### COMPLETION 2 (WRONG): ###
+    L2496: #return sum([a * b for a, b in zip(str(a), str(b))])
+    L2500: ### COMPLETION 3 (WRONG): ###
+    L2502: # Edge case: a and b are both 0. Return 1.
+    L2508: # Convert to strings so we can convert digits to characters
+    L2514: # Initialize carry
+    L2518: # Initialize result to be empty
+    L2522: # Loop through each digit in both numbers
+    L2526: # Get the digit at this index
+    L2532: # Get the digit at this index
+    L2536: # Perform the calculation
+    L2540: # Append new digit to result
+    L2544: # If there’s a carry, add to carry
+    L2548: # Keep track of carry to do sum over
+    L2552: ### COMPLETION 4 (WRONG): ###
+    L2562: ### COMPLETION 5 (WRONG): ###
+    L2580: ### COMPLETION 6 (WRONG): ###
+    L2606: ### COMPLETION 7 (WRONG): ###
+    L2608: #
+    L2610: # Write your code here.
+    L2612: #
+    L2642: ### COMPLETION 8 (WRONG): ###
+    L2692: ### COMPLETION 1 (WRONG): ###
+    L2706: ### COMPLETION 2 (WRONG): ###
+    L2716: #even
+    L2722: #odd
+    L2730: ### COMPLETION 3 (WRONG): ###
+    L2732: # Declare list and dict to save the count of palindrome
+    L2750: ### COMPLETION 4 (CORRECT): ###
+    L2770: ### COMPLETION 5 (CORRECT): ###
+    L2790: ### COMPLETION 6 (CORRECT): ###
+    L2808: ### COMPLETION 7 (WRONG): ###
+    L2826: ### COMPLETION 8 (WRONG): ###
+    L2852: ### COMPLETION 1 (CORRECT): ###
+    L2856: ### COMPLETION 2 (WRONG): ###
+    L2866: ### COMPLETION 3 (WRONG): ###
+    L2870: # if len(strings) > 1:
+    L2872: # # longest_string = ’’
+    L2874: # longest_string = max(strings, key=lambda a: len(a))
+    L2876: # else:
+    L2878: # return strings[0]
+    L2888: ### COMPLETION 4 (WRONG): ###
+    L2898: ### COMPLETION 5 (CORRECT): ###
+    L2918: ### COMPLETION 6 (CORRECT): ###
+    L2926: ### COMPLETION 7 (WRONG): ###
+    L2928: # CODE GOES HERE
+    L2936: ### COMPLETION 8 (WRONG): ###
+    L2966: ### COMPLETION 1 (WRONG): ###
+    L2970: ### COMPLETION 2 (WRONG): ###
+    L2980: ### COMPLETION 3 (WRONG): ###
+    L2990: ### COMPLETION 4 (WRONG): ###
+    L2994: ### COMPLETION 5 (WRONG): ###
+    L3004: ### COMPLETION 6 (WRONG): ###
+    L3014: ### COMPLETION 7 (WRONG): ###
+    L3028: ### COMPLETION 8 (WRONG): ###
+    L3346: #instruction: write correct code even if the previous code contains bugs
+    L3386: # remove trailing zeros
+    L3766: # import machine learning package
+  numbers: 378 distinct literals

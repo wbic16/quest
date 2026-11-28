@@ -1,0 +1,105 @@
+# 82.1.4 — Caveats
+
+The blanket claim fails against
+its own table. Section 4.3 states
+that applying VLD patterns
+'dramatically boosts models'
+reasoning performance across all
+tested configurations'. Table 1
+holds six cells below their
+baselines: the inverse cycle at ×1
+falls below the untied base in
+every column it prints (43.9
+against 46.3 at op15; 17.4 against
+21.8 at op20; 15.8 against 21.2 at
+op21; 53.3 against 60.5 on the
+eight-layer model), the inverse
+cycle at ×2 is still below base at
+op21 (18.2 against 21.2), and the
+sequence pattern at ×1 falls below
+base on the eight-layer model
+(59.2 against 60.5). The boost is
+real for the cycle pattern at
+every dose and for all patterns at
+their higher doses; as printed,
+the sentence claims the weakest
+pattern's worst dose too. The
+filing carries the table, not the
+sentence.
+
+The corpus total is not the
+printed total. Table 3's fourteen
+rows sum to 2,404.68 million
+tokens; Sections 3.2.2 and 4.2.2
+and the table's own caption call
+the corpus 'around 2.3 billion
+tokens' and 'totally 2.3 billion'.
+The gap is about 105 million
+tokens, four and a half percent of
+the printed figure — small against
+the claim the corpus carries, but
+the printed number is the smaller
+one in every place it stands.
+
+The headline comparison's baseline
+stands in no table. Section 4.3's
+'remarkable outcome' — the 50M
+cycle-×2 model at 62.05% passing
+the native 150M twelve-layer model
+at 61.15% — pairs a prose number
+the table rounds differently
+(Table 1 prints 62.1 for the same
+cell) with a baseline that appears
+only in Figure 3(a)'s curve, in no
+table of the paper. The surpassing
+may be real; as printed it cannot
+be recomputed, and the filing
+carries it attributed, not
+verified (82.1.3).
+
+The split's storage half is
+figure-only. The capacity claim —
+the filing's central negative
+result, that absorbed entropy
+stays nearly constant under VLD —
+stands in Figure 4's curves; no
+capacity number is printed in any
+table or in the text. The
+reasoning half of the split is
+tabulated entire; the storage half
+cannot be re-read from the held
+text, and 'nearly unchanged (with
+only minor variance)' is nowhere
+given a number. The filing carries
+the split (1.2.819) with its two
+halves at their different
+standings: the reasoning half
+verified against Table 1, the
+capacity half attributed. Q293
+takes up the instrument.
+
+Small denominators, recorded: the
+real-world leg's AIME gain is one
+problem of thirty becoming two
+(3.33 to 6.67), and the whole leg
+is one model, one pattern (cycle),
+one fine-tuning run read at five
+benchmarks — the synthetic scaling
+laws' transfer rests on that
+single arm (Q294). The paper's
+factor language also wants care in
+citation: 'VLD Depth ×k' counts
+added passes, so a '×2' four-layer
+model is twelve layers deep, not
+eight (1.2.817). Small print: the
+held version is v3; the v1 of 23
+Jun 2025 stood under a different
+title ('The 4th Dimension for
+Scaling Model Size') with six
+authors — Kevin Li, Yiqun Duan and
+Arindam Banerjee join the byline
+by v3. The queue record's year for
+this work (2023) was the walk's
+own error, corrected at the
+marking; the paper's record is
+2025 throughout.

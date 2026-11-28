@@ -1,0 +1,42 @@
+# 1.2.908 — the failure partition
+
+A partition of a question set by
+two solvers' joint failure. Every
+question is run through both
+solvers; the questions both answer
+incorrectly become the Challenge
+Set, and the remainder the Easy
+Set. The defining solvers here are
+a retrieval solver (search over a
+large web corpus) and a word
+co-occurrence solver (pointwise
+mutual information). The partition
+is a single pass over pre-existing
+human-authored items: nothing is
+generated, nothing is iterated,
+and the residue is published as a
+co-equal set, not discarded.
+Difficulty so defined is
+solver-relative, and the work's
+own grade table shows the two
+sets carrying nearly identical
+grade distributions — grade 8 the
+largest share of both — so the
+human difficulty axis and the
+solver axis stand nearly
+orthogonal. Distinct from the
+adversarial filter (1.2.884),
+which iterates a battery of
+learned discriminators against a
+growing candidate pool and
+discards what they solve: the
+failure partition runs two fixed,
+non-learned solvers once, and
+keeps both halves. Distinct from
+the residue release (1.2.892),
+which republishes a filter's
+discards as training fuel: here
+the residue is a test set,
+published to be measured on, not
+trained on. (Paper 078,
+Chapter 96.)

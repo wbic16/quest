@@ -1,0 +1,30 @@
+Concept: pattern-literal conflation. A
+defect class in compiled pattern
+matching: the matcher compares pattern
+literals as written — as syntax — rather
+than by the value they denote under the
+type's own equality, so two spellings of
+one value are treated as different
+patterns and a matching alternative is
+skipped. The found instance (Lean 4,
+issue 16198): the patterns 5 and 5.0 on
+a Float, and 16777216 against 16777217
+on a Float32 — the same value at the
+type's precision — were kept apart by
+comparisons in the match compiler
+(values.contains; v == value) that are
+sound for Nat, String and Char, where
+distinct literals are distinct values,
+and wrong for floats. Because the defect
+sits in the elaborated matcher, every
+consumer of the elaboration inherits it:
+the issue's own sentence is that #eval,
+compiled code and the kernel all agree
+on the wrong result, and decide
+accordingly proves a true equation
+false. The class generalizes:
+literal-pattern compilation is sound
+only where literal identity and value
+identity coincide. Source: Paper 041
+(blog; leanprover/lean4 issue 16198,
+read entire by the house).

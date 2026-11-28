@@ -1,0 +1,20 @@
+# 1.2.726 — the prompt–layer database
+
+The stored product of the
+quantification strategy (1.2.725): a
+database of pairs, each a prompt and
+its optimal contrastive layer
+(1.2.724), kept per task domain. The
+database is the method's memory, and
+it works two jobs: it is the training
+set from which the layer predictor
+(1.2.727) learns the prompt-to-layer
+mapping, and it is the retrieval
+corpus against which the tuning-free
+selector (1.2.729) matches a new
+prompt. What it holds is not answers
+but addresses — where in depth each
+kind of prompt keeps its noise — and
+it is rebuilt per dataset while
+transferring, at a discount, within a
+domain.

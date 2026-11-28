@@ -1,0 +1,31 @@
+Concept: The kernel bound on second Galois cohomology —
+Theorem 1.1, the paper's main theorem
+Let A over Q be a principally polarized abelian variety of
+dimension g with good reduction outside a finite set S of
+primes; p an odd prime outside S; Sigma = S with p and
+infinity adjoined; and V_{lambda,s} the irreducible
+representations of the generalized symplectic group
+GSp_{2g} through which the Tate-module representation
+factors — lambda a highest weight for Sp_{2g}, s the
+weight of the centre, d_lambda the dimension of the
+representation, D = 2g^2 + g the dimension of Sp_{2g}, and
+||lambda||^2 the sum of the squares of the parts of
+lambda. Theorem 1.1: there is a finite set of weights
+E inside Z such that for every s outside E,
+dim H^2(G_{Q,Sigma}, V_{lambda,s}) is at most a constant
+times the smaller of d_lambda and
+(1 + ||lambda||)^{D-g-1} / d_lambda; the first bound, by
+d_lambda alone, holds for every s. Read plainly: the
+second cohomology with coefficients in any symplectic
+representation is never larger than the representation
+itself, and — away from finitely many bad weights — is
+much smaller when the representation is large: the
+numerator grows with lambda at the rate the central
+reduction's graded pieces grow (1.2.352), and the division
+by d_lambda is the density step, the kernel's share of
+the whole representation. The trivial bound is read off
+the reduction (1.2.347) at once; the nontrivial bound is
+the paper's core, proved in its section 3. The implied
+constant is not made effective anywhere; it absorbs the
+number of generators of the Iwasawa module (1.2.349).
+Source: Paper 025. NEW in Paper 025.

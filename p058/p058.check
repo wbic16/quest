@@ -1,0 +1,38 @@
+# Paper 058 house check, census leg — AIME 2024 (HuggingFaceH4)
+# Declarations in the moat-prep harness shapes over the held text
+# (aime2024.txt — the exact text dump of the held parquet). The
+# thirty re-derivations stand in the kept scripts (check_answers.py,
+# check_answers2.py, check_answers3.py; run record check_run.txt),
+# on Paper 052's precedent: derivations are domain computations,
+# outside the harness's shapes, and are named as such at 76.1.3.
+# The counts below were counted from the held artifact by those
+# scripts and enter here as arithmetic declarations.
+
+# The artifact's rows are present in the held text
+present aime2024.txt artofproblemsolving.com
+present aime2024.txt 2024_AIME_I
+present aime2024.txt 2024_AIME_II
+
+# The sittings and the inherited ids close on the row count
+arith 15 + 15 == 30 tol 0
+arith 89 - 60 + 1 == 30 tol 0
+
+# The parent set's three years
+arith 30 + 30 + 30 == 90 tol 0
+
+# The answer-string forms: seven zero-padded, twenty-three plain
+arith 7 + 23 == 30 tol 0
+
+# The year pair's key sums, counted from the two held artifacts
+arith 4573 + 4189 == 8762 tol 0
+arith 4383 + 3961 == 8344 tol 0
+arith 8762 - 8344 == 418 tol 0
+ratio 8762 / 30 == 292.0667 tol 0.001
+ratio 8344 / 30 == 278.1333 tol 0.001
+
+# Sitting I outweighs sitting II in both years' sums
+arith 4573 - 4189 == 384 tol 0
+arith 4383 - 3961 == 422 tol 0
+
+# The values the two keys share: 104, 113, 204, 468
+arith 104 + 113 + 204 + 468 == 889 tol 0

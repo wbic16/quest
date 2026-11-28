@@ -1,0 +1,41 @@
+# 1.2.694 — equivalence by saturation
+
+The decision procedure under the
+clone counts (1.2.693): whether two
+finite presentations generate each
+other (1.2.691) is decided without
+exploring the infinite clone. Start
+from the projections and the
+presentation's constants; compose
+everything generated so far with the
+generators; add every function not
+seen before; repeat until no new
+function appears. The saturation
+halts because the candidate pool is
+finite — at most n^(n^d) functions,
+n the set's size and d the highest
+arity among the generators — and it
+is exact: every function produced is
+a composition of generators, and
+every composition is produced, by
+induction on its length. For
+presentations whose functions have at
+most two arguments the whole question
+reduces to the generated binary
+functions, so the machine's state is
+a set of n-by-n tables. Two shortcuts
+keep the saturation cheap where it
+would explode: a single operation on
+three elements generates all functions
+exactly when it belongs to none of
+the 18 maximal clones (Jablonskij's
+classification), and in general
+Slupecki's criterion — all unary
+functions generated, plus one
+surjective truly binary generator —
+certifies the full clone without
+closing it. Filed from Paper 051,
+where the procedure is named as a
+state machine at 69.1.2: saturation
+is the corpus's one engine for
+deciding sameness below isomorphism.

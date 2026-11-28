@@ -1,0 +1,46 @@
+# 1.2.852 — self-guidance
+
+The appendix's extension of
+self-conditioning (1.2.850), and
+the point where this paper spends
+the book's most-descended device.
+The default sampler carries the
+previous step's estimate as the
+conditioning signal, which leaves a
+seam: in training the signal was
+the estimate at the same state, in
+sampling it is an older one.
+Self-guidance closes the seam by
+paying two forward passes at each
+step — one with the conditioning
+input zeroed, one fed the first
+pass's own estimate — and combining
+the two estimates in the
+classifier-free form (1.2.800):
+w · self-conditioned + (1 - w) ·
+unconditioned, at w = 3 in the
+work's algorithm, the citation to
+Ho & Salimans (2021) standing in
+the text. The poles of the contrast
+are new: not a conditioning and its
+null, not a strong model and a
+weak one, but the model's own two
+readings of one state, differing
+only in whether the model is shown
+itself. Its measured standing is
+split, and the split is the
+concept's edge: on the categorical
+encoding it is the best of the
+work's three sampling strategies
+(FID 7.87 against the default's
+8.76), and on the ordinal encoding
+the worst (5.15 against 4.84) — the
+contrast pays exactly where the
+data has no order for the
+trajectory to lean on. Filed as a
+concept of the trajectory country
+with its contrast-line kinship
+recorded at 87.2.2: the combination
+is the family's arithmetic, spent
+inside one step of one model's
+walk. (Paper 069, Chapter 87.)

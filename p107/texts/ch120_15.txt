@@ -1,0 +1,40 @@
+# 120.1.5 — Open questions Q462–Q466
+
+Q462: Section 4.5's scaling
+comparison prints no final numbers
+— the three families' Task
+Averages at the largest budget
+(about 2000 EFLOPs) stand only in
+Figure 10. What are they, and by
+what margin does Cola DLM lead?
+Q463: The applicability boundary
+(1.2.1114) rests on the
+rate-distortion curve D(R) of text
+being small at low rate — an
+assumption the paper states (3.34)
+but nowhere measures. Is D(R) for
+natural text actually measured,
+here or anywhere?
+Q464: Latent compression by patch
+size 2 collapses on odd-length
+prompts (1.2.1119). Can a patching
+scheme — variable grouping, a
+length-aware condition — keep the
+compression's doubled coverage
+without the parity failure?
+Q465: The chosen operating point
+(CFG scale 7, 16 denoising steps,
+schedule loc=1) comes from
+three-benchmark curves at about
+117 EFLOPs. Does it hold at the
+scaling study's budgets and at
+other latent dimensions?
+Q466: The unified text-image
+prototype of Section 5.5 is
+qualitative and on internal data.
+Does the shared-prior extension
+survive a public benchmark — and
+does the ELBO decomposition's
+restated form (Appendix 14) hold
+its terms when the modalities
+differ in kind?

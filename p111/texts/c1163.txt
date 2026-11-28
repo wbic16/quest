@@ -1,0 +1,24 @@
+# 1.2.1163 — the Erdős 607 line
+[attributed]
+
+The collection's resolution of
+the line-size enumeration behind
+Erdős Problem 607 — precisely,
+Kotesovec's 2026 sharp-asymptotic
+refinement of it (the original
+question was settled by
+Szemerédi and Trotter; the
+collection discloses this in its
+own README and PROOF). The
+evaluator reproduced its
+enumeration two independent
+ways — direct tuple enumeration
+and the proof's exact generating
+function in exact integer
+arithmetic — agreeing exactly
+with OEIS A401948's b-file
+(F(1..24) identical), the ratio
+tending to 1 monotonically, the
+prefactor agreeing to sixteen
+digits. Three-way agreement at
+full depth.

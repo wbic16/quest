@@ -1,0 +1,114 @@
+# 66.2.2 — Cluster placement
+
+CLUSTER AT — THE TRAJECTORY AS ITS OWN
+REFERENCE — EXTENDED, its ninth paper
+(the founding extension at Chapter 56;
+then Chapters 57, 58, 60, 61, 62, 64
+and 65). The extension is of a kind
+the cluster has not had: every earlier
+member performs an act on a trajectory
+that already exists — this one
+pretrains the trajectory into
+existence at scale, and the acts the
+cluster performs elsewhere are shown
+here as the architecture's native
+behaviour: the per-loop distributions
+Chapter 56 reads are legible because
+every state crosses the same coda;
+the halting Chapter 65's weighting
+spends is native here as the
+convergence exit (1.2.653); the
+prefixes Chapter 62 prices are this
+model's own early states. Membership
+is by object and act, not chronology
+(the walk folded time at Paper 046
+already): the object is identically
+the recurrent trajectory (1.2.524),
+and the lateness is recorded at
+66.1.1, not argued away.
+
+THE J CONDITION, WEIGHED AND NOT
+CROSSED. The condition as the walk
+carries it (stated at 62.2.2; weighed
+at 63.2.2, 64.2.2 and 65.2.2): J is
+crossed when a member's mechanism
+consults a reference beyond the
+trajectory for a verdict — a scorer
+reading anything but the trajectory's
+own states. This paper fields two
+mechanisms that stand near the line,
+and both stay on the trajectory's
+side of it. The convergence exit
+(1.2.653) reads the KL divergence
+between the trajectory's own
+successive distributions and returns
+stop-or-continue: a halting signal,
+not a verdict on any state — nothing
+is scored, nothing outside the
+trajectory is read, and the threshold
+is a constant, not a reference. The
+self-speculative verifier (1.2.656)
+compares the model's shallow draft
+against the same model run deeper:
+the reference consulted is the
+trajectory itself at greater length,
+which is this cluster's definition of
+a reference, not the oracle's. Weighed
+and not crossed; the condition stands
+open, falsifiable where it has always
+been falsifiable — Q215, Q219 and
+Q222 — and now at the halting seam,
+Q226: whether a signal that cannot
+tell done from stalled is already a
+verdict in embryo.
+
+CLUSTER AV HELD APART. The denoising
+trajectory is a different object: a
+learned thought space, a schedule of
+denoising steps, a state that begins
+as noise and is cleaned. This paper's
+own Remark 3.1 does the holding: the
+authors ablated the diffusion-like
+variants — noise injected into the
+state does not help, and a
+step-conditioned core interacts badly
+with path independence — and what
+remains is a deterministic iteration
+of a shared block toward a fixed
+point or an orbit, trained by
+truncated unrolling, which the paper
+itself names a scalable alternative
+to both equilibrium solvers and
+diffusion objectives. The initial
+state is random, but it is a starting
+point the computation must be
+independent of, not a corruption the
+computation removes.
+
+CLUSTER AU HELD APART. No generator is
+trained against a verifier, and
+nothing is synthesized for a checker's
+consumption: the model is pretrained
+by ordinary likelihood and its
+abilities are read off it, not
+produced for inspection.
+
+CLUSTER AP HELD APART. Nothing is kept
+in the work as running code: the
+paper releases a model and a training
+codebase, but its claims are about a
+trained network's behaviour, not
+about a program's executions, and no
+artifact in it is maintained as an
+instrument.
+
+CLUSTER AC HELD APART. The search
+cluster's shape is a candidate set
+generated, scored and selected among
+at inference. The speculative decoder
+(1.2.656) generates candidates, but
+they are the model's own continuations
+and the test that accepts them is the
+same trajectory deepened — no external
+criterion scores a field of candidates
+and picks a winner.

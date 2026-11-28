@@ -1,0 +1,21 @@
+Concept: the supervision readout
+schedule. Where in the loop a routing
+reads the trajectory it supervises —
+and Paper 043's finding that its two
+routings want opposite schedules. The
+direct routing performs best reading
+the post-loop states h^(R) (70.0
+against 68.2 per-iteration): the blocks
+refine fully before any of them is
+scored. The auxiliary-decoder routing
+performs best reading per-iteration,
+block t at iteration t (69.9 against
+68.4 post-loop): the schedule shortens
+the gradient path its extra decoder
+lengthens. The wrong pairing costs
+1.5-1.8 points either way. The schedule
+is a load-bearing choice, not a detail,
+and it is routing-relative — no single
+readout point serves both routings.
+Source: Paper 043 (Sections 3.3, 3.4,
+4.3.1, Table 4).

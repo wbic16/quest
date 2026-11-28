@@ -1,0 +1,63 @@
+# 68.2.2 — Cluster placement
+
+Cluster AT is EXTENDED — its tenth
+paper. The iterated object is the
+recurrent trajectory (1.2.524), and the
+paper's act is on its training: it
+schools the trajectory. Where Paper 043
+(LOTUS, Chapter 61 — Fan and Lee's own
+later work) supervises every latent step
+against a gold chain, this paper, the
+earlier member of the same line,
+supervises nothing but the final answer,
+delivered after exactly the task's own
+step count; the trajectory is left to
+invent its intermediate steps, and the
+invention is what generalizes. Against
+the cluster's other acts — Paper 039
+read the trajectory, 040 manufactured
+it, 042 priced its loops, 044 priced its
+prefixes, 046 constructed its steps, 047
+rewarded its outcomes, 048 pretrained it
+— this one teaches it an algorithm by
+withholding everything except when to
+stop and what done looks like.
+
+Cluster AV held apart: no denoising, no
+learned thought space; the loop runs in
+the model's ordinary embedding space on
+algorithmic tasks. Cluster AW held
+apart: the survey of Chapter 67
+describes this family — this very paper
+stands in its bibliography — but this
+paper performs an act; it does not
+survey. Clusters AU, AP and AC held
+apart: no artifact is optimized, no
+population is run, no anatomy is
+performed.
+
+The J crossing condition (62.2.2) is
+weighed a seventh time. The condition:
+the mechanism consults a reference
+distinct from the thing judged, for a
+verdict. This paper's two stopping rules
+divide on the condition's two sides, and
+neither crosses. The oracle rule
+(1.2.677) reads the task's step law T(n)
+— a property of the problem, known
+before the run begins; it is not
+consulted about this run, and it returns
+a count, not a verdict. The maximum-
+confidence rule (1.2.678) reads the
+run's own decoded outputs and keeps the
+step the run itself scores highest — a
+signal drawn entirely from the judged
+object, the same side of the line as
+Paper 048's convergence exit. No
+reference beyond the trajectory and the
+task's own law is consulted. NOT
+CROSSED, stated falsifiably: a variant
+whose stopping rule queried a held-out
+verifier, a second model, or a stored
+table of correct answers would cross,
+and this seam stays open (Q234, Q235).

@@ -1,0 +1,86 @@
+# 81.3.1 — References
+
+Sean O'Brien & Mike Lewis,
+'Contrastive Decoding Improves
+Reasoning in Large Language
+Models', arXiv:2309.09117v2 [cs.CL]
+(submitted 17 Sep 2023; revised 29
+Sep 2023) — the held text, read
+entire: the arXiv HTML form
+(202,249 bytes, sha256
+1abf6511ab76df8e0be39755515e2b9371
+730066e4f1292239c89a9a662c912b),
+its text layer held beside it
+(43,220 bytes, sha256
+0b5b71910188c1077959730019d6246680
+9ded9129c16803134c144801fe418e).
+The authors' affiliations as
+printed in the held version:
+University of California, San
+Diego (O'Brien) and Meta AI
+(Lewis), the first author's work
+done as an AI resident at Meta.
+The queue record: rank 27 of the
+reference frontier, cited by
+Chapter 56's paper (LoopCD) in its
+bibliography — the citation that
+carried the work into the walk's
+queue at leg 1; the record carried
+the identifier only, its title and
+authors null, and is completed
+from the arXiv record as the rank
+is marked filed. Imports:
+contrastive decoding itself
+(1.2.525; Li et al. 2022 — the
+second author's own earlier paper,
+the queue's rank 31); DoLa (Chuang
+et al. 2023, filed as Paper 056),
+named in the held text as
+concurrent work; chain-of-thought
+prompting (Wei et al. 2023);
+self-consistency (Wang et al.
+2023b); and the LLaMA record
+(Touvron et al. 2023), the family
+every headline run stands on. The
+filing's frontier: thirty-six
+references, classified by a held
+script over the held text — the
+pre-processor's references leg
+returned 0 on the unnumbered
+author–year list. Seven entries
+already stand in the queue: DoLa
+at rank 20, filed; Li et al. 2022
+at rank 31; GSM8K at rank 36; MMLU
+at rank 37; PIQA at rank 38;
+WinoGrande at rank 39; and ARC at
+rank 42 — the probable tier
+verified by hand against title
+identity, every match true, and
+the list's two most famous absences
+confirmed by direct search of the
+queue: chain-of-thought prompting
+and self-consistency are cited
+here and stand in no queue record.
+Twenty-nine are new (would-be
+ranks 625-653): the benchmark
+records (HellaSwag, MATH, TriviaQA,
+OpenBookQA, CommonsenseQA, SIQA,
+StrategyQA, BoolQ, AQuA, ASDiv,
+SVAMP), the model records (LLaMA,
+PaLM 2, the GPT-4 report, FLAN),
+the contrast's wider kin (DExperts,
+FUDGE, Contrastive Input Decoding,
+GRACE — the last an external
+step-level discriminator, the
+crossing's shape in another group's
+hands, named here and not filed),
+the sampling line (nucleus, top-k,
+typical), the reasoning-prompting
+records (the second Wang et al.
+2023, the Qiao et al. survey, Fu
+et al. 2023), ROSCOE, and the
+scaling-laws record of Kaplan et
+al. No queue record is touched by
+them; the walk's connection to
+this work is inbound, from Chapter
+56.

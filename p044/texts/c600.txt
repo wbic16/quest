@@ -1,0 +1,27 @@
+Concept: Latent Thinking Optimization
+(LTO). The paper's method: reward
+optimization performed on the
+distribution of latent trajectories
+rather than on tokens or text. A latent
+reward model (1.2.601) scores the
+trajectories the unchanged base model
+samples; the sampling distribution is
+then tilted toward the high-reward
+region of trajectory space, realized
+exactly by acceptance by reward gap
+(1.2.604) as the reward-tilted latent
+policy (1.2.603) that the KL-regularized
+objective defines in closed form.
+Nothing in the base model is retrained
+and no gradient touches it: the
+optimization is a selection, executed at
+inference, over trajectories the model
+already produces — which is both its
+cheapness and its ceiling (1.2.609). On
+the recurrent-depth reasoner it is the
+best method in every column of the
+paper's main table; on general LLMs read
+through layer states (1.2.607) it is
+best in all twenty model-dataset cells.
+Builds on 1.2.523 and 1.2.601. Source:
+Paper 044, Sections 5-6.

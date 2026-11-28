@@ -1,0 +1,49 @@
+# 1.2.873 — the coverage collapse
+
+Finetune a generator longer and
+two measures of it move in
+opposite directions. The
+single-guess score — test@1, the
+share of problems its first draw
+solves — keeps rising; the
+many-guess score — test@100, the
+share solved by any of a hundred
+draws, the same any-of count the
+country holds at 1.2.855 — falls.
+The work reads the divergence for
+what it is: overtraining makes
+the generator overconfident, its
+sample distribution narrows
+around its favourite approach to
+each problem, and the hundred
+draws become a hundred copies of
+one guess. Coverage — the breadth
+of distinct attempts a problem
+receives — is a resource the
+ranked selection (1.2.870) spends,
+and training consumes it while
+improving the very score the
+selection is meant to beat. The
+work's management of the trade is
+empirical and stated plainly: the
+generator is finetuned for two
+epochs, not to convergence,
+because the third epoch buys
+single-guess accuracy with
+many-guess coverage; and dropout
+— the work uses twenty percent,
+against the family's usual five
+— restores both measures at
+once, the single case in the
+work where the trade dissolves.
+The concept's delta against the
+held count is the use: pass@k
+prices a budget against a fixed
+generator; here the same count is
+run as a gauge on the generator
+itself across training, and the
+gauge moves against the score it
+was built to serve. Whether the
+trade is a law of finetuning or
+an artifact of this recipe is
+Q326. (Paper 072, Chapter 90.)

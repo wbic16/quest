@@ -1,0 +1,41 @@
+# 1.2.695 — mLISP's packing
+
+The reduction of MLISP's nine symbols
+(1.2.685) to seven — 0 a b c d e f —
+by packing the inputs. Where MLISP
+gives a function three addresses
+(i, j, k), mLISP gives it one argument
+e and packs the inputs into it as a
+pair: a binary function's argument is
+the pair {x,y}, a ternary's the nested
+pair {x,{y,z}}. The old addresses
+become textual macros over the one
+argument — in a text mentioning k,
+i is ea, j is eba, k is ebb; in one
+mentioning i or j, i is ea and j is
+eb — expanded before anything is
+parsed, so the seven-symbol machine
+never sees them. Recursion's f now
+takes the one packed argument, and a
+defined symbol pops a value exactly
+when its body mentions e or f. The
+corpus re-strings cleanly: mLISP's
+Table 1 carries the same seventeen
+definitions as MLISP's ladder
+(1.2.687), each body the packed form
+of its nine-symbol original — plus
+becomes iib0jccfjd, subtraction
+jibjbcfid. What the reduction costs is
+length (each address becomes two or
+three characters) and what it buys is
+alphabet: two fewer symbols, the same
+Turing-complete ground. The work keeps
+the nine-symbol version for its
+tableaus, judging its strings slightly
+shorter and more readable; the
+seven-symbol version stands as the
+proof that the packing is free. Filed
+from Paper 051; the house executed
+the packed ladder (addition,
+subtraction, the prime test) at
+69.1.3.

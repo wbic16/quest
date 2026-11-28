@@ -1,0 +1,23 @@
+Warning: Permanently added '100.93.140.59' (ED25519) to the list of known hosts.
+before transferred (attempt 1)
+after transferred (attempt 1)
+bf8d2b460be30ac6d6a75ec3b90e66af0c552b05f8d0a6a2edad7c9cf8e943a5  /home/wbic16/r54-before.phext
+2dcd3c8cf29910e38cedaeb8d671f9193b81f80342a33e5bd01e324e318d5111  /home/wbic16/r54-after.phext
+=== CHECK (restructured) ===
+mode: check
+input: /home/wbic16/r54-after.phext (6117682 bytes, xxh64 dfdb9704f6969890)
+scrolls: 2571
+registry: section 1.1.1/1.1.1/1.4. — 2565 listed entries + 6 section pages (True/stipulation by self-entry)
+counts: True 685 (stipulation 455, verified 230); False 2 (refuted 2); Unknown 1877 (attributed 1696, open 94, synthesis 85, estimate 2); Fiction 7 (construction 7)
+verdict: ACCURATE
+assumptions: none
+check exit: 0
+=== PRESERVE (restructure) ===
+mode: preserve
+before: /home/wbic16/r54-before.phext (6104023 bytes, xxh64 1af37142e7d28ba4) — 2571 scrolls, 2571 entries; counts: True 685 (stipulation 455, verified 230); False 2 (refuted 2); Unknown 1877 (attributed 1696, open 94, synthesis 85, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/r54-after.phext (6117682 bytes, xxh64 dfdb9704f6969890) — 2571 scrolls, 2571 entries; counts: True 685 (stipulation 455, verified 230); False 2 (refuted 2); Unknown 1877 (attributed 1696, open 94, synthesis 85, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 0 additions, 0 legal transitions, 2571 unchanged
+verdict: ACCURATE
+assumptions: none
+preserve exit: 0

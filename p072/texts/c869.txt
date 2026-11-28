@@ -1,0 +1,54 @@
+# 1.2.869 — the trained verifier
+
+A judge that is trained, not
+written. Take a generator of the
+same family as the solver, add a
+scalar head at the solution's
+final token, and finetune the
+whole on solutions the generator
+itself sampled — one hundred per
+training problem of the worked
+examination (1.2.868) — each
+labeled by whether its final
+answer is right (1.2.872), under
+an objective that trains the judge
+and the language model together,
+so the judge keeps its reading of
+solutions while it learns to score
+them. It is initialized from the
+generator's own weights and sees
+the generator's own distribution:
+a judge of one solver's work,
+fitted to that solver's habits.
+Its delta against the book's
+held judges is the ground it
+stands on. The exact-match verdict
+(1.2.700) is a rule — it consults
+the key and knows nothing else;
+the differential oracle (1.2.828)
+is a reference program, executed;
+the reference-answer judge
+(1.2.716) is prompted, never
+trained, and consulted at the
+moment of judgment. This one
+consulted the key once, at
+training, through a hundred
+thousand labels, and at judgment
+consults nothing: the reference
+survives in it as weights. The
+work is careful about what the
+judge is for — it is not a better
+solver, and alone it solves
+nothing; it exists to be spent by
+the ranked selection (1.2.870),
+and the work measures the pair
+together: a 6B generator judged
+this way matches a finetuned 175B
+generator guessing once, in a
+comparison the work prints only
+as a figure, carried as a caveat
+at 90.1.4. Whether a trained judge
+whose reference is internalized
+still judges by reference at all
+is the weighing at 90.2.2.
+(Paper 072, Chapter 90.)

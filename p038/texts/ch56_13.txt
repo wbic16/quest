@@ -1,0 +1,48 @@
+# Paper 038 — the house's check record
+
+THE FETCH. The paper was read entire on
+2026-11-24 in its HTML form at
+arXiv:2610.02185v1 — abstract, six
+sections, and appendices A-H, references
+included.
+
+THE HOUSE CHECK. The house does not re-run
+benchmarks; what it can check is whether
+the paper's arithmetic agrees with
+itself. A battery was run over the printed
+tables (the script and its values stand
+with this taking-in's record): every
+printed delta of Tables 1(a), 1(b), 3(b)
+and A6 recomputed from the printed cells —
+all exact at printed precision; every
+printed mean delta recomputed — all exact;
+the headline FLOP range recomputed from
+Table A9's six half-depth fractions —
+removed shares 22.5% to 48.2%, fractions
+0.52 to 0.78, as the abstract and Section
+4.3 state, the pairs consistent at the
+tables' printed precision (fractions carry
+two decimals against the removals' one);
+Table A7's seven FLOP multipliers
+recomputed from their head and coda shares
+— all exact; Appendix C.1's row counts
+recomputed — GSM8K improves in six of ten
+rows, MMLU-Pro in nine of ten, as the text
+states; the conclusion's 'five to seven
+points' read against Table 1(a)'s four
+mean deltas — 5.27, 6.22, 6.70, 7.33,
+standing at 5.75 and 7.02 by model. One
+tension found, recorded at 56.1.4: a
+caption that overstates its own table by
+one displayed unit. These consistencies
+stand by receipt: this scroll is the
+receipt.
+
+WHAT STANDS ATTRIBUTED. Every benchmark
+number itself — the scores, the gains,
+the divergences, the sweeps — stands as
+the authors report it, not re-run by the
+house. The check above settles that the
+paper's claims agree with its tables; it
+settles nothing about the world the tables
+describe.

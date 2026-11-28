@@ -1,0 +1,22 @@
+Concept: the O*NET rating triple — every
+SciNet task rated, in each subfield where
+it appears, on O*NET's three scales:
+importance (1 to 5), relevance (0 to 100:
+of 100 researchers, how many perform it at
+least occasionally), frequency (1 to 7,
+yearly-or-less to hourly-or-more). 26,803
+ratings in the release. O*NET collects
+these by surveying workers; SciNet prompts
+a language model (Claude Opus 5) to answer
+as a researcher of ten or more years in
+the subfield, tasks rated in groups so a
+group shares a scale, with the prompt
+carrying anchors for how O*NET answers
+distribute. A task is Core when relevance
+is at least 67 and importance at least 3,
+Supplemental otherwise — O*NET's own rule.
+The methodology states plainly that the
+anchors were tuned on the same O*NET tasks
+used to evaluate the ratings, so that
+evaluation is not independent. Source:
+Paper 037 (METHODOLOGY.md Section 4).

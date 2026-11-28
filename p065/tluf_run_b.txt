@@ -1,0 +1,26 @@
+TLUF solver leg B for Paper 065 / Restructuring Pass #38 (run on ni-knight, 2026-11-25).
+before = p065-post065.phext, sha256 20d4b90f97a0b4854618d0f5d41a352d2c7ddb734c9cc2bb72054274b604740c (the post-filing build);
+after = the restructured research.phext, sha256 cc7270697ef457023939b4cbe6ec075a478cefc1e0795b6b34fce6f841ed1b8c.
+
+final transferred (attempt 1)
+binary: /home/wbic16/tluf-solver-build/target/release/tluf-solver
+20d4b90f97a0b4854618d0f5d41a352d2c7ddb734c9cc2bb72054274b604740c  /home/wbic16/p065-post065.phext
+cc7270697ef457023939b4cbe6ec075a478cefc1e0795b6b34fce6f841ed1b8c  /home/wbic16/p065-final.phext
+=== CHECK (restructured) ===
+mode: check
+input: /home/wbic16/p065-final.phext (4202020 bytes, xxh64 2176c2010a5beedd)
+scrolls: 1898
+registry: section 1.1.1/1.1.1/1.4. — 1892 listed entries + 6 section pages (True/stipulation by self-entry)
+counts: True 603 (stipulation 451, verified 152); False 2 (refuted 2); Unknown 1286 (attributed 1169, open 55, synthesis 60, estimate 2); Fiction 7 (construction 7)
+verdict: ACCURATE
+assumptions: none
+check exit: 0
+=== PRESERVE (restructure) ===
+mode: preserve
+before: /home/wbic16/p065-post065.phext (4198456 bytes, xxh64 7c661eb56b4848e4) — 1898 scrolls, 1898 entries; counts: True 603 (stipulation 451, verified 152); False 2 (refuted 2); Unknown 1286 (attributed 1169, open 55, synthesis 60, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/p065-final.phext (4202020 bytes, xxh64 2176c2010a5beedd) — 1898 scrolls, 1898 entries; counts: True 603 (stipulation 451, verified 152); False 2 (refuted 2); Unknown 1286 (attributed 1169, open 55, synthesis 60, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 0 additions, 0 legal transitions, 1898 unchanged
+verdict: ACCURATE
+assumptions: none
+preserve exit: 0

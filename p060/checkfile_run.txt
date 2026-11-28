@@ -1,0 +1,12 @@
+[PASS] present paper.txt arXiv:2311.12424v3: found in paper.txt
+[PASS] ratio 0.79 / 9.48 == 0.0833 tol 0.001: 0.79 / 9.48 = 0.08333333333333333
+[PASS] ratio 9.48 / 0.79 == 12.00 tol 0.01: 9.48 / 0.79 = 12
+[PASS] arith 32 - 1 == 31 tol 0: 32 - 1 = 31
+[PASS] arith 21 * 100 == 2100 tol 0: 21 * 100 = 2100
+[PASS] ratio 0.0017 / 0.000612 == 2.78 tol 0.01: 0.0017 / 0.000612 = 2.7777777777777777
+[PASS] ratio 0.000612 / 0.000132 == 4.64 tol 0.01: 0.000612 / 0.000132 = 4.636363636363636
+[PASS] arith 0.000612 - 0.000132 == 0.00048 tol 0.000005: 0.000612 - 0.000132 = 0.00048
+[PASS] present paper.txt b = 70: found in paper.txt
+[PASS] present paper.txt T = 15: found in paper.txt
+
+10 checks: 10 PASS, 0 TENSION, 0 FAIL

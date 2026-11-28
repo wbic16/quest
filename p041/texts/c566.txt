@@ -1,0 +1,21 @@
+Concept: the minimal reproducer.
+Property-based testing's claim-bearing
+unit: when a generated input violates a
+property, shrinking reduces it —
+deleting, simplifying, zeroing — until a
+small input still exposes the failure,
+and that input, not the campaign, is
+what a bug report carries. In this work
+the mechanism is load-bearing at scale:
+every reported bug was validated with a
+minimal reproducer before it went
+upstream, the stated reason agent-found
+bugs could be maintainer-actionable in
+bulk — the SQLite corruption is three
+DELETE statements, the OCaml crash a
+twelve-line program, the PostgreSQL
+blowup a single nested query. A find
+without its reproducer is an anecdote;
+with it, a receipt. Source: Paper 041
+(blog; companion paper, Section 4 and
+Appendix A).

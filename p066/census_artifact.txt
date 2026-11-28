@@ -1,0 +1,13 @@
+== v0.1.6: tasks=164 keys=['atol', 'base_input', 'canonical_solution', 'contract', 'entry_point', 'plus_input', 'prompt', 'task_id', 'test']
+   base: avg=9.5732 median=7.0 min=1 max=105 sum=1570
+   plus: avg=754.5183 median=974.0 min=2 max=1000 sum=123741
+   total: avg=764.0915 median=982.5 min=12 max=1100 sum=125311
+   contracts non-empty: 164
+   task_ids first/last: HumanEval/0 .. HumanEval/163
+== v0.1.9: tasks=164 keys=['atol', 'base_input', 'canonical_solution', 'contract', 'entry_point', 'plus_input', 'prompt', 'task_id', 'test']
+   base: avg=9.5732 median=7.0 min=1 max=105 sum=1570
+   plus: avg=754.5061 median=974.0 min=2 max=1000 sum=123739
+   total: avg=764.0793 median=982.5 min=12 max=1100 sum=125309
+   contracts non-empty: 164
+   task_ids first/last: HumanEval/0 .. HumanEval/163
+row indexes written

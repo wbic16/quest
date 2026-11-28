@@ -1,0 +1,117 @@
+# 100.1.2 — The formal core: four stated machines
+
+THE SETTING AND THE PAIR. G is a
+real reductive group, P a standard
+parabolic with nilradical n; pi
+ranges over Rep^{infty,F}(G),
+smooth Frechet representations of
+moderate growth. The work defines
+two functors (1.2.931), both with
+closure: the quotient
+CJ^infty_P(pi), an inverse limit of
+Hausdorff quotients, and the
+submodule CJ^infty_{s,P}(pi), an
+intersection of closed subspaces.
+Its key-results diagram (Section
+1.5) names twelve results; the
+filing's concepts carry them: the
+seminorm property (1.2.933),
+stability (1.2.932), surjectivity
+(1.2.934), the epiness package and
+its injectivity boundary (1.2.934),
+transitivity (1.2.931), the
+Schwartz-algebra faces of the
+submodule (1.2.932), the abelian
+categories of a parabolic (inside
+1.2.936), globalization (1.2.936),
+the Artin-Rees lemma and the
+exactness it buys (1.2.935), the
+Hausdorff derivative (1.2.937), and
+the real Bernstein-Zelevinsky
+filtration (1.2.938). Two worked
+warnings stand in the introduction:
+Example 7.3's counterexample, where
+the quotient functor fails to
+preserve an injection; and
+Example 19.5, where the canonical
+embedding of the filtration has a
+non-closed image — the gap the
+nuclearity conjecture (Q366) is
+stated to close.
+
+STATE MACHINES (charter rule 13) —
+four, all stated by the work, drawn
+here:
+M1 — the closure-filtration
+machine of Section 4. States: a
+representation pi; FILTERED (the
+decreasing closed subspaces
+closure(n^k . pi)); QUOTIENTED
+(CJ^infty_P(pi), the inverse limit
+of the quotients); INTERSECTED
+(CJ^infty_{s,P}(pi)). Moves: because
+every step is closed before it is
+used, every quotient is Hausdorff
+by construction — the machine
+never produces a non-Hausdorff
+state. The gap named: the machine
+trusts closure to be harmless;
+what closure adds to n^k . pi is
+priced only on the Casselman-
+Wallach side, by the folklore
+conjecture (Q367).
+M2 — the stability machine of
+Section 5. States: the submodule
+CJ^infty_{s,P}(pi); ACTED ON
+(n . CJ^infty_{s,P}(pi)); RECLOSED
+(closure of the action) — the move
+returns the state to the submodule
+itself (Corollary 5.2), and the
+two-step form is idempotence
+(Corollary 5.3). The gap named: the
+machine's motor is the seminorm
+family (1.2.933), an analytic
+substitute for the Artin-Rees
+constant this category does not
+have; for modules that are not
+finitely generated the machine
+does not stabilize at all.
+M3 — the Artin-Rees transfer
+machine of Sections 11 and 14.
+States: an Artin-Rees datum on the
+(g,K) side (Lemma 14.1);
+GLOBALIZED (carried through the
+extended Casselman-Wallach
+equivalence of Theorem 11.4);
+EXACT (both functors preserve
+strict short exact sequences,
+Theorem 14.3). The gap named: the
+transfer exists only where
+globalization does — inside the
+Casselman-Wallach country the
+machine runs, outside it there is
+no road.
+M4 — the Bernstein-Zelevinsky
+filtration machine of Sections
+18-19. States: a representation pi
+of M_{n+1}; DERIVED ((Phi^-)^k(pi),
+Hausdorff by 1.2.937); QUOTIENTED
+(by tau_k, the maximal v-stable
+closed submodule — a Casselman-
+Jacquet quotient of the
+derivative); INDUCED BACK
+((Phi^+)^k of the quotient);
+CLOSED UP (Lambda_k(pi), the
+closure of the canonical image);
+READ OFF (the subquotient
+Lambda_k / Lambda_{k+1}, priced by
+Theorem 19.4). The gap named: the
+induction back lands on the
+closure of the image, not the
+image — where the two differ
+(Example 19.5) the machine files
+the closure, and the difference is
+Q366's question.
+Tracker total after this filing:
+311 state machines (274 stated, 37
+inferred).

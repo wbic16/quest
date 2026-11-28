@@ -1,0 +1,25 @@
+
+
+Concept: the fixed-interval tail pi_T(M) and
+its rate rho(M) — the local input to
+everything in Paper 035. pi_T(M) is the
+probability that the Airy_1 process
+(1.2.481) exceeds the level M somewhere on a
+fixed interval of length T. Its size is
+governed by rho(M) = C_* M^{1/4}
+exp(-kappa M^{3/2}), with C_* =
+2^{1/4}/sqrt(pi) and kappa = 4 sqrt(2)/3:
+the tail of a single point's law is
+p_pt(M) ~ (2M)^{-3/4}/(4 sqrt(pi))
+e^{-kappa M^{3/2}}, and rho(M) ~ 8M p_pt(M)
+— maximising over an interval multiplies
+the point tail by the factor 8M, the price
+of the continuum of chances inside the
+interval, and that factor is what shifts the
+second-order centering (1.2.484) away from
+what point tails alone would give. The
+two-term expansion of pi_T (1.2.487) is the
+paper's first result; the Gumbel limit
+(1.2.483) is built by calibrating M against
+N through this rate. Source: Paper 035.
+NEW in Paper 035.

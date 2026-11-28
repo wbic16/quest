@@ -1,0 +1,348 @@
+===== 1.2.1045 (1153 chars) =====
+Concept: a real reductive group, the
+book's definition — the object of
+Paper 094 (its Chapter 2, section
+2.1, 'The definition of a real
+reductive group'). The book's first
+volume fixes the class of groups the
+whole treatise works on; its author's
+later exposition states the definition
+in the elementary form it attributes
+to this book: a subgroup of GL(n, R)
+that is the locus of zeros of
+polynomial functions on the matrix
+algebra and is invariant under matrix
+transpose, with G a finite covering of
+an open subgroup of such a group. The
+contemporary review prints the same
+form: a topologically closed subgroup
+of GL_n(F), F = R or C, closed under
+conjugate transpose — 'we take this
+as the definition of a real reductive
+group G. These are the basic objects
+of study in Wallach's book.' The
+class is the ground every later
+filing in the cluster presupposes:
+the Borel-Wallach class of 1.2.1017
+is this definition's generality, and
+the exposition's setup runs on it
+before any completion is built. Filed
+from the printed contents, the
+author's exposition, and the review;
+the book's own section text is not
+held.
+Source: Paper 094. NEW in Paper 094.
+
+===== 1.2.1046 (1020 chars) =====
+Concept: norms on a real reductive
+group — the scale of Paper 094 (its
+Chapter 2, appendix 2.A.2, 'Norms on
+real reductive groups'). The book
+equips its group (1.2.1045) with a
+norm: a function g -> kgk such that
+the sublevel sets are compact and
+kxyk <= kxk kyk, K-invariant on both
+sides in the exposition's account,
+which takes the definition 'in the
+sense of' this book and its key
+comparison from the appendix's own
+numbering: for a strongly continuous
+Banach representation there are
+constants C and r with the operator
+norm bounded by C kgk^r (the
+exposition's citation '[RRGI]
+2.A.2.2'). The norm is the ruler the
+moderate-growth condition is measured
+against in every later form the book
+holds (1.2.1022, 1.2.1034): growth is
+polynomial in kgk. The citing chain
+spends the appendix directly — Paper
+082 fixes its algebraic scale 'as in
+[BK14, 2.1.2] (also see [Wa88,
+Section 2.A.2])'. Filed from the
+printed contents and the exposition;
+the appendix's own text is not held.
+Source: Paper 094. NEW in Paper 094.
+
+===== 1.2.1047 (1092 chars) =====
+Concept: the Jacquet module of an
+admissible (g, K)-module — the engine
+of Paper 094's Chapter 4 (its section
+4.1, 'The Jacquet module of an
+admissible (g, K)-module'). For a
+parabolic with nilradical n, the
+module's Jacquet module is its
+coinvariants under n — the quotient
+by the closure of n's action — the
+construction that passes from a
+representation of G to a
+representation of the Levi factor,
+along which asymptotics are read. The
+book builds its fourth chapter on the
+functor: section 4.2 is 'Three
+applications of the Jacquet module',
+and the chapter's remaining sections
+run the asymptotic theory of matrix
+coefficients off it (1.2.1049). The
+functor is the ancestor of the
+cluster's working objects: the
+Casselman-Jacquet functors of 1.2.505
+are its topological completion, and
+the generalized Jacquet modules of
+1.2.962 its twisted generalization —
+each filed from its own paper; this
+scroll files the construction at the
+book where the citing chain's ground
+form stands. Filed from the printed
+contents; the section's own text is
+not held.
+Source: Paper 094. NEW in Paper 094.
+
+===== 1.2.1048 (1128 chars) =====
+Concept: the embedding coresolution —
+Proposition 4.2.3 of Paper 094, as the
+citing chain spends it. Chapter 54's
+proof of its Theorem 5.1 runs on
+Casselman's embedding theorem: every
+Casselman-Wallach representation
+embeds closedly into a representation
+induced from a finite-dimensional
+smooth representation of the minimal
+parabolic, and applying the embedding
+successively to the Casselman-Wallach
+cokernels yields a strict coresolution
+of the representation by induced ones.
+For that step the founding chapter
+cites exactly two warrants in one
+breath: 'see [Wal88, Proposition
+4.2.3] and [HT98, Proposition 3]' —
+this book's proposition, standing in
+its section 4.2, 'Three applications
+of the Jacquet module', and the
+Hecht-Taylor remark filed at Paper
+090 (1.2.1012). The cluster's main
+comparison proof therefore rests, at
+its load-bearing step, on a
+proposition of this book whose own
+statement stands in the unheld body:
+the filing records the spend, the
+proposition's place in the book's
+architecture, and the pairing of the
+warrants — not the proposition's
+internal form (Q423).
+Source: Paper 094. NEW in Paper 094.
+
+===== 1.2.1049 (1118 chars) =====
+Concept: the asymptotic arc of matrix
+coefficients — Paper 094's Chapter 4
+as a whole ('The Asymptotic Behavior
+of Matrix Coefficients'): the Jacquet
+module (section 4.1, 1.2.1047), its
+three applications (4.2, among them
+1.2.1048), the asymptotic behavior of
+matrix coefficients (4.3), their
+asymptotic expansions (4.4),
+Harish-Chandra's H-function (4.5),
+and the appendices' inequalities
+(4.A.2). The arc is the book's route
+from a module to the growth of its
+coefficients: the exponents of the
+Jacquet module govern the expansion,
+and the expansion governs the
+estimates. It is the first volume's
+half of a subject the cluster has
+met three times since — in the
+author's 1983 asymptotic expansions
+(standing in the would-be frontier at
+667, the predecessor Paper 093's
+sequel runs on), in Paper 093's own
+asymptotic expansion (1.2.1044), and
+in the comparison cluster's
+leading-term theory (1.2.1024). Filed
+at contents level from the printed
+contents; which of the later forms
+descends from this chapter's, and
+which from the 1983 paper's, the held
+record does not say (Q427).
+Source: Paper 094. NEW in Paper 094.
+
+===== 1.2.1050 (1120 chars) =====
+Concept: finite generation and finite
+length — the finiteness equivalence
+the citing chain takes from Paper
+094's Chapter 4. Paper 082, setting
+up its Harish-Chandra category,
+records the classical usage: some
+contents use the condition
+'finitely-generated' over the
+universal enveloping algebra where
+others use 'finite-length', 'and it
+is indeed equivalent to the condition
+of "finite-length" (see e.g. [Ca89,
+Page 394], [Wa88, Chapter 4],
+[AGS15a, Theorem 2.2.2])'. The book's
+third chapter is the equivalence's
+home ground — 'The Basic Theory of
+(g, K)-Modules': (g, K)-modules
+(section 3.3), Harish-Chandra's basic
+theorem (3.4), the subquotient theorem
+(3.5), Osborne's lemma (3.7), the
+subrepresentation theorem (3.8) — the
+theory in which admissibility, finite
+generation, and finite length are
+first held together. The equivalence
+is what lets the cluster's categories
+be stated in either vocabulary; the
+citing paper's warrant for it is this
+book's fourth chapter, filed here as
+spent. Filed from the printed
+contents and the citing text; the
+book's own proof is not held.
+Source: Paper 094. NEW in Paper 094.
+
+===== 1.2.1051 (1115 chars) =====
+Concept: the duality properties of
+the Jacquet functors — the four
+'well-known properties' Paper 086
+takes from Paper 094 ('see Wallach's
+book [Wal88]', its Proposition 7.2).
+For a finite-length moderate growth
+Frechet representation V, with J and
+J* the generalized Jacquet module
+functors of Paper 086's theory and
+D0 the h-finite dual construction:
+(1) D0(J*(V)) is isomorphic to J(V);
+(2) V modulo the closure of n^k V is
+isomorphic to J(V) modulo the closure
+of n^k J(V), for every k; (3) the
+composite functor Gamma o C of Paper
+086's Section 7 is exact; (4) D0
+exchanges the two categories of Paper
+086's framework and is involutive on
+them — D0 D0 V is isomorphic to V.
+Abe's proof of his Proposition 7.1 —
+the identification of his twisted
+Jacquet module with the Gamma-torsion
+of the ordinary one (1.2.966's
+neighbourhood) — runs on exactly
+these four, cited to this book as
+their standing source. The properties
+are the duality the whole Jacquet
+theory turns on, filed at the source
+the citing paper names; the book's
+own statements of them stand in its
+unheld body.
+Source: Paper 094. NEW in Paper 094.
+
+===== 1.2.1052 (1136 chars) =====
+Concept: the Langlands classification
+— Paper 094's Chapter 5, the first
+volume's parametrization theorem.
+Its sections run the classification's
+whole route: tempered (g, K)-modules
+(5.1), the principal series (5.2),
+the intertwining integrals (5.3),
+the classification itself (5.4), its
+applications (5.5), and the two
+worked cases SL(2, R) (5.6) and
+SL(2, C) (5.7), with Langlands' lemma
+and the a priori estimate in the
+appendices. The theorem the chapter
+is named for: every irreducible
+admissible (g, K)-module is the
+unique irreducible quotient of a
+principal series induced from a
+tempered representation of a Levi
+factor, twisted by a strictly
+positive parameter — the
+parametrization of the admissible
+dual by tempered data. The
+classification is the frame the
+cluster's papers all stand inside:
+the Langlands quotients the
+comparison theory compares, the
+principal series its reductions run
+to (1.2.1011), and the rank induction
+of Paper 093's main theorem (1.2.1042)
+are this chapter's vocabulary, filed
+at its source. Filed from the printed
+contents; the chapter's own text is
+not held.
+Source: Paper 094. NEW in Paper 094.
+
+===== 1.2.1053 (1102 chars) =====
+Concept: the fundamental series —
+Paper 094's Chapter 6, 'A
+Construction of the Fundamental
+Series': the cohomological
+construction of (g, K)-modules. Its
+route: relative Lie algebra
+cohomology (6.1), a construction of
+(g, K)-modules (6.2), the Zuckerman
+functors (6.3), vanishing theorems
+(6.4), Blattner type formulas (6.5),
+then the series' credentials —
+irreducibility (6.6), unitarizability
+(6.7), temperedness and square
+integrability (6.8), and the case of
+disconnected G (6.9). The fundamental
+series is the supply side of the
+Langlands classification (1.2.1052):
+where the classification parametrizes
+the admissible dual from tempered
+data, this chapter builds the modules
+the parametrization names, by
+cohomological induction from a
+theta-stable parabolic, and proves
+the built modules have the properties
+their parameters promise. The
+construction is the ancestor in this
+book of the (g, K)-cohomology theory
+of its Chapter 9 and of the
+Vogan-Zuckerman theorem its section
+9.7 states. Filed from the printed
+contents; the chapter's own text is
+not held.
+Source: Paper 094. NEW in Paper 094.
+
+===== 1.2.1054 (1324 chars) =====
+Concept: the two-volume design — the
+architecture of Paper 094 and its
+sequel, as the record states it. The
+contemporary review opens with the
+plan: this book 'lays the groundwork
+for an eventual Part II which will
+culminate with Harish-Chandra's proof
+of the explicit Plancherel formula on
+any real reductive Lie group'. The
+first volume's contents are the
+groundwork in order: the group and
+its norms, the basic theory of
+(g, K)-modules, the asymptotics of
+matrix coefficients, the Langlands
+classification, the fundamental
+series, cusp forms, character theory,
+and unitary representations with
+(g, K)-cohomology. The sequel
+appeared in 1992 (Paper 091): its
+chapters number on from this
+volume's — Chapter 10, Intertwining
+Operators; Chapter 11, the
+completions, where the
+Casselman-Wallach theorem is proved;
+Chapter 12, the leading term; Chapter
+13, 'The Harish-Chandra Plancherel
+Theorem' — the culmination the
+review announced, standing in the
+sequel's contents at the place the
+design reserved for it; Chapter 14,
+abstract representation theory. One
+treatise in two volumes, filed from
+both ends: the design is the reason
+the cluster's ground cites the two
+books as one entry ([RRGI,II] in the
+author's exposition; [Wal88] and
+[Wal92] side by side in the citing
+bibliographies).
+Source: Paper 094. NEW in Paper 094.
+

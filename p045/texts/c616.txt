@@ -1,0 +1,24 @@
+Concept: self-correction along the
+denoising path. The paper's Table 3
+finding: decoded at successive
+timesteps, a forming block's text
+progressively repairs itself — wrong
+operands and results early in the path
+(43+8=51; 54-25=28) are replaced as
+denoising proceeds, correct partial
+results appear and then hold (43+9=52
+stable from mid-path onward), and by
+t = 0.25 the decoded reasoning matches
+the ground truth and stays matched to
+t = 0. The house verified the trace's
+arithmetic: seventeen of its eighteen
+printed equations are exact, the one
+miss the model's own mid-path error the
+table exists to exhibit. The correction
+has no external check behind it —
+nothing scores the intermediate decodes;
+the velocity field itself, conditioned
+on the question and the prior blocks,
+pulls the forming sample toward
+coherence. Source: Paper 045, Section
+4.4 and Tables 3 and 6.

@@ -1,0 +1,21 @@
+Concept: coverage hill-climbing. The
+steering loop of agentic property-based
+testing: run the generator, measure the
+code coverage and the input statistics
+its executions reach, rewrite the
+generator to reach new regions, repeat.
+The dynamics the blog's SQLite account
+makes visible: each feature added to the
+generator's vocabulary exposes bugs not
+only in that feature's implementation
+but in its interactions with every
+feature already under test — the
+reachable fault surface grows with the
+vocabulary's combinations, so the climb
+keeps finding new ground long after a
+fixed generator's returns flatten. The
+engineer may steer the climb
+interactively (the open loop) or leave
+it to the agent (1.2.574). Source:
+Paper 041 (blog; companion paper,
+Sections 2.3 and 4).

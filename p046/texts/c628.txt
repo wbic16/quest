@@ -1,0 +1,20 @@
+Concept: interleaved latent and
+explicit reasoning. The run-time shape
+Paper 046 trains toward: a single
+generated sequence that alternates
+between text tokens and latent steps,
+switching modes as it goes — text
+where the model is fluent, latent
+tokens (1.2.627) where its learned
+confidence behaviour engages them —
+rather than a fixed latent prefix, a
+fixed count of latent steps, or a
+wholly latent chain. The interleaving
+is what the insertion gate (1.2.626)
+teaches and what the difficulty-
+adaptive allocation (1.2.632) is
+measured on: the latent share of a
+run grows with the problem, inside one
+sequence. Builds on 1.2.626 and
+1.2.627. Source: Paper 046, Sections
+1, 4.2 and 5.3.

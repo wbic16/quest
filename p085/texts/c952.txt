@@ -1,0 +1,46 @@
+# 1.2.952 — The transversal degree filtration and the Bruhat filtration of I(sigma)
+
+Sections 1 and 2 of the work, reviewing
+and refining Casselman-Hecht-Milicic
+(the work's reference [8]). On the
+flag variety X = G/P of a minimal
+parabolic, the Bruhat cells C(w) =
+N w-dot P/P are subanalytic submanifolds;
+T(C(w), E(sigma)) is the space of
+tempered E(sigma)-distributions on a
+subanalytic neighbourhood of the cell
+with support in the cell — independent
+of the neighbourhood chosen (Lemma
+1.2). The transversal degree filtration
+F_p T(C(w), E(sigma)) is the annihilator
+of the sections vanishing to order p+1
+along the cell: distributions of
+transverse order at most p. Its graded
+form is algebraic (Lemma 2.5): Gr^p
+T(C(w), E(sigma)) is isomorphic, as a
+U(p)-module, to L_p(w) tensor_{R(C(w))}
+S(C(w), E(sigma))', where L_p(w) is the
+dual of the p-th graded piece of the
+cell's defining ideal; and L_p(w) in
+turn carries a finite filtration whose
+graded pieces are R(C(w)) itself
+(Lemma 2.6), so each Gr^p admits a
+finite filtration with graded pieces
+S(C(w), E(sigma))' (Corollary 2.7).
+Above the cells, the Bruhat filtration
+of I(sigma) — sections vanishing with
+all derivatives along the closed unions
+Z_k of the k smallest cells — has the
+cell spaces as its graded pieces on the
+dual side, I_{k,sigma} / I_{k-1,sigma} =
+T(C(w_k), E(sigma)) (Lemma 2.1). The
+work refines [8] twice and says so: the
+stratification is ordered one cell at a
+time by dimension, where [8]'s was
+coarser, and the coefficient module
+V_sigma is allowed a nontrivial N-action,
+where [8] assumed it trivial. The two
+filtrations together — Bruhat across
+cells, transversal within a cell — are
+the descent the comparison (1.2.947) is
+proved by. (Paper 084, Chapter 102.)

@@ -1,0 +1,37 @@
+# 1.2.832 — the killing requirement
+
+A way of pricing a test case: by
+what it kills. Three currencies
+are used. Branches covered — the
+parts of the reference program a
+test makes run. Mutants killed —
+artificial variants of the
+reference, each carrying exactly
+one seeded fault, that the test
+catches by disagreeing with them.
+And wrong samples killed — real
+incorrect generations, produced
+by actual models, that the test
+exposes. A suite's worth is the
+union of its tests' kills across
+the currencies, and a reduction
+of the suite is sound exactly
+when the union is preserved
+(1.3.379): any requirement some
+test in the full suite satisfies
+must still be satisfied by some
+test in the reduced one. The
+currencies do not agree about
+value — in the paper's reduction
+the empirical currency, sample
+kills, does most of the work,
+and the theoretical two serve as
+base guarantees — and each is a
+proxy with a blind side: a test
+can kill every mutant anyone
+seeded and still miss the fault
+nobody thought to seed, and a
+suite priced on yesterday's
+wrong samples is priced on
+yesterday's ways of being wrong
+(Q301). (Paper 066, Chapter 84.)

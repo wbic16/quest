@@ -1,0 +1,99 @@
+# 94.1.4 — Caveats
+
+One printed difference does not
+recompute. The agreement
+table's delta row gives the
+one-attractor gap as -0.008;
+the row's own cells — the
+halting model's 0.969 against
+the best previous result's
+0.979 — derive -0.010 (94.1.3).
+The other five deltas are
+exact. Whether the two
+thousandths are a rounding of
+unprinted precision or a
+misprint, the work does not
+say; the filed figures are the
+derivable ones.
+
+A summary sentence swaps its
+tables. The learning-to-execute
+section sends Tables 5 and 6 to
+the program evaluation and
+memorization tasks
+'respectively'; the captions
+stand the other way (94.1.3).
+The results themselves are
+unaffected — the Universal
+Transformer is perfect on the
+memorization table and ahead on
+the program table under either
+reading — but a reader who
+trusts the sentence over the
+captions misfiles both.
+
+The translation headline is a
+different configuration. The
+0.9 BLEU improvement is earned
+by a Universal Transformer with
+a fully-connected transition
+and without adaptive computation
+time; the introduction records
+that halting 'marginally
+degraded results on MT'. The
+paper thus fields two models
+under one name — the halting
+model of the small structured
+tasks, and the fixed-depth model
+of the large one — and no table
+prices them against each other
+on the same task (Q340).
+
+The headline rows are the best
+of ten runs. The bAbI protocol
+conducts ten runs with
+different initializations and
+picks the best model on the
+validation set; the first
+table's rows, and Appendix E's
+best-seed table behind them,
+are that best seed's. The same
+appendix prints the seed
+averages — 0.73, 1.12, 6.34,
+11.21 — which stand far from
+the headline row (the joint
+one-thousand average, 11.21,
+against the best seed's 7.78).
+Both are filed; the
+headline is the best seed's,
+and the work states the
+selection openly.
+
+The universality is a sketch
+under assumptions. Section 4
+and Appendix B argue by
+reduction and by the contrast
+of sequential step counts; no
+theorem with stated hypotheses
+is proved, the step count that
+carries the argument is
+supplied by the examiner as a
+function of input length, and
+no trained run in the work
+exercises it (1.2.900, Q341).
+The claim is filed as the work
+states it — 'under certain
+assumptions' are its own words.
+
+The reported scores are the
+work's, as printed, and cannot
+be re-run from this desk; the
+previous-best rows of its
+tables are other works' numbers
+as this work reports them, and
+the agreement table's text
+carries a best-LSTM figure of
+99.18 percent against its own
+table's 0.991 — the text's
+number is the cited paper's,
+the table's the rounded one.

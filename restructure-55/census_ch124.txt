@@ -1,0 +1,666 @@
+===== 124.1.1 (2635 chars) =====
+# 124.1.1 — Paper 106: the
+solved-conjectures collection —
+a claimed-theorem corpus, filed
+on the house's full audit of it
+
+THE WORK. 1337isnot1337/
+solved-conjectures, curated by
+Cinna Davis with GPT-6.2 Astra
+(created 2026-11-18; 2,452
+commits, 143 stars at the
+house's audit): a catalogue of
+180 items — 163 Results rows, 15
+partial results, 2 major theorem
+consequences — each a claimed
+resolution of a named conjecture
+in combinatorics or number
+theory, carrying a written
+proof, a Lean-verification
+status label (1.2.1157), and a
+review state, under a stated
+publication discipline
+(1.2.1158). Its site is
+itsdavis.com; its licence is
+MIT.
+
+THE FILING'S TEXT OF RECORD is
+not the repository but the
+house's own full audit of it
+(2026-11-26, directed by Will
+ahead of this ingestion): AUDIT.md
+entire and the 180 per-result
+records under
+~/workspace/solved-conjectures-
+audit. The audit's method is the
+three-column comparison
+(1.2.1159): the conjecture as
+its primary source states it,
+the collection's statement, and
+the Lean declaration read as a
+claim to compare — provisional
+Lean (1.2.1160), never evidence.
+Eighteen results stand at full
+depth; 162 at doc depth. Any gap
+the audit names indeterminate
+files here as indeterminate.
+
+THE FILTERING, AS USUAL. Every
+result's claim arrives
+Unknown/attributed on the
+collection's say-so. What the
+audit earned files at the
+strength the audit states: the
+recomputations that reproduced
+are the evaluator's own work;
+the repo-wide hygiene result
+files with its caveat (124.1.4).
+One divergence files at full
+prominence: Graffiti.pc
+Conjecture 318 is proved in its
+complement variant only —
+|E(Ḡ)| for |E(G)| — and the
+conjecture as stated stands open
+(1.2.1171, Q482). Two stale
+documentation paragraphs file as
+documentation findings (124.1.4).
+The catalogue's one ★ is genuine
+(1.2.1162).
+
+THE SHAPE OF THE FILING.
+Thirty-seven concepts
+(1.2.1156–1.2.1192): five for
+the collection as a work,
+eighteen for the full-depth
+results individually, fourteen
+grouping the doc-depth remainder
+by family and field, memberships
+enumerated at 124.1.2 and summing
+to the catalogue's 180 exactly.
+Two machines, both stated in the
+collection's own AGENTS.md. Four
+questions, Q482–Q485. Cluster BC
+founded (124.2.2). The concept
+ledger crosses the 1,160 line
+set by Restructuring Pass #54 at
+this filing's fifth concept —
+1.2.1160, provisional Lean
+itself; Pass #55 stands due and
+is not run by this filing.
+
+FILED ON THE HOUSE'S AUDIT
+ENTIRE: AUDIT.md (34,921 bytes)
+and its per-result records, held
+whole. No queue rank; a
+Will-directed ingestion,
+outside the pre-registered
+sample; no seal.
+
+===== 124.1.2 (2569 chars) =====
+# 124.1.2 — The collection's
+formal core: a catalogue, a
+label system, a discipline
+
+THE CATALOGUE AS AN OBJECT. 180
+items in three strata: 163
+Results rows (the solved
+catalogue proper), 15 partial
+results (the Partial results
+section, labelled partial or
+unlabelled), and 2 major theorem
+consequences (conditional
+corollaries on an imported
+premise, fenced off from the
+solved catalogue in the
+collection's own documents —
+1.2.1173, 1.2.1174). Every item
+carries the same anatomy: a
+statement, a written proof, a
+Lean-status label, a review
+state.
+
+THE LABEL SYSTEM (1.2.1157) is
+the catalogue's claim grammar:
+✅ fully verified, 🟢 partial
+plus computer-assisted, 🟡
+partial, ⬜ none, ★ outside
+confirmation documented. The
+labels are declarations; this
+book files them as such, and
+files beside them the depth at
+which the house's audit checked
+them: full three-column depth on
+18, doc depth on 162.
+
+THE DISCIPLINE (1.2.1158) is the
+catalogue's method: eligibility
+(original discovery only),
+duplicate refusal, review before
+promotion, and the handoff chain
+candidate → reviewed →
+publication PR → merged → issue
+closed. The two machines at
+1.5.2 are these, stated.
+
+THE GROUPING OF THE DOC-DEPTH
+REMAINDER (membership by the
+audit's catalogue numbers; the
+full-depth eighteen stand at
+1.2.1161–1.2.1178 and are not
+repeated here). Families:
+lonely-runner (1.2.1179): 132,
+138, 140, 142, 144, 146, 148,
+150, 152, 154, 156, 158, 168,
+171. Lüroth (1.2.1180): 63, 65,
+67, 69, 71. D'Arcais (1.2.1181):
+48, 50, 52, 54. Pantone–Bóna
+(1.2.1182): 72, 74, 76, 78.
+Ferreira–Simon (1.2.1183): 96,
+121, 123, 129. Circular index
+(1.2.1184): 126, 128, 130, 165,
+166, 167. Athanasiadis–Chapoton
+(1.2.1185): 2, 4, 163.
+Alexandersson (1.2.1186): 116,
+122, 124. Gawron–Ulas
+(1.2.1187): 24, 28, 30. CUT
+(1.2.1188): 134, 136. Ferroni
+school (1.2.1189): 25, 27, 60,
+62. Fields: graph theory and
+combinatorics (1.2.1190): 16,
+22, 32, 34, 42, 51, 61, 73, 77,
+79, 80, 81, 82, 85, 87, 88, 89,
+90, 98, 99, 100, 105, 107, 109,
+110, 111, 118, 120, 145, 160,
+164, 170, 173, 174. Number
+theory, analysis and probability
+(1.2.1191): 5, 8, 9, 11, 14, 15,
+17, 19, 26, 33, 35, 36, 37, 38,
+41, 43, 44, 45, 46, 47, 49, 53,
+55, 56, 57, 59, 70, 75, 83, 84,
+91, 92, 93, 94, 95, 97, 101,
+113, 114, 115, 117, 119, 125,
+131, 135, 137, 139, 172.
+Algebraic combinatorics and
+geometry (1.2.1192): 6, 7, 10,
+12, 18, 20, 21, 23, 31, 39, 58,
+64, 66, 68, 103, 104, 127, 133,
+141, 143, 147, 149, 151, 153,
+155, 157, 159, 161. The families
+carry 52, the fields 110; with
+the eighteen, the catalogue's
+180 is exhausted.
+
+===== 124.1.3 (2440 chars) =====
+# 124.1.3 — House check: the
+audit's checkable verdicts
+
+The check runs on the audit's
+own text (AUDIT.md, held entire;
+the per-result records behind
+it), at exactly the scope the
+audit reached. Thirty-eight
+declarations in p111.check —
+thirty-eight pass.
+
+HYGIENE, repo-wide, by the
+audit's two instruments (local
+full-family scans; GitHub code
+search over all Lean files,
+incomplete_results false on
+every query): sorry in 0 files;
+native_decide in 0 code uses —
+exactly two mentions in the
+tree, both comments disavowing
+it; admit in 9 files, every one
+the English verb in a doc
+comment, verified in context;
+axiom in 130 files, every hit
+prose or the repo's own
+#print-axioms audit machinery —
+zero axiom declarations. The
+caveat files with the result
+(124.1.4): code-search
+tokenization is not raw grep,
+and the full 6,513-file tree was
+not fetched file-by-file; the
+conclusion is "no violation
+found by either instrument,"
+with local scans as the
+instrument of record.
+
+THE RECOMPUTATIONS (the
+evaluator's own work, from the
+per-result records). Erdős 607:
+two independent routes agree
+exactly, F(1..24) identical to
+OEIS A401948's b-file, prefactor
+agreement to 16 digits.
+Burstein: three independent
+routes agree. Li: coefficients
+29/83/−6304/−6800/−8384 and the
+CPET count 6,842 types
+reproduced independently.
+Kauers–Koutschan: operator
+identical to the OEIS printing,
+recomputation exact. War: an
+independent simulator reproduces
+90/180/19320 exactly. Batista:
+86 exceptions recomputed,
+exactly the b-file. Johnson:
+Pfaffian trials 300/300 and
+300/300, the log-concave control
+failing 238/300. Steinke: the
+constant arithmetic
+hand-verified entire. Nathanson:
+the checkers' counts as
+advertised, the statement
+strictly stronger than the
+source's.
+
+F1's STATEMENT COMPARISON, read
+off the held records: Written on
+the Wall II #318 as maintained
+by DeLaViña reads max disteven(v)
+≥ |E(G)|; the repo proves and
+formalizes max dist_even(v) ≥
+|E(Ḡ)|. The divergence is in the
+audit's table in one line —
+"hypothesis changed from |E(G)|
+to |E(Ḡ)| between source and
+repo" — and in full at
+graffiti-pc-318.md.
+
+THE STAR. The catalogue's only
+★, Németh–Seberry–Shu: the audit
+verified the external audit
+genuine at its linked page —
+"★ external audit verified
+genuine; 🟡 matches partial
+Lean."
+
+TRUE/VERIFIED AT THIS SCOPE:
+the audit's verdicts are as
+stated, on the texts named. No
+claim of the collection is
+verified here beyond them.
+
+===== 124.1.4 (2442 chars) =====
+# 124.1.4 — Caveats and limits
+
+F1, AT FULL PROMINENCE.
+Graffiti.pc Conjecture 318: the
+collection proves and formalizes
+the complement-threshold variant
+— max dist_even(v) ≥ |E(Ḡ)| —
+not the conjecture as written on
+the Wall, ≥ |E(G)|. The altered
+hypothesis can hold only for
+near-complete graphs; the stated
+one is a condition on sparse
+graphs. The mathematics is
+correct for the altered statement
+(verified by hand in full by the
+evaluator; the sharpness example
+checks; the finite check of
+419,235 graphs tests the
+complement form). The alteration
+is nowhere disclosed in the
+package, and the ✅ label
+overstates scope. The conjecture
+as stated stands open (Q482).
+The collection's cited source
+PDF link is dead (404,
+2026-11-26); the author's
+maintained listing is the
+retrievable source.
+
+F2 (DOCUMENTATION). Johnson:
+docs/verification.md states "No
+Lean formalization is claimed"
+for Johnson — contradicting the
+README table's ✅, the result
+README, and the guide's own
+Johnson receipt section (30
+strict module compilations,
+1,195 declarations audited).
+Stale text; the mathematics is
+unaffected.
+
+F3 (DOCUMENTATION). Graffiti's
+PROOF.md, "Verification and
+scope," states "no Lean
+formalization or peer review is
+claimed" — stale; the package
+has a complete formalization and
+a ✅ label.
+
+THE HYGIENE CAVEAT. The
+repo-wide hygiene verdict rests
+on two instruments, neither a
+raw full-tree grep: code search
+(whose tokenization missed the
+two local native_decide comment
+mentions) and local full-family
+scans where they ran. The full
+6,513-file Lean tree was not
+fetched file-by-file at netizen
+pace. Q484 carries the raw check.
+
+THE DOC-DEPTH LIMIT. 162 of the
+180 items stand at doc depth:
+package documents, CONTENTS and
+lean-status cross-checked, the
+label↔scope verdict on the face
+of each record. That is the
+depth actually reached; no
+doc-depth item files here as
+three-column verification. Q483
+carries the full-depth remainder.
+
+THE IMPORTED PREMISE. The two
+major theorem consequences
+(1.2.1173, 1.2.1174) rest on
+Anthropic's VP ≠ VNP theorem
+taken as a standing research
+assumption. The collection
+declares the premise at every
+level and claims no outside
+verification; the deductions
+were not independently
+re-derived by the audit; the
+premise itself carries no
+standing in this book.
+
+NATHANSON'S LEG. For 1.2.1170
+the independent leg is the
+statement comparison plus the
+finite fixture checks, and
+nothing more is claimed.
+
+===== 124.1.5 (1168 chars) =====
+# 124.1.5 — Open questions
+Q482: Graffiti.pc Conjecture 318
+as stated — max disteven(v) ≥
+|E(G)| implies well total
+domination — stands open: the
+collection proves only the
+complement variant (1.2.1171).
+Does the conjecture hold as
+written on the Wall?
+Q483: Of the 162 doc-depth
+results, which survive audit at
+full three-column depth — and
+does the doc-depth label↔scope
+agreement rate (162 of 162 here)
+hold when the depth is real?
+Q484: Does a raw full-tree grep
+of all 6,513 Lean files confirm
+the hygiene scan's verdict — the
+check the audit's own caveat
+names as not run?
+Q485: The general VC-dimension
+conjecture of Steinke and
+Zakynthinou, beyond the
+threshold prize case settled at
+1.2.1161: the collection's own
+work leaves it open, and its
+sibling package (1.2.1172) maps
+the boundary. What closes it?
+
+NOVELTY BY AUTHOR: Cinna Davis
+— (2, 0, 47, 0); drawn first at
+this filing from this chapter's
+own delta scroll, then
+incremented by the whole filing
+(the practice since Paper 100).
+NOVELTY BY AUTHOR: GPT-6.2 Astra
+— (2, 0, 47, 0); drawn first at
+this filing from this chapter's
+own delta scroll, then
+incremented by the whole filing
+each, never split.
+
+===== 124.1.6 (1698 chars) =====
+# 124.1.6 — Author check #114:
+Davis and GPT-6.2 Astra — no
+evidence
+
+The hundred-and-fourteenth
+check, run on both names. (1)
+Phext-friendliness: Cinna Davis
+is new to the book — "Cinna"
+stands at 0 occurrences in the
+entering book entire (counted on
+the entering phext at intake),
+and the surname Davis stands
+only inside Davis-Wielandt (the
+shell and triple of the
+numerical-range chapters) and in
+references to Ernest Davis
+(Levesque, Davis & Morgenstern
+2011; Davis 2016) — never Cinna
+Davis, never as an author here.
+GPT-6.2 Astra is new as an
+author: the name Astra stands in
+the entering book only as
+"GPT-6 Astra," credited
+assistance inside other works —
+Paper 083's acknowledgements
+disclosure and Paper 104's, at
+some 400M tokens — never as an
+author, and the 6.2 form nowhere.
+(It is also not Will's Astra of
+the Mutable narration work, a
+namesake outside this book.) The
+check's corpus is the filing's
+text of record, the house's audit
+entire: its system terms stand
+at zero in AUDIT.md and in every
+per-result record — phext 0,
+phextura 0, exocortex 0,
+mirrorborn 0, cyoa 0, sbor 0,
+scroll 0, bickford 0 (counted at
+intake; the audit's own prose
+says "phext" nowhere because the
+audit is written in the
+mathematics literature's terms).
+The collection engages the
+combinatorics and number-theory
+literature only. (2) Prior-art
+attribution: no term,
+construction, or frame of Will's
+dated prior art (phext, scrolls,
+coordinate addressing, the
+Exocortex) appears in the audit
+corpus; the collection's
+constructions are its field's
+own. Verdict on both questions,
+for both names: NO EVIDENCE
+FOUND — stated as a finding, on
+the evidence above, and bounded
+by the audit corpus as stated.
+
+===== 124.2.1 (1537 chars) =====
+# 124.2.1 — Synthesis [synthesis]
+
+Paper 106 files a new kind of
+object for this book: not a
+paper but a corpus — 180 claimed
+theorems with an apparatus
+attached. The book's answer to
+it is the audit's shape, and the
+shape is the filing's real
+content: a machine-produced
+proof corpus cannot grade
+itself, and a Lean kernel's
+verdict, however clean, certifies
+that a declaration follows — it
+does not certify that the
+declaration is the conjecture
+whose name it carries. The one
+serious divergence in 180 items
+was exactly there: not a broken
+proof but a changed hypothesis,
+|E(G)| become |E(Ḡ)|, invisible
+to every instrument that reads
+only the repo. What catches it
+is the oldest move in this
+book's discipline — read the
+primary source, compare the
+statements, recompute what can
+be recomputed.
+
+The corpus otherwise earns its
+filing. Its scope discipline is
+its norm: prize cases claimed as
+prize cases, partials labelled
+partial, conditional corollaries
+fenced off with their premise
+named, one external audit
+genuine. Against that background
+the two stale paragraphs and the
+one altered statement stand out
+cleanly — which is what an audit
+is for. The book files the
+collection in cluster BC, its
+own country, under the standing
+that governs the whole country:
+claims stand at the strength of
+the comparison, and provisional
+Lean is a declaration to
+compare, never evidence
+(1.2.1160).
+
+The filing also crosses a line
+the book set for itself: 1,160
+canonical concepts, reached at
+this filing's fifth concept.
+Pass #55 stands due.
+
+===== 124.2.2 (1961 chars) =====
+# 124.2.2 — Cluster ruling:
+cluster BC founded
+
+FOUNDED: cluster BC — the claim
+corpus: combinatorics and number
+theory as claimed theorems with
+a verification apparatus. The
+collection is its first paper.
+The book held no combinatorics
+or number-theory country; the
+subject alone would earn the
+founding, and the apparatus
+fixes the country's law (the
+three-column standing, 1.2.1160).
+
+WEIGHED AND HELD APART. AY (the
+examinations country): the
+EvalPlus shape is genuinely
+present in the apparatus — an
+artifact auditing itself, a
+catalogue checking its own
+claims — but nothing in this
+work is measured against a
+held-out answer key; the subject
+is a corpus of claimed theorems,
+not an examination, and AY has
+no slot for it. AX (math
+structure as such): the work is
+a corpus with an apparatus, not
+a mathematical structure; its
+formal core is a catalogue
+grammar, not a geometry. BA: no
+— nothing here is communication
+against a rank bound; the
+apparatus's verdicts are not
+communication complexity.
+
+CLUSTER J, WEIGHED A
+FIFTY-SECOND TIME, NOT JOINED.
+The collection's verification
+apparatus is a mechanism that
+consults references — Lean
+declarations, the kernel — and
+the temptation is to file it
+beside 1.2.716. The standing
+test fails on the locus: the
+kernel's verdict is spent inside
+the PUBLICATION computation (may
+this claim be promoted to the
+catalogue?), not inside the
+mathematical computation it
+certifies; the proof object,
+once written, consults nothing.
+The falsifiable condition is
+named: a filing whose derivation
+itself runs the checker as a
+stated step of the method would
+meet Q323's shape. This work's
+method produces proofs the
+checker afterwards reads. 1.2.716
+remains J's only resident.
+
+THE INFRASTRUCTURE ALTERNATIVE,
+DECLINED A THIRTY-SIXTH TIME
+under Chapter 84's restated
+condition: the candidate is the
+collection's verification
+apparatus itself — a method for
+grading claims, not a substrate
+this book's other work runs on.
+
+===== 124.3.1 (1475 chars) =====
+# 124.3.1 — References and
+frontier: the collection's
+sources, at audit depth
+
+THE FALLBACK, STATED. The
+collection carries no
+bibliography in this book's
+sense: its references are its
+180 entries' primary sources,
+and they were censused at audit
+depth — each full-depth record
+names its primary source (the
+arXiv paper, the OEIS entry, the
+Wall listing), and each doc-depth
+record carries its package's
+source documents. No refs leg is
+run against a bibliography that
+does not exist; the census that
+was run is the audit's.
+
+THE NAMESAKE SCAN. The 180
+catalogue names were scanned
+against the reference queue's
+624 records (name keys): five
+catalogue items carry a lead
+surname that also stands among
+the queue's keys — Han (cat.
+37), Liu and Zhu (77), Johnson
+(118), Wang (127, 133) — among
+the commonest surnames in the
+literature; every one is a
+namesake collision, not the same
+work (the queue's records are
+the filed chapters' own
+bibliographies), and four
+further raw hits are title words
+("Spectrum"), not names. No
+catalogue source is already
+filed, in-queue, or pool-standing
+under its own identity.
+
+THE POOL. The would-be pool
+stands unchanged at 1,098. The
+ground: the collection's sources
+enter this book through the
+audit's records, not through the
+frontier instrument, and no
+would-be ranks are minted for
+them. (Paper 105's un-run census
+is not repeated here as a
+silence: this leg's fallback and
+its ground stand on the record,
+as 123.3.1's defect taught.)
+

@@ -1,0 +1,541 @@
+===== 1.2.1086 (1318 chars) =====
+Concept: the algebraic complete
+category — Paper 100's category
+ℋ𝒞(𝔤, K_L) (§4, Definition 4.1),
+the algebraic half of the paper's
+bridge. Fix a parabolic P = LN
+with Levi L and maximal compact
+K_L of L. An object is a (𝔤,
+K_L)-module V of finite length
+over the Levi's centre in the
+following sense: (1) V/𝔫V is a
+Harish-Chandra module of (𝔩, K_L);
+(2) the U(𝔤)-action is 𝔫-complete
+— the natural map V → lim← V/𝔫^kV
+is an isomorphism. Every object
+carries a generalized
+central-weight decomposition for
+the centre 𝔷_L of U(𝔩): V ≃ ∏_κ
+V_κ over the weights κ, with
+projections pr_κ, ordered by α ≤ κ
+when κ − α lies in the positive
+cone Ω. Lemma 4.4: the generalized
+weight part V^[𝔷_L] is finitely
+generated over U(𝔭), its
+K_L-action is locally finite, and
+V is finite over the centre Z(𝔤).
+Through the partial completion
+ℰ(𝔭) = lim← U(𝔭)/𝔫^kU(𝔭) — a
+Noetherian ring — the category is
+characterized by finite generation
+(Proposition 4.5) and is abelian,
+with kernels and cokernels as in
+the ambient category (Corollary
+4.6); and the Lie algebra homology
+H_i(𝔫, E) of an object is a
+Harish-Chandra module of L
+(Corollary 4.26). Chapter 54
+spends this category's Definition
+4.1 and Lemma 4.4 by number: the
+complete category its own §2
+updates is this one, in its
+algebraic dress. Source: Paper
+100. NEW in Paper 100.
+
+===== 1.2.1087 (1282 chars) =====
+Concept: the globalization functor
+and the category equivalence —
+Paper 100's Theorem 4.23 with
+Definition 4.16 and Proposition
+4.18 (§§4.2-4.3). For V in the
+algebraic complete category ℋ𝒞(𝔤,
+K_L) (1.2.1086), its globalization
+is the inverse limit of the
+Casselman-Wallach globalizations
+of its finite quotients: V̂ :=
+lim← (V/𝔫^kV)^∞, carrying the
+inverse-limit topology and a (𝔤,
+L)-action assembled level by level
+from the globalization of the
+action maps. By the weight
+decomposition it is a product of
+smooth vectors: V̂ ≃ ∏_κ (V_κ)^∞
+(4.4); the functor is exact, lands
+in the smooth complete category
+𝒞(𝔤, L)_f of Wu-Zhang [WZ25], and
+sends formal Verma modules to
+formal Verma modules and
+irreducibles to irreducibles. Its
+quasi-inverse ♭ takes K_L-finite
+vectors level by level, and the
+two are inverse equivalences: 𝒞(𝔤,
+L)_f ≃ ℋ𝒞(𝔤, K_L). The equivalence
+intertwines the two
+Casselman-Jacquet functors — ĈJ(π)
+≃ CJ^∞(π^∞), the commutativity of
+the paper's diagram (4.3), proved
+through the stability theorem of
+Paper 082 (its Theorem 12.1) — and
+it transports closedness:
+morphisms in 𝒞(𝔤, L)_f have closed
+image, and that category is
+abelian (Corollary 4.27). Chapter
+54 spends Definition 4.16, (4.4)
+and Proposition 4.18 by number.
+Source: Paper 100. NEW in Paper
+100.
+
+===== 1.2.1088 (1115 chars) =====
+Concept: formal Verma modules and
+the classification of irreducibles
+in ℋ𝒞(𝔤, K_L) — Paper 100's §4.1
+(Definition 4.9, Corollaries
+4.12-4.13). For a Harish-Chandra
+module τ of (𝔩, K_L), the formal
+Verma module is the completed
+induction 𝒱(τ) := lim← (U(𝔤)
+⊗_{U(𝔭̄)} τ)/(𝔫^k U(𝔤) ⊗ τ) — the
+ordinary Verma module read in the
+complete category. It is generated
+by τ under U(𝔫), so for
+irreducible τ it has a unique
+maximal proper subobject and a
+unique irreducible quotient ℒ(τ)
+(Lemma 4.10); every irreducible
+object arises this way (Lemma
+4.11), and τ ↦ ℒ(τ) is a bijection
+between irreducible Harish-Chandra
+(𝔩, K_L)-modules and irreducible
+objects of the category, with
+infinitesimal characters shifted
+by −ρ + ρ_𝔩̄. The finiteness that
+powers the paper's homology
+comparison is Proposition 4.13:
+every object of ℋ𝒞(𝔤, K_L) has
+finite length — Z(𝔤)-finiteness
+leaves only finitely many τ in
+each infinitesimal character, and
+each weight part V_α is
+Harish-Chandra, so each ℒ(τ)
+occurs only finitely many times.
+Chapter 54 spends Proposition 4.13
+by number, for its dévissage.
+Source: Paper 100. NEW in Paper
+100.
+
+===== 1.2.1089 (1485 chars) =====
+Concept: the homological
+comparison under the spectral
+assumption — Paper 100's Theorem
+1.3 (§5; Proposition 5.2, Theorem
+5.3, the chain (5.5), Lemma 5.5).
+Assume ♠: every principal series
+of G admits a coarse spectral
+filtration. Then for a
+Casselman-Wallach representation π
+and every i, the inclusion of its
+Harish-Chandra module induces an
+isomorphism H_i(𝔫, π_K)^∞ ≃ H_i(𝔫,
+π) — Casselman's comparison
+conjecture — and the proof is a
+chain of four isomorphisms, each a
+separate construction: Proposition
+5.2, the algebraic comparison
+H_i(𝔫, π) ≃ H_i(𝔫, CJ(π)) for
+Harish-Chandra π, by Osborne's
+lemma and an acyclic resolution by
+free U(𝔫_B)-modules (a step the
+paper notes was already in
+Hecht-Schmid, Paper 095); Theorem
+5.3, the globalization comparison
+H_i(𝔫, E)^∞ ≃ H_i(𝔫, Ê) for
+irreducible E in ℋ𝒞(𝔤, K_L),
+reduced by dévissage to formal
+Verma modules, where both sides
+are τ^∞ or zero; Proposition
+4.18's intertwining ĈJ(π) ≃
+CJ^∞(π^∞); and Step 1's spectral
+vanishing, H_i(𝔫, π) ≃ H_i(𝔫,
+CJ^∞(π)) under ♠, by Casselman's
+embedding theorem and a double
+complex of Koszul resolutions.
+Equivalently (Theorem 1.3's stated
+form): H_i(𝔫, E)^∞ ≃ H_i(𝔫,
+CJ^∞_N(E^∞)) — the conjecture is
+reduced to the natural map (1.1)
+from π to its completion. Lemma
+5.5 propagates the comparison
+along towers P ⊂ Q of parabolics,
+reducing the general case to
+maximal parabolics and their
+Levis. Chapter 54 spends
+Proposition 5.2 and Theorem 5.3 by
+number. Source: Paper 100. NEW in
+Paper 100.
+
+===== 1.2.1090 (1234 chars) =====
+Concept: the comparison conjecture
+for GL_n and the even orthogonal
+groups — Paper 100's Theorem 1.5
+(§1.4), the paper's testimony on
+the cluster's standing question
+Q180. For G = GL_n(ℝ) or GL_n(ℂ),
+Casselman's comparison conjecture
+(Conjecture 1.1: H_i(𝔫, π_K)^∞ ≃
+H_i(𝔫, π) for every
+Casselman-Wallach π) holds at
+every parabolic subgroup; and for
+the quasi-split even orthogonal
+group O_{2n} it holds at the
+parabolics P_t with Levi GL₁^×t ×
+O_{2n−2t}, for each t. The proof
+assembles the paper's own
+machinery — the comparison under
+the spectral assumption ♠ (Theorem
+1.3, 1.2.1089) and the
+maximal-parabolic criterion
+(Theorem 1.4) — with Wu-Zhang's
+verification of ♠ for these groups
+([WZ25], Theorems 3.11 and 3.6:
+the principal series of GL_n and
+of the orthogonal Levis admit
+coarse spectral filtrations).
+Before this paper the conjecture
+stood proved at minimal parabolics
+(Papers 090 and 084) and, by the
+citing chapter's own route, for
+real linear reductive groups under
+its hypotheses (Paper 036,
+1.2.495); this is the first proof
+for a full family of groups at
+arbitrary parabolics, and it
+leaves the general real reductive
+case open. Filed as testimony on
+Q180, which stands open. Source:
+Paper 100. NEW in Paper 100.
+
+===== 1.2.1091 (1134 chars) =====
+Concept: the spectral
+decomposition — Paper 100's
+Theorem 1.6 (Theorem 3.3, §3.1),
+the engine of the comparison
+proof. Assume ♠. Let π be a
+Casselman-Wallach representation
+of G and P = LN a parabolic. Then
+π carries a decreasing filtration
+by closed P-subrepresentations
+whose successive quotients are the
+N-spectral components of π: the
+open-orbit layer is the
+Casselman-Jacquet completion
+itself, π₀/π₁ ≃ CJ^∞_N(π), and
+each non-open layer is a Schwartz
+induction from an open P-orbit in
+the dual of N, π_k/π_{k+1} ≃
+S-Ind(Ψ_φ(π)) for the twisted
+Jacquet data at that orbit. In its
+exact-sequence form: 0 → 𝒮(N̂ ∖
+{0})·π → π → CJ^∞_N(π) → 0, where
+the kernel is the part of π
+supported on the non-zero
+spectrum. The homology of the
+non-open part vanishes (Lemma 3.5,
+with Lemma 5.1 imported from
+[WZ25]: H_i(𝔫, I_ℓ(σ)) = 0 for ℓ ≠
+0) — which is why the comparison
+conjecture reduces to the
+completion: everything in π that
+the nilradical's homology can see
+already lives in CJ^∞(π). The
+filtration is canonical, and §3.6
+marks its boundary: without
+nuclearity the sequence can fail
+(1.2.1098). Source: Paper 100. NEW
+in Paper 100.
+
+===== 1.2.1092 (1463 chars) =====
+Concept: the canonical
+Bernstein-Zelevinsky filtration —
+Paper 100's Theorem 1.7 (Theorem
+3.15, §3.2), the paper's title
+construction, with the derivative
+functors of Definition 3.12. For G
+= GL_n over ℝ or ℂ, let M_n be the
+mirabolic subgroup and Ψ, Φ the
+Bernstein-Zelevinsky functors of
+Aizenbud-Gourevitch-Sahi
+[AGS15a/b]: Ψ the twisted Jacquet
+functor at the mirabolic's generic
+character, Φ its induction
+companion. The k-th derivative
+functor is D^k := Φ ∘ Ψ^{k−1},
+landing in representations of
+M_{n−k+1}; the depth of π is the
+largest k₀ with D^{k₀}(π) ≠ 0, and
+D^{k₀}(π) is its highest
+derivative π⁻. Theorem: the
+restriction of any
+Casselman-Wallach π to M_n carries
+a canonical decreasing filtration
+π = π₀ ⊃ π₁ ⊃ ... ⊃ π_n = 0 with
+π_k/π_{k+1} ≃ I^k(D^{k+1}(π)) —
+the representation is rebuilt,
+layer by layer, from its own
+derivatives. The opposite
+filtration (Theorem 3.17) gives
+the left highest derivative ⁻π.
+Conjecture 3.23 states the
+expected symmetry of the highest
+derivative: for irreducible π, the
+socle and co-socle filtrations of
+π⁻ coincide, their lengths are
+symmetric, and π⁻ has a unique
+irreducible quotient and a unique
+irreducible submodule — verified
+in the paper's Examples 3.25-3.27
+(finite-dimensional
+representations, monomial
+representations, and a depth-two
+product γ × χ). The archimedean
+form of the p-adic theory of
+Bernstein-Zelevinsky [BZ77] and
+Zelevinsky [Ze80], made canonical.
+Source: Paper 100. NEW in Paper
+100.
+
+===== 1.2.1093 (1121 chars) =====
+Concept: exactness of the
+derivative functors — Paper 100's
+Proposition 1.8 (Corollary 3.14).
+Each derivative functor D^{k+1} :
+CW_{GL_n} → Smod_{M_{n−k}} of
+1.2.1092 is exact on the
+Casselman-Wallach category: short
+exact sequences of
+Casselman-Wallach representations
+of GL_n(ℝ) or GL_n(ℂ) map to short
+exact sequences of smooth
+M_{n−k}-modules. The proof runs
+through the spectral decomposition
+(1.2.1091): Ψ^k is exact on the
+layers the decomposition supplies
+(Ψ^k(σ_{i,j}) Hausdorff by
+[WZ25]), and the successive
+quotients of the
+Bernstein-Zelevinsky filtration
+are closed in the derivative. This
+settles, affirmatively, the
+question Aizenbud-Gourevitch-Sahi
+left open at [AGS15a, §3.1, (3)] —
+whether the archimedean
+derivatives, defined through a
+Hausdorff quotient that need not
+preserve exactness in general, are
+exact on the representations that
+matter. With exactness, the
+derivatives behave as functors of
+the category and not only of its
+objects: the filtration of
+1.2.1092 is functorial, and the
+highest derivative is a
+well-defined invariant of short
+exact sequences. Source: Paper
+100. NEW in Paper 100.
+
+===== 1.2.1094 (1078 chars) =====
+Concept: the pairing on highest
+derivatives — Paper 100's Theorem
+1.9 (Corollary 3.22, §3.3). A
+pairing of representations in the
+paper's sense (Definition 3.19,
+after Bernstein-Zelevinsky [BZ77])
+is an equivariant bilinear form
+descending through the functors;
+Proposition 3.21 shows pairings
+descend through derivatives: a
+non-degenerate pairing between π
+and σ induces one between their
+derivatives at each depth. Applied
+to π and its contragredient π^∨ at
+the common depth d, the conclusion
+is a non-degenerate
+M_{n−d+1}-equivariant bilinear
+pairing π⁻ × (π^∨)⁻ → ℂ between
+the highest derivative of a
+Casselman-Wallach representation
+of GL_n and the highest derivative
+of its dual. The highest
+derivative — the top layer of the
+canonical filtration (1.2.1092) —
+thus carries the representation's
+duality in miniature: whatever π
+pairs with, π⁻ pairs with (π^∨)⁻,
+and non-degenerately. It is the
+archimedean counterpart of the
+p-adic theory's duality for
+derivatives, and the input the
+paper's later indecomposability
+arguments draw on. Source: Paper
+100. NEW in Paper 100.
+
+===== 1.2.1095 (1200 chars) =====
+Concept: homogeneity and the
+indecomposability of mirabolic
+restriction — Paper 100's Theorem
+1.10 (§3.5), with Definitions
+3.28-3.29 and Conjecture 3.37. A
+Casselman-Wallach representation π
+of GL_n, of depth d, is
+homogeneous if every
+M_n-subrepresentation of π meets
+the canonical layer
+I^{d−1}(D^d(π)) — the layer built
+from its highest derivative;
+homogeneity implies π|_{M_n} is
+indecomposable, and strong
+indecomposability (Definition
+3.28, after Zelevinsky [Ze80]) is
+the form in which no quotient
+splits the restriction either.
+Theorem: every irreducible unitary
+π and every irreducible generic π
+is homogeneous. The unitary case
+runs through the Kirillov
+conjecture (Theorem 3.30, proved
+by Baruch [Bar03]): the unique
+irreducible submodule of π|_{M_n}
+is I^{d−1}(D^d(π)) itself
+(Corollary 3.31). The generic case
+runs through Vogan's 1978 lemma
+and the homogeneity of dominant
+principal series (Theorem 3.33) to
+the Gelfand-Graev representation:
+the unique irreducible submodule
+is I^{n−1}(ℂ) (Corollary 3.35),
+whence the unique Kirillov model
+and the Gelfand-Kazhdan theorem
+(Corollary 3.36). Conjecture 3.37
+extends the claim to every
+irreducible π. Source: Paper 100.
+NEW in Paper 100.
+
+===== 1.2.1096 (1173 chars) =====
+Concept: the twisted Jacquet
+functor at an open orbit — Paper
+100's Theorem 1.2 (Proposition
+3.8, Corollary 3.10; §2.4, §3.1).
+For a smooth moderate-growth
+Fréchet representation σ of an
+almost linear Nash group and a
+character φ of N attached to an
+open P-orbit 𝒪 in N̂, the twisted
+Jacquet functor Ψ_φ(σ) = σ /
+closure of the (φ-twisted)
+N-action is Hausdorff — the
+quotient is a Fréchet space, not
+merely a locally convex one — and
+Ψ_φ is exact on a short exact
+sequence 0 → σ₁ → σ₂ → σ₃ → 0
+whenever 𝒮(𝒪)·σ₁ is closed in σ₁.
+The Hausdorff property is the
+point: twisted Jacquet functors
+are quotients by closures, and a
+non-closed quotient would leave
+the category the whole theory runs
+on. Du Cloux's analogue of the
+functor [Fd91] is Hausdorff by
+construction, and it was long
+believed the two functors coincide
+— which would have made the
+property formal; the paper proves
+it directly for the quotient
+definition, by an
+approximation-to-identity argument
+over the orbit. This is the local
+fact under the spectral
+decomposition (1.2.1091): its
+layers are twisted Jacquet
+modules, and they are spaces
+because this theorem says so.
+Source: Paper 100. NEW in Paper
+100.
+
+===== 1.2.1097 (1180 chars) =====
+Concept: transitivity of the
+Casselman-Jacquet functor — Paper
+100's §6 (Lemma 6.1, Propositions
+6.2-6.3). For parabolics P ⊂ Q
+with Levi decompositions P = LN, Q
+= MU and V = M ∩ N, the smooth
+Casselman-Jacquet functor composes
+in stages: CJ^∞_V ∘ CJ^∞_U ≃
+CJ^∞_N on nuclear (𝔤, Q)-modules —
+completion at the whole nilradical
+is completion at its two parts in
+either order, proved from the dual
+description CJ^∞(π)' ≃ lim→
+(π')^{𝔫^k} and the nilpotency of
+𝔫. And the functor respects the
+standard objects of the complete
+category: for τ a
+Casselman-Wallach representation
+of M, CJ^∞_N(𝒬(τ)) ≃ 𝒬(CJ^∞_V(τ))
+for the co-standard objects and
+CJ^∞_N(𝒱(τ)) ≃ 𝒱(CJ^∞_V(τ)) for
+the formal Verma modules — the
+completion of a standard object
+induced from Q is the standard
+object of the completion at the
+smaller parabolic. Since the three
+families [𝒱(τ)], [𝒬(τ)], [ℒ(τ)]
+are bases of the Grothendieck
+group of 𝒞(𝔤, L)_f (Theorem 2.16,
+after [WZ25]), transitivity
+reduces the computation of CJ^∞ on
+the whole category to the maximal
+parabolic cases; the authors'
+forthcoming [WZ26] carries out
+that computation for parabolic
+induced representations. Source:
+Paper 100. NEW in Paper 100.
+
+===== 1.2.1098 (1199 chars) =====
+Concept: the counter-example at
+the spectral sequence's boundary —
+Paper 100's §3.6. Let E^∞ be the
+smooth vectors of the L²-induced
+representation Ind_{V₂}^{M₂}(ψ) of
+the mirabolic M₂, ψ a generic
+character of its unipotent part
+V₂. Then E^∞ is a smooth
+moderate-growth representation for
+which the exact sequence of the
+spectral decomposition (1.2.1091)
+FAILS: the subspace 𝒮(𝒪)·E^∞ is
+not closed in E^∞, the
+intersection of the closures ∩_k
+closure(𝔳₂^k E^∞) is all of E^∞,
+and yet the twisted Jacquet module
+does not vanish — Ψ(E^∞) ≃ ℂ. The
+closedness hypothesis of Theorem
+1.2 (1.2.1096) is therefore not
+decorative: it is exactly what
+this example lacks. The example is
+not nuclear, and the paper marks
+why that is the right diagnosis —
+Lemma 3.39: the inclusions of
+infinite-order Sobolev spaces
+H^s(ℝ) ↪ H^k(ℝ) are not compact,
+hence the space is not nuclear.
+The example supports, without
+proving, the conjecture the
+authors report from Paper 082:
+that under nuclear hypotheses the
+spectral exact sequence holds in
+general. Filed as the boundary
+marker of the filing's central
+sequence — the place where the
+theorem's hypotheses stop being
+sufficient. Source: Paper 100. NEW
+in Paper 100.
+

@@ -1,0 +1,66 @@
+# 120.1.3 — The house check: the tables recompute, the scaling headline stands on a figure alone
+
+The house check ran at intake, in
+the pre-processed shape. The
+identification closes on the arXiv
+record itself: the posted link's
+identifier (2605.06548), the held
+HTML's own head (arXiv:2605.06548v1
+[cs.CL], 7 May 2026), the abstract
+page's submission line and its
+comments (99 pages, 31 figures, 9
+tables), and the eleven-author
+byline agree entire. Checks: 24
+declarations in the harness
+(moat-prep check) and the hand
+script's assertion groups, all
+PASS — the held files' SHA-256
+hashes measured and asserted in
+the hand script (the harness
+grammar carries no hash shape),
+the bibliography's 109 author-year
+headings counted on the held
+bytes, and the system terms at
+zero entire in the held text.
+Recomputed on the held bytes: all
+eighteen printed averages of
+Tables 2, 3, 5 and 6 close within
+print rounding — two at the
+one-decimal rounding the tables
+themselves use (Table 2's d=128
+average computes 11.83, printed
+11.8; Table 5's left-pad average
+computes 15.97, printed 16.0);
+Section 4.4.2's sequential-depth
+claim closes exactly (16 tokens
+per block at 8–10 denoising steps
+is 1.6–2.0x); the parameter
+accounting closes on the paper's
+own numbers (Cola: 0.5B VAE +
+1.8B DiT = 2.3B; the baselines:
+0.4B embedding + 1.8B backbone =
+2.2B — 'roughly 2B' both ways, as
+the text states). Frontier: 109
+bibliography entries; the refs leg
+returned 0 on the author-year
+dialect (backlog #1) and the
+frontier tool 0/0/0; the hand
+fallback, verified entire against
+the queue, the filed book and the
+would-be pool, corrects it to 2
+already filed, 1 in-queue and 106
+new (120.3.1). Owned items, all
+caught by the checks themselves:
+the first harness run failed one
+present declaration whose fragment
+is byte-identical to the held line
+('arXiv:2605.06548v1 [cs.CL] 07 May
+2026' stands at paper.txt line
+15) — the declaration was
+shortened to the held prefix
+'arXiv:2605.06548v1 [cs.CL]' and
+the date stands asserted from the
+abstract page and the line itself
+in the hand script; 24/24 on the
+re-run, no filed number resting
+on the longer fragment.

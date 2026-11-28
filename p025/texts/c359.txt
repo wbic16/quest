@@ -1,0 +1,29 @@
+Concept: The ambient-group generality — no condition on
+the Jacobian, because the proof never asks about it
+The paper's headline generality: the dimension
+inequality of 1.2.344 is proved with no restriction on
+the geometric endomorphism ring of the Jacobian and no
+restriction on the image of the Galois representation
+on the Tate module. The cases the earlier literature
+reached — complex multiplication Jacobians, open image —
+are not hypotheses here, and neither are the Bloch-Kato
+or Fontaine-Mazur conjectures, which Kim's earlier
+deduction of the inequality had assumed and this paper
+assumes nowhere. The route that buys the generality:
+every representation priced is a representation of the
+ambient generalized symplectic group GSp_{2g}, through
+which the Tate-module representation factors because
+Galois preserves the similitude line of the Weil
+pairing; and the only facts used about the image itself
+are Bogomolov's two (1.2.348). From those two the
+uniform splitting is built, and after it nothing in the
+kernel bound looks at the curve again: the Hilbert-
+series bound (1.2.352) is independent of lambda, the
+filtration degree of Lemma 3.28 is independent of
+(lambda, s), and every dependence on the abelian variety
+is absorbed into the generator and annihilator data of
+the one module X (1.2.349) — into the implied constants,
+and into A(p, S, C) of 1.2.346. The generality is not a
+case check run at the end; it is the proof never asking
+the question.
+Source: Paper 025. NEW in Paper 025.

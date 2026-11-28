@@ -1,0 +1,33 @@
+# 1.2.968 — The generalized twisting functor
+
+Section 5 of the work. For w in
+W(M) and a character eta, take a
+root-vector basis e_1, ..., e_m of
+Ad(w)u_0 intersect u_0 ordered so the
+partial sums span an ideal chain, and
+localize the enveloping algebra at
+the shifted root vectors
+e_j - eta(e_j). The bimodule
+S_{w, eta} is the tensor product over
+j of the quotient rings
+U(g)_{e_j - eta(e_j)}/U(g); it does
+not depend on the chosen basis or its
+ordering (Proposition 5.1). The
+generalized twisting functor is
+T_{w, eta} V = S_{w, eta} tensor_{U(g)}
+wV, the twist of the module by w
+followed by the localized tensor.
+Arkhipov's twisting functor T_w
+[Ark04] is the unshifted case: at eta
+trivial every localization point
+e_j - eta(e_j) is e_j itself. The
+character's whole effect on the
+algebra is that shift — the points at
+which the algebra is allowed to
+invert move by eta along each root
+vector. The functor is the algebraic
+form the Bruhat quotients take
+(1.2.969): what analytic continuation
+builds in Section 4, localization
+names in Section 5. (Paper 086,
+Chapter 104.)

@@ -1,0 +1,36 @@
+# 1.2.971 — The Whittaker dimension formulas
+
+Theorems 8.8 and 8.16 of the work
+(Theorem 1.4(1)-(2)). Whittaker
+vectors are the eta-eigenvectors of
+Definition 3.9: Wh_eta(V) = {v in V :
+Xv = eta(X)v for every X in n_0}.
+Theorem 8.8 counts them on the
+Frechet dual side: under (a) the
+exponent-avoidance condition
+<alpha-check, lambda + nu> not in
+Z_{<=0} for the Levi side's exponents
+and (b) an infinitesimal-character
+separation between distinct cells,
+dim Wh_eta(I(sigma, lambda)') equals
+the sum over w in W(M) with eta
+trivial on wNw^{-1} intersect N_0 of
+dim Wh_{w^{-1} eta}((sigma tensor
+e^{lambda+rho})'). Theorem 8.16
+counts them on the K-finite dual
+side, under the separation hypothesis
+alone: dim Wh_eta((I(sigma,
+lambda)_{K-finite})*) equals the sum
+over w in W(M) of dim Wh_{w^{-1}
+eta}((sigma_{M intersect
+K-finite})*). The induced
+representation's Whittaker vectors
+are counted cell by cell from the
+Levi side's, the admissible cells
+being exactly the criterion's cells
+(1.2.967(b)); on the model, the
+vectors themselves are the pure
+tensors (eta_i^{-1} tensor u^0)
+delta_i with u^0 a Levi-side
+Whittaker vector (Proposition 8.7).
+(Paper 086, Chapter 104.)

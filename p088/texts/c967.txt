@@ -1,0 +1,35 @@
+# 1.2.967 — The nonvanishing criterion
+
+Theorem 4.7 of the work (Theorem
+1.2(1)-(2)), standing on Section 3's
+vanishing lemma. The lemma first:
+every element of the model I_i^0 is
+annihilated by a power of Ker eta',
+where eta' is eta modified to be
+trivial on the cell direction
+w_i N w_i^{-1} intersect N_0 (Lemma
+3.1) — the necessary condition, read
+off the cell's own geometry. The
+criterion then prices the Bruhat
+quotients exactly: I_i/I_{i-1} is
+nonzero if and only if (a) eta is
+unitary, (b) eta vanishes on
+Ad(w_i)n intersect n_0, and (c) the
+Levi side's generalized Jacquet
+module J^{w_i^{-1} eta}_0(sigma
+tensor e^{lambda+rho}) is nonzero —
+and when the three hold, the quotient
+is the model itself: I_i/I_{i-1} is
+isomorphic to I_i^0 (1.2.964). The
+global clause stands beside the
+cell-wise one: if eta is not unitary,
+J^eta_0(I(sigma, lambda)) = 0 entire
+— no cell contributes. Unitarity,
+vanishing on the cell's nilpotent
+intersection, and the Levi side's
+nonvanishing: the filtration's pieces
+are present exactly where the three
+agree, and the criterion is what
+turns Section 2's inclusion (Lemma
+2.9) into Section 4's identification.
+(Paper 086, Chapter 104.)

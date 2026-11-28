@@ -1,0 +1,22 @@
+Concept: endpoint preservation. The
+discipline the Euler reading (1.2.549)
+imposes on looping: the layers after the
+window were trained on the state one
+block-pass produces, the trajectory's
+t = 1 endpoint — so a loop that helps
+must land nearer that same endpoint,
+more accurately computed, and not travel
+further along the trajectory. Naive
+looping violates it by construction: K
+passes at step size 1 integrate to
+t = K, a state the rest of the network
+never saw in training, which is why
+naive looping degrades almost
+universally in the paper's measurements
+despite adding computation. The
+principle separates the two things 'more
+depth' could mean — further along, or
+the same point better resolved — and
+files the paper's whole method as the
+second. Source: Paper 040 (Sections
+2.3, 3.3).

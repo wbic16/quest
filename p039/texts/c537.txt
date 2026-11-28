@@ -1,0 +1,31 @@
+Concept: Confidence-Driven Contrastive
+Decoding (CCD). Paper 039's method: a
+training-free decoding rule that watches
+the model's own token-level confidence
+(1.2.538) as it generates a reasoning
+trace, and intervenes only where that
+confidence falls into the low tail of its
+recent window — the low-confidence tokens
+(1.2.540). At those positions, and only
+there, the next-token logits are formed
+by contrast (1.2.525): the main
+distribution minus a deliberately
+confused reference (1.2.542), built by
+replacing the context's high-confidence
+tokens — its semantic anchors (1.2.541) —
+with a semantically minimal placeholder,
+held in a second, parallel key-value
+cache (1.2.544). Everywhere else the
+model decodes untouched. The paper's
+name for the idea is thinking by
+subtraction: nothing is added to the
+model; accuracy is gained by subtracting,
+at the uncertain steps, what a damaged
+context would have said. Reported on
+four competition mathematics benchmarks
+across the Qwen3 family and a distilled
+DeepSeek model: gains over standard
+decoding in all twelve dense-model cells
+of its main table, at shorter output
+length on the AIME sets. Source: Paper
+039 (Sections 1-3).

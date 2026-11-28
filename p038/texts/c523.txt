@@ -1,0 +1,20 @@
+Concept: the looped Transformer — the
+object of Paper 038. A Transformer that
+runs one shared block of layers again and
+again: the block's parameters are stored
+once, and depth is bought with repetitions
+(recurrent iterations) instead of
+parameters. Families differ in what loops:
+Ouro repeats its whole decoder stack;
+Huginn, Parcae and Looped-Qwen3 repeat a
+middle block between fixed layers before
+it (the prelude) and after it (the coda,
+1.3.367). Each iteration takes the state
+the last one left and refines it, so one
+network holds a whole trajectory of states
+(1.2.524) for a single input. The lineage
+as the paper gives it: Dehghani et al.
+2019, and the latent-reasoning families of
+2025-2026 (Zhu et al.; Geiping et al.;
+Prairie et al.; Chen et al.). Source:
+Paper 038.

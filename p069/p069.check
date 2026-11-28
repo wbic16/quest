@@ -1,0 +1,24 @@
+# Paper 069 house check (harness leg) — Chen, Zhang &
+# Hinton, 'Analog Bits: Generating Discrete Data using
+# Diffusion Models with Self-Conditioning',
+# arXiv:2208.04202v2. Table shapes in the extraction (rows,
+# header included): the eight results tables of the held
+# HTML (indices 3,4,5,6,10,11,12,13 = the work's Tables
+# 1,2,3,4,6,7,8,9).
+tables-count paper.html.tables.json 3 == 15
+tables-count paper.html.tables.json 4 == 3
+tables-count paper.html.tables.json 5 == 6
+tables-count paper.html.tables.json 6 == 6
+tables-count paper.html.tables.json 10 == 5
+tables-count paper.html.tables.json 11 == 9
+tables-count paper.html.tables.json 12 == 5
+tables-count paper.html.tables.json 13 == 4
+# Named cells standing in the extraction (the arm empties
+# most numeric cells on this dialect — backlog #5; the full
+# numeric census runs as named hand work against the held
+# text, verify_tables.py). Tables 7 and 8 keep their cells.
+tables-contains paper.html.tables.json 11 58.45
+tables-contains paper.html.tables.json 11 38.44
+tables-contains paper.html.tables.json 11 10.39
+tables-contains paper.html.tables.json 12 4.24
+tables-contains paper.html.tables.json 12 12.13

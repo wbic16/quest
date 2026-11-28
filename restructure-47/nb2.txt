@@ -1,0 +1,319 @@
+===== 1.1.1/1.1.1/1.2.993 =====
+# 1.2.993 — The dominance transfer theorem
+
+The Borel-Weil theorem for noncompact
+groups (Theorem 7.27, summarizing the
+author's 1984 work through Wong). Let
+V be a maximal globalization over X =
+G/L with infinitesimal character
+lambda_L, s = dim_C Z the dimension of
+the compact core. Call lambda_L +
+rho(u) weakly dominant when
+<alpha^vee, lambda> is never a
+strictly negative real number for
+coroots alpha^vee in u, strictly
+dominant when it is always positive or
+non-real (Definition 7.26). Under weak
+dominance: H^{n,q} vanishes unless q =
+s; if L = L_max then H^{n,s} is
+irreducible or zero; and whether the
+Harish-Chandra module of H^{n,s} is
+Hermitian, and whether it is
+unitarizable, transfer from V — the
+properties pass from the Levi factor's
+representation to the induced one.
+Under strict dominance both transfers
+are if and only if. The infinitesimal
+characters shift by the half-sum of
+roots in u: H^{0,q} has lambda_L -
+rho(u), H^{n,q} has lambda_L + rho(u)
+(Proposition 7.25). Theorem 7.28
+restates Borel-Weil in top degree as
+the compact case: H^{n,n}(K/T, L_mu)
+answers to dominant mu. The dual
+statement, for minimal globalizations
+and compact supports, is Corollary
+8.15 (1.2.995). (Paper 088, Chapter
+106.)
+
+
+===== 1.1.1/1.1.1/1.2.994 =====
+# 1.2.994 — Serre duality for Dolbeault cohomology
+
+The duality that exchanges the
+theory's two ends (Theorem 8.13). For
+X = G/L of complex dimension n and V a
+globalization coefficient bundle, the
+continuous dual of the maximal
+Hausdorff cohomology is compactly
+supported cohomology of the dual
+coefficients: (H_top^{p,q}(X,V))* is
+H_{c,top}^{n-p,n-q}(X, V*). The
+proof's infrastructure is Section 8's
+functional analysis: the four
+globalizations are reflexive, being
+nuclear or duals of nuclear Frechet
+spaces (Proposition 8.7, through
+Montel spaces); duals of subspaces and
+quotients behave as needed
+(Proposition 8.8); the Banach
+closed-range theorem (8.11) converts
+closed range into dual closed range;
+and Proposition 8.12 identifies the
+dual of a cohomology space with the
+cohomology of the transpose complex
+under those hypotheses. Serre's
+original formula (1.6) for an open X
+in C^n — H(X)' as compactly supported
+forms modulo d-bar — is the local
+ancestor, and Theorem 1.7 its first
+duality. The theorem's work in the
+theory is directional: applied to
+Wong's maximal construction it
+produces Bratten's minimal one
+(1.2.995) without a second
+construction. (Paper 088, Chapter
+106.)
+
+
+===== 1.1.1/1.1.1/1.2.995 =====
+# 1.2.995 — Cohomological induction with compact supports, the minimal form
+
+The minimal globalization built
+geometrically (Corollary 8.14,
+Bratten's theorem in Dolbeault form).
+Dualize Wong's theorem through Serre
+duality (1.2.994): when V is the
+minimal globalization of an admissible
+(q,L)-module, the compactly supported
+d-bar has closed range, and each
+H_c^{p,q}(X,V) is admissible and the
+minimal globalization of its
+Harish-Chandra module. Corollary 8.15
+is the transfer theorem dualized:
+under weak antidominance of lambda_L -
+rho(u), H_c^{0,q} vanishes unless q =
+r, the codimension of the compact core
+Z in X; for L = L_max the surviving
+group is irreducible or zero;
+Hermitian-ness and unitarity transfer
+from V, and under strict antidominance
+they transfer if and only if. The work
+notes the bookkeeping closes:
+Borel-Weil is Corollary 8.15 at r = 0,
+the compact core the whole space. The
+minimal form is the one the unitarity
+construction spends (Corollary 9.20,
+at 1.2.996): the forms of Section 9
+are continuous on minimal and smooth
+globalizations, so a geometric
+construction of unitary
+representations must land at the
+chain's small end — and this corollary
+is the landing. (Paper 088, Chapter
+106.)
+
+
+===== 1.1.1/1.1.1/1.2.996 =====
+# 1.2.996 — Invariant Hermitian forms as cohomology classes
+
+The work's destination (Section 9). A
+Hermitian form on a representation is
+a special map between representations,
+and maps between function spaces are
+kernels: the Schwartz kernel theorem
+(Theorem 9.3) and Grothendieck's
+tensor product theorem (9.8) turn the
+space of continuous maps between
+globalizations into a globalization of
+a tensor product (Lemma 9.9, Corollary
+9.10). Theorem 9.16 then settles the
+algebra: invariant Hermitian pairings
+on X^K are the (g,K)-maps X ->
+(X^herm)^-K; the continuous pairings
+on X^omega and on X^infty are the
+G-maps into (X^herm)^-omega and
+(X^herm)^-infty; restriction between
+the three is an isomorphism — proving
+Theorem 1.5's extension claims
+(1.2.985). Corollary 9.18 geometrizes
+it: the Hermitian pairings on the
+compactly supported cohomology
+X^{p,omega} are the Dolbeault classes
+H^{(n,n),(p,p)}(Y x Y^op, F^-omega),
+the invariant forms among them the
+G^Delta-invariant real classes, and
+the form itself is the integral
+(9.19)(g) of the class against the
+representatives. Corollary 9.20 draws
+the consequence: under weak
+antidominance H_c^{0,r}(X, V^omega)
+carries a natural continuous positive
+definite invariant form, and
+completing it is a unitary
+representation of G — non-zero under
+strict antidominance. What the
+explicit form of that class is, the
+work leaves as its Question 10.1
+(Q394). (Paper 088, Chapter 106.)
+
+
+===== 1.1.1/1.1.1/1.2.997 =====
+# 1.2.997 — The relative Schwartz space and tempered distributions
+
+The work's ground floor (Section 2).
+For a smooth manifold U and a locally
+convex space E, the Schwartz space
+S(U, E) is the space of smooth
+E-valued sections on U which vanish,
+with all of their derivatives, on the
+closed complement Z of U — the
+relative form of the Schwartz space,
+carrying the topology of uniform
+convergence of all derivatives. Lemma
+2.2: if U is subanalytic in a compact
+analytic manifold X, S(U, E) is a
+nuclear Frechet space when E is. Its
+strong dual is the space of tempered
+E-distributions on U — distributions
+whose wave-front behaviour at the
+boundary is controlled by the flatness
+condition, temperedness being, as the
+work remarks after [20], a local
+property. The point case is Borel's
+theorem (Example 2.3): for U a point
+of R^n the sequence 0 -> S(R^n) ->
+C^infty(S^n) -> C[[X_1, ..., X_n]] ->
+0 is exact, the Taylor series map at
+the point surjective — flatness at one
+point already exhausts the formal
+power series. Everything the work
+builds — the filtrations of 1.2.998
+and 1.2.999, the Bruhat filtration of
+1.2.1000 — is a filtration of this
+space or of its dual, by order of
+vanishing along a closed set.
+(Paper 089, Chapter 107.)
+
+
+===== 1.1.1/1.1.1/1.2.998 =====
+# 1.2.998 — Tempered distributions supported on a submanifold, and the transversal degree
+
+The work's second construction
+(Section 2). For Y a closed subanalytic
+submanifold of the ambient manifold X,
+T(Y, E) is the space of tempered
+E-distributions on X supported on Y —
+defined first on a subanalytic
+neighbourhood U of Y in X, and
+independent of the choice: Lemmas
+2.5-2.6 show the natural maps between
+the candidates are isomorphisms,
+because a tempered distribution
+supported on Y is determined near Y.
+The space carries the filtration
+F_p T(Y, E) by transversal degree —
+the order of the normal derivatives
+needed to write the distribution,
+defined by duality against the flat
+sections of 1.2.997: F_p is the
+annihilator of the sections flat to
+order p+1 along Y. Lemma 2.7 and
+Proposition 2.8: the filtration is
+exhaustive, T(Y, E) the union of its
+steps; Lemma 2.10: each step is a
+filtered right module over the ring
+Diff(E) of E-valued differential
+operators. The model case (2.11) makes
+it concrete: for Y = {x_n = 0} in R^n,
+F_p T(Y) is exactly {T : x_n^{p+1} T =
+0}, and T(Y) is the direct sum over i
+of the i-th normal derivatives of
+F_0 T(Y) — a distribution supported on
+a hyperplane is a sum of layers, each
+a distribution on the hyperplane
+differentiated transversally. The
+transversal degree is the local
+invariant the Bruhat filtration
+(1.2.1000) globalizes along the cells.
+(Paper 089, Chapter 107.)
+
+
+===== 1.1.1/1.1.1/1.2.999 =====
+# 1.2.999 — The stratification filtration and its graded object
+
+The work's general machine (Section
+3). Let X carry a finite stratification
+by locally closed subanalytic
+submanifolds, Z_p the union of the
+strata of dimension less than p, and
+C_p^infty(E) the smooth E-valued
+sections flat on Z_p. The filtration
+so defined has a graded object the
+work computes entire: Theorem 3.1 —
+the graded module of C^infty(E) is
+the direct sum over p of the duals of
+the spaces T(Z_p - Z_{p-1}, E) of
+1.2.998, the tempered distributions
+supported on the open stratum piece,
+with the transversal-degree filtration
+on each; the short exact sequences
+0 -> C_{p+1} -> C_p -> T(stratum)' ->
+0 are the machine's steps. Theorem
+3.4 is the orbit form, the one the
+rest of the work spends: when a group
+N acts on X with finitely many
+orbits, the graded object is the sum
+over the orbits O of J(O, E), the
+duals of the T(O, E). Lemma 3.5 adds
+the symmetry the later chapters need:
+under a compact group of symmetries
+the transversal-degree pieces of each
+T(O, E) are invariant subspaces, so
+the graded pieces decompose under the
+symmetry. A filtration is only as good
+as its graded object; this one is
+exact, and 1.2.1000 is its
+specialization to the flag variety.
+(Paper 089, Chapter 107.)
+
+
+===== 1.1.1/1.1.1/1.2.1000 =====
+# 1.2.1000 — The Bruhat filtration of the smooth principal series
+
+The work's title construction
+(Section 4), and the ledger's
+thousandth concept. Let G be a real
+reductive group, P = MAN a minimal
+parabolic, X = P\G the flag variety,
+and the Bruhat cells C(w), w in the
+Weyl group W, the orbits of N on X.
+Let Z_p be the union of the cells of
+dimension less than p, and
+C_p^infty(sigma) the space of the
+smooth principal series Ind^infty
+(sigma) consisting of sections flat
+on Z_p — flatness in the sense of
+1.2.997, vanishing with all
+derivatives along the smaller cells.
+Theorem 4.1: the filtration is a
+filtration by closed G-submodules,
+and its graded module is the direct
+sum over p and over w in W(p), the
+elements of Bruhat length p, of
+J(w, sigma) — the dual of the space
+T(C(w), E_w) of tempered distributions
+supported on the cell C(w), with its
+transversal-degree filtration of
+1.2.998. This is the founding form of
+the Bruhat filtration: the smooth
+Bruhat filtration (J_a) of Paper 036
+(1.2.505), the transversal-degree
+refinement of Paper 084 (1.2.952) and
+the distribution-valued filtration of
+Paper 086 (1.2.963) each descend from
+the construction filed here, at the
+source the citing chapters name.
+(Paper 089, Chapter 107.)
+
+

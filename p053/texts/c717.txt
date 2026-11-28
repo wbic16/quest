@@ -1,0 +1,20 @@
+# 1.2.717 — the threefold reward
+
+General RL's reward system, three
+kinds under one loop: rule-based
+rewards, where a program can check the
+outcome; a model-based reward with a
+reference answer, where a judge
+compares (1.2.716); and a model-based
+reward without one, where a
+preference-trained reward model scores
+free-form quality. The threefold
+structure is an admission about
+coverage: no single reward reaches all
+twenty-plus tasks, so the loop routes
+each task to the strongest verdict
+available for it — a computation where
+possible, a comparison where a key
+exists, an opinion only where neither
+does. The routing, not any one reward,
+is the mechanism.

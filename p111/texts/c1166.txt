@@ -1,0 +1,21 @@
+# 1.2.1166 — Burstein's A218225
+enumeration [attributed]
+
+The two clauses of Burstein's
+2017 conjecture left open by
+Chern, Fu and Lin: the pattern
+classes Av(2134,42153,24153) and
+Av(2143,42135,24135) share the
+A218225 generating series. The
+evaluator reproduced the counts
+three independent ways — brute
+force to n = 8, the proof's
+generating-tree rules to
+n = 12, and direct solution of
+the series equation — all
+agreeing with the OEIS b-file.
+The package's scope line
+excludes the source's refined
+Conjectures 6.1 and 6.2, and
+claims neither. Three-way
+agreement at full depth.

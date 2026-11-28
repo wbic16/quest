@@ -1,0 +1,43 @@
+Concept: the [n]-part of the
+dual — the object of Paper 095
+(its (2.33)-(2.35), Lemmas
+2.36-2.37). For a finitely
+generated U(n_m)-module V, the
+[n]-part V^[n] is the locally
+n-finite part of the algebraic
+dual V*: the subspace of vectors
+annihilated, each, by some power
+of n acting through the dual —
+the part of the dual on which n
+acts locally nilpotently. The
+assignment V to V^[n] is a
+contravariant duality functor
+(2.35); Lemma 2.36: restricted
+to finitely generated
+U(n_m)-modules it is exact, by
+the Artin-Rees lemma for U(n).
+Lemma 2.37: the inclusion
+V^[n] into V* induces
+isomorphisms H^p(n, V^[n]) =
+H^p(n, V*) in every degree — the
+[n]-part, though far smaller
+than the dual, computes the
+dual's whole n-cohomology. This
+is the ancestor form of a
+mechanism the book already holds
+twice in its descendants'
+dresses: the Casselman-Jacquet
+module as the locally nilpotent
+part (1.2.949, Paper 084's
+construction following Abe) and
+the n-adic completion's dual as
+the union of subspaces
+annihilated by some n^k
+(1.2.1037, Casselman's 1989
+form). Paper 084 spends this
+lemma itself, in its
+introduction, as 'a theorem of
+Hecht-Schmid ([10, Lemma
+2.37])': H^i(n, V_K*) =
+H^i(n, (V_K*)^[n]).
+Source: Paper 095. NEW in Paper 095.

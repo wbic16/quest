@@ -1,0 +1,23 @@
+# 1.2.676 — the adaptive loop count
+
+The number of iterations a looped model
+runs, chosen per input at inference
+rather than fixed when the architecture
+is drawn. In Paper 050 the count is set
+by the problem's own step law or read
+off the run by a stopping rule (1.2.677,
+1.2.678); the model's depth becomes a
+function of the input, not of the
+blueprint. The property is the paper's
+title claim and its explanation of the
+results: the tasks' difficulty grows
+with their length, so a machine whose
+compute grows with the problem can
+follow, and a fixed-depth machine —
+however deep — eventually cannot. Held
+apart from inference-time budget
+adaptation (1.2.599), where a budget is
+spent against a learned schedule: here
+the number comes from the task's law or
+the run's own confidence, not from a
+schedule.

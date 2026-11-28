@@ -1,0 +1,14 @@
+Foundation: Tate module
+The Tate module of an abelian variety A at a prime p is
+the inverse limit of the groups of p-power torsion points
+A[p^a] as a grows, the maps between levels being
+multiplication by p: a free Z_p-module of rank 2g (g the
+dimension of A) on which the Galois group acts. Tensored
+with Q_p it is the representation V of Paper 025. The
+Weil pairing on the torsion points makes V symplectic —
+it carries a bilinear form the Galois action preserves up
+to the cyclotomic similitude factor — which is why the
+representation factors through the generalized symplectic
+group GSp_{2g}.
+Builds on: abelian variety; p-adic numbers; limit.
+Source: Paper 025.

@@ -1,0 +1,22 @@
+Concept: LT-Tuning (Latent Thoughts
+Tuning). Paper 046's method: a
+post-training framework that teaches an
+off-the-shelf autoregressive LLM to
+reason in continuous latent tokens
+interleaved with its text, without
+architectural modification. A
+three-stage curriculum (1.2.631) first
+warms the model up on explicit
+chain-of-thought, then inserts latent
+steps where the model's confidence
+fails (1.2.626), then replaces the raw
+hidden states at those steps with
+context-prediction fusions (1.2.624).
+The aim is the recurrent latent
+trajectory (1.2.524) made stable at
+scale: on the paper's four math
+benchmarks it holds the best average
+accuracy at 1B, 3B and 8B, where the
+raw-recurrence baseline collapses at
+8B. Builds on 1.2.624 and 1.2.626.
+Source: Paper 046, Sections 4-5.

@@ -1,0 +1,173 @@
+# Paper 057 house check — OlympiadBench (He et al., arXiv:2402.14008v2)
+# Declarations in the moat-prep harness shapes. Two sources: the
+# held text (olympiadbench.txt — the paper's printed numbers) and
+# the held artifact (the released dataset, 18 parquet configs,
+# counted by census_dataset.py — parquet is outside the harness's
+# shapes, so the census is a named fallback and its counts enter
+# here as arithmetic declarations, on Paper 051's precedent).
+
+# The printed totals stand in the held text
+present olympiadbench.txt 8,476
+present olympiadbench.txt 4,869
+present olympiadbench.txt 6,142
+present olympiadbench.txt 2,334
+present olympiadbench.txt 17.97
+
+# Table 2's splits close on the printed total
+arith 6142 + 2334 == 8476 tol 0
+arith 2125 + 6351 == 8476 tol 0
+arith 6728 + 1748 == 8476 tol 0
+arith 2911 + 1958 == 4869 tol 0
+arith 4869 + 3607 == 8476 tol 0
+arith 5607 + 2869 == 8476 tol 0
+
+# Table 2's printed shares recompute from the artifact's counts
+ratio 4869 / 8476 == 0.5745 tol 0.001
+ratio 6728 / 8476 == 0.7938 tol 0.001
+ratio 1748 / 8476 == 0.2062 tol 0.001
+ratio 5607 / 8476 == 0.6615 tol 0.001
+ratio 2869 / 8476 == 0.3385 tol 0.001
+
+# The artifact census: per-config rows sum to the question-type split
+arith 150 + 1910 == 2060 tol 0
+arith 2060 + 56 == 2116 tol 0
+arith 2116 + 456 == 2572 tol 0
+arith 2572 + 1483 == 4055 tol 0
+arith 4055 + 674 == 4729 tol 0
+arith 4729 + 1240 == 5969 tol 0
+arith 5969 + 408 == 6377 tol 0
+arith 6377 + 236 == 6613 tol 0
+arith 6613 + 115 == 6728 tol 0
+arith 62 + 652 == 714 tol 0
+arith 714 + 81 == 795 tol 0
+arith 795 + 19 == 814 tol 0
+arith 814 + 503 == 1317 tol 0
+arith 1317 + 207 == 1524 tol 0
+arith 1524 + 199 == 1723 tol 0
+arith 1723 + 25 == 1748 tol 0
+
+# The answer-type census: five pure types, then the compound tail
+arith 4261 + 1492 == 5753 tol 0
+arith 5753 + 456 == 6209 tol 0
+arith 6209 + 355 == 6564 tol 0
+arith 6564 + 106 == 6670 tol 0
+arith 17 + 7 == 24 tol 0
+arith 24 + 6 == 30 tol 0
+arith 30 + 5 == 35 tol 0
+arith 35 + 4 == 39 tol 0
+arith 39 + 3 == 42 tol 0
+arith 42 + 3 == 45 tol 0
+arith 45 + 2 == 47 tol 0
+arith 47 + 2 == 49 tol 0
+arith 49 + 2 == 51 tol 0
+arith 51 + 2 == 53 tol 0
+arith 53 + 1 == 54 tol 0
+arith 54 + 1 == 55 tol 0
+arith 55 + 1 == 56 tol 0
+arith 56 + 1 == 57 tol 0
+arith 57 + 1 == 58 tol 0
+arith 6670 + 58 == 6728 tol 0
+
+# Theorem-proof rows: 1,748 carry no answer type; 36 carry a final answer
+arith 1748 - 1712 == 36 tol 0
+
+# Table 9's subfield counts sum to the subject totals
+arith 334 + 350 == 684 tol 0
+arith 684 + 258 == 942 tol 0
+arith 942 + 236 == 1178 tol 0
+arith 1178 + 22 == 1200 tol 0
+arith 1200 + 3 == 1203 tol 0
+arith 1203 + 158 == 1361 tol 0
+arith 1361 + 138 == 1499 tol 0
+arith 1499 + 80 == 1579 tol 0
+arith 1579 + 758 == 2337 tol 0
+arith 2337 + 790 == 3127 tol 0
+arith 3127 + 1322 == 4449 tol 0
+arith 4449 + 8 == 4457 tol 0
+arith 369 + 525 == 894 tol 0
+arith 894 + 256 == 1150 tol 0
+arith 1150 + 535 == 1685 tol 0
+arith 4457 + 1685 == 6142 tol 0
+arith 1010 + 714 == 1724 tol 0
+arith 1724 + 248 == 1972 tol 0
+arith 1972 + 153 == 2125 tol 0
+arith 2125 + 209 == 2334 tol 0
+
+# Table 5's competition counts sum to 2,403 (the caveat's basis)
+arith 509 + 53 == 562 tol 0
+arith 562 + 505 == 1067 tol 0
+arith 1067 + 364 == 1431 tol 0
+arith 1431 + 64 == 1495 tol 0
+arith 381 + 200 == 581 tol 0
+arith 581 + 17 == 598 tol 0
+arith 598 + 113 == 711 tol 0
+arith 711 + 65 == 776 tol 0
+arith 776 + 132 == 908 tol 0
+arith 1495 + 908 == 2403 tol 0
+
+# Table 4's headline averages are micro-averages over the
+# artifact's open-ended subset sizes — GPT-4V, multimodal block
+arith 27.18 * 824 == 22396.32 tol 0.01
+arith 14.87 * 464 == 6899.68 tol 0.01
+arith 21.27 * 3150 == 67000.50 tol 0.01
+arith 22396.32 + 6899.68 == 29296.00 tol 0.01
+arith 29296.00 + 67000.50 == 96296.50 tol 0.01
+ratio 96296.50 / 4438 == 21.70 tol 0.005
+arith 11.42 * 692 == 7902.64 tol 0.01
+arith 10.45 * 1598 == 16699.10 tol 0.01
+arith 7902.64 + 16699.10 == 24601.74 tol 0.01
+ratio 24601.74 / 2290 == 10.74 tol 0.005
+arith 96296.50 + 24601.74 == 120898.24 tol 0.01
+ratio 120898.24 / 6728 == 17.97 tol 0.005
+
+# Table 4, text-only block: GPT-4V and GPT-4 on the text-only subsets
+arith 28.93 * 674 == 19498.82 tol 0.01
+arith 15.93 * 408 == 6499.44 tol 0.01
+arith 37.10 * 1240 == 46004.00 tol 0.01
+arith 19498.82 + 6499.44 == 25998.26 tol 0.01
+arith 25998.26 + 46004.00 == 72002.26 tol 0.01
+ratio 72002.26 / 2322 == 31.01 tol 0.005
+arith 30.42 * 674 == 20503.08 tol 0.01
+arith 16.42 * 408 == 6699.36 tol 0.01
+arith 37.98 * 1240 == 47095.20 tol 0.01
+arith 20503.08 + 6699.36 == 27202.44 tol 0.01
+arith 27202.44 + 47095.20 == 74297.64 tol 0.01
+ratio 74297.64 / 2322 == 32.00 tol 0.005
+arith 12.71 * 236 == 2999.56 tol 0.01
+arith 23.48 * 115 == 2700.20 tol 0.01
+arith 2999.56 + 2700.20 == 5699.76 tol 0.01
+ratio 5699.76 / 351 == 16.24 tol 0.005
+arith 12.29 * 236 == 2900.44 tol 0.01
+arith 24.35 * 115 == 2800.25 tol 0.01
+arith 2900.44 + 2800.25 == 5700.69 tol 0.01
+ratio 5700.69 / 351 == 16.24 tol 0.005
+
+# DeepSeekMath's text-only mathematics average recompute
+arith 19.44 * 674 == 13102.56 tol 0.01
+arith 2.70 * 408 == 1101.60 tol 0.01
+arith 22.42 * 1240 == 27800.80 tol 0.01
+arith 13102.56 + 1101.60 == 14204.16 tol 0.01
+arith 14204.16 + 27800.80 == 42004.96 tol 0.01
+ratio 42004.96 / 2322 == 18.09 tol 0.005
+
+# Section 5.2's mistake-analysis sample closes
+arith 55 + 42 == 97 tol 0
+arith 97 + 67 == 164 tol 0
+
+# Table 8's split does NOT recompute to Table 4 (the caveat's arithmetic)
+arith 18.47 * 157 == 2899.79 tol 0.01
+arith 1.35 * 74 == 99.90 tol 0.01
+arith 2899.79 + 99.90 == 2999.69 tol 0.01
+ratio 2999.69 / 231 == 12.99 tol 0.005
+arith 14.92 * 157 == 2342.44 tol 0.01
+arith 4.05 * 74 == 299.70 tol 0.01
+arith 2342.44 + 299.70 == 2642.14 tol 0.01
+ratio 2642.14 / 231 == 11.44 tol 0.005
+arith 157 + 74 == 231 tol 0
+arith 456 + 236 == 692 tol 0
+arith 692 + 19 == 711 tol 0
+arith 711 + 25 == 736 tol 0
+
+# The five-times claim, against both candidate denominators
+ratio 17.97 / 3.42 == 5.25 tol 0.01
+ratio 17.97 / 3.65 == 4.92 tol 0.01

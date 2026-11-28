@@ -1,0 +1,481 @@
+===== 1.1.1/1.1.1/1.2.974 =====
+# 1.2.974 — Schwartz functions on a Nash manifold
+
+For an affine Nash manifold M and a
+Nash vector bundle E over it, a
+smooth section phi of E is Schwartz
+when Dphi is bounded for every Nash
+differential operator D on E
+(Definition 4.1.1); S(M, E) carries
+the Frechet topology of the
+seminorms sup norm of Dphi, and is a
+Frechet space (Corollary 4.1.2). The
+test may be run on algebraic
+operators alone: if M is embedded
+closed in affine space and E is
+trivialized, boundedness under the
+algebraic differential operators of
+the embedding already gives Schwartz
+(Proposition 4.1.1) — so for affine
+space the space so defined is the
+classical Schwartz space (Corollary
+4.1.3). For an abstract Nash
+manifold the definition is glued:
+over a finite trivialization cover,
+S(M, E) is the image of the direct
+sum of the local Schwartz spaces
+under summation (Definition 5.1.2),
+and the result does not depend on
+the cover. For compact M the three
+classical spaces coincide:
+S(M, E) = T(M, E) = C^infty(M, E)
+(Theorem 5.3.1). The space is the
+theory's ground floor: tempered
+functions act on it by
+multiplication (1.2.975), its dual
+side carries the generalized
+functions (1.2.976), and Paper 085's
+Schwartz sections of tempered
+bundles are its descendant
+construction, built from linear
+families up. (Paper 087, Chapter
+105.)
+
+
+===== 1.1.1/1.1.1/1.2.975 =====
+# 1.2.975 — Tempered functions on a Nash manifold
+
+A smooth function alpha on an affine
+Nash manifold M is tempered when,
+for every Nash differential operator
+D, the function D alpha is
+majorated by a Nash function on M:
+there is a Nash function f with
+|D alpha| at most f pointwise
+(Definition 4.2.1). The tempered
+functions form a unitary algebra
+T(M) (Lemma 4.2.3), and they act on
+the Schwartz space: for alpha
+tempered and phi Schwartz, the
+product alpha phi is Schwartz
+(Proposition 4.2.1) — T(M) is the
+multiplier ring the whole theory is
+a module over, and the tempered
+partition of unity (1.2.981) is
+built inside it. On an abstract Nash
+manifold temperedness is tested
+locally, over a finite
+trivialization cover (Section 5.1),
+and the tempered sections of a Nash
+bundle are defined the same way.
+The name is a warning as much as a
+definition: this tempered is not
+Harish-Chandra's — the work's Remark
+1.6.1 records that its Schwartz
+space does not coincide with the
+Harish-Chandra Schwartz space even
+for the multiplicative group.
+Whether temperedness can instead be
+characterized by the multiplier
+property itself — alpha smooth with
+alpha S(M) inside S(M) — the work
+asserts provable and neither uses
+nor proves (Q390). (Paper 087,
+Chapter 105.)
+
+
+===== 1.1.1/1.1.1/1.2.976 =====
+# 1.2.976 — Generalized Schwartz functions
+
+The dual side of the theory. For a
+Nash manifold M and a Nash vector
+bundle E, write E-tilde for the
+twisted dual bundle E* tensor D_M,
+D_M the bundle of densities; the
+generalized Schwartz functions are
+the continuous dual of the Schwartz
+sections of the twist:
+G(M, E) = (S(M, E-tilde))* (Sections
+1.2 and 5.1) — distributions, but
+built on Schwartz sections rather
+than on compactly supported ones.
+The construction exists to repair a
+failure of the classical theory,
+the work's stated main motivation:
+for the circle and an open arc U in
+it, the quotient of the classical
+distributions on the circle by those
+supported off U is the dual of the
+Schwartz functions on U, not the
+distributions on U — the quotient
+property fails, and with it every
+devissage by support. For the
+generalized functions the quotient
+holds: G(M)/G(M)_Z is G(U) for U the
+complement of a closed Z (Corollary
+5.4.4, on the characterization
+1.2.980). As a sheaf over the
+restricted topology (1.2.977) G_M
+is flabby, where the Schwartz
+sections form a cosheaf; the
+supported spaces G(M, E)_Z carry
+the transversal filtration of
+1.2.983, the pair of statements
+Chapter 54 spends for its
+Borel-lemma facts. (Paper 087,
+Chapter 105.)
+
+
+===== 1.1.1/1.1.1/1.2.977 =====
+# 1.2.977 — The restricted topology
+
+The topology the theory is forced to
+live in, taken from Delfs and
+Knebusch's work on locally
+semi-algebraic spaces (Section 3.2).
+On a Nash manifold M the open sets
+of the restricted topology are the
+open semi-algebraic subsets of M,
+and they are closed under finite
+unions and finite intersections
+only — an arbitrary union of open
+semi-algebraic sets need not be
+semi-algebraic, so covers in this
+topology are finite by design. A
+sheaf, resp. cosheaf, over M is a
+sheaf, resp. cosheaf, over this
+restricted topology (Definition
+3.2.1); the tempered and generalized
+functions form sheaves over it and
+the Schwartz sections a cosheaf
+(Sections 5.3-5.4, Appendix A.4),
+the cosheaf property being exactly
+what the tempered partition of unity
+(1.2.981) buys. The finiteness is
+load-bearing, not a defect: Nash
+geometry admits no infinite
+semi-algebraic partitions, and the
+theory is built to need none. One
+price is recorded in the work
+itself: a subset of M has no
+closure in general in this topology
+(Remark 3.2.1) — though an open set
+of the restricted topology does have
+one, its closure being the smallest
+Zariski closed set containing it
+(Proposition A.2.6). Supports,
+filtrations and devissage in this
+theory are therefore always taken
+at a chosen closed set, never at a
+closure the space does not provide.
+(Paper 087, Chapter 105.)
+
+
+===== 1.1.1/1.1.1/1.2.978 =====
+# 1.2.978 — Nash differential operators
+
+The measuring instrument of the
+theory (Section 3.5). A Nash
+differential operator on a Nash
+vector bundle E over an affine Nash
+manifold M is an operator in the
+algebra generated by multiplication
+by Nash functions and derivations
+along Nash vector fields; the
+Schwartz condition (1.2.974) and
+the tempered condition (1.2.975)
+are both quantified over this
+algebra — boundedness, resp.
+majoration, under every one of its
+members. The algebra is smaller
+than it looks: for M embedded closed
+in affine space, the Nash operators
+are generated over the Nash
+functions N(M) by the algebraic
+differential operators of the
+embedding (Lemma 3.5.5), and this
+reduction is what lets the infinite
+Schwartz test collapse to the
+algebraic operators of a closed
+embedding (Proposition 4.1.1, the
+boundedness machine of 105.1.2).
+The operators are also the theory's
+scalpel: transversal derivatives
+along a closed submanifold —
+derivatives in the normal directions
+— are what stratify the supported
+generalized sections in the
+filtration of 1.2.983, and the
+restriction maps of the extension
+theorems (1.2.982) are statements
+about which jets, which finite
+strings of derivatives at a point or
+along a submanifold, a Schwartz or
+tempered section can be made to
+carry. (Paper 087, Chapter 105.)
+
+
+===== 1.1.1/1.1.1/1.2.979 =====
+# 1.2.979 — Extension by zero of Schwartz functions
+
+The theory's first theorem-shaped
+fact (Section 4.3): if U is an open
+semi-algebraic subset of an affine
+Nash manifold M and phi is a
+Schwartz function on U, then the
+extension of phi by zero outside U
+is a Schwartz function on M, and it
+vanishes with all its derivatives
+outside U (Proposition 4.3.1). The
+content is at the boundary: a
+Schwartz function on U can blow up
+as it approaches a boundary point z
+of U in M, and the extension is
+smooth across z only because the
+Schwartz decay defeats the blow-up.
+The proof's engine is a division
+lemma (Lemma 4.3.2): if a smooth
+function vanishes near z and its
+derivative in one coordinate stays
+bounded after division by F_z^2,
+the squared distance-like Nash
+function vanishing at z, then the
+function divided by the coordinate
+itself stays smooth — division by
+the defining function of the
+boundary is bought with two powers
+of vanishing. Iterated, this gives
+extension by zero first for a
+half-space-like step and then for
+general U. The fact is the local
+form of the characterization of
+Schwartz functions on an open
+subset (1.2.980), and it is the
+property the whole generalized
+theory (1.2.976) is built to dualize:
+a Schwartz function lives on its
+open set and extends, so a
+generalized function restricts.
+(Paper 087, Chapter 105.)
+
+
+===== 1.1.1/1.1.1/1.2.980 =====
+# 1.2.980 — The characterization of Schwartz functions on an open subset
+
+The theory's hinge (Section 5.4).
+Let U be an open semi-algebraic
+subset of a Nash manifold M, Z its
+complement, and W_Z the space of
+Schwartz sections on M vanishing
+with all their derivatives on Z.
+Then restriction to U and extension
+by zero are inverse isomorphisms
+between S(U) and W_Z: a Schwartz
+section on M comes from U exactly
+when it is flat on Z (Theorem
+5.4.1; for sections of a Nash bundle
+E, Theorem 5.4.3). Two structural
+consequences are drawn at once
+(Corollary 5.4.4): extension by zero
+is a closed embedding of Frechet
+spaces — the cosheaf S_M is flabby —
+and restriction of generalized
+sections G(M, E) -> G(U, E) is onto
+— the sheaf G_M is flabby — the
+quotient property whose failure for
+classical distributions motivated
+the whole construction (1.2.976).
+The theorem is proved for affine M
+in Section 4 (Theorems 4.5.1 and
+4.5.2) and carried to general M by
+the tempered partition of unity
+(1.2.981); the work's Remark 5.4.5
+records that ideas of the proof are
+taken from Casselman's unpublished
+manuscript on the Bruhat filtration,
+which stands on this filing's
+frontier (Q393). One softness is
+named in the work itself: the
+inverse map's continuity comes from
+the Banach open mapping theorem,
+not from the construction (Remark
+5.4.6). (Paper 087, Chapter 105.)
+
+
+===== 1.1.1/1.1.1/1.2.981 =====
+# 1.2.981 — The tempered partition of unity
+
+The gluing engine (Sections 4.4 and
+5.2, Appendix A.3). Let U_1, ..., U_k
+be a finite cover of a Nash manifold
+M by open semi-algebraic sets. Then
+there are tempered functions
+alpha_1, ..., alpha_k on M with
+alpha_1 + ... + alpha_k = 1 and
+alpha_i phi in S(U_i) for every
+Schwartz phi on M: a partition of
+unity subordinate to the cover,
+tempered rather than merely smooth
+(Theorem 4.4.1 for affine M, Theorem
+5.2.1 in general). Temperedness is
+the point: an ordinary smooth
+partition would multiply a Schwartz
+function out of the Schwartz space;
+a tempered one multiplies inside it
+(1.2.975), so local Schwartz data
+can be cut, moved and reassembled
+without leaving the category. The
+construction runs through the basic
+collections of Appendix A.3 — a
+basic open is M_F, the locus where
+a finite set F of Nash functions is
+everywhere positive, and every
+finite semi-algebraic cover refines
+to a basic one carrying such a
+partition (Proposition A.3.4). This
+is the machine under the cosheaf
+property of S_M, under the passage
+from affine to abstract manifolds in
+the characterization 1.2.980, and
+under the localization step of the
+extension theorems 1.2.982. Whether
+the basic opens M_F form a basis of
+the topology for non-affine M the
+authors state they do not know
+(Q389). (Paper 087, Chapter 105.)
+
+
+===== 1.1.1/1.1.1/1.2.982 =====
+# 1.2.982 — Extension from closed Nash submanifolds
+
+The work's first stated result
+(Result 1.1.1 = Theorems 4.6.1 and
+4.6.2). Let Z be a closed Nash
+submanifold of an affine Nash
+manifold M. Then the restriction
+maps S(M) -> S(Z) and T(M) -> T(Z)
+are onto: every Schwartz, resp.
+tempered, function on Z is the
+restriction of one on M. More, the
+extensions can be chosen with jet
+control: given a point z of M and a
+Schwartz or tempered function on Z
+vanishing with all its derivatives
+at z (when z lies on Z), the
+extension to M can be chosen
+vanishing with all its derivatives
+at z as well. The proof runs in
+three cases (Section 4.6): the
+product case M = Z x R, where the
+extension is built from a fixed
+Schwartz bump in the normal
+variable; the tubular case, where M
+is the total space of Z's normal
+bundle and the product construction
+is transported along the bundle
+structure; and the general case,
+reduced to the tubular one by the
+Nash tubular neighborhood (1.2.984)
+and localized by the tempered
+partition of unity (1.2.981). The
+theorem is the extension half of
+the theory's devissage: what
+1.2.983 stratifies on the dual side
+— the generalized sections supported
+on Z — this theorem supplies on the
+function side, the surjectivity
+that makes restriction a quotient.
+(Paper 087, Chapter 105.)
+
+
+===== 1.1.1/1.1.1/1.2.983 =====
+# 1.2.983 — The filtration of supported generalized sections
+
+The devissage itself (Section 5.5),
+and the exact pair of statements
+Chapter 54 spends for its
+Borel-lemma facts, exhaustivity
+included: '[AG08, Lemma 5.5.3 and
+Corollary 5.5.4]'. Let Z be a closed
+Nash submanifold of M with normal
+bundle N and conormal bundle CN. For
+each i, differentiation i times in
+the normal directions — the i-th
+transversal derivative — maps the
+supported generalized sections onto
+the Schwartz sections of the i-th
+symmetric power of the conormal
+bundle: every member of
+S(Z, S^i(CN)) is the i-th
+transversal derivative of a
+supported generalized section
+(Lemma 5.5.3). Hence
+the space G(M, E)_Z of generalized
+sections supported on Z is filtered
+by transversal degree, and the
+filtration's factors are generalized
+sections on Z itself, twisted:
+gr_i is G(Z, E|_Z tensor S^i(N_Z^M)
+tensor D_M|_Z tensor D_Z*)
+(Corollary 5.5.4) — a supported
+generalized section is, degree by
+degree, an ordinary generalized
+section of the submanifold carrying
+a polynomial in the normal
+directions. The corollary is the
+Borel lemma of this theory: jets
+across Z are exhausted by the
+filtration, no transversal order is
+skipped and none is missing, which
+is precisely the exhaustivity the
+citing chapter imports. The work's
+Remark 5.4.5 records that the
+corollary appeared in a similar
+form in Casselman's unpublished
+work on the Bruhat filtration
+(Q393). (Paper 087, Chapter 105.)
+
+
+===== 1.1.1/1.1.1/1.2.984 =====
+# 1.2.984 — The Nash tubular neighborhood
+
+The geometric engine (Section 3.6).
+A closed Nash submanifold Z of a
+Nash manifold M has a tubular
+neighborhood of Nash type: there is
+a strictly positive Nash function
+epsilon on Z and a Nash open
+neighborhood U of Z in M such that
+U is Nash diffeomorphic to the part
+of the normal bundle N_Z^M cut out
+by epsilon — the vectors of length
+below epsilon(z) at each z
+(Theorem 3.6.2). The radius is a
+Nash function, not a constant: the
+neighborhood may narrow where the
+geometry demands, but it narrows
+semi-algebraically, inside the
+category. The neighborhood can
+further be chosen disjoint from any
+closed Y disjoint from Z (Corollary
+3.6.3), so tubes around disjoint
+closed submanifolds can be kept
+apart. Everything local in the
+theory is bought here: the
+extension theorems (1.2.982) reduce
+the general closed submanifold to
+the total space of its normal
+bundle along this diffeomorphism,
+and the transversal filtration
+(1.2.983) differentiates in the
+normal directions the tube
+trivializes. In the smooth category
+the tubular neighborhood is
+classical; here both the radius and
+the identifying map are Nash, so the
+tube is an object of the theory's
+own category, and the reductions
+spent on it never leave Nash
+geometry. (Paper 087, Chapter 105.)
+
+

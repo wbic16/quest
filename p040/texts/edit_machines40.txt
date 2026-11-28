@@ -1,0 +1,47 @@
+CHAPTER 58 (Paper 040 — Training-Free
+Looped Transformers)
+
+M1 — the looped forward pass (the
+paper's Algorithms 1-3 and Appendix
+C.1). States: PRE-LOOP (the layers
+before the window applied once; the
+window's input stashed as the anchor);
+STAGES (the K stage evaluations, each a
+damped step read against the anchor, the
+running field accumulated); BLEND (the
+window's output formed as beta parts the
+block's one-pass output and (1 - beta)
+parts the refined endpoint); POST-LOOP
+(the remaining layers applied once to
+the blended state). The gap named for
+the machine: nothing in it checks the
+endpoint it lands on — a window whose
+field is violent is integrated as
+faithfully as a mild one, and the
+failure surfaces only downstream, as
+accuracy lost or won. Home: 58.1.2;
+concepts 1.2.547, 1.2.552. [stated]
+
+M2 — the decode-time cache protocol
+(the paper's Appendix C). States:
+SNAPSHOT (each loop layer's cache length
+recorded before an iteration);
+LOOP-WRITE (the iteration attends to the
+past cache and writes its own entries);
+RESTORE (the cache cropped back to the
+snapshot, the iteration's writes
+annulled); STASH (after the final
+iteration, exactly one canonical entry
+per loop layer written, from the blended
+output — cache=last — or from the
+window's input state — cache=first). The
+gap named for the machine: its soundness
+is per-layer bookkeeping with no audit
+pass — one layer whose crop is missed
+leaves phantom context the model attends
+to for the rest of the generation, and
+the protocol itself would never notice;
+the disabled protocol (cache=none) is
+the paper's most catastrophic decode
+configuration (its Appendix G.2). Home:
+58.1.2; concept 1.2.558. [stated]

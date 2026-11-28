@@ -1,0 +1,21 @@
+# 1.2.1169 — Batista's Egyptian
+fractions [attributed]
+
+OEIS A398581's conjecture: every
+k for which the lexicographically
+first solution of 5/k = 1/x +
+1/y + 1/z differs from a
+maximal-z solution is congruent
+to 1 mod 5. The collection
+proves the engine behind it —
+for admissible k not ≡ 1 (mod 5)
+the lex-first triple uniquely
+maximizes z. The evaluator's
+independent enumerator finds
+exactly 86 strict exceptions
+through k = 1500, precisely the
+b-file's list, all ≡ 1 (mod 5);
+the single tie case k = 26 is
+correctly excluded by both
+definitions. Three-way agreement
+at full depth.

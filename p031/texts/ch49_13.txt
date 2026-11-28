@@ -1,0 +1,66 @@
+
+
+# Paper 031 — the experiments: ablations, and the transfer audit
+
+All figures are the piece's own, from its
+full enwik9 runs unless a line says enwik8;
+sizes are decimal MB as the piece prints
+them, payload apart from total as the piece
+distinguishes them (1.3.344).
+
+REPLAY (concept 1.2.450). At 163M parameters
+and a 4K vocabulary, growing the replay
+window from 15M to 35M tokens moved the
+payload from 107.22 to 105.92 MB and the
+estimated model FLOPs from 7.45 x 10^19 to
+1.04 x 10^20 — 1.30 MB bought for about 40%
+more computation, the exchange rate Q162
+asks after.
+
+VOCABULARY (concept 1.2.451). At a 5M-token
+replay window, the 4K word tokenizer beat 8K
+and 16K; dedicated XML/wiki tokens were the
+worst of the configurations tried.
+
+PARAMETERS (concept 1.2.452). On enwik9 at a
+16K vocabulary, 267M parameters lost
+slightly to 188M at both the 10M and 15M
+replay windows. On enwik8 at a 4K vocabulary
+and a 15M window, payloads shrank from 14M
+to 77M parameters, changed little at 163M,
+and grew at 336M.
+
+THE BEST ONLINE RUN. Twelve layers, 163M
+parameters, 4K word vocabulary, 192-token
+context, 35M-token replay window, 0.25
+replay dropout: payload 105.92 MB, total
+105.98 MB, 0.848 bits per byte. This is the
+baseline the transfer audit must beat.
+
+THE TRANSFER AUDIT (concepts 1.2.453-1.2.455).
+Families tried: full-precision models (a
+quality reference, far outside any budget);
+dense low-bit models; LoRA and quantized
+LoRA on frozen bases; compact layouts —
+shared cycles of one, two, or three blocks,
+repeated middle blocks, and stored depths of
+3, 6, 9, and 12 layers padded with identity
+blocks. On enwik8 nothing passed: the online
+baseline's 15.152 MB stood against the best
+estimated adapter total of 20.88 MB (32M
+quantized LoRA) and the compact layouts'
+17.58 MB (Cycle2) and 18.96 MB (Cycle3). On
+enwik9, Cycle2 and the six-layer prior were
+carried forward, and the full runs read:
+
+Online v1 — payload 105.924, decoder and
+weights 0.055, total 105.979.
+L6 — payload 99.173, decoder and weights
+10.945, total 110.118.
+C2 — payload 100.958, decoder and weights
+4.430, total 105.388.
+
+Cycle2 saved 4.97 MB of payload for 4.38 MB
+of added bundle: a net 0.59 MB, 0.56%, and
+the final configuration of tufazip v2 —
+105,388,353 bytes in all.

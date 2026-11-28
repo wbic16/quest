@@ -1,0 +1,23 @@
+# 1.2.792 — the context-free prior
+
+The device under context-aware
+decoding (1.2.791): the model's prior
+knowledge, which pretraining stores
+in parameters and no instrument can
+read directly, is modelled as a
+distribution — the same model's
+output distribution on the same query
+and the same generated prefix, with
+the context withheld. The move makes
+'the prior' an operable quantity at
+decoding time: it can be computed,
+compared, and subtracted in logit
+space. Its boundary is written into
+its construction: the withheld run
+still reads the generated prefix,
+which the context helped shape, so
+the distribution is the prior as it
+can be reached from inside a
+context-shaped generation, not the
+prior entire (Q280). (Paper 061,
+Chapter 79.)

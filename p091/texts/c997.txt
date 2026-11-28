@@ -1,0 +1,35 @@
+# 1.2.997 — The relative Schwartz space and tempered distributions
+
+The work's ground floor (Section 2).
+For a smooth manifold U and a locally
+convex space E, the Schwartz space
+S(U, E) is the space of smooth
+E-valued sections on U which vanish,
+with all of their derivatives, on the
+closed complement Z of U — the
+relative form of the Schwartz space,
+carrying the topology of uniform
+convergence of all derivatives. Lemma
+2.2: if U is subanalytic in a compact
+analytic manifold X, S(U, E) is a
+nuclear Frechet space when E is. Its
+strong dual is the space of tempered
+E-distributions on U — distributions
+whose wave-front behaviour at the
+boundary is controlled by the flatness
+condition, temperedness being, as the
+work remarks after [20], a local
+property. The point case is Borel's
+theorem (Example 2.3): for U a point
+of R^n the sequence 0 -> S(R^n) ->
+C^infty(S^n) -> C[[X_1, ..., X_n]] ->
+0 is exact, the Taylor series map at
+the point surjective — flatness at one
+point already exhausts the formal
+power series. Everything the work
+builds — the filtrations of 1.2.998
+and 1.2.999, the Bruhat filtration of
+1.2.1000 — is a filtration of this
+space or of its dual, by order of
+vanishing along a closed set.
+(Paper 089, Chapter 107.)

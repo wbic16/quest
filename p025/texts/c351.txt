@@ -1,0 +1,25 @@
+Concept: The central reduction, and its faithfulness —
+Theorem 3.24 and Corollary 3.26, the step that keeps a
+nonzero operator nonzero
+To price ker eta on V_{lambda,s}, the paper moves the
+operator out of the Iwasawa algebra: through the Lazard
+comparison map from Z_p[[H_c]] into the completed
+universal enveloping algebra U-hat of the symplectic
+Lie algebra h = Lie(Sp_{2g, Z_p}), and then into the
+central reduction R_lambda = U / (c_i - zeta_lambda(c_i)
+for i = 1..g), the quotient through which U's action on
+V_{lambda,s} factors — the c_i the generators of the
+centre Z of U (Z = Z_p[c_1, ..., c_g], by the
+Harish-Chandra computation, Ardakov-Wadsley, cited), and
+zeta_lambda the central character. The composed map
+pi_mu (at the parameter mu of the weight) is injective
+(Corollary 3.26), because the affinoid Verma module is
+faithful as a module over the Iwasawa algebra (Theorem
+3.24, Ardakov-Wadsley, cited). Hence the central
+reduction eta_{lambda,s} of a nonzero operator eta is
+nonzero in R-hat_lambda. The point is load-bearing: a
+kernel priced inside R_lambda is a kernel of the
+operator itself, not of a shadow that might have
+collapsed to zero on the way down, and every dimension
+counted in 1.2.352 counts the operator's own kernel.
+Source: Paper 025. NEW in Paper 025.

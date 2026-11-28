@@ -1,0 +1,111 @@
+# 102.1.2 — The formal core: four stated machines
+
+THE SETTING AND THE THEOREMS. G is a
+real linear reductive group, K a
+maximal compact subgroup, P = MAN a
+minimal parabolic with nilradical n,
+X = G/P the flag variety. The work
+proves the comparison theorem at this
+minimal parabolic (1.2.947): for every
+V in HF_mod(G) — admissible, finitely
+generated, moderate growth, smooth
+Frechet — H_i(n, V_K) = H_i(n, V) and
+H^i(n, V') = H^i(n, V_K^*) in every
+degree; and its closedness companion
+(1.2.948): n^k V is closed, and
+V_K / n^k V_K = V / n^k V. The proof
+runs cohomologically, on the dual's
+Casselman-Jacquet module V'^[n]
+(1.2.949): Hecht-Schmid gives
+H^i(n, I(sigma)_K^*) = H^i(n,
+(I(sigma)_K^*)^[n]), automatic
+continuity identifies the two Jacquet
+modules (I(sigma)'^[n] =
+(I(sigma)_K^*)^[n]), and the theorem
+reduces to the assertion (29) that
+I(sigma)'^[n] inside I(sigma)' induces
+isomorphisms on n-cohomology — proved
+by the descent of 1.2.952, the
+exactness of 1.2.950, the identity of
+1.2.951, and the scalar comparison of
+1.2.953, then lifted from principal
+series to all coefficients by
+composition series (Lemma 3.10) and
+from principal series to all V by the
+Hecht-Taylor reduction.
+
+STATE MACHINES (charter rule 13) — four,
+all stated by the work, drawn here:
+M1 — the two-filtration descent machine
+of Sections 1-2 and 5. States: the
+assertion (29) for I(sigma)'; DESCENDED
+along the Bruhat filtration to one cell
+(I_{k,sigma} / I_{k-1,sigma} = T(C(w_k),
+E(sigma))); DESCENDED again along the
+transversal degree filtration to
+transverse order zero (Gr^p filtered by
+S(C(w), E(sigma))'); SETTLED at the
+scalar case (2), the inclusion R(C(w))
+delta_{C(w)} inside S(C(w))'. Moves:
+each descent preserves the assertion's
+shape — an inclusion inducing
+cohomology isomorphisms — so the scalar
+case's truth climbs both filtrations.
+The gap named: the machine's gears are
+the exactness of the Jacquet functor on
+its sequences (M2); where that
+exactness fails, the descent stalls at
+the first graded piece.
+M2 — the Jacquet exactness machine of
+Section 3. States: a short exact
+sequence of the Bruhat package (a
+filtration step, a transversal step, a
+coefficient step); SPLIT by the
+nilpotent part into its J-forms
+(J_{w,sigma}, J_{p,w,sigma}, the graded
+quotients); CHECKED exact, piece by
+piece (Lemmas 3.5-3.10). The gap named:
+the machine is bespoke — it proves
+exactness on these sequences by
+computing both sides, and offers no
+general criterion; outside the Bruhat
+package the functor remains merely
+left exact.
+M3 — the dimension induction machine
+of Section 4. States: the scalar
+comparison (1.2.953) for N/U at
+dimension d; REDUCED by a one-
+dimensional central subgroup C to
+N'/U' at dimension d-1, the
+c-cohomology of both sides computed
+first (Lemma 4.1) and the abelian base
+settled outright (Lemma 4.2); CLOSED
+by the five lemma through the
+degenerate Hochschild-Serre sequences.
+The gap named: the machine spends the
+centre one dimension at a time and
+says nothing where no central subgroup
+can be split off — inside N it always
+can, which is the only reason it
+terminates.
+M4 — the duality-and-resolution
+machine of Section 5. States: the
+homological comparison (30);
+TRANSLATED to the cohomological (31)
+by the duality of [8, Lemma 5.11] over
+the finite-dimensionality of [9,
+Corollary 2.4]; REDUCED to principal
+series by Hecht-Taylor's argument
+([12, Proposition 3]): V resolved by
+principal series under Casselman's
+subrepresentation theorem, the double
+complex's two spectral sequences
+compared, the second degenerating at
+E_2. The gap named: the resolution is
+infinite in general — the machine
+leans on the boundedness of the p
+parameter and on convergence it cites
+rather than re-proves.
+Tracker total after this filing: 319
+state machines (282 stated, 37
+inferred).

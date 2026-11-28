@@ -1,0 +1,33 @@
+# 1.2.782 — guidance at every noise level
+
+A property of autoguidance's
+contrast (Paper 059, Sections 5.1
+and 6): it is healthy along the
+whole sampling trajectory (1.2.615),
+where classifier-free guidance is
+not. CFG's known pathology sits at
+high noise levels — there the
+conditional and unconditional
+distributions differ most in content,
+and guidance buys its quality with
+the variation reduction the field
+has learned to suppress, by
+schedules and by the guidance
+interval (the paper's reference 27,
+by its own third author): guidance
+switched off outside a mid-range
+window. Autoguidance's two models
+target the same distribution at
+every noise level, so no such window
+is needed; and the paper's test of
+the combination runs the other way —
+applying the guidance interval on
+top of autoguidance reduced its
+benefits, evidence the method is
+helping at all noise levels,
+including the high levels where CFG
+must be muted. Where in sigma a
+steering field may act is part of a
+guidance method's identity, not a
+schedule detail. (Paper 059,
+Chapter 77.)

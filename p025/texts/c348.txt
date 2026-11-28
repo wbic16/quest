@@ -1,0 +1,27 @@
+Concept: The uniform splitting — Theorem 2.4, the setup
+that gives the Iwasawa algebra a centre to specialize
+Let Gamma_{A,p} be the image of the Tate-module
+representation of the abelian variety A. The only facts
+about it the paper uses are Bogomolov's two (both cited;
+the first in Pink's form): the image is open in its own
+Zariski closure (Theorem 2.2), and the Lie algebra of the
+closure's identity component contains the scalars
+(Theorem 2.3). Theorem 2.4, proved in the paper: for all
+large c, the level-c congruence subgroup Gamma(c) is a
+uniform pro-p group, and it splits as a direct product
+Gamma(c) = Z_c x H_c, where Z_c = (1 + p^c Z_p) times the
+identity is the scalar part and H_c = Gamma(c) met with
+Sp_{2g}(Z_p). The splitting uses only that a similitude
+in 1 + p^c Z_p has a unique square root when p is odd
+(Hensel). The tower is then fixed: K_a = Q(A[p^a]),
+K_infinity their union, F = K_c, Gamma = Gamma(c). In
+the split form the completed group ring of Gamma is a
+noncommutative power-series ring Z_p[[H_c]][[T]] with
+T = gamma_0 - 1 a central coordinate
+(Schneider-Teitelbaum, cited), and a representation of
+pure weight s is one on which the centre acts through
+the specialization T maps to (1 + p^c)^s - 1 in p Z_p.
+The module, the operators, and their kernels at a weight
+are all stated in this split form; the splitting is the
+setup every later step of the paper is written in.
+Source: Paper 025. NEW in Paper 025.

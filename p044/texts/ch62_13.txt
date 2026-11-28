@@ -1,0 +1,59 @@
+THE HOUSE CHECK (run by Emise
+2026-11-24; the paper's printed
+arithmetic recomputed from its printed
+tables by script; the check script and
+its run record are kept with the
+taking-in). Table 1 (the main results on
+the recurrent-depth reasoner, five
+datasets): LTO's row is the maximum in
+all five columns, and latent-reward
+weighted voting is the strongest
+baseline in all five, as the text claims
+— the gains over the base row are +0.059
+(GSM8K), +0.040 (GSM-Symbolic), +0.021
+(SVAMP), +0.017 (CommonsenseQA), +0.021
+(MBPP). Table 2 (the general LLMs): LTO
+is the maximum in all twenty
+model-dataset cells, and the headline
+relative gain is exact — OLMo-7B on
+GSM8K, 0.124 to 0.252, is +103.2 percent
+against the printed 'up to 103%'.
+Appendix G.4 (the selection ceiling's
+measurement): the correct-pool splits
+sum to 1000 at 16, 24 and 32 steps, and
+the printed upper bounds recompute
+exactly at 16 steps (0.573) and 32 steps
+(0.546), and at 24 steps from the
+section's own stated split (446/468/86),
+as (468+86)/1000 = 0.554. Appendix A5:
+the reward-computation speedup over base
+inference recomputes between 80x and
+566x across the five datasets, as the
+efficiency claim requires. Appendix A3's
+step sweep is internally ordered as
+printed, and its 32-step row's
+difference from Table 1's is explained
+by its own stated protocol (62.1.4). The
+three theorems were read, not
+recomputed: the closed form (Theorem 1)
+is the standard KL-regularized optimum;
+the sampler's exactness (Theorem 2)
+follows by the cancellation the proof
+exhibits; the bound (Theorem 3) composes
+Jensen and Pinsker in the order the text
+states. The script's two failures are
+one-unit internal inconsistencies:
+Appendix G.4's worked 24-step formula
+prints (468+85)/1000 = 0.554, its second
+addend one below the 86 of its own split
+and bound; and the MBPP training set
+stands at 374 problems in Appendix F.1
+against 'only 373' in Appendix F.2 (both
+at 62.1.4). Of forty-six scripted
+checks, forty-four pass and two fail in
+single units, neither touching a
+headline claim. The plotted quantities
+(the probe's ROC curves, the trajectory
+visualizations) are read from the
+paper's text, not recomputed; the check
+covers the printed tables.

@@ -1,0 +1,41 @@
+# 1.2.818 — the reuse patterns
+
+The three arrangements in which a
+looped transformer (1.2.523) can
+spend its repetitions (Zhu et al.,
+Paper 064, Sections 3 and
+Appendix D, after Takase & Kiyono
+2021): SEQUENCE — adjacent layers
+tied in blocks, the plainest
+sharing; CYCLE — a block of layers
+repeated in its own order, each
+unique layer standing at even
+intervals through the depth; and
+INVERSE CYCLE — the block repeated
+in reverse order, on the cited
+ground that higher layers draw
+larger gradients and want more
+freedom, so lower layers' parameters
+are the ones reused upward. The
+arrangement is a measured variable,
+not a detail. On the paper's iGSM
+runs the ordering is strict: cycle
+strongest, sequence next, inverse
+cycle weakest — and the weakest is
+worse than nothing at its first
+dose, the inverse cycle at ×1
+falling below the untied base in
+every column of Table 1 (82.1.4).
+Placement cuts the same way
+(Appendix H.1): on the eight-layer
+cycle, repeating only the later
+layers scores above repeating all
+of them, and repeating only the
+early layers falls below no reuse
+at all. And the dose is not
+monotone: the cycle's third
+repetition dips below its second
+at two of the three operation
+counts. Order, placement and dose
+— the loop's yield turns on all
+three. (Paper 064, Chapter 82.)

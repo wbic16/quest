@@ -1,0 +1,22 @@
+# 1.2.715 — on-policy distillation
+
+The second phase of strong-to-weak
+distillation (1.2.714), and the phase
+that carries its surprise: the student
+samples from itself, and the teacher's
+logits — the full distribution, not a
+sampled token — grade every step by
+KL divergence, so the student is
+corrected on paths it actually takes,
+including paths the teacher would not
+have chosen. The report's Table 21
+shows the effect the off-policy phase
+cannot produce: pass@64 rises under
+distillation (AIME'24 90.0 to 93.3,
+AIME'25 83.3 to 86.7) while
+reinforcement learning from the same
+checkpoint leaves it flat — the
+reachable set widened, where RL only
+re-weighted it. Whether the widening
+is new support or better-measured
+support is Q248.

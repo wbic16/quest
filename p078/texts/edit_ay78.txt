@@ -1,0 +1,85 @@
+
+
+EXTENSION at Chapter 96 (Paper 078):
+the examination founded on failure.
+Clark, Cowhey, Etzioni, Khot,
+Sabharwal, Schoenick & Tafjord, ARC —
+the AI2 Reasoning Challenge
+(arXiv:1803.05457v1): 7,787
+grade-school science questions
+harvested from human standardized
+tests (1.2.909, the harvested
+examination), partitioned by two
+simple solvers' joint failure into a
+Challenge Set and an Easy Set
+(1.2.908, the failure partition),
+published with the library gathered
+for them (1.2.911, the companion
+corpus) and scored under a rubric
+that pays fractional credit for ties
+(1.2.910, the tie-credit rubric). No
+baseline significantly beats chance
+on the Challenge Set — not even the
+entailment construction that prices
+each option against retrieved
+premises (1.2.913, the entailment
+conversion) — and the corpus that
+mentions knowledge relevant to 95%
+of the Challenge questions cannot be
+spent by the retrieval over it
+(1.2.912, coverage without
+retrievability). The country gains
+its thirteenth paper and its
+earliest-dated member: the founding
+partition of which the country's
+later filters are iterations. J
+weighed a twenty-fifth time, not
+joined: the partition's verdicts are
+spent at construction — Chapter 89's
+form — and the entailment scorer
+consults evidence, never a reference
+answer.
+Standoff map for the extension of
+cluster AY (1.2.908-1.2.913): the
+failure partition (1.2.908) against
+the adversarial filter (1.2.884) —
+the filter iterates learned
+discriminators against a growing
+pool and discards what they solve;
+the partition runs two fixed solvers
+once and publishes both halves. The
+harvested examination (1.2.909)
+against the crowd-written examination
+(1.2.861) — the crowd's items are
+commissioned for the set; the
+harvest's items were written for
+people, for stakes, before the set
+existed. The tie-credit rubric
+(1.2.910) against pass@k (1.2.855) —
+pass@k credits any success among k
+independent samples; the rubric pays
+one solver's single-pass indecision,
+fractionally, when its tie covers the
+key. The companion corpus (1.2.911)
+against the harvested examination
+(1.2.909) — two gatherings in
+opposite directions: the questions
+gathered from the world's tests to
+the table; the knowledge gathered
+from the web to the questions.
+Coverage without retrievability
+(1.2.912) against the companion
+corpus (1.2.911) — the corpus is the
+artifact, a library shipped; the
+coverage gap is the finding about
+it, that presence and spendability
+are separate properties. The
+entailment conversion (1.2.913)
+against the reference-answer judge
+(1.2.716) — the judge prices a
+finished computation against a
+reference answer; the conversion
+prices a candidate assertion against
+retrieved text, inside the answering,
+with no key consulted: evidence is
+not a verdict.

@@ -1,0 +1,26 @@
+# Paper 102 house check — Guo et al., Continuous Latent Diffusion Language Model (Cola DLM)
+# (file hashes are asserted in hand_check.py — the harness grammar has no hash shape)
+present paper.txt Continuous Latent Diffusion Language Model
+present paper.txt arXiv:2605.06548v1 [cs.CL]
+present abs.html Submitted on 7 May 2026
+present abs.html 99 pages, 31 figures, 9 tables
+present paper.txt latent prior transport
+present paper.txt Proposition 3.1 (Unified criterion).
+present paper.txt Table 1: Unified Perspective.
+present paper.txt Table 2: Dimensionality of the latent space under 117 EFLOPs.
+present paper.txt Table 3: Performance under different VAE logSNR settings.
+present paper.txt Table 5: Impact of first-block conditioning strategies.
+present paper.txt Table 6: Performance under different sample labels and VAE patch sizes.
+present paper.txt 6 Limitations & Future Prospects
+count paper.txt phext == 0
+count paper.txt sbor == 0
+count before.phext Hongcan Guo == 0
+count before.phext Shen Nie == 0
+count before.phext Yan Zeng == 0
+arith 2505 + 22 == 2527 tol 0
+arith 1106 + 13 == 1119 tol 0
+arith 368 + 2 == 370 tol 0
+arith 679 + 2 == 681 tol 0
+arith 1817 + 20 == 1837 tol 0
+arith 101 + 1 == 102 tol 0
+jsonl-rows queue.jsonl == 624

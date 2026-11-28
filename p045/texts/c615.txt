@@ -1,0 +1,23 @@
+Concept: the denoising trajectory. The
+founding object of cluster AV: the path
+a latent block travels from Gaussian
+noise to a formed thought — the
+straight-line interpolation z_t =
+(1-t)z_0 + t*eps run backwards under the
+model's learned velocity field — one
+such path per block. The trajectory's
+steps do not recompute a state: at t = 1
+there is no thought yet, only noise; the
+thought is what the path arrives at. Its
+intermediate points are progressively
+less noisy versions of a single forming
+sample, each individually decodable
+(1.2.622), and the path is where the
+method's test-time compute is spent:
+more steps along it, more accuracy
+(1.2.621). Held apart from the recurrent
+trajectory (1.2.524), whose steps
+recompute one state at growing depth:
+this trajectory forms a sample; that one
+deepens a computation. Source: Paper
+045, Sections 3.2 and 4.4.

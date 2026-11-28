@@ -1,0 +1,24 @@
+# 1.2.733 — Ouro, the LoopLM family
+
+A family of pre-trained looped
+language models, released openly:
+two base sizes — 1.4B parameters in
+24 layers, 2.6B in 48 — each a single
+stack of shared-weight layers applied
+recurrently for up to four steps,
+trained on 7.7 trillion tokens, with
+supervised Thinking variants of both.
+The family's claim is parameter
+efficiency at production scale: the
+1.4B matches dense models of 4B
+across most of its table and the
+2.6B dense models up to 8B and 12B,
+a two-to-threefold efficiency the
+paper attributes not to storing more
+but to manipulating what is stored
+(1.2.739, 1.2.740). It is the second
+pretrained looped family in the book,
+after Huginn (Chapter 66), and the
+first built as a family — two sizes
+from one trunk (1.2.744) under one
+recipe.

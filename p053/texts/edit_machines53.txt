@@ -1,0 +1,21 @@
+
+Paper 053's machines (Chapter 71): the
+four-stage post-training pipeline
+[stated] — COLD-STARTED,
+REASONING-TRAINED, FUSED,
+GENERAL-TUNED; the small models take
+the distilled branch and never enter
+it. Its named gaps: no transition
+back, and no state recording which
+road a printed row took. Home: 71.1.2;
+concepts 1.2.710, 1.2.712, 1.2.714,
+1.2.717. [stated] The thinking-budget
+machine [synthesis] — THINKING under a
+harness threshold; at the threshold
+the stop-thinking instruction is
+inserted and the model ANSWERS from
+partial thought. Its named gaps: no
+resumption state, and the threshold
+invisible in the weights. Home:
+71.1.2; concepts 1.2.711, 1.2.710.
+[synthesis]

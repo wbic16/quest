@@ -1,0 +1,54 @@
+# Paper 037 — the formal core: what the dataset states, and the machines it runs
+
+THE OBJECT. SciNet (1.2.509) is a database
+of the tasks researchers perform, across
+all scientific disciplines, modeled on
+O*NET (1.3.361). Its skeleton is a taxonomy
+(1.2.510) — 6 domains, 34 fields, 318
+subfields — carrying 7,262 tasks (1.2.511)
+in ten categories (1.2.512). For each
+task: a decomposition into ordered
+substeps (1.2.513; 90,583 in all); time
+estimates per placement (1.2.514); the
+O*NET rating triple (1.2.515); the share
+of the subfield's papers showing the task
+(1.2.516); a layer of descriptive
+dimensions (1.2.518) carrying an RL
+feasibility index (1.2.519) and an
+AI-completion Elo (1.2.520). The tasks
+group into 140 work activities (1.2.521),
+and the release counts the researchers of
+every taxonomy cell and country (1.2.522).
+
+HOW IT WAS MADE (METHODOLOGY.md, six
+steps). The taxonomy was drafted by
+prompting Claude and corrected by hand on
+expert review. Task statements were
+written top-down in the O*NET form, each
+refining a named parent. The list was
+then expanded from the papers themselves
+by the expansion pipeline (1.2.517), which
+added 2,223 tasks. Ratings were produced
+by Claude Opus 5 answering as an
+experienced researcher of each subfield.
+Substeps and times were produced by Claude
+Opus 4.8 in two calls (decompose, then
+time), with Claude Opus 5.5 covering 1,489
+placements under a measured rescaling.
+Validation ran against three external
+sources (55.1.4).
+
+THE MACHINES (charter rule 13). Five
+machines are stated in the work, drawn at
+1.5.2: the taxonomy descent; the
+paper-expansion pipeline; the rating
+machine; the decomposition-and-timing
+machine; the prevalence judging machine.
+Beyond them stands the dataset's own
+shape: its 90,583 substeps are 7,262
+process decompositions drawn in advance
+and held as data — the work does not
+contain machines so much as it is a
+library of them [the library reading is
+synthesis, at 55.2.1; the five machines
+above are the work's stated construction].

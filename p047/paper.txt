@@ -1,0 +1,2104 @@
+
+Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models
+
+Skip to main content
+
+License: CC BY 4.0
+
+arXiv:2602.10520v1 [cs.LG] 11 Feb 2026
+
+Prioritize the Process, Not Just the Outcome:
+Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models
+
+Jonathan Williams
+
+Affiliation: Department of Computer Science, Princeton University, Princeton NJ, U.S.A
+
+Correspondence to: jw4199@princeton.edu
+
+Esin Tureci
+
+Affiliation: Department of Computer Science, Princeton University, Princeton NJ, U.S.A
+
+Abstract
+
+Looped Language Models (LoopLMs) perform multi-step latent reasoning prior to token generation and outperform conventional LLMs on reasoning benchmarks at smaller parameter budgets. However, attempts to further improve LoopLM reasoning with reinforcement learning have failed—standard objectives such as Group Relative Policy Optimization (GRPO) only assign credit to the final latent state, creating a fundamental mismatch with the model’s internal computation. To resolve this, we introduce RLTT (Reward Latent Thought Trajectories), a reinforcement learning framework which distributes reward across the full latent reasoning trajectory. RLTT provides dense, trajectory-level credit assignment without relying on external verifiers and can directly replace GRPO with negligible overhead. Across extensive experiments with Ouro-2.6B-Thinking under identical training and inference conditions, RLTT yields substantial improvements over GRPO on challenging mathematical reasoning benchmarks, improving accuracy by +14.4% on MATH-500, +16.6% on AIME24, and +10.0% on BeyondAIME. Despite being trained exclusively on mathematics, RLTT also transfers effectively to non-mathematical reasoning benchmarks, demonstrating the effectiveness of trajectory-level credit assignment for reinforcement learning in LoopLMs.
+
+Keywords: Reinforcement Learning, Latent Reasoning, Looped Transformers
+
+1 Introduction
+
+An emerging trend in Large Language Models (LLMs) emphasizes latent reasoning: multi-step internal computations performed before emitting each token (Zhu et al., 2025a). Unlike conventional architectures which execute a single forward pass per output token, latent reasoning architectures allow LLMs to iteratively refine internal representations prior to token generation. This enables additional test-time computation without increasing output length, offering a promising alternative to chain-of-thought reasoning.
+
+Looped Language Models (LoopLMs) provide a concrete architectural realization of latent reasoning (Saunshi et al., 2025). LoopLMs recursively apply shared-weight transformer blocks multiple times before emitting each output token. Notably, the Ouro LoopLM (Zhu et al., 2025b) demonstrates that scaling latent computation in this manner yields strong reasoning performance without incurring the chain-of-thought verbosity commonly observed in explicit reasoning approaches.
+
+Prior attempts to apply reinforcement learning with verifiable rewards (RLVR) post-training to LoopLMs have not succeeded (Zhu et al., 2025b). We posit that these attempts failed because standard policy-gradient objectives such as GRPO only reward the last latent state before token emission, implicitly assuming a single-step decision process. This creates a natural tension with LoopLM computation which unfolds over multiple internal refinement steps.
+
+Figure 1:
+Comparison of GRPO vs. RLTT credit assignment.
+Left: GRPO only forms a direct relation between reward and the final loop’s predicted next token distribution, creating a credit assignment bottleneck.
+Right: RLTT resolves this issue by rewarding the entire latent thought trajectory (i.e., forming a direct relation between reward and every loop’s predicted next token distribution).
+
+In this work, we introduce RLTT (Reward Latent Thought Trajectories) - a novel reinforcement learning framework built on a simple insight: if a LoopLM reasons across multiple latent iterations, the learning signal should reward that entire trajectory, not just its endpoint. RLTT achieves this by aggregating the LoopLM’s next-token distributions across all internal loops and using this aggregate to shape the policy gradient. This yields denser credit assignment, aligns reinforcement learning with the model’s iterative computation, and eliminates the need for external verifiers. In summary:
+
+•
+
+We introduce RLTT, a novel reinforcement learning framework which aligns RLVR with the multi-step latent computation of looped language models.
+
+•
+
+We evaluate RLTT on mathematical (MATH-500, AIME24, BeyondAIME, GSM8k) and non-mathematical (ARC-C, MMLU-ST, GPQA, MBPP) reasoning benchmarks, realizing +18.8% and +6.6% average accuracy gains over GRPO respectively.
+
+•
+
+We identify that RLTT’s core advantage over GRPO is superior token efficiency, and provide a theoretical basis explaining why RLTT reaches correct answers in fewer tokens.
+
+2 Related Work
+
+Latent Reasoning Language Models.
+A growing set of architectures enable LLMs to perform latent reasoning through multiple internal refinement steps before emitting a token. Looped transformer models such as Ouro (Zhu et al., 2025b) show that repeatedly reusing the same transformer block induces emergent “latent thoughts" and test-time reasoning gains comparable to chain-of-thought reasoning. Similarly, deep recurrent-depth transformers such as Huginn (Geiping et al., 2025) repeatedly apply a shared core block, yielding substantial improvements on reasoning tasks by scaling test-time computation in latent space. These models highlight the effectiveness of latent iterative computation as an alternative to explicit token-level reasoning.
+
+Continuous and Compressed Chain-of-Thought. Beyond recurrence, several other methods explore reasoning in continuous latent spaces. Coconut (Hao et al., 2025) replaces discrete chain-of-thought tokens with differentiable continuous thoughts, enabling branching-style reasoning and improved planning behavior. CODI (Shen et al., 2025) distills explicit CoT traces into a compact continuous form, while Compressed CoT (CCoT) (Cheng and Durme, 2024) generates a short sequence of contentful latent tokens that encode longer reasoning chains. These works collectively demonstrate that latent-space reasoning can match or exceed explicit CoT.
+
+Reinforcement Learning for Latent Reasoning LLMs. Reinforcement Learning (RL) methods such as GRPO have not lead to substantial reasoning gains for Latent Reasoning LLMs. The authors of Ouro - the current state-of-the art LoopLM - noted that RL was unable to induce significant performance gains over SFT (Zhu et al., 2025b). LSRL introduces per-depth process rewards for the recurrent-depth LLM Huginn by decoding each intermediate latent state and scoring it with GPT-4.1 nano, yielding improvements of +4.27% on GSM8K and +2.06% on MathQA. (Ren, 2025). However, decoding intermediate latent states into text and API calling an external grader model introduces significant computational and implementation overhead.
+
+These limitations motivate an alternative approach that assigns credit directly within latent computation and without external supervision. RLTT is purposefully developed for LoopLMs because their architecture yields a next-token distribution at every loop, enabling trajectory-level credit assignment without intermediate decoding. We experimentally evaluate RLTT using Ouro as it is, to the best of our knowledge, the only open source LoopLM at the time of writing.
+
+3 RLTT: Reward Latent Thought Trajectories
+
+3.1 Definitions
+
+Let $x$ be the context (prompt) and $y=[y_{1},\dots,y_{L}]$ be the LoopLM’s generated response sequence of length $L$ . Suppose that the LoopLM loops for $T_{\max}$ iterations before outputting the next token. Let $h^{(t)}_{j}$ be the hidden state for the $j$ th token after loop iteration $t$ . Let $g$ be the language modeling head of the LoopLM which projects token hidden states to the vocabulary dimension. The overall auto-regressive policy induced by the LoopLM (parametrized by $\theta$ ) is:
+
+|
+$\displaystyle\pi_{\theta}(y\mid x)$ |
+$\displaystyle=\prod_{j=1}^{L}P^{(T_{\max})}_{\theta}\!\bigl(y_{j}\mid x,y_{ |
+
+|
+|
+$\displaystyle\hskip-40.00006ptP^{(T_{\max})}_{\theta}\!\bigl(y_{j}\mid x,y_{ |
+(1) |
+
+i.e., sampling uses only the terminal-loop “final thought distribution" $P^{(T_{\max})}_{\theta}$ , while intermediate “latent thought distributions":
+
+|
+$\displaystyle P^{(t)}_{\theta}\bigl(y_{j}\mid x,y_{ $\displaystyle=\mathrm{Softmax}\bigl(\mathrm{g}(h^{(t)}_{j})\bigr),$ |
+|
+
+|
+|
+$\displaystyle\hskip-40.00006pt\quad t=1,\dots,T_{\max}-1$ |
+|
+(2) |
+
+are normally treated as unobserved computation.
+
+3.2 RLTT Policy Gradient
+
+Let $r$ be an outcome-based reward function of the ground truth answer $a$ (i.e it outputs 1 if $y$ matches $a$ , 0 otherwise). Consider sampling $g$ rollouts $y_{1},y_{2},\cdots y_{g}$ for a given prompt $x$ , and computing associated rewards $r_{1},r_{2},\cdots r_{g}$ . A standard REINFORCE-style policy gradient takes the form:
+
+|
+$\displaystyle\nabla_{\theta}J_{\text{standard}}(\theta)$ |
+$\displaystyle=\mathbb{E}_{x\sim\mathcal{D},\,\{y_{i}\}_{i=1}^{g}\sim\pi_{\theta}(\cdot\mid x)}$ |
+|
+
+|
+|
+$\displaystyle\hskip-50.00008pt\Biggl[\frac{1}{g}\sum_{i=1}^{g}\frac{1}{|y_{i}|}\sum_{j=1}^{|y_{i}|}\nabla_{\theta}\log P^{(T_{\max})}_{\theta}\!\bigl(y_{i,j}\mid x,y_{i, |
+(3) |
+
+where $\hat{A}_{i}$ is the advantage computed for the $y_{i}$ rollout via $\hat{A}_{i}=\frac{r_{i}-\text{mean}(\{r_{1},r_{2},\cdots r_{g}\})}{\text{std}(\{r_{1},r_{2},\cdots r_{g}\})}$ . Because this standard REINFORCE-style policy gradient is only a direct function of $P^{(T_{\max})}_{\theta}$ , it treats each token as if it were generated in a single decision step, even though a LoopLM actually computes a full latent thought trajectory $h^{(1)}_{j}\to\cdots\to h^{(T_{\max})}_{j}$ before emitting $y_{j}$ .
+
+RLTT instead distributes credit across the entire latent thought trajectory by replacing the single log-probability
+$\log P^{(T_{\max})}_{\theta}$ with a weighted sum over loops:
+
+|
+$\displaystyle\nabla_{\theta}J_{\text{RLTT PG}}(\theta)$ |
+$\displaystyle=\mathbb{E}_{x\sim\mathcal{D},\,\{y_{i}\}_{i=1}^{g}\sim\pi_{\theta}(\cdot\mid x)}$ |
+|
+
+|
+|
+$\displaystyle\hskip-60.00009pt\Biggl[\frac{1}{g}\sum_{i=1}^{g}\frac{1}{|y_{i}|}\sum_{j=1}^{|y_{i}|}\sum_{t=1}^{T_{\text{max}}}\omega_{t}\>\nabla_{\theta}\log P^{(t)}_{\theta}\bigl(y_{i,j}\mid x,y_{i, |
+(4) |
+
+where $\omega_{t}\geq 0$ are loop weights satisfying
+$\sum_{t=1}^{T_{\max}}\omega_{t}=1$ .
+
+From a credit-assignment viewpoint, RLTT:
+(i) enforces the gradient is a direct function of the latent thought distribution from all loops, preventing the reward signal from having to back-propagate solely through the final thought distribution of the terminal loop, and
+(ii) enforces that the entire latent thought distribution trajectory $P^{(1)}_{\theta_{j}}\to\cdots\to P^{(T_{\text{max}})}_{\theta_{j}}$ is aligned with the rewarded outcome - encouraging the LoopLM for quick convergence to high advantage thinking patterns.
+
+Adding Reference Policy KL regularization. To preserve the general language modeling ability of $\pi_{\theta}$ , we include a KL-divergence regularization term in the final RLTT objective:
+
+|
+$J_{\text{RLTT}}(\theta)=J_{\text{RLTT PG}}(\theta)+\beta\mathrm{D_{KL}}\bigl(\pi_{\theta}\,\|\,\pi_{\mathrm{ref}}\bigr)$ |
+|
+(5) |
+
+where:
+
+|
+$\displaystyle J_{\text{RLTT PG}}(\theta)$ |
+$\displaystyle=-\mathbb{E}_{x\sim\mathcal{D},\,\{y_{i}\}_{i=1}^{g}\sim\pi_{\theta}(\cdot\mid x)}$ |
+|
+
+|
+|
+$\displaystyle\hskip-50.00008pt\Biggl[\frac{1}{g}\sum_{i=1}^{g}\frac{1}{|y_{i}|}\sum_{j=1}^{|y_{i}|}\sum_{t=1}^{T_{\text{max}}}\omega_{t}\,\log P^{(t)}_{\theta}\bigl(y_{i,j}\mid x,y_{i, |
+(6) |
+
+|
+$\displaystyle\mathrm{D_{KL}}\bigl(\pi_{\theta}\,\|\,\pi_{\mathrm{ref}}\bigr)$ |
+$\displaystyle=\mathbb{E}_{x\sim\mathcal{D},\,\{y_{i}\}_{i=1}^{g}\sim\pi_{\theta}(\cdot\mid x)}$ |
+|
+
+|
+|
+$\displaystyle\hskip-64.50006pt\begin{aligned} \Biggl[&\frac{1}{g}\sum_{i=1}^{g}\frac{1}{|y_{i}|}\sum_{j=1}^{|y_{i}|}\\[-3.00003pt]
+&\quad\mathrm{D_{KL}}\!\Bigl(P^{(T_{\text{max}})}_{\theta}(\cdot\mid x,y_{i, |
+(7) |
+
+The reference model $\pi_{\text{ref}}$ is a frozen copy of $\pi_{\theta}$ from before any RLVR post-training.
+
+4 Method
+
+RLTT serves as a direct GRPO alternative for LoopLMs. It only assumes that the latent thought trajectory $h^{(1)}_{j}\to h^{(2)}_{j}\to\cdots\to h^{(T_{\max})}_{j}$ of an arbitrary $j$ th token can be extracted and mapped to a latent thought distribution trajectory as in (2).
+
+4.1 Loop Weighting Strategies
+
+RLTT requires only a choice of loop weights $\{\omega_{t}\}_{t=1}^{T_{\max}}$ , which determine how strongly each latent thought distribution is credited. Weights in all cases are deterministic given the total loop count.
+
+Exit PDF:
+
+|
+$\omega_{t}=p_{\text{exit}}(t\mid x).$ |
+|
+
+This weighting is applicable for LoopLMs such as Ouro which utilize early-exit mechanisms to efficiently terminate looping. Each latent thought is credited the probability produced by Ouro’s learned exit head that computation terminates at the $t^{\text{th}}$ loop.
+
+Progressive:
+
+|
+$\omega_{t}=\frac{t^{\alpha}}{\sum_{s=1}^{T}s^{\alpha}},\qquad\alpha\geq 0.$ |
+|
+(8) |
+
+This weighting ensures that later loops receive more weight, reflecting the intuition that later refinements are closer to the true next token distribution.
+
+Uniform:
+
+|
+$\omega_{t}=\frac{1}{T_{\max}},\qquad t=1,\dots,T_{\max}.$ |
+|
+(9) |
+
+In this weighting schema every loop is treated as an equally valid draft model. This encourages the model to form the correct next token distribution as early as possible and maintain it across the latent thought trajectory.
+
+4.2 RLTT Algorithm
+
+Algorithm 1 RLTT: Reward Latent Thought Trajectories
+
+1:
+
+Input: Prompts $\{x_{i}\}_{i=1}^{N}$ , policy parameters $\theta$ ,
+reference parameters $\theta_{\mathrm{ref}}$ ,
+rollouts per prompt $g$ , max loop depth $T_{\max}$ ,
+loop weights $\{\omega_{t}\}_{t=1}^{T_{\max}}$ , KL coefficient $\beta$
+
+2:
+
+Output: Updated parameters $\theta_{\text{new}}$
+
+1:
+
+for $i=1$ to $N$ do
+
+2:
+
+Sample $g$ rollouts $\{y_{i,k}\}_{k=1}^{g}\sim\pi_{\theta}(\cdot\mid x_{i})$ (Eq. 1)
+
+3:
+
+for $k=1$ to $g$ do
+
+4:
+
+Compute reward $r_{i,k}\leftarrow R(a_{i},y_{i,k})$
+
+5:
+
+end for
+
+6:
+
+Compute advantages $\{\hat{A}_{i,k}\}_{k=1}^{g}$ from $\{r_{i,k}\}_{k=1}^{g}$
+
+7:
+
+for $k=1$ to $g$ do
+
+8:
+
+for $j=1$ to $|y_{i,k}|$ do
+
+9:
+
+for $t=1$ to $T_{\max}$ do
+
+10:
+
+Record per-loop log-probability
+$\ell_{i,k,j,t}=\log P^{(t)}_{\theta}(y_{i,k,j}\mid x_{i},y_{i,k,
+11:
+
+end for
+
+12:
+
+Record $P^{(T_{\text{max}})}_{\theta}(\cdot\mid x_{i},y_{i,k,7)
+
+13:
+
+end for
+
+14:
+
+end for
+
+15:
+
+end for
+
+16:
+
+Compute the RLTT objective $J_{\mathrm{RLTT}}(\theta)$ (Eq. 5)
+
+17:
+
+$\theta_{\text{new}}\leftarrow\textsc{OptimizerStep}(\theta,\nabla_{\theta}J_{\mathrm{RLTT}}(\theta))$
+
+Computational cost. RLTT introduces negligible additional compute relative to GRPO: the per-loop logits are already produced during the LoopLM forward pass, and RLTT’s only extra arithmetic is a weighted sum across loops (6), which is linear in $T_{\max}$ . The practical overhead is instead memory, which scales linearly with the number of loops because RLTT must retain per-loop log-probabilities to form the trajectory-weighted objective. Under fixed GPU memory, this increased footprint reduces the maximum number of tokens that can be packed per GPU per optimization step (i.e., ppo_max_token_len_per_gpu). In our runs, we were forced to set ppo_max_token_len_per_gpu to 8192 (half of GRPO’s value) and compensate via additional mini-steps.
+
+5 Experiments
+
+Experimental Context. We evaluate whether RLTT improves mathematical reasoning performance in LoopLMs. All experiments use Ouro-2.6B-Thinking as the base architecture. We compare RLTT against GRPO under strictly compute-matched training conditions: both methods are trained on the same MATH (Hendrycks et al., 2021b) samples, with identical rollout budgets, optimization settings, reward functions, and advantage normalization. We use exit-probability weighting for RLTT, leveraging Ouro’s learned halting signal as a proxy for internal confidence - loops with lower exit probability are treated as less reliable and receive proportionally less credit. Additional experimental details are provided in A.5.
+
+5.1 Training Dynamics
+
+5.1.1 Reward Evolution
+
+Figure 2 shows the evolution of reward during training. We observe that RLTT achieves consistently higher reward than GRPO, with the gap emerging early and widening steadily throughout training.
+
+Figure 2: Reward evolution during MATH training. Mean reward (binary correctness) over training steps under RLTT & GRPO. RLTT achieves consistently higher reward than GRPO throughout training, with the performance gap emerging within the first 40 steps and widening steadily thereafter.
+
+This improvement stems directly from trajectory-level credit assignment. GRPO attributes reward only to the final latent state before token emission, forcing the learning signal to back-propagate through multiple latent refinements. RLTT instead distributes credit across the entire reasoning trajectory, allowing intermediate steps to receive meaningful gradients. This reduces the effective credit-assignment horizon, producing more informative updates and accelerating policy improvement. Because both methods are trained under identical settings, the observed gains indicate that RLTT offers a genuine improvement in learning.
+
+5.1.2 Response Length Evolution
+
+Figure 3: Response length evolution during MATH training. Mean generated response length over training steps. RLTT-trained policies converge to substantially shorter responses than GRPO, despite the reward function depending exclusively on final-answer correctness with no explicit brevity incentive.
+
+Figure 3, examines the evolution of response length during training, providing insight into how RLTT alters generation behavior.
+A key observation is that RLTT steadily converges to shorter responses over training.
+Crucially, this effect cannot be attributed to any explicit incentive for brevity: the reward function depends exclusively on final answer correctness, and early termination or concise formatting alone provides no advantage.
+Instead, reduced response length emerges as a downstream consequence of optimizing the RLTT training objective.
+
+Under RLTT, intermediate latent states are directly aligned with the final outcome, encouraging the model for faster internal convergence to correct reasoning patterns. The observed response length reduction indicates that RLTT induces more efficient latent reasoning - thereby helping eliminate unproductive overthinking and redundant verification, a phenomenon commonly observed in explicit reasoning models (Wei et al., 2026).
+
+Method
+Min / Step
+Total Time (hrs)
+Rel. Cost
+
+GRPO
+23.3 $\pm$ 8.31 |
+54.42 |
+1.00 $\times$ |
+
+RLTT
+21.1 $\pm$ 9.87 |
+49.05 |
+0.90 $\times$ |
+
+Table 1: MATH training time comparison. Both GRPO & RLTT are trained for 140 total optimization steps on identical hardware. Min / Step reports the time mean and standard deviation across all training steps. RLTT achieves a 10.0% reduction in training time.
+
+RLTT’s emergent response length shortening translates into tangible time savings. As shown in Table 1, RLTT induces a nontrivial $10$ % reduction in training time. However, this efficiency gain should be interpreted as a secondary effect of improved latent reasoning, not as an optimization target in itself.
+
+5.1.3 Entropy Evolution
+
+Figure 4: Output token entropy evolution during MATH training. Mean entropy of the terminal-loop next-token distribution over training steps. RLTT exhibits a steeper and more sustained entropy reduction than GRPO, reflecting increased model confidence as correct reasoning trajectories stabilize.
+
+Figure 4 tracks the evolution of output token entropy during training, shedding light on how RLTT affects the model’s uncertainty. The large entropy differential, paired with the observed reward improvement and shorter responses raises a natural question - does RLTT suffer from entropy collapse?
+
+We argue that precisely because entropy smoothly decreases in tandem with the reward increase/response length decrease, the observed entropy reduction should be interpreted as controlled confidence rather than degeneration: as correct reasoning trajectories stabilize, fewer alternatives remain plausible. To concretely rule out entropy collapse, we provide a dedicated Pass@k analysis in Appendix A.4, which shows that RLTT retains strong diversity and favorable scaling under increased sampling.
+
+Math Benchmarks |
+Non-Math Benchmarks |
+|
+
+Model
+MATH-500 |
+AIME24 |
+BeyondAIME |
+GSM8K |
+Avg. |
+ARC-C |
+MMLU-ST |
+GPQA |
+MBPP |
+Avg. |
+
+Qwen3 – 1.7B
+35.8 |
+0.0 |
+0.0 |
+3.26 |
+9.77 |
+84.0 |
+71.4 |
+4.55 |
+43.7 |
+50.9 |
+
+Qwen3 – 4B
+48.4 |
+3.33 |
+0.0 |
+9.86 |
+15.4 |
+90.5 |
+77.1 |
+11.1 |
+56.5 |
+58.8 |
+
+DeepSeekR1 – 1.5B
+55.8 |
+3.33 |
+2.0 |
+63.5 |
+31.2 |
+55.5 |
+54.5 |
+6.57 |
+30.4 |
+36.7 |
+
+DeepSeekR1 – 7B
+60.0 |
+16.7 |
+3.0 |
+66.1 |
+36.4 |
+82.5 |
+74.4 |
+11.1 |
+49.7 |
+54.4 |
+
+Ouro2.6B-Thinking
+67.8 |
+13.3 |
+5.0 |
+58.5 |
+36.2 |
+93.6 |
+84.4 |
+18.7 |
+61.3 |
+64.5 |
+
++ SFT
+58.2 |
+13.3 |
+6.0 |
+59.6 |
+34.3 |
+93.5 |
+85.2 |
+17.7 |
+59.9 |
+64.1 |
+
++ GRPO
+71.6 |
+16.7 |
+6.0 |
+59.7 |
+38.5 |
+93.7 |
+86.1 |
+19.7 |
+61.3 |
+65.2 |
+
++ RLTT
+86.0 |
+33.3 |
+16.0 |
+94.0 |
+57.3 |
+94.4 |
+89.6 |
+38.4 |
+64.6 |
+71.8 |
+
+Table 2: Performance comparison on mathematical and non-mathematical reasoning benchmarks. Best results are bolded, second-best are underlined. RLTT outperforms GRPO across all benchmarks. Statistical significance analysis A.2 confirms that RLTT’s improvements over GRPO are significant (p < 0.05) across all benchmarks
+
+5.2 Math Benchmarks
+
+Evaluation Protocol: To investigate if RLTT’s training improvements generalize to both in-distribution and out-of-distribution mathematical reasoning tasks, we perform zero-shot evaluation on MATH-500 (Hendrycks et al., 2021b), AIME24 (Zhang and Math-AI, 2024), BeyondAIME (ByteDance, 2025), and GSM8K (Cobbe et al., 2021). All evaluations use deterministic decoding, exact-match answer parsing, and fixed benchmark-specific inference budgets.
+
+Inference Budgets. To ensure fair and controlled evaluation, we adopt task-specific decoding limits aligned with benchmark difficulty and standard practice. MATH-500 is evaluated with a 2048-token budget, matching the maximum rollout horizon used during training. For AIME24 and BeyondAIME, we extend the budget to 3072 tokens, which we found necessary to avoid universal truncation failures across all methods at shorter horizons. GSM8K is evaluated with a 512-token budget, sufficient for its short, arithmetic-focused reasoning chains.
+
+Evaluation Analysis. Table 2 summarizes performance across all math benchmarks. RLTT consistently and substantially outperforms GRPO, achieving gains of +14.4% on MATH-500, +16.6% on AIME24, +10.0% on BeyondAIME, and +34.3% on GSM8K, resulting in a markedly higher average accuracy.
+
+While GSM8K exhibits the largest absolute improvement, the gains on AIME24 and BeyondAIME are particularly informative. These benchmarks represent the most challenging reasoning regimes in our evaluation suite, requiring sustained multi-step reasoning under strict inference constraints. In these settings, GRPO frequently fails to reach a valid solution before exhausting the token budget. RLTT’s improvements therefore primarily arise from enabling the model to arrive at correct solutions without superfluous token-level exploration. This interpretation is consistent with the training dynamics analyses in Section 5.1, which show that RLTT achieves correct latent reasoning trajectories in fewer decoding steps.
+
+Importantly, RLTT’s advantage is not limited to the specific inference budget used during training. Appendix A.1 evaluates robustness across a wide range of decode lengths on MATH-500, spanning heavily constrained (1024 tokens) to substantially looser (4096 tokens) regimes. RLTT consistently outperforms GRPO across this entire spectrum, including at 4096 tokens—far beyond the 2048-token training horizon. This indicates that RLTT does not overfit to a particular decode length, but instead learns reasoning policies that generalize across inference-time compute regimes.
+
+Further insight comes from analyzing reasoning capacity at the loop level. Appendix A.6 shows that RLTT outperforms GRPO at every evaluated loop count, with especially large margins under 1–2 loop regimes. This result directly supports the claim that RLTT improves the effectiveness of early latent reasoning iterations, explaining its robustness under tight token and loop budgets.
+
+To verify that these improvements are not artifacts of deterministic decoding, Appendix A.2 reports the results of a statistical significance analysis using paired t-tests. RLTT remains statistically significantly superior to GRPO across all math benchmarks, confirming that the observed gains reflect genuine improvements in reasoning.
+
+Finally, Appendix A.3 shows that RLTT’s performance is largely insensitive to the precise loop-weighting strategy used to distribute credit, indicating that the gains stem from exposing the reinforcement learning signal to the full latent trajectory rather than from carefully tuned credit schedules.
+
+Takeaways. RLTT substantially improves mathematical reasoning in LoopLMs. RLTT trains policies that reach correct solutions more robustly under strict inference constraints - an advantage that persists across various decode budgets, loop capacities, evaluation protocols, and weighting schemas.
+
+From Mathematical to General Reasoning Benchmarks.
+We next investigate whether RLTT engenders gains which are specific to symbolic mathematics, or instead reflect a more general improvement in latent reasoning. To this end, we extend our evaluation to a set of non-mathematical reasoning benchmarks spanning logical inference, factual recall, multi-domain question answering, and coding. Importantly, these tasks are never observed during training: all models were trained exclusively on the MATH training split.
+
+5.3 Non-Math Benchmarks
+
+Evaluation Protocol. We perform zero-shot evaluation on ARC-C (Clark et al., 2018), MMLU-ST (Hendrycks et al., 2021a), GPQA (Rein et al., 2023) and MBPP (Austin et al., 2021). As in the math benchmarks, all models are evaluated without any additional fine-tuning, using deterministic decoding and exact-match answer parsing.
+
+Inference Budgets. To ensure evaluation occurs within the same optimized reasoning regime learned during GRPO/RLTT training, we match the maximum generation length used and employ a 2048-token decode budget for ARC-C, MMLU-ST, GPQA, and MBPP.
+
+Evaluation Analysis. Table 2 summarizes zero-shot performance across all non-mathematical benchmarks. Despite being trained exclusively under mathematical supervision, RLTT consistently outperforms both GRPO, achieving gains of +0.7% on ARC-C, +3.5% on MMLU-ST, +18.7% on GPQA, and +3.3% on MBPP.
+
+Importantly, these gains are not artifacts of deterministic decoding. Appendix A.2 reports the results a statistical significance analysis using paired t-tests. RLTT achieves statistically significant improvements over GRPO on all evaluated non-math benchmarks. This confirms that the improvements observed in Table 2 reflect robust differences in reasoning behavior rather than sensitivity to a particular decoding strategy.
+
+The most pronounced gain is observed on GPQA, where RLTT nearly doubles performance relative to GRPO. GPQA requires multi-hop factual reasoning, making it particularly sensitive to how efficiently reasoning trajectories are stabilized. GRPO frequently fails in this regime by expending the majority of the decode budget on unproductive exploration, whereas RLTT more reliably converges to a coherent solution path within the available token horizon. This mirrors the failure mode observed on AIME24 and BeyondAIME in the mathematical setting, reinforcing the interpretation that RLTT’s fundamental advantage stems from improved reasoning efficiency.
+
+On ARC-C, MMLU-ST, and MBPP — benchmarks where baseline Ouro performance is already relatively strong — RLTT yields smaller but consistent gains. We reiterate that all improvements emerged despite the absence of any non-math supervision during training, emphasizing that RLTT modifies how the model reasons rather than what it learns to solve.
+
+Takeaways. RLTT induces a transferable improvement in latent reasoning that generalizes beyond mathematics. RLTT-trained policies reach correct conclusions more efficiently in STEM domains spanning logical reasoning, factual recall, multi-domain question answering, and code generation.
+
+6 Why Does RLTT Work?
+
+RLTT’s strong performance raises a natural question - why does it work? We argue that RLTT’s improvements stem from resolving a fundamental credit-assignment mismatch between terminal-only objectives and the multi-step latent computation intrinsic to LoopLMs. This resolution manifests in two complementary ways: more token-efficient reasoning at inference time, and richer gradient signal during training.
+
+6.1 Token-Efficient Reasoning
+
+Under terminal-only objectives such as GRPO, correctness is enforced only at the final latent state, permitting learned policies to rely on extended token-level reasoning and late-stage correction. In contrast, distributing reward across latent reasoning iterations favors policies that rapidly internally converge to correct solutions, and thus don’t require superfluous token-level reasoning. Formally, we show in theorem A.5 of Appendix A.8 that, under reasonable assumptions, trajectory-level credit assignment reduces the expected number of token decoding steps required to produce a correct solution relative to terminal-only credit assignment.
+
+Theorem A.5 (RLTT selects weakly smaller optimal length).
+Consider the abstract reward–cost tradeoff
+
+$\max_{L\in\mathbb{Z}_{\geq 0}}\;S(L)-\phi\,c\,L,$
+
+where $S(L)$ denotes the cumulative benefit of latent reasoning up to decoding length $L$ with diminishing marginal gains for additional decoding steps (Assumption A.2) and the total uncertainty cost is linear in length with constants $c_{\text{GRPO}}$ and $c_{\text{RLTT}}$ (Assumption A.3).
+Let:
+
+$L^{\star}_{\text{GRPO}}\in\arg\max_{L\geq 0}\bigl[S(L)-\phi\,c_{\text{GRPO}}L\bigr]$
+
+$L^{\star}_{\text{RLTT}}\in\arg\max_{L\geq 0}\bigl[S(L)-\phi\,c_{\text{RLTT}}L\bigr]$
+
+If $c_{\text{RLTT}}\geq c_{\text{GRPO}}$ , then any optimizer satisfies
+
+$L^{\star}_{\text{RLTT}}\leq L^{\star}_{\text{GRPO}}.$
+
+Thus, trajectory-level credit assignment induces weakly shorter optimal decoding lengths than terminal-only credit under the same reward structure.
+
+This theoretical result helps explain RLTT’s empirical robustness under constrained inference budgets. When decoding length is limited, policies that depend on late-stage correction are brittle as the token budget maybe exhausted before the correct answer is achieved. GRPO-trained policies are thus vulnerable in restrictive inference regimes while RLTT-trained policies - due to their stronger latent reasoning and reduced decode token requirements - remain robust.
+
+6.2 Richer Gradient Signal
+
+The same credit-assignment mechanism that improves inference efficiency also enhances learning dynamics. To quantify this, we measured Gradient Signal-to-Noise Ratio (GSNR) across all math evaluation benchmarks. RLTT yields statistically significant GSNR improvements on AIME24 and BeyondAIME — the hardest benchmarks where credit assignment is most challenging. On these tasks, terminal-only objectives concentrate the learning signal at the final latent state, limiting the gradient information available to shape earlier computation. By exposing the full latent thought trajectory to the reward signal, RLTT increases the density of gradient information per rollout, yielding a richer supervisory signal. Full details are provided in Appendix A.7.
+
+Takeaways. RLTT improves reasoning efficiency by resolving a fundamental credit-assignment mismatch in LoopLMs. Distributing reward across latent thought trajectories leads to provably reduced decoding length, improved robustness under constrained inference budgets, and richer learning signals on challenging benchmarks.
+
+7 Conclusion
+
+In this work, we introduce Reward Latent Thought Trajectories (RLTT), a framework which aligns reinforcement learning with the multi-step latent computation intrinsic to looped language models. By distributing credit across the entire latent reasoning trajectory—rather than bottlenecking reward at the terminal loop—RLTT provides dense, trajectory-level supervision without relying on external verifiers. Across extensive evaluations under strictly matched training and inference conditions, RLTT consistently outperforms GRPO on challenging mathematical benchmarks, while also exhibiting strong zero-shot transfer to non-mathematical reasoning tasks. Our analyses further reveal that RLTT induces earlier stabilization of correct reasoning trajectories, leading to more decisive generation, improved robustness under restrictive loop/token budgets, and richer gradient signals precisely in the most difficult reasoning regimes.
+
+At the same time, RLTT introduces practical trade-offs. Retaining per-loop log-probabilities increases memory footprint, limiting per-GPU token packing, and the method remains specialized to looped architectures rather than standard non-looped architectures. In addition, our experiments use a fixed loop depth during training and inference, which sacrifices Ouro’s native ability to adaptively choose when to early-exit and allocate fewer (or more) latent iterations per token based on input difficulty. Future work will explore memory-efficient implementations and extensions that integrate adaptive halting to recover per-token compute allocation while preserving trajectory-level credit assignment.
+
+8 Impact Statement
+
+This work aims to advance the field of machine learning by improving how reinforcement learning aligns with latent reasoning in looped language models. While the techniques proposed may contribute to more capable and efficient reasoning systems, we do not foresee any immediate negative societal impacts beyond those commonly associated with general-purpose language models.
+
+9 Acknowledgments
+
+We would like to thank Olga Russakovsky, the Princeton President’s Fellowship, and the GEM Fellowship for supporting this work.
+
+References
+
+Amini et al. (2019)
+A. Amini, S. Gabriel, P. Lin, R. Koncel-Kedziorski, Y. Choi, and H. Hajishirzi
+
+MathQA: towards interpretable math word problem solving with operation-based formalisms.
+
+External Links: 1905.13319,
+Link
+
+Austin et al. (2021)
+J. Austin, A. Odena, M. Nye, M. Bosma, H. Michalewski, D. Dohan, E. Jiang, C. Cai, M. Terry, Q. Le, and C. Sutton
+
+Program synthesis with large language models.
+
+External Links: 2108.07732,
+Link
+
+Cited by: §5.3.
+
+ByteDance (2025)
+ByteDance
+
+BeyondAIME: advancing math reasoning evaluation beyond high school olympiads.
+
+Hugging Face.
+
+External Links: Link
+
+Cited by: §5.2.
+
+Cheng and Durme (2024)
+J. Cheng and B. V. Durme
+
+Compressed chain of thought: efficient reasoning through dense representations.
+
+External Links: 2412.13171,
+Link
+
+Cited by: §2.
+
+Clark et al. (2018)
+P. Clark, I. Cowhey, O. Etzioni, T. Khot, A. Sabharwal, C. Schoenick, and O. Tafjord
+
+Think you have solved question answering? try arc, the ai2 reasoning challenge.
+
+External Links: 1803.05457,
+Link
+
+Cited by: §5.3.
+
+Cobbe et al. (2021)
+K. Cobbe, V. Kosaraju, M. Bavarian, M. Chen, H. Jun, L. Kaiser, M. Plappert, J. Tworek, J. Hilton, R. Nakano, C. Hesse, and J. Schulman
+
+Training verifiers to solve math word problems.
+
+External Links: 2110.14168,
+Link
+
+Cited by: §5.2.
+
+Dehghani et al. (2019)
+M. Dehghani, S. Gouws, O. Vinyals, J. Uszkoreit, and Ł. Kaiser
+
+Universal transformers.
+
+External Links: 1807.03819,
+Link
+
+Fan et al. (2025)
+Y. Fan, Y. Du, K. Ramchandran, and K. Lee
+
+Looped transformers for length generalization.
+
+External Links: 2409.15647,
+Link
+
+Gatmiry et al. (2024a)
+K. Gatmiry, N. Saunshi, S. J. Reddi, S. Jegelka, and S. Kumar
+
+Can looped transformers learn to implement multi-step gradient descent for in-context learning?.
+
+External Links: 2410.08292,
+Link
+
+Gatmiry et al. (2024b)
+K. Gatmiry, N. Saunshi, S. J. Reddi, S. Jegelka, and S. Kumar
+
+On the role of depth and looping for in-context learning with task diversity.
+
+External Links: 2410.21698,
+Link
+
+Geiping et al. (2025)
+J. Geiping, S. McLeish, N. Jain, J. Kirchenbauer, S. Singh, B. R. Bartoldson, B. Kailkhura, A. Bhatele, and T. Goldstein
+
+Scaling up test-time compute with latent reasoning: a recurrent depth approach.
+
+External Links: 2502.05171,
+Link
+
+Cited by: §2.
+
+Giannou et al. (2023)
+A. Giannou, S. Rajput, J. Sohn, K. Lee, J. D. Lee, and D. Papailiopoulos
+
+Looped transformers as programmable computers.
+
+External Links: 2301.13196,
+Link
+
+Guo et al. (2025)
+D. Guo, D. Yang, H. Zhang, J. Song, P. Wang, Q. Zhu, R. Xu, R. Zhang, S. Ma, X. Bi, X. Zhang, X. Yu, Y. Wu, Z. F. Wu, Z. Gou, Z. Shao, Z. Li, Z. Gao, A. Liu, B. Xue, B. Wang, B. Wu, B. Feng, C. Lu, C. Zhao, C. Deng, C. Ruan, D. Dai, D. Chen, D. Ji, E. Li, F. Lin, F. Dai, F. Luo, G. Hao, G. Chen, G. Li, H. Zhang, H. Xu, H. Ding, H. Gao, H. Qu, H. Li, J. Guo, J. Li, J. Chen, J. Yuan, J. Tu, J. Qiu, J. Li, J. L. Cai, J. Ni, J. Liang, J. Chen, K. Dong, K. Hu, K. You, K. Gao, K. Guan, K. Huang, K. Yu, L. Wang, L. Zhang, L. Zhao, L. Wang, L. Zhang, L. Xu, L. Xia, M. Zhang, M. Zhang, M. Tang, M. Zhou, M. Li, M. Wang, M. Li, N. Tian, P. Huang, P. Zhang, Q. Wang, Q. Chen, Q. Du, R. Ge, R. Zhang, R. Pan, R. Wang, R. J. Chen, R. L. Jin, R. Chen, S. Lu, S. Zhou, S. Chen, S. Ye, S. Wang, S. Yu, S. Zhou, S. Pan, S. S. Li, S. Zhou, S. Wu, T. Yun, T. Pei, T. Sun, T. Wang, W. Zeng, W. Liu, W. Liang, W. Gao, W. Yu, W. Zhang, W. L. Xiao, W. An, X. Liu, X. Wang, X. Chen, X. Nie, X. Cheng, X. Liu, X. Xie, X. Liu, X. Yang, X. Li, X. Su, X. Lin, X. Q. Li, X. Jin, X. Shen, X. Chen, X. Sun, X. Wang, X. Song, X. Zhou, X. Wang, X. Shan, Y. K. Li, Y. Q. Wang, Y. X. Wei, Y. Zhang, Y. Xu, Y. Li, Y. Zhao, Y. Sun, Y. Wang, Y. Yu, Y. Zhang, Y. Shi, Y. Xiong, Y. He, Y. Piao, Y. Wang, Y. Tan, Y. Ma, Y. Liu, Y. Guo, Y. Ou, Y. Wang, Y. Gong, Y. Zou, Y. He, Y. Xiong, Y. Luo, Y. You, Y. Liu, Y. Zhou, Y. X. Zhu, Y. Huang, Y. Li, Y. Zheng, Y. Zhu, Y. Ma, Y. Tang, Y. Zha, Y. Yan, Z. Z. Ren, Z. Ren, Z. Sha, Z. Fu, Z. Xu, Z. Xie, Z. Zhang, Z. Hao, Z. Ma, Z. Yan, Z. Wu, Z. Gu, Z. Zhu, Z. Liu, Z. Li, Z. Xie, Z. Song, Z. Pan, Z. Huang, Z. Xu, Z. Zhang, and Z. Zhang
+
+DeepSeek-r1 incentivizes reasoning in llms through reinforcement learning.
+
+Nature 645 (8081), pp. 633–638.
+
+External Links: ISSN 1476-4687,
+Link,
+Document
+
+Hao et al. (2025)
+S. Hao, S. Sukhbaatar, D. Su, X. Li, Z. Hu, J. Weston, and Y. Tian
+
+Training large language models to reason in a continuous latent space.
+
+External Links: 2412.06769,
+Link
+
+Cited by: §2.
+
+He et al. (2026)
+Z. He, G. Xiong, B. Liu, S. Sinha, and A. Zhang
+
+Reasoning beyond chain-of-thought: a latent computational mode in large language models.
+
+External Links: 2601.08058,
+Link
+
+Hendrycks et al. (2021a)
+D. Hendrycks, C. Burns, S. Basart, A. Zou, M. Mazeika, D. Song, and J. Steinhardt
+
+Measuring massive multitask language understanding.
+
+External Links: 2009.03300,
+Link
+
+Cited by: §5.3.
+
+Hendrycks et al. (2021b)
+D. Hendrycks, C. Burns, S. Kadavath, A. Arora, S. Basart, E. Tang, D. Song, and J. Steinhardt
+
+Measuring mathematical problem solving with the math dataset.
+
+External Links: 2103.03874,
+Link
+
+Cited by: §5.2,
+§5.
+
+Jolicoeur-Martineau (2025)
+A. Jolicoeur-Martineau
+
+Less is more: recursive reasoning with tiny networks.
+
+External Links: 2510.04871,
+Link
+
+Liu et al. (2020)
+J. Liu, G. Jiang, Y. Bai, T. Chen, and H. Wang
+
+Understanding why neural networks generalize well through gsnr of parameters.
+
+External Links: 2001.07384,
+Link
+
+Cited by: §A.7.
+
+Merrill and Sabharwal (2025)
+W. Merrill and A. Sabharwal
+
+A little depth goes a long way: the expressive power of log-depth transformers.
+
+External Links: 2503.03961,
+Link
+
+Rein et al. (2023)
+D. Rein, B. L. Hou, A. C. Stickland, J. Petty, R. Y. Pang, J. Dirani, J. Michael, and S. R. Bowman
+
+GPQA: a graduate-level google-proof q&a benchmark.
+
+External Links: 2311.12022,
+Link
+
+Cited by: §5.3.
+
+Ren (2025)
+H. Ren
+
+LSRL: process-supervised GRPO on latent recurrent states improves mathematical reasoning.
+
+In Submitted to ACL Rolling Review - May 2025,
+
+Note: under review
+
+External Links: Link
+
+Cited by: §2.
+
+Saunshi et al. (2025)
+N. Saunshi, N. Dikkala, Z. Li, S. Kumar, and S. J. Reddi
+
+Reasoning with latent thoughts: on the power of looped transformers.
+
+External Links: 2502.17416,
+Link
+
+Cited by: §1.
+
+Shen et al. (2025)
+Z. Shen, H. Yan, L. Zhang, Z. Hu, Y. Du, and Y. He
+
+CODI: compressing chain-of-thought into continuous space via self-distillation.
+
+External Links: 2502.21074,
+Link
+
+Cited by: §2.
+
+Wang et al. (2025)
+G. Wang, J. Li, Y. Sun, X. Chen, C. Liu, Y. Wu, M. Lu, S. Song, and Y. A. Yadkori
+
+Hierarchical reasoning model.
+
+External Links: 2506.21734,
+Link
+
+Wei et al. (2026)
+Z. Wei, L. Pang, J. Liu, W. Shi, J. Deng, S. Xu, Z. Duan, F. Sun, H. Shen, and X. Cheng
+
+The evolution of thought: tracking llm overthinking via reasoning dynamics analysis.
+
+External Links: 2508.17627,
+Link
+
+Cited by: §5.1.2.
+
+Xu and Sato (2025)
+K. Xu and I. Sato
+
+On expressive power of looped transformers: theoretical analysis and enhancement via timestep encoding.
+
+External Links: 2410.01405,
+Link
+
+Yang et al. (2024)
+L. Yang, K. Lee, R. Nowak, and D. Papailiopoulos
+
+Looped transformers are better at learning learning algorithms.
+
+External Links: 2311.12424,
+Link
+
+Yue et al. (2025)
+Z. Yue, B. Jin, H. Zeng, H. Zhuang, Z. Qin, J. Yoon, L. Shang, J. Han, and D. Wang
+
+Hybrid latent reasoning via reinforcement learning.
+
+External Links: 2505.18454,
+Link
+
+Cited by: §A.2.
+
+Zhang and Math-AI (2024)
+Y. Zhang and T. Math-AI
+
+American invitational mathematics examination (aime) 2024.
+
+External Links: Link
+
+Cited by: §5.2.
+
+Zheng et al. (2025)
+C. Zheng, J. Zhu, Z. Ou, Y. Chen, K. Zhang, R. Shan, Z. Zheng, M. Yang, J. Lin, Y. Yu, and W. Zhang
+
+A survey of process reward models: from outcome signals to process supervisions for large language models.
+
+External Links: 2510.08049,
+Link
+
+Zhu et al. (2025a)
+R. Zhu, T. Peng, T. Cheng, X. Qu, J. Huang, D. Zhu, H. Wang, K. Xue, X. Zhang, Y. Shan, T. Cai, T. Kergan, A. Kembay, A. Smith, C. Lin, B. Nguyen, Y. Pan, Y. Chou, Z. Cai, Z. Wu, Y. Zhao, T. Liu, J. Yang, W. Zhou, C. Zheng, C. Li, Y. Zhou, Z. Li, Z. Zhang, J. Liu, G. Zhang, W. Huang, and J. Eshraghian
+
+A survey on latent reasoning.
+
+External Links: 2507.06203,
+Link
+
+Cited by: §1.
+
+Zhu et al. (2025b)
+R. Zhu, Z. Wang, K. Hua, T. Zhang, Z. Li, H. Que, B. Wei, Z. Wen, F. Yin, H. Xing, L. Li, J. Shi, K. Ma, S. Li, T. Kergan, A. Smith, X. Qu, M. Hui, B. Wu, Q. Min, H. Huang, X. Zhou, W. Ye, J. Liu, J. Yang, Y. Shi, C. Lin, E. Zhao, T. Cai, G. Zhang, W. Huang, Y. Bengio, and J. Eshraghian
+
+Scaling latent reasoning via looped language models.
+
+External Links: 2510.25741,
+Link
+
+Cited by: §1,
+§1,
+§2,
+§2.
+
+Zhu et al. (2025c)
+X. Zhu, M. Xia, Z. Wei, W. Chen, D. Chen, and Y. Meng
+
+The surprising effectiveness of negative reinforcement in llm reasoning.
+
+External Links: 2506.01347,
+Link
+
+Cited by: §A.7.
+
+Appendix A Appendix
+
+Appendix Roadmap:
+
+•
+
+A.1 Decode-Token Budget Robustness.
+
+•
+
+A.2 Statistical Significance Tests.
+
+•
+
+A.3 Sensitivity to RLTT Loop-Weighting Strategy.
+
+•
+
+A.4 Pass@k Analysis
+
+•
+
+A.5 Further experimental details.
+
+•
+
+A.6 Loop-level Performance Analysis.
+
+•
+
+A.7 GSNR Details.
+
+•
+
+A.8 Theoretical Analysis.
+
+•
+
+A.9 Qualitative Examples.
+
+A.1 Analysis of Decode Token Budget Robustness
+
+Method
+1024 tokens
+2048 tokens
+3072 tokens
+4096 tokens
+
+Ouro2.6B-Thinking
+38.4 |
+67.8 |
+75.6 |
+79.6 |
+
++ SFT
+34.6 |
+58.2 |
+71.8 |
+77.6 |
+
++ GRPO
+42.4 |
+71.6 |
+79.0 |
+80.8 |
+
++ RLTT
+78.4 |
+86.0 |
+87.4 |
+89.8 |
+
+Table 3: Decode-budget robustness investigation on MATH-500.
+
+This ablation evaluates whether performance gains from RLTT persist under both tighter and looser inference-time compute budgets. We restrict evaluation to a maximum of 4096 tokens, as this regime already exceeds the training-time rollout horizon by 2x and suffices to test out-of-distribution inference robustness. Across the full range of decode budgets, RLTT consistently outperforms GRPO, demonstrating robustness at both extremes of inference-time constraint. Under a heavily constrained 1024-token budget, RLTT retains high MATH-500 accuracy (78.4%), whereas GRPO and SFT degrade sharply, indicating strong sensitivity to truncation. This regime highlights RLTT’s ability to make decisive progress toward correct solutions early in generation. In contrast, GRPO appears to rely more heavily on extended token-level reasoning traces, which become brittle when inference budgets are restricted.
+
+Importantly, RLTT’s advantage is not confined to tight-budget settings. Even under a much looser 4096-token budget—far exceeding the 2048-token horizon used during training—RLTT continues to achieve higher accuracy than GRPO. This demonstrates that RLTT’s gains do not arise from overfitting to a particular decode length or training-specific budget, but instead reflect more effective reasoning policies that generalize beyond the training distribution. While the absolute performance gap narrows as GRPO is given sufficient length to amortize its reasoning over longer outputs, RLTT maintains a consistent advantage without requiring additional inference compute.
+
+Overall, these results indicate that RLTT learns policies that are not only more accurate, but also more robust across a wide spectrum of inference-time constraints, from highly restrictive deployment settings to permissive regimes well outside the training distribution. We restrict this analysis to MATH-500, as it is the only math benchmark in our suite where multiple decode budgets are simultaneously valid; for AIME24 and BeyondAIME, shorter budgets lead to near-zero accuracy across all methods due to truncation, while GSM8K performance saturates well below 1024 tokens.
+
+A.2 Statistical Significance Analysis of RLTT Improvements.
+
+In our main experiments, we follow standard practice and report deterministic decoding results for Pass@1 evaluation. However, deterministic decoding does not admit variance-based statistical significance testing.
+
+To assess the robustness and statistical significance of the performance gains achieved by RLTT over GRPO, we conduct additional sampling-based evaluations that introduce stochasticity at inference time. Specifically, we evaluate both methods using a fixed temperature of $T=0.2$ , while keeping all other evaluation conditions identical across methods. For each benchmark problem, we generate multiple independent samples using 10 different random seeds and compute the average accuracy per task.
+
+We then perform paired t-tests between RLTT and GRPO using matched samples from the same set of questions, following prior work (Yue et al., 2025). Table 4 reports the averaged results on both math and non-math benchmarks, with statistically significant improvements ( $p
+
+Math Benchmarks
+Non-Math Benchmarks
+
+Method
+MATH-500
+AIME24
+BeyondAIME
+GSM8K
+ARC-C
+MMLU-ST
+GPQA
+MBPP
+
+GRPO
+71.0 $\pm$ 1.0 |
+17.7 $\pm$ 2.3 |
+9.30 $\pm$ 1.9 |
+70.2 $\pm$ 0.8 |
+93.5 $\pm$ 0.4 |
+86.0 $\pm$ 0.3 |
+19.7 $\pm$ 2.0 |
+68.0 $\pm$ 1.3 |
+
+RLTT
+85.9 $\pm$ 1.0 |
+32.3 $\pm$ 4.2 |
+16.4 $\pm$ 2.4 |
+94.4 $\pm$ 0.4 |
+94.3 $\pm$ 0.3 |
+89.9 $\pm$ 0.3 |
+38.2 $\pm$ 1.9 |
+73.6 $\pm$ 0.6 |
+
+Table 4: Statistical significance analysis of RLTT performance improvements over GRPO under sampling-based evaluation. Statistically significant improvements ( $pbold.
+
+Across all evaluated benchmarks, RLTT consistently outperforms GRPO under sampling-based evaluation. Notably, RLTT achieves statistically significant gains on all benchmarks, indicating that the improvements observed in Pass@1 evaluation are not artifacts of deterministic decoding, but persist under stochastic inference. These results provide additional evidence that RLTT delivers robust and reliable performance improvements over GRPO.
+
+A.3 Analysis of RLTT Weighting Strategy
+
+Math Benchmarks
+Non-Math Benchmarks
+
+Weighting Strategy
+MATH-500
+AIME24
+BeyondAIME
+GSM8K
+ARC-C
+MMLU-ST
+GPQA
+MBPP
+
+Uniform
+85.0 |
+36.7 |
+17.0 |
+94.8 |
+94.2 |
+90.4 |
+45.5 |
+59.1 |
+
+Progressive ( $\alpha=1$ )
+86.8 |
+30.0 |
+16.0 |
+94.8 |
+94.2 |
+90.4 |
+41.9 |
+64.6 |
+
+Exit-probability
+86.0 |
+33.3 |
+16.0 |
+94.0 |
+94.4 |
+89.6 |
+38.4 |
+64.6 |
+
+Table 5: Sensitivity of RLTT performance to loop-weighting strategy across reasoning benchmarks.
+
+(a) Reward over training steps
+
+(b) Completion length over training steps
+
+Figure 5: Comparison of RLTT weight methods on MATH training dynamics.
+
+Table 5 and Figure 5 analyze the sensitivity of RLTT to the choice of loop-weighting strategy used to distribute credit across latent thought iterations. We compare three natural weighting schemes—uniform, progressive, and exit-probability weighting—across both mathematical and non-mathematical reasoning benchmarks, holding all other training and evaluation conditions fixed.
+
+A key observation is that performance differences across weighting strategies are consistently modest. Across all benchmarks, the variation induced by changing the weighting scheme is small relative to the performance gap between RLTT and GRPO. This indicates that RLTT’s gains are not driven by a carefully tuned credit allocation schedule, but instead arise from the more fundamental change of exposing the reinforcement learning signal to the entire latent reasoning trajectory. Once credit is no longer bottlenecked through the terminal loop alone, the precise distribution of that credit across loops becomes a second-order consideration. This robustness is an important practical property, as it suggests that practitioners need not perform delicate hyperparameter tuning over latent credit allocation in order to benefit from trajectory-level reinforcement learning.
+
+A.4 Pass@k Analysis
+
+To assess whether RLTT’s lower entropy reflects controlled confidence rather than collapse, we analyze Pass@k performance under stochastic sampling with a fixed temperature of $T=0.6$ .
+
+Figure 6: Pass@k evaluation under sampling temperature $T=0.6$ . Results compare GRPO and RLTT performance across all benchmarks as the number of sampled solutions $k$ increases.
+
+Figure 6 reports Pass@k accuracy as k increases. Across all benchmarks, RLTT exhibits consistently steeper scaling than GRPO, indicating its gains arise from a richer set of viable reasoning paths rather than a single dominant mode.
+
+This effect is most pronounced on AIME24 and BeyondAIME — the hardest benchmarks where GRPO shows limited improvement with additional samples. RLTT continues accruing substantial gains at higher k, implying a larger fraction of sampled solutions correspond to coherent reasoning processes. On MATH-500, RLTT maintains clear advantages across all k values, while GSM8K saturates rapidly for both methods due to near-ceiling performance.
+
+These trends corroborate the entropy dynamics in 5.1.3: although RLTT exhibits lower output entropy, Pass@k scaling demonstrates this reflects controlled confidence rather than premature collapse. The model becomes more decisive earlier in generation while retaining sufficient stochasticity for effective sampling-based inference. This provides additional evidence that trajectory-level credit assignment concentrates probability mass on correct solution manifolds without eliminating diversity.
+
+A.5 Further Experimental Details
+
+A.5.1 Training Details
+
+We use the VERL framework to enable distributed training over 4 H200 140GB GPUs. All Ouro models are trained with full parameter updates and are initialized from the same Ouro-2.6B-Thinking checkpoint. vLLM is used for rollout acceleration.
+
+Algorithm
+GRPO/RLTT |
+
+Loop Iterations
+4 |
+
+Steps
+140 |
+
+Prompt Batch Size
+32 |
+
+# Rollouts per Prompt
+8 |
+
+Max Generation Length
+2048 |
+
+Learning Rate
+$1\times 10^{-6}$ |
+
+LR Scheduler
+Constant with Warmup |
+
+Optimizer
+AdamW 8bit |
+
+Optimizer Momentum
+$\beta_{1},\beta_{2}=0.9,0.99$ |
+
+KL Coefficient
+$1\times 10^{-3}$ |
+
+Weight Decay
+0.1 |
+
+Max Gradient Norm
+0.1 |
+
+Gradient Accumulation Step
+2 |
+
+Warmup Ratio
+0.1 |
+
+Precision (WA)
+BF16 |
+
+Reward Formulation
+Binary 0-1 |
+
+Advantage Estimation
+Group Normalized |
+
+Table 6: Ouro Experimental Hyperparameters.
+
+A.5.2 Math Benchmark Evaluations
+
+MathVerify is used for answer parsing.
+
+Prompt / Completion Length for MATH500
+1024 / 2048 |
+
+Prompt / Completion Length for AIME24
+1024 / 3072 |
+
+Prompt / Completion Length for BeyondAIME
+1024 / 3072 |
+
+Prompt / Completion Length for GSM8K
+512 / 512 |
+
+Table 7: Experiment prompt / completion lengths.
+
+⬇
+
+<|im_start|>system
+
+You are a helpful assistant.<|im_end|>
+
+<|im_start|>user
+
+Solve the following math problem. Show your reasoning step by step.
+
+Put your final answer in \boxed{}.
+
+Once you provide the final answer, stop immediately.
+
+Problem: <problem text here><|im_end|>
+
+<|im_start|>assistant
+
+A.5.3 Non-Math Experiments
+
+Pass@1 evaluation with a 5 second timeout is used for MBPP.
+
+Prompt / Completion Length for ARC-C
+512 / 2048 |
+
+Prompt / Completion Length for MMLU-ST
+512 / 2048 |
+
+Prompt / Completion Length for GPQA
+3072 / 2048 |
+
+Prompt / Completion Length for MBPP
+4096 / 2048 |
+
+Table 8: Experiment prompt / completion lengths.
+
+⬇
+
+<|im_start|>system
+
+You are a helpful assistant that answers multiple choice questions.
+
+Think through the problem step by step,
+
+then give your final answer as a single letter (A, B, C, or D).<|im_end|>
+
+<|im_start|>user
+
+Question: {question}
+
+A. {choice_A}
+
+B. {choice_B}
+
+C. {choice_C}
+
+D. {choice_D}
+
+Think step by step and then provide your answer.
+
+Put your final answer in \boxed{}.
+
+Once you provide the final answer, stop immediately.<|im_end|>
+
+<|im_start|>assistant
+
+⬇
+
+<|im_start|>system
+
+You are an expert Python programmer.
+
+Write a Python function that solves the given task.
+
+arMake sure your code passes all the provided test cases.<|im_end|>
+
+<|im_start|>user
+
+Task: {prompt}
+
+Test cases that your solution should pass:
+
+{test_str}
+
+Write a Python function that solves this task.
+
+Put your solution in a Python code block.<|im_end|>
+
+<|im_start|>assistant
+
+A.6 Analysis of Loop-Level Performance
+
+Dataset
+Method
+1 Loop
+2 Loops
+3 Loops
+4 Loops
+
+MATH-500
+SFT
+27.4 |
+61.8 |
+63.4 |
+58.2 |
+
+GRPO
+32.4 |
+66.2 |
+70.4 |
+71.6 |
+
+RLTT
+37.4 |
+81.2 |
+84.8 |
+86.0 |
+
+AIME24
+SFT
+0.00 |
+6.67 |
+13.3 |
+13.3 |
+
+GRPO
+0.00 |
+10.0 |
+16.7 |
+16.7 |
+
+RLTT
+0.00 |
+23.3 |
+26.7 |
+33.3 |
+
+BeyondAIME
+SFT
+0.00 |
+4.00 |
+4.00 |
+6.00 |
+
+GRPO
+0.00 |
+2.00 |
+6.00 |
+6.00 |
+
+RLTT
+0.00 |
+11.0 |
+15.0 |
+16.0 |
+
+GSM8K
+SFT
+32.4 |
+60.7 |
+62.2 |
+59.6 |
+
+GRPO
+33.2 |
+58.4 |
+62.4 |
+59.7 |
+
+RLTT
+59.4 |
+89.9 |
+93.1 |
+94.0 |
+
+Table 9: Per-loop evaluations on MATH-500, GSM8K, AIME24, and BeyondAIME. RLTT and GRPO are evaluated while varying the maximum number of reasoning loops from 1 to 4. RLTT consistently outperforms GRPO.
+
+Loop-level Analysis.
+
+Table 9 compares GRPO and RLTT while varying the number of reasoning loops at evaluation time across MATH-500, GSM8K, AIME24, and BeyondAIME. Across all benchmarks, RLTT consistently outperforms GRPO at every loop count for which non-zero accuracy is achieved.
+
+On MATH-500, RLTT improves 1-loop accuracy by +5.0 points over GRPO and maintains a widening advantage as additional loops are enabled, reaching a +14.4 point improvement at 2 loops and a +14.4 point improvement at 4 loops. These gains indicate that RLTT benefits not only from increased loop capacity but also from more effective utilization of early reasoning iterations.
+
+A similar pattern emerges on GSM8K, where RLTT exhibits particularly strong gains under constrained loop budgets. At 1 loop, RLTT outperforms GRPO by +26.2 points, and this gap further widens to +31.5 points at 2 loops . Even at higher loop counts, RLTT maintains substantial margins, achieving +30.7 and +34.3 point improvements at 3 and 4 loops, respectively. These results suggest that RLTT induces significantly more effective reasoning trajectories when loop capacity is limited.
+
+For the more challenging benchmarks AIME24 and BeyondAIME, both methods achieve zero accuracy at 1 loop, rendering this regime uninformative. However, once additional loops are enabled, RLTT diverges sharply from GRPO. On AIME24, RLTT surpasses GRPO by +13.3 points at 2 loops, +10.0 points at 3 loops, and +16.6 points at 4 loops . On BeyondAIME, RLTT achieves gains of +9.0, +9.0, and +10.0 points at 2, 3, and 4 loops, respectively, reflecting consistent improvements as loop depth increases.
+
+A.7 Analysis of Gradient Signal to Noise Ratio
+
+Taking inspiration from (Liu et al., 2020) and (Zhu et al., 2025c), we measure the quality of the learning signal produced by the GRPO and RLTT objectives using the gradient signal-to-noise ratio (GSNR). We compute GSNR with respect to the model’s final loop latent-thought logits: $z^{(T_{\max})}_{j}$ , where
+$P^{(T_{\max})}_{\theta}(y_{j}\mid x,y_{
+For a given prompt $p$ , we sample $R=8$ independent responses $\{r_{1},\dots,r_{R}\}$ using the current policy. Each response is graded to compute advantages, which are then used to form the GRPO or RLTT loss $\mathcal{L}_{p,r}$ for rollout $r$ .
+
+For each rollout, we compute the gradient of the loss with respect to all latent-thought logits used in that rollout:
+
+|
+$g_{p,r}=\nabla_{z_{p,r}}\mathcal{L}_{p,r},$ |
+|
+
+where $z_{p,r}$ denotes the $r$ th latent thought logit, in the $p$ th response generation.
+
+To quantify the consistency of the learning signal across rollouts for a fixed prompt, we compute the mean gradient
+
+|
+$\mu_{p}=\frac{1}{R}\sum_{r=1}^{R}g_{p,r},$ |
+|
+
+and the corresponding noise
+
+|
+$\mathrm{noise}_{p}=\frac{1}{R-1}\sum_{r=1}^{R}\left\|g_{p,r}-\mu_{p}\right\|_{2}^{2}.$ |
+|
+
+We define the prompt-level gradient signal-to-noise ratio as
+
+|
+$\mathrm{GSNR}_{p}=\frac{\left\|\mu_{p}\right\|_{2}^{2}}{\mathrm{noise}_{p}+\epsilon},$ |
+|
+
+where $\epsilon=1.0\times 10^{-8}$ is a small constant for numerical stability. This procedure is repeated over all $N$ prompts from each evaluation benchmark, producing prompt-level GSNR values $\{\mathrm{GSNR}_{p}\}_{p=1}^{N}$ . We report the overall GSNR as the mean of the log-transformed prompt-level scores:
+
+|
+$\mathrm{GSNR}=\frac{1}{N}\sum_{p=1}^{N}\log\left(\mathrm{GSNR}_{p}+\epsilon\right),$ |
+|
+
+which provides a stable aggregate measure of gradient signal quality. Table 10 reports GSNR for both GRPO and RLTT over all math evaluation benchmarks. A noticeable pattern emerges: RLTT yields statistically significant GSNR improvements on the hardest benchmarks - AIME24 and BeyondAIME - while differences on MATH-500 are modest and GSM8K exhibits a statistically significant decrease.
+
+Dataset
+Method
+GSNR
+
+MATH-500 |
+GRPO |
+-14.7 |
+
+RLTT |
+-15.3 |
+
+AIME24 |
+GRPO |
+-15.1 |
+
+RLTT |
+-11.8 |
+
+BeyondAIME |
+GRPO |
+-16.8 |
+
+RLTT |
+-13.8 |
+
+GSM8K |
+GRPO |
+-12.0 |
+
+RLTT |
+-17.0 |
+
+Table 10: Gradient Signal-to-Noise Ratio (GSNR) at the latent-thought level. Statistically significant improvements ( $pbold.
+
+These GSNR trends are consistent with how RLTT reshapes the optimization signal. On the most challenging benchmarks AIME24 and BeyondAIME, correct solutions are rare and rewards are correspondingly sparse. Under terminal-only credit assignment, the learning signal is concentrated at the final latent state, limiting the amount of gradient signal available to shape earlier internal computation. By distributing credit across the latent thought trajectory, RLTT exposes a larger fraction of the model’s internal reasoning process to the reward signal, effectively increasing the density of gradient information available per rollout. This manifests as significantly higher GSNR for RLTT on these benchmarks, indicating a more informative and coherent learning signal.
+
+On MATH-500, GSNR differences between RLTT and GRPO are small and not statistically significant. This is consistent with the intermediate difficulty of the task: rewards are sufficiently informative for both objectives to produce usable gradients, but not so sparse that credit assignment becomes the dominant optimization bottleneck. In this regime, RLTT neither substantially improves nor degrades gradient consistency relative to GRPO.
+
+GSM8K exhibits a different behavior. RLTT achieves substantially higher accuracy than GRPO on this benchmark, and Table 10 shows a corresponding decrease in GSNR. This reduction does not indicate degraded optimization. Rather, it reflects gradient saturation: once the policy reliably produces correct solutions, gradients become small, reducing the signal-to-noise ratio despite stable training. In this regime, GSNR is no longer a proxy for optimization difficulty, but instead reflects task mastery.
+
+A.8 Theoretical Analysis
+
+Goal.
+
+We formalize a simple abstraction in which (i) later latent loops correspond to progressively refined next-token distributions, and (ii) RLTT imposes a larger per-token uncertainty/variance cost than terminal-only objectives. Under mild diminishing-returns assumptions on how answer correctness improves with additional decoded tokens, we show that the RLTT’s induced optimal decoding length is less than or equal to GRPO’s.
+
+A.8.1 Setup
+
+Fix a prompt $x$ . A looped LM generates a response $y=(y_{1},\dots,y_{L})$ . Let the random variable $L=L(y)$ denotes the response length. For each position $j$ and loop depth $t\in\{1,\dots,T_{\max}\}$ , the model produces a next-token distribution
+
+|
+$P_{\theta}^{(t)}(\cdot\mid x,y_{ |
+
+where $t=T_{\max}$ denotes the terminal-loop distribution.
+
+Let $V(\cdot)$ be any nonnegative uncertainty / variance functional on categorical distributions (e.g., entropy or variance). Define the per-token loop uncertainty
+
+|
+$V^{(t)}_{\theta}(j)\;:=\;V\!\left(P_{\theta}^{(t)}(\cdot\mid x,y_{ |
+
+Let $\omega_{t}\geq 0$ be loop weights with $\sum_{t=1}^{T_{\max}}\omega_{t}=1$ . Define the RLTT trajectory-averaged per-token uncertainty
+
+|
+$\bar{V}_{\theta}(j)\;:=\;\sum_{t=1}^{T_{\max}}\omega_{t}\,V^{(t)}_{\theta}(j).$ |
+|
+
+We compare two per-token costs:
+
+|
+$C^{\textsc{grpo}}_{\theta}(j)\;:=\;V^{(T_{\max})}_{\theta}(j),\qquad C^{\textsc{rltt}}_{\theta}(j)\;:=\;\bar{V}_{\theta}(j)=\sum_{t=1}^{T_{\max}}\omega_{t}\,V^{(t)}_{\theta}(j).$ |
+|
+
+For any fixed policy $\pi_{\theta}$ , define the corresponding total uncertainty costs:
+
+|
+$L_{\text{total},\textsc{grpo}}(\theta)\;:=\;\mathbb{E}\Bigg[\sum_{j=1}^{L(y)}C^{\textsc{grpo}}_{\theta}(j)\Bigg],\qquad L_{\text{total},\textsc{rltt}}(\theta)\;:=\;\mathbb{E}\Bigg[\sum_{j=1}^{L(y)}C^{\textsc{rltt}}_{\theta}(j)\Bigg],$ |
+|
+
+where the expectation is taken over prompts $x$ and rollouts $y\sim\pi_{\theta}(\cdot\mid x)$ .
+
+A.8.2 Assumptions
+
+Assumption A.1 (Loop refinement decreases uncertainty).
+
+For every $j$ and every context $(x,y_{
+
+|
+$V^{(1)}_{\theta}(j)\;\geq\;V^{(2)}_{\theta}(j)\;\geq\;\cdots\;\geq\;V^{(T_{\max})}_{\theta}(j).$ |
+|
+
+Assumption A.2 (Diminishing returns of extra decoded tokens).
+
+Let $S:\mathbb{Z}_{\geq 0}\to[0,1]$ denote the best achievable expected terminal reward
+under a maximum length constraint:
+
+|
+$S(L)\;:=\;\sup_{\pi_{\theta}:\ \Pr_{y\sim\pi_{\theta}(\cdot\mid x)}[L(y)\leq L]=1}\ \mathbb{E}_{y\sim\pi_{\theta}(\cdot\mid x)}[r(y)],$ |
+|
+
+where $r(y)\in[0,1]$ depends only on final-answer correctness.
+We assume that $S(L)$ is non-decreasing and discrete concave in $L$ , i.e.,
+the marginal gains
+
+|
+$\Delta S(L):=S(L+1)-S(L)$ |
+|
+
+are non-increasing in $L$ .
+
+Assumption A.3 (Approximately linear total uncertainty cost).
+
+There exist constants $c_{\textsc{grpo}},c_{\textsc{rltt}}>0$ such that, in expectation, each generated response incurs an uncertainty cost approximately linear in response length:
+
+|
+$\mathbb{E}\!\left[\sum_{j=1}^{L(y)}C_{\theta}^{\textsc{grpo}}(j)\;\middle|\;L(y)=L\right]\;\approx\;c_{\textsc{grpo}}\,L,\qquad\mathbb{E}\!\left[\sum_{j=1}^{L(y)}C_{\theta}^{\textsc{rltt}}(j)\;\middle|\;L(y)=L\right]\;\approx\;c_{\textsc{rltt}}\,L$ |
+|
+
+We further assume $c_{\textsc{rltt}}\geq c_{\textsc{grpo}}$ as $C^{\textsc{rltt}}_{\theta}(j)$ averages per-token uncertainty across all latent loops while $C^{\textsc{grpo}}_{\theta}(j)$ only uses the final-loop uncertainty (thus the induced aggregate uncertainty cost under $C^{\textsc{rltt}}_{\theta}(j)$ is assumed to be no smaller than the induced aggregate uncertainty cost under $C^{\textsc{grpo}}_{\theta}(j)$ ).
+
+Remark.
+
+Assumption A.3 abstracts the total uncertainty cost incurred by a generated response
+as approximately linear in sequence length.
+This allows us to focus on how differences in aggregate uncertainty cost between
+RLTT and GRPO affect the optimal decoding length.
+Our main conclusion relies only on the inequality
+$c_{\textsc{rltt}}\geq c_{\textsc{grpo}}$ .
+
+A.8.3 Step 1: RLTT per-token cost dominates GRPO per-token cost
+
+Lemma A.4 (Per-token dominance).
+
+Under Assumption A.1, for every token position $j$ ,
+
+|
+$C^{\textsc{rltt}}_{\theta}(j)\;\geq\;C^{\textsc{grpo}}_{\theta}(j).$ |
+|
+
+Proof.
+
+By Assumption A.1, for each $t\in\{1,\dots,T_{\max}\}$ ,
+
+|
+$V^{(t)}_{\theta}(j)\;\geq\;V^{(T_{\max})}_{\theta}(j).$ |
+|
+
+Multiplying both sides by $\omega_{t}\geq 0$ and summing over $t$ yields
+
+|
+$\sum_{t=1}^{T_{\max}}\omega_{t}V^{(t)}_{\theta}(j)\;\geq\;\sum_{t=1}^{T_{\max}}\omega_{t}V^{(T_{\max})}_{\theta}(j)\;=\;V^{(T_{\max})}_{\theta}(j),$ |
+|
+
+where the last equality uses $\sum_{t=1}^{T_{\max}}\omega_{t}=1$ . Recognizing the left-hand side as $C^{\textsc{rltt}}_{\theta}(j)$ and the right-hand side as $C^{\textsc{grpo}}_{\theta}(j)$ completes the proof.
+∎
+
+A.8.4 Step 2: Larger per-token cost implies shorter optimal length
+
+We now connect per-token dominance to a shorter optimal decoding length by analyzing the abstract reward–cost tradeoff:
+
+|
+$\max_{L\in\mathbb{Z}_{\geq 0}}\;\;S(L)\;-\;\lambda\,c\,L,\qquad\lambda>0,$ |
+|
+(10) |
+
+where $S(L)$ captures the best achievable expected correctness at length $L$ (Assumption A.2) and $cL$ denotes the expected uncertainty cost of a generated response of length $L$ . (Assumption A.3).
+
+Let
+
+|
+$L^{*}_{\textsc{grpo}}\in\arg\max_{L\geq 0}\;\big(S(L)-\lambda c_{\textsc{grpo}}L\big),\qquad L^{*}_{\textsc{rltt}}\in\arg\max_{L\geq 0}\;\big(S(L)-\lambda c_{\textsc{rltt}}L\big).$ |
+|
+
+Theorem A.5 (RLTT selects weakly smaller optimal length).
+
+Under Assumptions A.2–A.3 and $c_{\textsc{rltt}}\geq c_{\textsc{grpo}}$ , any optimizer of (10) satisfies
+
+|
+$L^{*}_{\textsc{rltt}}\;\leq\;L^{*}_{\textsc{grpo}}.$ |
+|
+
+Proof.
+
+Define discrete marginal gains $\Delta S(L)=S(L+1)-S(L)$ . By Assumption A.2, $\Delta S(L)$ is non-increasing in $L$ .
+
+Consider extending a decoded sequence of length $L$ by one additional token.
+Under the objective in (10), this extension is beneficial if the
+resulting objective value increases, i.e.,
+
+|
+$S(L+1)-\lambda c(L+1)\;\geq\;S(L)-\lambda cL.$ |
+|
+
+Rearranging yields the condition
+
+|
+$S(L+1)-S(L)\;\geq\;\lambda c,$ |
+|
+
+which is equivalently written as $\Delta S(L)\geq\lambda c$ .
+
+Because $\Delta S(L)$ is non-increasing in $L$ by Assumption A.2, the optimal decoding
+length is characterized by a threshold crossing: the length $L$ is increased as long
+as the marginal reward gain $\Delta S(L)$ exceeds the marginal cost $\lambda c$ , and
+generation stops once $\Delta S(L)
+
+Because $c_{\textsc{rltt}}\geq c_{\textsc{grpo}}$ , we have $\lambda c_{\textsc{rltt}}\geq\lambda c_{\textsc{grpo}}$ . Since $\Delta S(L)$ is non-increasing, the first index at which $\Delta S(L)$ drops below the larger threshold $\lambda c_{\textsc{rltt}}$ occurs no later than the first index at which it drops below $\lambda c_{\textsc{grpo}}$ . Therefore any maximizing length under $c_{\textsc{rltt}}$ is less than or equal to any maximizing length under $c_{\textsc{grpo}}$ , i.e. $L^{*}_{\textsc{rltt}}\leq L^{*}_{\textsc{grpo}}$ .
+∎
+
+A.9 Qualitative Examples
+
+In this section we provide some illuminating examples demonstrating the superior mathematical reasoning induced by RLTT. For clarity, we truncate any additional text generated after the model’s first boxed answer.
+
+An Example Where RLTT is Correct Faster
+
+Question: A regular octagon is divided into eight regions, labeled
+$A,B,C,D,E,F,G,$ and $H$ , by connecting the center point to each vertex.
+One ball is placed in each region. There are four different colors of balls, and there are infinitely many balls of each color. Balls of the same color may not be placed in adjacent regions. How many distinct ways are there to place the balls?
+RLTT: Okay, so I need to figure out how many ways to place balls in a regular octagon divided into 8 regions, each labeled A to H. The rules are that each region gets one ball, and balls of the same color can’t be in adjacent regions. There are four colors, and we have infinitely many of each. Also, rotations and reflections aren’t considered the same, so each arrangement is unique even if it’s a rotation or reflection of another.
+First, let me visualize the octagon. It’s divided into 8 regions by connecting the center to each vertex. So each region is a triangle, right? Each region is adjacent to two others. For example, region A is adjacent to B and H, region B is adjacent to A and C, and so on. So the adjacency is like a cycle: A-B-C-D-E-F-G-H-A.
+So the problem reduces to coloring a cycle graph with 8 nodes, where each node can be colored with one of four colors, and adjacent nodes can’t have the same color. Since rotations and reflections are considered different, we don’t have to worry about symmetries reducing the count. So it’s just a standard graph coloring problem for a cycle graph $C_{8}$ with 4 colors.
+The formula for the number of colorings of a cycle graph $C_{n}$ with $k$ colors is
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+Let me recall that. For a cycle with $n$ nodes, the number of proper colorings is
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+So for $n=8$ and $k=4$ , that would be
+
+$(4-1)^{8}+(-1)^{8}(4-1)=3^{8}+1\cdot 3=6561+3=6564.$
+
+Wait, let me verify that formula. For a cycle graph, the chromatic polynomial is
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+So yes, that’s correct. So substituting $n=8$ and $k=4$ , we get
+
+$3^{8}+3=6561+3=6564.$
+
+Therefore, the number of colorings is 6564.
+So the answer should be 6564, which in boxed form is $\boxed{6564}$ .
+GRPO: Okay, so I need to figure out how many ways there are to place balls in a regular octagon divided into 8 regions, each labeled A to H. The rules are that each region gets one ball, and balls of the same color can’t be in adjacent regions. There are four different colors, and we have infinitely many of each. Also, rotations and reflections aren’t considered the same, so each arrangement is unique even if it can be rotated or reflected to look like another.
+First, let me visualize the octagon. It’s divided into 8 regions by connecting the center to each vertex. So each region is a triangle, right? Each region is adjacent to two others. For example, region A is adjacent to B and H, region B is adjacent to A and C, and so on, up to H, which is adjacent to G and A. So the adjacency is like a cycle: A-B-C-D-E-F-G-H-A.
+Since the problem is about coloring regions with four colors such that adjacent regions have different colors, this is similar to a graph coloring problem where the graph is a cycle with 8 nodes. The number of colorings would then be the number of proper colorings of an 8-node cycle graph with 4 colors.
+But wait, the problem mentions that rotations and reflections are not considered equivalent. So we don’t have to account for symmetries here. That simplifies things because we don’t need to use Burnside’s lemma or anything like that. Each arrangement is counted as distinct even if it’s a rotation or reflection of another.
+So, the problem reduces to finding the number of proper colorings of an 8-node cycle graph with 4 colors. The formula for the number of colorings of a cycle graph $C_{n}$ with $k$ colors is
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+Let me recall that. For a cycle with $n$ nodes, the chromatic polynomial is
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+So for $n=8$ and $k=4$ , that would be
+
+$(4-1)^{8}+(-1)^{8}(4-1)=3^{8}+1\cdot 3=6561+3=6564.$
+
+Wait, but let me verify that formula. The chromatic polynomial for a cycle graph $C_{n}$ is indeed
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+Let me check for a small $n$ . For $n=3$ (triangle), the chromatic polynomial is $k(k-1)(k-2)$ . Plugging into the formula:
+
+$(k-1)^{3}+(-1)^{3}(k-1)=(k^{3}-3k^{2}+3k-1)-(k-1)=k^{3}-3k^{2}+2k,$
+
+which is $k(k-1)(k-2)$ . So that works. For $n=4$ , the chromatic polynomial is
+
+$(k-1)^{4}+(k-1).$
+
+Let’s compute that:
+
+$(k^{4}-4k^{3}+6k^{2}-4k+1)+(k-1)=k^{4}-4k^{3}+6k^{2}-3k,$
+
+which is the same as the chromatic polynomial for a cycle of 4 nodes. So the formula seems correct.
+Therefore, applying the formula for $n=8$ and $k=4$ :
+
+$(4-1)^{8}+(-1)^{8}(4-1)=3^{8}+3=6561+3=6564.$
+
+So the answer should be 6564.
+But wait, let me think again. The problem states that there are four different colors, and we have infinitely many balls of each color. So each region can be colored with any of the four colors, as long as adjacent regions are different. So yes, exactly the cycle graph coloring problem. So the formula applies here.
+Alternatively, another way to approach this is using recurrence relations. For a cycle graph, the number of colorings is
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+For a path graph (which is a line of $n$ nodes), the number of colorings is
+
+$k\,(k-1)^{(n-1)}.$
+
+But since the cycle is a closed loop, the first and last nodes are adjacent, so we have to adjust for that.
+Alternatively, using inclusion-exclusion. The total number of colorings without considering the cycle adjacency is
+
+$k\,(k-1)^{(n-1)}.$
+
+But then we have to subtract the cases where the first and last nodes are the same color. Wait, but maybe that’s more complicated.
+Alternatively, the formula for the number of colorings of a cycle is
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+So for $n=8$ , $k=4$ , that’s
+
+$3^{8}+3=6564.$
+
+So that’s the answer.
+But let me check with another approach. Let’s model this as a recurrence. Let’s denote the number of colorings for a cycle of $n$ nodes as $C(n)$ , and for a path (open chain) as $P(n)$ . For a path,
+
+$P(n)=k\,(k-1)^{(n-1)}.$
+
+For a cycle, $C(n)=P(n)-C(n-1)$ . Wait, no, that might not be the case. Wait, actually, the recurrence for cycles is
+
+$C(n)=(k-1)^{n}+(-1)^{n}(k-1).$
+
+But maybe another way: For a cycle, the first node can be colored in $k$ ways. The second node in $(k-1)$ ways, and so on, but the last node can’t be the same as the first or the previous one. So it’s similar to the linear case but with an extra constraint.
+Alternatively, using the formula for the chromatic polynomial of a cycle:
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+So for $n=8$ , $k=4$ , that’s
+
+$3^{8}+3=6564.$
+
+So that’s the answer.
+Alternatively, let’s think of it as permutations. For the first region, we have 4 choices. The next region, adjacent to the first, has 3 choices. The third region, adjacent to the second, has 3 choices, and so on. But since it’s a cycle, the last region is adjacent to both the first and the seventh region. So the total number would be $4\cdot 3^{7}-$ something. Wait, but this approach might not account for the circular dependency.
+Wait, actually, the standard formula for the number of colorings of a cycle is indeed
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+So for $n=8$ , $k=4$ , that’s
+
+$3^{8}+3=6564.$
+
+Therefore, the answer should be 6564.
+But let me verify with a smaller $n$ . Let’s take $n=3$ (triangle). Then the number of colorings should be
+
+$4\cdot 3\cdot 2=24.$
+
+Using the formula:
+
+$(4-1)^{3}+(-1)^{3}(4-1)=27-3=24.$
+
+Correct. For $n=4$ , the formula gives
+
+$3^{4}+3=81+3=84.$
+
+Let’s compute manually: For a cycle of 4 nodes, the number of colorings is $4\cdot 3\cdot 2\cdot 2+4\cdot 3\cdot 1\cdot 1$ ? Wait, no. Wait, for a cycle of 4, the first node has 4 choices, the second 3, the third can’t be the same as the second, so 3 choices, but the fourth can’t be the same as the third or the first. If the first and third are the same color, then the fourth has 3 choices. If the first and third are different, the fourth has 2 choices. So total is
+
+$4\cdot 3\,[3\cdot 2+1\cdot 3]=4\cdot 3\,(6+3)=4\cdot 3\cdot 9=108.$
+
+Wait, but according to the formula, it’s 84. Hmm, discrepancy here. So maybe my manual calculation is wrong.
+Wait, let’s do it properly. For a cycle of 4 nodes, the number of colorings is
+
+$(k-1)^{4}+(-1)^{4}(k-1)=3^{4}+3=81+3=84.$
+
+Let’s compute it another way. The chromatic polynomial for a cycle of 4 is $k\,(k-1)^{3}-k\,(k-1)$ . Wait, no. Wait, the chromatic polynomial for a cycle is
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+So for $n=4$ , it’s
+
+$3^{4}+3=84.$
+
+Let’s compute it using inclusion-exclusion. The total number of colorings for a path of 4 nodes is
+
+$4\cdot 3\cdot 3\cdot 3=108.$
+
+But for a cycle, we need to subtract the colorings where the first and last nodes are the same. How many such colorings are there? If the first and last are the same, then it’s equivalent to coloring a cycle of 3 nodes (since the first and last are fixed to the same color). Wait, no. Let me think. If we fix the first and last node to the same color, then the second and third nodes must be colored such that they are different from their neighbors. Wait, but the cycle of 3 nodes has
+
+$4\cdot 3\cdot 2=24$
+
+colorings. But if we fix the first and last to the same color, then the number would be
+
+$4\text{ (choices for the first/last color)}\cdot 3\text{ (choices for the second)}\cdot 2\text{ (choices for the third)}=24.$
+
+So the total number of colorings for the cycle would be total colorings for the path (108) minus the colorings where first and last are the same (24), which gives 84. That matches the formula. So the formula works.
+Therefore, applying the same logic to $n=8$ , the number of colorings is
+
+$(4-1)^{8}+(-1)^{8}(4-1)=3^{8}+3=6561+3=6564.$
+
+Therefore, the answer should be 6564.
+But just to make sure, let’s think of another way. Suppose we use recurrence relations. Let’s denote $C(n)$ as the number of colorings for a cycle of $n$ nodes, and $P(n)$ as the number for a path. For a path,
+
+$P(n)=k\,(k-1)^{(n-1)}.$
+
+For a cycle, $C(n)=P(n)-C(n-1)$ . Wait, no, that might not be correct. Wait, actually, the recurrence for cycles is
+
+$C(n)=(k-1)^{n}+(-1)^{n}(k-1).$
+
+But maybe another way: For a cycle, the first node has $k$ choices, the second has $(k-1)$ , …, the $n$ th node has $(k-2)$ if the first and $n$ th are different, but this gets complicated. Alternatively, using the formula for the chromatic polynomial, which is known for cycles.
+Alternatively, using the formula from graph theory: The number of proper colorings of a cycle graph $C_{n}$ with $k$ colors is
+
+$(k-1)^{n}+(-1)^{n}(k-1).$
+
+So for $n=8$ , $k=4$ , it’s
+
+$3^{8}+3=6564.$
+
+Therefore, the answer is 6564.
+I think that’s solid. So the final answer is 6564.
+
+$\boxed{6564}$
+
+Another Example Where RLTT is Correct Faster
+
+Question: A steel sphere with a 3-inch radius is made by removing metal from the corners of a cube that has the shortest possible side lengths. How many cubic inches are in the volume of the cube?
+RLTT: Okay, let’s see. The problem is about a steel sphere with a 3-inch radius that’s made by removing metal from the corners of a cube. We need to find the volume of the cube with the shortest possible side length. Hmm, so the sphere is inscribed in the cube, right? Because if you remove the corners, the sphere would touch the cube at the centers of each face. Wait, but if the sphere is inscribed, the diameter of the sphere would equal the side length of the cube. Since the radius is 3 inches, the diameter is 6 inches. So the cube’s side length is 6 inches. Then the volume would be
+
+$6^{3}=216$
+
+cubic inches. But wait, the problem says “the shortest possible side lengths.” So maybe there’s a different way to inscribe the sphere? No, I think the standard inscribed sphere in a cube has the diameter equal to the cube’s edge. So the answer should be 216. Let me double-check. If the sphere is touching the cube’s faces, then yes, the cube’s edge is twice the radius. So
+
+$3\cdot 2=6.$
+
+Volume is
+
+$6\cdot 6\cdot 6=216.$
+
+Yep, that makes sense.
+
+$\boxed{216}$
+
+GRPO: Okay, let’s see. The problem is about a steel sphere with a 3-inch radius that’s made by removing metal from the corners of a cube. We need to find the volume of the cube with the shortest possible side length. Hmm, so the sphere is inscribed in the cube, but since they’re removing metal from the corners, maybe the sphere touches the cube at certain points?
+Wait, if the sphere is made by removing metal from the cube’s corners, that probably means the sphere is inscribed in the cube. But if the sphere is inscribed, the diameter of the sphere would equal the side length of the cube. But the sphere has a radius of 3 inches, so the diameter is 6 inches. That would make the cube’s side length 6 inches, and the volume would be
+
+$6^{3}=216$
+
+cubic inches. But the problem says “the shortest possible side lengths.” Is there a way to have a smaller cube?
+Wait, maybe I’m misunderstanding. If you remove metal from the corners of a cube to form a sphere, the sphere must fit inside the cube. But if the sphere is touching the cube’s faces, then the diameter of the sphere would equal the cube’s edge length. But maybe the sphere is not touching the faces but the corners? Wait, no, removing metal from the corners would create a sphere that’s tangent to the cube’s edges or something else.
+Alternatively, perhaps the sphere is inscribed such that it touches the centers of the cube’s faces. In that case, the diameter of the sphere would equal the edge length of the cube. So again, 6 inches, volume 216. But the problem says “the shortest possible side lengths.” Maybe there’s a different configuration where the sphere is not touching the centers but the edges or something else, allowing a smaller cube?
+Wait, let’s think again. If you have a cube and you remove the corners to make a sphere, the sphere must be tangent to the cube’s edges. Wait, but how? Let me visualize. If you take a cube and cut off each corner, the resulting shape is a truncated cube. But the problem says the sphere is made by removing metal from the corners. So maybe the sphere is the largest possible sphere that can fit inside the cube after truncating the corners. But the sphere’s radius is given as 3 inches. So we need to find the cube’s edge length such that the sphere of radius 3 inches can fit inside the cube after truncating the corners. But how does truncating the corners affect the maximum sphere that can fit?
+Alternatively, maybe the sphere is inscribed in the cube, but the cube is the smallest possible such that the sphere can be formed by truncating the cube’s corners. Wait, perhaps the sphere touches the midpoints of the cube’s edges. Let me think. If the sphere is tangent to the edges of the cube, then the distance from the center of the cube to the middle of an edge is equal to the sphere’s radius.
+The cube has edge length $a$ . The distance from the center of the cube to the middle of an edge is $(a/2)\cdot\sqrt{2}/2$ . Wait, let’s calculate that. The center of the cube is at $(a/2,a/2,a/2)$ . The middle of an edge would be at $(a/2,0,a/2)$ , for example. The distance from the center to this point is
+
+$\sqrt{(0)^{2}+(a/2)^{2}+(0)^{2}}=a/2.$
+
+Wait, no. Wait, the middle of an edge is at $(a/2,0,a/2)$ . The center is at $(a/2,a/2,a/2)$ . So the distance is
+
+$\sqrt{(0)^{2}+(a/2)^{2}+(0)^{2}}=a/2.$
+
+So if the sphere is tangent to the edges, then the radius would be $a/2$ . But the sphere’s radius is 3 inches, so
+
+$a/2=3\quad\Rightarrow\quad a=6.$
+
+Then the volume is
+
+$6^{3}=216.$
+
+But that’s the same as before. So maybe that’s the answer.
+But the problem says “the shortest possible side lengths.” So if the sphere is tangent to the edges, then the cube’s edge length is 6. But maybe there’s a way to have a smaller cube where the sphere is tangent to the faces? Wait, if the sphere is tangent to the faces, then the diameter is equal to the edge length, so again $a=6$ . So same result.
+Wait, maybe I’m missing something. Let me check again. If the sphere is formed by truncating the cube’s corners, perhaps the sphere is not inscribed in the cube but is instead a sphere that fits inside the cube with the corners cut off. But how does truncating the corners affect the maximum sphere that can fit?
+Alternatively, maybe the sphere is the largest sphere that can fit inside the cube after truncating the corners. But truncating the corners would make the cube’s edges shorter, but the sphere’s size would depend on how much you truncate. Wait, but the problem states that the sphere is made by removing metal from the corners of the cube. So the sphere is the result of truncating the cube’s corners. So the sphere must fit inside the original cube, and the truncation is such that the sphere is formed. Therefore, the sphere must be inscribed in the cube, touching the centers of the cube’s faces. Therefore, the diameter of the sphere equals the edge length of the cube. So edge length is 6, volume 216.
+But the problem says “the shortest possible side lengths.” So maybe there’s a different way to arrange the sphere inside the cube with a smaller edge length. Wait, but if the sphere is 3 inches in radius, then the diameter is 6 inches. So the cube must have at least 6 inches on each side to contain the sphere. If the cube were smaller, the sphere wouldn’t fit. Therefore, the minimal cube is $6\times 6\times 6$ , volume 216. So the answer is 216.
+But let me confirm. Suppose the cube has edge length $a$ . The sphere has radius 3, so diameter 6. To fit inside the cube, the sphere must fit within the cube. The minimal cube that can contain the sphere is one where the sphere touches the cube’s faces. Therefore, the edge length is 6. So volume is
+
+$6^{3}=216.$
+
+Therefore, the answer is 216.
+But wait, the problem says “made by removing metal from the corners of a cube.” So maybe the sphere is not inscribed in the cube, but is formed by truncating the cube’s corners. In that case, the sphere would be tangent to the truncated edges. Let me think. If you truncate a cube’s corners, you’re cutting off each corner, which turns each corner into a new face. The resulting shape is a truncated cube. The sphere that is formed by this truncation would have to fit within the original cube. But how does the truncation affect the sphere’s size?
+Alternatively, maybe the sphere is the largest sphere that can fit inside the truncated cube. But the problem states that the sphere is made by removing metal from the cube’s corners, so the sphere is the result of that truncation. Therefore, the sphere must be tangent to the original cube’s edges or something else.
+Wait, perhaps the sphere is tangent to the original cube’s edges. Let’s calculate the distance from the center of the cube to the middle of an edge. As before, that distance is $a/2$ . If the sphere is tangent to the edges, then the radius would be $a/2$ . So if the radius is 3, then $a=6$ . So again, the cube’s edge length is 6, volume 216.
+Alternatively, if the sphere is tangent to the original cube’s faces, then the radius is $a/2$ , so same result. So regardless of whether the sphere is tangent to edges or faces, the edge length is 6. Therefore, the minimal cube is $6\times 6\times 6$ , volume 216.
+Therefore, the answer should be 216 cubic inches.
+The steel sphere with a 3-inch radius has a diameter of 6 inches. To fit inside the cube, the cube’s side length must equal the sphere’s diameter. Thus, the cube has a side length of 6 inches. The volume of the cube is calculated as:
+
+$6\times 6\times 6=216.$
+
+$\boxed{216}$
+
+An Example Where Only GRPO Exhausts Tokens
+
+Question: Ten points are randomly and independently generated with a uniform distribution inside a circle. Denote the probability that the center of the circle lies outside the convex hull of these ten points as
+
+$p=\frac{m}{n},$
+
+where $m$ and $n$ are coprime. Find
+
+$n-m$
+
+RLTT:
+Okay, so I need to find the probability that the center of a circle is outside the convex hull of ten randomly generated points inside the circle. The answer should be in the form $m/n$ where $m$ and $n$ are coprime, and then find $n-m$ . Hmm, let’s think.
+First, the convex hull of points is the smallest convex shape that contains all the points. The center being outside means that all points lie in some semicircle. Wait, no, actually, if all points are contained within a semicircle, then the convex hull would also be within that semicircle, so the center would be outside. So the problem reduces to finding the probability that all ten points lie within some semicircle.
+I remember that for $n$ points on a circle, the probability that they all lie within a semicircle is
+
+$\frac{n}{2^{\,n-1}}.$
+
+But wait, is that the case here? Wait, no, that’s for points on the circumference. But here the points are inside the circle, not on the circumference. So maybe the problem is different.
+Wait, but maybe the same idea applies. If all points are within a semicircle, then the convex hull doesn’t contain the center. So the probability that all points lie within some semicircle. For points inside the circle, how do we compute that?
+I think the probability that $n$ points lie within a semicircle is
+
+$\frac{n}{2^{\,n-1}}.$
+
+But I need to verify this. Let me think. For points on the circumference, the probability is $\frac{n}{2^{n-1}}$ . For points inside the circle, maybe it’s the same? Because the radial distance doesn’t matter as long as their angles are within a semicircle. So even if they are inside, the angular distribution is uniform. So the probability that all points lie within a semicircle is the same as for points on the circumference. Therefore, the probability $p$ is
+
+$\frac{10}{2^{9}}=\frac{10}{512}=\frac{5}{256}.$
+
+Then $m=5$ , $n=256$ , so
+
+$n-m=256-5=251.$
+
+Wait, but let me check again. For points inside the circle, the probability that all lie within a semicircle is the same as for points on the circumference? Because the radial component doesn’t affect the angular condition. So yes, the probability is $\frac{n}{2^{n-1}}$ . So for $n=10$ , it’s $\frac{10}{512}=\frac{5}{256}$ . Therefore,
+
+$n-m=256-5=251.$
+
+So the answer is $251$ .
+Final Answer
+
+$\boxed{251}$
+
+GRPO: Okay, so I need to find the probability that the center of a circle is outside the convex hull of ten randomly generated points inside the circle. The answer should be in the form $m/n$ where $m$ and $n$ are coprime, and then find $n-m$ . Hmm, let’s start by understanding the problem.
+First, the convex hull of a set of points is the smallest convex polygon that contains all the points. The center of the circle being outside this convex hull means that all ten points are contained within a semicircle. Wait, is that right? Because if all points are in a semicircle, then the convex hull would also be within that semicircle, so the center wouldn’t be inside the convex hull. Conversely, if the convex hull doesn’t contain the center, then all points must lie within some semicircle. So the problem reduces to finding the probability that all ten points lie within a semicircle.
+But wait, the problem says “the center lies outside the convex hull”. So yes, that’s equivalent to all points lying within a semicircle. So the probability $p$ is the probability that all ten points lie within some semicircle. Then, the answer is $p=m/n$ , and we need to compute $n-m$ .
+Now, how do we compute this probability? For $n$ points on a circle, the probability that they all lie within some semicircle is
+
+$\frac{n}{2^{\,n-1}}.$
+
+Wait, is that correct? Let me recall. For points on a circle, the probability that all $n$ points lie within a semicircle is
+
+$\frac{n}{2^{\,n-1}}.$
+
+But wait, that’s when the points are on the circumference. But in this problem, the points are inside the circle, not on the circumference. So maybe the approach is different.
+Wait, but the problem states that the points are generated with a uniform distribution inside the circle. So they can be anywhere inside, not just on the boundary. So the previous formula for points on the circumference might not apply here. Hmm, so I need to adjust my approach.
+Let me think. If all points are inside the circle, the convex hull will contain the center if and only if the points are not all contained within a semicircle. So the probability that the center is outside the convex hull is equal to the probability that all ten points lie within some semicircle. So the problem reduces to finding the probability that ten points, uniformly random in the circle, all lie within some semicircle.
+But how do we compute that? For points on the circumference, the probability is $n/2^{n-1}$ , but for points inside the circle, it’s different. Let me check.
+I remember that for points inside a circle, the probability that all $n$ points lie within some semicircle is
+
+$n\left(\frac{1}{2}\right)^{n-1}.$
+
+Wait, but that seems similar to the circumference case. But maybe not. Wait, actually, when points are inside the circle, the probability might be different because the points can be anywhere, not just on the boundary.
+Wait, perhaps the probability is the same as the circumference case? Let me think. If we fix a semicircle, the probability that a single point is inside that semicircle is $1/2$ . But since the semicircle can be rotated, the probability that all points lie within some semicircle is different. For the circumference case, the probability is $n/2^{n-1}$ , but for the interior case, maybe it’s different.
+Alternatively, maybe the probability is the same. Let me check for $n=2$ . For two points inside the circle, the probability that they lie within some semicircle. For two points, the probability that they lie within a semicircle is $1$ , because you can always rotate the semicircle to contain both points. Wait, but that’s not true. If two points are diametrically opposed, then any semicircle containing one point will not contain the other. Wait, but if the points are inside the circle, not on the boundary, then the maximum distance between two points is less than the diameter. So maybe for two points inside the circle, the probability that they lie within some semicircle is $1$ . Wait, but that can’t be. If two points are very close to opposite ends of the circle, then there exists a semicircle that contains both points. Wait, actually, for any two points inside the circle, there exists a semicircle that contains both points. Because you can take the semicircle that is centered at the midpoint between the two points. Wait, but the midpoint might not be the center of the circle. Hmm, maybe not. Let me think.
+Suppose two points are placed at $(1,0)$ and $(-1,0)$ in a unit circle. Then, any semicircle that is a half-circle from angle $-\pi/2$ to $\pi/2$ would contain both points. Wait, but if the points are at $(1,0)$ and $(-1,0)$ , then a semicircle from angle $0$ to $\pi$ would contain $(1,0)$ but not $(-1,0)$ . But if we rotate the semicircle, say, from angle $\pi/2$ to $3\pi/2$ , then it would contain $(-1,0)$ but not $(1,0)$ . Wait, but actually, if the semicircle is allowed to be any semicircle, then for two points, there exists a semicircle that contains both. Because you can take the semicircle that is the smallest arc that contains both points. Since the points are inside the circle, the arc between them is less than $\pi$ radians. Wait, but if the two points are diametrically opposed, then the arc between them is $\pi$ radians, so the semicircle would exactly contain them. Wait, but a semicircle is a half-circle, so if the two points are on the boundary, then the semicircle that is the diameter would contain both. But if the points are inside the circle, then even if they are diametrically opposed, you can still have a semicircle that contains both. For example, take a semicircle that is slightly rotated so that it contains both points. Wait, maybe not. Let me visualize.
+Suppose two points are at $(1,0)$ and $(-1,0)$ in a unit circle. If I take a semicircle from angle $-\pi/2$ to $\pi/2$ , that’s the right half-circle, which contains $(1,0)$ but not $(-1,0)$ . If I take a semicircle from $\pi/2$ to $3\pi/2$ , that’s the left half-circle, which contains $(-1,0)$ but not $(1,0)$ . But if I take a semicircle that is rotated by $45^{\circ}$ , say from $-\pi/4$ to $3\pi/4$ , then does that contain both points? The point $(1,0)$ is at angle $0$ , which is within $-\pi/4$ to $3\pi/4$ . The point $(-1,0)$ is at angle $\pi$ , which is not within $-\pi/4$ to $3\pi/4$ . So that semicircle doesn’t contain both. Wait, so maybe for two diametrically opposed points, there is no semicircle that contains both points? But that contradicts my previous thought.
+Wait, but if the points are inside the circle, not on the boundary, then they can’t be exactly diametrically opposed. Because if they are inside, their distance is less than $2r$ . So maybe for two points inside the circle, there always exists a semicircle that contains both. Let me check.
+Suppose two points are inside the circle. Let’s say the center is $O$ . The angle between the two points as viewed from $O$ is $\theta$ . If $\theta\leq\pi$ , then there exists a semicircle that contains both points. If $\theta>\pi$ , then the angle between them is greater than $\pi$ , but since they are inside the circle, the maximum angle between two points is $\pi$ (if they are on the boundary). Wait, but if they are inside, the angle can be up to $\pi$ .
+But in any case, if two points are inside the circle, the angle between them can be up to $\pi$ . So if the angle is less than or equal to $\pi$ , then there exists a semicircle that contains both points. If the angle is greater than $\pi$ , which can’t happen because the maximum angle is $\pi$ . Wait, no. The angle between two points as viewed from the center is the angle between their position vectors. If the points are inside the circle, the angle can be up to $\pi$ . So if the angle is exactly $\pi$ , then the two points are diametrically opposed. In that case, can we find a semicircle that contains both? If the semicircle is the one that is the diameter itself, then yes, but a semicircle is a half-circle, so the diameter is a line, not a semicircle. Wait, a semicircle is a $180^{\circ}$ arc. So if the two points are on the boundary, diametrically opposed, then any semicircle that is a $180^{\circ}$ arc will contain exactly one of the points. Wait, no. If the semicircle is a $180^{\circ}$ arc and the two points are diametrically opposed on the boundary, then any semicircle will contain exactly one of the points. Therefore, there is no semicircle that contains both points. Therefore, for two points on the boundary, diametrically opposed, the probability that they lie within some semicircle is zero. But in our problem, the points are inside the circle, not on the boundary. So if the points are strictly inside, then the angle between them can be up to $\pi$ , but not exactly $\pi$ . Wait, no. If two points are inside the circle, their angle can still be $\pi$ if they are on the boundary. Wait, the boundary is part of the circle. So if the points are allowed to be on the boundary, then they can be diametrically opposed. But the problem says “inside a circle”, which might include the boundary. Hmm, the problem says “inside a circle”, so maybe the boundary is included. So in that case, two points can be diametrically opposed on the boundary, and then there is no semicircle that contains both. Therefore, the probability that two points lie within some semicircle is less than 1. But how much less?
+Wait, this is getting complicated. Maybe I need to look for a general formula for the probability that $n$ points inside a circle all lie within some semicircle. Let me try to recall or derive it.
+For points on the circumference, the probability that $n$ points lie within some semicircle is
+
+$\frac{n}{2^{\,n-1}}.$
+
+But for points inside the circle, the probability is different. Let me think.
+Suppose we fix a semicircle. The probability that a single point is inside that semicircle is $1/2$ . But since the semicircle can be rotated, the probability that all $n$ points lie within some semicircle is the integral over all possible semicircles of the probability that all points are inside that semicircle, divided by the total number of semicircles? Wait, no. Actually, it’s a continuous probability, so we need to integrate over all possible angles.
+Alternatively, for each point, the probability that it lies within a semicircle is $1/2$ , but since the semicircle can be rotated, the events are not independent. So the probability that all $n$ points lie within some semicircle is the probability that there exists an angle $\theta$ such that all points lie within the semicircle from $\theta$ to $\theta+\pi$ .
+This is similar to the problem of covering the circle with a semicircle. For points on the circumference, the probability is $n/2^{n-1}$ , but for points inside the circle, it’s different.
+Wait, maybe the probability is the same? Let me check for $n=2$ . If the points are inside the circle, the probability that they lie within some semicircle. For two points, the probability that they lie within some semicircle is equal to the probability that the angle between them is less than or equal to $\pi$ . Wait, but the angle between them can be up to $\pi$ . If the angle is exactly $\pi$ , then they are diametrically opposed, and there is no semicircle that contains both. If the angle is less than $\pi$ , then there exists a semicircle that contains both. So the probability that two points lie within some semicircle is equal to the probability that the angle between them is less than $\pi$ .
+But how do we compute that? For two points inside the circle, the angle between them is a random variable
+
+Another Example Where Only GRPO Exhausts Tokens
+
+Question: In the diagram, $D$ and $E$ are the midpoints of $\overline{AB}$ and $\overline{BC}$ respectively. Determine the area of quadrilateral $DBEF$ .{asy}
+size(180); defaultpen(linewidth(.7pt)+fontsize(10pt));
+pair A, B, C, D, E, F;
+A=(0,6);
+B=(0,0);
+C=(8,0);
+D=(0,3);
+E=(4,0);
+F=(8/3,2);
+draw(E–A–C–D);
+draw((-1,0)–(10,0), EndArrow);
+draw((0,-1)–(0,8), EndArrow);
+label(" $A(0,6)$ ", A, W);
+label(" $B(0,0)$ ", B, SW);
+label(" $C(8,0)$ ", C, S);
+label(" $D$ ", D, W);
+label(" $E$ ", E, S);
+label(" $F$ ", F, SW);
+label(" $x$ ", (10,0), dir(0));
+label(" $y$ ", (0,8), dir(90));
+RLTT:
+Okay, let’s see. I need to find the area of quadrilateral $DBEF$ . The points $D$ and $E$ are midpoints of $\overline{AB}$ and $\overline{BC}$ , respectively. The coordinates are given: $A$ is $(0,6)$ , $B$ is $(0,0)$ , $C$ is $(8,0)$ , $D$ is $(0,3)$ , $E$ is $(4,0)$ , and $F$ is $\left(\frac{8}{3},2\right)$ .
+First, maybe I should plot these points to visualize the quadrilateral. $D$ is at $(0,3)$ , $B$ is at $(0,0)$ , $E$ is at $(4,0)$ , and $F$ is at $\left(\frac{8}{3},2\right)$ . So the quadrilateral is formed by connecting $D$ to $B$ to $E$ to $F$ and back to $D$ .
+To find the area, one method is to use the shoelace formula. Let me list the coordinates of the quadrilateral in order. The points are $D(0,3)$ , $B(0,0)$ , $E(4,0)$ , $F\left(\frac{8}{3},2\right)$ . Let’s apply the shoelace formula.
+The formula is: For points $(x_{1},y_{1})$ , $(x_{2},y_{2})$ , …, $(x_{n},y_{n})$ , area is
+
+$\frac{\left|(x_{1}y_{2}+x_{2}y_{3}+\cdots+x_{n}y_{1})-(y_{1}x_{2}+y_{2}x_{3}+\cdots+y_{n}x_{1})\right|}{2}.$
+
+So plugging in the coordinates:
+First part:
+
+$(0\cdot 0)+(0\cdot 0)+(4\cdot 2)+\left(\frac{8}{3}\cdot 3\right)=0+0+8+8=16.$
+
+Second part:
+
+$(3\cdot 0)+(0\cdot 4)+\left(0\cdot\frac{8}{3}\right)+(2\cdot 0)=0+0+0+0=0.$
+
+Subtracting:
+
+$16-0=16.$
+
+Take absolute value and divide by 2:
+
+$\frac{16}{2}=8.$
+
+So the area is $8$ .
+Wait, that seems straightforward. Let me double-check. Maybe I made a mistake in the order of the points. The quadrilateral is $D$ - $B$ - $E$ - $F$ - $D$ . So the coordinates in order are $(0,3)$ , $(0,0)$ , $(4,0)$ , $\left(\frac{8}{3},2\right)$ . Yes, that’s correct. The shoelace calculation gives 8. So the answer should be 8.
+
+$\boxed{8}$
+
+GRPO: Okay, let’s see. I need to find the area of quadrilateral $DBEF$ . The problem says $D$ and $E$ are midpoints of $\overline{AB}$ and $\overline{BC}$ respectively. The Asymptote code gives coordinates for points $A$ , $B$ , $C$ , $D$ , $E$ , and $F$ . Let me first write down all the coordinates to visualize the problem better.
+So, $A$ is at $(0,6)$ , $B$ is at $(0,0)$ , $C$ is at $(8,0)$ . $D$ is the midpoint of $\overline{AB}$ , so since $A$ is $(0,6)$ and $B$ is $(0,0)$ , the midpoint $D$ should be halfway between them. The $x$ -coordinate is 0, and the $y$ -coordinate is
+
+$\frac{6+0}{2}=3.$
+
+So $D$ is $(0,3)$ , which matches the Asymptote code.
+$E$ is the midpoint of $\overline{BC}$ . $B$ is $(0,0)$ and $C$ is $(8,0)$ , so the midpoint $E$ would be at
+
+$\left(\frac{0+8}{2},\frac{0+0}{2}\right)=(4,0).$
+
+That’s also given in the code.
+$F$ is given as
+
+$\left(\frac{8}{3},2\right).$
+
+Hmm, I need to figure out where $F$ is. The Asymptote code draws $E--A--C--D$ . So, $E$ is connected to $A$ , $A$ to $C$ , $C$ to $D$ , and $D$ to… Wait, the code says draw(E--A--C--D); so the lines are $E$ to $A$ , $A$ to $C$ , $C$ to $D$ , and $D$ to… Wait, maybe $D$ is connected back to $E$ ? But the code doesn’t show that. Wait, maybe the figure is $E\!-\!A\!-\!C\!-\!D\!-\!E$ ? But the Asymptote code just draws $E--A--C--D$ . So maybe the figure is a polygon $EACD$ , but then $D$ is connected back to $E$ ? Not sure. But the problem mentions quadrilateral $DBEF$ . So points $D,B,E,F$ . Let me check the coordinates again.
+Point $F$ is at
+
+$\left(\frac{8}{3},2\right).$
+
+Let me see. The Asymptote code draws $E--A--C--D$ . So $E$ is $(4,0)$ , $A$ is $(0,6)$ , $C$ is $(8,0)$ , $D$ is $(0,3)$ . So the lines are $E$ to $A$ , $A$ to $C$ , $C$ to $D$ , and $D$ to… Wait, maybe $D$ is connected back to $E$ ? But the code doesn’t show that. Wait, maybe the figure is $E\!-\!A\!-\!C\!-\!D\!-\!E$ ? But the problem says quadrilateral $DBEF$ . So points $D,B,E,F$ . Let me plot these points mentally.
+Point $D$ is $(0,3)$ , $B$ is $(0,0)$ , $E$ is $(4,0)$ , and $F$ is $\left(\frac{8}{3},2\right)$ . So quadrilateral $DBEF$ is a four-sided figure with vertices at $(0,3)$ , $(0,0)$ , $(4,0)$ , and $\left(\frac{8}{3},2\right)$ . To find its area, maybe I can use the shoelace formula. Let me recall that the shoelace formula for a polygon with vertices $(x_{1},y_{1}),(x_{2},y_{2}),\dots,(x_{n},y_{n})$ is
+
+$\frac{1}{2}\left|\sum_{i=1}^{n}(x_{i}y_{i+1}-x_{i+1}y_{i})\right|,$
+
+where $x_{n+1}=x_{1}$ and $y_{n+1}=y_{1}$ .
+So let’s list the coordinates of quadrilateral $DBEF$ in order. Let’s make sure the order is correct. The quadrilateral is $D\!-\!B\!-\!E\!-\!F\!-\!D$ . So the coordinates are:
+
+$D:(0,3),\quad B:(0,0),\quad E:(4,0),\quad F:\left(\frac{8}{3},2\right),$
+
+then back to $D:(0,3)$ .
+So applying the shoelace formula:
+First, list the coordinates in order:
+
+$(0,3),\ (0,0),\ (4,0),\ \left(\frac{8}{3},2\right),\ (0,3).$
+
+Compute the sum of $x_{i}y_{i+1}$ :
+First pair: $x_{1}=0,y_{1}=3;\ x_{2}=0,y_{2}=0$ ,
+
+$x_{1}y_{2}=0\cdot 0=0.$
+
+Second pair: $x_{2}=0,y_{2}=0;\ x_{3}=4,y_{3}=0$ ,
+
+$x_{2}y_{3}=0\cdot 0=0.$
+
+Third pair: $x_{3}=4,y_{3}=0;\ x_{4}=\frac{8}{3},y_{4}=2$ ,
+
+$x_{3}y_{4}=4\cdot 2=8.$
+
+Fourth pair: $x_{4}=\frac{8}{3},y_{4}=2;\ x_{5}=0,y_{5}=3$ ,
+
+$x_{4}y_{5}=\frac{8}{3}\cdot 3=8.$
+
+Fifth pair: $x_{5}=0,y_{5}=3;\ x_{6}=0,y_{6}=3$ ,
+
+$x_{5}y_{6}=0\cdot 3=0.$
+
+Sum of these terms:
+
+$0+0+8+8+0=16.$
+
+Now compute the sum of $y_{i}x_{i+1}$ :
+First pair:
+
+$y_{1}x_{2}=3\cdot 0=0.$
+
+Second pair:
+
+$y_{2}x_{3}=0\cdot 4=0.$
+
+Third pair:
+
+$y_{3}x_{4}=0\cdot\frac{8}{3}=0.$
+
+Fourth pair:
+
+$y_{4}x_{5}=2\cdot 0=0.$
+
+Fifth pair:
+
+$y_{5}x_{6}=3\cdot 0=0.$
+
+Sum of these terms:
+
+$0+0+0+0+0=0.$
+
+So the area is
+
+$\frac{1}{2}|16-0|=\frac{1}{2}\cdot 16=8.$
+
+Wait, that seems straightforward. But let me verify if the order of the points is correct. Because if the quadrilateral is not convex or if the points are not ordered correctly, the shoelace formula might give the wrong result.
+Let me check the order $D\!-\!B\!-\!E\!-\!F\!-\!D$ .
+Starting at $D(0,3)$ , moving to $B(0,0)$ , then to $E(4,0)$ , then up to $F\left(\frac{8}{3},2\right)$ , which is approximately $(2.666,2)$ , then back to $D(0,3)$ . Hmm, this seems to form a quadrilateral. Let me check if the lines cross each other. From $E(4,0)$ to $F\left(\frac{8}{3},2\right)$ , which is moving left and up. Then from $F$ to $D(0,3)$ , which is moving left and up. So the quadrilateral is a four-sided figure without crossing lines. So the order is correct.
+Alternatively, maybe I can divide the quadrilateral into triangles or other shapes to compute the area. Let’s see.
+Alternatively, since coordinates are given, maybe using coordinates is the easiest way. The shoelace formula gave me 8. Let me check again.
+Wait, let me recalculate the shoelace formula step by step to make sure.
+Coordinates in order:
+
+$D:(0,3),\quad B:(0,0),\quad E:(4,0),\quad F:\left(\frac{8}{3},2\right),$
+
+back to $D:(0,3)$ .
+Compute sum of $x_{i}y_{i+1}$ :
+
+$x_{D}y_{B}=0\cdot 0=0,\quad x_{B}y_{E}=0\cdot 0=0,\quad x_{E}y_{F}=4\cdot 2=8,\quad x_{F}y_{D}=\frac{8}{3}\cdot 3=8,$
+
+so
+
+$0+0+8+8=16.$
+
+Sum of $y_{i}x_{i+1}$ :
+
+$y_{D}x_{B}=3\cdot 0=0,\quad y_{B}x_{E}=0\cdot 4=0,\quad y_{E}x_{F}=0\cdot\frac{8}{3}=0,\quad y_{F}x_{D}=2\cdot 0=0,$
+
+so
+
+$0+0+0+0=0.$
+
+Fourth term: $y_{4}=2,\ x_{5}=0$ . term4 = $y_{4}*x_{5}=2*0=0$
+Fifth term: $y_{5}=3,\ x_{6}=0$ . term5 = $y_{5}*x_{6}=3*0=0$
+Sum of these terms: 0 + 0 + 0 + 0 + 0 = 0
+So the area is $1/2|16-0|=1/2*16=8$ .
+Wait, that seems straightforward. But let me verify if the order of the points is correct. Because if the quadrilateral is not convex or if the points are not ordered correctly, the shoelace formula might give the wrong result.
+Let me check the order $D\!-\!B\!-\!E\!-\!F\!-\!D$ .
+Starting at $D(0,3)$ , moving to $B(0,0)$ , then to $E(4,0)$ , then up to $F\left(\frac{8}{3},2\right)$ , which is approximately $(2.666,2)$ , then back to $D(0,3)$ . Hmm, this seems to form a quadrilateral. Let me check if the lines cross each other. From $E(4,0)$ to $F\left(\frac{8}{3},2\right)$ , which is moving left and up. Then from $F$ to $D(0,3)$ , which is moving left and up. So the quadrilateral is a four-sided figure without crossing lines. So the order is correct.
+Alternatively, maybe I can divide the quadrilateral into triangles or other shapes to compute the area. Let’s see.
+Alternatively, since coordinates are given, maybe using coordinates is the easiest way. The shoelace formula gave me 8. Let me check again.
+Wait, let me recalculate the shoelace formula step by step to make sure.
+Coordinates in order:
+$D:(0,3)$
+$B:(0,0)$
+$E:(4,0)$
+$F:\left(\frac{8}{3},2\right)$
+Back to $D:(0,3)$
+Compute sum of $x_{i}y_{i+1}$ :
+First term: $x_{D}\cdot y_{B}=0\cdot 0=0$
+Second term: $x_{B}\cdot y_{E}=0\cdot 0=0$
+Third term: $x_{E}\cdot y_{F}=4\cdot 2=8$
+Fourth term: $x_{F}\cdot y_{D}=\left(\frac{8}{3}\right)\cdot 3=8$
+Sum: $0+0+8+8=16$
+Sum of $y_{i}x_{i+1}$ :
+First term: $y_{D}\cdot x_{B}=3\cdot 0=0$
+Second term: $y_{B}\cdot x_{E}=0\cdot 4=0$
+Third term: $y_{E}\cdot x_{F}=0\cdot\left(\frac{8}{3}\right)=0$
+Fourth term: $y_{F}\cdot x$
+
+*

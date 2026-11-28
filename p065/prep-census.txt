@@ -1,0 +1,26 @@
+file: /home/wbic16/p065-paper.txt
+  bytes: 17711
+  sha256: 76c67c941633d69dbeebf9b4b3dbb910ff4c0f23d27f5a880ba50af2b4a923ec
+  lines: 244
+  kind: text
+  sections:
+    L1: # Language Model Evaluation Harness
+    L3: ## Overview
+    L18: ## Install
+    L43: ## Basic Usage
+    L45: ### Hugging Face `transformers`
+    L84: #### Multi-GPU Evaluation with Hugging Face `accelerate`
+    L109: ### Tensor Parallel + Optimized Inference with vLLM
+    L121: ### Model APIs and Inference Servers
+    L151: ### Other Frameworks
+    L155: ### Additional Features
+    L181: ## Advanced Usage Tips
+    L207: ## How to Contribute or Learn More?
+    L213: ### Implementing new tasks
+    L218: 1. If there is widespread agreement among people who train LLMs, use the agreed upon procedure.
+    L219: 2. If there is a clear and unambiguous official implementation, use that procedure.
+    L220: 3. If there is widespread agreement among people who evaluate LLMs, use the agreed upon procedure.
+    L221: 4. If there are multiple common implementations but not universal or widespread agreement, use our preferred option among the common implementations. As before, prioritize choosing from among the implementations found in LLM training papers.
+    L227: ### Support
+    L231: ## Cite as
+  numbers: 21 distinct literals

@@ -1,0 +1,37 @@
+# 1.2.1002 — The twisted regular representation and its homology
+
+The work's vanishing engine (Section
+5). Let U be a unipotent group, eta a
+character of its Lie algebra n, and
+S(U\\N) the Schwartz space of the
+quotient, carrying the regular
+representation twisted by eta — the
+local model, over one Bruhat cell,
+of the principal series' graded
+pieces of 1.2.1001. Theorem 5.6: the
+Lie algebra homology H_p(n, S(U\\N)
+tensor C_eta) is finite-dimensional
+for every p; it vanishes for p
+greater than dim U; and it vanishes
+for every p if Re eta is nonzero, or
+if eta does not vanish on the centre
+u of n. The proof is an induction on
+dim N through the centre: for a
+central one-dimensional subalgebra c,
+Proposition 5.4 gives the exact
+sequence 0 -> S(U\\N) -> S(U\\N) ->
+S(V\\N) -> 0, V the quotient by the
+corresponding subgroup, whence
+H_p(c, S(U\\N)) is S(V\\N) at p = 0 and
+zero else — in the abelian case by
+the Fourier transform, which turns
+the twisted action into multiplication
+and the homology into a fibre; in
+general by Hochschild-Serre and
+downward induction. The theorem is
+the reason Whittaker vectors live
+only on the open cell (1.2.1005): on
+every smaller cell the character
+restricts nontrivially to a central
+direction, and this engine kills the
+piece. (Paper 089, Chapter 107.)

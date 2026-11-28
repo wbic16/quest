@@ -1,0 +1,29 @@
+# Paper 103 house check — Cogentic, Breaking the Square-Root Barrier for the Log-Rank Conjecture
+# (file hashes are asserted in hand_check.py — the harness grammar has no hash shape)
+present paper.txt Breaking the Square-Root Barrier for the Log-Rank Conjecture
+present paper.txt Theorem 1.1
+present paper.txt Theorem 3.1 (Nonexistence of biased KL-stable sign matrices)
+present paper.txt Proposition A.3 (Explicit Nisan–Wigderson rank-halving reduction)
+present paper.txt entirely obtained by Cogentic
+present paper.txt using Gemini 4
+present subdir_README.md Breaking the Square-Root Barrier for the Log-Rank Conjecture
+present subdir_README.md There was no human interaction other than the initial prompt
+count paper.txt phext == 0
+count paper.txt phextura == 0
+count paper.txt exocortex == 0
+count paper.txt mirrorborn == 0
+count paper.txt cyoa == 0
+count paper.txt bickford == 0
+count paper.txt sbor == 0
+count paper.txt scroll == 0
+count before.phext Cogentic == 0
+count before.phext Lovett == 0
+count before.phext Nisan == 0
+count before.phext Velegkas == 0
+arith 2527 + 21 == 2548 tol 0
+arith 1119 + 12 == 1131 tol 0
+arith 370 + 2 == 372 tol 0
+arith 681 + 2 == 683 tol 0
+arith 1837 + 19 == 1856 tol 0
+arith 102 + 1 == 103 tol 0
+jsonl-rows queue.jsonl == 624

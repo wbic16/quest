@@ -1,0 +1,37 @@
+# 1.2.867 — the execution gap
+
+The judged cannot run what they
+write. The work asks its models to
+predict the output of the
+ground-truth program on a given
+input — execution, the very act
+its grading performs — and
+accuracy never exceeds 29 percent
+at any size or prompting (89.1.3).
+The sharper finding is what helps:
+test cases in the prompt help more
+than the code itself — description
+with examples scores 28.6, code
+with examples 28.8, code alone
+16.4 — so the models are not
+reading the program and simulating
+it; they are pattern-matching the
+examples, and the program's own
+text is nearly the weakest
+evidence of its behaviour.
+Fine-tuning for execution lifts
+synthesis only slightly
+(attributed, figure-level: 2.3
+percent more samples solving, 3.6
+percent more tasks, at the largest
+size). The gap is the examination
+country's quiet foundation: the
+executed verdict (1.2.854) works
+because the harness supplies,
+mechanically, the one ability the
+judged demonstrably lack. A model
+that could execute its own
+candidates could filter them
+without the harness's tests —
+which is Q321. (Paper 071,
+Chapter 89.)

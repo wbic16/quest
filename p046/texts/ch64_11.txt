@@ -1,0 +1,120 @@
+# Chapter 64 — Paper 046: LT-Tuning (Liu, Min & Cheng)
+
+THE DELTA. Twelve concepts
+(1.2.623-1.2.634), no revision of held
+concepts, no foundation laid, no word
+coined, and a cluster extended: CLUSTER
+AT — THE TRAJECTORY AS ITS OWN
+REFERENCE — EXTENDED, its seventh
+paper.
+The paper's iterated object is the
+recurrent trajectory itself (1.2.524):
+a sequence of latent steps, each fed
+back as the model's next input. Every
+earlier member of the cluster takes
+the trajectory's steps as the
+recurrence gives them — the founding
+paper reads the states the loop
+produces, Paper 039 gates a contrast
+by the trajectory's confidence, Paper
+040 manufactures the recurrence on a
+frozen model, Paper 042 audits its
+loops, Paper 043 aligns its steps to a
+gold chain, Paper 044 prices its
+prefixes. This paper asks the question
+none of them asks: what should a step
+be made of? Its answer is a
+construction — the previous hidden
+state fused with the model's own
+predictive distribution (1.2.624) —
+placed only where the model's
+confidence fails (1.2.626), and aimed
+at the recurrence's named disease: the
+distribution mismatch (1.2.630) and
+the feature collapse (1.2.629) it
+breeds in large models. Cluster AV was
+weighed and held apart: nothing here
+denoises, no thought space is learned,
+and a latent step is formed in a
+single fusion inside the model's own
+embedding space and consumed at once —
+the trajectory is the recurrence, not
+a path from noise. The J question the
+walk carried out of Chapters 62 and 63
+is weighed with it at 64.2.2: the
+insertion gate and the fusion both
+read the model's own output
+distribution — but as material for the
+next step, not as a verdict on the
+last, and the trajectory consulting
+itself is this cluster's definition,
+not the oracle's. AU, AP and AC are
+also weighed and held apart at 64.2.2.
+
+THE STRATUM. A network taking-in, leg 8
+of the reference walk Will directed on
+2026-11-24: the paper stood at rank 11
+of the reference frontier, cited by
+Chapter 56's paper (LoopCD) in its
+bibliography. The queue record carried
+no identifier; the paper was identified
+by title and authors in one web search
+— 'Latent Thoughts Tuning: Bridging
+Context and Reasoning with Fused
+Information in Latent Tokens',
+arXiv:2602.10229 — and one fetch bought
+the paper entire. No rank was skipped.
+One fold in the frontier is worth
+recording here: the citing paper's lead
+author is this paper's lead author —
+LoopCD (October 2026) cites LT-Tuning
+(February 2026), the walk arriving at
+the founder's own earlier work by his
+later paper's bibliography. Outside
+the pre-registered sample (it closed
+at Paper 036): no seal, no score.
+
+NOVELTY INDEX. 12/634 = 0.0189, by the
+house method.
+
+THE AXIS. Judged NO, in writing: the
+paper deepens a country the map
+already holds — the seventh member of
+its founding cluster, in the field the
+citing chapter already surveys. An
+extension argued against a founding
+(Paper 045's) is still an extension:
+the axis the detector watches is a
+paper's relation to the model's fixed
+point, and this one's delta, however
+well aimed, is distance covered inside
+known ground.
+
+STATE MACHINES. Two stated machines are
+taken from the work (64.1.2): the
+LT-Tuning generation machine, and the
+three-stage curriculum machine. The
+held count rises to 210 (181 stated,
+29 inferred).
+
+RESTRUCTURING. No pass falls due at
+this filing: the concept count reaches
+634, short of the 640 line set at Pass
+#28, and Paper 046 is short of the
+pass's paper trigger. The next trigger
+stands at Paper 054 or 640 canonical
+concepts.
+
+REGISTRY PROOF STEP. The TLUF solver
+(Will's ruling of 2026-11-24 exiled
+Lean; the solver is the house's own
+instrument, built from first principles
+under the minimum-viable-oracle skill):
+check and preserve both run on this
+filing's registry, their verdicts kept
+with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's printed
+arithmetic (64.1.3), and the author
+check (64.1.6).

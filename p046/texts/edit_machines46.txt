@@ -1,0 +1,41 @@
+(M1) The LT-Tuning generation machine
+(Paper 046, its Algorithm 1 and
+Sections 4.2-4.3): EXPLICIT RUN (text
+forwarded to the next thinking-token
+site, the KV cache carried); FUSE (the
+context state read at the chosen
+layer; the predictive component
+computed from the last distribution —
+temperature, top-p, the thinking token
+masked — and the fused embedding
+installed as the site's input); LATENT
+STEP (the position consumed on its
+derived representation, never
+verbalized); ANSWER (greedy decoding
+to the extracted final number). The
+gap named for the machine: the sites
+are placed by learned behaviour, not
+by any checkable rule at inference,
+and a misplaced latent step is spent
+silently. Home: 64.1.2; concepts
+1.2.624, 1.2.626. [stated]
+
+(M2) The three-stage curriculum
+machine (Paper 046, its Sections
+4.1-4.3): WARM-UP (explicit
+chain-of-thought fine-tuning); DYNAMIC
+INSERTION (the stage-1 checkpoint's
+confidence read along gold text; sites
+below the threshold marked; zero to k
+latent tokens inserted per site;
+latents initialized from raw hidden
+states); FUSION (the latent
+representations replaced by the fused
+construction; the adapter trained
+where embeddings untie). The gap named
+for the machine: one-way — the
+insertion sites are drawn by the
+least-trained model in the pipeline
+and never re-scanned as the model
+changes. Home: 64.1.2; concepts
+1.2.626, 1.2.631. [stated]

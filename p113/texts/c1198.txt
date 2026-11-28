@@ -1,0 +1,28 @@
+Concept: the dyadic threshold
+ladder — the reduction that makes
+'all thresholds' a finite sum.
+The false discovery proportion is
+first bounded by α·S̃, where S̃ is
+the supremum of Ñ(u)/(mu) over
+u in [α/m, α] (Lemma 1). The
+ladder w_j = 2^{-j}α, j = 0..J-1
+with J = ⌈log2 m⌉, discretizes
+that range: every u lies in some
+[w_{j+1}, w_j], and monotonicity
+of Ñ gives S̃'s tail by the
+ladder's counts at the cost of a
+factor 2 (Lemma 2). The level sum
+is then priced by the elementary
+Lemma 3: for dyadic a_j and any
+b > 0, Σ_j min{a_j, b/a_j} ≤ 3√b —
+the small levels pay a_j, the
+large levels pay b/a_j, and the
+two geometric halves meet at √b.
+The ladder's length grows like
+log m, but nothing in the final
+bound is charged per level beyond
+this constant: the ladder is
+where the logarithm is spent and
+stopped. Source: Paper 107,
+§§2.3, 4.1, 4.4 (Lemmas 1-3).
+NEW in Paper 107.

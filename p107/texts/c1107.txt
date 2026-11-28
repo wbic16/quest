@@ -1,0 +1,26 @@
+Concept: Cola DLM — the continuous
+latent diffusion language model of
+Paper 102: a hierarchical
+latent-variable language model in
+which a Text VAE (1.2.1109) learns
+a stable mapping between text and
+a continuous latent, a block-causal
+DiT learns a flow prior over that
+latent (1.2.1110), and a conditional
+decoder realizes text from sampled
+latents. The generative model is
+the factorization p(x, z_0) =
+p_theta(x | z_0) p_psi(z_0) (3.1);
+the encoder is inference machinery
+only, not part of the generative
+model. Its diffusion path performs
+latent prior transport (1.2.1108),
+never token-level observation
+recovery — the paper's founding
+distinction, drawn against AR,
+LLaDA and Plaid in one table
+(1.2.1111). Trained at roughly 2B
+parameters (0.5B VAE, 1.8B DiT)
+against strictly matched AR and
+LLaDA baselines. Source: Paper
+102. NEW in Paper 102.

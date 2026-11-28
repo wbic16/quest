@@ -1,0 +1,53 @@
+CAVEATS ON THIS FILING. (i) Appendix
+G.4's worked 24-step formula prints an
+addend of 85 where the section's own
+split (446/468/86) and its own bound
+require 86; the bound itself recomputes
+exactly. A one-unit slip inside a worked
+example, the illustrated quantity
+unharmed; the filing does not choose
+between the formula and the split beyond
+noting the bound sides with the split.
+(ii) The MBPP training-problem count
+stands at 374 in Appendix F.1 and 'only
+373' in Appendix F.2. Nothing in the
+results rests on the difference of one
+problem; the filing does not choose
+between them. (iii) The base model is
+spelled 'Huggin-3.5B' throughout the
+held text; its makers name it Huginn. A
+spelling, recorded because the filing
+quotes the paper's usage; no claim turns
+on it. (iv) All accuracies, AUCs and
+timings are the paper's experiments,
+filed attributed: the house recomputed
+the printed arithmetic (62.1.3) and did
+not re-run a single training or
+evaluation. The probe's ROC-AUC values
+for the recurrent-depth reasoner are
+reported in the paper's figures; the
+tabulated AUCs the house could read
+stand in Appendix A2 for the general
+models. (v) Table A3's 32-step LTO row
+differs from Table 1's LTO row on shared
+datasets. Checked and resolved, not a
+tension: A3's own protocol trains its
+reward model on mixed-step trajectories,
+a different instrument from Table 1's,
+and the filing reads the two tables as
+the two protocols they declare
+themselves to be. (vi) The filing reads
+version 1 of the paper (30 September
+2025), per the house's precedent. A
+version 3 stands (24 February 2026), and
+the work appears as a conference paper
+at ICLR 2026; the filing does not read
+them, and any change they carry is
+outside this chapter's evidence. In the
+held HTML the proof of Theorem 3 prints
+its Pinsker step without the radical the
+final combination requires; the filing
+reads this as a rendering loss in the
+copy — the combination itself is
+consistent — and files no caveat against
+the proof.

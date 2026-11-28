@@ -1,0 +1,38 @@
+# 1.2.953 — The scalar comparison on a nilpotent homogeneous space
+
+Proposition 4.3 of the work, its
+Section 4 entire. For every Zariski
+closed linear subgroup U of the
+unipotent group N, the inclusion
+R(N/U) delta_{N/U} -> S(N/U)' — the
+regular densities (1.2.951) inside all
+tempered distributions on the affine
+variety N/U — induces isomorphisms
+H^i(n, R(N/U) delta_{N/U}) = H^i(n,
+S(N/U)') for every i >= 0: on a
+nilpotent homogeneous space, Lie
+algebra cohomology cannot tell the
+regular distributions from all of them.
+The proof is induction on dim N, in
+the manner of [8, Section 5]: a
+one-dimensional central subgroup C of
+N is split off; Lemma 4.1 computes the
+c-cohomology of both sides (the
+distributions on the smaller quotient
+N/V, V = CU, in degree 0 and nothing
+above, and the same with R in place of
+S); Lemma 4.2 settles the abelian case,
+where both cohomologies collapse to
+C delta_D in degree 0; and the
+Hochschild-Serre spectral sequences
+for the two sides degenerate in
+parallel, so the five lemma carries
+the isomorphism up each dimension.
+This is the scalar case the whole
+comparison (1.2.947) is reduced to —
+the bottom of the two-filtration
+descent (1.2.952), where the bundle
+E(sigma) has shrunk to a point's worth
+of coefficients and the flag variety
+to one cell's homogeneous model.
+(Paper 084, Chapter 102.)

@@ -1,0 +1,23 @@
+# 1.2.710 — thinking mode fusion
+
+The post-training stage that makes one
+model of two regimes: continual
+fine-tuning on the reasoning-RL model
+with a mixture of thinking data —
+rejection-sampled from the RL model on
+the cold-start queries — and
+non-thinking data, general instruction
+data carried in the same template
+(1.2.721), so neither regime survives
+as a separate checkpoint. The stage's
+delicate point is interference: the
+non-thinking data must not erode the
+long chains, and the thinking data
+must not make short answers
+unreachable. The report's evidence
+that the fusion held is the pair of
+score columns the fused models print.
+Filed as the mechanism; the artifact
+it produces is 1.2.709, and the
+thinking budget (1.2.711) is its
+unplanned child.

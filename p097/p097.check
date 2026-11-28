@@ -1,0 +1,47 @@
+# Paper 095 house check — Hecht & Schmid (1983),
+# 'Characters, asymptotics and n-homology of
+# Harish-Chandra modules': the identification
+# closes on held records entire, the spends close
+# on the held bytes, the full text is held.
+present paper.txt HENRYK HECHT
+present paper.txt WILFRIED SCHMID
+present paper.txt University of Utah
+present paper.txt Harvard University
+present paper.txt Acta Mathematica 151
+present paper.txt LEMMA 2.22 (Casselman-Osborne
+present paper.txt PROPOSITION 2.24
+present paper.txt LEMMA 2.37
+present paper.txt THEOREM 4.9
+present paper.txt THEOEREM 3.6. For every Harish-Chandra module V,
+present paper.txt THEOREM 7.22
+present paper.txt COROLLARY 8.10
+present paper.txt PROPOSITION 2.32
+present paper.txt Received May 24, 1982
+present paper.txt A technical hypothesis, which is satisfied in all known cases
+present citing036.txt [ HS83 , Lemma 2.22]
+present citing036.txt [ HS83 , Proposition 2.24]
+present citing036.txt [HS83] H. Hecht and W. Schmid, Characters, asymptotics and
+present citing082.txt [HS83, Theorem 4.9]
+present citing082.txt 10.1007/BF02393204
+present citing084.txt Hecht-Schmid ([10, Lemma 2.37])
+present citing084.txt Acta Math. 151 (1983), no. 1-2, 49-151
+count citing036.txt [ HS83 , Proposition 2.24] == 2
+count citing036.txt [ HS83 , Lemma 2.22] == 1
+count citing036.txt HS83 == 4
+count citing082.txt HS83 == 2
+count paper.txt sbor == 34
+count paper.txt Osborne == 34
+count paper.txt phext == 0
+count before.phext Hecht == 93
+count before.phext Schmid == 44
+count before.phext Henryk Hecht == 12
+count before.phext Wilfried Schmid == 0
+arith 151 - 49 + 1 == 103 tol 0
+arith 2389 + 19 == 2408 tol 0
+arith 1054 + 10 == 1064 tol 0
+arith 360 + 2 == 362 tol 0
+arith 664 + 2 == 666 tol 0
+arith 1716 + 17 == 1733 tol 0
+arith 94 + 1 == 95 tol 0
+arith 491 + 1 == 492 tol 0
+jsonl-rows queue.jsonl == 624

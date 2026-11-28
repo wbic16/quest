@@ -1,0 +1,14 @@
+Foundation: Jacobian
+The Jacobian of a curve C of genus g is the g-dimensional
+abelian variety attached to C whose points are the divisor
+classes of degree zero on C — formal sums of points, modulo
+the divisors of rational functions. The curve embeds in its
+Jacobian once a basepoint is chosen, and the rational
+points of the curve are studied through it: in the
+Chabauty-Kim method the Jacobian is the ambient abelian
+variety A of Paper 025, its Tate module (1.3.302) carries
+the symplectic Galois representation, and conditions on
+the Jacobian — its endomorphism ring, its Galois image —
+are exactly the conditions this paper does without.
+Builds on: algebraic curve; abelian variety; genus.
+Source: Paper 025.

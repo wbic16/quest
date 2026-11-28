@@ -1,0 +1,39 @@
+# 1.2.949 — The Casselman-Jacquet module: the locally nilpotent part
+
+Section 3 of the work, following Abe
+(the work's reference [1]). For a
+nilpotent complex Lie algebra n' and a
+U(n')-module U, the Casselman-Jacquet
+module of U is its locally nilpotent
+part U^[n'] = {v in U : n'^k . v = 0
+for some k >= 1} — the space the work
+calls, in its Section 3 head, 'the
+space of nilpotent elements in U'. For
+a U(p)-module V the same construction
+gives V^[n], still a U(p)-module (and a
+U(g)-module when V is one), on which n
+acts locally nilpotently: every cyclic
+submodule U(n).v is finite-dimensional.
+Lemma 3.1 gives the equivalent form —
+v is annihilated by a power of the
+augmentation kernel ker eta — and Lemma
+3.2 its tensor behaviour: the nilpotent
+part of a tensor product is computed
+factor by factor when one factor is
+wholly nilpotent. The functor V |-> V^[n]
+is left exact, and not right exact in
+general; the work's Section 3 is the
+proof that it is exact where its
+argument needs it (1.2.950). Filed
+apart from the quotient-side functors
+the book already holds — 1.2.507's
+completion lim<- V / u^k V and the
+smooth pair of 1.2.931, both defined by
+dividing out: this construction divides
+nothing out. It takes the part of a
+dual module that the nilradical already
+kills at finite order, and it is the
+object Paper 036's orbit comparison
+(1.2.508) spends under the notation
+D^[u] without pausing to define.
+(Paper 084, Chapter 102.)

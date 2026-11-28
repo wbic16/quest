@@ -1,0 +1,36 @@
+# 1.2.999 — The stratification filtration and its graded object
+
+The work's general machine (Section
+3). Let X carry a finite stratification
+by locally closed subanalytic
+submanifolds, Z_p the union of the
+strata of dimension less than p, and
+C_p^infty(E) the smooth E-valued
+sections flat on Z_p. The filtration
+so defined has a graded object the
+work computes entire: Theorem 3.1 —
+the graded module of C^infty(E) is
+the direct sum over p of the duals of
+the spaces T(Z_p - Z_{p-1}, E) of
+1.2.998, the tempered distributions
+supported on the open stratum piece,
+with the transversal-degree filtration
+on each; the short exact sequences
+0 -> C_{p+1} -> C_p -> T(stratum)' ->
+0 are the machine's steps. Theorem
+3.4 is the orbit form, the one the
+rest of the work spends: when a group
+N acts on X with finitely many
+orbits, the graded object is the sum
+over the orbits O of J(O, E), the
+duals of the T(O, E). Lemma 3.5 adds
+the symmetry the later chapters need:
+under a compact group of symmetries
+the transversal-degree pieces of each
+T(O, E) are invariant subspaces, so
+the graded pieces decompose under the
+symmetry. A filtration is only as good
+as its graded object; this one is
+exact, and 1.2.1000 is its
+specialization to the flag variety.
+(Paper 089, Chapter 107.)

@@ -1,0 +1,22 @@
+# 1.2.714 — strong-to-weak distillation
+
+The transfer of a flagship's behaviour
+to the family's small models by
+training on the teacher's outputs —
+here replacing the whole four-stage
+pipeline for the five small dense
+models and the small MoE. Two phases:
+off-policy, on teacher generations in
+both regimes; then on-policy
+(1.2.715), on the student's own
+generations with its logits pulled
+toward the teacher's. The report's
+claim is economic as much as
+cognitive: the distilled 8B exceeds
+the RL-trained 8B on every printed
+measure at a tenth of the GPU hours
+(Table 21, 71.1.3). The weak model's
+ceiling is set by what the strong
+model's distribution can teach, not by
+what the weak model could discover
+alone.

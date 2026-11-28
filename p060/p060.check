@@ -1,0 +1,55 @@
+# Paper 060 house check — Yang, Lee, Nowak &
+# Papailiopoulos, 'Looped Transformers are Better at
+# Learning Learning Algorithms' (arXiv:2311.12424v3).
+# Declarations in the moat-prep harness shapes over the
+# held text (paper.txt — the text layer of the held
+# HTML). Every check recomputes a relation among the
+# paper's own printed numbers: the parameter counts and
+# their ratio, the two parameter censuses of Appendix B,
+# the sparse-regression solvers' printed errors at
+# k = 40, and the chosen (b, T) pairs' restatements.
+# The results themselves — training runs on the four
+# function classes and the OpenML suite — are not
+# rerunnable from this desk and stand attributed at
+# 78.1.1. Two gaps of the instrument are exercised and
+# recorded at 78.1.4, not hidden: the reference list is
+# unnumbered author-year, so no refseq declaration can
+# run (the count of 60 entries was made against the
+# HTML's bibliography items, by hand); and the paper's
+# tables live in its figures and in the text layer's
+# two loose tables, so the OpenML win census (6-3-1)
+# was counted by hand over Appendix G's Table 2.
+
+# The held text is the v3 paper
+present paper.txt arXiv:2311.12424v3
+
+# Section 4: the parameter counts and the abstract's
+# 'less than 10%' — 0.79M of 9.48M
+ratio 0.79 / 9.48 == 0.0833 tol 0.001
+# Figure 2 and Figure 10: 'only 1/12 of the parameters'
+ratio 9.48 / 0.79 == 12.00 tol 0.01
+
+# Appendix B: the decision tree's parameter census —
+# depth 4, 2^(4+1) - 1 = 31 (the power by hand)
+arith 32 - 1 == 31 tol 0
+# Appendix B: the 2-layer ReLU network's census,
+# 21 x 100 = 2,100
+arith 21 * 100 == 2100 tol 0
+
+# Section 5.4, at 40 in-context samples: the printed
+# errors — least squares 8.21e-14, Lasso 1.32e-04,
+# looped 6.12e-04, standard 0.0017 — and the paper's
+# own clarification that 'outperforming' is the trend,
+# not the precision: the looped error stands below the
+# standard transformer's and above the Lasso's
+ratio 0.0017 / 0.000612 == 2.78 tol 0.01
+ratio 0.000612 / 0.000132 == 4.64 tol 0.01
+arith 0.000612 - 0.000132 == 0.00048 tol 0.000005
+
+# The chosen (b, T) pairs, restated between Section
+# 5.4's text and Appendix E's adherence: decision
+# tree b = 70 against the Appendix B search set's
+# largest ordinary member; the four tasks' T values
+# all inside the searched set {5, 10, 15}
+present paper.txt b = 70
+present paper.txt T = 15

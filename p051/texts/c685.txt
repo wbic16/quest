@@ -1,0 +1,34 @@
+# 1.2.685 — the nine commands
+
+The division of labour inside MLISP
+(1.2.683), the paper's Table 2. Six of
+the nine are operations and three are
+addresses. Build: c, combine — the
+ordered pair of the first two inputs.
+Take apart: a, the first part of the
+pair i; b, its second part. Choose: d,
+decide — j if i is a pair, otherwise
+k, and only the chosen branch is
+evaluated, so d is the corpus's one
+lazy command and the hinge every
+recursion hangs on. Repeat: f, the
+function being defined, taking as many
+arguments as that function takes —
+recursion is a command, not a
+construction. The ground: 0, the atom,
+the only value that is not a pair.
+The addresses: i, j, k, the first,
+second and third inputs, costing no
+stack motion. Nothing else is in the
+language: no names, no numbers, no
+control syntax — a string that needs
+more first defines it (1.2.686). The
+house notes the shape because the
+corpus's economy is explained by it:
+apart and build give the trees, choose
+gives the cases, repeat gives the
+loops, and the three inputs are free.
+Filed from Paper 051; every command
+exercised by the house check at
+69.1.3 in the course of the ladder
+(1.2.687).

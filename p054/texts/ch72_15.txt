@@ -1,0 +1,93 @@
+# 72.1.5 — Open questions, and novelty by author
+
+Q250. THE PREDICTOR'S CEILING
+QUESTION. The layer predictor
+(1.2.727) is right only somewhat more
+than half the time, against eighteen
+classes, yet the method gains almost
+everywhere it is applied. How much of
+the gain survives a wrong label — is
+the contrast forgiving of the layer,
+so that any shallow layer subtracts
+most of the noise, or do the
+predictor's errors fall on the inputs
+where the choice matters least? The
+paper's random-layer ablation bounds
+the question from below (a random
+layer loses), but the distance
+between random and perfect is
+unmeasured, and it is the distance
+the predictor is paid for.
+
+Q251. THE MADE-HESITATION QUESTION.
+The hesitation machine (72.1.2, M2)
+names a gap: the subtraction can
+create the near-tie it then settles.
+Does any measurable part of the
+method's gain come from manufactured
+hesitations — cases where the final
+layer was confident and right, the
+contrast made it hesitate, and the
+settling happened to land well? A
+count of sign flips at steps the
+final layer had already decided,
+split by whether the flip helped,
+would answer it; the paper's tables
+do not separate the two populations.
+
+Q252. THE DEPTH-AXIS QUESTION. This
+filing extends cluster AT along a new
+axis — depth inside one pass, where
+the founding papers contrast along
+recurrence. Is the axis a real
+boundary in the territory, or one
+country seen from two sides? The
+looped line's own record holds that a
+loop's inner layers are not exits and
+cannot serve as references (Paper
+038's filing), while a dense stack's
+layers can: the difference is whether
+the layers were trained as exits.
+What decides it is a contrast method
+that treats a looped model's
+completed iterations and a dense
+model's layers in one frame, and
+measures where each reference stops
+working.
+
+Q253. THE WRONG-PATH RESIDUE
+QUESTION. The right answer on a wrong
+path (1.2.732) survives denoising at
+a rate the paper shows but does not
+bound. Is the residue a fixed
+fraction of correct answers — a
+property of the answer distribution —
+or does it shrink as the contrast
+sharpens? The question matters beyond
+this paper: every chapter in cluster
+AT reports answer accuracy, and the
+residue is the part of every such
+number that the reasoning did not
+earn.
+
+NOVELTY BY AUTHOR — Yuechi Zhou: True
++1, False +0, Unknown +15, Fiction
++0. Chuyue Zhou: True +1, False +0,
+Unknown +15, Fiction +0. Jianxin
+Zhang: True +1, False +0, Unknown
++15, Fiction +0. Juntao Li: True +1,
+False +0, Unknown +15, Fiction +0.
+Min Zhang: True +1, False +0, Unknown
++15, Fiction +0. (Each author's
+increments in full, per the house
+rule: the house check at 72.1.3 for
+the True; the eleven concepts
+1.2.722-1.2.732 and Q250-Q253 for the
+Unknown.) All five are new to the
+book; their vectors are drawn fresh
+at 1.5.6. The near namesakes stand
+apart: Jianxin Zhang is not Jianxin
+Ma or Jianxin Yang of Paper 053's
+contributor list — the book's Zhangs
+are many, and none of them is merged
+on a surname.

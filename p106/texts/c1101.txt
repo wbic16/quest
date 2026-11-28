@@ -1,0 +1,24 @@
+Concept: Newman's inequality —
+Paper 101's (2.1) (§2, from Newman
+[23, Lemma 3]): for an associated
+pair (X, Y) of finite variance and
+C¹ functions f, g with bounded
+derivatives, |Cov(f(X), g(Y))| ≤
+‖f′‖∞ ‖g′‖∞ Cov(X, Y) — the
+covariance of any two readouts is
+priced by the covariance of the
+variables themselves. Its
+multivariate Lipschitz form (2.2)
+(Bulinski [7];
+Bulinskiĭ–Shabanovich [8]) prices
+Cov(f(Y), g(Y)) by the double sum
+of Lipschitz constants against the
+pairwise covariances Cov(Y_j,
+Y_ℓ). Chapter 53's anti-clustering
+(1.2.492) spends the inequality by
+name to price pairs of mesh
+points; the statement stands here,
+in the paper the citing chapter
+spends for the association it
+feeds on. Source: Paper 101. NEW
+in Paper 101.

@@ -1,0 +1,25 @@
+# 1.2.725 — the quantification strategy
+
+The offline procedure that turns
+reference answers into layer labels:
+for each training prompt, each token
+of the gold answer (or the gold
+option) is scored under every
+candidate contrast in the first half
+of depth, and the layer that
+maximizes the gold continuation's
+denoised probability — subject, for a
+choice, to the gold option beating
+every rival — is recorded as that
+prompt's optimal layer (1.2.724);
+where the final layer already matches
+the best contrast, the label is the
+no-contrast label (1.2.728). One
+prompt yields many pairs in a
+generation task (one per answer token)
+and one pair in a choice task. The
+strategy is the filing's label
+factory: it spends the answer key at
+training time so that inference never
+needs it, and its cost is the paper's
+stated price of admission.

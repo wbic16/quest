@@ -1,0 +1,101 @@
+# Chapter 72 — Paper 054: ALW: Adaptive Layer-Wise Contrastive Decoding (Zhou, Zhou, Zhang, Li & Zhang)
+
+THE DELTA. Eleven concepts
+(1.2.722-1.2.732), no revision of held
+concepts, no foundation laid, no word
+coined: CLUSTER AT EXTENDED — its
+eleventh paper, and its first whose
+trajectory is a single forward pass.
+The founding papers contrast states of
+a recurrence; this one contrasts
+depths of a plain stack — the final
+layer's readout against an early
+layer's, both through the shared
+output head (1.2.722) — and spends its
+novelty on choosing the contrasted
+layer per input: labelled offline by
+a quantification strategy that scores
+gold answers under every candidate
+contrast (1.2.725), stored as a
+prompt–layer database (1.2.726), and
+predicted at inference by a
+lightweight classifier (1.2.727) or,
+tuning-free, by similarity to a
+stored prompt (1.2.729). Cluster J
+weighed at 72.2.2 and NOT joined: the
+contrast's reference is the judged
+network's own shallow readout — the
+reference lives inside the judged
+object, the ground on which the walk
+has held every candidate of this
+shape short since Chapter 62.
+
+The work: a decoding framework for
+reasoning, from the Soochow group.
+Its premise is layer noise (1.2.723):
+interference that accumulates across
+depth, read as the entropy of each
+layer's readout, high in the shallows
+and low at the top. Against it, the
+self-contrast (1.2.722), gated to the
+final layer's plausible set; the
+search for each input's optimal
+contrastive layer (1.2.724) bounded
+to the noisy half of depth (1.2.731),
+with the no-contrast label (1.2.728)
+for the inputs the final layer
+already handles. Measured on five
+LLaMA models across eight reasoning
+benchmarks against greedy decoding,
+DoLa and two-model contrastive
+decoding: the method's row leads its
+table at every scale, the gains
+shrinking as the models grow (a 48%
+relative rise on the smallest model's
+arithmetic against 9% on the
+largest). The house check recomputed
+the paper's printed arithmetic from
+the held text: forty checkfile
+declarations run through the
+pre-processor's harness — thirty-
+eight pass, two at the rounding
+grain, none failing (72.1.3); three
+tensions stand as caveats at 72.1.4,
+and every benchmark score stands
+attributed — the house cannot rerun
+the evaluations.
+
+Its provenance: rank 18 of the
+reference frontier built at leg 1 of
+the network walk — cited by Chapter
+56's paper (LoopCD), whose own
+contrast ALW predates and parallels —
+taken in as leg 15, the walk's first
+pre-processed pass: the census, the
+registry arithmetic and the check
+harness ran through the house
+pre-processor (moat-prep) rather than
+by hand. The queue record carried
+title, authors and year but no
+identifier; identified by title and
+authors in two searches, to the
+Findings of ACL 2025 (pages
+8506-8524) — the work has no arXiv
+listing — and held entire: the
+proceedings PDF, 1,294,842 bytes,
+references and appendices included.
+The work is a network taking-in
+outside the pre-registered sample
+(closed at Paper 036); no seal, no
+score.
+
+Axis judgment: no axis event. The
+paper opens no dimension: it moves a
+known contrast along an axis the book
+already holds (depth in place of
+recurrence) and adds a choosing
+machine where the field used a fixed
+rule. The choosing, not the contrast,
+is the filing's news, and it is filed
+as concepts of the work, not as a
+dimension of the space.

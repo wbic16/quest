@@ -1,0 +1,22 @@
+Concept: the concentration on close
+decisions. Where LoopCD's gains land: the
+update can only flip a decision whose
+top-two gap the push exceeds, so settled
+predictions stand untouched and the
+undecided move. Grouped in fifths by the
+unguided prediction's confidence, the
+least confident fifth takes +6.4 to +13.3
+points across the paper's models on
+ARC-Challenge and the most confident at
+most +0.4; between 3.9% and 14.9% of
+answers change at all, and the net gain
+(2.1 to 3.5 points) is the excess of fixed
+over broken among the close ones. This is
+the dynamic the adaptive strength rule
+(1.2.529) is built to serve, and its
+shadow is overshoot: at w = 1.0 the push
+reaches settled fifths and flips corrected
+answers back, so the least-confident
+fifth's own gain falls (Ouro-1.4B +6.4 at
+w = 0.5, +3.9 at w = 1.0). Source:
+Paper 038.

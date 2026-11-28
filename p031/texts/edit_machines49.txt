@@ -1,0 +1,52 @@
+
+
+CHAPTER 49 (Paper 031 — tufazip)
+
+M1 — the shared predict-code-learn loop.
+States: PREDICT; CODE; LEARN (with REPLAY
+nested inside it). Moves: both sides predict
+from the text they hold; the encoder writes
+and the decoder recovers the token under the
+same probabilities; both apply the identical
+update and predict again; replay re-enters
+LEARN on a window of already-decoded text.
+The gap named for the machine is its silent
+combination: the two training runs must stay
+bit-identical — probabilities and updates
+fully deterministic — and nothing in the
+stream checks that they have; a drift between
+the sides' weights is invisible until the
+decode fails, and the machine holds no state
+for 'the two sides have quietly become
+different models'. Home: 49.1.2; concept
+1.2.449. [stated]
+
+M2 — the expansion of a shared prior.
+States: STORED SHARED; EXPANDED;
+SPECIALIZING. Moves: the stored blocks are
+copied once, at the run's start, into the
+twelve layer slots, identically on both
+sides; the copies then train independently
+under M1 and their weights diverge. The gap
+named for the machine: after expansion the
+stored form no longer describes the running
+model — the prior's bytes buy a starting
+point whose descendants they do not contain,
+and the accounting charges the ancestor,
+never the descendants. Home: 49.1.2; concept
+1.2.454. [stated]
+
+M3 — the two-bin accounting. States: every
+byte of a finished artifact stands in PAYLOAD
+or in DECODER-AND-WEIGHTS; the scored state
+is the SUM. Moves: a design change moves
+bytes between the bins, or shrinks the sum by
+predicting better; no move between bins
+changes the score by itself. The gap named
+for the machine is the one the piece's
+Discussion points at: the bins price bytes,
+not provenance — knowledge enters at the size
+of its code or its weights, and the machine
+cannot rule out an artifact whose small sum
+hides knowledge smuggled in as engineering.
+Home: 49.2.1; concept 1.2.448. [synthesis]

@@ -1,0 +1,142 @@
+# 103.1.2 — The formal core: five stated machines
+
+THE SETTING AND THE THEOREMS. G is
+an almost linear Nash group, and
+Smod_G (1.2.956) its category of
+smooth Frechet representations of
+moderate growth. The work builds the
+Schwartz homology of that category
+(1.2.954): coinvariants under the
+Schwartz density algebra, derived by
+strong projective resolutions. The
+foundation stone is the coinvariant
+identity (1.2.955): on S(G, E) the
+integral-zero functions are exactly
+the (g − 1)-sums. On it the theory's
+identifications stand: Schwartz
+homology is Blanc and Wigner's
+smooth homology (Theorem 1.8), and
+both are the relative Lie algebra
+homology H_i(g, K; V) (Theorem 7.7).
+Its computation tool is Shapiro's
+lemma (1.2.957): homology of a
+produced representation is homology
+over the subgroup. Its application
+is the automatic extension package
+(1.2.960): under stabilizer
+vanishing and finiteness conditions
+along a closed complement Z, the
+boundary quotient's homology
+vanishes and extension by zero
+induces injections, surjections and
+isomorphisms between the Schwartz
+homologies of an open part and the
+whole — the finite-rank form pricing
+the conditions by the vanishing
+criterion (1.2.961). Borel's lemma
+(1.2.959) is the filtration the
+application runs on.
+
+STATE MACHINES (charter rule 13) —
+five, all stated by the work, drawn
+here:
+M1 — the coinvariant machine of
+Section 4. States: Theorem 1.4's
+identity for connected G and E = C,
+won by a dimension count —
+H_0(g; S(G)) is one-dimensional
+(Lemma 4.1, through de Rham
+cohomology with Schwartz
+coefficients); TENSored to every
+Frechet E by S(G, E) = S(G) ⊗̂ E;
+CONVERTED from the g-action to
+(g − 1)-sums by Dixmier–Malliavin;
+SPLIT over the components of G.
+Moves: each step preserves the
+identity's shape, so the scalar case
+carries the theorem. The gap named:
+the machine runs on S(G, E) itself —
+a general V is reached only as a
+quotient of S(G, V) (Lemma 4.6), and
+the closedness of the sum in V is
+exactly what relative projectivity
+then buys (Theorem 1.7).
+M2 — the resolution machine of
+Section 5. States: a representation
+V; PRESENTED by the integration
+surjection S(G, V)_r2 -> V
+(Proposition 5.4), a strong
+homomorphism; RESOLVED by relatively
+projective terms under strong
+arrows; COINVARIANTS taken
+degreewise, each a Frechet space by
+Theorem 5.9; HOMOLOGY read off the
+complex, independent of the
+resolution by the comparison
+theorem. The gap named: the
+homology's subquotient topology may
+fail to be Hausdorff — the machine
+computes a space it cannot always
+separate, and finite-dimensionality
+(Proposition 1.9) is the only general
+Hausdorff certificate it carries.
+M3 — the Shapiro machine of Sections
+6–7. States: V_0 in Smod_H; PRODUCED
+to pro_H^G V_0; RESOLVED in Smod_H
+and produced termwise — induction
+exact, strong maps and relative
+projectivity preserved
+(Propositions 7.1, 7.3); COINVARIANTS
+identified with the H-side complex
+by Frobenius reciprocity (Theorem
+1.10). The gap named: the produced
+representation is du Cloux's
+Schwartz induction only up to
+character twists (Proposition 6.6) —
+every identification the machine
+outputs carries its modular
+characters with it.
+M4 — the de Rham resolution machine
+of Sections 7.3–7.4. States: the
+trivial representation C; RESOLVED
+by the extended de Rham complex of
+X = G/K with Schwartz coefficients
+(Proposition 7.6 — de Rham's
+contracting homotopy, carried into
+the Schwartz form), each term a
+Schwartz induction from K, hence
+relatively projective; TENSored with
+V; COINVARIANTS computed termwise by
+Frobenius reciprocity to the (g, K)
+complex — Theorem 7.7. The gap
+named: the resolution is explicit
+only because X is Nash diffeomorphic
+to R^n; the machine leans on that
+contractibility and on a cited
+tensor-product exactness ([29,
+Theorem 5.24]) rather than
+re-proving either.
+M5 — the Borel filtration machine
+of Section 8. States: the boundary
+quotient Gamma^ς_Z(M, E); FILTERED
+by order of vanishing along Z;
+GRADED pieces identified over the
+strata (Proposition 8.3) and moved
+to stabilizers by Shapiro's lemma;
+VANISHING and finiteness checked
+degree by degree (Theorem 8.5);
+LIMIT taken through the inverse
+system by Mittag-Leffler (Lemma
+8.4, under the degree-(i+1)
+finite-dimensionality hypothesis);
+ORBITS peeled one at a time along a
+semialgebraic stratification of Z.
+The gap named: the machine needs Z
+to carry finitely many G-orbits —
+where the orbit set is infinite the
+induction has no first step, and the
+limit step has no certificate where
+the finiteness hypothesis fails.
+Tracker total after this filing: 324
+state machines (287 stated, 37
+inferred).

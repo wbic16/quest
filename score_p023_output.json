@@ -1,0 +1,91 @@
+{
+ "paper": "023",
+ "sample": "4 of 12 (slot 3 was Paper 022, Will-posted, without a seal)",
+ "stratum": "cron (2 of 5)",
+ "cluster_filed": "AG founded",
+ "concepts_before": 302,
+ "sealed": {
+  "ni": 0.0274,
+  "ni_interval_80": [
+   0.016,
+   0.037
+  ],
+  "new": 8,
+  "new_interval_80": [
+   5,
+   11
+  ],
+  "revised": 1,
+  "axis_prob": 0.12,
+  "links_internal": 9,
+  "links_cross": 5
+ },
+ "headline": {
+  "actual_ni": 0.0443,
+  "ni_abs_error": 0.0169,
+  "ni_interval_covered": false,
+  "new_signed_error": 6,
+  "new_abs_error": 6,
+  "new_interval_covered": false,
+  "revised_hit": false,
+  "axis_brier": 0.0144,
+  "links_in_error": 10,
+  "links_cross_error": 1
+ },
+ "sensitivity_fold": {
+  "actual_ni": 0.0382,
+  "ni_abs_error": 0.0108,
+  "ni_interval_covered": false,
+  "new_signed_error": 4,
+  "new_abs_error": 4,
+  "new_interval_covered": false,
+  "revised_hit": false,
+  "axis_brier": 0.0144,
+  "links_in_error": 8,
+  "links_cross_error": 1
+ },
+ "nulls": {
+  "N1": {
+   "ni": 0.05,
+   "ni_abs_error": 0.0057,
+   "new": 15.89,
+   "new_abs_error": 1.8947,
+   "axis_p": 0.05,
+   "axis_brier": 0.0025
+  },
+  "N2": {
+   "ni": 0.0609,
+   "ni_abs_error": 0.0166,
+   "new": 10.0,
+   "new_abs_error": 4.0,
+   "axis_p": 0.2857,
+   "axis_brier": 0.0816,
+   "basis": "expanding mean of past actuals (Papers 008-021) computed from the log; the protocol's declared seeds (NI 0.064, count 9.8) are this mean's value over Papers 008-019 at the sample's opening"
+  },
+  "N3": {
+   "ni": 0.0609,
+   "new": 10.0,
+   "ni_abs_error": 0.0166,
+   "new_abs_error": 4.0,
+   "axis_p": 0.2857,
+   "axis_brier": 0.0816,
+   "src": "fallback-global: no scored past paper sits in cluster AG (founded by this paper), so the global expanding mean stands",
+   "basis": "expanding mean of past actuals computed from the log"
+  }
+ },
+ "seed_check": {
+  "expanding_mean_ni_p008_p021": 0.0609,
+  "expanding_mean_count_p008_p021": 10.0,
+  "past_axis_openings": "4 of 14"
+ },
+ "rolling10_abs_ni_error_after_p023": 0.0189,
+ "ledger_bookkeeping": {
+  "prior": 62,
+  "range": [
+   55,
+   70
+  ],
+  "after": 62,
+  "note": "LEDGER BOOKKEEPING ONLY under the ratified protocol: on the revised binning-reliability measure the value stands at ~62% (55-70) since 2026-11-14; no gate moved on this paper (True and Unknown exercised on held ground; False unexercised; Fiction untouched), so the ledger holds. The Oracle enters no score and no criterion."
+ }
+}

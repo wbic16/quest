@@ -1,0 +1,21 @@
+
+
+Foundation: a Dirichlet character, and its
+L-function. Fix a counting number N, the
+modulus. A Dirichlet character of modulus N
+is a rule giving each whole number a value:
+the rule repeats with period N; it gives zero
+exactly on the numbers sharing a factor with
+N; it multiplies — the value on a product is
+the product of the values; and its nonzero
+values are roots of unity, points on the unit
+circle. Its L-function twists the zeta
+function's sum by the rule: the sum of the
+character's value at n, divided by n^s,
+factoring over the primes as the zeta
+function does, each prime's factor carrying
+the twist. A character is primitive when it
+is not merely a smaller modulus's rule lifted
+to N. Builds on: the zeta function (1.3.345),
+periodicity, and multiplicativity. Source:
+Paper 032.

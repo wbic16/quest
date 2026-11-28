@@ -1,0 +1,38 @@
+# 1.2.964 — The orbitwise model
+
+Section 2 of the work. On the i-th
+Bruhat cell O_i, with N_i its
+unipotent parametrization and delta_i
+the cell's base distribution, the
+model space I_i^0 is the image under
+the normal-derivative operator E of
+the polynomial densities on the cell
+valued in the Levi side's own
+generalized Jacquet module:
+I_i^0 = E((P(N_i) eta_i^{-1} tensor
+J^{w_i^{-1} eta}_0(sigma tensor
+e^{lambda+rho})) delta_i), where
+eta_i is the character transported to
+the cell. Lemma 2.9 places the
+filtration inside the model: the
+restriction Res_i of every element of
+I_i is such a normal derivative —
+Im Res_i is contained in I_i^0. The
+description is recursive in the
+work's own sense: a Bruhat cell's
+content is not a function space but
+the smaller Levi group's generalized
+Jacquet module at the twisted
+character w_i^{-1} eta, spread over
+the cell as polynomial densities and
+lifted off it by normal derivatives.
+That the model exhausts the quotient
+is not Section 2's claim — it is
+Theorem 4.7's (1.2.967), reached by
+the analytic machinery of Section 4
+(1.2.965, 1.2.966). The local fact
+beneath the model — a distribution
+annihilated by a power of Ker eta is
+a polynomial density — is the
+appendix's characterization
+(1.2.973). (Paper 086, Chapter 104.)

@@ -1,0 +1,46 @@
+Concept: contrastive decoding. A decoding
+rule (Li et al. 2022; ACL 2023): score
+each candidate next token by the
+difference of the log-probabilities a
+strong predictor (the expert) and a
+weaker, aligned reference (the amateur,
+1.2.837) assign it, and search — beam
+search in the founding paper — for the
+continuation that maximizes the
+difference, subject to the plausibility
+constraint (1.2.836): only tokens the
+expert itself finds plausible may
+compete, so the subtraction is gated by
+the expert's confidence, not leashed by
+a strength. The founding form carries
+no strength coefficient — the
+difference's weight is one. The weighted
+form z' = z_s + w(z_s - z_w), under
+which this concept was first filed, is
+the descendants' generalization —
+LoopCD (1.2.526), context-aware
+decoding, DoLa and classifier-free
+guidance each carry a strength — read
+back into the ancestor by its lineage,
+the reasoning namesake of Chapter 81
+among them; the text is corrected here
+from the founding paper (Paper 067,
+Chapter 85, 2026-11-25). The reference
+must be aligned: the same vocabulary,
+the same task, the same kinds of errors
+made more strongly (1.2.838). The known
+ways of getting one all cost something:
+a second, smaller model; a trained copy
+of the expert's own degeneration
+(1.2.840); a perturbed prompt
+(context-aware decoding); an
+intermediate layer of the same dense
+model (DoLa). Kin in diffusion models:
+classifier-free guidance and
+autoguidance, which contrast a model
+against a degraded version of itself.
+Paper 038's move is to find the pair
+inside one recurrent trajectory
+(1.2.526). Source: Paper 067 (the
+founding text); the lineage as Paper
+038 states it.

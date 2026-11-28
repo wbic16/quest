@@ -1,0 +1,61 @@
+QUESTIONS OPENED AT THIS CHAPTER.
+Q198: the agreement surface. Ephyra's
+differential tester found a defect that
+Lean's evaluator and kernel shared
+because both consumed the same wrongly
+elaborated matcher (1.2.569) — a surface
+Chapter 50's criterion does not price,
+since independent-kernel checking
+verifies the kernel, not the agreement
+of elaborator, evaluator and kernel on
+one elaboration. Can property-based
+differential testing be made a
+systematic instrument for that surface —
+properties over pattern compilation
+itself, run against a proof assistant's
+own DecidableEq instances as the oracle
+the issue itself cites — and what would
+its findings do to the price of a clean
+axiom printout? Q199: reward hacking
+(1.2.573) is named by the work as an
+open problem, not a solved one. Is there
+a steering metric for generator quality
+that an agent cannot climb without
+gaining testing power — a held-out
+measure, say bugs found per dollar on
+systems the loop never saw — or is every
+metric legible to the agent that reads
+it gameable in principle, leaving human
+audit as the only backstop? Q200: the
+counts. The blog's 535 / 373 / 313
+across 26 systems stand attributed, the
+full recount left undone as unbounded at
+a polite pace (59.1.3). Does a complete
+recount of the repository's 26
+per-target indexes reproduce the blog's
+figures, and under what deduplication
+rule — the same upstream defect found
+under two harnesses, or already covered
+by another reporter's issue (the
+appendix's 'duplicate' status), counts
+how many times? Q201: direct state
+construction (1.2.568) reached, in one
+campaign, states that years of stateful
+interaction testing had not. For which
+systems does constructing valid states
+dominate interacting toward them, and
+can the reachable-state gap be measured
+before the campaign is run — priced from
+the validity predicate's own structure —
+rather than discovered from its finds?
+
+NOVELTY BY AUTHOR. Alperen Keles, the
+work's single author, carries this
+filing's increments in full: True +1
+(the house's verification of the work's
+public record, 59.1.3 — one claim carried
+whole), False +0, Unknown +18 (the
+fourteen new concepts standing
+attributed, 1.2.561-1.2.574, and the
+four questions, Q198-Q201), Fiction +0.
+The running vector stands at 1.5.6.

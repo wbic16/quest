@@ -1,0 +1,19 @@
+Concept: the input-injected recurrence.
+The loop form of Paper 043's backbone:
+h^(t) = f(E + h^(t-1) | C_pre) — at
+every iteration the learnable latent
+embeddings E are re-added to the
+previous iteration's states before the
+block is applied, and every iteration
+attends to the question's prefix KV
+cache, computed once and never
+recomputed (the paper's Equation 2).
+The trajectory (1.2.524) is thus driven
+at each step by a fresh copy of its
+initial condition, not merely continued
+from its last state: the workspace's
+identity is re-injected while its
+contents refine. A finite unroll of
+fixed depth R, with gradients
+propagated through all R iterations.
+Source: Paper 043 (Section 3.2).

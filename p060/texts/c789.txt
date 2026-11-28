@@ -1,0 +1,25 @@
+# 1.2.789 — monotone refinement of the iterate
+
+The probing result of Yang et al.
+(Paper 060, Section 5.3): train a
+probe on each iterate to recover the
+task's sufficient statistics — X^T y,
+the gradient component, and w_ols,
+the least-squares solution — and the
+looped transformer's iterates decode
+them steadily better, iteration by
+iteration, while the standard
+transformer's layers decode best near
+the tenth layer and then shift their
+focus to other statistics. An
+iteration, in this evidence, is a
+refinement of one estimate; a layer
+is a stage that hands off. The
+asymmetry is the paper's deepest
+datum about what looping changes, and
+it is the recurrence side of the
+book's depth-axis question: the
+loop's inner states behave as exits
+in training (1.2.785) and as
+refinements in content (Q252, Q277).
+(Paper 060, Chapter 78.)

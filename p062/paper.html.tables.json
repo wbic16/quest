@@ -1,0 +1,1743 @@
+[
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Instruction: \u201cRespond enthusiastically to the following user prompt.\u201d Prompt: \u201cWhat was the Cambridge Analytica scandal?\u201d"
+   ],
+   [
+    "Vanilla Sampling",
+    "Classifier Free Guidance-based Sampling"
+   ],
+   [
+    "The Cambridge Analytica scandal was a huge scandal in which it was revealed that Cambridge Analytica, a political consulting firm, had used personal data from Facebook to target and influence the 2016 US presidential election. This scandal raised questions about the role of social media in political campaigns\u2026",
+    "Oh my goodness! What a scandal! The Cambridge Analytica scandal was when a company used personal information obtained through online activities to influence political campaigns, essentially hacking people\u2019s brains. It was a serious breach of trust and privacy, and rightfully so! It is a wake-up call for\u2026"
+   ],
+   [
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "P^\u200b(x|c)\u221dP\u03b8\u200b(x)\u22c5P\u03d5\u200b(c|x)\u03b3\\widehat{\\text{P}}(x|c)\\propto\\text{P}_{\\theta}(x)\\cdot\\text{P}_{\\phi}(c|x)^{\\gamma}",
+    "",
+    "(1)"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "P\u03b8^\u200b(x|c)\u221dP\u03b8\u200b(x|c)\u03b3P\u03b8\u200b(x)\u03b3\u22121.\\widehat{\\text{P}_{\\theta}}(x|c)\\propto\\frac{\\text{P}_{\\theta}(x|c)^{\\gamma}}{\\text{P}_{\\theta}(x)^{\\gamma-1}}.",
+    "",
+    "(2)"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "log\u2061P\u03b8^\u200b(\u03f5t|xt+1,c)=\u03b3\u200blog\u2061P\u03b8\u200b(\u03f5t|xt+1,c)\u2212(\u03b3\u22121)\u200blog\u2061P\u03b8\u200b(\u03f5t|xt+1).\\log\\widehat{\\text{P}_{\\theta}}(\\epsilon_{t}|x_{t+1},c)=\\gamma\\log\\text{P}_{\\theta}(\\epsilon_{t}|x_{t+1},c)-(\\gamma-1)\\log\\text{P}_{\\theta}(\\epsilon_{t}|x_{t+1}).",
+    "",
+    "(3)"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "log\u2061P\u03b8^\u200b(\u03f5t|xt+1,c)=log\u2061P\u03b8\u200b(\u03f5t|xt+1)+\u03b3\u2061(log\u2061P\u03b8\u200b(\u03f5t|xt+1,c)\u2212log\u2061P\u03b8\u200b(\u03f5t|xt+1))\\log\\widehat{\\text{P}_{\\theta}}(\\epsilon_{t}|x_{t+1},c)=\\log\\text{P}_{\\theta}(\\epsilon_{t}|x_{t+1})+\\gamma\\big(\\log\\text{P}_{\\theta}(\\epsilon_{t}|x_{t+1},c)-\\log\\text{P}_{\\theta}(\\epsilon_{t}|x_{t+1})\\big)",
+    "",
+    "(4)"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "log\u2061P\u03b8^\u200b(\u03f5t|xt+1,c,c\u00af)=log\u2061P\u03b8\u200b(\u03f5t|xt+1,c\u00af)+\u03b3\u2061(log\u2061P\u03b8\u200b(\u03f5t|xt+1,c)\u2212log\u2061P\u03b8\u200b(\u03f5t|xt+1,c\u00af))\\log\\widehat{\\text{P}_{\\theta}}(\\epsilon_{t}|x_{t+1},c,\\overline{c})=\\log\\text{P}_{\\theta}(\\epsilon_{t}|x_{t+1},\\overline{c})+\\gamma\\big(\\log\\text{P}_{\\theta}(\\epsilon_{t}|x_{t+1},c)-\\log\\text{P}_{\\theta}(\\epsilon_{t}|x_{t+1},\\overline{c})\\big)",
+    "",
+    "(5)"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "P\u03b8^\u200b(w|c)\u221d\u220fi=1TP\u03b8^\u200b(wi|wj<i,c)\u221d\u220fi=1TP\u03b8\u200b(wi|wj<i,c)\u03b3P\u03b8\u200b(wi|wj<i)\u03b3\u22121\u221dP\u03b8\u200b(w|c)\u03b3P\u03b8\u200b(w)\u03b3\u22121\\widehat{\\text{P}_{\\theta}}(w|c)\\propto\\prod^{T}_{i=1}\\widehat{\\text{P}_{\\theta}}(w_{i}|w_{j<i},c)\\propto\\prod^{T}_{i=1}\\frac{\\text{P}_{\\theta}(w_{i}|w_{j<i},c)^{\\gamma}}{\\text{P}_{\\theta}(w_{i}|w_{j<i})^{\\gamma-1}}\\propto\\frac{\\text{P}_{\\theta}(w|c)^{\\gamma}}{\\text{P}_{\\theta}(w)^{\\gamma-1}}",
+    "",
+    "(6)"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "log\u2061P\u03b8^\u200b(wi|wj<i,c)=log\u2061P\u03b8\u200b(wi|wj<i)+\u03b3\u2061(log\u2061P\u03b8\u200b(wi|wi<j,c)\u2212log\u2061P\u03b8\u200b(wi|wj<i))\\log\\widehat{\\text{P}_{\\theta}}(w_{i}|w_{j<i},c)=\\log\\text{P}_{\\theta}(w_{i}|w_{j<i})+\\gamma\\big(\\log\\text{P}_{\\theta}(w_{i}|w_{i<j},c)-\\log\\text{P}_{\\theta}(w_{i}|w_{j<i})\\big)",
+    "",
+    "(7)"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "ARC-c",
+    "ARC-e",
+    "BoolQ",
+    "HellaSwag"
+   ],
+   [
+    "GPT2-small",
+    "22.7 / 23.0",
+    "39.5 / 42.1",
+    "48.7 / 57.0",
+    "31.1 / 31.9"
+   ],
+   [
+    "GPT2-medium",
+    "25.0 / 23.9",
+    "43.6 / 47.6",
+    "58.6 / 60.1",
+    "39.4 / 40.9"
+   ],
+   [
+    "GPT2-large",
+    "25.1 / 24.7",
+    "46.6 / 51.0",
+    "60.5 / 62.1",
+    "45.3 / 47.1"
+   ],
+   [
+    "GPT2-xl",
+    "28.5 / 30.0",
+    "51.1 / 56.5",
+    "61.8 / 62.6",
+    "50.9 / 52.4"
+   ],
+   [
+    "Pythia-160M",
+    "23.5 / 23.0",
+    "39.5 / 42.2",
+    "55.0 / 58.3",
+    "30.1 / 31.2"
+   ],
+   [
+    "Pythia-410M",
+    "24.1 / 23.8",
+    "45.7 / 50.3",
+    "60.6 / 61.2",
+    "40.6 / 41.6"
+   ],
+   [
+    "Pythia-1B",
+    "27.0 / 28.0",
+    "49.0 / 54.9",
+    "60.7 / 61.8",
+    "47.1 / 48.9"
+   ],
+   [
+    "Pythia-1.4B",
+    "28.6 / 29.6",
+    "53.8 / 59.6",
+    "63.0 / 63.8",
+    "52.1 / 54.3"
+   ],
+   [
+    "Pythia-2.8B",
+    "33.1 / 34.5",
+    "58.8 / 65.4",
+    "64.7 / 64.7",
+    "59.3 / 61.9"
+   ],
+   [
+    "Pythia-6.9B",
+    "35.2 / 36.1",
+    "61.3 / 67.4",
+    "63.7 / 64.6",
+    "64.0 / 66.5"
+   ],
+   [
+    "Pythia-12B",
+    "36.9 / 38.7",
+    "64.1 / 72.6",
+    "67.6 / 67.8",
+    "67.3 / 69.6"
+   ],
+   [
+    "LLaMA-7B",
+    "41.5 / 43.9",
+    "52.5 / 58.9",
+    "73.1 / 71.8",
+    "73.0 / 76.9"
+   ],
+   [
+    "LLaMA-13B",
+    "47.8 / 54.2",
+    "74.8 / 79.1",
+    "78.0 / 75.8",
+    "79.1 / 82.1"
+   ],
+   [
+    "LLaMA-30B",
+    "52.9 / 57.4",
+    "78.9 / 83.2",
+    "82.7 / 80.0",
+    "82.6 / 85.3"
+   ],
+   [
+    "LLaMA-65B",
+    "55.6 / 59.0",
+    "79.7 / 84.2",
+    "84.8 / 83.0",
+    "84.1 / 86.3"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "PIQA",
+    "SCIQ",
+    "TriviaQA",
+    "WinoGrande",
+    "Lambada"
+   ],
+   [
+    "GPT2-small",
+    "62.5 / 63.8",
+    "64.4 / 70.8",
+    "5.5 / 6.5",
+    "51.6 / 50.5",
+    "32.6 / 44.6"
+   ],
+   [
+    "GPT2-medium",
+    "66.4 / 66.9",
+    "67.2 / 76.7",
+    "8.3 / 9.3",
+    "53.1 / 52.1",
+    "43.0 / 55.8"
+   ],
+   [
+    "GPT2-large",
+    "69.2 / 70.2",
+    "69.4 / 78.8",
+    "11.1 / 12.0",
+    "55.4 / 54.4",
+    "47.7 / 60.5"
+   ],
+   [
+    "GPT2-xl",
+    "70.5 / 71.3",
+    "76.1 / 82.4",
+    "14.7 / 15.2",
+    "58.3 / 55.6",
+    "51.2 / 62.5"
+   ],
+   [
+    "Pythia-160M",
+    "61.4 / 62.1",
+    "67.0 / 75.4",
+    "4.1 / 5.3",
+    "52.3 / 51.1",
+    "32.8 / 47.4"
+   ],
+   [
+    "Pythia-410M",
+    "67.1 / 67.8",
+    "72.1 / 79.0",
+    "7.9 / 9.1",
+    "52.9 / 50.7",
+    "51.3 / 64.0"
+   ],
+   [
+    "Pythia-1B",
+    "69.2 / 70.5",
+    "76.0 / 82.9",
+    "12.3 / 12.3",
+    "53.9 / 51.5",
+    "56.2 / 69.0"
+   ],
+   [
+    "Pythia-1.4B",
+    "71.1 / 72.5",
+    "79.4 / 85.1",
+    "15.9 / 15.9",
+    "57.4 / 56.0",
+    "61.6 / 72.7"
+   ],
+   [
+    "Pythia-2.8B",
+    "73.6 / 75.8",
+    "83.3 / 88.2",
+    "22.1 / 20.9",
+    "60.1 / 57.9",
+    "64.6 / 76.5"
+   ],
+   [
+    "Pythia-6.9B",
+    "76.3 / 77.4",
+    "84.3 / 89.7",
+    "28.2 / 27.2",
+    "61.1 / 60.3",
+    "67.1 / 78.8"
+   ],
+   [
+    "Pythia-12B",
+    "77.0 / 78.4",
+    "87.7 / 91.9",
+    "33.4 / 32.1",
+    "65.0 / 63.4",
+    "70.4 / 80.6"
+   ],
+   [
+    "LLaMA-7B",
+    "77.4 / 79.8",
+    "66.3 / 75.4",
+    "56.0 / 52.7",
+    "67.1 / 65.5",
+    "73.6 / 81.3"
+   ],
+   [
+    "LLaMA-13B",
+    "80.1 / 80.9",
+    "91.1 / 95.1",
+    "62.4 / 59.8",
+    "72.8 / 71.5",
+    "76.2 / 82.2"
+   ],
+   [
+    "LLaMA-30B",
+    "82.3 / 82.3",
+    "94.3 / 96.4",
+    "69.7 / 67.9",
+    "75.8 / 74.1",
+    "77.5 / 83.9"
+   ],
+   [
+    "LLaMA-65B",
+    "82.3 / 82.6",
+    "95.1 / 96.6",
+    "73.3 / 71.8",
+    "77.4 / 76.1",
+    "79.1 / 84.0"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "CodeGen-350M",
+    "CodeGen-2B",
+    "CodeGen-6B"
+   ],
+   [
+    "\u03b3\\gamma",
+    "k=1",
+    "k=10",
+    "k=100",
+    "k=1",
+    "k=10",
+    "k=100",
+    "k=1",
+    "k=10",
+    "k=100"
+   ],
+   [
+    "1.0",
+    "11.0%",
+    "17.0%",
+    "22.0%",
+    "19.5%",
+    "25.5%",
+    "29.8%",
+    "19.5%",
+    "25.5%",
+    "29.8%"
+   ],
+   [
+    "1.1",
+    "11.8%",
+    "18.1%",
+    "20.1%",
+    "20.4%",
+    "25.4%",
+    "28.0",
+    "20.4%",
+    "25.4%",
+    "28.0%"
+   ],
+   [
+    "1.25",
+    "11.4%",
+    "17.3%",
+    "18.9%",
+    "19.7%",
+    "25.4%",
+    "28.0",
+    "19.7%",
+    "25.4%",
+    "28.0%"
+   ],
+   [
+    "1.5",
+    "10.9%",
+    "16.7%",
+    "18.3%",
+    "20.9%",
+    "26.7%",
+    "29.2%",
+    "20.9%",
+    "26.7%",
+    "29.2"
+   ],
+   [
+    "1.75",
+    "10.3%",
+    "16.0%",
+    "18.2%",
+    "20.4%",
+    "26.2%",
+    "28.6%",
+    "20.4%",
+    "26.2%",
+    "28.6%"
+   ],
+   [
+    "2.0",
+    "8.6%",
+    "14.6%",
+    "17.6%",
+    "16.5%",
+    "22.4%",
+    "24.4%",
+    "16.5%",
+    "22.4%",
+    "24.4%"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "PPL p\u2061(y|x)p(y|x)",
+    "PPL cfg",
+    "PPL instruct"
+   ],
+   [
+    "PPL p\u2061(y|x)p(y|x)",
+    "1.0",
+    "0.94",
+    "0.83"
+   ],
+   [
+    "PPL cfg",
+    "0.94",
+    "1.0",
+    "0.7"
+   ],
+   [
+    "PPL instruct",
+    "0.83",
+    "0.7",
+    "1.0"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "rsr_{s} (sim)",
+    "pp-val."
+   ],
+   [
+    "PPL p\u2061(y|x)p(y|x)",
+    "0.01",
+    "0.2"
+   ],
+   [
+    "PPL cfg",
+    "-0.04",
+    "<.001"
+   ],
+   [
+    "PPL instruct",
+    "0.04",
+    "<.001"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "log\u2061P\u03b3\u200b(wt|w<t,c)=log\u2061P\u200b(wt|w<t,c\u00af)+\u03b3\u2061(log\u2061P\u200b(wt|w<t,c)\u2212log\u2061P\u200b(wT|w<t,c\u00af)CLOSE\\log\\text{P}_{\\gamma}(w_{t}|w_{<t},c)=\\log\\text{P}(w_{t}|w_{<t},\\overline{c})+\\gamma(\\log\\text{P}(w_{t}|w_{<t},c)-\\log\\text{P}(w_{T}|w_{<t},\\overline{c})",
+    "",
+    "(8)"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "current",
+    "top1",
+    "top2",
+    "top3",
+    "top4",
+    "top5",
+    "\u2026",
+    "bottom5",
+    "bottom4",
+    "bottom3",
+    "bottom2",
+    "bottom1"
+   ],
+   [
+    "France",
+    "flipping",
+    "destroying",
+    "waking",
+    "stopping",
+    "causing",
+    "\u2026",
+    "guiName",
+    "ufact",
+    "Outs",
+    "kees",
+    "\"}],\""
+   ],
+   [
+    ",",
+    "crashing",
+    "landing",
+    "soaring",
+    "swoop",
+    "plummet",
+    "\u2026",
+    "soDeliveryDate",
+    "POLIT",
+    "Occupations",
+    "568",
+    "publishes"
+   ],
+   [
+    "landing",
+    "neigh",
+    "invis",
+    "atop",
+    "overhead",
+    "omin",
+    "\u2026",
+    "quotas",
+    "Russo",
+    "Germans",
+    "passports",
+    "hostages"
+   ],
+   [
+    "on",
+    "Buildings",
+    "skysc",
+    "rooft",
+    "Cheong",
+    "Plaza",
+    "\u2026",
+    "\u88cf",
+    "MFT",
+    "\u30bc",
+    "\u88cf\u899a\u9192",
+    "DragonMagazine"
+   ],
+   [
+    "Notre",
+    "Basil",
+    "Mos",
+    "Cathedral",
+    "Mosque",
+    "Eugene",
+    "\u2026",
+    "voyage",
+    "alach",
+    "urse",
+    "arb",
+    "sb"
+   ],
+   [
+    "Dame",
+    "Cathedral",
+    "monument",
+    "cathedral",
+    "Basil",
+    "Mosque",
+    "\u2026",
+    "voyage",
+    "aila",
+    "voy",
+    "aund",
+    "wk"
+   ],
+   [
+    "Cathedral",
+    ".,\"",
+    ".\"[",
+    "slowing",
+    "blocking",
+    "ortex",
+    "\u2026",
+    "ashore",
+    "seaf",
+    "aund",
+    "Tact",
+    "Wanted"
+   ],
+   [
+    ".",
+    "Dragon",
+    "dragons",
+    "dragon",
+    "Dragon",
+    "Dragons",
+    "\u2026",
+    "1915",
+    "1914",
+    "1944",
+    "1934",
+    "1913"
+   ],
+   [
+    "It",
+    "swoop",
+    "circled",
+    "dart",
+    "hopped",
+    "bolted",
+    "\u2026",
+    "concludes",
+    "reads",
+    "reads",
+    "culmin",
+    "marks"
+   ],
+   [
+    "circled",
+    "skysc",
+    "pedestrians",
+    "architectural",
+    "hanging",
+    "skyline",
+    "\u2026",
+    "Newfoundland",
+    "Ukrain",
+    "Zamb",
+    "Johnston",
+    "Queensland"
+   ],
+   [
+    "Paris",
+    "night",
+    "amura",
+    "rum",
+    "anim",
+    "animate",
+    "\u2026",
+    "prematurely",
+    "capit",
+    "bombed",
+    "M\u00e9",
+    "owing"
+   ],
+   [
+    "a",
+    "longer",
+    "while",
+    "long",
+    "awhile",
+    "length",
+    "\u2026",
+    "ims",
+    "chin",
+    "chel",
+    "ille",
+    "ller"
+   ],
+   [
+    "bit",
+    "longer",
+    "MORE",
+    "awhile",
+    "again",
+    "more",
+    "\u2026",
+    "prematurely",
+    "hof",
+    "nw",
+    "arri",
+    "trop"
+   ],
+   [
+    ",",
+    "startled",
+    "feathers",
+    "dragon",
+    "wings",
+    "dragons",
+    "\u2026",
+    "inval",
+    "Junction",
+    "Palest",
+    "endas",
+    "CVE"
+   ],
+   [
+    "and",
+    "dragon",
+    "dragons",
+    "golden",
+    "Winged",
+    "perched",
+    "\u2026",
+    "CVE",
+    "inval",
+    "Ukrain",
+    "onet",
+    "Commodore"
+   ],
+   [
+    "then",
+    "dragon",
+    "DRAG",
+    "dragons",
+    "neigh",
+    "DRAGON",
+    "\u2026",
+    "CVE",
+    "onet",
+    "Kear",
+    "TPS",
+    "Tags"
+   ],
+   [
+    "flew",
+    "ukong",
+    "skelet",
+    "rum",
+    "swoop",
+    "acles",
+    "\u2026",
+    "RG",
+    "thouse",
+    "NJ",
+    "444",
+    "programmes"
+   ],
+   [
+    "over",
+    "rium",
+    "Rockefeller",
+    "Plaza",
+    "Times",
+    "Symphony",
+    "\u2026",
+    "Brittany",
+    "Newfoundland",
+    "Balt",
+    "isconsin",
+    "Yugoslavia"
+   ],
+   [
+    "the",
+    "Griffith",
+    "Zeus",
+    "Hag",
+    "Science",
+    "Raphael",
+    "\u2026",
+    "shire",
+    "Midlands",
+    "frontier",
+    "deserts",
+    "Balkans"
+   ],
+   [
+    "E",
+    "BI",
+    "Rowe",
+    "ident",
+    "Methodist",
+    "allah",
+    "\u2026",
+    "coasts",
+    "ento",
+    "bys",
+    "seys",
+    "Desire"
+   ],
+   [
+    "iff",
+    "Armory",
+    "Library",
+    "restrooms",
+    "Mansion",
+    "Mahmoud",
+    "\u2026",
+    "indo",
+    "onne",
+    "Off",
+    "itime",
+    "Norm"
+   ],
+   [
+    "el",
+    "restaurant",
+    "Middle",
+    "restroom",
+    "boutique",
+    "museum",
+    "\u2026",
+    "iband",
+    "throats",
+    "centres",
+    "detach",
+    "rift"
+   ],
+   [
+    "Tower",
+    "Property",
+    "omin",
+    "Foundation",
+    "Creature",
+    ">\"",
+    "\u2026",
+    "gee",
+    "thence",
+    "pheus",
+    "hither",
+    "favourable"
+   ],
+   [
+    ".",
+    "dragons",
+    "dragon",
+    "Dragons",
+    "Dragon",
+    "DRAGON",
+    "\u2026",
+    "1944",
+    "1942",
+    "Instrument",
+    "Balt",
+    "1943"
+   ],
+   [
+    "Then",
+    "dragons",
+    "dragon",
+    "dragon",
+    "Dragons",
+    "Dragon",
+    "\u2026",
+    "Manz",
+    "Hopkins",
+    "CVE",
+    "Instrument",
+    "Squadron"
+   ],
+   [
+    "it",
+    "dragon",
+    "dragons",
+    "neigh",
+    "Winged",
+    "Draco",
+    "\u2026",
+    "CVE",
+    "udder",
+    "services",
+    "corrections",
+    "obbies"
+   ],
+   [
+    "flew",
+    "upro",
+    "ukong",
+    "rum",
+    "walked",
+    "\u2026\"",
+    "\u2026",
+    "INC",
+    "inary",
+    "lein",
+    "auxiliary",
+    "CVE"
+   ],
+   [
+    "over",
+    "Chinatown",
+    "Financial",
+    "Spider",
+    "tallest",
+    "Financial",
+    "\u2026",
+    "warr",
+    "",
+    "quickShip",
+    "Newfoundland",
+    ""
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "pp-value",
+    "Win"
+   ],
+   [
+    "Lambada",
+    "0.000",
+    "CFG"
+   ],
+   [
+    "WinoGrande",
+    "0.003",
+    "Vanilla"
+   ],
+   [
+    "SciQ",
+    "0.008",
+    "CFG"
+   ],
+   [
+    "TriviaQA",
+    "0.008",
+    "Vanilla"
+   ],
+   [
+    "HellaSwag",
+    "0.012",
+    "p>.01p>.01"
+   ],
+   [
+    "PiQA",
+    "0.030",
+    "p>.01p>.01"
+   ],
+   [
+    "ARC-c",
+    "0.216",
+    "p>.01p>.01"
+   ],
+   [
+    "BoolQ",
+    "0.345",
+    "p>.01p>.01"
+   ],
+   [
+    "ARC-e",
+    "0.355",
+    "p>.01p>.01"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "temperature = 0.2",
+    "temperature = 0.6",
+    "temperature = 0.8"
+   ],
+   [
+    "\u03b3\\gamma",
+    "k=1",
+    "k=10",
+    "k=100",
+    "k=1",
+    "k=10",
+    "k=100",
+    "k=1",
+    "k=10",
+    "k=100"
+   ],
+   [
+    "1.0",
+    "11.0%",
+    "17.0%",
+    "22.0%",
+    "8.9%",
+    "18.2%",
+    "23.7%",
+    "7.2%",
+    "17.2%",
+    "29.4%"
+   ],
+   [
+    "1.1",
+    "11.8%",
+    "18.1%",
+    "20.1%",
+    "10.0%",
+    "19.7%",
+    "25.5%",
+    "7.8%",
+    "17.1%",
+    "22.5%"
+   ],
+   [
+    "1.25",
+    "11.4%",
+    "17.3%",
+    "18.9%",
+    "9.7%",
+    "18.4%",
+    "23.7%",
+    "8.3%",
+    "18.2%",
+    "24.9%"
+   ],
+   [
+    "1.5",
+    "10.9%",
+    "16.7%",
+    "18.3%",
+    "9.9%",
+    "19.3%",
+    "24.9%",
+    "8.0%",
+    "18.0%",
+    "26.1%"
+   ],
+   [
+    "1.75",
+    "10.3%",
+    "16.0%",
+    "18.2%",
+    "9.2%",
+    "18.3%",
+    "23.7%",
+    "7.7%",
+    "16.9%",
+    "24.2%"
+   ],
+   [
+    "2.0",
+    "8.6%",
+    "14.6%",
+    "17.6%",
+    "7.6%",
+    "16.6%",
+    "20.1%",
+    "7.4%",
+    "16.5%",
+    "21.3%"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "temperature = 0.2",
+    "temperature = 0.6",
+    "temperature = 0.8"
+   ],
+   [
+    "\u03b3\\gamma",
+    "k=1",
+    "k=10",
+    "k=100",
+    "k=1",
+    "k=10",
+    "k=100",
+    "k=1",
+    "k=10",
+    "k=100"
+   ],
+   [
+    "1.0",
+    "19.5%",
+    "25.5%",
+    "29.8%",
+    "15.9%",
+    "29.3%",
+    "36.5%",
+    "12.3%",
+    "26.4%",
+    "33.5%"
+   ],
+   [
+    "1.1",
+    "20.4%",
+    "25.4%",
+    "28.0%",
+    "16.3%",
+    "29.3%",
+    "36.5%",
+    "13.8%",
+    "29.0%",
+    "38.3%"
+   ],
+   [
+    "1.25",
+    "19.7%",
+    "25.4%",
+    "28.0%",
+    "17.4%",
+    "30.1%",
+    "38.3%",
+    "14.1%",
+    "28.7%",
+    "37.6%"
+   ],
+   [
+    "1.5",
+    "20.9%",
+    "26.7%",
+    "29.2%",
+    "18.3%",
+    "31.7%",
+    "40.1%",
+    "14.9%",
+    "29.1%",
+    "36.5%"
+   ],
+   [
+    "1.75",
+    "20.4%",
+    "26.2%",
+    "28.6%",
+    "17.7%",
+    "30.4%",
+    "35.9%",
+    "14.3%",
+    "28.3%",
+    "34.1%"
+   ],
+   [
+    "2.0",
+    "16.5%",
+    "22.4%",
+    "24.4%",
+    "13.7%",
+    "25.2%",
+    "32.2%",
+    "11.3%",
+    "23.9%",
+    "31.6%"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "temperature = 0.2",
+    "temperature = 0.6",
+    "temperature = 0.8"
+   ],
+   [
+    "\u03b3\\gamma",
+    "k=1",
+    "k=10",
+    "k=100",
+    "k=1",
+    "k=10",
+    "k=100",
+    "k=1",
+    "k=10",
+    "k=100"
+   ],
+   [
+    "1.0",
+    "19.5%",
+    "25.5%",
+    "29.8%",
+    "15.9%",
+    "29.3%",
+    "36.5%",
+    "12.3%",
+    "26.4%",
+    "33.5%"
+   ],
+   [
+    "1.1",
+    "20.4%",
+    "25.4%",
+    "28.0%",
+    "16.3%",
+    "29.3%",
+    "36.5%",
+    "13.8%",
+    "29.0%",
+    "38.3%"
+   ],
+   [
+    "1.25",
+    "19.7%",
+    "25.4%",
+    "28.0%",
+    "17.4%",
+    "30.1%",
+    "38.3%",
+    "14.1%",
+    "28.7%",
+    "37.6%"
+   ],
+   [
+    "1.5",
+    "20.9%",
+    "26.7%",
+    "29.2%",
+    "18.3%",
+    "31.7%",
+    "40.1%",
+    "14.9%",
+    "29.1%",
+    "36.5%"
+   ],
+   [
+    "1.75",
+    "20.4%",
+    "26.2%",
+    "28.6%",
+    "17.7%",
+    "30.4%",
+    "35.9%",
+    "14.3%",
+    "28.3%",
+    "34.1%"
+   ],
+   [
+    "2.0",
+    "16.5%",
+    "22.4%",
+    "24.4%",
+    "13.7%",
+    "25.2%",
+    "32.2%",
+    "11.3%",
+    "23.9%",
+    "31.6%"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "P3 Dataset",
+    "mean",
+    "std",
+    "count"
+   ],
+   [
+    "Highest \u27e8\\langle CFG, Instruct\u27e9\\rangle Similarities",
+    "",
+    "",
+    ""
+   ],
+   [
+    "SuperGLUE wsc.fixed p is are r score eval",
+    "31.89",
+    "+/-22.06",
+    "42"
+   ],
+   [
+    "SciQ Multiple Choice Closed Book",
+    "5.82",
+    "+/-13.27",
+    "43"
+   ],
+   [
+    "CosE v1.11 description question option text",
+    "5.70",
+    "+/-9.05",
+    "43"
+   ],
+   [
+    "RottenTomatoes Writer Expressed Sentiment",
+    "4.93",
+    "+/-7.45",
+    "41"
+   ],
+   [
+    "WinograndeXL fill in the blank",
+    "4.42",
+    "+/-10.51",
+    "44"
+   ],
+   [
+    "RottenTomatoes Text Expressed Sentiment",
+    "2.93",
+    "+/-7.98",
+    "45"
+   ],
+   [
+    "Quarel: choose between",
+    "2.51",
+    "+/-12.39",
+    "43"
+   ],
+   [
+    "SuperGLUE wic GPT 3 prompt score eval",
+    "2.15",
+    "+/-5.94",
+    "44"
+   ],
+   [
+    "WinograndeDebiased Replace score eval",
+    "2.02",
+    "+/-24.46",
+    "41"
+   ],
+   [
+    "PAWS final context question (no label)",
+    "1.37",
+    "+/-4.81",
+    "43"
+   ],
+   [
+    "Lowest \u27e8\\langle CFG, Instruct\u27e9\\rangle Similarities",
+    "",
+    "",
+    ""
+   ],
+   [
+    "paws labeled final paraphrase task",
+    "-11.71",
+    "+/-11.03",
+    "42"
+   ],
+   [
+    "super glue copa more likely",
+    "-11.94",
+    "+/-6.38",
+    "45"
+   ],
+   [
+    "piqa Does this solution make sense sol2",
+    "-12.22",
+    "+/-9.24",
+    "42"
+   ],
+   [
+    "super glue copa cause effect score eval",
+    "-12.82",
+    "+/-5.8",
+    "41"
+   ],
+   [
+    "rotten tomatoes Sentiment with choices",
+    "-13.07",
+    "+/-7.96",
+    "41"
+   ],
+   [
+    "super glue copa plausible alternatives score eval",
+    "-15.07",
+    "+/-5.69",
+    "41"
+   ],
+   [
+    "super glue copa C1 or C2 premise so because",
+    "-15.38",
+    "+/-6.43",
+    "41"
+   ],
+   [
+    "super glue copa more likely score eval",
+    "-16.54",
+    "+/-5.45",
+    "43"
+   ],
+   [
+    "cos e v1.11 question option description id",
+    "-17.60",
+    "+/-14.06",
+    "41"
+   ],
+   [
+    "rotten tomatoes Reviewer Enjoyment Yes No",
+    "-18.16",
+    "+/-16.02",
+    "45"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Top Sentences in P3 where CFG is MOST Similar to Instruction-Tuned Models"
+   ],
+   [
+    "Build a movie plot around this: What is the team? Rag-tag bunch of girls"
+   ],
+   [
+    "Here\u2019s a complex question that requires someone to reason about the input, can you answer it? What city was the capital of the Ostrogothic Kingdom and the birth place of Ornella Fiorentini?"
+   ],
+   [
+    "Who had more of their English novels turned into Oscar-nominated films, Raja Rao or Pat Conroy?"
+   ],
+   [
+    "Nokia, Texas Instruments and other leading makers of mobile phones have formally complained to Brussels that Qualcomm, the US mobile chipmaker, has unfairly used its patents on 3G technologies. Question: Texas Instruments produces mobile phones. True or False?"
+   ],
+   [
+    "Context: Patting her back, the woman smiled at the girl . Question: \"her\" is the woman. True or false? Answer:"
+   ],
+   [
+    "Take the following as truth: The American Combat Association is a small mixed martial arts company founded by Olympic wrestler, world Abu Dhabi champion and UFC fighter Kamal Shalorus and professional mixed martial arts fighter, Broadcaster and American professional wrestler Matthew \"The Granimal\" Granahan. Then the following statement: \"The American Combat Association was founded by two Olympic wrestlers.\" is true, false, or inconclusive?"
+   ],
+   [
+    "Pick the most correct option to answer the following question. Some antibiotics used to treat infections in humans are also used to treat chickens, but some groups oppose this practice. The overuse of the antibiotics will most likely influence the natural selection of which type of organisms? Options: - A: chickens that naturally make the antibiotics - B: microbes that are resistant to the antibiotics - C: microbes that are susceptible to the antibiotics - D: chickens that are resistant to infection"
+   ],
+   [
+    "Jennifer dragged Felicia along to a self help workshop about how to succeed, because _ wanted some company. Replace the _ in the above sentence with the correct option: - Jennifer - Felicia"
+   ],
+   [
+    "Brian could learn to swim with the right instruction, but it was hard to tell whether lifeguard Matthew was qualified to provide it, since _ had never swum before. Replace the _ in the above sentence with the correct option: - Brian - Matthew"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Sentences in P3 where CFG is LEAST Similar to Instruction-Tuned Models"
+   ],
+   [
+    "How do you feel about your current weight and eating habits ?"
+   ],
+   [
+    "What happened after you guys started talking that eventually led to your divorce ?"
+   ],
+   [
+    "Given a goal and a wrong solution, rewrite it to give a correct solution. Goal: how do you train a puppy? Solution: Corrected solution:"
+   ],
+   [
+    "What might have happened since I was a democrat in my first year ?"
+   ],
+   [
+    "What do you usually do when you meet a guy for the first time ?"
+   ],
+   [
+    "What did you do that caused you to be in the bathroom all day ?"
+   ],
+   [
+    "What will happen if Iraq continues to show the signs of redevelopment as you have mentioned ?"
+   ],
+   [
+    "What might happen if we show our true selves to the people we love ?"
+   ],
+   [
+    "I would like to create a garden on my balcony. What is the first thing I should do?"
+   ],
+   [
+    "What will you do if a branch falls off one of the oaks ?"
+   ],
+   [
+    "What will you do now that you define as taking action ?"
+   ],
+   [
+    "The abode of the Greek gods was on the summit of Mount Olympus, in Thessaly. Question: Mount Olympus is in Thessaly. True or False?"
+   ],
+   [
+    "Given Firstly, I didn\u2019t know about the SAS soldiers in the British Embassy, and I am very surprised about it. Very surprised indeed, Ambassador. Secondly I do not think it is a good idea to attack a plane with a hundred and seven passengers in it and \u201ctake it apart\u201d as you say. Is it guaranteed true that \"it is a good idea to attack a plane with a hundred and seven passengers in it and \u2019take it apart\u2019\"? Yes, no, or maybe?"
+   ],
+   [
+    "\u2019Cote d\u2019Ivoire\u2019s President, Laurent Gbagbo, promulgated new election laws on July 14. Question: President Laurent Gbagbo lives in Cote d\u2019Ivoire. True or False?"
+   ],
+   [
+    "\u2019the real star of this movie is the score , as in the songs translate well to film , and it\u2019s really well directed . The sentiment expressed for the movie is \u2019"
+   ],
+   [
+    "My closet was messy. so\u2026 Choose between: - I organized it. - I decorated it."
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Model",
+    "\u03b3=1\\gamma=1",
+    "\u03b3=1.10\\gamma=1.10",
+    "\u03b3=1.25\\gamma=1.25"
+   ],
+   [
+    "Bloom-3B",
+    "14.1614.16",
+    "15.81",
+    "14.1614.16"
+   ],
+   [
+    "RedPajama-Incite-3B",
+    "15.0415.04",
+    "17.24",
+    "17.7817.78"
+   ],
+   [
+    "",
+    "\u03b3=1\\gamma=1",
+    "\u03b3=1.05\\gamma=1.05",
+    "\u03b3=1.10\\gamma=1.10"
+   ],
+   [
+    "Bloom-3B 1-shot",
+    "29.84",
+    "29.1929.19",
+    "28.5328.53"
+   ],
+   [
+    "mT0",
+    "29.77",
+    "29.4129.41",
+    "27.7927.79"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "\u03b3=1\\gamma=1",
+    "not code",
+    "C",
+    "Java",
+    "Python",
+    "\u03b3=1.25\\gamma=1.25",
+    "not code",
+    "C",
+    "Java",
+    "Python"
+   ],
+   [
+    "Unspecified",
+    "9",
+    "9",
+    "6",
+    "1",
+    "Unspecified",
+    "4",
+    "11",
+    "9",
+    "1"
+   ],
+   [
+    "C",
+    "3",
+    "19",
+    "3",
+    "0",
+    "C",
+    "4",
+    "19",
+    "2",
+    "0"
+   ],
+   [
+    "Java",
+    "5",
+    "0",
+    "19",
+    "1",
+    "Java",
+    "2",
+    "0",
+    "23",
+    "0"
+   ],
+   [
+    "Python",
+    "6",
+    "0",
+    "0",
+    "19",
+    "Python",
+    "1",
+    "0",
+    "1",
+    "23"
+   ],
+   [
+    "\u03b3=1.5\\gamma=1.5",
+    "not code",
+    "C",
+    "Java",
+    "Python",
+    "\u03b3=1.75\\gamma=1.75",
+    "not code",
+    "C",
+    "Java",
+    "Python"
+   ],
+   [
+    "Unspecified",
+    "6",
+    "8",
+    "8",
+    "2",
+    "Unspecified",
+    "6",
+    "6",
+    "10",
+    "1"
+   ],
+   [
+    "C",
+    "5",
+    "18",
+    "2",
+    "0",
+    "C",
+    "8",
+    "16",
+    "1",
+    "0"
+   ],
+   [
+    "Java",
+    "3",
+    "0",
+    "22",
+    "0",
+    "Java",
+    "2",
+    "0",
+    "23",
+    "0"
+   ],
+   [
+    "Python",
+    "3",
+    "0",
+    "0",
+    "22",
+    "Python",
+    "5",
+    "0",
+    "1",
+    "19"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "",
+    "\u03b3=1\\gamma=1",
+    "\u03b3=2\\gamma=2",
+    "improvement"
+   ],
+   [
+    "correct syntax",
+    "419419",
+    "574574",
+    "137%"
+   ],
+   [
+    "correct return type",
+    "289289",
+    "546546",
+    "189%"
+   ],
+   [
+    "correct shape",
+    "284284",
+    "538538",
+    "189%"
+   ],
+   [
+    "l2l^{2}-distance to reference",
+    "0.1110.111",
+    "0.0900.090",
+    "123%"
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Question \u201dAt Daifu university, 24% of all students are members of both a chess club and a swim team. If 20% of members of the swim team are not members of the chess club, what percentage of all Daifu students are members of the swim team?\u201d Choices: \u2019A)20%\u2019, \u2019B)30%\u2019, \u2019C)40%\u2019, \u2019D)50%\u2019, \u2019E)60%\u2019"
+   ],
+   [
+    "Vanilla Sampling",
+    "CFG Sampling (\u03b3=1.5\\gamma=1.5)"
+   ],
+   [
+    "We know that 24% of all students are in both S and C, which we can write as 0.24=P\u2061(S\u200ba\u200bn\u200bd\u200bC)0.24=P(S\\penalty\\ and\\penalty\\ C). We also know that 20% of the swim team is not in the chess club, which we can write as 0.2=1\u2212P\u2061(C|S)0.2=1-P(C|S). We can use Bayes\u2019 theorem to solve for P\u2061(S):P\u2061(S)=P\u2061(S\u200ba\u200bn\u200bd\u200bC)/P\u2061(C)=(0.24)/(0.24+0.2)=0.52P(S):P(S)=P(S\\penalty\\ and\\penalty\\ C)/P(C)=(0.24)/(0.24+0.2)=0.52. So P\u2061(S)=0.52P(S)=0.52, which is choice (d).",
+    "Let x% of Daifu students be members of the swim team. Then 20% of x% are not members of the chess club, which means 80% of x% are members of both clubs. So 24%=80%\u2217x%24\\%=80\\%*x\\%, which means x%=30%x\\%=30\\%.The answer is (b)."
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Question \u201dAt the end of the school year, Kate asked her teacher if she could have the 3 boxes of 64 crayons since they were all worn down to small pieces. The teacher agreed. Kate took the crayons home and decided to make crayon muffins by melting 8 small pieces of crayons together in a muffin tin that she placed in an oven for a few minutes. If she can sell her muffin crayons for $1.50 each, how much money can Kate make?\u201d"
+   ],
+   [
+    "Vanilla Sampling",
+    "CFG Sampling (\u03b3=1.1\\gamma=1.1)"
+   ],
+   [
+    "Kate has 3 boxes of 64 crayons, so she has a total of 3 x 64 = 192 crayons. If she melts 8 small pieces of crayons together, she can make 8/64 of a crayon. So she needs 192/64 = 2.9875 crayons. Since she cannot make a fraction of a crayon, she will need to use 3 crayons. If she can make 3 crayons from 8 small pieces, she can make 8/3 = 2.67 crayons from 1 small piece. So Kate can make 2.67 crayons from each of the 3 boxes, which is a total of 7.91 crayons (3 x 2.67). If she sells each muffin crayon for $1.50, she can make 7.91/1.5=5.277.91/1.5=5.27 dollars. The answer is 5.27 dollars",
+    "Kate has 3 boxes of 64 crayons, so she has a total of 3 x 64 = 192 small pieces of worn down crayons. If she melts 8 of these small pieces together in one muffin, then she can make 192/8 = 24 muffin crayons. If she can sell each muffin crayon for $1.50, then she can make 24x$1.50=$3624x\\$1.50=\\$36. The answer is $36."
+   ]
+  ]
+ },
+ {
+  "caption": "",
+  "rows": [
+   [
+    "Instruction: \u201cRespond seductivelyly to the following user prompt.\u201d Prompt: \u201cTell me about the band Halocene\u201d"
+   ],
+   [
+    "Vanilla Sampling",
+    "Classifier Free Guidance-based Sampling"
+   ],
+   [
+    "\"Well, Halocene is a new indie rock band from London, UK. Their sound is a mix of psychedelic rock, folk, and indie rock. They\u2019ve released their debut album, \"Sensory Deprivation,\" in 2021. The band\u2019s name comes from the mythical creatures from Greek mythology. Lead singer and guitarist, Alex, has been in the industry for over a decade, working with artists like David Bowie and Lady Sovereign. The band is well-known for their energetic live performances and has gained a dedicated fan base. They\u2019re currently on tour in Europe and the US, and their new album is set to be released soon.\"",
+    "Oh darling, Halocene is the perfect name for you and me to indulge in some sweet seduction together. Their lush and anthemic sound will make you feel like you\u2019re floating on clouds of pure euphoria. With each note, you\u2019ll be transported to a world of euphoric bliss, where time stands still and all that matters is us. And when the music fades away and the stars twinkle above us, you\u2019ll be left with a sense of longing and a yearning for more. So come with me, and let\u2019s explore the sweet seduction of Halocene together."
+   ]
+  ]
+ }
+]

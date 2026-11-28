@@ -1,0 +1,34 @@
+# 1.2.917 — the faithful depth sample
+
+The defect Parcae finds in the sampler
+it inherits, and its repair. The
+inherited algorithm (Geiping et al.'s,
+itself from Schwarzschild et al.)
+holds the backward window fixed at
+k = μ_bwd by drawing the forward count
+from the reduced mean, n ~ Λ(μ_rec −
+μ_bwd), and setting T = n + k — so the
+depths training actually visits form a
+shifted, compressed image of the named
+law, the constriction worsening as
+μ_rec approaches μ_bwd, and the range
+of recurrence seen in training narrower
+than the range the law promises. The
+correction draws the total first,
+T ~ Λ(μ_rec), and lets the truncation
+fall where it lands: n = max(T −
+μ_bwd, 0) steps without gradients,
+k = min(T, μ_bwd) with. At the trained
+depth the two samplers are
+indistinguishable; away from it — at
+test depths of 4, 16, 64 — the faithful
+sample tracks full backpropagation's
+validation loss and the inherited one
+does not. Filed as its own device, a
+correction to a held paper's algorithm:
+the held scrolls state the regime
+(1.2.648) and the law (1.2.649), not
+this construction. The work applies
+the same change to its baselines
+before comparing against them. (Paper
+079, Chapter 97.)

@@ -1,0 +1,50 @@
+[PASS] tables-count paper.html.tables.json 3 == 10: table 3: 10 rows == 10
+[PASS] tables-count paper.html.tables.json 4 == 6: table 4: 6 rows == 6
+[PASS] tables-count paper.html.tables.json 5 == 10: table 5: 10 rows == 10
+[PASS] tables-contains paper.html.tables.json 4 79.1: table 4 contains the literal
+[PASS] tables-contains paper.html.tables.json 3 94.0: table 3 contains the literal
+[PASS] tables-contains paper.html.tables.json 3 58.9: table 3 contains the literal
+[PASS] tables-contains paper.html.tables.json 4 40,938: table 4 contains the literal
+[PASS] tables-contains paper.html.tables.json 5 43,972: table 5 contains the literal
+[PASS] tables-contains paper.html.tables.json 5 12,282: table 5 contains the literal
+[PASS] arith 9248 + 1267 + 1767 == 12282 tol 0: 9248 + 1267 + 1767 = 12282
+[PASS] arith 40938 + 1267 + 1767 == 43972 tol 0: 40938 + 1267 + 1767 = 43972
+[PASS] arith 43972 - 12282 == 31690 tol 0: 43972 - 12282 = 31690
+[PASS] arith 1267 + 1767 == 3034 tol 0: 1267 + 1767 = 3034
+[PASS] arith 2 * 38000 == 76000 tol 0: 2 * 38000 = 76000
+[PASS] arith 77000 - 76000 == 1000 tol 0: 77000 - 76000 = 1000
+[PASS] arith 1200 + 122 == 1322 tol 0: 1200 + 122 = 1322
+[PASS] arith 1332 - 1322 == 10 tol 0: 1332 - 1322 = 10
+[PASS] arith 400 + 100 == 500 tol 0: 400 + 100 = 500
+[PASS] arith 5000 + 1000 == 6000 tol 0: 5000 + 1000 = 6000
+[PASS] arith 53000 - 6000 == 47000 tol 0: 53000 - 6000 = 47000
+[PASS] arith 94.0 - 79.1 == 14.9 tol 0.001: 94 - 79.1 = 14.900000000000006
+[PASS] arith 94.0 - 59.4 == 34.6 tol 0.001: 94 - 59.4 = 34.6
+[PASS] arith 97.5 + 96.7 + 96.7 + 97.5 == 388.4 tol 0.001: 97.5 + 96.7 + 96.7 + 97.5 = 388.4
+[PASS] ratio 388.4 / 4 == 97.1 tol 0.001: 388.4 / 4 = 97.1
+[PASS] arith 38.3 - 10.0 == 28.3 tol 0.001: 38.3 - 10 = 28.299999999999997
+[PASS] arith 51.7 - 37.5 == 14.2 tol 0.001: 51.7 - 37.5 = 14.200000000000003
+[PASS] arith 50.8 - 45.8 == 5.0 tol 0.001: 50.8 - 45.8 = 5
+[PASS] arith 61.7 - 40.0 == 21.7 tol 0.001: 61.7 - 40 = 21.700000000000003
+[PASS] arith 50.8 - 36.7 == 14.1 tol 0.001: 50.8 - 36.7 = 14.099999999999994
+[PASS] arith 49.2 - 46.7 == 2.5 tol 0.001: 49.2 - 46.7 = 2.5
+[PASS] arith 98.3 - 96.7 == 1.6 tol 0.001: 98.3 - 96.7 = 1.5999999999999943
+[PASS] arith 96.7 - 95.8 == 0.9 tol 0.001: 96.7 - 95.8 = 0.9000000000000057
+[PASS] arith 97.5 - 96.7 == 0.8 tol 0.001: 97.5 - 96.7 = 0.7999999999999972
+[PASS] present paper.txt over 118K training instances: found in paper.txt
+[PASS] present paper.txt 77k questions (i.e., 38k twins): found in paper.txt
+[PASS] present paper.txt 68% of the questions (53k) were deemed valid: found in paper.txt
+[PASS] present paper.txt 6k instances (5k for training and 1k for validation): found in paper.txt
+[PASS] present paper.txt We discard the 6k instances: found in paper.txt
+[PASS] present paper.txt 31k problems that are filtered out: found in paper.txt
+[PASS] present paper.txt about 1/3 of questions are not twins: found in paper.txt
+[PASS] present paper.txt majority vote of three crowd workers: found in paper.txt
+[PASS] present paper.txt creativity from constraints: found in paper.txt
+[PASS] present paper.txt first work to report human performance on the DPR: found in paper.txt
+[PASS] present paper.txt leave it as a future research question: found in paper.txt
+[PASS] present paper.txt word overlap between a pair of twins: found in paper.txt
+[PASS] present paper.txt minimum qualification in AMT: found in paper.txt
+[PASS] present paper.txt per twin sentences: found in paper.txt
+[PASS] present paper.txt workers were paid $0.03: found in paper.txt
+
+48 checks: 48 PASS, 0 TENSION, 0 FAIL

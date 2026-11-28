@@ -1,0 +1,30 @@
+# 1.2.743 — cross-step revision
+
+The faithfulness evidence of Section
+7.2, on a thousand ambiguous Quora
+question pairs: a linear probe reads
+each step's own answer reliably from
+that step's late layers, but a probe
+on the preceding step's
+representation does not reliably
+predict the next step's decision —
+and the step-to-step agreement matrix
+shows the decisions genuinely moving,
+A[3,4] = 361 of 1000 between the last
+two trained steps. The claim built on
+it: the latent trajectory is the
+causal path to the answer, and text
+decoded from an intermediate state is
+an instrumented readout of that path,
+not a rationalization composed after
+a decision already taken — the
+contrast drawn against a Qwen3-4B-
+Thinking probe that predicts the
+eventual answer at 0.99 ROC AUC
+before the reasoning runs. Filed as
+the work's evidence, with its
+observational shape recorded at
+73.1.4: the latent process cannot be
+intervened on, so mediation is
+inferred from disagreement, not
+measured by manipulation.

@@ -1,0 +1,25 @@
+Concept: the dual KV cache. Paper 039's
+mechanism for keeping two contexts alive
+in one decoding run: alongside the main
+key-value cache (1.3.36), which follows
+ordinary autoregressive decoding, the
+method maintains a contrastive cache of
+the same size, encoding the weakened
+context from which the reference
+distribution is read. The contrastive
+cache is updated by its own rule (the
+paper's Eq. 15): at each step inside the
+reasoning region, if the token just
+generated was a high-confidence token,
+the placeholder is written into the
+contrastive cache in its place; otherwise
+the real token is written. The main
+trajectory is therefore never disturbed
+by the substitutions, and the contrastive
+logits are produced from the cache at
+the logit level, with — the paper states
+— no extra attention passes or model
+evaluations beyond the second cache's
+storage. The cost of the reference is
+one cache, not one model. Source: Paper
+039 (Sections 2.5-2.6).

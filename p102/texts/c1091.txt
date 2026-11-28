@@ -1,0 +1,37 @@
+Concept: the spectral
+decomposition — Paper 100's
+Theorem 1.6 (Theorem 3.3, §3.1),
+the engine of the comparison
+proof. Assume ♠. Let π be a
+Casselman-Wallach representation
+of G and P = LN a parabolic. Then
+π carries a decreasing filtration
+by closed P-subrepresentations
+whose successive quotients are the
+N-spectral components of π: the
+open-orbit layer is the
+Casselman-Jacquet completion
+itself, π₀/π₁ ≃ CJ^∞_N(π), and
+each non-open layer is a Schwartz
+induction from an open P-orbit in
+the dual of N, π_k/π_{k+1} ≃
+S-Ind(Ψ_φ(π)) for the twisted
+Jacquet data at that orbit. In its
+exact-sequence form: 0 → 𝒮(N̂ ∖
+{0})·π → π → CJ^∞_N(π) → 0, where
+the kernel is the part of π
+supported on the non-zero
+spectrum. The homology of the
+non-open part vanishes (Lemma 3.5,
+with Lemma 5.1 imported from
+[WZ25]: H_i(𝔫, I_ℓ(σ)) = 0 for ℓ ≠
+0) — which is why the comparison
+conjecture reduces to the
+completion: everything in π that
+the nilradical's homology can see
+already lives in CJ^∞(π). The
+filtration is canonical, and §3.6
+marks its boundary: without
+nuclearity the sequence can fail
+(1.2.1098). Source: Paper 100. NEW
+in Paper 100.

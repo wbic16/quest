@@ -1,0 +1,83 @@
+# 73.3.1 — References and imports
+
+Rui-Jie Zhu, Zixuan Wang, Kai Hua,
+Tianyu Zhang, Ziniu Li, Haoran Que,
+Boyi Wei, Zixin Wen, Fan Yin, He
+Xing, Lu Li, Jiajun Shi, Kaijing Ma,
+Shanda Li, Taylor Kergan, Andrew
+Smith, Xingwei Qu, Mude Hui, Bohong
+Wu, Qiyang Min, Hongzhi Huang, Xun
+Zhou, Wei Ye, Jiaheng Liu, Jian Yang,
+Yunfeng Shi, Chenghua Lin, Enduo
+Zhao, Tianle Cai, Ge Zhang, Wenhao
+Huang, Yoshua Bengio and Jason
+Eshraghian, 'Scaling Latent Reasoning
+via Looped Language Models',
+arXiv:2510.25741v1 [cs.CL], 29 October
+2025 — the held text, read entire,
+references and appendices included:
+the arXiv HTML rendering (769,578
+bytes, sha256 55c09b16…). The queue
+record that sent the walk here: rank
+19 of the reference frontier, the
+latent-reasoning chapters' own
+citation — the work cites Huginn's
+paper (Chapter 66) as its nearest
+kin and is cited in turn by the
+chapters that follow it in the
+queue. Imports the filing leans on:
+materialized parameters (1.2.658),
+whose third-axis claim this work's
+scaling laws (1.2.734) instrument;
+the log-normal Poisson prior
+(1.2.649), the held default the
+uniform prior (1.2.735) is filed
+against; the convergence exit
+(1.2.653) and the speculative
+verifier (1.2.656), Chapter 66's
+devices, met again at 73.2.2;
+exit-probability weighting (1.2.640),
+Chapter 65's gate-training shape;
+the reference-answer judge (1.2.716),
+Chapter 71's crossing, the standard
+this chapter's candidates were
+weighed against; the scaling-law
+foundation (1.3.281), laid at Study
+S015; and the J crossing condition
+(62.2.2, restated 68.2.2). The
+filing's frontier: of the work's
+ninety-five references — ninety-four
+distinct works, the ARC paper
+standing twice, at [83] and [90] —
+fifteen touch the walk's queue at
+fourteen distinct ranks: Huginn at
+rank 13 (filed, Chapter 66), the
+Qwen3 technical report at rank 17
+(filed, Chapter 71), OlympiadBench
+at rank 21, AIME 2024 at rank 22,
+EvalPlus at rank 30, HumanEval at
+rank 34, MBPP at rank 35, GSM8K at
+rank 36, MMLU at rank 37, PiQA at
+rank 38, WinoGrande at rank 39, the
+Universal Transformer at rank 40,
+HellaSwag at rank 41 and ARC at rank
+42; the remaining eighty are new to
+the frontier. The classification was
+computed by the house pre-processor
+and hand-verified at its probable
+tier: the tool's two surname-and-
+title matches to rank 17 are false —
+the Qwen2 and Gemma 3 reports, whose
+formulaic titles collide with the
+Qwen3 report's — while the true
+Qwen3 report, reference [3], was
+missed by the tool because the queue
+record carries no identifier for it;
+and the tool's probable match of the
+evaluation-harness paper to rank 29
+was rejected on inspection, that
+rank's work being a different
+framework paper. WinoGrande's match
+to rank 39, flagged probable because
+the tool read a year from its arXiv
+identifier, is true.

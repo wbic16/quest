@@ -1,0 +1,25 @@
+Concept: shared-KV gated sliding-window
+attention (G-SWA). The memory mechanism
+of the parallel loop Transformer
+(1.2.576): the first loop's keys and
+values are computed once, frozen, and
+shared with every later loop, so the
+total KV cache (1.3.36) stays O(L*S*d)
+however many loops run. At each later
+loop, attention is a gated fusion of
+two outputs (the paper's Equation 1): a
+global branch attending over the frozen
+first-loop cache, and a local branch of
+sliding-window attention (width w = 64)
+over the current loop's own keys and
+values, mixed per head by a gate
+g = sigmoid(f_gate(RMSNorm(h))) — the
+gate measured well above 0.5 at every
+loop, so the frozen cache carries most
+of the weight. Its shadow: what loop 1
+did not represent, no later loop can
+attend to globally; the quality of the
+first loop's states caps every later
+loop's information (the paper's
+Section 5). Source: Paper 042 (Sections
+2.2, 4.2).

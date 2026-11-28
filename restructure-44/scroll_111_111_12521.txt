@@ -1,0 +1,20 @@
+Concept: the work activity — SciNet's
+second level of aggregation: 140
+activities grouping the 7,262 tasks into
+kinds of work that recur across the
+taxonomy (WORK_ACTIVITIES.md). Each task
+is assigned to one activity
+(task_activity_assignments.csv); a task
+statement appearing in several subfields
+is averaged over those first, so each
+assigned task counts once. Every
+descriptive score of the dimension layer
+(1.2.518), the RL index (1.2.519) and the
+AI-completion Elo (1.2.520) is averaged
+per activity the same way. Where the
+taxonomy (1.2.510) organizes by who does
+the work — domain, field, subfield — the
+activities organize by what the work is,
+across all of science at once. Source:
+Paper 037 (WORK_ACTIVITIES.md;
+TASK_DIMENSIONS.md).

@@ -1,0 +1,44 @@
+# 68.1.2 — State machines
+
+(M1) THE STEP-SUPERVISED LOOP MACHINE
+(stated by the work, its Section 4.2).
+States: the carried embedding after t
+applications of the single decoder
+block, the original input's embedding
+re-injected at every application
+(1.2.680); and, over the dataset, the
+same block at every depth the mixed
+lengths contain. Transitions: APPLY —
+the block runs once more on the carried
+state plus the input; GRADE — at exactly
+one state per example, the one the
+task's step law numbers T_i, the decoded
+output is compared to the final answer
+and the loss is taken; all other states
+pass ungraded. The gap named for the
+machine: no intermediate state is ever
+marked wrong, so the machine has no
+failure state for its middle — the steps
+it invents are answerable only at the
+end, which is the design, and the risk
+(Q236).
+
+(M2) THE ADAPTIVE-HALTING MACHINE
+(stated by the work, its Section 4.3).
+States: a run in progress at step t,
+with the decoded outputs and their
+confidences for every step so far.
+Transitions: RUN — apply the block
+again; READ — decode the current output
+and score its confidence; HALT (oracle)
+— stop at the step the task's law T(n)
+names, supplied from outside the run
+(1.2.677); HALT (maximum confidence) —
+at the cap T_max, keep the step whose
+decoded output the model scored most
+confident (1.2.678). The gap named for
+the machine: the confidence rule has no
+state for 'no step was right' — it
+returns the best of what ran, right or
+wrong, and nothing in the run marks the
+difference (Q234).

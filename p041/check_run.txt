@@ -1,0 +1,16 @@
+open-loop total: computed 167 vs printed 167 -> OK
+table1 bugs: computed 80 vs printed 80 -> OK
+table1 row1 sum: computed 86 vs printed 87 -> DIFF -1
+table1 row2 sum: computed 67 vs printed 67 -> OK
+table1 row3 sum: computed 46 vs printed 45 -> DIFF +1
+table1 row4 sum: computed 73 vs printed 74 -> DIFF -1
+table1 row5 sum: computed 58 vs printed 57 -> DIFF +1
+table1 setup col: computed 67 vs printed 67 -> OK
+table1 triage col: computed 194 vs printed 195 -> DIFF -1
+table1 writeup col: computed 69 vs printed 68 -> DIFF +1
+table1 total col: computed 330 vs printed 330 -> OK
+table1 total row: computed 330 vs printed 330 -> OK
+appendix decomposition: computed 349 vs printed 349 -> OK
+postgres depth-26 projection: 105.6 GB (blog says ~100 GB)
+lean4 index rows: 25 Counter({'fixed': 13, 'open': 11, 'reported by others': 1})
+FAILS: 6

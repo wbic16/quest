@@ -1,0 +1,32 @@
+# 1.2.779 — compatible degradations
+
+The condition autoguidance (1.2.776)
+stands on: the guiding twin's
+degradations must be of the same
+kind as the main model's own. The
+paper proves the shape of the
+condition with synthetic corruptions
+of a trained model. Matched pairs
+undo the damage: a main model
+corrupted by 5% post-hoc dropout
+(FID 4.98) guided by a twin corrupted
+by 10% (FID 15.00) recovers to 2.55,
+the uncorrupted base model's 2.56;
+matched input-noise corruptions
+recover to 2.56 exactly.
+Mismatched pairs — one model dropout,
+the other input noise — gain
+nothing: the best guidance weight is
+w = 1, guidance disabled. The
+negative results draw the same line
+from the other side: a guiding model
+derived from the main model by
+synthetic degradation does not work
+at all, reduced training data for
+the twin does not help, and
+quantizing an already-quantized main
+model further yields no useful
+guide. Compatibility is a property
+of the pairing, not of the twin
+alone (77.2.2, Q272). (Paper 059,
+Chapter 77.)

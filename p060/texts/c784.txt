@@ -1,0 +1,31 @@
+# 1.2.784 — the learned learning algorithm
+
+The object Yang et al. train for
+(Paper 060): a looped transformer
+whose iterations are a learning
+algorithm — the loop does not merely
+emit a prediction but performs, over
+the prompt's examples, the iterative
+fitting a classical solver performs:
+for linear regression, a
+gradient-descent-shaped walk toward
+the least-squares solution, the
+answer read off the settled iterate.
+The fixed point of the loop is the
+fit (1.2.786); the training that
+installs the algorithm is the
+truncated loss window (1.2.785). The
+claim is filed with its boundary,
+which its authors state themselves:
+within the training distribution the
+loop emulates the algorithm; outside
+it, the emulation fails in ways a
+true algorithm's would not — the
+loop has learned the algorithm's
+behaviour on the data it was raised
+on, not the algorithm entire (Q275).
+The cluster's other loops iterate a
+state of thought; this one iterates a
+solution estimate, and its iterations
+are supervised as exits (Q277).
+(Paper 060, Chapter 78.)

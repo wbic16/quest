@@ -1,0 +1,15 @@
+Foundation: Iwasawa algebra
+The completed group ring of a pro-p group Gamma: formal
+sums of group elements with coefficients in Z_p, completed
+so that infinite sums converge p-adically; inverting p
+gives the rational form Lambda. When Gamma splits as a
+product with a central Z_p factor, the algebra is a
+noncommutative power-series ring Z_p[[H]][[T]] with the
+central coordinate T recording the weight. The algebras
+are noetherian domains (Lim, cited in Paper 025), so their
+modules have ranks and torsion as over a commutative ring.
+A module over an Iwasawa algebra packages a whole tower's
+cohomology into one object; Paper 025's module X (1.2.349)
+is the package whose annihilators price every H^2.
+Builds on: Galois group; ring; p-adic numbers.
+Source: Paper 025.

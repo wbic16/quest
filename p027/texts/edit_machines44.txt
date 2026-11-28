@@ -1,0 +1,47 @@
+
+CHAPTER 44 (Paper 027 — a cone resolved by its flow;
+three stated in the paper, one inferred)
+M1 — mean curvature flow, with entropy as its
+spent quantity. States: properly embedded
+hypersurfaces Sigma_t in R^{n+1}. Moves:
+(∂x/∂t)^normal = H, the mean curvature vector; by
+Huisken's monotonicity the Colding-Minicozzi entropy
+never increases along a trajectory. Rest states:
+the hyperplanes — entropy exactly 1, the floor,
+where the flow stands still. Self-similar
+trajectories: the expanders, Sigma_t = sqrt(t)
+Sigma, leaving a cone at t = 0. Home: 44.1.2.
+[stated]
+
+M2 — the squared-distance level-set machine.
+States: the level sets of f = |x|^2 on the unique
+expander of a low-entropy cone, from its single
+critical point upward. Moves: raise the level; the
+topology of the level set can change only at a
+critical point, and f — strictly convex, proper —
+has exactly one, its global minimum. Rest state:
+none finite: the machine runs out to infinity,
+where the level sets arrive at the link of the
+cone. Home: 44.1.3. [stated]
+
+M3 — the retraction homotopy Psi. States: pairs
+(L, t), L a link in L(epsilon), t in [0, 1]. Moves:
+replace L by the sphere-section of its unique
+expander (translated minimum at the origin) at
+radius r/(1-t); at t = 1 the state is L itself.
+Fixed states: every equatorial sphere, at every t —
+the flat cone's expander is a hyperplane, whose
+sections are equators at all radii. Rest states:
+the equators at t = 0's end of the family — the
+image of the retraction. Home: 44.1.3. [stated]
+
+M4 — the compactness-contradiction loop of Step 1.
+States: a sequence of expanders with entropy
+tending to 1 and curvature somewhere at least
+kappa, translated to put the bad point at the
+origin. Moves: pass to a subsequence (compactness);
+read the limit flow; monotonicity forces its
+entropy to be exactly 1. Rest state: the hyperplane
+— curvature zero, contradicting the state's entry
+condition, so the loop's only exit is the bound it
+proves: ||A|| < kappa. Home: 44.1.3. [inferred]

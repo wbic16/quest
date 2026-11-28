@@ -1,0 +1,37 @@
+# 1.2.689 — the computational presentation
+
+A presentation — a collection of sets
+with functions between them — written
+so that every part of it is a string.
+The sets themselves are given by
+string rules: the naturals by '"0" in
+S1; i in S1 implies "0ic" in S1', a
+closure under one three-character
+program; the integers by a second
+closure over the naturals (each
+natural and its mirror); the rationals
+by a Calkin-Wilf-style generation of
+the positives and a sign rule. The
+functions are MLISP strings (1.2.683)
+with helper strings prefixed
+(1.2.686): integer addition is the
+string ijAR, where A adds the pairs
+componentwise and R reduces the result
+to standard form; rational arithmetic
+is a longer chain of the same kind,
+seventeen helpers deep in the paper's
+fullest tableau. What a human-friendly
+tableau draws as an infinite grid of
+entries, the computational presentation
+states as a finite chain of strings
+that generates the grid — the grid is
+the view, the chain is the definition.
+The work's own ground for the form is
+constructivist: a definition should be
+explicit, self-contained and checkable
+without trusting a large language's
+implementation of its functions.
+Filed from Paper 051; the house
+executed tableau strings from three of
+the paper's presentations (naturals,
+integers, congruence mod 2) at 69.1.3.

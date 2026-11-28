@@ -1,0 +1,87 @@
+# 82.1.2 — State machines
+
+M1, the VLD scaling machine: the
+paper's experiment machine
+(Sections 3-4). TAKE a base
+transformer, APPLY a reuse pattern
+(1.2.818) at a repetition factor,
+TRAIN — from scratch for the
+synthetic runs, by fine-tuning
+with the pattern inserted before
+training for the real-world run —
+and MEASURE both quantities of the
+split (1.2.819): absorbed entropy
+for capacity, exact-answer
+accuracy for reasoning. NAMED
+GAPS: no state chooses the pattern
+or the factor for a task — both
+are fixed outside the machine,
+though the paper's own tables show
+the choice can cost more than the
+device gains (the inverse cycle at
+×1 below its base entire, 82.1.4);
+no state watches the dose for the
+non-monotonicity the census later
+finds — the ×3 dip is discovered
+by reading the table, not by any
+alarm inside the machine; and the
+machine's two measures never meet
+— no state compares a run's
+capacity reading against its
+reasoning reading, so the split is
+drawn by the authors, not by the
+instrument. Home: 82.1.2; concepts
+1.2.817, 1.2.818, 1.2.819.
+[stated]
+
+M2, the capacity-measurement
+machine: the instrument of
+Sections 3.1 and 4.1. BUILD a
+corpus of k uniform random tokens
+over n values, TRAIN the model on
+it to remember, READ the summed
+entropy of the model's own
+next-token distributions over the
+corpus, and SUBTRACT from the
+corpus's known entropy: ΔH, the
+absorbed information (1.2.820).
+NAMED GAPS: the machine's verdict
+in this work is reported as a
+figure, not numbers — no state of
+the filing can be re-read from the
+text layer; and the machine
+measures storage of the arbitrary
+by design, so it carries no state
+that distinguishes a fact stored
+from a noise token stored — the
+split's flat half is flat under
+this instrument only (Q293).
+Home: 82.1.2; concept 1.2.820.
+[stated]
+
+M3, the iGSM reasoning-measurement
+machine: the instrument of
+Sections 3.2.1 and 4.2.1.
+GENERATE problems at controlled
+operation counts from the iGSM
+grammar (training at fifteen
+operations or fewer, validation at
+exactly fifteen, and the
+out-of-distribution arms at twenty
+and twenty-one), TRAIN, GENERATE
+solutions greedily, and GRADE the
+final answers by exact match
+against the generator's keys.
+NAMED GAPS: the grading stands
+outside the run — no state inside
+the computation consults the keys,
+so the machine measures reasoning
+without ever steering by a verdict
+(the ground of the J weighing at
+82.2.2); and the census reads
+final answers only — a chain that
+reasons wrongly to a right number,
+or rightly to a slipped one, is
+counted by its last token alone.
+Home: 82.1.2; concepts 1.2.818,
+1.2.819. [stated]

@@ -1,0 +1,23 @@
+Concept: the AI-completion Elo — every
+SciNet task carries elo_opus5: how likely
+Claude Opus 5 is to complete the task, as
+an Elo rating (1.3.362) against the other
+tasks. Built from 95,040 pairwise
+comparisons judged by a second model
+(Claude Haiku 5.5) shown two task cards —
+statement, scope, hands-on hours, steps —
+and a Bradley-Terry rating model with a
+first-card advantage term; 8,252 rated
+units (universal tasks rated once per
+field and averaged), centred at 1500,
+standard deviation 459 points. Consistency
+as reported: split-half ratings correlate
+0.87 (reliability 0.93 for the whole); a
+stronger judge (Opus 5.5) re-judging 2,000
+pairs agreed 70%. The limits are stated by
+the work itself: the ratings rank tasks
+and are not success rates; no one ran Opus
+5 on the tasks; one task (preparing
+microbial preparations, Plant Pathology)
+has no rating, its comparisons declined.
+Source: Paper 037 (TASK_DIMENSIONS.md).

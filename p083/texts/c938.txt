@@ -1,0 +1,44 @@
+# 1.2.938 — The real Bernstein-Zelevinsky filtration
+
+Definition 19.1 and Theorem 19.4,
+the work's stated application: for
+pi in Rep^{infty,F}(M_{n+1}), the
+filtration 0 = Lambda_{n+1}(pi)
+inside Lambda_n(pi) inside ... inside
+Lambda_0(pi) = pi, where Lambda_k(pi)
+is the closure of the image of the
+canonical embedding (Phi^+)^k o
+(Phi^-)^k (pi) -> pi. Theorem 19.4
+prices every step: the k-th
+derivative of pi is the k-th
+derivative of its own k-th piece;
+the derivatives are Hausdorff
+(1.2.937); tau_k, the first piece of
+the derivative's own filtration, is
+the maximal v-stable closed
+submodule of the derivative; the
+derivative modulo tau_k is a
+Casselman-Jacquet quotient of the
+derivative; and a continuous
+epimorphism from (Phi^+)^k of that
+quotient onto Lambda_k(pi) /
+Lambda_{k+1}(pi) exhibits each
+graded piece as induced from a
+Casselman-Jacquet quotient. The
+adjointness underneath (Proposition
+19.3): Phi^+ is left adjoint to
+Phi^-, Phi^- o Phi^+ is the
+identity, and Phi^+(pi) is v-stable,
+so the Casselman-Jacquet functor
+annihilates it. This is the
+archimedean answer to the p-adic
+filtration of Bernstein and
+Zelevinsky [BZ76, BZ77] — a full
+version, for smooth Frechet
+representations of moderate growth.
+Its one soft joint: the canonical
+image need not be closed in general
+(Example 19.5); the nuclearity
+conjecture (Q366) is the work's
+proposed guarantee. (Paper 082,
+Chapter 100.)

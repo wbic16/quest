@@ -1,0 +1,20 @@
+# 1.2.795 — the independence cancellation
+
+Context-aware decoding's stated no-op
+property (Paper 061, Section 2.2): if
+the context is conditionally
+independent of the generation — if
+p(y | c, x, y<t) = p(y | x, y<t) —
+then the adjusted distribution is the
+original distribution at any α, since
+the PMI term (1.2.793) is zero and
+the logit coefficients collapse,
+(1 + α) − α = 1. The method thus
+claims to touch only what the context
+actually informs. The property is
+exact at exact independence, which no
+real context meets; the paper states
+no rate at which near-independence
+leaks adjustment into tokens the
+context barely informs. (Paper 061,
+Chapter 79.)

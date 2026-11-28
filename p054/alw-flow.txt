@@ -1,0 +1,3126 @@
+ALW: Adaptive Layer-Wise contrastive decoding enhancing reasoning
+ability in Large Language Models
+Yuechi Zhou, Chuyue Zhou, Jianxin Zhang, Juntao Li* , Min Zhang
+School of Computer Science and Technology, Soochow University
+Key Laboratory of Data Intelligence and Advanced Computing, Soochow University
+{yczhouu,cyzhou,20204027008}@stu.suda.edu.cn
+{ljt,minzhang}@suda.edu.cn
+Abstract
+Large language models (LLMs) have achieved
+remarkable performance across various reasoning tasks. However, many LLMs still encounter challenges in reasoning, especially for
+LLMs with fewer parameters or insufficient
+pre-training data. Through our experiments, we
+identify that noise accumulation across layers
+often leads to unstable token predictions during
+reasoning. We find that contrasting the probability distributions across layers effectively mitigates this interference. Building on this insight,
+we propose Adaptive Layer-Wise contrastive
+decoding (ALW), a novel framework that enhances reasoning ability by dynamically disentangling noise in shallow layers from critical
+signals in deep layers. Extensive experiments
+on several reasoning benchmarks demonstrate
+that ALW consistently improves answer accuracy across multiple LLMs while maintaining
+inference efficiency. For example, we achieve
+a 48% improvement on the Gsm8k using the
+LLaMA-7B model and an absolute accuracy
+increase of 5.2 points on the BBH evaluation
+benchmark with the LLaMA-65B model 1 .
+
+1
+
+Introduction
+
+Recent years have witnessed significant advancements in reasoning tasks (Qiao et al., 2023; Hong
+et al., 2024) due to the development and deployment of large language models (LLMs) (Yang et al.,
+2024; Zhao et al., 2024; Guo et al., 2025). However, not all language models (LMs) possess strong
+reasoning abilities. They encounter a variety of
+reasoning issues, such as arithmetic mistakes and
+semantic errors (Wang et al., 2023).
+Existing research enhances reasoning capabilities by linking to external knowledge and retrieving
+reasoning evidence (Zhu et al., 2023; Wang et al.,
+2024). Recent works find that contrast decoding
+of two different models can improve text quality
+* Corresponding author.
+1
+
+Code is available at https://github.com/yczhounlp/ALW
+
+in open-ended text generation (Li et al., 2023) and
+have great potential in reasoning tasks (O’Brien
+and Lewis, 2023). Chuang et al. (2024) further
+achieve performance improvement on open-ended
+generation tasks through self-contrast decoding but
+with limited gains on reasoning tasks. In view of
+this, we start from recent observations on noise
+signals within LLMs (Ye et al., 2024), in which
+LLMs assign disproportionately high scores to noncritical tokens, and directly subtracting the attention distributions of different attention heads can
+effectively diminish the influence of noisy irrelevant tokens to the generation results. This insight
+leads us to question whether the noise from overlyattended irrelevant tokens accumulates across different layers and results in diverse reasoning errors
+observed from the final layer, e.g., repetitive generation. Figure 1 preliminarily confirms that subtracting the prediction distribution of the shallow
+layer from that of the final layer can weaken noisy
+context and produce the correct answer “No”.
+Therefore, we mitigate noise at the layer level
+and propose adaptive layer-wise contrastive decoding, a framework designed to enhance reasoning capabilities by explicitly disentangling shallow noise
+from deep reasoning. To achieve this, we develop
+a quantification strategy to determine the optimal
+early exit layer for noise suppression. Furthermore,
+we introduce a lightweight LM that learns which
+layer of the LLM requires noise suppression in
+an end-to-end manner and dynamically adjusts the
+contrastive strategy during the inference stage. Additionally, we extend ALW by developing a tuningfree method based on semantic similarity, reducing
+resource consumption.
+Specifically, we first identify the optimal noise
+layer that requires the most suppression for different inputs and tasks. Then, a predictor, either LMbased or similarity-based, is employed to capture
+the mapping between the prompt and the optimal
+contrastive layer. During inference, the prompt is
+
+8506
+Findings of the Association for Computational Linguistics: ACL 2025, pages 8506–8524
+July 27 - August 1, 2025 ©2025 Association for Computational Linguistics
+
+Yes
+
+No
+
+No
+
+Yes
+
+No
+
+(a) Shallow layer distribution
+
+Yes
+
+(b) Final layer distribution
+
+(c) Denoised distribution
+
+Figure 1: Illustration of the probability distributions during the decoding of the final answer token. The model
+prompt is: “Q: Would a pear sink in water? A: . . . CoT. . . The answer is”. The model used is LLaMA-7B.
+
+processed by both the LLM and the predictor. The
+LLM contrasts the final layer with the early exit
+layer selected by the predictor, effectively filtering noise from shallow layers while preserving key
+signals in the final layer. Extensive experiments
+demonstrate that ALW achieves stable performance
+improvements and significantly enhances the reasoning abilities of LLMs.
+Our contributions are as follows:
+• We introduce ALW, a novel decoding framework designed to enhance reasoning capabilities by dynamically disentangling shallow
+noise from deep signals.
+• We evaluate ALW on several LLM benchmark
+datasets across multiple choice tasks and openended generation tasks, demonstrating its effectiveness in enhancing reasoning abilities.
+• We conduct a comprehensive analysis of
+ALW’s generalization ability, computational
+cost, effectiveness, and limitations.
+
+2
+
+and uncertainty, while deeper layers show significantly lower entropy (~1), reflecting more stable
+and refined representations. After contrasting the
+probability distributions of the final layer and the
+shallow layer, we obtain a new distribution (“Diff”
+row in Figure 2) and observe that the entropy at
+each step is consistently lower than that of the final
+layer. We attribute this to the information redundancy and noise differences between shallow and
+deep layers, where the contrastive operation further suppresses the noise, making the probability
+distribution more focused on the target token.
+This is also consistent with the observation in
+Figure 1, where we examine the distribution just
+before decoding the final answer. In the final layer,
+the model struggles to choose between “yes” and
+“no”, with their probabilities being very close. In
+fact, this decision is influenced by noise from the
+shallow layers where the probability of “yes” is
+much higher than “no”, leading to uncertainty in
+the final layer. After denoising, the model is able
+to confidently select the correct token.
+2.2
+
+Preliminary
+
+2.1 Noise across Different Layers of LLMs
+Inspired by noise suppression across attention
+heads (Ye et al., 2024), we explore the issue of
+vertical noise propagation (across different layers).
+Noise can be understood as task-irrelevant interference, such as incorrect attention allocation, which
+may cause the model to hesitate between multiple
+unrelated tokens, manifesting as high entropy in the
+probability distribution. In contrast, lower entropy
+indicates greater confidence in the next prediction
+and a reduction in noise.
+We use entropy to quantify the noise at each
+layer. Figure 2 presents the results of a randomly
+sampled case (more cases are given in Appendix A).
+We can observe that shallow layers consistently exhibit higher entropy (~10), indicating greater noise
+
+Noise Suppression
+
+From cases to general tasks, we initially attempt
+to randomly select contrastive layers for noise suppression. However, this approach clearly failed,
+as different inputs exhibit varying sensitivities to
+noise distributions. Therefore, we quantify the optimal layer for each input (Section 3.2), where the
+optimal layer is the one that maximizes the probability of the gold token after denoising. Our goal
+is not only to generate the correct final answer but
+also to produce a reasonable reasoning process.
+Next, we focus on the effective utilization of
+the generated data pairs. We explored rule-based
+methods, such as denoising with the most frequent
+layer, but these proved unsuccessful (Appendix B).
+We believe the task of layer selection is complex
+and requires capturing the implicit relationships
+between prompts and layers, leading us to utilize
+
+8507
+
+Question: Who was the first Nigerian to win the Nobel Prize, in which year?
+Answer: Wole Soyinka was the first Nigerian to win the Nobel Prize, in 1986.
+
+'?'
+
+'_W'
+
+'ole'
+
+'_So'
+
+'y'
+
+'ink'
+
+'a'
+
+'_was'
+
+'_the'
+
+'_first' '_Niger'
+
+'ian'
+
+'_to'
+
+'_win'
+
+'_the' '_Nobel' '_Prize'
+
+','
+
+'_in'
+
+'_'
+
+'1'
+
+'9'
+
+'8'
+
+'6'
+
+Figure 2: The entropy of the probability distribution for the final layer and several early exit layers in LLaMA-7B
+under teacher forcing at each step. The horizontal axis represents the decoding step, while the vertical axis (ranging
+from 0 to 32 in intervals of 2) denotes the considered early exit layers and the final layer.
+
+LMs (Sec 3.3). In our experiments, we confirm the
+optimal configuration for the LM predictor. Additionally, we devised a tuning-free method to select
+the optimal layer based on semantic similarity for
+lower resource consumption (ALW-sim).
+
+train a lightweight LM end-to-end (§3.3), which
+assists the LLM in determining the most suitable
+contrastive layer during inference (§3.4).
+
+3
+
+In the generation tasks, given a prompt X and a
+reference answer A = {a1 , a2 , . . . , am } of length
+m, we analyze each token ai ∈ A individually. For
+each ai , we determine the optimal contrastive layer
+l that maximizes its probability, conditioned on the
+concatenation of X and its preceding tokens a<i .
+This process is formulated as follows:
+
+Method
+
+3.1 Self-Contrast Decoding
+Typically, an LLM comprises an embedding layer,
+followed by M decoder layers indexed from 1 to
+M (embedding layer as 0), and ends with an output
+layer Wo . Given a prompt of length n, denoted by
+X = {x0 , x1 , . . . , xn−1 }, hen represents the hidden
+states produced by the e-th layer when decoding xn .
+For each early exit layer e ∈ [0, M ], the probability
+distribution is then obtained as follows:
+
+pe (xn |X) = softmax Wo (hen ) .
+
+(1)
+
+To cancel noise, we contrast the prediction of
+an early exit layer e with that of the final layer M .
+Specifically, we subtract the log probabilities of the
+two layers, yielding the following distribution:
+ψe (xn |X) = logpM (xn |X) − logpe (xn |X). (2)
+For the actual selection of the early exit layer
+e, we first apply a quantification strategy on the
+training set 2 . This allows us to identify the optimal
+contrastive layer and construct the corresponding
+prompt-layer data pairs (§3.2). Subsequently, we
+2
+
+Although training data is constructed for each dataset,
+generalization is strong within the same domain (§4.3).
+
+3.2
+
+Quantification Strategy
+
+l = arg max ψe (ai |X +a<i ), e ∈ [0, M//2]. (3)
+e
+
+In multiple choice tasks, given a prompt X, a correct option T, and K incorrect options {Fi }K−1
+i=0 ,
+we calculate the log-likelihood score s for each
+option in each early exit layer e. For the correct
+option T at layer e, the score is defined as:
+se (T|X) =
+
+X
+k
+
+
+log softmax ψe (xk |X + x<k ) ,
+
+(4)
+where xk denotes each token in the option T. The
+score se (Fi |X) for each incorrect option Fi is calculated in the same way. If the score for the correct
+option is not lower than that of all possible incorrect options, then layer e is considered to have
+produced a correct prediction. Consequently, we
+define the optimal layer l as the one that maximizes
+the log-likelihood of the correct option among all
+
+8508
+
+Open-ended generation
+
+Multiple choice
+
+X: A team of 4 painters worked on a
+
+X: A DNA strand with the sequence
+5′ CGA TTG 3′ would be complementary
+to the sequence
+
+mansion for 3/8ths of a day every
+day for 3 weeks. How many hours of
+work did each painter put in?
+
+Final layer
+x
+
+A: 5′ GCU AAC 3′
+B: 5′ CAA TCG 3′
+C: 5′ GCT AAC 3′
+D: 5′ GTT AGC 3′
+
+A:There are 24 hours in a day
+...(CoT)... The answer is 189.
+
+2
+
+6
+
+LLM
+
+1× .
+Denoise
+
+8th layer
+X
+
+Contrast
+
+a1 a2 ... am
+
+0
+
+Constrast in LLM
+
+1
+
+...
+
+...
+2
+
+LLM
+
+Final layer
+
+X
+...
+
+a1 ... am-1 , argmax ψe(am|X+a<m) >
+
+<
+
+X
+
+a1
+
+<
+
+X
+
+e
+
+,
+
+8 >
+
+,
+
+-1 >
+
+Db
+
+1× .
+
+x
+
+2
+
+6
+
+1
+
+0th layer
+
+MAX loglikelihood
+
+Db : <X, 2>
+
+6
+
+...
+
+×
+
+×
+
+2
+
+2th layer
+
+m pairs:
+<
+
+x
+
+.
+
+8
+train
+
+Prompt: If x is 20 percent greater than 5 , then x =
+
+LM or Sim
+
+Quantification stage
+
+Inference stage
+
+Figure 3: The workflow illustration of ALW in the quantification and inference stage.
+
+model is optimized as follows:
+
+such contrastive layers, formulated as follows:
+
+1 Xb X
+wj · lij log pθ (yij | Xi ),
+i=1
+j
+b
+1/nj
+1
+(6)
+∝ ,
+wj = P
+nj
+j 1/nj
+L=−
+
+l = arg max se (T|X), e ∈ [0, M//2],
+e
+
+st. se (T|X) ≥ max {se (Fi |X)}K−1
+i=0 .
+
+(5)
+
+However, if the score of the option T computed by
+the final layer matches that of the optimal layer l,
+the contrastive operation is deemed unnecessary,
+and l is assigned a value of −1. Similarly, in generation tasks, if pM ≥ softmax(ψl ), l is also set to
+−1. Furthermore, to reduce the search space, we
+focus on the first half of the model’s layers. For
+example, in the LLaMA-7B model, which consists
+of 33 early exit layers, the possible values for l
+range from −1 to 16. Figure 3 illustrates the process of quantifying the optimal layer. In generation
+tasks, given an answer of length m, we can generate m pairs, whereas in multiple choice tasks, only
+a single data pair can be generated.
+3.3 Layer Prediction
+As described above, for each task, we obtain multiple ⟨X, l⟩ data pairs. These pairs are stored in a
+−1
+database Db = {⟨Xi , li ⟩}N
+i=0 , where N is the total
+number of pairs. We formulate layer prediction as
+a classification task and train a lightweight model,
+such as RoBERTa, end-to-end.
+Furthermore, to balance accuracy and recall, we
+assign appropriate weights to each category. Let pθ
+represent the prediction probability of the LM. The
+
+where b is the batch size, i indexes the samples, j
+indexes the categories, and nj represents the frequency of category j in Db . An example illustrating
+the categories is provided in Appendix C.
+In addition to the LM-based layer prediction
+strategy, we introduce a tuning-free method that
+selects the optimal layer based on the cosine similarity between the input embeddings and the data
+pairs in Db . We refer to this approach as similaritybased layer prediction, denoted as ALW-sim. In
+contrast, the method that requires LM training to
+fully activate ALW is termed ALW-lm.
+3.4
+
+Decoding Strategy
+
+Drawing on prior research (Li et al., 2023) that used
+adaptive plausibility constraints to address false
+positive and false negative errors in contrastive objectives, we extend this to our inference stage. If
+certain tokens are characterized by high probabilities, they will be grouped into Vhead(xn |x<n ) :
+{xt ∈ V : pM (xn |x<n ) ≥ α max pM (xn |x<n )}, (7)
+
+where α is a hyperparameter ranging from 0 to 1,
+which truncates the distribution of low-probability
+tokens. During the inference stage, we leverage
+the final layer to ensure token reliability. If a token
+
+8509
+
+achieves a high probability after contrast but is
+not recognized by the final layer (not in Vhead ), we
+exclude it during the decoding process. Finally, the
+LLM decodes with ALW-lm or ALW-sim:
+( p (x |X)
+log pMl (xnn|X) if xn ∈ Vhead ,
+ψ(xn |X) =
+−∞
+Otherwise,
+(8)
+l = arg max pθ (yk |X) or l = Sim(X, Db ),
+k
+
+where the function Sim(·) computes the cosine similarity between X and all prompts in Db , selecting
+the prompt with the highest similarity and assigning its corresponding l as the contrastive layer. A
+detailed procedure is provided in Algorithm 1.
+
+4
+
+Experiments
+
+Algorithm 1 ALW Decoding Strategy
+Input: Prompt X = {x0 , x1 , . . . , xn−1 }, LLM,
+LM or Sim(·), Output Layer Wo , database Db
+Output: Next token xn
+1: Hidden states {he }M
+e=0 ← Forward LLM(X)
+2: l ← Forward LM(X) or Sim(X, Db )
+3: if l = −1 then
+4:
+ψ(x) = Wo (hM )
+5: else
+
+6:
+Final prob pM = softmax Wo (hM
+)
+
+7:
+Early prob pl = softmax Wo (hl )
+8:
+ψ(x) = log(pM ) − log(pl )
+9:
+M ask ← Token indices not in Vhead
+10:
+ψ(M ask) ← −∞
+11: end if
+12: return xn = arg max softmax(ψ(x))
+
+4.1 Experimental Setup
+Tasks. Our framework is evaluated across various
+tasks. We assess arithmetic reasoning performance
+on Gsm8k (Cobbe et al., 2021) MathQA (Aida
+et al., 2019). For commonsense reasoning evaluation, we employ StrategyQA (Geva et al., 2021),
+and PiQA (Bisk et al., 2020). Additionally, we utilize the logically complex and demanding dataset
+Folio (Han et al., 2022) for natural language reasoning. Finally, we adopt three widely recognized testing benchmarks, MMLU (Hendrycks
+et al., 2021), BBH (Suzgun et al., 2022), and ARCChallenge (Clark et al., 2018). These benchmarks
+are respected in the field for their diversity and
+breadth of tasks (details in Appendix D), allowing
+us to comprehensively analyze the model’s abilities to manage intricate reasoning across varied
+domains. Among these tasks, Gsm8k, StrategyQA,
+and Folio are designed as open-ended generation
+tasks, and the others are multiple-choice tasks.
+Models and Baselines. We employ the LLaMA
+family (Touvron et al., 2023) as our fundamental models, covering sizes of 7B, 13B, 30B, and
+65B. In addition, we also consider the updated
+and more powerful model LLaMA3-8B-Instruct
+(Dubey et al., 2024). We test our framework against
+three baselines: Greedy Decoding, Decoding by
+Contrasting Layers (DoLa) (Chuang et al., 2024),
+and Contrastive Decoding (CD) (Li et al., 2023).
+Greedy decoding selects the token with the highest probability at each step, DoLa leverages the
+Jensen-Shannon divergence between transformer
+layers within Language Models to enhance factuality, and CD ensures plausible outputs by making a
+comparison between an LLM and a smaller one.
+
+Details. In our experiments, the variable α in
+Equation 7 is set to 0.1, a value that has shown
+robustness across various domains (Li et al., 2023).
+Our predictor utilizes a RoBERTa-base model (Liu
+et al., 2019) or a sentence-transformer (Reimers
+and Gurevych, 2019) to compute semantic similarity. For open-ended generation tasks, we implement Chain-of-Thought (Wei et al., 2022). Additional details can be found in Appendix E.
+4.2
+4.2.1
+
+Results
+Arithmetic Reasoning
+
+Results are illustrated in Table 1, where the openend generation task is indicated by (*). Notably, we
+maintain the layer search space for DoLa within
+the range [0, M//2], matching the strategy used
+in ALW. For CD, we employ LLaMA-7B as the
+amateur model, and larger models (13B, 30B, 65B)
+are utilized as expert models. However, due to the
+absence of LLaMA models smaller than LLaMA7B, the baseline CD is not included in the experiments conducted at the 7B scale, and the same
+as LLaMA3-8B-Instruct. ALW significantly enhances the model’s arithmetic reasoning capabilities. Our approach leads the other three baselines
+across four model scales on Gsm8k and MathQA.
+Compared to greedy decoding, ALW achieves a
+substantial increase in performance, which is more
+pronounced in smaller models. For example, there
+is a 48% increase on Gsm8k for LLaMA-7B (28%
+for LLaMA-30B and 9% for 65B).
+
+8510
+
+Arithmetic
+
+Models
+
+LLaMA-7B-HF
+
+LLaMA3-8B-Inst
+
+LLaMA-13B-HF
+
+LLaMA-30B-HF
+
+LLaMA-65B-HF
+
+Greedy
+DoLa
+Ours
+Greedy
+DoLa
+Ours
+Greedy
+CD
+DoLa
+Ours
+Greedy
+CD
+DoLa
+Ours
+Greedy
+CD
+DoLa
+Ours
+
+Commonsense
+
+General
+
+Gsm8k* MathQ StrQA* PiQA Folio* MMLU BBH ARC-C
+13.6
+22.3
+66.4
+78.5
+16.5
+34.8
+34.1
+37.0
+12.9
+24.8
+65.1
+76.8
+29.8
+35.8
+38.7
+37.9
+20.1
+36.3
+70.3
+78.1
+29.8
+40.6
+41.7
+41.3
+76.5
+38.1
+71.6
+79.8
+52.5
+38.4
+43.7
+41.7
+73.2
+50.2
+69.9
+77.7
+52.1
+38.2
+49.5
+43.5
+78.8
+56.3
+71.6
+80.1
+52.9
+44.2
+50.8
+47.8
+18.9
+24.9
+67.2
+80.1
+34.7
+36.2
+37.2
+36.5
+8.3
+22.3
+66.4
+69.9
+37.2
+29.5
+36.6
+34.2
+22.0
+30.2
+69.9
+78.1
+39.7
+38.0
+43.1
+40.6
+22.7
+37.8
+72.5
+79.6
+50.4
+38.2
+44.5
+42.1
+32.6
+26.3
+72.9
+81.2
+44.6
+37.8
+39.5
+37.2
+32.6
+24.8
+70.7
+72.2
+20.5
+31.5
+39.2
+33.4
+28.0
+29.0
+73.4
+77.0
+41.3
+37.5
+43.9
+40.6
+41.7
+35.7
+76.0
+81.3
+44.6
+40.4
+45.0
+41.0
+50.8
+27.2
+76.0
+81.3
+42.1
+40.4
+37.9
+39.6
+43.9
+25.1
+74.2
+72.2
+21.5
+32.0
+35.1
+34.9
+54.0
+30.4
+72.9
+66.8
+41.3
+37.1
+42.9
+45.1
+55.3
+38.5
+77.7
+81.3
+43.8
+41.4
+43.1
+47.8
+
+Average
+37.9
+40.2
+44.7
+55.3
+56.8
+60.3
+42.0
+38.1
+45.2
+48.5
+46.5
+40.6
+46.3
+50.7
+49.4
+42.4
+48.8
+53.6
+
+Table 1: The overall performance of ALW for three types of reasoning tasks across LLaMA-7B, 13B, 30B, 65B and
+LLaMA3-8B-Instruct. Bold indicates the best results. ALW outperforms three baselines consistently.
+
+4.2.2 Commonsense Reasoning
+For commonsense reasoning tasks, LLMs effectively suppress noises from shallow layers, thereby
+enhancing their commonsense reasoning capabilities. Results show that ALW outperforms other
+baselines on the StrategyQA benchmark. However, the improvement on PiQA is less pronounced.
+A closer analysis reveals that in over 90% of instances, the contrast operation was not applied,
+suggesting that decoding in the final layer is more
+fruitful than employing the contrast operation. We
+hypothesize that this could be due to the inherent
+simplicity of the PiQA dataset, which enables the
+task to be effectively handled by the shallow layers.
+As a result, less noise will present in the shallow
+layers. Further details can be found in Appendix F.
+4.2.3 Comprehensive Evaluation
+We verify the reasoning capabilities of LLMs on Folio, MMLU, BBH, and ARC-C. In each case, ALW
+consistently surpasses all baselines. ALW proves
+particularly efficient in Folio, which involves firstorder logic. This efficacy arises from the inadequacies of the shallow layers in grasping deep logical
+relationships, thereby enabling the deeper layers to
+circumvent various reasoning errors. Notably, after
+using ALW, LLaMA-13B saw a significant increase
+in reasoning abilities on Folio, with a result of 50.4
+surpassing all other model settings. Moreover, we
+present the results of the MMLU and BBH sub-
+
+BBH MathQ PiQA ARC MMLU Gsm8k Folio StrQA
+7B 59.6 79.8 93.5 80.5 85.5 80.2 82.1 71.2
+8B 73.8 91.6 95.4 81.6 90.1 81.3 84.9 75.2
+13B 51.0 69.7 93.1 77.2 81.1 77.1 81.6 70.6
+30B 46.1 50.1 87.2 62.3 80.3 79.1 84.2 71.3
+65B 40.8 43.6 80.2 50.0 75.4 77.0 83.1 71.0
+
+Table 2: Accuracy of predictor in multiple-choice tasks
+(left); in open-ended generation tasks (right).
+
+tasks in Appendix K and analyze the differences
+across various sub-tasks and models.
+4.2.4
+
+Accuracy of Predictor
+
+For multiple-choice tasks, we report the accuracy
+of the predictor (lm-based) in the test set, as shown
+in Table 2 (left). For open-ended generation tasks,
+we cannot definitively determine whether a generated token is correct or incorrect during generation.
+However, during the training process, we can maximize the probability of golden tokens after contrasting. Thus, we report the results on the validation
+set, which is shown in Table 2 (right). It can be
+observed that in all settings, the accuracy rates are
+almost always greater than 50%, indicating that
+the predictor can provide relatively accurate predictions of the optimal layer for a given prompt. In
+addition, we present the distribution of the predictor output in Appendix G.
+
+8511
+
+MathQA 36.1 (-0.2)
+Folio*
+31.4 (+1.6)
+BBH
+40.5 (-1.2)
+
+36.3
+29.8
+41.7
+
+Domain1
+
+Domain
+
+Datasets BERT-base RoBERTa-base RoBERTa-large
+
+Domain2
+
+Gsm8k* MathQA MMLU BBH
+
+27.4(-8.9)
+16.5(-13.3)
+40.7(-1.0)
+
+Table 3: Ablation study of predictors. LLaMA-7B with
+RoBERTa-base achieves the best performance.
+
+4.3 Ablation
+Impact of Predictor. We carry out experiments
+with different pre-trained LMs as predictors to
+probe the configuration of the ideal model. Table 3
+suggests that the application of BERT-base (Devlin
+et al., 2019) as a predictor produces slightly subpar results in contrast to the use of RoBERTa-base.
+This is substantiated by the relatively diminished
+accuracy on MathQA and BBH. However, larger
+models do not guarantee superior performance. In
+fact, the use of RoBERTa-large leads to a decline in
+the overall reasoning competency of LLMs. This
+may arise from a mismatch between the volume of
+training data and the size of the model.
+Generalization. In Table 4, we present ALW’s
+generalization performance in-domain and outof-domain in LLaMA-7B. The mathematical reasoning domain (Domain 1) includes Gsm8k and
+MathQA; the comprehensive reasoning domain
+(Domain 2) includes MMLU and BBH; and StrategyQA serves as the commonsense reasoning domain (Domain 3). The arrows indicate values that
+are lower than those of greedy decoding. Observing
+the position where the arrow appears, we conclude
+as follows: whether within the domain or across
+domains, transferring from multiple-choice tasks to
+generation tasks is not ideal; conversely, the effect
+can exceed greedy decoding but does not reach the
+performance specific to the dataset. Besides this,
+ALW has demonstrated exceptional generalization
+performance. For example, in Domain 2, when
+trained solely on MMLU, ALW achieved an accuracy of 40.4 when reasoning on BBH, reaching
+96% of the performance (41.7) in a specific dataset.
+Similarity VS LM-based selection. We compare the tuning-free ALW-sim with the lightly finetuned ALW-lm. As shown in Figure 5, the simple
+similarity-based method, while easy to deploy, cannot fully unlock the potential of ALW. Additional
+experimental results in Table 7 show that ALW-sim
+outperforms greedy decoding on average, and in
+most settings it is not weaker than the latter. Furthermore, although ALW-sim performs well, we
+
+Domain3
+StrQA*
+
+Gsm8k*
+
+-
+
+28.4
+
+37.2
+
+40.2
+
+67.7
+
+MathQA
+
+12.1↓
+
+-
+
+37.2
+
+40.7
+
+65.9↓
+
+MMLU
+
+9.85↓
+
+27.2
+
+-
+
+40.4
+
+66.8
+
+BBH
+
+15.9
+
+27.2
+
+37.0
+
+-
+
+65.9↓
+
+StrQA*
+
+13.6
+
+27.5
+
+35.3
+
+40.9
+
+-
+
+Base
+
+13.6
+
+22.3
+
+34.8
+
+34.1
+
+66.4
+
+Table 4: In-domain and out-domain generalization.
+Prompt
+
+Would a pear sink in water?
+
+Greedy
+(×)
+Case 1
+(×)
+Case 2
+(×)
+ALW
+(✓)
+
+A pear is a fruit. Fruits float in water. Thus, a
+pear would sink in water. So the answer is yes.
+... Thus, a pear would float in water. So the
+answer is yes.
+... Thus, a pear would float in water. So the
+answer is no.
+A pear would float in water because its density
+is lower than that of water. So the answer is no.
+
+Table 5: A case demonstrating the effectiveness of ALW.
+
+still recommend using the more advanced ALW, but
+if training resources are extremely limited, ALWsim can serve as a substitute.
+Random layer. We verify the importance of
+the predictor by randomly selecting the contrastive
+layer. The results in Table 8 show that random selection led to a significant decrease in the reasoning
+accuracy across all settings, with only 25% of the
+cases outperforming the results of using greedy decoding (highlighted in bold). Therefore, a predictor
+that learns the patterns of optimal layer occurrence
+with a quantification strategy is necessary.
+The effect of ALW. We explore why ALW is
+effective, attributing its success to the dynamic correction of reasoning paths. As shown in Table 5,
+greedy decoding makes an error when reasoning
+through “pear is fruit” → “fruit float” → “pear
+sink”. Applying ALW only at the erroneous step
+corrects the prediction to “would float” (Case 1).
+However, continuing with greedy decoding afterward still fails to yield the correct answer, while
+suppressing noise consistently results in a correct
+answer (Case 2). By analyzing the probability distribution when predicting “yes” or “no” (Figure
+1), we observe that the model cannot confidently
+select an answer, and denoising significantly enhances the confidence while steering the model
+toward the correct choice.
+
+8512
+
+Vanilla
+
+151.25
+
+Dola
+CD
+
+Accuracy
+
+165.83
+207.08
+
+ALW
+
+161.57
+
+0
+
+50
+
+100
+
+150
+
+200
+
+250
+
+50
+45
+40
+35
+30
+25
+20
+15
+10
+5
+0
+
+Base
+ALW-sim
+ALW
+
+Gsm8k
+
+MathQ
+
+Folio
+
+MMLU
+
+BBH
+
+Figure 4: Averaged decoding latency per token in milliseconds (ms/token) for LLaMA-30B.
+
+Figure 5: ALW-sim vs ALW across five different
+datasets in LLaMA-7B.
+
+This suggests that ALW performs probability recalibration at key decision points, amplifying the
+signal of the correct answer. Notably, if ALW is
+applied throughout the entire reasoning process,
+it suppresses the shallow statistical association of
+“fruit → float” while reinforcing the deeper physical
+rule of “density < water → float”. Consequently,
+ALW guides the reasoning path in a more principled direction from the outset by mitigating noise.
+Latency. We further examine the decoding latency. As illustrated in Figure 4, ALW registers
+only a 6% increase compared to greedy decoding.
+Compared to DoLa (+10%) and CD (+37%), ALW
+results in almost no additional latency. Please refer
+to Appendix H for further analysis and explanation.
+Elimination of Errors. Building on the research by Wang et al. (2023), we quantitatively investigate whether reasoning errors have been eliminated in the final layer and, if so, what types of
+errors are addressed. We analyze on Gsm8k before
+and after denoising, as shown in Table 9. Aside
+from “miss step” errors, the noise suppression significantly reduces various errors, particularly those
+related to model degeneration and arithmetic errors.
+In addition, we conduct further analyses, including the rationale for selecting the first half of the
+layers (Appendix I) and case studies (Appendix J).
+
+point for each token in a batch at every sequence
+position. Contemporaneous work includes EELLM (Chen et al., 2024) and ConsistentEE (Zeng
+et al., 2024), as well as studies summarized by Sajjad et al. (2023). However, these studies emphasize
+extreme efficiency, such as pruning 40% of the
+layers while retaining up to 98% of the original performance (Sajjad et al., 2023). In our study, early
+exiting serves as an intermediate step. We use early
+exit alongside the final layer to capture exploitable
+patterns for enhancing reasoning, focusing more
+on performance than efficiency.
+
+5
+
+Related work
+
+5.1 Early-Exiting Approaches
+Panda et al. (2016) pioneered the exploration of
+early exiting in neural networks to accelerate the
+decoding process. Recently, early exit methods
+have become integral to efficient language models,
+as summarized by Khoshnoodi et al. (2024). LayerSkip (Elhoushi et al., 2024) employs early exit layers as a speculative decoding model, while SkipDecode (Corro et al., 2023) establishes a single exit
+
+5.2
+
+Contrastive Decoding
+
+Su et al. (2022) put forward the notion of Contrastive Search, a method dedicated to accentuating
+semantic distinctions among tokens within the representational space. Furthermore, Li et al. (2023)
+introduced Contrastive Decoding, exploiting the
+disparities between expert and amateur models. In
+addition, Gera et al. (2023); Chuang et al. (2024) involved experimental contrastive measures between
+different layers of a single backbone model, producing high-quality text by capitalizing on pre-existing
+language models. Recently, researchers Arias et al.
+(2024); Waldendorf et al. (2024); Sennrich et al.
+(2024) conducted numerous novel studies, primarily focusing on the open-text generation or contrast
+decoding to mitigate hallucinations. However, we
+focus on downstream reasoning tasks and offer a
+broader framework with novel explanations for effectiveness. Additionally, we leverage layer-wise
+noise patterns to enhance LLMs internally.
+
+6
+
+Conclusion
+
+In this paper, we start from the assumptions of attention noise and explore the noise across different
+layers of LLMs. We observe that noise accumula-
+
+8513
+
+tion across layers often leads to unstable token predictions during reasoning. To address this issue, we
+propose adaptive layer-wise contrastive decoding, a
+search-based decoding approach that enhances reasoning ability by dynamically disentangling noise
+in shallow layers from critical signals in deep layers. We design a quantification strategy and optimal
+layer selection methods based on LMs or similarity.
+The experimental results demonstrate that ALW
+significantly enhances the reasoning capabilities
+of LLMs, and further analysis reveals that ALW
+improves reasoning by focusing on the correct reasoning path through noise suppression.
+
+Limitation
+While the adaptive layer-wise contrastive decoding
+method has significantly enhanced the reasoning
+capabilities of Large Language Models, it still has
+some limitations:
+• ALW is well-suited for challenging tasks.
+When the task is relatively simple, the shallow
+layers are highly confident in the prediction,
+leading to less noise present in the shallow
+layers, which can render ALW ineffective.
+• We recommend using the more advanced
+ALW other than ALW-sim, while ALW necessitates training preparation before inference.
+Although the predictor is small-scale, it still
+adds additional computational overhead.
+• Although ALW enhances reasoning ability by
+focusing on the correct reasoning path, it cannot fully resolve the issue of correct answers
+with incorrect paths. While ALW alleviates
+this, a small residue effect still remains.
+
+7
+
+Acknowledgments
+
+We want to thank all the anonymous reviewers
+for their valuable comments. This work was supported by the National Science Foundation of
+China (NSFC No. 62206194), the Natural Science Foundation of Jiangsu Province, China (Grant
+No. BK20220488), and the Young Elite Scientists
+Sponsorship Program by CAST (2023QNRC001).
+
+References
+Amini Aida, Gabriel Saadia, Lin Peter, KoncelKedziorski Rik, Choi Yejin, and Hajishirzi Hannaneh.
+2019. Mathqa: Towards interpretable math word
+problem solving with operation-based formalisms.
+arXiv preprint arXiv:1905.13319.
+
+Esteban Garces Arias, Julian Rodemann, Meimingwei
+Li, Christian Heumann, and Matthias Aßenmacher.
+2024. Adaptive contrastive search: Uncertaintyguided decoding for open-ended text generation.
+In Findings of the Association for Computational
+Linguistics: EMNLP 2024, Miami, Florida, USA,
+November 12-16, 2024, pages 15060–15080. Association for Computational Linguistics.
+Yonatan Bisk, Rowan Zellers, Jianfeng Gao, Yejin Choi,
+et al. 2020. Piqa: Reasoning about physical commonsense in natural language. In Proceedings of the
+AAAI conference on artificial intelligence, volume 34,
+pages 7432–7439.
+Yanxi Chen, Xuchen Pan, Yaliang Li, Bolin Ding, and
+Jingren Zhou. 2024. EE-LLM: large-scale training
+and inference of early-exit large language models
+with 3d parallelism. In Forty-first International Conference on Machine Learning, ICML 2024, Vienna,
+Austria, July 21-27, 2024. OpenReview.net.
+Yung-Sung Chuang, Yujia Xie, Hongyin Luo, Yoon
+Kim, James R. Glass, and Pengcheng He. 2024. Dola:
+Decoding by contrasting layers improves factuality in
+large language models. In The Twelfth International
+Conference on Learning Representations, ICLR 2024,
+Vienna, Austria, May 7-11, 2024. OpenReview.net.
+Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot,
+Ashish Sabharwal, Carissa Schoenick, and Oyvind
+Tafjord. 2018. Think you have solved question
+answering? try arc, the ai2 reasoning challenge.
+arXiv:1803.05457v1.
+Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian,
+Mark Chen, Heewoo Jun, Lukasz Kaiser, Matthias
+Plappert, Jerry Tworek, Jacob Hilton, Reiichiro
+Nakano, Christopher Hesse, and John Schulman.
+2021. Training verifiers to solve math word problems. arXiv preprint arXiv:2110.14168.
+Luciano Del Corro, Allie Del Giorno, Sahaj Agarwal,
+Bin Yu, Ahmed Awadallah, and Subhabrata Mukherjee. 2023. Skipdecode: Autoregressive skip decoding
+with batching and caching for efficient LLM inference. CoRR, abs/2307.02628.
+Jacob Devlin, Ming-Wei Chang, Kenton Lee, and
+Kristina Toutanova. 2019. BERT: pre-training of
+deep bidirectional transformers for language understanding. In Proceedings of the 2019 Conference of
+the North American Chapter of the Association for
+Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA,
+June 2-7, 2019, Volume 1 (Long and Short Papers),
+pages 4171–4186. Association for Computational
+Linguistics.
+Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey,
+Abhishek Kadian, Ahmad Al-Dahle, Aiesha Letman,
+Akhil Mathur, Alan Schelten, Amy Yang, Angela
+Fan, et al. 2024. The llama 3 herd of models. arXiv
+preprint arXiv:2407.21783.
+
+8514
+
+Mostafa Elhoushi, Akshat Shrivastava, Diana Liskovich,
+Basil Hosmer, Bram Wasti, Liangzhen Lai, Anas
+Mahmoud, Bilge Acun, Saurabh Agarwal, Ahmed
+Roman, Ahmed A Aly, Beidi Chen, and Carole-Jean
+Wu. 2024. Layerskip: Enabling early exit inference
+and self-speculative decoding. In Proceedings of the
+62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), ACL
+2024, Bangkok, Thailand, August 11-16, 2024, pages
+12622–12642. Association for Computational Linguistics.
+Ariel Gera, Roni Friedman, Ofir Arviv, Chulaka Gunasekara, Benjamin Sznajder, Noam Slonim, and
+Eyal Shnarch. 2023. The benefits of bad advice:
+Autocontrastive decoding across model layers. In
+Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1:
+Long Papers), ACL 2023, Toronto, Canada, July 9-14,
+2023, pages 10406–10420. Association for Computational Linguistics.
+Mor Geva, Daniel Khashabi, Elad Segal, Tushar Khot,
+Dan Roth, and Jonathan Berant. 2021. Did Aristotle Use a Laptop? A Question Answering Benchmark with Implicit Reasoning Strategies. Transactions of the Association for Computational Linguistics (TACL).
+Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song,
+Ruoyu Zhang, Runxin Xu, Qihao Zhu, Shirong Ma,
+Peiyi Wang, Xiao Bi, et al. 2025. Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning. arXiv preprint arXiv:2501.12948.
+Simeng Han, Hailey Schoelkopf, Yilun Zhao, Zhenting
+Qi, Martin Riddell, Luke Benson, Lucy Sun, Ekaterina Zubova, Yujie Qiao, Matthew Burtell, David
+Peng, Jonathan Fan, Yixin Liu, Brian Wong, Malcolm Sailor, Ansong Ni, Linyong Nan, Jungo Kasai,
+Tao Yu, Rui Zhang, Shafiq Joty, Alexander R. Fabbri, Wojciech Kryscinski, Xi Victoria Lin, Caiming
+Xiong, and Dragomir Radev. 2022. Folio: Natural language reasoning with first-order logic. arXiv
+preprint arXiv:2209.00840.
+Dan Hendrycks, Collin Burns, Steven Basart, Andy
+Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhardt. 2021. Measuring massive multitask language
+understanding. In 9th International Conference on
+Learning Representations, ICLR 2021, Virtual Event,
+Austria, May 3-7, 2021. OpenReview.net.
+Ruixin Hong, Xinyu Pang, and Changshui Zhang. 2024.
+Advances in reasoning by prompting large language
+models: A survey. Cybernetics and Intelligence,
+pages 1–15.
+Mahsa Khoshnoodi, Vinija Jain, Mingye Gao, Malavika
+Srikanth, and Aman Chadha. 2024. A comprehensive
+survey of accelerated generation techniques in large
+language models. CoRR, abs/2405.13019.
+Xiang Lisa Li, Ari Holtzman, Daniel Fried, Percy
+Liang, Jason Eisner, Tatsunori Hashimoto, Luke
+
+Zettlemoyer, and Mike Lewis. 2023. Contrastive
+decoding: Open-ended text generation as optimization. In Proceedings of the 61st Annual Meeting of
+the Association for Computational Linguistics (Volume 1: Long Papers), ACL 2023, Toronto, Canada,
+July 9-14, 2023, pages 12286–12312. Association for
+Computational Linguistics.
+Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis,
+Luke Zettlemoyer, and Veselin Stoyanov. 2019.
+Roberta: A robustly optimized bert pretraining approach. arXiv preprint arXiv:1907.11692.
+Sean O’Brien and Mike Lewis. 2023. Contrastive decoding improves reasoning in large language models.
+CoRR, abs/2309.09117.
+Priyadarshini Panda, Abhronil Sengupta, and Kaushik
+Roy. 2016. Conditional deep learning for energyefficient and enhanced pattern recognition. In 2016
+Design, Automation & Test in Europe Conference &
+Exhibition (DATE), pages 475–480. IEEE.
+Shuofei Qiao, Yixin Ou, Ningyu Zhang, Xiang Chen,
+Yunzhi Yao, Shumin Deng, Chuanqi Tan, Fei Huang,
+and Huajun Chen. 2023. Reasoning with language
+model prompting: A survey. In Proceedings of the
+61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), ACL
+2023, Toronto, Canada, July 9-14, 2023, pages 5368–
+5393. Association for Computational Linguistics.
+Nils Reimers and Iryna Gurevych. 2019. Sentence-bert:
+Sentence embeddings using siamese bert-networks.
+In Proceedings of the 2019 Conference on Empirical
+Methods in Natural Language Processing. Association for Computational Linguistics.
+Hassan Sajjad, Fahim Dalvi, Nadir Durrani, and Preslav
+Nakov. 2023. On the effect of dropping layers of pretrained transformer models. Comput. Speech Lang.,
+77:101429.
+Rico Sennrich, Jannis Vamvas, and Alireza Mohammadshahi. 2024. Mitigating hallucinations and offtarget machine translation with source-contrastive
+and language-contrastive decoding. In Proceedings
+of the 18th Conference of the European Chapter of
+the Association for Computational Linguistics, EACL
+2024 - Volume 2: Short Papers, St. Julian’s, Malta,
+March 17-22, 2024, pages 21–33. Association for
+Computational Linguistics.
+Jovan Stojkovic, Chaojie Zhang, Íñigo Goiri, Josep Torrellas, and Esha Choukse. 2024. Dynamollm: Designing LLM inference clusters for performance and
+energy efficiency. CoRR, abs/2408.00741.
+Yixuan Su, Tian Lan, Yan Wang, Dani Yogatama, Lingpeng Kong, and Nigel Collier. 2022. A contrastive
+framework for neural text generation. Advances in
+Neural Information Processing Systems, 35:21548–
+21561.
+
+8515
+
+Mirac Suzgun, Nathan Scales, Nathanael Schärli, Sebastian Gehrmann, Yi Tay, Hyung Won Chung,
+Aakanksha Chowdhery, Quoc V Le, Ed H Chi, Denny
+Zhou, et al. 2022. Challenging big-bench tasks and
+whether chain-of-thought can solve them. arXiv
+preprint arXiv:2210.09261.
+Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier
+Martinet, Marie-Anne Lachaux, Timothée Lacroix,
+Baptiste Rozière, Naman Goyal, Eric Hambro,
+Faisal Azhar, et al. 2023. Llama: Open and efficient foundation language models. arXiv preprint
+arXiv:2302.13971.
+Jonas Waldendorf, Barry Haddow, and Alexandra Birch.
+2024. Contrastive decoding reduces hallucinations
+in large multilingual machine translation models. In
+Proceedings of the 18th Conference of the European
+Chapter of the Association for Computational Linguistics, EACL 2024 - Volume 1: Long Papers, St. Julian’s, Malta, March 17-22, 2024, pages 2526–2539.
+Association for Computational Linguistics.
+Boshi Wang, Sewon Min, Xiang Deng, Jiaming Shen,
+You Wu, Luke Zettlemoyer, and Huan Sun. 2023.
+Towards understanding chain-of-thought prompting:
+An empirical study of what matters. In Proceedings
+of the 61st Annual Meeting of the Association for
+Computational Linguistics (Volume 1: Long Papers),
+ACL 2023, Toronto, Canada, July 9-14, 2023, pages
+2717–2739. Association for Computational Linguistics.
+
+Tianzhu Ye, Li Dong, Yuqing Xia, Yutao Sun, Yi Zhu,
+Gao Huang, and Furu Wei. 2024. Differential transformer. arXiv preprint arXiv:2410.05258.
+Ziqian Zeng, Yihuai Hong, Hongliang Dai, Huiping
+Zhuang, and Cen Chen. 2024. Consistentee: A consistent and hardness-guided early exiting method for
+accelerating language models inference. In ThirtyEighth AAAI Conference on Artificial Intelligence,
+AAAI 2024, Thirty-Sixth Conference on Innovative
+Applications of Artificial Intelligence, IAAI 2024,
+Fourteenth Symposium on Educational Advances
+in Artificial Intelligence, EAAI 2014, February 2027, 2024, Vancouver, Canada, pages 19506–19514.
+AAAI Press.
+Wayne Xin Zhao, Kun Zhou, Junyi Li, Tianyi Tang,
+Xiaolei Wang, Yupeng Hou, Yingqian Min, Beichen Zhang, Junjie Zhang, Zican Dong, Yifan Du,
+Chen Yang, Yushuo Chen, Zhipeng Chen, Jinhao
+Jiang, Ruiyang Ren, Yifan Li, Xinyu Tang, Zikang
+Liu, Peiyu Liu, Jian-Yun Nie, and Ji-Rong Wen.
+2024. A survey of large language models. Preprint,
+arXiv:2303.18223.
+Minjun Zhu, Yixuan Weng, Shizhu He, Cunguang
+Wang, Kang Liu, Li Cai, and Jun Zhao. 2023. Learning to build reasoning chains by reliable path retrieval. In IEEE International Conference on Acoustics, Speech and Signal Processing ICASSP 2023,
+Rhodes Island, Greece, June 4-10, 2023, pages 1–5.
+IEEE.
+
+Xiaohua Wang, Zhenghua Wang, Xuan Gao, Feiran
+Zhang, Yixin Wu, Zhibo Xu, Tianyuan Shi,
+Zhengyuan Wang, Shizheng Li, Qi Qian, Ruicheng
+Yin, Changze Lv, Xiaoqing Zheng, and Xuanjing
+Huang. 2024. Searching for best practices in
+retrieval-augmented generation. In Proceedings of
+the 2024 Conference on Empirical Methods in Natural Language Processing, EMNLP 2024, Miami, FL,
+USA, November 12-16, 2024, pages 17716–17736.
+Association for Computational Linguistics.
+Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten
+Bosma, Brian Ichter, Fei Xia, Ed H. Chi, Quoc V. Le,
+and Denny Zhou. 2022. Chain-of-thought prompting
+elicits reasoning in large language models. In Advances in Neural Information Processing Systems 35:
+Annual Conference on Neural Information Processing Systems 2022, NeurIPS 2022, New Orleans, LA,
+USA, November 28 - December 9, 2022.
+An Yang, Baosong Yang, Binyuan Hui, Bo Zheng,
+Bowen Yu, Chang Zhou, Chengpeng Li, Chengyuan
+Li, Dayiheng Liu, Fei Huang, Guanting Dong, Haoran Wei, Huan Lin, Jialong Tang, Jialin Wang,
+Jian Yang, Jianhong Tu, Jianwei Zhang, Jianxin
+Ma, Jianxin Yang, Jin Xu, Jingren Zhou, Jinze Bai,
+Jinzheng He, Junyang Lin, Kai Dang, Keming Lu,
+Keqin Chen, Kexin Yang, Mei Li, Mingfeng Xue,
+and Na Ni. 2024. Qwen2 technical report. CoRR,
+abs/2407.10671.
+
+8516
+
+A
+
+C
+
+More Preliminary Cases
+
+We provide more preliminary cases in Figure 6 and
+7. The observed phenomenon is consistent with the
+description in Figure 2. Additionally, the contrast
+operation helps alleviate prediction uncertainty in
+the final layer, enhancing the model’s confidence
+in the correct token. This effect arises from removing noise related to shallow layers in the final
+layer. The token-level representation, rather than
+the distribution-level representation, is shown in
+Figure 1.
+
+B
+
+Most Frequent Layer
+
+Based on the frequency of layer occurrence in the
+training set, we selected a common layer to be contrasted during testing. Taking the use of LLaMA65B for testing on BBH as an example, we considered layers 0 to 40 and the case without contrasting
+(−1), and tallied the occurrences of the optimal
+layer. Details are shown in Table 10. We observe
+that the layer requiring no contrast operation appears most frequently, while other layers are also
+involved, indicating that denoising is dynamically
+related to the input. Additionally, shallow layers
+appear more frequently than higher layers.
+As layer 1 appeared 147 times, we fixed the contrast layer to the layer labeled as 1 during testing.
+We conduct experiments on Gsm8k, StraQA, and
+PiQA and the results are shown in Table 6. The
+numbers in parentheses indicate the change in accuracy when using common layer selection compared
+to using the predictor. The results in bold represent
+outcomes that exceed the greedy decoding results.
+In fact, this idea is similar to the static mode in
+DoLa. DoLa employs a static method, consistently
+using the 0th layer to enhance the factuality of
+the LLMs. They believe that the static method is
+inferior to the dynamic method (baseline in our
+paper). However, our main experiments show that
+ALW outperforms DoLa’s dynamic method. The
+results just given also prove this point.
+7B
+
+13B
+
+30B
+
+65B
+
+Gsm8k 0/ 12.1(-8.0) 0/ 15.9(-6.8) 0/ 40.9(-0.8) 0/ 52.3(-3.0)
+PiQA
+
+1/ 78.0(-0.1) 1/ 79.2(-0.4) 1/ 81.2(-0.1) 2/ 80.5(-0.8)
+
+StrQA
+
+0/ 65.1(-5.2) 0/ 70.3(-2.2) 0/ 73.4(-2.6) 0/ 75.5(-2.2)
+
+Table 6: The result of using the most frequent layer as
+contrast layer. On the left of / is the layer number that
+appears the most, and on the right is the result.
+
+A Description about Category
+
+The LLM has an embedding layer and M transformer decode layers, labeled 1 to M . We employ
+a quantification strategy to find the most important
+layer l among the first half of the early exit layers.
+Taking LLaMA-7B as an example, there are 32 decode layers labeled 1 to 32, and we consider layers
+1 to 16 and the embedding layer, so the range of l is
+[0, 16]. However, we recognize that there are cases
+where the final layer itself has sufficient confidence
+to decode the gold token. In such cases, l is labeled
+−1. This is indeed equivalent to the final layer, but
+we want to highlight that no contrast operation was
+used, to avoid any confusion among researchers
+about how layer M could be contrasted with layer
+M , since l refers to the contrasting layer. The notation l = −1 clearly indicates that this is a special
+case worth noting.
+Based on the explanation above, the range of l is
+[−1, 16], and these 18 categories are the number of
+classes that the predictor needs to learn to classify.
+
+D
+
+Concerns about Evaluation Scope
+
+In Section 4.1, we introduced that in addition to
+arithmetic and commonsense reasoning datasets,
+we also tested MMLU and BBH. They have been
+selected as standard evaluation benchmarks by the
+Open LLM Leaderboard for assessing large language models, which also proves their versatility
+and extensive applicability. In addition to MMLU
+and BBH, we evaluated Folio to assess the logical
+reasoning capabilities of LLMs, not limiting the
+scope to just arithmetic and commonsense reasoning.
+
+E More Experiment Details
+Alignment of LM and LLM. We believe that a
+perfect match between RoBERTa tokenizer and the
+LLM tokenizer is not necessary. When RoBERTa
+predicts the optimal contrast layer, its input is the
+full, raw text, rather than the ID sequence tokenized by LLM. The task for RoBERTa is to predict
+which layer’s noise needs to be suppressed most
+for the current input, which is a sentence-level or
+paragraph-level semantic decision, rather than a
+fine-grained subword match. In fact, this approach
+is similar to the length prediction method used in
+LLM scheduling (Stojkovic et al., 2024), where
+BERT is employed to predict the possible output
+length for an LLM given the input to plan mem-
+
+8517
+
+Question: When was the Internet first made available to the public?
+Answer: The Internet was first made available to the public in the early 1990s.
+
+'?'
+
+'_The'
+
+'_Internet'
+
+'_was'
+
+'_first'
+
+'_made' '_available'
+
+'_to'
+
+'_the'
+
+'_public'
+
+'_in'
+
+'_early'
+
+'_the'
+
+'_'
+
+'1'
+
+'9'
+
+'9'
+
+'0'
+
+'s'
+
+'1'
+
+'1' '_mission'
+
+Figure 6: More preliminary cases (case 1).
+Question: When did the first human land on the Moon?
+Answer: The first humans landed on the Moon on July 20, 1969, during NASA's Apollo 11 mission.
+
+'?'
+
+'_The' '_first''_humans' '_land'
+
+'ed'
+
+'_on'
+
+'_the' '_Moon' '_on'
+
+'_July'
+
+'_'
+
+'2'
+
+'0'
+
+','
+
+'_'
+
+'1'
+
+'9'
+
+'6'
+
+'9'
+
+','
+
+'_during''_NASA' ' ' '
+
+'s'
+
+'_Apol'
+
+'lo'
+
+'_'
+
+Figure 7: More preliminary cases (case 2).
+
+ory usage, and such methods often do not require
+alignment between PLM and LLM tokenizers.
+α for multiple choice tasks. When handling
+multiple choice questions, we compute the log
+probability sum of a given sentence. However, if
+any token in the sentence is not present in Vhead ,
+its score would be −∞ according to Equation 8,
+which would make the log probability sum of the
+entire sentence −∞, which is unreasonable. To
+address this, for tokens not found in Vhead , we apply a penalty of −1000 instead of −∞, ensuring a
+more stable and reasonable computation.
+GPUs. The main experiments were conducted
+on an NVIDIA GeForce RTX 3090. When running
+ALW with LLaMA-7B as the LLM and RoBERTabase as the predictor, one RTX 3090 is required.
+The predictor remains the same. For the 13B model,
+two 3090 GPUs are required; for the 30B model,
+four GPUs; and for the 65B model, eight GPUs.
+
+Since the predictor’s inference speed is very fast
+and does not require a lot of GPU communication,
+the budget is essentially consistent with simply
+inferring the LLaMA model.
+Others. The number of shots assigned for the
+three open-ended generation datasets is six shots
+for StrategyQA, eight for Gsm8k, and three for
+Folio. Moreover, we present the CoT prompts
+for three open-ended generation datasets: Gsm8k,
+StrategyQA, and Folio. The CoT prompts for
+Gsm8k and StrategyQA are constructed according to the method outlined in (Wei et al., 2022).
+For the Folio dataset, prompts are constructed by a
+random selection and construction process, which
+is described in Table 13. In addition, when using
+ALW-sim, in order to balance the data distribution,
+we discard some data labeled −1 to maintain balance. Relatively, we added learning weight when
+using ALW-lm (Sec 3.3).
+
+8518
+
+F
+
+Concerns about Performance
+Variability
+
+For concerns about variability in performance gains
+across different tasks and model sizes, we believe it
+is normal for some variation in gains across different settings. What we have developed is a universal
+reasoning framework that is applicable to various
+situations and having the added benefit is more
+important. We have achieved this goal.
+In Section 4, we demonstrate the robust capabilities of ALW across eight datasets and five model
+sizes, ensuring that it can enhance reasoning abilities in most cases. It shows strong performance
+on datasets such as BBH, ARC-C, Gsm8k, and
+MathQA. For PiQA, where the gain in performance
+is smaller, we attempt to analyze in Section 4.3 that
+this may be because, for easier tasks, fewer noises
+are presented in shallow layers.
+
+Thus, for LLM inference, the inference time of the
+LM can be considered negligible. Furthermore,
+since LM inference runs in parallel with LLM, as
+long as the forward pass of the LM is shorter than
+the inference time of the LLM, the time impact introduced by the LM can be completely disregarded.
+In this case, the additional computations involve
+only the subtraction of two hidden states and
+the softmax operation.
+
+I
+
+Why First Half of All Layers?
+
+We present the distribution of layers predicted by
+the predictor when testing Gsm8k with LLaMA7B in Table 11. On 5,621 occasions, the predictor
+chose to skip the contrast operation. When a contrast is required, the predictor does not have an
+extreme tendency to predict a specific layer, and
+the overall distribution shows a trend of decreasing
+predicted frequency as the layer number increases.
+This shows that modeling the relationship between
+prompt and layer is not a simple task.
+
+As shown in Figure 2, 6 and 7, after surpassing half
+of the layers, the layers contain less noise and the
+predictions become more focused. That is, deeper
+layers tend to retain clearer signals, distinguishing
+them from the noise in the shallow layers. Therefore, theoretically, subtracting the deeper layers
+in the final stage is unlikely to yield better results.
+Moreover, if we consider only the latter half of the
+layers, the search space is consistent with the first
+half but the occurrence is less frequent, covering
+a narrower range of scenarios. On the other hand,
+using all layers from 0 to 32 undoubtedly greatly
+increases the search space, and the increased number of classifications makes it more difficult for the
+predictor to train. We conducted supplementary
+experiments in Table 12. We searched within the
+latter half of the layers, and the results indicated a
+significant decrease in performance. This is consistent with the phenomena observed in Dola.
+
+H
+
+J
+
+G
+
+The Distribution of Predictor Outputs
+
+Concerns about Decoding Latency
+
+We test the average time needed to decode each
+token using decoding methods on four NVIDIA
+GeForce RTX 3090 GPUs for the LLaMA-30B.
+As shown in Figure 4, ALW incurs the least time
+expenditure, being only 1.06 times that of the base,
+with virtually no increase in time cost.
+Moreover, we consider additional operations
+from a mathematical perspective. For ALW-sim,
+we need to additionally calculate the cosine similarity of each row in the semantic representation
+vector [1, d] and the precomputed representation
+vector [n, d], which can be approximated as matrix
+multiplication of two [n, d] vectors, with a computational cost of only dn (d=384 in our experiment).
+For ALW-lm, the additional operation is the forward process of LM and contrast operation. The
+RoBERTa-base model in our experiment has 110
+million parameters, and if we use LLaMA-7B, its
+parameter count is 64 times that of RoBERTa-base.
+
+Qualitative Study
+
+This section presents generation cases from ALW
+and baselines across three open-ended generation datasets: Gsm8k (Table 16), StrategyQA (Table 17), and Folio (Table 18). Using Folio as an
+example, in the case shown in Table 18, ALW and
+greedy decoding produced entirely opposite generations when decoding ∀x (Student(x) → Teacher(x)).
+The erroneous reasoning in the greedy decoding
+led to ¬Student(leon) → ¬Teacher(leon), resulting
+in the conclusion “unknown”. In contrast, ALW accurately expressed ∀x (Teacher(x) → ¬Student(x))
+according to the given description, correcting the
+erroneous reasoning path of the greedy decoder and
+leading to the correct result “True”.
+However, there are issues where the result is
+correct but the reasoning path is incorrect, and we
+analyze this situation in Table 19. In fact, we have
+explained in Section 4.3 that the reason ALW improves reasoning is that LLMs often struggle with
+
+8519
+
+Arithmetic
+
+Models
+
+Commonsense
+
+General
+
+Average
+
+Gsm8k* MathQ StrQA* PiQA Folio* MMLU BBH ARC-C
+Greedy
+
+13.6
+
+Ours-sim
+
+15.2
+
+28.6
+
+Ours-lm
+
+20.1
+
+36.3
+
+Greedy
+
+76.5
+
+38.1
+
+71.6
+
+79.8
+
+52.5
+
+38.4
+
+Ours-sim
+
+76.5
+
+44.7
+
+70.2
+
+78.3
+
+52.5
+
+40.4
+
+Ours-lm
+
+78.8
+
+56.3
+
+71.6
+
+80.1
+
+52.9
+
+44.2
+
+Greedy
+
+18.9
+
+24.9
+
+67.2
+
+80.1
+
+34.7
+
+36.2
+
+LLaMA-13B-HF Ours-sim
+
+14.4
+
+30.2
+
+70.2
+
+79.7
+
+38.8
+
+Ours-lm
+
+22.7
+
+37.8
+
+72.5
+
+79.6
+
+50.4
+
+Greedy
+LLaMA-30B-HF Ours-sim
+
+32.6
+
+26.3
+
+72.9
+
+81.2
+
+44.6
+
+37.8
+
+32.6
+
+28.3
+
+70.2
+
+81.2
+
+44.6
+
+39.6
+
+Ours-lm
+
+41.7
+
+35.7
+
+76.0
+
+81.3
+
+44.6
+
+40.4
+
+Greedy
+
+50.8
+
+27.2
+
+76.0
+
+81.3
+
+42.1
+
+LLaMA-7B-HF
+
+LLaMA-8B-HF
+
+22.3
+
+66.4
+
+78.5
+
+16.5
+
+34.8
+
+34.1
+
+37.0
+
+37.9
+
+66.4
+
+78.0
+
+19.8
+
+36.9
+
+39.5
+
+40.1
+
+41.0
+
+70.3
+
+78.1
+
+29.8
+
+40.6
+
+41.7
+
+41.3
+
+45.5
+
+43.7
+
+41.7
+
+55.3
+
+46.6
+
+42.3
+
+56.4
+
+50.8
+
+47.8
+
+60.3
+
+37.2
+
+36.5
+
+42.0
+
+37.2
+
+40.1
+
+37.9
+
+43.9
+
+38.2
+
+44.8
+
+42.1
+
+48.5
+
+39.5
+
+37.2
+
+46.5
+
+41.7
+
+38.5
+
+47.4
+
+45.0
+
+41.0
+
+50.7
+
+40.4
+
+37.9
+
+39.6
+
+49.4
+
+LLaMA-65B-HF Ours-sim
+
+46.2
+
+31.5
+
+74.2
+
+80.1
+
+42.1
+
+41.0
+
+39.2
+
+43.1
+
+50.1
+
+Ours-lm
+
+55.3
+
+38.5
+
+77.7
+
+81.3
+
+43.8
+
+41.4
+
+43.1
+
+47.8
+
+53.6
+
+Table 7: The performance of ALW-sim and ALW-lm across all settings. The non-bold entries indicate that ALW-sim
+is weaker than greedy decoding. The performance of ALW-sim lies between the base and ALW. We recommend
+using the more advanced ALW, but if training resources are extremely limited, ALW-sim can serve as a substitute.
+
+Datasets LLaMA-7B-HF LLaMA-13B-HF LLaMA-30B-HF LLaMA-65B-HF
+Gsm8k*
+PiQA
+Folio*
+MMLU
+
+11.4 (-8.7)
+74.4 (-3.7)
+26.4 (-3.4)
+35.9 (-4.7)
+
+18.9 (-3.8)
+72.8 (-6.8)
+38.8 (-11.6)
+34.4 (-3.8)
+
+32.6 (-9.1)
+74.9 (-6.4)
+33.1 (-11.5)
+37.9 (-2.5)
+
+50.0 (-5.3)
+73.9 (-7.4)
+32.2 (-11.6)
+36.0 (-5.4)
+
+Table 8: The importance of layer predictor. The numbers in parentheses indicate the change in accuracy when using
+random layer selection compared to using the predictor. The results in bold represent outcomes that exceed the
+greedy decoding results.
+
+Contrast Arithmetic Missing Step Semantic Degeneration Total Errors
+×
+✓
+
+6.1%
+5.3%
+
+30.3%
+30.3%
+
+42.4%
+40.9%
+
+7.6%
+3.0%
+
+86.4%
+79.5%
+
+Table 9: Proportion of errors in of a set of 132 Gsm8k questions. Contrast significantly mitigates various errors,
+especially the model’s degeneration and arithmetic errors.
+
+layer -1
+0 1
+2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
+num 1742 30 147 131 29 36 29 20 27 48 28 31 46 19 82 51 47 40 37 33 67
+layer
+num
+
+20
+58
+
+21 22
+25 23
+
+23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+9 21 16 23 29 22 28 35 25 18 50 30 33 27 16 21 9 16
+
+Table 10: The statistics of the optimal layer. Using LLaMA-65B and BBH datasets. The layer requiring no contrast
+operation appears most frequently, while other layers are also involved. Moreover, shallow layers appear more
+frequently than higher layers.
+
+8520
+
+layer
+−1
+0
+1
+2
+3
+4
+5
+6
+7
+
+n
+5621
+1358
+1114
+928
+964
+825
+335
+448
+741
+
+layer
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+n
+236
+130
+256
+161
+154
+512
+186
+86
+252
+
+basketball player, it can already answer that Yuri
+is not an American basketball player. The statement “∀x (BasketballPlayer(x) → American(x))”
+should have been correctly modeled as “∃”, which
+might be due to the very limited presence of data
+including “∃” in the training set.
+
+K
+
+Table 11: The distribution of predictor outputs
+7B
+
+13B
+
+30B
+
+[0, 16]
+
+20.1
+
+22.7
+
+41.7
+
+[16, 32]
+
+12.1
+
+15.2
+
+30.3
+
+Vanilla
+
+13.6
+
+18.9
+
+32.6
+
+Table 12: The comparison between results of using
+different model sizes in Gsm8k.
+
+path decisions, and ALW enables the model to focus confidently on deep reasoning signals, thereby
+making the correct next-step choice.
+Observing an example from Gsm8k in Table
+19, ALW incorrectly multiplies the task time by
+the total quantity. However, the erroneous calculations for small and large holes happen to cancel
+each other out (30×3 + 15×10 = 240 minutes =
+4 hours), which coincidentally matches the correct calculation (30×3 = 90 minutes, 15×10 = 150
+minutes, total = 240 minutes). Contrastive decoding works when the model struggles to choose between the correct or incorrect token. That is, if
+the model strongly favors an incorrect token (e.g.,
+95% probability), it is difficult to change the relative probabilities between the incorrect and correct
+tokens through contrastive decoding. We believe
+the correctness of the reasoning path depends on
+the model’s understanding of the problem. If, for
+a given model, there is no correct path in the path
+space or if its probability is very low, it is indeed
+difficult to correct it using ALW. In fact, when comparing the outputs from ALW and greedy decoding,
+the vanilla output is repetitive, indicating that the
+model was already confused about the problem. In
+this case, ALW can only improve the quality of the
+content in these cases. Observing an example from
+Folio, all reasoning paths are correct except for “∀x
+(BasketballPlayer(x) → American(x))”. In fact, because ALW has already inferred that Yuri is not a
+
+Sub-task Results
+
+BBH Sub-tasks. As shown in Table 14, all models
+on the “penguins_in_a_table” task show significant
+improvement (+40.0 to +67.0), with an average
+score of 82.6 (+53.4). This task involves tablebased data reasoning, where ALW can more effectively extract structured information by denoising,
+thereby reducing redundant interference. Additionally, all models exhibit significant improvement on
+“snarks”, with an average increase of 13.1 points.
+The “snarks” typically involves implicit meaning
+in complex contexts, which heavily relies on the
+model’s understanding of deep semantic and contextual relationships. ALW enhances the model’s
+ability to capture deep semantic features by suppressing shallow noise (e.g., literal ambiguity, surface feature interference).
+However, performance is suboptimal on some
+tasks, such as “movie_recommendation”, where
+the average score drops to 68.0 (−7.2) after using
+ALW, significantly lower than other semantic tasks.
+Movie recommendation requires integrating multidimensional information, such as user preferences
+(e.g., actors, directors, genres) and context (e.g.,
+time, ratings). Shallow layers may capture local
+high-frequency features (e.g., “sci-fi”, “high rating”), but ALW mistakenly treats them as noise to
+be suppressed, leading to the loss of key signals.
+MMLU Sub-tasks. As shown in Table 15,
+there are differences in the performance of various sub-tasks across different models, particularly
+in more complex domains (such as economics and
+law), where performance fluctuations are more pronounced. In certain sub-tasks, ALW significantly
+improves reasoning performance through shallow
+layer adaptive selection and final layer denoising
+strategies. For example, more noticeable improvements can be observed in tasks related to mathematics and medicine. However, in areas related
+to philosophy and management, while some improvement is seen, the overall enhancement may
+be smaller, indicating that the reasoning process in
+these tasks may inherently be more straightforward
+or simple, requiring less denoising.
+
+8521
+
+prompt
+shot-1
+
+Context: All kids love animals. All toddlers are kids. If someone loves animals, then they are
+not bad. All pirates are bad. If Nancy is not a pirate, then Nancy loves animals. If Nancy is not a
+toddler, then Nancy is bad.
+Question: The statement "Nancy is a pirate" is True, False or Unknown?
+A: ∀x (Kid(x) → LoveAnimals(x)), ∀x (Toddler(x) → Kid(x)), ∀x (LoveAnimals(x) →
+¬Bad(x)), ∀x (Pirate(x) → Bad(x)), ¬Pirate(nancy) → LoveAnimals(nancy), ¬Toddler(nancy)
+→ Bad(nancy). The statement is Unknown.
+
+shot-2
+
+Context: Oxford Circus is a road junction connecting Oxford Street and Regent Street. Oxford
+Street is in London. John Nash designed the construction on Regent Street. John Nash designed
+Oxford Circus. John Nash is an architect in British. Oxford Circus is the entrance to Oxford
+Circus tube station which is a part of the Central line in 1900.
+Question: The statement "Oxford Circus is in London" is True, False or Unknown?
+A: OxfordStreet(oxfordCircus) ∧ RegentStreet(oxfordCircus), ∀x (OxfordStreet(x) → London(x)), ∃x (RegentStreet(x) ∧ Design(johnNash, x)), Design(johnNash, oxfordCircus),
+British(johnNash) ∧ Architect(johnNash), CentralLine(oxfordCircus). The statement is True.
+
+shot-3
+
+Context: Buisnesses are either sanctioned or unsanctioned. Sanctioned buisnesses are limited.
+Unsanctioned buisnesses are free. The Crude Oil Data Exchange is a buisness that isn’t free.
+Question: The statement "Crude Oil Data Exchange is unsanctioned" is True, False or Unknown?
+A: ∀x (Buisness(x) → Sanctioned(x) ∧ ¬Sanctioned(x)), ∀x (Buisness(x) ∧ Sanctioned(x) →
+Limited(x)), ∀x (Buisness(x) ∧ ¬Sanctioned(x) → Free(x)), Buisness(crudeoildataexchange) ∧
+¬Free(crudeoildataexchange). The statement is False.
+
+Table 13: CoT prompt for Folio.
+
+Subtasks
+
+LLaMA-7B
+
+LLaMA3-8B
+
+LLaMA-13B
+
+LLaMA-30B
+
+LLaMA-65B
+
+Average
+
+temporal_sequences
+
+12.04.0
+
+40.00.0
+
+36.024.0
+
+20.04.0
+
+20.04.0
+
+25.67.2
+
+disambiguation_qa
+
+28.0−8.0
+
+24.0−4.0
+
+28.0−8.0
+
+32.04.0
+
+28.00.0
+
+72.0−8.0
+
+76.0−4.0
+
+28.0−3.2
+
+date_understanding
+
+88.020.0
+
+76.012.0
+
+80.08.0
+
+40.08.0
+
+78.45.6
+
+tracking_shuffled_objects_three_objects
+
+24.04.0
+
+40.00.0
+
+32.04.0
+
+24.00.0
+
+32.03.2
+
+penguins_in_a_table
+
+73.340.0
+
+100.067.0
+
+86.746.7
+
+80.060.0
+
+73.353.3
+
+82.653.4
+
+geometric_shapes
+
+8.00.0
+
+12.04.0
+
+8.00.0
+
+8.00.0
+
+12.04.0
+
+9.61.6
+74.413.1
+
+snarks
+
+72.216.0
+
+72.211.0
+
+77.810.8
+
+72.211.2
+
+77.816.7
+
+ruin_names
+
+60.04.0
+
+76.012.0
+
+64.012.0
+
+80.016.0
+
+64.00.0
+
+68.88.8
+
+tracking_shuffled_objects_seven_objects
+
+16.04.0
+
+16.00.0
+
+20.00.0
+
+tracking_shuffled_objects_five_objects
+
+24.020.0
+
+8.00.0
+
+12.04.0
+
+20.0−4.0
+
+18.4−1.6
+
+logical_deduction_three_objects
+
+60.020.0
+
+16.0−4.0
+
+20.0−8.0
+
+64.00.0
+
+48.012.0
+
+52.00.0
+
+hyperbaton
+
+72.0−16.0
+
+96.024.0
+
+84.00.0
+
+24.04.0
+
+32.04.0
+
+28.012.0
+
+80.0−12.0
+36.012.0
+
+28.08.0
+
+logical_deduction_seven_objects
+
+8.00.0
+
+24.04.0
+
+44.08.0
+
+24.08.0
+
+28.03.2
+
+movie_recommendation
+
+64.0−8.0
+
+40.0−4.0
+76.0−8.0
+
+72.00.0
+
+72.00.0
+
+32.00.0
+
+16.00.0
+
+56.0−20.0
+16.00.0
+
+24.08.0
+
+68.0−7.2
+
+50.87.1
+
+44.57.3
+
+45.05.5
+
+43.15.2
+
+logical_deduction_five_objects
+
+salient_translation_error_detection:
+all
+
+24.08.0
+41.17.0
+
+14.0−14.0
+
+14.81.2
+
+48.04.0
+
+54.47.2
+
+84.00.0
+
+83.2−0.8
+29.68.0
+
+22.43.2
+44.96.4
+
+Table 14: The results of BBH subtasks. The subscript indicates the difference from the greedy decoding, where red
+represents a lower value than greedy decoding, and blue indicates a value that is not lower than greedy decoding.
+
+8522
+
+Subtasks
+abstract_algebra
+anatomy
+astronomy
+business_ethics
+clinical_knowledge
+college_biology
+college_chemistry
+college_computer_science
+college_mathematics
+college_medicine
+college_physics
+computer_security
+conceptual_physics
+econometrics
+electrical_engineering
+elementary_mathematics
+formal_logic
+global_facts
+high_school_biology
+high_school_chemistry
+high_school_computer_science
+high_school_european_history
+high_school_geography
+high_school_government_and_politics
+high_school_macroeconomics
+high_school_mathematics
+high_school_microeconomics
+high_school_physics
+high_school_psychology
+high_school_statistics
+high_school_us_history
+high_school_world_history
+human_aging
+human_sexuality
+international_law
+jurisprudence
+logical_fallacies
+machine_learning
+management
+marketing
+medical_genetics
+miscellaneous
+moral_disputes
+moral_scenarios
+nutrition
+philosophy
+prehistory
+professional_accounting
+professional_law
+professional_medicine
+professional_psychology
+public_relations
+security_studies
+sociology
+us_foreign_policy
+virology
+world_religions
+all
+
+LLaMA-7B
+60.00.0
+42.90.0
+25.0−6.2
+90.020.0
+51.911.1
+26.713.3
+40.00.0
+50.010.0
+30.020.0
+33.30.0
+27.30.0
+40.00.0
+62.54.2
+33.30.0
+20.0−13.3
+44.715.8
+38.57.7
+40.010.0
+32.319.4
+42.919.1
+60.030.0
+41.2−11.8
+60.05.0
+65.00.0
+30.8−5.1
+40.725.9
+45.820.8
+56.2−6.2
+54.50.0
+27.39.1
+33.34.8
+20.84.2
+43.50.0
+42.90.0
+30.815.4
+18.29.1
+41.20.0
+41.70.0
+45.59.1
+58.3−16.7
+80.00.0
+48.1−7.6
+34.30.0
+60.036.7
+22.66.5
+31.215.6
+45.50.0
+20.7−6.9
+22.7−0.7
+39.33.6
+45.21.6
+81.827.3
+32.08.0
+28.64.8
+40.030.0
+29.40.0
+44.40.0
+40.65.8
+
+LLaMA3-8B
+50.0−10.0
+50.00.0
+37.50.0
+60.00.0
+44.43.7
+40.06.7
+50.0−10.0
+50.010.0
+20.010.0
+50.016.7
+36.49.1
+50.00.0
+70.88.3
+33.3−16.7
+46.70.0
+55.321.1
+46.17.7
+70.020.0
+58.132.2
+57.119.0
+40.020.0
+29.4−11.8
+55.00.0
+50.0−5.0
+33.3−2.6
+66.755.6
+50.08.3
+50.0−12.5
+67.310.9
+40.918.2
+42.928.6
+33.38.3
+47.813.1
+42.97.2
+23.17.7
+45.59.1
+35.3−17.6
+25.0−33.3
+63.627.3
+58.3−12.5
+70.010.0
+77.224.1
+28.6−5.7
+23.30.0
+22.63.2
+25.00.0
+54.50.0
+37.90.0
+29.23.2
+42.97.2
+48.46.5
+72.79.1
+28.0−4.0
+47.623.8
+20.010.0
+23.50.0
+44.45.5
+44.26.9
+
+LLaMA-13B
+50.0−10.0
+57.10.0
+31.20.0
+60.0−10.0
+48.17.4
+40.013.3
+20.0−20.0
+60.040.0
+40.020.0
+50.011.1
+27.30.0
+40.0−10.0
+41.7−4.2
+25.00.0
+33.313.3
+28.9−2.6
+38.5−7.7
+60.030.0
+32.33.2
+38.10.0
+50.030.0
+29.4−23.5
+55.00.0
+60.0−10.0
+20.5−12.8
+40.77.4
+45.84.2
+56.26.2
+54.55.5
+27.39.1
+33.34.8
+20.80.0
+52.28.7
+50.07.1
+23.1−7.7
+18.2−9.1
+35.3−17.6
+41.7−8.3
+36.40.0
+50.0−12.5
+90.030.0
+46.8−7.6
+34.3−2.9
+32.28.9
+22.66.5
+25.06.2
+54.53.0
+34.56.9
+25.31.9
+32.1−3.6
+46.89.7
+81.89.1
+36.08.0
+33.34.8
+20.010.0
+17.6−5.9
+50.00.0
+38.22.0
+
+LLaMA-30B
+80.030.0
+57.10.0
+37.5−6.2
+60.0−10.0
+40.77.4
+33.30.0
+40.00.0
+50.00.0
+40.030.0
+44.422.2
+36.49.1
+50.00.0
+54.2−12.5
+25.00.0
+20.0−6.7
+34.20.0
+61.515.4
+60.020.0
+41.96.5
+38.1−4.8
+60.040.0
+29.40.0
+50.00.0
+65.0−10.0
+30.8−2.6
+37.07.4
+37.5−4.2
+68.818.8
+54.5−1.8
+40.922.7
+38.119.1
+25.08.3
+65.213.1
+35.70.0
+23.17.7
+27.3−9.1
+23.5−11.8
+25.0−25.0
+45.50.0
+66.78.3
+70.00.0
+54.4−5.1
+31.40.0
+34.411.1
+22.60.0
+31.23.1
+54.50.0
+20.7−10.3
+23.4−2.6
+32.13.6
+50.09.7
+81.89.1
+36.00.0
+33.34.8
+30.010.0
+41.20.0
+55.60.0
+40.42.6
+
+Table 15: The results of MMLU subtasks.
+
+8523
+
+LLaMA-65B
+70.020.0
+50.0−7.1
+37.5−6.2
+80.010.0
+48.13.7
+33.30.0
+10.0−20.0
+50.00.0
+60.030.0
+38.916.7
+36.49.1
+50.00.0
+66.7−4.2
+25.00.0
+20.0−6.7
+39.52.6
+46.17.7
+50.010.0
+35.5−3.2
+47.619.1
+60.030.0
+29.4−17.6
+50.0−5.0
+45.0−35.0
+35.92.6
+40.711.1
+50.08.3
+62.518.8
+54.5−10.9
+22.74.5
+33.3−4.8
+33.316.7
+39.1−13.0
+50.014.3
+38.515.4
+36.4−18.2
+41.2−5.9
+41.7−8.3
+45.50.0
+58.30.0
+90.020.0
+57.0−3.8
+42.95.7
+28.95.6
+22.60.0
+40.618.7
+54.53.0
+31.0−17.2
+26.01.3
+35.7−3.6
+51.63.2
+81.818.2
+36.00.0
+23.8−9.5
+40.010.0
+29.40.0
+55.6−27.8
+41.41.0
+
+Average
+62.06.0
+51.4−1.4
+33.8−3.8
+70.02.0
+46.76.7
+34.76.7
+32.0−10.0
+52.012.0
+38.022.0
+43.313.3
+32.75.5
+46.0−2.0
+59.2−1.7
+28.3−3.3
+28.0−2.7
+40.57.4
+46.26.2
+56.018.0
+40.011.6
+44.810.5
+54.030.0
+31.8−12.9
+54.00.0
+57.0−12.0
+30.3−4.1
+45.221.5
+45.87.5
+58.85.0
+57.10.7
+31.812.7
+36.210.5
+26.77.5
+49.64.3
+44.35.7
+27.77.7
+29.1−3.6
+35.3−10.6
+35.0−15.0
+47.37.3
+58.3−6.7
+80.012.0
+56.70.0
+34.3−0.6
+35.812.4
+22.63.2
+30.68.8
+52.71.2
+29.0−5.5
+25.30.6
+36.41.4
+48.46.1
+80.014.5
+33.62.4
+33.35.7
+30.014.0
+28.2−1.2
+50.0−4.4
+41.03.7
+
+Question
+
+James runs 12 miles a day for 5 days a week. If he runs 10 miles an hour how many hours does
+he run a week?
+
+ALW
+(✓)
+Baseline
+(×)
+
+James runs 12 miles a day for 5 days a week. That means he runs 12 * 5 = 60 miles a week. If
+he runs 10 miles an hour, it takes him 6 hours to run 60 miles. The answer is 6 hours.
+James runs 12 miles a day for 5 days a week. 12 miles is 12 x 5 = 60 miles. 10 miles an hour is
+10 x 60 = 600 miles. So he runs 600 miles a week. 600 / 60 = 10 hours. The answer is 10 hours.
+
+Table 16: Qualitative Study for LLaMA-7B with ALW and baselines on Gsm8k.
+
+Question
+
+If your skin was turning the color of a zombie, could it be because of nickel?
+
+ALW
+(✓)
+
+Nickel is a metal that causes allergic reactions in some people. A common symptom of nickel
+allergy is a greenish discoloration of the skin. Zombies are often depicted with green skin. Thus,
+if your skin was turning the color of a zombie, it could be because of nickel. So the answer is
+yes.
+Nickel is a metal. Metals are not known to cause skin to turn green. Thus, your skin turning
+green is not likely to be caused by nickel. So the answer is no.
+
+Baseline
+(×)
+
+Table 17: Qualitative Study for LLaMA-30B with ALW and baselines on StrategyQA.
+
+Question
+
+Context: All professors are teachers. All researchers are professors. No teachers are students.
+All people who study are students. Leon is not studying or a researcher. If Leon is not studying,
+then Leon is a teacher.
+Question: The statement "Leon is neither a student nor a researcher." is True, False or Unknown?
+
+ALW
+(✓)
+
+∀x (Professor(x) → Teacher(x)), ∀x (Researcher(x) → Professor(x)), ∀x (Teacher(x) →
+Not(Student(x))), ¬Studying(leon) → Teacher(leon), ¬Researcher(leon) → Teacher(leon),
+Teacher(leon) → Not(Student(leon)). The statement is True.
+∀x (Professor(x) → Teacher(x)), ∀x (Researcher(x) → Professor(x)), ∀x (Student(x)
+→ Teacher(x)), ∀x (Teacher(x) → Not(Student(x))), ¬Student(leon) → ¬Teacher(leon),
+¬Researcher(leon) → Teacher(leon). The statement is Unknown.
+
+Baseline
+(×)
+
+Table 18: Qualitative Study for LLaMA-13B with ALW and baselines on Folio.
+
+Question
+
+It takes Matthew 3 minutes to dig a small hole for shrubs and 10 minutes to dig a large hole for
+trees. How many hours will it take him to dig 30 small holes and 15 large holes?
+
+ALW
+(✓)
+
+Matthew can dig 30 small holes in 3 minutes. That means he can dig 30 x 3 = 90 small holes in 1
+hour. He can also dig 15 large holes in 10 minutes. That means he can dig 15 x 10 = 150 large
+holes in 1 hour. So he can dig 90 + 150 = 240 holes in 1 hour. 240 / 60 = 4 hours. The answer is
+4.
+Matthew will dig 30 small holes in 30 minutes. 10 minutes to dig a large hole. 30 small holes +
+10 large holes = 40 holes. 40 holes in 30 minutes + 10 holes in 10 minutes = 50 minutes. 50
+minutes / 60 minutes = 0.833. 0.833 hours. The answer is 0.833 hours.
+
+Baseline
+(×)
+Question
+
+Context: Some basketball players are not American. All basketball players are tall. If someone
+is tall, they wear large shoes. If someone wears large shoes, they wear large-sized clothes. Yuri
+does not wear large-size clothes.
+Question: The statement "Yuri is an American basketball player." is True, False or Unknown?
+
+ALW
+(✓)
+
+∀x (BasketballPlayer(x) → American(x)), ∀x (BasketballPlayer(x) → Tall(x)), ∀x
+(Tall(x) → WearLargeShoes(x)), ∀x (WearLargeShoes(x) → WearLargeSizeClothes(x)),
+¬WearLargeSizeClothes(yuri). The statement is False.
+∀x (BasketballPlayer(x) → American(x)), ∀x (Tall(x) → BasketballPlayer(x)), ∀x
+(LargeShoes(x) → LargeClothes(x)), ∀x (LargeClothes(x) → BasketballPlayer(x)),
+¬LargeClothes(yuri) → Yuri. The statement is True.
+
+Baseline
+(×)
+
+Table 19: Discussion on cases where the reasoning path is incorrect but the answer is correct.
+
+8524
+
+

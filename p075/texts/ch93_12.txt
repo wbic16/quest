@@ -1,0 +1,103 @@
+# 93.1.2 — State machines
+
+M1, the crowdsourcing machine:
+the work's Section 2. PRIME each
+worker with an anchor word drawn
+from a randomly assigned WikiHow
+article (1.2.894); WRITE twin
+sentences of fifteen to thirty
+words with at least 70 percent
+word overlap, one trigger flip
+and two answer options, in the
+social or the physical domain;
+workers qualified at 99 percent
+approval and five thousand
+approvals, paid $0.4 per twin;
+VALIDATE each question by three
+distinct workers — the majority
+must choose the key, the three
+must agree the options are
+unambiguous, and the question
+must not be answerable by word
+association from the local
+context alone; DISCARD the
+invalid, 68 percent surviving.
+NAMED GAPS: the validation's
+third test asks human judges to
+certify the absence of a bias
+that humans demonstrably insert
+— 13.5 percent of the expert
+original carried it — so the
+machine's own gate is porous in
+exactly the place the filter is
+then needed; and the seeding
+flattens topics, not strategies,
+the workers' crafting habits
+passing through untouched.
+M2, the AfLite machine: the
+work's Section 3 and its first
+algorithm, the founding of the
+adversarial filter (1.2.884,
+revised there). FINE-TUNE
+RoBERTa on 6,000 instances
+(5,000 training, 1,000
+validation); EMBED the remaining
+47,000; DISCARD the 6,000;
+ENSEMBLE sixty-four logistic
+regressions on random partitions
+of the survivors, training size
+10,000; SCORE each instance by
+the fraction of the ensemble
+whose prediction matches its
+label; REMOVE the top five
+hundred scoring at or above
+0.75; ITERATE until a phase
+removes fewer than five hundred
+or fewer than 10,000 remain.
+NAMED GAPS: the bias removed is
+RoBERTa's portrait — what its
+embeddings cannot express
+survives by construction, the
+standing gap of 1.2.884; and the
+machine addresses instances, not
+pairs, so it breaks twins
+(1.2.891) without knowing the
+pair structure exists.
+M3, the fill-in scoring machine:
+the work's baseline section.
+REPLACE the blank with each of
+the two options in turn; SCORE
+the two completed sentences —
+the ensemble language models by
+likelihood, BERT by a classifier
+over the [CLS] state of context
+[SEP] option; RETURN the higher.
+Its diagnostic variant, the word
+association baseline, RESTRICTS
+the input to the local context
+around the blank. NAMED GAPS:
+each option is priced in a
+separate pass against the frame
+alone — the machine never holds
+the two candidates against each
+other, the same named gap as the
+paired examination's scorer
+(92.1.2), Q334's kin; and the
+diagnostic variant prices
+exactly the leak the dataset was
+built to exclude, by design.
+M4, the transfer machine: the
+work's Section 5. FINE-TUNE
+RoBERTa on WinoGrande, train and
+development splits; EVALUATE
+zero-shot on the target
+benchmark, or FINE-TUNE further
+on the target's own splits and
+then evaluate. NAMED GAP: the
+machine cannot distinguish
+teaching commonsense from
+teaching the target's artifacts
+— its gains are double-edged by
+the work's own account
+(1.2.893), and the work leaves
+the separation open (Q339).

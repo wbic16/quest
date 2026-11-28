@@ -1,0 +1,41 @@
+# 1.2.979 — Extension by zero of Schwartz functions
+
+The theory's first theorem-shaped
+fact (Section 4.3): if U is an open
+semi-algebraic subset of an affine
+Nash manifold M and phi is a
+Schwartz function on U, then the
+extension of phi by zero outside U
+is a Schwartz function on M, and it
+vanishes with all its derivatives
+outside U (Proposition 4.3.1). The
+content is at the boundary: a
+Schwartz function on U can blow up
+as it approaches a boundary point z
+of U in M, and the extension is
+smooth across z only because the
+Schwartz decay defeats the blow-up.
+The proof's engine is a division
+lemma (Lemma 4.3.2): if a smooth
+function vanishes near z and its
+derivative in one coordinate stays
+bounded after division by F_z^2,
+the squared distance-like Nash
+function vanishing at z, then the
+function divided by the coordinate
+itself stays smooth — division by
+the defining function of the
+boundary is bought with two powers
+of vanishing. Iterated, this gives
+extension by zero first for a
+half-space-like step and then for
+general U. The fact is the local
+form of the characterization of
+Schwartz functions on an open
+subset (1.2.980), and it is the
+property the whole generalized
+theory (1.2.976) is built to dualize:
+a Schwartz function lives on its
+open set and extends, so a
+generalized function restricts.
+(Paper 087, Chapter 105.)

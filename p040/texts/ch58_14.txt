@@ -1,0 +1,69 @@
+CAVEATS ON THIS FILING. (i) The
+selection protocol is described
+inconsistently, and the inconsistency is
+the paper's own. Section 3.1 and Table
+3's caption claim a single
+out-of-the-box recipe 'with no per-cell
+hyperparameter search over position, K,
+or strategy'; Section 3.4 states that
+Table 3 reports 'the best loop
+configuration per model family'; and
+Appendix P documents a structured
+per-cell search — window position,
+width, K, strategy and cache mode, about
+720 (cell, configuration) pairs — of
+which the 45 survey cells 'are the
+result', with Appendix D tabulating the
+best configuration per cell. The
+reconciliation the text offers in
+passing — that the recipe fixes the
+strategy family while position varies
+mechanically — is not the reconciliation
+the captions state, since the captions
+deny per-cell search over position and K
+outright. The filing therefore reads
+Table 3 as best-per-family under a fixed
+strategy family (Section 3.4's and
+Appendix D's account), and rests the
+out-of-the-box claim where the paper's
+clean evidence rests it: on Table 4's
+pre-registered transfer run and on the
+depth fraction rule, not on Table 3's
+caption. This is a tension inside the
+paper's framing, not a refuted claim the
+model carried: no False filing arises.
+(ii) The family counts wobble: 'seven
+model families' in the abstract,
+introduction and Section 3.5; 'all eight
+tested architectures' in Section 3.2;
+nine checkpoints plotted in Appendix Q;
+six groups listed in Section 3.1. The
+counts are reconcilable under different
+groupings — families, architectures,
+checkpoints — but the paper never
+reconciles them; the filing uses the
+paper's headline count and notes the
+wobble. (iii) The depth band is quoted
+two ways: Section 3.2's observed optima
+run 0.43-0.71 above 1.7B parameters,
+while the conclusion's 'approximately
+0.45-0.60' is Appendix Q's sweet spot,
+seven of nine checkpoints — the concept
+at 1.2.556 carries both. (iv) Section
+3.5's neutral band (|delta| at most 0.3
+points) is grounded in Appendix P's
+measured run-to-run variance, at most
+0.02 points on benchmarks of 10,000+
+examples but up to 0.5 points on
+benchmarks of 1,000 or fewer — on the
+small benchmarks the band is narrower
+than the noise it claims to absorb, and
+the 87% positive-or-neutral figure
+should be read with that grain. (v) The
+results are the paper's own runs,
+attributed; the house checked the
+paper's arithmetic against its tables
+and read its two proofs, and has not
+reproduced the benchmarks — at the
+paper's stated 20,000 GPU-hours,
+reproduction is not a house-scale act.

@@ -1,0 +1,2774 @@
+Abstract. 
+ 1 Introduction 
+
+ 1.1 
+ 1.2 Spectral reduction 
+ 1.3 Spectral decomposition 
+ 1.4 Applications to general linear groups 
+ 1.5 Computation of the Casselman-Jacquet functor 
+ 1.6 Notation and Conventions 
+
+ 1.6.1 General groups 
+ 1.6.2 Real reductive groups 
+ 1.6.3 General linear groups 
+ 1.6.4 Topological vector spaces and representations 
+
+ 2 Preliminary 
+
+ 2.1 Filtration of a representation 
+ 2.2 Fréchet modules 
+ 2.3 Category 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} . 
+ 2.4 Computation of twisted Jacquet functors 
+
+ 3 Canonical Bernstein-Zelevinsky filtration 
+
+ 3.1 General theory 
+
+ 3.1.1 Proof of Theorem  for generalized principal series 
+ 3.1.2 Proof of Theorem  
+
+ 3.2 Mirabolic case 
+ 3.3 The highest derivative of contragredient representations 
+ 3.4 Conjectures on highest derivatives 
+ 3.5 Indecomposability of mirabolic restriction 
+
+ 3.5.1 Irreducible unitary representations 
+ 3.5.2 Irreducible generic representation 
+
+ 3.6 A counter-example 
+
+ 4 Category ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) 
+
+ 4.1 Classification of irreducible objects 
+ 4.2 A commutative diagram 
+ 4.3 Category equivalence 
+
+ 5 Homological comparison conjecture 
+
+ 5.1 Details of the proof 
+
+ 6 Transitivity of (co)-standard objects 
+ References 
+
+ License: CC BY-NC-ND 4.0
+
+arXiv:2606.12288v1 [math.RT] 10 Jun 2026 
+
+ Canonical Bernstein-Zelevinsky Filtration and Casselman’s Comparison Conjecture 
+
+ Kaidi Wu
+
+ Address:  (Wu) Department of Mathematics and New Cornerstone Science Laboratory, The University of Hong Kong, HK.
+
+ Email address: kaidiwu24@connect.hku.hk 
+
+ and 
+ Jun Yu
+
+ Address:  (Yu) School of Mathematical Sciences and Beijing International Center for Mathematical Research, Peking, 100871, China
+
+ Email address: junyu@bicmr.pku.edu.cn 
+
+ Date: August 24, 2026 
+
+ Abstract. 
+
+ We establish a canonical Bernstein–Zelevinsky filtration for Casselman–Wallach representations that is analogous to the p p -adic case. In addition, we outline an approach to Casselman’s comparison conjecture and prove it for general linear groups, as well as for quasi-split even orthogonal groups in some special cases. We also give some applications of the Bernstein–Zelevinsky filtration, such as to the study of highest derivatives and the indecomposability of mirabolic restrictions. 
+
+ Key words and phrases:  Coarse spectral filtration, Bernstein-Zelevinsky filtration, Casselman-Jacquet functor, Twisted Jacquet functor, Casselman’s comparison conjecture
+
+ Contents 
+
+ 1 Introduction 
+ 2 Preliminary 
+ 3 Canonical Bernstein-Zelevinsky filtration 
+ 4 Category ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) 
+ 5 Homological comparison conjecture 
+ 6 Transitivity of (co)-standard objects 
+ References 
+
+ 1. Introduction 
+
+ 1.1. 
+
+ Let G G be a real reductive group and P P a parabolic subgroup of G G with unipotent radical N N . A fundamental problem in the representation theory of G G is to understand the structures related to P P , such as parabolic induction. Following  [ Fd91 , WZ25 ] , two interrelated and fruitful perspectives emerge. 
+
+ The first is spectral decomposition . Namely, we aim to decompose the restriction of π \pi to P P according to irreducible unitary representations of N N . The second is spectral reduction : we study the coinvariants of π \pi with respect to irreducible unitary representations of N N . 
+
+ Analogous questions have been studied for p p -adic groups since the pioneering works of Bernstein–Zelevinsky  [ BZ77 ] and Zelevinsky  [ Ze80 ] , which concern the spectral filtration of a smooth representation of GL n ​ ( F ) \mathrm{GL}_{n}(F) restricted to the mirabolic subgroup. (Here F F is a p p -adic field.) The subquotients of this spectral filtration, also known as the Bernstein–Zelevinsky filtration, are described by compact induction from its derivatives. This filtration has been widely used in the investigation of various aspects of the Langlands program, such as branching laws (see [ CSa21 , Ch25 ] ) and local L L -functions (see [ CPS17 ] ). 
+
+ On the other hand, two specific cases of spectral reduction also appear frequently in the literature. The first is the Jacquet functor 
+
+ 𝒥 N ​ ( π ) := π N = π / 𝔫 ⋅ π ¯ , \mathcal{J}_{N}(\pi):=\pi_{N}=\pi/\overline{\mathfrak{n}\cdot\pi}, 
+
+ which is the spectral reduction at the trivial character. One can also compare the homology of the Jacquet functor in the smooth setting and in the algebraic setting. This comparison is known as Casselman’s comparison conjecture; see [ Vog08 , Conjecture 10.3] . 
+
+ Conjecture 1.1 . 
+
+ For any integer i i , there is a natural isomorphism 
+
+ H i ​ ( 𝔫 , π K ) ∞ ≃ H i ​ ( 𝔫 , π ) , \mathrm{H}_{i}(\mathfrak{n},\pi_{K})^{\infty}\simeq\mathrm{H}_{i}(\mathfrak{n},\pi), 
+
+ where π K \pi_{K} is the Harish-Chandra module of π \pi consisting of K K -finite vectors, and ( ⋅ ) ∞ (\cdot)^{\infty} denotes the Casselman–Wallach globalization. 
+
+ When P P is a minimal parabolic subgroup, the result was proved in  [ HT98 ] and  [ LLY21 ] . For the general case, it has long remained unresolved. Nevertheless, the study of branching laws and theta correspondence draws extensively on this result. 
+
+ The second specific case is the generalized Whittaker model (see  [ GGS17 ] ), which is closely connected with nilpotent invariants of representations. Some special cases in classical groups, called local descent in  [ JZ18 ] , form an important constituent of the local Gan–Gross–Prasad conjecture. 
+
+ In this article, we study the spectral decomposition and spectral reduction through the coarse spectral filtration proposed in  [ WZ25 ] when N N is abelian. As we mentioned in the introduction of  [ WZ25 ] , the coarse spectral filtration is concretely constructed through detailed Fourier transform and non-canonical in nature. However, it contains enough information to deduce the canonical filtration and Casselman’s comparison conjecture. We will introduce our main results in more detail in the following subsections. 
+
+ 1.2. Spectral reduction 
+
+ For generality, we first assume that P P is an almost linear Nash group with a Levi decomposition P = L ​ N P=LN , where N N is abelian . Let ϕ \phi be a unitary character of N N , and let S ϕ S_{\phi} be the stabilizer of ϕ \phi in P P . The (normalized) spectral reduction at ϕ \phi is defined as the (normalized) twisted Jacquet functor 
+
+ Ψ ϕ ( σ ) := δ S ϕ ∩ L ⊗ σ / Span { α v − ϕ ( α ) v ∣ v ∈ σ , α ∈ 𝔫 } , \Psi_{\phi}(\sigma):=\delta_{S_{\phi}\cap L}\otimes\sigma/{\operatorname{Span}}\{\alpha v-\phi(\alpha)v\mid v\in\sigma,\alpha\in\mathfrak{n}\}, 
+
+ where δ S ϕ ∩ L \delta_{S_{\phi}\cap L} is the modular character, and we regard ϕ \phi as a character of the complexified Lie algebra 𝔫 \mathfrak{n} by derivation. Our first main result studies the reduction at open orbits. 
+
+ Theorem 1.2 (Proposition  3.8 , Corollary  3.10 ) . 
+
+ Let ϕ \phi be a unitary character such that its P P -orbit 𝒪 \mathcal{O} in N ^ \widehat{N} is open. Then Ψ ϕ ​ ( σ ) \Psi_{\phi}(\sigma) is Hausdorff for any smooth moderate-growth Fréchet representation σ \sigma of P P . Moreover, if 
+
+ 0 ⟶ σ 1 ⟶ σ 2 ⟶ σ 3 ⟶ 0 0\longrightarrow\sigma_{1}\longrightarrow\sigma_{2}\longrightarrow\sigma_{3}\longrightarrow 0 
+
+ is a short exact sequence of such representations, and 𝒮 ⁡ ( 𝒪 ) ⋅ σ 1 \mathcal{S}(\mathcal{O})\cdot\sigma_{1} is closed in σ 1 \sigma_{1} , then 
+
+ 0 ⟶ Ψ ϕ ​ ( σ 1 ) ⟶ Ψ ϕ ​ ( σ 2 ) ⟶ Ψ ϕ ​ ( σ 3 ) ⟶ 0 0\longrightarrow\Psi_{\phi}(\sigma_{1})\longrightarrow\Psi_{\phi}(\sigma_{2})\longrightarrow\Psi_{\phi}(\sigma_{3})\longrightarrow 0 
+
+ is also exact. 
+
+ The next key ingredient of this paper is to outline an approach to the comparison conjecture. Our central idea is to pass to a complete category and then establish a corresponding comparison between complete categories by comparing the standard objects within the complete category. Let us illustrate this in more detail. 
+
+ Let G G be a real reductive group and P P a parabolic subgroup. In  [ WZ25 , Section 2.5] , we introduced a smooth complete category 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} with respect to the spectral reduction at the trivial character of 𝔫 \mathfrak{n} . In Lemma  4.15 , we will prove that the smooth Casselman–Jacquet functor 
+
+ CJ N ∞ ​ ( π ) := lim ← k ⁡ π / 𝔫 k ​ π ¯ \mathrm{CJ}^{\infty}_{N}(\pi):=\varprojlim_{k}\,\pi/\overline{\mathfrak{n}^{k}\pi} 
+
+ sends a Casselman-Wallach representation π \pi to an object in this complete category. In Section  4 , we propose an algebraic complete category, denoted ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) , and prove that the algebraic Casselman-Jacquet functor 
+
+ CJ N ​ ( E ) := lim ← k ⁡ E / 𝔫 k ​ E \mathrm{CJ}_{N}(E):=\varprojlim_{k}\,E/\mathfrak{n}^{k}E 
+
+ sends a Harish–Chandra module E E to an object in this algebraic complete category. 
+
+ The two complete categories share many similarities. For example, both have a family of standard objects, called formal Verma modules , whose 𝔫 \mathfrak{n} -homology is straightforward to compute, and every irreducible object arises as the unique irreducible quotient of some formal Verma module. Therefore, it is desirable to ask whether there is a category equivalence between these two categories. 
+
+ In Section  4 , we construct the category equivalence 
+
+ 𝒞 ​ ( 𝔤 , L ) f {\lx@inpgf@ignorespaces\mathcal{C}(\mathfrak{g},L)_{f}} ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\lx@inpgf@ignorespaces{\mathcal{HC}}(\mathfrak{g},K_{L})} ⋅ ♭ \scriptstyle{\lx@inpgf@ignorespaces\cdot^{\flat}} ⋅ ^ \scriptstyle{\lx@inpgf@ignorespaces\widehat{\cdot}} 
+
+ via the Casselman-Wallach globalization functor of the Levi subgroup L L . Moreover, we demonstrate that the category equivalence is well-behaved with respect to standard objects. Therefore, we can prove the homology comparison between two complete categories (see Theorem  5.3 ) 
+
+ H i ​ ( 𝔫 , E ) ∞ ≃ H i ​ ( 𝔫 , E ^ ) \mathrm{H}_{i}(\mathfrak{n},E)^{\infty}\simeq\mathrm{H}_{i}(\mathfrak{n},\widehat{E}) 
+
+ via replacing E E by standard objects. Here, E ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) E\in{\mathcal{HC}}(\mathfrak{g},K_{L}) and ⋅ ∞ \cdot^{\infty} is the Casselman-Wallach globalization of a Harish-Chandra module of L L . 
+
+ On the other hand, the category equivalence also intertwines the Casselman-Jacquet functor. Namely, we have a natural isomorphism 
+
+ CJ N ​ ( E ) ^ ≃ CJ N ∞ ​ ( E ∞ ) . \widehat{\mathrm{CJ}_{N}(E)}\simeq\mathrm{CJ}_{N}^{\infty}(E^{\infty}). 
+
+ The proof essentially uses the relationship between the smooth and algebraic generalized Jacquet functors established in  [ CWYZ26 , Theorem 12.1] . This leads to the following theorem. 
+
+ Theorem 1.3 (Proposition  5.2 , Theorem  5.3 ) . 
+
+ Let E E be a Harish-Chandra module of G G . Then we have a natural isomorphism for any integer i i 
+
+ H i ​ ( 𝔫 , E ) ∞ ≃ H i ​ ( 𝔫 , CJ N ∞ ​ ( E ∞ ) ) . \mathrm{H}_{i}(\mathfrak{n},E)^{\infty}\simeq\mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}_{N}^{\infty}(E^{\infty})). 
+
+ The theorem reduces Casselman’s comparison conjecture to studying the natural map for Casselman-Wallach representations π \pi : 
+
+ (1.1) 
+
+ H i ​ ( 𝔫 , π ) ⟶ H i ​ ( 𝔫 , CJ N ∞ ​ ( π ) ) . \mathrm{H}_{i}(\mathfrak{n},\pi)\longrightarrow\mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}_{N}^{\infty}(\pi)). 
+
+ This is where the coarse spectral filtration plays a fundamental role, see Definition  3.2 for the definition of coarse spectral filtration. We remark that Lemma  5.5 reduces the comparison conjecture to maximal parabolic cases. 
+
+ Theorem 1.4 . 
+
+ Suppose that P P is maximal and any principal series of G G has a coarse spectral filtration. Then the natural map ( 1.1 ) is an isomorphism for any Casselman-Wallach representation of G G . 
+
+ Combining Theorem  1.3 and Theorem  1.4 with  [ WZ25 , Theorem 3.11, Theorem 3.6] , we prove the comparison conjecture  1.1 in the following specific cases. 
+
+ Theorem 1.5 . 
+
+ The comparison conjecture holds for G = GL n ​ ( ℝ ) G=\mathrm{GL}_{n}(\mathbb{R}) and G = GL n ​ ( ℂ ) G=\mathrm{GL}_{n}(\mathbb{C}) , for arbitrary parabolic subgroups P P . It also holds for quasi-split even orthogonal groups O 2 ​ n \mathrm{O}_{2n} with respect to the parabolic subgroup P t P_{t} , whose Levi factor is isomorphic to
+ GL 1 × ⋯ × GL 1 ⏟ t × O 2 ​ n − 2 ​ t \underbrace{\mathrm{GL}_{1}\times\cdots\times\mathrm{GL}_{1}}_{t}\times\mathrm{O}_{2n-2t} . 
+
+ 1.3. Spectral decomposition 
+
+ For a spectral decomposition of a Casselman-Wallach representation π \pi with respect to P P , we mean a filtration of π | P \pi|_{P} such that each subquotient is a spectral component of N N described by a certain functor. Unlike the p p -adic case, where the functor is simply given by the twisted Jacquet functor composed with compact induction, the co-normal derivative in the Archimedean case significantly complicates the issue. Fortunately, two spectra are accessible: the trivial spectrum and the spectrum corresponding to the open P P -orbits in N ^ \widehat{N} . Roughly speaking, the trivial spectrum only requires the co-normal derivative, while the open spectrum involves only Schwartz induction. 
+
+ Moreover, since the topology matters in the Archimedean case, it is crucial that each submodule in the filtration of π | P \pi|_{P} be closed. To establish this, we utilize the rearrangement of the coarse spectral filtration introduced in  [ WZ25 ] . Finally, we get the following result. 
+
+ Theorem 1.6 (Theorem  3.3 ) . 
+
+ Suppose that any principal series of G G admits a coarse spectral filtration. Then, any Casselman-Wallach representation π \pi has a decreasing filtration as P P -representations 
+
+ (1.2) 
+
+ π = π 0 ⊃ π 1 ⊃ ⋯ ⊃ π r = 0 \pi=\pi_{0}\supset\pi_{1}\supset\dots\supset\pi_{r}=0 
+
+ such that π ℓ / π ℓ + 1 \pi_{\ell}/\pi_{\ell+1} is an N N -spectral component for any ℓ \ell . Moreover, we have functorial isomorphisms 
+
+ (1) 
+
+ π 0 / π 1 ≃ CJ N ∞ ​ ( π ) \pi_{0}/\pi_{1}\simeq\mathrm{CJ}^{\infty}_{N}(\pi) ; 
+
+ (2) 
+
+ and π ℓ / π ℓ + 1 ≃ 𝒮 ​ Ind S ϕ P ​ ( Ψ ϕ ​ ( π ) ) \pi_{\ell}/\pi_{\ell+1}\simeq\mathcal{S}\mathrm{Ind}_{S_{\phi}}^{P}(\Psi_{\phi}(\pi)) if the P P -orbit of ϕ ∈ N ^ \phi\in\widehat{N} is open. 
+
+ When G = GL n G=\mathrm{GL}_{n} and P = M n P=M_{n} is the mirabolic subgroup consisting of matrices whose last row is ( 0 , … , 0 , 1 ) (0,\dots,0,1) , there are only the trivial spectrum and the open spectrum. Therefore, Theorem  1.6 yields a canonical Bernstein–Zelevinsky filtration analogous to the p p -adic one in  [ BZ77 ] . 
+
+ Theorem 1.7 (Theorem  3.15 ) . 
+
+ Let π \pi be a Casselman-Wallach representation of GL n ​ ( ℝ ) \mathrm{GL}_{n}(\mathbb{R}) or GL n ​ ( ℂ ) \mathrm{GL}_{n}(\mathbb{C}) . Then π | M n \pi|_{M_{n}} has a decreasing filtration 
+
+ π | M n = π 0 ⊃ π 1 ⊃ ⋯ ⊃ π n = 0 \pi|_{M_{n}}=\pi_{0}\supset\pi_{1}\supset\dots\supset\pi_{n}=0 
+
+ such that 
+
+ π k / π k + 1 ≃ I k ​ ( D k + 1 ​ ( π ) ) ​  for 0 ≤ k ≤ n − 1 . \pi_{k}/\pi_{k+1}\simeq I^{k}(D^{k+1}(\pi))\text{ for}\quad 0\leq k\leq n-1. 
+
+ Here, the derivative functor D k D^{k} involved in the description of the subquotient was originally introduced by  [ AGS15a , AGS15b ] and is recalled in Definition  3.12 . 
+
+ 1.4. Applications to general linear groups 
+
+ In this subsection, we summarize some applications of the canonical Bernstein-Zelevinsky filtration to the study of general linear groups. First, we give an affirmative answer to the open question in  [ AGS15a , 3.1, (3)] . 
+
+ Proposition 1.8 (Corollary  3.14 ) . 
+
+ The derivative functor 
+
+ D k + 1 : CW GL n ⟶ 𝒮 ​ m ​ o ​ d M n − k D^{k+1}:\mathrm{CW}_{\mathrm{GL}_{n}}\longrightarrow\mathcal{S}mod_{M_{n-k}} 
+
+ is an exact functor for any non-negative integer k k . 
+
+ Among all the derivatives, the highest derivative π − \pi^{-} contains the most comprehensive information. For example, the computation of highest derivatives will reveal the irreducibility of monomial representations, see  [ Gou17 ] . In this article, we investigate the highest derivative of the contragredient representation through the bilinear pairing proposed by  [ BZ77 ] . 
+
+ Theorem 1.9 (Corollary  3.22 ) . 
+
+ Let π \pi be a Casselman-Wallach representation of GL n \mathrm{GL}_{n} of depth d d . Then there is a non-degenerate M n − d + 1 M_{n-d+1} -equivariant bilinear map 
+
+ π − × ( π ∨ ) − ⟶ ℂ . \pi^{-}\times(\pi^{\vee})^{-}\longrightarrow\mathbb{C}. 
+
+ Unlike the situation for p p -adic groups, where the highest derivative of an irreducible representation of depth d d is an irreducible representation of GL n − d \mathrm{GL}_{n-d} , in the Archimedean case the highest derivative of an irreducible representation of GL n \mathrm{GL}_{n} is typically not irreducible. Thus, in subsection  3.4 , we propose some conjectures about the structure of the highest derivatives (Conjecture  3.23 ) and give some convincing computations. In particular, We conjecture that, as a representation of M n − d + 1 M_{n-d+1} , it has a unique irreducible submodule. 
+
+ A primary motivation for studying the restriction to the mirabolic subgroup M n M_{n} is that it serves as an intermediate step toward restriction to GL n − 1 \mathrm{GL}_{n-1} . Although the main object of interest is the multiplicity space upon restriction to GL n − 1 \mathrm{GL}_{n-1} , it is instrumental to study categorical properties, such as indecomposability or projectivity. For relevant research on p p -adic groups, see  [ Ch21 ] . Some of these questions can first be asked for the mirabolic restriction. In subsection  3.5 , we obtain the following result. 
+
+ Theorem 1.10 . 
+
+ When π \pi is an irreducible unitary representation or an irreducible generic representation of GL n \mathrm{GL}_{n} , it is homogeneous. In particular, it is indecomposable as a representation of M n M_{n} . 
+
+ For the definition of homogeneous representations, readers are referred to Definition  3.29 . Our strategy is inspired by the argument in  [ Ze80 , section 6] . However, it is worth mentioning that, unlike in the p p -adic case where the Zelevinsky classification is available, we do not know how to embed an irreducible representation into a well-behaved parabolic induced representation (such as a degenerate principal series) in such a way that both have the same depth. Thus, our proof has intrinsic difficulties that prevent it from generalizing to prove that any irreducible representation is homogeneous, though we conjecture that this is true. 
+
+ Proving this conjecture is desirable because, together with the conjecture that π − \pi^{-} has a unique irreducible submodule, it would imply that every irreducible representation, when restricted to the mirabolic subgroup, is indecomposable. 
+
+ 1.5. Computation of the Casselman-Jacquet functor 
+
+ The last part of this article is devoted to preparing the computation of the Casselman–Jacquet functor for parabolically induced representations in  [ WZ26 ] . In  [ WZ26 ] , we will compute the Casselman–Jacquet functor using Mackey theory, which yields a filtration of the Casselman–Jacquet functor whose subquotients are formal Verma modules or dual Verma modules indexed by orbits. Since a maximal parabolic subgroup has minimal orbits, it is desirable to first compute the Casselman–Jacquet functor for maximal parabolics and then deduce the result for arbitrary parabolics by a transitivity argument for (dual) Verma modules. In Section  6 , we carry out this transitivity and prove that the Casselman–Jacquet functor of a (dual) Verma module is again a (dual) Verma module; see Proposition  6.2 and Proposition  6.3 for details. 
+
+ Acknowledgements 
+ We benefit a lot from the joint work  [ CWYZ26 ] with Kei Yuen Chan and Hongfeng Zhang. Part of the manuscript was written during Wu’s visit to CIRM for the thematic month on the Langlands program. Wu thanks the organizers, in particular Professor Raphaël Beuzart-Plessis, for their warm hospitality. Wu is partially supported by the New Cornerstone Science Foundation through the New Cornerstone Investigator Program awarded to Professor Xuhua He. Wu is also supported by the National Natural Science Foundation of China (Grant No. 123B1004). He also thanks Xuhua He for his continued support and encouragement. 
+
+ 1.6. Notation and Conventions 
+
+ 1.6.1. General groups 
+
+ • 
+
+ G G , H H , etc. (capital English letters): various real Lie groups (almost linear Nash groups or real reductive groups). 
+
+ • 
+
+ 𝔤 := Lie ​ ( G ) ℂ \mathfrak{g}:=\mathrm{Lie}(G)_{\mathbb{C}} (Gothic letters): the complexified Lie algebras. 
+
+ • 
+
+ δ H \delta_{H} : the modular character of Lie group H H . 
+
+ • 
+
+ Z G Z_{G} : the center of G G . 
+
+ • 
+
+ U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) : the universal enveloping algebra of 𝔤 \mathfrak{g} ; 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) : the center of U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) . 
+
+ 1.6.2. Real reductive groups 
+
+ For a real reductive group G G : 
+
+ • 
+
+ We fix a Cartan involution θ \theta and a θ \theta -stable maximally split Cartan subgroup A A (from now on, the Cartan involution will no longer be involved and
+ θ \theta is free for other notation). 
+
+ • 
+
+ P 0 = L 0 ​ N 0 P^{0}=L^{0}N^{0} : a minimal parabolic subgroup with Levi decomposition such that L 0 L^{0} contains A A . 
+
+ • 
+
+ P = L ​ N P=LN : standard parabolic subgroup P ⊃ P 0 P\supset P^{0} with Levi decomposition. 
+
+ • 
+
+ P ¯ \overline{P} : the opposite parabolic subgroup of P P . 
+
+ • 
+
+ K K (resp. K L K_{L} ): the complexification of the maximal compact subgroup of G G (resp. L L ) fixed by the Cartan involution. 
+
+ • 
+
+ 𝔟 ⊂ 𝔭 0 \mathfrak{b}\subset\mathfrak{p}^{0} : a Borel subalgebra with 𝔞 ⊂ 𝔟 \mathfrak{a}\subset\mathfrak{b} ; 𝔫 B \mathfrak{n}_{B} : the nilradical of 𝔟 \mathfrak{b} ; 𝔫 L := 𝔫 B ∩ 𝔩 \mathfrak{n}_{L}:=\mathfrak{n}_{B}\cap\mathfrak{l} . 
+
+ • 
+
+ Δ ⁡ ( 𝔞 , 𝔤 ) \Delta(\mathfrak{a},\mathfrak{g}) : the roots of 𝔞 \mathfrak{a} in 𝔤 \mathfrak{g} with positive roots corresponding to 𝔟 \mathfrak{b} . 
+
+ • 
+
+ ρ \rho : the half-sum of positive roots. 
+
+ • 
+
+ ρ 𝔩 \rho_{\mathfrak{l}} : half-sum of positive roots in Δ ⁡ ( 𝔞 , 𝔩 ) \Delta(\mathfrak{a},\mathfrak{l}) , where L ⊂ P L\subset P is a standard Levi subgroup. 
+
+ • 
+
+ W W (resp. W L W_{L} ): the Weyl group of G G (resp. L L ). For general linear groups, W W is represented by permutation matrices. 
+
+ • 
+
+ χ λ \chi_{\lambda} : the infinitesimal character (algebra homomorphism 𝒵 ⁡ ( 𝔤 ) ​ ℂ \mathcal{Z}(\mathfrak{g})\mathbb{C} ) corresponding to λ ∈ 𝔞 ∗ \lambda\in\mathfrak{a}^{*} via the Harish-Chandra isomorphism. 
+
+ 1.6.3. General linear groups 
+
+ Let GL n = GL n ​ ( 𝕂 ) \mathrm{GL}_{n}=\mathrm{GL}_{n}(\mathbb{K}) where 𝕂 = ℝ \mathbb{K}=\mathbb{R} or ℂ \mathbb{C} : 
+
+ • 
+
+ Cartan involution: (complex-conjugate) transpose inverse; Cartan subgroup A = A n A=A_{n} : diagonal matrices. 
+
+ • 
+
+ B n B_{n} : Borel subgroup of upper triangular matrices with unipotent radical N n N_{n} . 
+
+ • 
+
+ M n M_{n} : mirabolic subgroup (matrices with last row ( 0 , … , 0 , 1 ) (0,\dots,0,1) ). 
+
+ • 
+
+ V n V_{n} : unipotent radical of M n M_{n} of matrices ( I n − 1 v 1 ) \begin{pmatrix}I_{n-1}&v\\
+&1\end{pmatrix} . 
+
+ • 
+
+ H n , d H_{n,d} : subgroup of M n M_{n} of matrices ( a x 0 u ) \begin{pmatrix}a&x\\
+0&u\end{pmatrix} with a ∈ GL n − d a\in\mathrm{GL}_{n-d} , u ∈ N d u\in N_{d} , and x x an ( n − d ) × d (n-d)\times d matrix. 
+
+ • 
+
+ P k , n − k P_{k,n-k} : standard parabolic subgroup with Levi factor GL k × GL n − k \mathrm{GL}_{k}\times\mathrm{GL}_{n-k} . 
+
+ • 
+
+ U k , n − k U_{k,n-k} : unipotent radical of P k , n − k P_{k,n-k} . 
+
+ For a subgroup H ⊆ GL n H\subseteq\mathrm{GL}_{n} , H ¯ \overline{H} denotes the transpose of H H . Fixed characters: 
+
+ • 
+
+ ψ \psi : a fixed non-trivial unitary character of 𝕂 \mathbb{K} . 
+
+ • 
+
+ ψ n \psi_{n} : character of V n V_{n} defined by ψ n ​ ( [ I n − 1 v 1 ] ) := ψ ⁡ ( x n − 1 ) \psi_{n}\left(\begin{bmatrix}I_{n-1}&v\\
+&1\end{bmatrix}\right):=\psi(x_{n-1}) for v = [ x 1 , … , x n − 1 ] t ∈ 𝕂 n − 1 v=[x_{1},\dots,x_{n-1}]^{t}\in\mathbb{K}^{n-1} ; which also denotes the corresponding character of the Lie algebra 𝔳 n \mathfrak{v}_{n} . 
+
+ • 
+
+ ψ n , d \psi_{n,d} : character of H n , d H_{n,d} defined by 
+
+ ψ n , d ​ ( [ a x 0 u ] ) := ψ ⁡ ( ∑ i = 1 d − 1 u i , i + 1 ) , u = ( u i ​ j ) 1 ≤ i , j ≤ d . \psi_{n,d}\left(\begin{bmatrix}a&x\\
+0&u\end{bmatrix}\right):=\psi\left(\sum_{i=1}^{d-1}u_{i,i+1}\right),\quad u=(u_{ij})_{1\leq i,j\leq d}. 
+
+ 1.6.4. Topological vector spaces and representations 
+
+ The category of locally convex topological vector spaces that are complete and Hausdorff forms a quasi-abelian category, see  [ Ka93 , Section 2] for more discussions. However, the notion of exact sequences in this category differs from the standard categorical notion. Instead, we say that a sequence 
+
+ A ⟶ α B ⟶ β C A\stackrel{{\scriptstyle\alpha}}{{\longrightarrow}}B\stackrel{{\scriptstyle\beta}}{{\longrightarrow}}C 
+
+ is exact if α \alpha and β \beta are continuous and the sequence is exact in the category of vector spaces. 
+
+ Notations for the category of representations: 
+
+ (1) 
+
+ When G G is an almost linear Nash group, we use 𝒮 ​ m ​ o ​ d G \mathcal{S}mod_{G} to denote the category of Fréchet representation of G G , which is moderate-growth and smooth. We use G ^ \widehat{G} to denote the irreducible classes in 𝒮 ​ m ​ o ​ d G \mathcal{S}mod_{G} that are unitarizable. 
+
+ (2) 
+
+ When G G is a real reductive group, we use CW G \mathrm{CW}_{G} to denote the category of Casselman-Wallach representations of G G . 
+
+ (3) 
+
+ Let ( 𝔤 , H ) (\mathfrak{g},H) be a Nash Lie pair. For ( 𝔤 , H ) (\mathfrak{g},H) -modules, two different situations arise. When H H is compact, a ( 𝔤 , H ) (\mathfrak{g},H) -module is a vector space equipped with compatible actions of 𝔤 \mathfrak{g} and H H . The H H -action may or may not be locally finite. When H H is non‑compact, a ( 𝔤 , H ) (\mathfrak{g},H) -module Π \Pi is a Fréchet space equipped with compatible continuous actions of 𝔤 \mathfrak{g} and H H , such that Π ∈ 𝒮 ​ m ​ o ​ d H \Pi\in\mathcal{S}mod_{H} . 
+
+ Let G G be a Nash group and E E be a Hilbert representation of G G . Then we use E ∞ E^{\infty} to denote the subspace consisting of smooth vectors. It is equipped with a countable family of semi-norms q W q_{W} indexed by a basis of W ∈ U ⁡ ( 𝔤 ) W\in\mathrm{U}(\mathfrak{g}) : 
+
+ (1.3) 
+
+ q W ​ ( v ) := ‖ W ⋅ v ‖ . q_{W}(v):=\|W\cdot v\|. 
+
+ Here, ∥ ⋅ ∥ \|\cdot\| is the norm of the Hilbert space. It is a standard fact that E ∞ ∈ 𝒮 ​ m ​ o ​ d G E^{\infty}\in\mathcal{S}mod_{G} . For a Harish-Chandra module E E of a real reductive group G G , we will also use E ∞ E^{\infty} to denote the Casselman-Wallach globalization of E E . This will not cause any confusion in the context. 
+
+ Let G G be a Lie group and let H H be a closed subgroup. If σ \sigma is a complete Hausdorff locally convex space equipped with a smooth action of H H . Then we define the (normalized) smooth induction 
+
+ Ind G H ∞ ​ ( σ ) := { f ∈ 𝒞 ∞ ​ ( G , σ ) ∣ f ⁡ ( h ​ g ) = δ G − 1 2 ​ ( h ) ​ δ H 1 2 ​ ( h ) ​ h ⋅ f ⁡ ( g ) } , {}^{\infty}{\mathrm{Ind}}_{H}^{G}(\sigma):=\{f\in\mathcal{C}^{\infty}(G,\sigma)\mid f(hg)=\delta_{G}^{-\frac{1}{2}}(h)\delta_{H}^{\frac{1}{2}}(h)h\cdot f(g)\}, 
+
+ equipped with the subspace topology of 𝒞 ∞ ​ ( G , σ ) \mathcal{C}^{\infty}(G,\sigma) . When G G is a Nash group, the smooth induction has subspaces 𝒪 ​ Ind H G ​ ( σ ) ⊃ 𝒮 ​ Ind H G ​ ( σ ) \mathcal{O}{\mathrm{Ind}}_{H}^{G}(\sigma)\supset\mathcal{S}\mathrm{Ind}_{H}^{G}(\sigma) consisting of tempered sections and Schwartz sections, see  [ Fd91 , section 2.1] , [ CS21 ] for details. If σ \sigma is a Hilbert representation of H H , then we define the (normalized) L 2 L^{2} -induction 
+
+ Ind H G := { \displaystyle{\mathrm{Ind}}_{H}^{G}:=\{ 
+ f ∈ ℳ ⁡ ( G , σ ) | f ⁡ ( h ​ g ) = δ G − 1 2 ​ ( h ) ​ δ H 1 2 ​ ( h ) ​ h ⋅ f ⁡ ( g ) \displaystyle f\in\mathcal{M}(G,\sigma)\mid f(hg)=\delta_{G}^{-\frac{1}{2}}(h)\delta_{H}^{\frac{1}{2}}(h)h\cdot f(g) 
+
+ ∫ H \ G ⟨ f ( g ) , f ( g ) ⟩ η ( g ) d g < ∞ } , \displaystyle\int_{H\backslash G}\langle f(g),f(g)\rangle\eta(g)dg<\infty\}, 
+
+ where ℳ ⁡ ( G , σ ) \mathcal{M}(G,\sigma) is the space of measurable functions, and d ​ g dg is the right η \eta -eigenmeasure. It is a Hilbert space equipped with the inner product defined by 
+
+ ⟨ f 1 , f 2 ⟩ := ∫ H \ G ⟨ f 1 ​ ( g ) , f 2 ​ ( g ) ⟩ ​ η ​ ( g ) ​ 𝑑 g . \langle f_{1},f_{2}\rangle:=\int_{H\backslash G}\langle f_{1}(g),f_{2}(g)\rangle\eta(g)dg. 
+
+ 2. Preliminary 
+
+ 2.1. Filtration of a representation 
+
+ We introduce a generalized notion of filtration. 
+
+ Definition 2.1 . 
+
+ Given a representation σ \sigma of an almost linear Nash group G G , a level ≤ 1 \leq 1 filtration of σ \sigma consists of the data 
+
+ (i) 
+
+ Finite decreasing subrepresentations of σ \sigma , 
+
+ σ = σ 0 ⊃ σ 1 ⊃ ⋯ ⊃ σ m , \sigma=\sigma_{0}\supset\sigma_{1}\supset\dots\supset\sigma_{m}, 
+
+ (ii) 
+
+ For all 0 ≤ i ≤ m − 1 0\leq i\leq m-1 , a finite or infinite decreasing chain of subrepresentations of σ i / σ i + 1 \sigma_{i}/\sigma_{i+1} , 
+
+ σ i = σ i , 0 ⊃ σ i , 1 ⊃ σ i , 2 ⊃ ⋯ ⊃ σ i + 1 , \sigma_{i}=\sigma_{i,0}\supset\sigma_{i,1}\supset\sigma_{i,2}\supset\dots\supset\sigma_{i+1}, 
+
+ such that the canonical map
+ σ i / σ i + 1 lim ← j σ i / σ i , j \sigma_{i}/\sigma_{i+1}\varprojlim_{j}\sigma_{i}/\sigma_{i,j} 
+is a topological isomorphism of G G -representations. 
+
+ A level ≤ r \leq r filtration of σ \sigma consists of the data described above, with the additional requirement that each quotient σ i , j / σ i , j + 1 \sigma_{i,j}/\sigma_{i,j+1} is equipped with a level ≤ r − 1 \leq r-1 filtration. 
+
+ Given a level ≤ r \leq r filtration, for every pair of subrepresentations σ ♭ ⊃ σ ♯ \sigma^{\flat}\supset\sigma^{\sharp} in the filtration such that there are no other terms between σ ♭ \sigma^{\flat} and σ ♯ \sigma^{\sharp} , we call the quotient σ ♭ / σ ♯ \sigma^{\flat}/\sigma^{\sharp} a successive quotient of the filtration. 
+
+ 2.2. Fréchet modules 
+
+ We first introduce the abstract notion of Fréchet algebra and Fréchet module following  [ Fd91 ] . All Fréchet spaces are assumed to be nuclear, as all spaces in this paper are nuclear unless otherwise specified. 
+
+ Definition 2.2 . 
+
+ (1) 
+
+ We call a pair ( 𝒜 , α : 𝒜 ⊗ ^ 𝒜 𝒜 ) (\mathcal{A},\alpha:\mathcal{A}\widehat{\otimes}\mathcal{A}\mathcal{A}) a Fréchet algebra if 𝒜 \mathcal{A} is a Fréchet space and α \alpha is a continuous map satisfying the algebra axioms. We will always omit α \alpha in the notation. 
+
+ (2) 
+
+ Let 𝒜 \mathcal{A} be a Fréchet algebra. We call a pair ( Π , α : 𝒜 ⊗ ^ Π Π ) (\Pi,\alpha:\mathcal{A}\widehat{\otimes}\Pi\Pi) a Fréchet module if Π \Pi is a Fréchet space and α \alpha is a continuous map satisfying the module axioms. The image of α \alpha equipped with quotient topology is denoted by 𝒜 ⋅ Π \mathcal{A}\cdot\Pi . 
+
+ (3) 
+
+ Let ( Π , α ) (\Pi,\alpha) be a Fréchet module of 𝒜 \mathcal{A} . We call it differentiable if α \alpha is surjective and { m ∈ Π ∣ 𝒜 ⋅ m = 0 } = 0 \{m\in\Pi\mid\mathcal{A}\cdot m=0\}=0 . We call a Fréchet algebra differentiable if it is differentiable as a left module over itself. 
+
+ (4) 
+
+ Let ( Π , α ) (\Pi,\alpha) be a Fréchet module of 𝒜 \mathcal{A} . We call it factorizable if α \alpha restricting to 𝒜 ⊗ Π \mathcal{A}\otimes\Pi is surjective and { m ∈ Π ∣ 𝒜 ⋅ m = 0 } = 0 \{m\in\Pi\mid\mathcal{A}\cdot m=0\}=0 . We call a Fréchet algebra factorizable if it is differentiable and all differentiable modules are factorizable. 
+
+ (5) 
+
+ We call a Fréchet algebra hereditary if any closed submodule of its differentiable module is differentiable. 
+
+ (6) 
+
+ Let 𝒜 \mathcal{A} be a Fréchet algebra. A sequence { e n } n = 1 ∞ \{e_{n}\}_{n=1}^{\infty} in 𝒜 \mathcal{A} is called an approximation to the identity if, for every a ∈ 𝒜 a\in\mathcal{A} , the sequences { e n ⋅ a } \{e_{n}\cdot a\} and { a ⋅ e n } \{a\cdot e_{n}\} converge to a a . 
+
+ The following are our prototypes for Fréchet algebras and Fréchet modules. 
+
+ Example 2.3 . 
+
+ Let G G be a Nash group with a fixed Haar measure d ​ g dg . Then 𝒮 ⁡ ( G ) \mathcal{S}(G) is a Fréchet algebra under convolution product. Let { f n } n = 1 ∞ \{f_{n}\}_{n=1}^{\infty} be a sequence in 𝒮 ⁡ ( G ) \mathcal{S}(G) such that 
+
+ lim n ​ ∞ supp ⁡ ( f n ) = { e } ​  and  ​ ∫ G f n ​ ( g ) ​ 𝑑 g = 1 . \lim_{n\infty}\supp(f_{n})=\{e\}\text{ and }\int_{G}f_{n}(g)dg=1. 
+
+ Then it is an approximation to identity. In addition, it is a standard fact that there is a category equivalence between 𝒮 ​ m ​ o ​ d G \mathcal{S}mod_{G} and the category of differentiable 𝒮 ⁡ ( G ) \mathcal{S}(G) -module. Hence, by Diximier-Malliavin theorem, 𝒮 ⁡ ( G ) \mathcal{S}(G) is a hereditary and factorizable Fréchet algebra. 
+
+ Example 2.4 . 
+
+ Let X X be a Nash manifold. Then 𝒮 ⁡ ( X ) \mathcal{S}(X) is a Fréchet algebra under point-wise multiplication. Let { K n } n = 1 ∞ \{K_{n}\}_{n=1}^{\infty} be an increasing exhaustion of X X by open relatively compact subsets. Then { f n } n = 1 ∞ ⊂ 𝒞 c ∞ ​ ( X ) \{f_{n}\}_{n=1}^{\infty}\subset\mathcal{C}_{c}^{\infty}(X) , such that 
+
+ supp ⁡ ( f n ) ⊂ K n + 1 ​  and  ​ f n ​ ( x ) = 1 ​  for  ​ x ∈ K n , \supp(f_{n})\subset K_{n+1}\text{ and }f_{n}(x)=1\text{ for }x\in K_{n}, 
+
+ is an approximation to identity. We can find a finite Nash open covering { U i } \{U_{i}\} such that each U i U_{i} is Nash isomorphic to a closed Nash sub-manifold of ℝ d \mathbb{R}^{d} for some d d . Then each 𝒮 ⁡ ( U i ) \mathcal{S}(U_{i}) is quotient algebra of 𝒮 ⁡ ( ℝ d ) \mathcal{S}(\mathbb{R}^{d}) , which is hereditary and factorizable by Fourier transform. Consequently, 𝒮 ⁡ ( X ) \mathcal{S}(X) is also hereditary and factorizable by partition of unity. 
+
+ Example 2.5 . 
+
+ We demonstrate a Fréchet module of 𝒮 ⁡ ( ℝ ) \mathcal{S}(\mathbb{R}) that will be used in the counter-example section  3.6 . Let x x be the coordinate of ℝ \mathbb{R} , and let ξ \xi be the coordinate of ℝ ∗ \mathbb{R}^{*} . Let k k be a positive integer and H k ​ ( ℝ ) H_{k}(\mathbb{R}) be the subspace of tempered distributions D ∈ 𝒮 ​ ( ℝ ) ′ D\in\mathcal{S}(\mathbb{R})^{\prime} such that 
+
+ ( ∂ ∂ x ) i ​ D ∈ L 2 ​ ( ℝ ) ,  for  ​ 0 ≤ i ≤ k . \left(\frac{\partial}{\partial x}\right)^{i}D\in L^{2}(\mathbb{R}),\text{ for }0\leq i\leq k. 
+
+ Since as a tempered distribution, the Fourier transform of f ∈ L 2 ​ ( ℝ ) f\in L^{2}(\mathbb{R}) still belongs to L 2 ​ ( ℝ ) L^{2}(\mathbb{R}) ( [ FJ98 , Theorem 9.2.2] ), we can define an inner product on H k ​ ( ℝ ) H_{k}(\mathbb{R}) by 
+
+ ⟨ D 1 , D 2 ⟩ := ∫ ℝ ∗ ( 1 + | ξ | 2 ) k ​ D 1 ^ ​ D 2 ^ ¯ ​ 𝑑 ξ . \langle D_{1},D_{2}\rangle:=\int_{\mathbb{R}^{*}}(1+|\xi|^{2})^{k}\widehat{D_{1}}\overline{\widehat{D_{2}}}\,d\xi. 
+
+ Equipped with this inner product, H k ​ ( ℝ ) H_{k}(\mathbb{R}) is a Hilbert space, which is usually called the order k k Sobolev space. Note that for p > q p>q , there is a continuous embedding H p ​ ( ℝ ) ↪ H q ​ ( ℝ ) H_{p}(\mathbb{R})\hookrightarrow H_{q}(\mathbb{R}) . Let 
+
+ H ∞ ​ ( ℝ ) := lim ← k ⁡ H k ​ ( ℝ ) = ⋂ k H k ​ ( ℝ ) , H_{\infty}(\mathbb{R}):=\varprojlim_{k}H_{k}(\mathbb{R})=\bigcap_{k}H_{k}(\mathbb{R}), 
+
+ which is equipped with the inverse limit topology. Then H ∞ ​ ( ℝ ) H_{\infty}(\mathbb{R}) is a Fréchet space. It is obvious that 𝒮 ​ ( ℝ ) ⊂ H ∞ ​ ( ℝ ) \mathcal{S}(\mathbb{R})\subset H_{\infty}(\mathbb{R}) and H ∞ ​ ( ℝ ) H_{\infty}(\mathbb{R}) is a Fréchet 𝒮 ⁡ ( ℝ ) \mathcal{S}(\mathbb{R}) -module under point-wise multiplication. Moreover, by  [ FJ98 , Corollary 9.3.4] , any function in H ∞ ​ ( ℝ ) H_{\infty}(\mathbb{R}) is smooth and 𝒮 ⁡ ( ℝ ) ⋅ H ∞ ​ ( ℝ ) = 𝒮 ⁡ ( ℝ ) \mathcal{S}(\mathbb{R})\cdot H_{\infty}(\mathbb{R})=\mathcal{S}(\mathbb{R}) . Therefore, it is not differentiable. Actually, it is also not nuclear, see Lemma  3.39 . 
+
+ Remark 2.6 . 
+
+ Let N N be an abelian unipotent Nash group. For any β ∈ 𝒮 ​ m ​ o ​ d N \beta\in\mathcal{S}mod_{N} , we regard it as a differentiable 𝒮 ⁡ ( N ) \mathcal{S}(N) -module. By the Fourier transform, we also regard it as a differentiable 𝒮 ⁡ ( N ^ ) \mathcal{S}(\widehat{N}) -module. 
+
+ We review some results in  [ WZ25 ] splitting two different kinds of Fréchet modules in a filtration, which is essential for the rearrangement of the coarse spectral filtration. 
+
+ Lemma 2.7 ( [ WZ25 ] , Lemma 2.40) . 
+
+ Let 𝒜 \mathcal{A} be a hereditary and factorizable Fréchet algebra. Let { Π k , d k : Π k + 1 Π k } k = 0 ∞ \{\Pi_{k},d_{k}:\Pi_{k+1}\Pi_{k}\}_{k=0}^{\infty} be an inverse system of Fréchet 𝒜 \mathcal{A} -module such that Π 0 = 0 \Pi_{0}=0 and d k d_{k} is surjective for any integer k k . 
+
+ (1) 
+
+ Suppose that each ker ⁡ d k \ker d_{k} is a differentiable 𝒜 \mathcal{A} -module, then lim ← k ⁡ Π k \varprojlim_{k}\Pi_{k} is a differentiable 𝒜 \mathcal{A} -module as well. 
+
+ (2) 
+
+ Suppose that 𝒜 ⋅ Ker ⁡ d k = 0 \mathcal{A}\cdot\Ker d_{k}=0 , then 
+
+ 𝒜 ⋅ lim ← k ⁡ Π k = 0 \mathcal{A}\cdot\varprojlim_{k}\Pi_{k}=0 
+
+ Lemma 2.8 ( [ WZ25 ] , Lemma 2.41) . 
+
+ Let 𝒜 \mathcal{A} be a differentiable Fréchet algebra possessing an approximation to the identity. Let 
+
+ 0 ⟶ Π 1 ⟶ Π ⟶ φ Π 2 ⟶ 0 0\longrightarrow\Pi_{1}\longrightarrow\Pi\stackrel{{\scriptstyle\varphi}}{{\longrightarrow}}\Pi_{2}\longrightarrow 0 
+
+ be a short exact sequence of Fréchet 𝒜 \mathcal{A} -module. Suppose that 𝒜 ⋅ Π 1 = 0 \mathcal{A}\cdot\Pi_{1}=0 and Π 2 \Pi_{2} is differentiable. Then there is a splitting of φ \varphi . 
+
+ The following lemma is crucial in proving the exactness of derivative functors. 
+
+ Lemma 2.9 . 
+
+ Let 𝒜 \mathcal{A} be a Fréchet algebra possessing an approximation to identity. Considering an exact sequence of Fréchet 𝒜 \mathcal{A} -modules 
+
+ 0 ⟶ π 1 ⟶ π 2 ⟶ φ π 3 ⟶ 0 , 0\longrightarrow\pi_{1}\longrightarrow\pi_{2}\stackrel{{\scriptstyle\varphi}}{{\longrightarrow}}\pi_{3}\longrightarrow 0, 
+
+ if 𝒜 ⋅ π 1 \mathcal{A}\cdot\pi_{1} is closed in π 1 \pi_{1} , then we have a short exact sequence 
+
+ 0 ⟶ 𝒜 ⋅ π 1 ⟶ 𝒜 ⋅ π 2 ⟶ 𝒜 ⋅ π 3 ⟶ 0 . 0\longrightarrow\mathcal{A}\cdot\pi_{1}\longrightarrow\mathcal{A}\cdot\pi_{2}\longrightarrow\mathcal{A}\cdot\pi_{3}\longrightarrow 0. 
+
+ Proof. 
+
+ It suffices to prove the exactness at 𝒜 ⋅ π 2 \mathcal{A}\cdot\pi_{2} . Let v ∈ 𝒜 ⋅ π 2 v\in\mathcal{A}\cdot\pi_{2} such that φ ⁡ ( v ) = 0 \varphi(v)=0 , then v ∈ π 1 v\in\pi_{1} . Equipped 𝒜 ⋅ π 2 \mathcal{A}\cdot\pi_{2} with quotient topology, then it is a differentiable Fréchet module of 𝒜 \mathcal{A} . Let { e n } n = 1 ∞ \{e_{n}\}_{n=1}^{\infty} be an approximation to identity of 𝒜 \mathcal{A} . By [ Fd91 , Lemma 2.3.6] , we have lim n ​ ∞ e n ⋅ v = v \lim_{n\infty}e_{n}\cdot v=v in 𝒜 ⋅ π 2 \mathcal{A}\cdot\pi_{2} , hence in π 2 \pi_{2} . Note that 𝒜 ⋅ π 1 \mathcal{A}\cdot\pi_{1} is closed in π 1 \pi_{1} , hence closed in π 2 \pi_{2} , and e n ⋅ v ∈ 𝒜 ⋅ π 1 e_{n}\cdot v\in\mathcal{A}\cdot\pi_{1} . Consequently, we have v ∈ 𝒜 ⋅ π 1 v\in\mathcal{A}\cdot\pi_{1} .
+∎ 
+
+ A key ingredient in  [ Fd91 ] to describe the irreducible representation of almost linear Nash groups is the (smooth) imprimitive system. Let X X be a Nash manifold with a Nash action by an almost linear Nash group G G . Then ( E , π ) ∈ 𝒮 ​ m ​ o ​ d G (E,\pi)\in\mathcal{S}mod_{G} is called an imprimitive system based on X X if E E is equipped with a 𝒮 ⁡ ( X ) \mathcal{S}(X) -action α \alpha satisfying 
+
+ α ⁡ ( g ⋅ f ) ⋅ ( π ⁡ ( g ) ⋅ v ) = π ⁡ ( g ) ⋅ α ⁡ ( f ) ⋅ v \alpha(g\cdot f)\cdot(\pi(g)\cdot v)=\pi(g)\cdot\alpha(f)\cdot v 
+
+ for any v ∈ E , g ∈ G v\in E,g\in G and f ∈ 𝒮 ⁡ ( X ) f\in\mathcal{S}(X) . The category of imprimitive systems is denoted by Rep G , X ∞ {\mathrm{Rep}}_{G,X}^{\infty} , whose morphisms are continuous linear maps intertwining G G and 𝒮 ⁡ ( X ) \mathcal{S}(X) -action. 
+
+ Example 2.10 . 
+
+ Let H H be a subgroup of G G , and let σ ∈ 𝒮 ​ m ​ o ​ d H \sigma\in\mathcal{S}mod_{H} . Then 𝒮 ​ Ind H G ​ ( σ ) \mathcal{S}\mathrm{Ind}_{H}^{G}(\sigma) is an imprimitive system based on H \ G H\backslash G . Here, 𝒮 ⁡ ( H \ G ) \mathcal{S}(H\backslash G) acts on 𝒮 ​ Ind H G ​ ( σ ) \mathcal{S}\mathrm{Ind}_{H}^{G}(\sigma) by point-wise multiplication. 
+
+ 2.3. Category 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} . 
+
+ In this subsection, we recall the smooth category 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} defined in  [ WZ25 ] and introduce a class of co-standard objects of it. Readers are referred to  [ WZ25 , section 2.5] and section  4 for some basic notations and definitions. 
+
+ Let Q ⊃ P Q\supset P be a pair of standard parabolic subgroups with standard Levi decompositions P = L ​ N P=LN and Q = M ​ U Q=MU . Let V := M ∩ N V:=M\cap N . Let F k F_{k} be the increasing filtration on U ⁡ ( 𝔲 ) \mathrm{U}(\mathfrak{u}) defined as the image of ⊕ i = 0 k T i ( 𝔲 ) \oplus_{i=0}^{k}T^{i}(\mathfrak{u}) . Then the well-known PBW theorem establishes the topological isomorphism as M M -representations 
+
+ U ⁡ ( 𝔲 ) ⟶ ≃ gr F ​ U ​ ( 𝔲 ) ≃ Sym ⁡ ( 𝔲 ) , \mathrm{U}(\mathfrak{u})\stackrel{{\scriptstyle\simeq}}{{\longrightarrow}}\mathrm{gr}_{F}\mathrm{U}(\mathfrak{u})\simeq\Sym(\mathfrak{u}), 
+
+ where we equip limit Fréchet topology on two sides. Hence, Sym ⁡ ( 𝔲 ) ′ ≃ ℂ ⁡ [ [ 𝔲 ] ] \Sym(\mathfrak{u})^{\prime}\simeq\mathbb{C}[[\mathfrak{u}]] as M M -representations. 
+
+ Definition 2.11 . 
+
+ Let τ \tau be a Fréchet representation of 𝔪 \mathfrak{m} . The dual Verma module of τ \tau is defined as 
+
+ 𝒬 ⁡ ( τ ) := ( U ⁡ ( 𝔤 ) ⊗ U ⁡ ( 𝔮 ) τ ′ ) ′ . \mathcal{Q}(\tau):=(\mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\mathfrak{q})}\tau^{\prime})^{\prime}. 
+
+ Here, U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) is equipped with the limit Fréchet topology, and U ⁡ ( 𝔤 ) ⊗ U ⁡ ( 𝔮 ) τ ′ \mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\mathfrak{q})}\tau^{\prime} is a quotient of the projective tensor product topology, which is complete. 
+
+ It is obvious that 𝒬 ⁡ ( ⋅ ) \mathcal{Q}(\cdot) is an exact covariant functor. 
+
+ Proposition 2.12 . 
+
+ Let τ ∈ 𝒞 ​ ( 𝔪 , L ) f \tau\in\mathcal{C}(\mathfrak{m},L)_{f} . Then 𝒬 ⁡ ( τ ) ∈ 𝒞 ​ ( 𝔤 , L ) f \mathcal{Q}(\tau)\in\mathcal{C}(\mathfrak{g},L)_{f} . 
+
+ Proof. 
+
+ By the classification of irreducible objects, τ \tau is 𝒵 ⁡ ( 𝔪 ) \mathcal{Z}(\mathfrak{m}) -finite since τ ∈ 𝒞 ​ ( 𝔪 , L ) f \tau\in\mathcal{C}(\mathfrak{m},L)_{f} . Hence 𝒬 ⁡ ( τ ) \mathcal{Q}(\tau) is 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) -finite. To prove the proposition, it suffices, by  [ WZ25 , Lemma 2.24] , to show that 𝒬 ⁡ ( τ ) ∈ 𝒞 ⁡ ( 𝔤 , L ) \mathcal{Q}(\tau)\in\mathcal{C}(\mathfrak{g},L) . 
+
+ As representations of L L , we have 
+
+ 𝒬 ⁡ ( τ ) ≃ ( U ⁡ ( 𝔲 ¯ ) ⊗ τ ′ ) ′ ≃ ( lim ← k ⁡ ( Sym ⁡ ( 𝔲 ) / 𝔲 k ​ Sym ⁡ ( 𝔲 ) ) ) ​ ⊗ ^ ​ τ \displaystyle\mathcal{Q}(\tau)\simeq(\mathrm{U}(\overline{\mathfrak{u}})\otimes\tau^{\prime})^{\prime}\simeq\left(\varprojlim_{k}(\Sym(\mathfrak{u})/\mathfrak{u}^{k}\Sym(\mathfrak{u}))\right)\widehat{\otimes}\tau 
+
+ ≃ ( ∏ α ∈ 𝔷 L ∗ Sym ⁡ ( 𝔲 ) α ) ​ ⊗ ^ ​ ( ∏ β ∈ 𝔷 L ∗ τ β ) ≃ ∏ γ ∈ 𝔷 L ∗ ⨁ α + β = γ Sym ⁡ ( 𝔲 ) α ⊗ τ β , \displaystyle\simeq\left(\prod_{\alpha\in\mathfrak{z}_{L}^{*}}\Sym(\mathfrak{u})_{\alpha}\right)\widehat{\otimes}\left(\prod_{\beta\in\mathfrak{z}_{L}^{*}}\tau_{\beta}\right)\simeq\prod_{\gamma\in\mathfrak{z}_{L}^{*}}\bigoplus_{\alpha+\beta=\gamma}\Sym(\mathfrak{u})_{\alpha}\otimes\tau_{\beta}, 
+
+ since Sym ⁡ ( 𝔲 ) α \Sym(\mathfrak{u})_{\alpha} is a finite dimensional space. Note that there exists a finite set 𝒮 ⊂ 𝔷 L ∗ \mathscr{S}\subset\mathfrak{z}_{L}^{*} such that wt ⁡ ( τ ) ⊂ 𝒮 + Ω 𝔳 \mathrm{wt}(\tau)\subset\mathscr{S}+\Omega_{\mathfrak{v}} . Thus, 
+
+ wt ⁡ ( 𝒬 ⁡ ( τ ) ) ⊂ 𝒮 + Ω 𝔫 . \mathrm{wt}(\mathcal{Q}(\tau))\subset\mathscr{S}+\Omega_{\mathfrak{n}}. 
+
+ Consequently, 𝒬 ​ ( τ ) [ 𝔷 L ] \mathcal{Q}(\tau)^{[\mathfrak{z}_{L}]} is 𝔫 ¯ \overline{\mathfrak{n}} -finite and for each γ ∈ 𝔷 L ∗ \gamma\in\mathfrak{z}_{L}^{*} , 𝒬 ​ ( τ ) γ \mathcal{Q}(\tau)_{\gamma} is a Casselman-Wallach representation of L L .
+∎ 
+
+ Remark 2.13 . 
+
+ When τ \tau is not irreducible, 𝒬 ⁡ ( τ ) \mathcal{Q}(\tau) is generally different from the standard dual of 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) . The standard dual ( [ HS83b , (47)] ), on the other hand, corresponds under localization to the Verdier dual. This is because 𝒬 ⁡ ( ⋅ ) \mathcal{Q}(\cdot) is covariant, whereas the standard dual should be contravariant. However, we will see in future work that the dual Verma module is precisely the object that appears in the computation of the Casselman-Jacquet functor for parabolically induced representations, see  [ WZ26 ] . 
+
+ Assume P = Q P=Q from now on. In order to prove Lemma  2.15 , we record a topological lemma. 
+
+ Lemma 2.14 . 
+
+ Let E E be a nuclear Fréchet space. Suppose W 1 , W 2 W_{1},W_{2} are closed subspaces of V V , then in E ′ E^{\prime} , 
+
+ ( W 1 ∩ W 2 ) ⟂ = W 1 ⟂ + W 2 ⟂ ¯ . (W_{1}\cap W_{2})^{\perp}=\overline{W_{1}^{\perp}+W_{2}^{\perp}}. 
+
+ Proof. 
+
+ Since the (dual) nuclear Fréchet space is reflexive, ( W ⟂ ) ⟂ = W (W^{\perp})^{\perp}=W for any closed subspace of E E or E ′ E^{\prime} . Hence, the equality follows from the fact that 
+
+ ( W 1 ⟂ + W 2 ⟂ ¯ ) ⟂ = W 1 ∩ W 2 . (\overline{W_{1}^{\perp}+W_{2}^{\perp}})^{\perp}=W_{1}\cap W_{2}. 
+
+ ∎ 
+
+ Lemma 2.15 . 
+
+ Let τ \tau be an irreducible representation of L L . Then 𝒬 ⁡ ( τ ) \mathcal{Q}(\tau) has a unique non-zero irreducible closed submodule. 
+
+ Proof. 
+
+ It suffices to show that for two non-zero closed submodules W 1 , W 2 W_{1},W_{2} , we have W 1 ∩ W 2 ≠ 0 W_{1}\cap W_{2}\neq 0 . By Lemma  2.14 , it suffices to show
+ W 1 ⟂ + W 2 ⟂ ¯ ≠ 𝒬 ​ ( τ ) ′ \overline{W_{1}^{\perp}+W_{2}^{\perp}}\neq\mathcal{Q}(\tau)^{\prime} . By the reflexive property of nuclear space, τ ′ \tau^{\prime} is topologically irreducible as an L L -representation. Note that 𝒬 ​ ( τ ) ′ ≃ U ⁡ ( 𝔤 ) ⊗ U ⁡ ( 𝔭 ) τ ′ \mathcal{Q}(\tau)^{\prime}\simeq\mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\mathfrak{p})}\tau^{\prime} is 𝔷 L \mathfrak{z}_{L} -finite and generated by τ ′ \tau^{\prime} as a U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) -module. Consequently, this implies ( W 1 ⟂ + W 2 ⟂ ¯ ) ​ ⋂ τ ′ = 0 (\overline{W_{1}^{\perp}+W_{2}^{\perp}})\bigcap\tau^{\prime}=0 .
+∎ 
+
+ Similar to the proof of Proposition  2.12 , it is not hard to see this irreducible submodule lies in the category 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} . On the other hand, by the proof of Lemma  2.15 , its minimal 𝔷 L ∗ \mathfrak{z}_{L}^{*} -weight space is τ \tau . In conclusion, we reach the following theorem. 
+
+ Theorem 2.16 . 
+
+ ℒ ⁡ ( τ ) \mathcal{L}(\tau) is the unique irreducible subobject of 𝒬 ⁡ ( τ ) \mathcal{Q}(\tau) . 
+
+ 2.4. Computation of twisted Jacquet functors 
+
+ We state a well-known lemma about the group co-invariant and Lie algebra co-invariant of a smooth moderate-growth Fréchet representation σ \sigma of a unipotent Nash group N N . Define 
+
+ N ⋅ σ := Span { σ ( n ) v − v ∣ v ∈ σ , n ∈ N } N\cdot\sigma:={\operatorname{Span}}\{\sigma(n)v-v\mid v\in\sigma,n\in N\} 
+
+ and 𝔫 ⋅ σ := Span { σ ( X ) ⋅ v ∣ X ∈ 𝔫 , v ∈ σ } \mathfrak{n}\cdot\sigma:={\operatorname{Span}}\{\sigma(X)\cdot v\mid X\in\mathfrak{n},v\in\sigma\} . 
+
+ Lemma 2.17 (Theorem 7.7, [ CS21 ] ) . 
+
+ Let σ ∈ 𝒮 ​ m ​ o ​ d N \sigma\in\mathcal{S}mod_{N} . Then N ⋅ σ = 𝔫 ⋅ σ N\cdot\sigma=\mathfrak{n}\cdot\sigma . 
+
+ The computation of the twisted Jacquet functor in the literature mainly reduces to the case where the Lie algebra acts by a family of characters. In the next proposition, we extend this to the case where the Lie algebra action is twisted by a finite-dimensional nilpotent representation. 
+
+ Proposition 2.18 . 
+
+ Let M M be a Nash manifold. Let 𝔳 \mathfrak{v} be a real abelian Lie algebra such that dim ℝ 𝔳 = dim M \dim_{\mathbb{R}}\mathfrak{v}=\dim M , and let ( γ , W ) (\gamma,W) be a finite-dimensional nilpotent representation of 𝔳 \mathfrak{v} . Given a Nash morphism 
+
+ ϵ : M ⟶ 𝔳 ∗ \epsilon:M\longrightarrow\mathfrak{v}^{*} 
+
+ such that either 0 ∉ ϵ ⁡ ( M ) 0\notin\epsilon(M) or 0 ∈ 𝔳 ∗ 0\in\mathfrak{v}^{*} is a regular value of ϵ \epsilon . Let X ∈ 𝔳 X\in\mathfrak{v} act on f ∈ 𝒮 ⁡ ( M , W ) f\in\mathcal{S}(M,W) by 
+
+ (2.1) 
+
+ ( X ⋅ f ) ​ ( m ) := ( ϵ ⁡ ( m ) ​ ( X ) + γ ⁡ ( X ) ) ​ f ​ ( m ) . (X\cdot f)(m):=\left(\epsilon(m)(X)+\gamma(X)\right)f(m). 
+
+ Then 
+
+ (1) 
+
+ H i ​ ( 𝔳 , 𝒮 ⁡ ( M , W ) ) = 0 \mathrm{H}_{i}(\mathfrak{v},\mathcal{S}(M,W))=0 when i > 0 i>0 , and 
+
+ (2) 
+
+ there is a natural isomorphism H 0 ​ ( 𝔳 , 𝒮 ⁡ ( M , W ) ) ≃ 𝒮 ⁡ ( ϵ − 1 ​ ( 0 ) , W ) \mathrm{H}_{0}(\mathfrak{v},\mathcal{S}(M,W))\simeq\mathcal{S}(\epsilon^{-1}(0),W) . 
+
+ Proof. 
+
+ Consider a decreasing filtration of W W such that 𝔳 \mathfrak{v} acts on each successive quotient trivially. Then, the statement (1) follows directly from  [ AGS15b , Lemma 6.2.2] . 
+
+ The key point is to define the natural isomorphism in the statement (2). We define, locally near each point of ϵ − 1 ​ ( 0 ) \epsilon^{-1}(0) , a linear automorphism φ \varphi on 𝒮 ⁡ ( M , W ) \mathcal{S}(M,W) , such that after applying φ \varphi , X ∈ 𝔳 X\in\mathfrak{v} acts on f ∈ 𝒮 ⁡ ( M , W ) f\in\mathcal{S}(M,W) by 
+
+ ( X ⋆ f ) ​ ( m ) := ϵ ⁡ ( m ) ​ ( X ) ​ f ​ ( m ) . (X\star f)(m):=\epsilon(m)(X)f(m). 
+
+ Then by  [ AGS15b , Lemma 6.2.2] the natural map is induced by 
+
+ 𝒮 ⁡ ( M , W ) ⟶ φ 𝒮 ⁡ ( M , W ) ⟶ Res ϵ − 1 ​ ( 0 ) 𝒮 ⁡ ( ϵ − 1 ​ ( 0 ) , W ) . \mathcal{S}(M,W)\stackrel{{\scriptstyle\varphi}}{{\longrightarrow}}\mathcal{S}(M,W)\stackrel{{\scriptstyle\mathrm{Res_{\epsilon^{-1}(0)}}}}{{\longrightarrow}}\mathcal{S}(\epsilon^{-1}(0),W). 
+
+ Now, we define φ \varphi . By assumption, ϵ − 1 ​ ( 0 ) \epsilon^{-1}(0) is a discrete subset of M M and for any p ∈ ϵ − 1 ​ ( 0 ) p\in\epsilon^{-1}(0) , there exists an open neighborhood 𝒰 p \mathscr{U}_{p} such that ϵ \epsilon is invertible on 𝒰 p \mathscr{U}_{p} . Let 
+
+ 𝒰 := ⋃ p ∈ ϵ − 1 ​ ( 0 ) 𝒰 p ​  and  ​ 𝒱 := M ∖ ϵ − 1 ​ ( 0 ) . \mathscr{U}:=\bigcup_{p\in\epsilon^{-1}(0)}\mathscr{U}_{p}\text{ and }\mathscr{V}:=M\setminus\epsilon^{-1}(0). 
+
+ Then by a similar covering argument for 𝒰 \mathscr{U} and 𝒱 \mathscr{V} as in  [ WZ25 , Corollary 4.3] , we have 
+
+ H 0 ​ ( 𝔳 , 𝒮 ⁡ ( M , W ) ) ≃ H 0 ​ ( 𝔳 , 𝒮 ⁡ ( 𝒰 , W ) ) = ∏ p ∈ ϵ − 1 ​ ( 0 ) H 0 ​ ( 𝔳 , 𝒮 ⁡ ( 𝒰 p , W ) ) . \mathrm{H}_{0}(\mathfrak{v},\mathcal{S}(M,W))\simeq\mathrm{H}_{0}(\mathfrak{v},\mathcal{S}(\mathscr{U},W))=\prod_{p\in\epsilon^{-1}(0)}\mathrm{H}_{0}(\mathfrak{v},\mathcal{S}(\mathscr{U}_{p},W)). 
+
+ We identify 𝔳 ∗ \mathfrak{v}^{*} with the translation invariant vector field on 𝔳 ∗ \mathfrak{v}^{*} . For a fixed p ∈ ϵ − 1 ​ ( 0 ) p\in\epsilon^{-1}(0) , we have a linear map by push-forward of vector fields: 
+
+ ϵ ∗ − 1 : 𝔳 ∗ ⟶ 𝒩 ⁡ ( 𝒰 p , T ​ 𝒰 p ) , \epsilon^{-1}_{*}:\mathfrak{v}^{*}\longrightarrow\mathcal{N}(\mathscr{U}_{p},T\mathscr{U}_{p}), 
+
+ where 𝒩 ⁡ ( 𝒰 p , T ​ 𝒰 p ) \mathcal{N}(\mathscr{U}_{p},T\mathscr{U}_{p}) consists of Nash sections of the tangent bundle. On the other hand, 
+
+ θ : Hom ℂ ⁡ ( 𝔳 ∗ , 𝒩 ⁡ ( 𝒰 p , T ​ 𝒰 p ) ) ≃ 𝔳 ⊗ 𝒩 ⁡ ( 𝒰 p , T ​ 𝒰 p ) ⟶ End ⁡ ( 𝒮 ⁡ ( 𝒰 p , W ) ) , \theta:\Hom_{\mathbb{C}}(\mathfrak{v}^{*},\mathcal{N}(\mathscr{U}_{p},T\mathscr{U}_{p}))\simeq\mathfrak{v}\otimes\mathcal{N}(\mathscr{U}_{p},T\mathscr{U}_{p})\longrightarrow\End(\mathcal{S}(\mathscr{U}_{p},W)), 
+
+ where the second map is given by ( X ⊗ D ) ​ ( f ) := γ ⁡ ( X ) ​ D ​ ( f ) (X\otimes D)(f):=\gamma(X)D(f) for X ∈ 𝔳 X\in\mathfrak{v} , D ∈ 𝒩 ⁡ ( 𝒰 p , T ​ 𝒰 p ) D\in\mathcal{N}(\mathscr{U}_{p},T\mathscr{U}_{p}) and f ∈ 𝒮 ⁡ ( 𝒰 p , W ) f\in\mathcal{S}(\mathscr{U}_{p},W) . Hence, 
+
+ φ := exp ⁡ ( − θ ⁡ ( ϵ ∗ − 1 ) ) ∈ GL ⁡ ( 𝒮 ⁡ ( 𝒰 p , W ) ) \varphi:=\exp(-\theta(\epsilon^{-1}_{*}))\in\mathrm{GL}(\mathcal{S}(\mathscr{U}_{p},W)) 
+
+ is what we want. We check that 
+
+ (2.2) 
+
+ X ⋆ φ ⁡ ( f ) = φ ⁡ ( X ⋅ f ) . X\star\varphi(f)=\varphi(X\cdot f). 
+
+ Fix a basis X i X_{i} of 𝔳 \mathfrak{v} . The dual basis in 𝔳 ∗ \mathfrak{v}^{*} is denoted by e i e_{i} . Then, 
+
+ θ ⁡ ( ϵ ∗ − 1 ) = ∑ i X i ⊗ ϵ ∗ − 1 ​ ( e i ) . \theta(\epsilon^{-1}_{*})=\sum_{i}X_{i}\otimes\epsilon^{-1}_{*}(e_{i}). 
+
+ Therefore, we only need to check equation ( 2.2 ) for X = X i X=X_{i} and it basically follows from the equation 
+
+ 1 k ​ θ ​ ( ϵ ∗ − 1 ) k ​ ( ϵ ⁡ ( m ) ​ ( X i ) ​ f ) = 1 k ​ ϵ ​ ( m ) ​ ( X i ) ​ θ ​ ( ϵ ∗ − 1 ) k ​ ( f ) + θ ​ ( ϵ ∗ − 1 ) k − 1 ​ γ ​ ( X i ) ​ ( f ) . \frac{1}{k}\theta(\epsilon^{-1}_{*})^{k}(\epsilon(m)(X_{i})f)=\frac{1}{k}\epsilon(m)(X_{i})\theta(\epsilon^{-1}_{*})^{k}(f)+\theta(\epsilon^{-1}_{*})^{k-1}\gamma(X_{i})(f). 
+
+ ∎ 
+
+ 3. Canonical Bernstein-Zelevinsky filtration 
+
+ 3.1. General theory 
+
+ Let G G be a real reductive group, and let P P be a parabolic subgroup of G G such that 
+
+ • 
+
+ The unipotent radical N N is abelian, and 
+
+ • 
+
+ P P has finitely many orbits on N ^ \widehat{N} . 
+
+ In this section, we establish the canonical Bernstein-Zelevinsky filtration for a Casselman-Wallach representation π \pi restricting to P P under the following assumption: 
+
+ ♠ \spadesuit 
+
+ any principal series of G G restricted to P P has a coarse spectral filtration . 
+
+ We first introduce the coarse spectral filtration . Take a stratification of N ^ \widehat{N} : 
+
+ Z 0 = ∅ ⊂ Z 1 = { 0 } ⊂ ⋯ ⊂ Z r = N ^ Z_{0}=\emptyset\subset Z_{1}=\{0\}\subset\dots\subset Z_{r}=\widehat{N} 
+
+ such that Z ℓ Z_{\ell} is a closed subset of N ^ \widehat{N} and 𝒪 ℓ := Z ℓ + 1 ∖ Z ℓ \mathcal{O}_{\ell}:=Z_{\ell+1}\setminus Z_{\ell} is an open L L -orbit in Z ℓ + 1 Z_{\ell+1} for every 0 ≤ ℓ ≤ r − 1 0\leq\ell\leq r-1 . We fix a set of characters ϕ ℓ \phi_{\ell} such that ϕ ℓ ∈ 𝒪 ℓ \phi_{\ell}\in\mathcal{O}_{\ell} . The stabilizer of ϕ ℓ \phi_{\ell} is simply denoted by S ℓ S_{\ell} . 
+
+ Definition 3.1 . 
+
+ Let σ ∈ 𝒮 ​ m ​ o ​ d S ℓ ∩ L \sigma\in\mathcal{S}mod_{S_{\ell}\cap L} . By trivial extension, it is also regarded as a representation of S ℓ S_{\ell} . The Mackey induction of σ \sigma with respect to ϕ ℓ \phi_{\ell} is 
+
+ I ℓ ​ ( σ ) := 𝒮 ​ Ind S ℓ P ​ ( σ ⊠ ϕ ℓ ) . I_{\ell}(\sigma):=\mathcal{S}\mathrm{Ind}_{S_{\ell}}^{P}(\sigma\boxtimes\phi_{\ell}). 
+
+ Definition 3.2 (Coarse spectral filtration) . 
+
+ Let π ∈ 𝒮 ​ m ​ o ​ d P \pi\in\mathcal{S}mod_{P} . A coarse spectral filtration is a filtration as in Definition  2.1 , where each successive quotient is a Mackey induction . 
+
+ Our main result of this subsection is the following. 
+
+ Theorem 3.3 . 
+
+ Let π \pi be a Casselman-Wallach representation of G G . Under the assumption ♠ \spadesuit , 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ π \mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot\pi is closed in π \pi for every 1 ≤ ℓ ≤ r 1\leq\ell\leq r . In other words, π \pi has a decreasing filtration as P P -representations 
+
+ (3.1) 
+
+ π = π 0 ⊃ π 1 ⊃ ⋯ ⊃ π r = 0 \pi=\pi_{0}\supset\pi_{1}\supset\dots\supset\pi_{r}=0 
+
+ such that π ℓ ≃ 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ π \pi_{\ell}\simeq\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot\pi . Moreover, we have functorial isomorphisms 
+
+ (1) 
+
+ π 0 / π 1 ≃ CJ N ∞ ​ ( π ) \pi_{0}/\pi_{1}\simeq\mathrm{CJ}^{\infty}_{N}(\pi) ; 
+
+ (2) 
+
+ and π ℓ / π ℓ + 1 ≃ 𝒮 ​ Ind S ϕ P ​ ( Ψ ϕ ​ ( π ) ) \pi_{\ell}/\pi_{\ell+1}\simeq\mathcal{S}\mathrm{Ind}_{S_{\phi}}^{P}(\Psi_{\phi}(\pi)) if 𝒪 ℓ \mathcal{O}_{\ell} is an open subset of N ^ \widehat{N} , where ϕ ∈ 𝒪 ℓ \phi\in\mathcal{O}_{\ell} . 
+
+ We first prove the theorem for principal series, and then generalize to Casselman-Wallach representations through Casselman’s embedding theorem. For the preparation of the proof, we demonstrate some examples of differentiable module of Fréchet algebra 𝒮 ⁡ ( N ^ ∖ Z t ) \mathcal{S}(\widehat{N}\setminus Z_{t}) for a fixed integer t t . 
+
+ Example 3.4 . 
+
+ We fix a set of characters ϕ ℓ \phi_{\ell} such that ϕ ℓ ∈ 𝒪 ℓ \phi_{\ell}\in\mathcal{O}_{\ell} . Then 
+
+ • 
+
+ I ℓ ​ ( σ ) I_{\ell}(\sigma) is a differentiable 𝒮 ⁡ ( N ^ ∖ Z t ) \mathcal{S}(\widehat{N}\setminus Z_{t}) -module if ℓ ≥ t \ell\geq t , and 
+
+ • 
+
+ I ℓ ​ ( σ ) I_{\ell}(\sigma) is killed by 𝒮 ⁡ ( N ^ ∖ Z t ) \mathcal{S}(\widehat{N}\setminus Z_{t}) if ℓ < t \ell<t . 
+
+ We realize I ℓ ​ ( σ ) I_{\ell}(\sigma) as a tempered bundle over S ℓ \ P ≃ 𝒪 ℓ S_{\ell}\backslash P\simeq\mathcal{O}_{\ell} . Then by Fourier inversion theorem, we will see that the action of 𝒮 ⁡ ( N ^ ∖ Z t ) \mathcal{S}(\widehat{N}\setminus Z_{t}) is given by 
+
+ ( f ⋅ ξ ) ​ ( x ) = f ⁡ ( x ) ​ ξ ​ ( x ) ,  for  ​ f ∈ 𝒮 ⁡ ( N ^ ∖ Z t ) , ξ ∈ I ℓ ​ ( σ ) ​  and  ​ x ∈ 𝒪 ℓ . (f\cdot\xi)(x)=f(x)\xi(x),\text{ for }f\in\mathcal{S}(\widehat{N}\setminus Z_{t}),\xi\in I_{\ell}(\sigma)\text{ and }x\in\mathcal{O}_{\ell}. 
+
+ Since 𝒮 ⁡ ( N ^ ∖ Z ℓ ) \mathcal{S}(\widehat{N}\setminus Z_{\ell}) is contained in 𝒮 ⁡ ( N ^ ∖ Z t ) \mathcal{S}(\widehat{N}\setminus Z_{t}) when ℓ ≥ t \ell\geq t , the result follows from the fact that the restriction map 
+
+ 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⟶ 𝒮 ⁡ ( 𝒪 ℓ ) \mathcal{S}(\widehat{N}\setminus Z_{\ell})\longrightarrow\mathcal{S}(\mathcal{O}_{\ell}) 
+
+ is surjective. 
+
+ 3.1.1. Proof of Theorem  3.3 for generalized principal series 
+
+ In this subsection, we assume that π \pi is a generalized principal series, i.e., a representation induced from a finite-dimensional representation of P 0 P^{0} . We first establish the existence of the filtration in ( 3.1 ) by a rearranging statement stronger than  [ WZ25 , Proposition 7.11] . 
+
+ Lemma 3.5 . 
+
+ Let π \pi be a generalized principal series representation of G G . Under the assumption ♠ \spadesuit , the restriction π | P \pi|_{P} admits a filtration of P P -representations 
+
+ π | P = σ 0 ⊃ σ 1 ⊃ ⋯ ⊃ σ r = 0 \pi|_{P}=\sigma_{0}\supset\sigma_{1}\supset\dots\supset\sigma_{r}=0 
+
+ such that the successive quotients in σ ℓ / σ ℓ + 1 \sigma_{\ell}/\sigma_{\ell+1} are of the form I ℓ I_{\ell} . 
+
+ Proof. 
+
+ Since every generalized principal series admits a filtration whose subquotients are principal series, it follows that any generalized principal series also possesses a coarse spectral filtration. Let β \beta be a subquotient of coarse spectral filtration of π | P \pi|_{P} with a short exact sequence 
+
+ (3.2) 
+
+ 0 ⟶ β 1 ⟶ β ⟶ β 2 ⟶ 0 0\longrightarrow\beta_{1}\longrightarrow\beta\longrightarrow\beta_{2}\longrightarrow 0 
+
+ in coarse spectral filtration of π | P \pi|_{P} . Suppose that the successive quotients in β 1 \beta_{1} are of the form I 0 I_{0} and the successive quotients in β 2 \beta_{2} are of the form I ℓ , ℓ ≠ 0 I_{\ell},\ell\neq 0 . Then by Example  3.4 and Lemma  2.7 , we have β 1 \beta_{1} is killed by 𝒮 ⁡ ( N ^ ∖ { 0 } ) \mathcal{S}(\widehat{N}\setminus\{0\}) and β 2 \beta_{2} is a differentiable 𝒮 ⁡ ( N ^ ∖ { 0 } ) \mathcal{S}(\widehat{N}\setminus\{0\}) -module. Therefore, by Lemma  2.8 , we have a reversed short exact sequence as P P -representations 
+
+ 0 ⟶ β 2 ⟶ β ⟶ β 1 ⟶ 0 . 0\longrightarrow\beta_{2}\longrightarrow\beta\longrightarrow\beta_{1}\longrightarrow 0. 
+
+ Applying this argument successively, we can get σ 1 \sigma_{1} . Inductively, we can obtain the desired subrepresentation σ ℓ + 1 \sigma_{\ell+1} through the 𝒮 ⁡ ( N ^ ∖ Z ℓ + 1 ) \mathcal{S}(\widehat{N}\setminus Z_{\ell+1}) -action on the filtration of σ ℓ \sigma_{\ell} .
+∎ 
+
+ The filtration ( 3.1 ) follows from Lemma  3.5 directly, since 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ π = σ ℓ \mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot\pi=\sigma_{\ell} . The statement (1) follows from the following theorem, which is one of the main results in  [ CWYZ26 ] . 
+
+ Theorem 3.6 (Corollary 6.2, Proposition 5.1,  [ CWYZ26 ] ) . 
+
+ Let π ∈ 𝒮 ​ m ​ o ​ d N \pi\in\mathcal{S}mod_{N} . Then there is a short exact sequence 
+
+ 0 ⟶ 𝒮 ⁡ ( N ^ ∖ { 0 } ) ⋅ π ¯ ⟶ π ⟶ CJ N ∞ ​ ( π ) ⟶ 0 . 0\longrightarrow\overline{\mathcal{S}(\widehat{N}\setminus\{0\})\cdot\pi}\longrightarrow\pi\longrightarrow\mathrm{CJ}_{N}^{\infty}(\pi)\longrightarrow 0. 
+
+ We then prove statement (2) of Theorem  3.3 . 
+
+ Lemma 3.7 . 
+
+ Let s s be an integer such that 𝒪 ℓ \mathcal{O}_{\ell} is an open orbit in N ^ \widehat{N} for ℓ ≥ s \ell\geq s . Let Ω s := ⋃ ℓ ≥ s 𝒪 ℓ \Omega_{s}:=\bigcup_{\ell\geq s}\mathcal{O}_{\ell} , then 
+
+ 𝒮 ⁡ ( Ω s ) ⋅ π ≃ ⨁ ℓ ≥ s 𝒮 ⁡ ( 𝒪 ℓ ) ⋅ π . \mathcal{S}(\Omega_{s})\cdot\pi\simeq\bigoplus_{\ell\geq s}\mathcal{S}(\mathcal{O}_{\ell})\cdot\pi. 
+
+ Proof. 
+
+ On the one hand, we have a continuous surjective map given by addition 
+
+ φ : ⨁ ℓ ≥ s 𝒮 ⁡ ( 𝒪 ℓ ) ⋅ π ⟶ 𝒮 ⁡ ( Ω s ) ⋅ π . \varphi:\bigoplus_{\ell\geq s}\mathcal{S}(\mathcal{O}_{\ell})\cdot\pi\longrightarrow\mathcal{S}(\Omega_{s})\cdot\pi. 
+
+ Suppose that ( v ℓ ) ∈ Ker ⁡ φ (v_{\ell})\in\Ker\varphi such that there exists i ≥ s i\geq s such that v i ≠ 0 v_{i}\neq 0 . Then in 𝒮 ⁡ ( Ω s ) ⋅ π \mathcal{S}(\Omega_{s})\cdot\pi , v i = ∑ ℓ ≠ i v ℓ v_{i}=\sum_{\ell\neq i}v_{\ell} . Let { e n } \{e_{n}\} be an approximation to the identity of 𝒮 ⁡ ( 𝒪 i ) \mathcal{S}(\mathcal{O}_{i}) . Then, { e n ⋅ v i } \{e_{n}\cdot v_{i}\} converges to v v by  [ Fd91 , Lemma 2.3.6] . However, e n ⋅ v ℓ = 0 e_{n}\cdot v_{\ell}=0 for any n n and ℓ ≠ i \ell\neq i . This leads to a contradiction. 
+
+ Consequently, φ \varphi is injective and hence an isomorphism by the open mapping theorem.
+∎ 
+
+ Let 𝒪 ℓ \mathcal{O}_{\ell} be an open orbit, and let ϕ ∈ 𝒪 ℓ \phi\in\mathcal{O}_{\ell} . Lemma  3.7 demonstrates that 
+
+ π ℓ / π ℓ + 1 ≃ 𝒮 ⁡ ( 𝒪 ℓ ) ⋅ π . \pi_{\ell}/\pi_{\ell+1}\simeq\mathcal{S}(\mathcal{O}_{\ell})\cdot\pi. 
+
+ In what follows, we show that the twisted Jacquet functor of open orbits is always Hausdorff (without the assumption of ♠ \spadesuit ) and we give a description of this spectrum using the twisted Jacquet functor and Schwartz induction. We remark that any unipotent Nash group is connected  [ Sun15 , Theorem 1.2(1)] . 
+
+ Proposition 3.8 . 
+
+ Let P P be an almost linear Nash group such that N N is abelian. Let π ∈ 𝒮 ​ m ​ o ​ d P \pi\in\mathcal{S}mod_{P} . Suppose that 𝒪 \mathcal{O} is an open P P -orbit in N ^ \widehat{N} . Then Ψ ϕ ​ ( π ) \Psi_{\phi}(\pi) is Hausdorff and there is a functorial isomorphism 
+
+ Ξ : 𝒮 ⁡ ( 𝒪 ) ⋅ π ≃ 𝒮 ​ Ind S ϕ P ​ ( Ψ ϕ ​ ( π ) ) . \Xi:\mathcal{S}(\mathcal{O})\cdot\pi\simeq\mathcal{S}\mathrm{Ind}_{S_{\phi}}^{P}(\Psi_{\phi}(\pi)). 
+
+ Proof. 
+
+ Step 1: Prove that the twisted Jacquet functor is Hausdorff by the action map a : 𝒮 ⁡ ( 𝒪 ) ​ ⊗ ^ ​ π ⟶ π a:\mathcal{S}(\mathcal{O})\widehat{\otimes}\pi\longrightarrow\pi . 
+
+ When ϕ \phi is clear from the context, we will omit the subscript ϕ \phi for simplicity. Consider the following composition of continuous P P -equivariant maps 
+
+ (3.3) 
+
+ 𝒮 ​ Ind S P ​ ( π ) ⟶ α 𝒮 ​ Ind S P ​ ( ℂ ) ​ ⊗ ^ ​ π ⟶ β 𝒮 ⁡ ( 𝒪 ) ​ ⊗ ^ ​ π , \mathcal{S}\mathrm{Ind}_{S}^{P}(\pi)\stackrel{{\scriptstyle\alpha}}{{\longrightarrow}}\mathcal{S}\mathrm{Ind}_{S}^{P}(\mathbb{C})\widehat{\otimes}\pi\stackrel{{\scriptstyle\beta}}{{\longrightarrow}}\mathcal{S}(\mathcal{O})\widehat{\otimes}\pi, 
+
+ where α \alpha is the isomorphism given by 
+
+ f ⁡ ( p ​ p − 1 ​ f ​ ( p ) ) ​  for  ​ p ∈ P , f ∈ 𝒮 ​ Ind S P ​ ( π ) f(pp^{-1}f(p))\text{ for }p\in P,f\in\mathcal{S}\mathrm{Ind}_{S}^{P}(\pi) 
+
+ and β \beta is the isomorphism given by the Nash isomorphism Is : S ϕ \ P ≃ 𝒪 ϕ \mathrm{Is}:S_{\phi}\backslash P\simeq\mathcal{O}_{\phi} . The pull-back of the measure on 𝒪 ϕ \mathcal{O}_{\phi} is denoted by d ​ p dp . Since 
+
+ 𝒮 ​ Ind S P ​ ( N ⁡ ( π ⊗ ϕ − 1 ) ) ¯ ⊂ 𝒮 ​ Ind S P ​ ( N ⁡ ( π ⊗ ϕ − 1 ) ¯ ) , \overline{\mathcal{S}\mathrm{Ind}_{S}^{P}(N(\pi\otimes\phi^{-1}))}\subset\mathcal{S}\mathrm{Ind}_{S}^{P}(\overline{N(\pi\otimes\phi^{-1})}), 
+
+ it has a dense subspace 
+
+ Span ℂ { f w : g ∫ S f ( h g ) h − 1 ⋅ w d h ∣ f ∈ 𝒮 ( P ) , w ∈ 𝔫 ( π ⊗ ϕ ) } . {\operatorname{Span}}_{\mathbb{C}}\left\{f_{w}:g\int_{S}f(hg)h^{-1}\cdot wdh\mid f\in\mathcal{S}(P),w\in\mathfrak{n}(\pi\otimes\phi)\right\}. 
+
+ • 
+
+ Claim 1: Let a ~ := a ∘ β ∘ α \widetilde{a}:=a\circ\beta\circ\alpha . Then 𝒮 ​ Ind S P ​ ( N ⁡ ( π ⊗ ϕ − 1 ) ) ⊂ ker ⁡ ( a ~ ) \mathcal{S}\mathrm{Ind}_{S}^{P}(N(\pi\otimes\phi^{-1}))\subset\ker(\widetilde{a}) . 
+
+ The claim follows from the detailed computation: 
+
+ a ∘ β ∘ α ⁡ ( f w ) = ∫ N ∫ S \ P n ​ p − 1 ​ f w ​ ( p ) ​ ( p ⋅ ϕ ) ​ ( n ) − 1 ​ 𝑑 p ​ 𝑑 n = ∫ N ∫ S \ P ∫ S n ​ ( h ​ p ) − 1 ⋅ w ​ f ​ ( h ​ p ) ​ ( p ⋅ ϕ ) ​ ( n ) − 1 ​ d h ​ d p ​ d n . \begin{split}a\circ\beta&\circ\alpha(f_{w})=\int_{N}\int_{S\backslash P}np^{-1}f_{w}(p)(p\cdot\phi)(n)^{-1}dpdn\\
+&=\int_{N}\int_{S\backslash P}\int_{S}n(hp)^{-1}\cdot wf(hp)(p\cdot\phi)(n)^{-1}dhdpdn.\end{split} 
+
+ Let w = ∑ j = 1 J ϕ ​ ( n j ) − 1 ​ n j ​ t j − t j w=\sum_{j=1}^{J}\phi(n_{j})^{-1}n_{j}t_{j}-t_{j} , where n j ∈ N n_{j}\in N and t j ∈ π t_{j}\in\pi . Since the integration is linear on w w , a ~ ​ ( f w ) = 0 \widetilde{a}(f_{w})=0 follows from 
+
+ ∫ N ∫ S \ P ∫ S n ​ ( h ​ p ) − 1 ​ n j ⋅ t j ​ f ​ ( h ​ p ) ​ ( p ⋅ ϕ ) ​ ( n ) − 1 ​ ϕ ​ ( n j ) − 1 ​ 𝑑 h ​ 𝑑 p ​ 𝑑 n = ∫ N ∫ S \ P ∫ S n ​ Ad ( h ​ p ) − 1 ​ ( n j ) ​ ( h ​ p ) − 1 ​ t j ​ f ​ ( h ​ p ) ​ ( p ⋅ ϕ ) ​ ( n ​ Ad ( h ​ p ) − 1 ​ ( n j ) ) − 1 ​ 𝑑 h ​ 𝑑 p ​ 𝑑 n = ∫ N ∫ S \ P ∫ S n ​ ( h ​ p ) − 1 ⋅ t j ​ f ​ ( h ​ p ) ​ ( p ⋅ ϕ ) ​ ( n ) − 1 ​ d h ​ d p ​ d n , \begin{split}&\int_{N}\int_{S\backslash P}\int_{S}n(hp)^{-1}n_{j}\cdot t_{j}f(hp)(p\cdot\phi)(n)^{-1}\phi(n_{j})^{-1}dhdpdn\\
+=\int_{N}\int_{S\backslash P}&\int_{S}n{\mathrm{Ad}}_{(hp)^{-1}}(n_{j})(hp)^{-1}t_{j}f(hp)(p\cdot\phi)(n{\mathrm{Ad}}_{(hp)^{-1}}(n_{j}))^{-1}dhdpdn\\
+=\int_{N}&\int_{S\backslash P}\int_{S}n(hp)^{-1}\cdot t_{j}f(hp)(p\cdot\phi)(n)^{-1}dhdpdn,\end{split} 
+
+ where the third equality follows from the change of variable n ​ n ​ Ad ( h ​ p ) − 1 ​ ( n j − 1 ) nn{\mathrm{Ad}}_{(hp)^{-1}}(n_{j}^{-1}) .
+
+ Note that a ~ \widetilde{a} is a morphism in the category of imprimitive system Rep P , S \ P ∞ {\mathrm{Rep}}^{\infty}_{P,S\backslash P} , see Example  2.10 . Since 𝒮 ​ Ind S P ​ ( π ) \mathcal{S}\mathrm{Ind}_{S}^{P}(\pi) is a differentiable 𝒮 ⁡ ( S \ P ) \mathcal{S}(S\backslash P) -module and 𝒮 ⁡ ( S \ P ) \mathcal{S}(S\backslash P) is a hereditary algebra, by  [ Fd91 , Theorem 2.5.8] , there is a closed S S -subrepresentation κ \kappa of π \pi such that 
+
+ ker ⁡ ( a ~ ) = 𝒮 ​ Ind S P ​ ( κ ) . \ker(\widetilde{a})=\mathcal{S}\mathrm{Ind}_{S}^{P}(\kappa). 
+
+ • 
+
+ Claim 2: κ = N ⁡ ( π ⊗ ϕ − 1 ) \kappa=N(\pi\otimes\phi^{-1}) . 
+
+ Proof of the claim. 
+
+ The action map a ~ \widetilde{a} induces 𝒮 ​ Ind S P ​ ( π / κ ) ​ π \mathcal{S}\mathrm{Ind}_{S}^{P}(\pi/\kappa)\pi . Taking the twisted Jacquet functor (with respect to group N N ) on the two sides, and by Claim 1 and the proof of  [ WZ25 , Corollary 7.6] , we obtain 
+
+ π / κ ← ≃ e ​ v e Ψ ⁡ ( 𝒮 ​ Ind S P ​ ( π / κ ) ) → Ψ ⁡ ( a ~ ) Ψ ⁡ ( π ) , \pi/\kappa\xleftarrow[\simeq]{ev_{e}}\Psi(\mathcal{S}\mathrm{Ind}_{S}^{P}(\pi/\kappa))\xrightarrow{\Psi(\widetilde{a})}\Psi(\pi), 
+
+ where e ​ v e ev_{e} is evaluation at the identity point. Hence, to prove Claim 2, it suffices to show that Ψ ⁡ ( a ~ ) ∘ e ​ v e − 1 \Psi(\widetilde{a})\circ ev_{e}^{-1} is induced by the identity map on π \pi . Let f ∈ 𝒮 ​ Ind S P ​ ( π ) f\in\mathcal{S}\mathrm{Ind}_{S}^{P}(\pi) such that f ⁡ ( e ) = v ∈ π f(e)=v\in\pi . Then in Ψ ⁡ ( π ) \Psi(\pi) , we have 
+
+ a ~ ( f ) = ∫ N ∫ S \ P n ​ α ​ ( f ) ​ ( p ) ​ ( p ⋅ ϕ ) ​ ( n ) − 1 ​ 𝑑 p ​ 𝑑 n = ∫ N ∫ S \ P ϕ ⁡ ( n ) ​ α ​ ( f ) ​ ( p ) ​ ( p ⋅ ϕ ) ​ ( n ) − 1 ​ 𝑑 p ​ 𝑑 n = ∫ N ∫ N ^ ( α ∘ β ) ​ ( f ) ​ ( ξ ) ​ ( − ξ + ϕ ) ​ ( n ) ​ d ξ ​ d n = ( α ∘ β ) ​ ( f ) ​ ( ϕ ) = f ⁡ ( e ) = v , \begin{split}\widetilde{a}&(f)=\int_{N}\int_{S\backslash P}n\alpha(f)(p)(p\cdot\phi)(n)^{-1}dpdn=\int_{N}\int_{S\backslash P}\phi(n)\alpha(f)(p)(p\cdot\phi)(n)^{-1}dpdn\\
+&=\int_{N}\int_{\widehat{N}}(\alpha\circ\beta)(f)(\xi)(-\xi+\phi)(n)d\xi dn=(\alpha\circ\beta)(f)(\phi)=f(e)=v,\end{split} 
+
+ where the last line follows from the Fourier inversion theorem.
+∎ 
+
+ Step 2: Prove the functorial isomorphism Ξ : 𝒮 ⁡ ( 𝒪 ) ⋅ π ≃ 𝒮 ​ Ind S ϕ P ​ ( Ψ ϕ ​ ( π ) ) \Xi:\mathcal{S}(\mathcal{O})\cdot\pi\simeq\mathcal{S}\mathrm{Ind}_{S_{\phi}}^{P}(\Psi_{\phi}(\pi)) . 
+
+ Lemma  2.17 and Claim 2 ensure that ker ⁡ ( a ~ ) = 𝒮 ​ Ind S P ​ ( 𝔫 ⁡ ( π ⊗ ϕ ) ) \ker(\widetilde{a})=\mathcal{S}\mathrm{Ind}_{S}^{P}(\mathfrak{n}(\pi\otimes\phi)) . Hence, by the exactness of the Schwartz induction, the desired isomorphism is induced by a ~ \widetilde{a} . 
+
+ Lastly, we explain the funcotriality. Let π , τ \pi,\tau be two nuclear representations in 𝒮 ​ m ​ o ​ d P \mathcal{S}mod_{P} with a continuous P P -equivariant map φ : π ⟶ τ \varphi:\pi\longrightarrow\tau . Then it will induce two P P -equivariant continuous maps 
+
+ φ o : 𝒮 ⁡ ( 𝒪 ) ⋅ π ⟶ 𝒮 ⁡ ( 𝒪 ) ⋅ τ ​  and  ​ φ s : 𝒮 ​ Ind S P ​ ( Ψ ⁡ ( π ) ) ⟶ 𝒮 ​ Ind S P ​ ( Ψ ⁡ ( τ ) ) \varphi_{o}:\mathcal{S}(\mathcal{O})\cdot\pi\longrightarrow\mathcal{S}(\mathcal{O})\cdot\tau\text{ and }\varphi_{s}:\mathcal{S}\mathrm{Ind}_{S}^{P}(\Psi(\pi))\longrightarrow\mathcal{S}\mathrm{Ind}_{S}^{P}(\Psi(\tau)) 
+
+ such that the following commutative diagram holds 𝒮 ⁡ ( 𝒪 ) ⋅ π {\lx@inpgf@ignorespaces\mathcal{S}(\mathcal{O})\cdot\pi} 𝒮 ​ Ind S P ​ ( Ψ ⁡ ( π ) ) {\lx@inpgf@ignorespaces\mathcal{S}\mathrm{Ind}_{S}^{P}(\Psi(\pi))} 𝒮 ⁡ ( 𝒪 ) ⋅ τ {\lx@inpgf@ignorespaces\mathcal{S}(\mathcal{O})\cdot\tau} 𝒮 ​ Ind S P ​ ( Ψ ⁡ ( τ ) ) . {\lx@inpgf@ignorespaces\mathcal{S}\mathrm{Ind}_{S}^{P}(\Psi(\tau)).} Ξ \scriptstyle{\lx@inpgf@ignorespaces\Xi} φ o \scriptstyle{\lx@inpgf@ignorespaces\varphi_{o}} φ s \scriptstyle{\lx@inpgf@ignorespaces\varphi_{s}} Ξ \scriptstyle{\lx@inpgf@ignorespaces\Xi} 
+ This is deduced from the functoriality of the map a ~ \widetilde{a} .
+∎ 
+
+ Remark 3.9 (Du Cloux’s functor vs. twisted Jacquet functor) . 
+
+ In the setting of Proposition  3.8 , Du Cloux defines an analogue of the twisted Jacquet functor in  [ Fd91 , Lemma 2.5.7] , which is automatically Hausdorff. For a long time, it has been believed that these two functors are identical, and this would imply that the twisted Jacquet functor is Hausdorff. 
+
+ We provide evidence for this insight: when the (unnormalized) twisted Jacquet functor is known to be Hausdorff, we can prove that the two functors coincide. Let 
+
+ 𝒮 ⁡ ( 𝒪 ) ~ := 𝒮 ⁡ ( 𝒪 ) ⊕ ℂ ​ e \widetilde{\mathcal{S}(\mathcal{O})}:=\mathcal{S}(\mathcal{O})\oplus\mathbb{C}e 
+
+ be the algebra obtained by adjoining an identity element e e . Du Cloux’s functor is defined as 
+
+ π ⁡ ( ϕ ) := π / ( 𝔪 ϕ ⋅ π ) , \pi(\phi):=\pi/(\mathfrak{m}_{\phi}\cdot\pi), 
+
+ where 𝔪 ϕ := { ( φ , − φ ⁡ ( ϕ ) ) ∈ 𝒮 ⁡ ( 𝒪 ) ~ ∣ φ ∈ 𝒮 ⁡ ( 𝒪 ) } \mathfrak{m}_{\phi}:=\{(\varphi,-\varphi(\phi))\in\widetilde{\mathcal{S}(\mathcal{O})}\mid\varphi\in\mathcal{S}(\mathcal{O})\} . The element in φ ~ = ( φ , − φ ⁡ ( ϕ ) ) ∈ 𝔪 ϕ \widetilde{\varphi}=(\varphi,-\varphi(\phi))\in\mathfrak{m}_{\phi} is determined by the φ ∈ 𝒮 ⁡ ( 𝒪 ) \varphi\in\mathcal{S}(\mathcal{O}) . Thus, we will simply use φ \varphi to denote φ ~ \widetilde{\varphi} . 
+
+ On the one hand, we can prove 𝔪 ϕ ⋅ π ⊂ N ⁡ ( π ⊗ ϕ − 1 ) \mathfrak{m}_{\phi}\cdot\pi\subset N(\pi\otimes\phi^{-1}) . Let f ∈ 𝒮 ⁡ ( N ) f\in\mathcal{S}(N) such that f ^ ∈ 𝒮 ⁡ ( 𝒪 ) \widehat{f}\in\mathcal{S}(\mathcal{O}) . Then 
+
+ f ^ ⋅ v = ∫ N f ⁡ ( n ) ​ ( π ⁡ ( n ) − ϕ ⁡ ( n ) ) ​ v ​ 𝑑 n ∈ N ⁡ ( π ⊗ ϕ − 1 ) \widehat{f}\cdot v=\int_{N}f(n)(\pi(n)-\phi(n))v\,dn\in N(\pi\otimes\phi^{-1}) 
+
+ when N ⁡ ( π ⊗ ϕ − 1 ) N(\pi\otimes\phi^{-1}) is closed in π \pi . For the reverse inclusion, we use the description of 𝔪 ϕ ⋅ π \mathfrak{m}_{\phi}\cdot\pi in the proof of  [ Fd91 , Lemma 2.5.7] . According to his proof, there exists a Nash open neighborhood of ϕ \phi called Y Y , and a Nash open neighborhood 𝒰 \mathscr{U} of e ∈ P e\in P which is invariant under the left action of S S such that the restriction of the orbit map 
+
+ P ⟶ 𝒪 p ​ ϕ ⋅ p P\longrightarrow\mathcal{O}\quad p\phi\cdot p 
+
+ to 𝒰 \mathscr{U} is a Nash principal S S -bundle over Y Y . Then there is an 𝒮 ⁡ ( Y ) \mathcal{S}(Y) -module isomorphism 
+
+ 𝒮 ⁡ ( Y ) ⋅ π ≃ β 𝒮 ​ Ind S 𝒰 ​ ( F ) \mathcal{S}(Y)\cdot\pi\stackrel{{\scriptstyle\beta}}{{\simeq}}\mathcal{S}\mathrm{Ind}_{S}^{\mathscr{U}}(F) 
+
+ for some F ∈ 𝒮 ​ m ​ o ​ d S F\in\mathcal{S}mod_{S} . Fix an α ∈ 𝒞 c ∞ ​ ( Y ) \alpha\in\mathcal{C}_{c}^{\infty}(Y) such that α ⁡ ( ξ ) = 1 \alpha(\xi)=1 around ϕ \phi , then part (d) of the proof shows that 
+
+ (3.4) 
+
+ 𝔪 ϕ ⋅ π = { v ∈ π ∣ β ⁡ ( α ⋅ v ) ​ ( 1 ) = 0 } . \mathfrak{m}_{\phi}\cdot\pi=\{v\in\pi\mid\beta(\alpha\cdot v)(1)=0\}. 
+
+ We observe that 
+
+ 𝔫 ⁡ ( π ⊗ ( − ϕ ) ) = ( 𝔫 ⁡ ( 𝒮 ⁡ ( N ) ⊗ ( − ϕ ) ) ) ⋅ π = ℑ ϕ ⋅ π , \mathfrak{n}(\pi\otimes(-\phi))=(\mathfrak{n}(\mathcal{S}(N)\otimes(-\phi)))\cdot\pi=\mathfrak{I}_{\phi}\cdot\pi, 
+
+ where ℑ ϕ := { φ ∈ 𝒮 ⁡ ( N ^ ) ∣ φ ⁡ ( ϕ ) = 0 } \mathfrak{I}_{\phi}:=\{\varphi\in\mathcal{S}(\widehat{N})\mid\varphi(\phi)=0\} . It is not hard to see that ℑ ϕ ⋅ π \mathfrak{I}_{\phi}\cdot\pi is contained in the right hand side of ( 3.4 ). 
+
+ This proposition has a corollary on the exactness of twisted Jacquet functor. 
+
+ Corollary 3.10 . 
+
+ Under the same assumption as Proposition  3.8 , if 
+
+ 0 ⟶ π 1 ⟶ π 2 ⟶ π 3 ⟶ 0 0\longrightarrow\pi_{1}\longrightarrow\pi_{2}\longrightarrow\pi_{3}\longrightarrow 0 
+
+ is a short exact sequence in 𝒮 ​ m ​ o ​ d P \mathcal{S}mod_{P} , and 𝒮 ⁡ ( 𝒪 ) ⋅ π 1 \mathcal{S}(\mathcal{O})\cdot\pi_{1} is closed in π 1 \pi_{1} , then Ψ ϕ \Psi_{\phi} is exact. Namely, we have a short exact sequence 
+
+ 0 ⟶ Ψ ϕ ​ ( π 1 ) ⟶ Ψ ϕ ​ ( π 2 ) ⟶ Ψ ϕ ​ ( π 3 ) ⟶ 0 . 0\longrightarrow\Psi_{\phi}(\pi_{1})\longrightarrow\Psi_{\phi}(\pi_{2})\longrightarrow\Psi_{\phi}(\pi_{3})\longrightarrow 0. 
+
+ Proof. 
+
+ By Proposition  3.8 and Lemma  2.9 , the following sequence is exact: 
+
+ 0 ⟶ 𝒮 ​ Ind S ϕ P ​ ( Ψ ϕ ​ ( π 1 ) ) ⟶ 𝒮 ​ Ind S ϕ P ​ ( Ψ ϕ ​ ( π 2 ) ) ⟶ 𝒮 ​ Ind S ϕ P ​ ( Ψ ϕ ​ ( π 3 ) ) ⟶ 0 . 0\longrightarrow\mathcal{S}\mathrm{Ind}_{S_{\phi}}^{P}(\Psi_{\phi}(\pi_{1}))\longrightarrow\mathcal{S}\mathrm{Ind}_{S_{\phi}}^{P}(\Psi_{\phi}(\pi_{2}))\longrightarrow\mathcal{S}\mathrm{Ind}_{S_{\phi}}^{P}(\Psi_{\phi}(\pi_{3}))\longrightarrow 0. 
+
+ The argument in  [ WZ25 , Corollary 7.6] shows that 
+
+ H i ​ ( 𝔫 , 𝒮 ​ Ind S ϕ P ​ ( Ψ ϕ ​ ( π 1 ) ) ⊗ ( − ϕ ) ) = { Ψ ϕ ( π 1 ) ,  if  ​ i = 0 0 ,  if  ​ i ≠ 0 . \mathrm{H}_{i}(\mathfrak{n},\mathcal{S}\mathrm{Ind}_{S_{\phi}}^{P}(\Psi_{\phi}(\pi_{1}))\otimes(-\phi))=\begin{cases}\Psi_{\phi}(\pi_{1}),\quad&\text{ if }i=0\\
+0,\quad&\text{ if }i\neq 0.\end{cases} 
+
+ This completes the proof.
+∎ 
+
+ 3.1.2. Proof of Theorem  3.3 
+
+ In this subsection, we prove the Theorem  3.3 in full generality. Let π \pi be a Casselman-Wallach representation of G G . By Casselman’s embedding theorem, there is a generalized principal series I I and a closed embedding π ↪ I \pi\hookrightarrow I . By Lemma  3.5 , for any integer ℓ \ell , 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ I \mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot I is closed in I I . Therefore, 
+
+ ( 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ I ) ​ ⋂ π ​  is closed in  ​ 𝒮 ​ ( N ^ ∖ Z ℓ ) ⋅ I . \left(\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot I\right)\bigcap\pi\text{ is closed in }\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot I. 
+
+ Since 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ I \mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot I is a differentiable 𝒮 ⁡ ( N ^ ∖ Z ℓ ) \mathcal{S}(\widehat{N}\setminus Z_{\ell}) -module and 𝒮 ⁡ ( N ^ ∖ Z ℓ ) \mathcal{S}(\widehat{N}\setminus Z_{\ell}) is hereditary, we have 
+
+ 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ ( ( 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ I ) ​ ⋂ π ) = ( 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ I ) ​ ⋂ π . \mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot\left((\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot I)\bigcap\pi\right)=\left(\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot I\right)\bigcap\pi. 
+
+ On the other hand, a priori, 
+
+ ( 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ I ) ​ ⋂ π ⊃ 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ π ⊃ 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ ( ( 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ I ) ​ ⋂ π ) . \left(\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot I\right)\bigcap\pi\supset\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot\pi\supset\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot\left((\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot I)\bigcap\pi\right). 
+
+ Consequently, 
+
+ ( 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ I ) ​ ⋂ π = 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ π , \left(\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot I\right)\bigcap\pi=\mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot\pi, 
+
+ which implies that 𝒮 ⁡ ( N ^ ∖ Z ℓ ) ⋅ π \mathcal{S}(\widehat{N}\setminus Z_{\ell})\cdot\pi is closed in π \pi . 
+
+ Consequently, the statement (1) follows from Theorem  3.6 , and the statement (2) follows from Proposition  3.8 . 
+
+ Remark 3.11 . 
+
+ We want to mention that under the assumption ♠ \spadesuit , the exactness of Casselman-Jacquet functor is a direct consequence of Theorem  3.3 and Lemma  2.9 . 
+
+ 3.2. Mirabolic case 
+
+ In this subsection, we specialize to the case that G = G ​ L n G=GL_{n} and P = M n P=M_{n} , the mirabolic subgroup. Recall that M n M_{n} has a standard Levi decomposition M n = GL n − 1 ⋉ V n M_{n}=\mathrm{GL}_{n-1}\ltimes V_{n} such that V n ^ \widehat{V_{n}} consists of a unique open orbit and a unique closed orbit. The stabilizer of the standard character ψ n \psi_{n} in the open orbit is M n − 1 M_{n-1} . The Mackey induction of the open orbit is simply denoted as I ⁡ ( ⋅ ) I(\cdot) and the Mackey induction of the closed orbit is denoted as E ⁡ ( ⋅ ) E(\cdot) . 
+
+ We first recall various derivative functors that will be involved in the canonical Bernstein-Zelevinsky filtration. Define the absolute value for Archimedean local field as | x | ℝ = | x | |x|_{\mathbb{R}}=|x| for x ∈ ℝ x\in\mathbb{R} , while | x | ℂ = | x | 2 |x|_{\mathbb{C}}=|x|^{2} for x ∈ ℂ x\in\mathbb{C} . 
+
+ Definition 3.12 . 
+
+ Let σ \sigma be a smooth moderate growth Fréchet representation of M n M_{n} , we define 
+
+ Ψ ( σ ) := | det | 𝕂 − 1 / 2 ⊗ σ / Span { α v − ψ n ( α ) v ∣ v ∈ σ , α ∈ 𝔳 n } \Psi(\sigma):=|\det|_{\mathbb{K}}^{-1/2}\otimes\sigma/{\operatorname{Span}}\{\alpha v-\psi_{n}(\alpha)v\mid v\in\sigma,\alpha\in\mathfrak{v}_{n}\} 
+
+ and 
+
+ Φ ( σ ) := lim ← l σ / Span { κ v ∣ v ∈ σ , κ ∈ ( 𝔳 n ) ⊗ l } \Phi(\sigma):=\varprojlim_{l}\sigma/{\operatorname{Span}}\{\kappa v\mid v\in\sigma,\kappa\in({\mathfrak{v}}_{n})^{\otimes l}\} 
+
+ For a positive integer k k , the k k -th derivative of σ \sigma is defined to be D k ​ ( σ ) := Φ ∘ Ψ k − 1 ​ ( σ ) D^{k}(\sigma):=\Phi\circ\Psi^{k-1}(\sigma) . The depth of representation σ \sigma is the maximal positive integer k 0 k_{0} such that D k 0 ​ ( σ ) ≠ 0 D^{k_{0}}(\sigma)\neq 0 , and D k 0 ​ ( σ ) D^{k_{0}}(\sigma) is called the highest derivative of σ \sigma , denoted by σ − \sigma^{-} . The corresponding opposite functors Ψ ¯ \overline{\Psi} , Φ ¯ \overline{\Phi} , and D ¯ k \overline{D}^{k} are defined via the transpose of the Lie algebra and the corresponding character. 
+
+ We recall that for a Casselman-Wallach representation π \pi of GL n \mathrm{GL}_{n} , π | M n \pi|_{M_{n}} admits a Bernstein-Zelevinsky filtration 
+
+ π | M n = σ 0 ⊃ σ 1 ⊃ ⋯ ⊃ σ m ​  with \displaystyle\pi|_{M_{n}}=\sigma_{0}\supset\sigma_{1}\supset\dots\supset\sigma_{m}\text{ with } 
+
+ σ i = \displaystyle\sigma_{i}= 
+ σ i , 0 ⊃ σ i , 1 ⊃ ⋯ ⊃ σ i , j ⊃ ⋯ ⊃ σ i + 1 , \displaystyle\sigma_{i,0}\supset\sigma_{i,1}\supset\dots\supset\sigma_{i,j}\supset\dots\supset\sigma_{i+1}, 
+
+ which is finer than coarse spectral filtration; see  [ WZ25 , Theorem 1.1 and Definition 3.2] for details. Moreover, 𝔳 n l ​ π \mathfrak{v}^{l}_{n}\pi is closed in π \pi for any integer l l by  [ WZ25 , Theorem 1.4] . Thus, D k + 1 D^{k+1} is a functor CW GL n ​ 𝒮 ​ m ​ o ​ d M n − k \mathrm{CW}_{\mathrm{GL}_{n}}\mathcal{S}mod_{M_{n-k}} for any non-negative integer k k . 
+
+ We first record a lemma which is useful in our canonical filtration Theorem  3.15 . 
+
+ Lemma 3.13 . 
+
+ The datum { Ψ k ​ ( σ i ) , Ψ k ​ ( σ i , j ) } \{\Psi^{k}(\sigma_{i}),\Psi^{k}(\sigma_{i,j})\} consists of a Bernstein-Zelevinsky filtration on Ψ k ​ ( π ) \Psi^{k}(\pi) for any integer k k . 
+
+ Proof. 
+
+ We observe that each σ i , j \sigma_{i,j} and π / σ i , j \pi/\sigma_{i,j} inherit a BZ-filtration from π \pi . Hence, we get a short exact sequence 
+
+ 0 ⟶ Ψ k ​ ( σ i , j ) ⟶ Ψ k ​ ( π ) ⟶ Ψ k ​ ( π / σ i , j ) ⟶ 0 , 0\longrightarrow\Psi^{k}(\sigma_{i,j})\longrightarrow\Psi^{k}(\pi)\longrightarrow\Psi^{k}(\pi/\sigma_{i,j})\longrightarrow 0, 
+
+ where Ψ k \Psi^{k} is exact and Ψ k ​ ( σ i , j ) \Psi^{k}(\sigma_{i,j}) is Hausdorff by  [ WZ25 , Lemma 2.17, Proposition 4.1] . In other words, Ψ k ​ ( σ i , j ) \Psi^{k}(\sigma_{i,j}) is a closed subspace of Ψ k ​ ( π ) \Psi^{k}(\pi) . Moreover, for a successive quotient isomorphic to I d ​ E ​ ( τ ) I^{d}E(\tau) in the BZ-filtration of π \pi , where τ \tau is an irreducible representation of GL n − d − 1 \mathrm{GL}_{n-d-1} , we have 
+
+ Ψ k ​ ( I d ​ E ​ ( τ ) ) ≃ { I d − k ​ E ​ ( τ ) d ≥ k 0 d < k \Psi^{k}(I^{d}E(\tau))\simeq\begin{cases}I^{d-k}E(\tau)&d\geq k\\
+0&d<k\end{cases} 
+
+ by  [ WZ25 , Proposition 4.1] again. Consequently, we obtain the topological isomorphism 
+
+ Ψ k ​ ( σ i ) / Ψ k ​ ( σ i + 1 ) ≃ Ψ k ​ ( σ i / σ i + 1 ) ≃ Ψ k ​ ( lim ← j ⁡ σ i / σ i , j ) ≃ lim ← j ⁡ Ψ k ​ ( σ i ) / Ψ k ​ ( σ i , j ) \Psi^{k}(\sigma_{i})/\Psi^{k}(\sigma_{i+1})\simeq\Psi^{k}(\sigma_{i}/\sigma_{i+1})\simeq\Psi^{k}(\mathop{\varprojlim}\limits_{j}\sigma_{i}/\sigma_{i,j})\simeq\mathop{\varprojlim}\limits_{j}\Psi^{k}(\sigma_{i})/\Psi^{k}(\sigma_{i,j}) 
+
+ by  [ WZ25 , Lemma 2.10] and the open mapping theorem.
+∎ 
+
+ Lemma  3.13 has a direct corollary, which also provides an affirmative answer to the open question  [ AGS15a , 3.1, (3)] . 
+
+ Corollary 3.14 . 
+
+ The derivative functor 
+
+ D k + 1 : CW GL n ⟶ 𝒮 ​ m ​ o ​ d M n − k D^{k+1}:\mathrm{CW}_{\mathrm{GL}_{n}}\longrightarrow\mathcal{S}mod_{M_{n-k}} 
+
+ is an exact functor for any non-negative integer k k . 
+
+ Proof. 
+
+ By Lemma  3.13 , for any Casselman-Wallach representation π \pi , Ψ k ​ ( π ) \Psi^{k}(\pi) has a BZ-filtration. Hence, Theorem  3.3 shows that there is a short exact sequence 
+
+ 0 ⟶ 𝒮 ⁡ ( V n − k ^ ∖ { 0 } ) ⋅ Ψ k ​ ( π ) ⟶ Ψ k ​ ( π ) ⟶ D k + 1 ​ ( π ) ⟶ 0 . 0\longrightarrow\mathcal{S}(\widehat{V_{n-k}}\setminus\{0\})\cdot\Psi^{k}(\pi)\longrightarrow\Psi^{k}(\pi)\longrightarrow D^{k+1}(\pi)\longrightarrow 0. 
+
+ Consequently, this corollary follows from Lemma  2.9 since Ψ k \Psi^{k} is exact.
+∎ 
+
+ Our next theorem is an Archimedean counterpart of the filtration appearing in  [ BZ77 ] . 
+
+ Theorem 3.15 . 
+
+ Let π \pi be a Casselman-Wallach representation of GL n \mathrm{GL}_{n} . Then π | M n \pi|_{M_{n}} has a decreasing filtration 
+
+ π | M n = π 0 ⊃ π 1 ⊃ ⋯ ⊃ π n = 0 \pi|_{M_{n}}=\pi_{0}\supset\pi_{1}\supset\dots\supset\pi_{n}=0 
+
+ such that 
+
+ π k / π k + 1 ≃ I k ​ ( D k + 1 ​ ( π ) ) ​  for 0 ≤ k ≤ n − 1 . \pi_{k}/\pi_{k+1}\simeq I^{k}(D^{k+1}(\pi))\text{ for}\quad 0\leq k\leq n-1. 
+
+ Proof. 
+
+ Let π 1 = 𝒮 ⁡ ( V n ^ ∖ { 0 } ) ⋅ π ≃ I ⁡ ( Ψ ⁡ ( π ) ) \pi_{1}=\mathcal{S}(\widehat{V_{n}}\setminus\{0\})\cdot\pi\simeq I(\Psi(\pi)) . Then by Theorem  3.3 , we have a short exact sequence 
+
+ 0 ⟶ π 1 ⟶ π | M n ⟶ D 1 ​ ( π ) ⟶ 0 . 0\longrightarrow\pi_{1}\longrightarrow\pi|_{M_{n}}\longrightarrow D^{1}(\pi)\longrightarrow 0. 
+
+ In what follows, we inductively demonstrate a filtration of π 1 \pi_{1} . More precisely, we inductively realize π k := I k ​ ( Ψ k ​ ( π ) ) \pi_{k}:=I^{k}(\Psi^{k}(\pi)) as a M n M_{n} -subrepresentation of π \pi . Suppose that we have done for some integer k k . We proceed to prove for integer k + 1 k+1 . By Lemma  3.13 , we can apply Theorem  3.3 to Ψ k ​ ( π ) \Psi^{k}(\pi) and obtain the short exact sequence 
+
+ 0 ⟶ I ⁡ ( Ψ k + 1 ​ ( π ) ) ≃ 𝒮 ⁡ ( V n − k ∖ { 0 } ) ⋅ Ψ k ​ ( π ) ⟶ Ψ k ​ ( π ) ⟶ D k + 1 ​ ( π ) ⟶ 0 . 0\longrightarrow I(\Psi^{k+1}(\pi))\simeq\mathcal{S}(V_{n-k}\setminus\{0\})\cdot\Psi^{k}(\pi)\longrightarrow\Psi^{k}(\pi)\longrightarrow D^{k+1}(\pi)\longrightarrow 0. 
+
+ Consequently, applying the exact functor I k I^{k} to above exact sequence, we get 
+
+ 0 ⟶ π k + 1 ⟶ π k ⟶ I k ​ D k + 1 ​ ( π ) ⟶ 0 , 0\longrightarrow\pi_{k+1}\longrightarrow\pi_{k}\longrightarrow I^{k}D^{k+1}(\pi)\longrightarrow 0, 
+
+ which finishes the proof.
+∎ 
+
+ As already observed in the proof of  [ WZ25 , Theorem 1.6] , it is helpful to consider the canonical filtration of π | M n ¯ \pi|_{\overline{M_{n}}} . By  [ WZ25 , Proposition 3.17] , for any Casselman-Wallach representation π \pi of GL n \mathrm{GL}_{n} , π | M n ¯ \pi|_{\overline{M_{n}}} has an opposite Bernstein-Zelevinsky filtration 
+
+ π | M n ¯ = σ 0 ¯ ⊃ σ 1 ¯ ⊃ ⋯ ⊃ σ m ¯ ​  with \displaystyle\pi|_{\overline{M_{n}}}=\overline{\sigma_{0}}\supset\overline{\sigma_{1}}\supset\dots\supset\overline{\sigma_{m}}\text{ with } 
+
+ σ ¯ i = \displaystyle\overline{\sigma}_{i}= 
+ σ i , 0 ¯ ⊃ σ i , 1 ¯ ⊃ ⋯ ⊃ σ i , j ¯ ⊃ ⋯ ⊃ σ i + 1 ¯ . \displaystyle\overline{\sigma_{i,0}}\supset\overline{\sigma_{i,1}}\supset\dots\supset\overline{\sigma_{i,j}}\supset\dots\supset\overline{\sigma_{i+1}}. 
+
+ Consequently, the same argument as in Lemma  3.13 leads to the following result. 
+
+ Lemma 3.16 . 
+
+ The datum { Ψ ¯ k ​ ( σ i ¯ ) , Ψ ¯ k ​ ( σ i , j ¯ ) } \{\overline{\Psi}^{k}(\overline{\sigma_{i}}),\overline{\Psi}^{k}(\overline{\sigma_{i,j}})\} consists of a Bernstein-Zelevinsky filtration on Ψ ¯ k ​ ( π ) \overline{\Psi}^{k}(\pi) for any integer k k . 
+
+ On the other hand, by Theorem  [ WZ25 , Theorem 1.3] , we know that L i ​ B ¯ k ​ ( π ) L^{i}\overline{B}^{k}(\pi) is Casselman-Wallach for any integer i i and k k , which implies that 
+
+ Ψ ¯ k ​ ( π ) / 𝔳 n − k ¯ j ​ Ψ ¯ k ​ ( π ) \overline{\Psi}^{k}(\pi)/\overline{\mathfrak{v}_{n-k}}^{j}\overline{\Psi}^{k}(\pi) 
+
+ is Hausdorff for any integer k , j k,j . Consequently, the argument in Theorem  3.15 provides the proof for the opposite canonical filtration. 
+
+ Theorem 3.17 . 
+
+ Let π \pi be a Casselman-Wallach representation of GL n \mathrm{GL}_{n} . Then π | M n ¯ \pi|_{\overline{M_{n}}} has a decreasing filtration 
+
+ π | M n ¯ = π 0 ¯ ⊃ π 1 ¯ ⊃ ⋯ ⊃ π n ¯ = 0 \pi|_{\overline{M_{n}}}=\overline{\pi_{0}}\supset\overline{\pi_{1}}\supset\dots\supset\overline{\pi_{n}}=0 
+
+ such that 
+
+ π k ¯ / π k + 1 ¯ ≃ I ¯ k ​ ( D ¯ k + 1 ​ ( π ) ) ​  for 0 ≤ k ≤ n − 1 . \overline{\pi_{k}}/\overline{\pi_{k+1}}\simeq\overline{I}^{k}(\overline{D}^{k+1}(\pi))\text{ for}\quad 0\leq k\leq n-1. 
+
+ Let j j be the maximal integer such that the derivative D ¯ j ​ ( π ) ≠ 0 \overline{D}^{j}(\pi)\neq 0 . Then D ¯ j ​ ( π ) \overline{D}^{j}(\pi) is called the left highest derivative and is denoted by − π {}^{-}\pi . We provide a remark on the highest derivative. 
+
+ Remark 3.18 . 
+
+ Let π \pi be Casselman-Wallach representation of depth d d . By  [ AGS15a , Theorem A] and  [ GS15 ] , we know that d d is the minimal positive integer d d such that X d = 0 X^{d}=0 for any X ∈ 𝔤 ​ 𝔩 n ∗ ≃ 𝔤 ​ 𝔩 n X\in\mathfrak{gl}_{n}^{*}\simeq\mathfrak{gl}_{n} in the annihilated variety of π \pi . Moreover, D d ​ ( π ) = Ψ d − 1 ​ ( π ) D^{d}(\pi)=\Psi^{d-1}(\pi) , which is a Casselman-Wallach representation of GL n − d \mathrm{GL}_{n-d} . By a similar argument, one can show that d d is the maximal integer that D ¯ d ​ ( π ) ≠ 0 \overline{D}^{d}(\pi)\neq 0 and D ¯ d ​ ( π ) = Ψ ¯ d − 1 ​ ( π ) \overline{D}^{d}(\pi)=\overline{\Psi}^{d-1}(\pi) , which is a Casselman-Wallach representation of GL n − d \mathrm{GL}_{n-d} . 
+
+ 3.3. The highest derivative of contragredient representations 
+
+ We first introduce a notion of bilinear pairing following  [ BZ77 ] . 
+
+ Definition 3.19 . 
+
+ Let σ 1 , σ 2 \sigma_{1},\sigma_{2} be two representations in 𝒮 ​ m ​ o ​ d G \mathcal{S}mod_{G} , where G G is an almost linear Nash group. Define the vector space of bilinear pairings Bil ⁡ ( σ 1 , σ 2 ) \mathrm{Bil}(\sigma_{1},\sigma_{2}) , which consists of G G -equivariant continuous bilinear maps 
+
+ B : σ 1 × σ 2 ⟶ δ G − 1 , B:\sigma_{1}\times\sigma_{2}\longrightarrow\delta_{G}^{-1}, 
+
+ where G G diagonally acts on the left hand side. We say a bilinear pairing B B is non-degenerate with respect to σ 1 \sigma_{1} if for any non-zero v 1 ∈ σ 1 v_{1}\in\sigma_{1} , there is some v 2 ∈ σ 2 v_{2}\in\sigma_{2} such that B ⁡ ( v 1 , v 2 ) ≠ 0 B(v_{1},v_{2})\neq 0 . 
+
+ The following lemma concerns the bilinear pairing between Mackey induction and trivial extension. 
+
+ Lemma 3.20 . 
+
+ Let γ ∈ 𝒮 ​ m ​ o ​ d M n \gamma\in\mathcal{S}mod_{M_{n}} such that 𝒮 ⁡ ( V n ^ ∖ { 0 } ) ⋅ γ = 0 \mathcal{S}(\widehat{V_{n}}\setminus\{0\})\cdot\gamma=0 , and let σ , σ ♭ ∈ 𝒮 ​ m ​ o ​ d M n − 1 \sigma,\sigma^{\flat}\in\mathcal{S}mod_{M_{n-1}} . Then 
+
+ (1) 
+
+ Bil ⁡ ( I ⁡ ( σ ) , I ⁡ ( σ ♭ ) ) ≃ Bil ⁡ ( σ , σ ♭ ) \mathrm{Bil}(I(\sigma),I(\sigma^{\flat}))\simeq\mathrm{Bil}(\sigma,\sigma^{\flat}) , which preserves non-degeneracy; 
+
+ (2) 
+
+ Bil ⁡ ( I ⁡ ( σ ) , γ ) = 0 \mathrm{Bil}(I(\sigma),\gamma)=0 . 
+
+ Proof. 
+
+ (2) follows from the fact that I ⁡ ( σ ) I(\sigma) is a differentiable 𝒮 ⁡ ( V n ^ ∖ { 0 } ) \mathcal{S}(\widehat{V_{n}}\setminus\{0\}) -module and the fact that if B ∈ Bil ⁡ ( I ⁡ ( σ ) , γ ) B\in\mathrm{Bil}(I(\sigma),\gamma) , then 
+
+ B ⁡ ( f ⋅ x 1 , x 2 ) = B ⁡ ( x 1 , f ~ ⋅ x 2 ) , B(f\cdot x_{1},x_{2})=B(x_{1},\tilde{f}\cdot x_{2}), 
+
+ where f , f ~ ∈ 𝒮 ⁡ ( V n ^ ∖ { 0 } ) f,\tilde{f}\in\mathcal{S}(\widehat{V_{n}}\setminus\{0\}) and f ~ ​ ( ξ ) = f ​ ( − ξ ) \tilde{f}(\xi)=f(-\xi) for ξ ∈ V n ^ ∖ { 0 } \xi\in\widehat{V_{n}}\setminus\{0\} . 
+
+ We proceed to prove part (1). Firstly, there is an injective linear map 
+
+ ι : Bil ⁡ ( σ , σ ♭ ) ⟶ Bil ⁡ ( I ⁡ ( σ ) , I ⁡ ( σ ♭ ) ) \iota:\mathrm{Bil}(\sigma,\sigma^{\flat})\longrightarrow\mathrm{Bil}(I(\sigma),I(\sigma^{\flat})) 
+
+ defined as follows. To a bilinear pairing B ∈ Bil ⁡ ( σ , σ ♭ ) B\in\mathrm{Bil}(\sigma,\sigma^{\flat}) , we associate the bilinear pairing 
+
+ ( f 1 , f 2 ) ​ ∫ H n , 2 \ M n B ⁡ ( f 1 ​ ( m ) , f 2 ​ ( m ) ) ​ 𝑑 m , (f_{1},f_{2})\int_{H_{n,2}\backslash M_{n}}B(f_{1}(m),f_{2}(m))dm, 
+
+ where f 1 ∈ I ⁡ ( σ ) f_{1}\in I(\sigma) and f 2 ∈ I ⁡ ( σ ♭ ) f_{2}\in I(\sigma^{\flat}) . Here, we define the Mackey induction I ⁡ ( σ ♭ ) I(\sigma^{\flat}) through the unitary character ψ n − 1 \psi_{n}^{-1} . Then we define an injective inverse map ϵ \epsilon . Note that there is an injective map 
+
+ Bil ⁡ ( I ⁡ ( σ ) , I ⁡ ( σ ♭ ) ) ⟶ Hom M n ⁡ ( I ⁡ ( σ ) ​ δ M n , I ​ ( σ ♭ ) ′ ) . \mathrm{Bil}(I(\sigma),I(\sigma^{\flat}))\longrightarrow\Hom_{M_{n}}(I(\sigma)\delta_{M_{n}},I(\sigma^{\flat})^{\prime}). 
+
+ Let Γ ∈ Hom M n ⁡ ( I ⁡ ( σ ) ​ δ M n , I ​ ( σ ♭ ) ′ ) \Gamma\in\Hom_{M_{n}}(I(\sigma)\delta_{M_{n}},I(\sigma^{\flat})^{\prime}) . Then 
+
+ Im ​ Γ ⊆ 𝒮 ⁡ ( M n ) ⋅ I ​ ( σ ♭ ) ′ ⊆ Ind M n M n − 1 ⋉ V n ∞ ​ ( ( σ ♭ ) ′ ⊗ ψ n ) , \mathrm{Im}\ \Gamma\subseteq\mathcal{S}(M_{n})\cdot I(\sigma^{\flat})^{\prime}\subseteq{}^{\infty}{\mathrm{Ind}}_{M_{n-1}\ltimes V_{n}}^{M_{n}}((\sigma^{\flat})^{\prime}\otimes\psi_{n}), 
+
+ where the last inclusion follows from  [ Sch66 , Chapter 6, Theorem 19] . On the other hand, since I ⁡ ( σ ) I(\sigma) is a differentiable 𝒮 ⁡ ( V n ^ ∖ { 0 } ) \mathcal{S}(\widehat{V_{n}}\setminus\{0\}) -module, 
+
+ Im ​ Γ ⊆ 𝒮 ​ Ind M n − 1 ⋉ V n M n ​ ( ( σ ♭ ) ′ ⊗ ψ n ) . \mathrm{Im}\ \Gamma\subseteq\mathcal{S}\mathrm{Ind}_{M_{n-1}\ltimes V_{n}}^{M_{n}}((\sigma^{\flat})^{\prime}\otimes\psi_{n}). 
+
+ Therefore, by Frobenius reciprocity, Γ \Gamma induces a linear map 
+
+ I ⁡ ( σ ) ​ δ M n ⟶ σ ​ δ M n − 1 2 ⟶ Γ ^ ( σ ♭ ) ′ ​ δ M n − 1 , I(\sigma)\delta_{M_{n}}\longrightarrow\sigma\delta_{M_{n-1}}^{2}\stackrel{{\scriptstyle\widehat{\Gamma}}}{{\longrightarrow}}(\sigma^{\flat})^{\prime}\delta_{M_{n-1}}, 
+
+ where the first map is evaluation at the identity point. It suffices to show that Γ ^ \widehat{\Gamma} is continuous. 
+
+ Suppose that a sequence { t i } ⊂ σ ​ δ M n − 1 \{t_{i}\}\subset\sigma\delta_{M_{n-1}} converges to zero. Choose a function f ∈ 𝒞 c ∞ ​ ( T n − 1 ⋅ U n − 2 , 1 ¯ ) f\in\mathcal{C}^{\infty}_{c}(T_{n-1}\cdot\overline{U_{n-2,1}}) that is constant on an open neighborhood 𝒰 \mathscr{U} of the identity. Here, T n − 1 T_{n-1} is the rank- 1 1 torus in the bottom right corner of GL n − 1 \mathrm{GL}_{n-1} , and T n − 1 ⋅ U n − 2 , 1 ¯ T_{n-1}\cdot\overline{U_{n-2,1}} is an affine open neighborhood of the identity that trivializes the Mackey induction. Then f i := f ⋅ t i ∈ I ⁡ ( σ ) ​ δ M n f_{i}:=f\cdot t_{i}\in I(\sigma)\delta_{M_{n}} is a sequence converging to zero in I ⁡ ( σ ) ​ δ M n I(\sigma)\delta_{M_{n}} . Moreover, for any X ∈ U ⁡ ( 𝔱 n − 1 + 𝔲 n − 2 , 1 ¯ ) X\in\mathrm{U}(\mathfrak{t}_{n-1}+\overline{\mathfrak{u}_{n-2,1}}) , we have 
+
+ X ⋅ Γ ⁡ ( f i ) = Γ ⁡ ( X ⋅ f i ) , X\cdot\Gamma(f_{i})=\Gamma(X\cdot f_{i}), 
+
+ which implies that Γ ⁡ ( f i ) \Gamma(f_{i}) is also constant on 𝒰 \mathscr{U} . 
+
+ Now assume, for contradiction, that Γ ^ ​ ( t i ) \widehat{\Gamma}(t_{i}) does not converge. By definition, there exists a bounded set 𝒮 ⊂ σ ♭ \mathscr{S}\subset\sigma^{\flat} such that 
+
+ sup s ∈ 𝒮 | Γ ^ ​ ( t i ) ​ ( s ) | \sup_{s\in\mathscr{S}}|\widehat{\Gamma}(t_{i})(s)| 
+
+ does not converge to zero. Define a bounded set 
+
+ 𝒯 := { f ¯ ⋅ s | s ∈ 𝒮 } ⊂ I ⁡ ( σ ♭ ) . \mathscr{T}:=\{\overline{f}\cdot s|s\in\mathscr{S}\}\subset I(\sigma^{\flat}). 
+
+ Then Γ ⁡ ( f i ) \Gamma(f_{i}) fails to converge with respect to the semi-norm induced by 𝒯 \mathscr{T} , which contradicts the convergence of f i f_{i} . 
+
+ Consequently, the inverse map ϵ \epsilon is well-defined. The desired statement follows from the identity ϵ ∘ ι = id \epsilon\circ\iota=\mathrm{id} .
+∎ 
+
+ Proposition 3.21 . 
+
+ Let σ 1 , σ 2 ∈ 𝒮 ​ m ​ o ​ d M n \sigma_{1},\sigma_{2}\in\mathcal{S}mod_{M_{n}} be representations that admit a canonical Bernstein–Zelevinsky filtration. If there is a non-degenerate pairing B B with respect to σ 1 \sigma_{1} between σ 1 \sigma_{1} and σ 2 \sigma_{2} , then there is a non-degenerate pairing with respect to D d ​ ( σ 1 ) D^{d}(\sigma_{1}) between D d ​ ( σ 1 ) D^{d}(\sigma_{1}) and D d ​ ( σ 2 ) D^{d}(\sigma_{2}) , where d d is the depth of σ 1 \sigma_{1} . 
+
+ Proof. 
+
+ We argue by induction on d d . Suppose d = 1 d=1 , then σ = D 1 ​ ( σ ) \sigma=D^{1}(\sigma) . Then the result follows from part (2) of Lemma  3.20 . Suppose d > 1 d>1 , then B B will induce a non-degenerate pairing between I ⁡ ( Ψ ⁡ ( σ 1 ) ) I(\Psi(\sigma_{1})) and I ⁡ ( Ψ ⁡ ( σ 2 ) ) I(\Psi(\sigma_{2})) . Hence, by part (1) of Lemma  3.20 , there is a non-degenerate pairing between Ψ ⁡ ( σ 1 ) \Psi(\sigma_{1}) and Ψ ⁡ ( σ 2 ) \Psi(\sigma_{2}) . Then the result follows from the inductive hypothesis on d − 1 d-1 .
+∎ 
+
+ In particular, this proposition directly implies the following corollary. 
+
+ Corollary 3.22 . 
+
+ Let π \pi be a Casselman-Wallach representation of GL n \mathrm{GL}_{n} with depth d d . Then there is a non-degenerate M n − d + 1 M_{n-d+1} -equivariant bilinear map 
+
+ π − × ( π ∨ ) − ⟶ ℂ . \pi^{-}\times(\pi^{\vee})^{-}\longrightarrow\mathbb{C}. 
+
+ 3.4. Conjectures on highest derivatives 
+
+ Let π \pi be a Casselman-Wallach representation of GL n \mathrm{GL}_{n} . Let 
+
+ F 0 ​ π − = 0 ⊂ F 1 ​ π − ⊂ ⋯ ⊂ F p ​ π − = π − F_{0}\pi^{-}=0\subset F_{1}\pi^{-}\subset\dots\subset F_{p}\pi^{-}=\pi^{-} 
+
+ be the increasing socle filtration on π − \pi^{-} as a representation of M n − d + 1 M_{n-d+1} , where d d is the depth of π \pi . That is, F k + 1 ​ π − / F k ​ π − F_{k+1}\pi^{-}/F_{k}\pi^{-} is the maximal semisimple submodule of π − / F k ​ π − \pi^{-}/F_{k}\pi^{-} .
+Moreover, let 
+
+ G 0 ​ π − = π − ⊃ G 1 ​ π − ⊃ ⋯ ⊃ G q ​ π − = 0 G^{0}\pi^{-}=\pi^{-}\supset G^{1}\pi^{-}\supset\dots\supset G^{q}\pi^{-}=0 
+
+ be the decreasing co-socle filtration on π − \pi^{-} . In other words, G k ​ π − / G k + 1 ​ π − G^{k}\pi^{-}/G^{k+1}\pi^{-} is the maximal semisimple quotient of G k ​ π − G^{k}\pi^{-} . 
+
+ Corollary  3.22 shows that there is a non-degenerate pairing between F k + 1 ​ π − / F k ​ π − F_{k+1}\pi^{-}/F_{k}\pi^{-} and G p − k ​ ( π ∨ ) − / G p − k + 1 ​ ( π ∨ ) − G^{p-k}(\pi^{\vee})^{-}/G^{p-k+1}(\pi^{\vee})^{-} as representations of GL n − d \mathrm{GL}_{n-d} . We propose the following conjecture concerning the structure of (co)-coscole filtration. 
+
+ Conjecture 3.23 . 
+
+ Let π \pi be an irreducible representation of GL n \mathrm{GL}_{n} . 
+
+ (1) 
+
+ The socle filtration coincides with the co-socle filtration. Namely, p = q p=q and 
+
+ F k ​ π − = G p − k ​ π − F_{k}\pi^{-}=G^{p-k}\pi^{-} 
+
+ for any integer k k . 
+
+ (2) 
+
+ The length of socle filtration is symmetric. That is, length ⁡ ( F k ​ π − / F k − 1 ​ π − ) = length ⁡ ( F p − k + 1 ​ π − / F p − k ​ π − ) \mathrm{length}(F_{k}\pi^{-}/F_{k-1}\pi^{-})=\mathrm{length}(F_{p-k+1}\pi^{-}/F_{p-k}\pi^{-}) for any integer k k . 
+
+ (3) 
+
+ π − \pi^{-} has a unique irreducible quotient (thus unique irreducible submodule). In other word, length ⁡ ( F 1 ​ π − ) = 1 \mathrm{length}(F_{1}\pi^{-})=1 . 
+
+ Remark 3.24 . 
+
+ By MVW-involution, we have an identification of vector spaces π − ≃ ( π ∨ ) − {}^{-}\pi\simeq(\pi^{\vee})^{-} such that ( π ∨ ) − ( g ) = π − ( g − t ) (\pi^{\vee})^{-}(g)={}^{-}\pi(g^{-t}) for g ∈ M n − d + 1 g\in M_{n-d+1} . Thus, 
+
+ ( F k ( π − ) / F k − 1 ( π − ) ) ∨ ≃ F k ( π ∨ ) − / F k − 1 ( π ∨ ) − . \left(F_{k}({}^{-}\pi)/F_{k-1}({}^{-}\pi)\right)^{\vee}\simeq F_{k}(\pi^{\vee})^{-}/F_{k-1}(\pi^{\vee})^{-}. 
+
+ Moreover, if (1) holds for any irreducible representation, (1) also holds for the left highest derivative. On the other hand, by Corollary  3.22 , 
+
+ F k ​ ( π ∨ ) − / F k − 1 ​ ( π ∨ ) − ≃ ( G p − k ​ ( π − ) / G p − k + 1 ​ ( π − ) ) ∨ . F_{k}(\pi^{\vee})^{-}/F_{k-1}(\pi^{\vee})^{-}\simeq\left(G^{p-k}(\pi^{-})/G^{p-k+1}(\pi^{-})\right)^{\vee}. 
+
+ In other words, the left socle filtration coincides with the right co-socle filtration, and vise versa. Moreover, if (1) holds, then (2) is equivalent to 
+
+ length ( F k π − / F k − 1 π − ) = length ( F k ( π − ) / F k − 1 ( π − ) ) , \mathrm{length}(F_{k}\pi^{-}/F_{k-1}\pi^{-})=\mathrm{length}(F_{k}({}^{-}\pi)/F_{k-1}({}^{-}\pi)), 
+
+ which should be easier to prove. 
+
+ Example 3.25 . 
+
+ The conjecture  3.23 holds for any irreducible finite dimensional representations of GL n ​ ( ℝ ) \mathrm{GL}_{n}(\mathbb{R}) . At this time, π − = π | M n \pi^{-}=\pi|_{M_{n}} . Since the character of GL n ​ ( ℝ ) \mathrm{GL}_{n}(\mathbb{R}) does not influence the filtration, we assume π \pi comes from a holomorphic representation of GL n ​ ( ℂ ) \mathrm{GL}_{n}(\mathbb{C}) . We identify such irreducible representation with an n n -tuple of non-increasing integers via the highest weight. By Weyl’s branching law, the restriction of π = λ = ( a 1 , ⋯ , a n ) \pi=\lambda=(a_{1},\cdots,a_{n}) to GL n − 1 \mathrm{GL}_{n-1} is multiplicity-free, and has the irreducible component μ = ( b 1 , … , b n − 1 ) \mu=(b_{1},\dots,b_{n-1}) if and only if μ \mu interlaces λ \lambda , that is 
+
+ a 1 ≥ b 1 ≥ a 2 ≥ b 2 ≥ ⋯ ≥ b n − 1 ≥ a n , a_{1}\geq b_{1}\geq a_{2}\geq b_{2}\geq\dots\geq b_{n-1}\geq a_{n}, 
+
+ and is denoted by μ ≺ λ \mu\prec\lambda . Let E k E_{k} be the subspace of π | GL n − 1 \pi|_{\mathrm{GL}_{n-1}} consisting of 
+
+ ⨁ μ ≺ λ μ ,  runs over  ​ | μ | = − k − a n + | λ | , \bigoplus_{\mu\prec\lambda}\mu,\text{ runs over }|\mu|=-k-a_{n}+|\lambda|, 
+
+ where | λ | = ∑ i = 1 n a i |\lambda|=\sum_{i=1}^{n}a_{i} . Thus, 𝔳 n ⋅ E k ⊂ E k − 1 \mathfrak{v}_{n}\cdot E_{k}\subset E_{k-1} by considering the weight of the center of GL n − 1 \mathrm{GL}_{n-1} . On the other hand,  [ Ne18 , Theorem 1.5] shows that 𝔳 n ⋅ E k = E k − 1 \mathfrak{v}_{n}\cdot E_{k}=E_{k-1} and 𝔳 n ⋅ μ ≠ 0 \mathfrak{v}_{n}\cdot\mu\neq 0 for μ ⊂ E k \mu\subset E_{k} and k ≠ 0 k\neq 0 . Thus, since any irreducible finite-dimensional representation of M n M_{n} is killed by 𝔳 n \mathfrak{v}_{n} , we have p = q = a 1 − a n + 1 p=q=a_{1}-a_{n}+1 and 
+
+ F k ​ π = G p − k ​ π = ⨁ i = 0 k − 1 E i . F_{k}\pi=G^{p-k}\pi=\bigoplus_{i=0}^{k-1}E_{i}. 
+
+ Part (2) of the conjecture is obvious. 
+
+ Example 3.26 . 
+
+ Let π ≃ χ 1 × ⋯ × χ k \pi\simeq\chi_{1}\times\dots\times\chi_{k} be an irreducible monomial, where χ i \chi_{i} is a character of GL n i \mathrm{GL}_{n_{i}} such that n = ∑ i = 1 k n i n=\sum_{i=1}^{k}n_{i} . Then by  [ AGS15a , AGS15b ] , 
+
+ π − ≃ χ 1 | GL m 1 × ⋯ × χ k | GL m k , \pi^{-}\simeq\chi_{1}|_{\mathrm{GL}_{m_{1}}}\times\dots\times\chi_{k}|_{\mathrm{GL}_{m_{k}}}, 
+
+ where m i = n i − 1 m_{i}=n_{i}-1 and the monomial of GL n − k \mathrm{GL}_{n-k} is inflated to a representation of M n − k + 1 M_{n-k+1} . Then by  [ Gou17 , Theorem 1] , π − \pi^{-} is irreducible as well. Hence, the conjecture formally holds. 
+
+ Example 3.27 . 
+
+ Let π ≃ γ × χ \pi\simeq\gamma\times\chi , where ( γ , W ) (\gamma,W) is an irreducible finite-dimensional representation of GL n − 1 \mathrm{GL}_{n-1} and χ \chi is a character of GL 1 \mathrm{GL}_{1} . Then depth ⁡ ( π ) = 2 \mathrm{depth}(\pi)=2 . M n M_{n} -action on P n − 1 , 1 \ GL n P_{n-1,1}\backslash\mathrm{GL}_{n} has a unique open orbit and a unique closed orbit, which gives 
+
+ 0 ⟶ π o ⟶ π | M n ⟶ π c ⟶ 0 . 0\longrightarrow\pi_{o}\longrightarrow\pi|_{M_{n}}\longrightarrow\pi_{c}\longrightarrow 0. 
+
+ Moreover, Ψ ⁡ ( π ) = Ψ ⁡ ( π o ) \Psi(\pi)=\Psi(\pi_{o}) . We realize π o \pi_{o} as Schwartz sections over the tempered bundle 
+
+ ( χ ⊠ γ ) × P 1 , n − 1 ¯ ∩ M n M n ⟶ ( P 1 , n − 1 ¯ ∩ M n ) \ M n . (\chi\boxtimes\gamma)\times_{\overline{P_{1,n-1}}\cap M_{n}}M_{n}\longrightarrow(\overline{P_{1,n-1}}\cap M_{n})\backslash M_{n}. 
+
+ Let U := U 1 , n − 1 , V := U 1 , n − 1 ∩ V n U:=U_{1,n-1},V:=U_{1,n-1}\cap V_{n} and let V ~ := U 1 , n − 2 ⊂ GL n − 1 \widetilde{V}:=U_{1,n-2}\subset\mathrm{GL}_{n-1} . Then the open subsets U U and U ⋅ w U\cdot w , where w w is the permutation matrix in GL n − 1 \mathrm{GL}_{n-1} corresponding to ( 1 , 2 , ⋯ , n − 1 ) (1,2,\cdots,n-1) , consist of an affine trivialization of the tempered bundle. We compute the 𝔳 n \mathfrak{v}_{n} -action on these trivializations. 
+
+ (1) 
+
+ For affine chart U U : Under the isomorphism 
+
+ 𝒮 ⁡ ( U , χ ⊠ γ ) ≃ 𝒫 ​ ℱ 𝒮 ⁡ ( V ~ × V ∗ , χ ⊠ γ ) , \mathcal{S}(U,\chi\boxtimes\gamma)\stackrel{{\scriptstyle\mathcal{PF}}}{{\simeq}}\mathcal{S}(\widetilde{V}\times V^{*},\chi\boxtimes\gamma), 
+
+ we have 
+
+ Ψ ⁡ ( 𝒮 ⁡ ( U , χ ⊠ γ ) ) ≃ Ψ ⁡ ( 𝒮 ⁡ ( V ~ × ( V ∗ ∖ { 0 } ) , χ ⊠ γ ) ) \Psi(\mathcal{S}(U,\chi\boxtimes\gamma))\simeq\Psi(\mathcal{S}(\widetilde{V}\times(V^{*}\setminus\{0\}),\chi\boxtimes\gamma)) 
+
+ by  [ WZ25 , section 3] , where 𝒫 ​ ℱ \mathcal{PF} is the partial Fourier transform along V ∗ V^{*} . We use M M to denote V ~ × ( V ∗ ∖ { 0 } ) \widetilde{V}\times(V^{*}\setminus\{0\}) for simplicity. Then 𝔳 n \mathfrak{v}_{n} -action on 𝒮 ⁡ ( W , χ ⊠ γ ) \mathcal{S}(W,\chi\boxtimes\gamma) is given by 
+
+ ϵ : M ⟶ Lie ⁡ ( V n ) ∗ , ( a , ξ ) ​ d ​ ψ ​ ( 1 ) ​ ( ξ , a ​ ξ ) , \epsilon:M\longrightarrow\Lie(V_{n})^{*},(a,\xi)d\psi(1)(\xi,a\xi), 
+
+ where a ∈ 𝕂 n − 2 a\in\mathbb{K}^{n-2} is the standard coordinate of V ~ \widetilde{V} and 0 ≠ ξ ∈ V ∗ 0\neq\xi\in V^{*} , and 
+
+ γ ~ : 𝔳 n ⟶ 𝔳 n / 𝔳 ≃ 𝔳 n − 1 ⟶ γ 𝔤 ​ 𝔩 ​ ( W ) \widetilde{\gamma}:\mathfrak{v}_{n}\longrightarrow\mathfrak{v}_{n}/\mathfrak{v}\simeq\mathfrak{v}_{n-1}\stackrel{{\scriptstyle\gamma}}{{\longrightarrow}}\mathfrak{gl}(W) 
+
+ via equation ( 2.1 ) in Proposition  2.18 . Since ϵ − 1 ​ ( d ​ ψ ​ ( 1 ) ​ ( 0 , ⋯ , 0 , 1 ) ) = ∅ \epsilon^{-1}(d\psi(1)(0,\cdots,0,1))=\emptyset , by Proposition  2.18 , we have
+ Ψ ⁡ ( 𝒮 ⁡ ( M , χ ⊠ γ ) ) = 0 \Psi(\mathcal{S}(M,\chi\boxtimes\gamma))=0 . 
+
+ (2) 
+
+ For affine chart U ⋅ w U\cdot w : We identify U U with U ⋅ w U\cdot w by right multiplying w w , and carry out the partial Fourier transform on V V similarly. However, the 𝔳 n \mathfrak{v}_{n} -action is different. It is given by 
+
+ ϵ : M ⟶ Lie ⁡ ( V n ) ∗ , ( a , ξ ) ​ d ​ ψ ​ ( 1 ) ​ ( a ​ ξ , ξ ) \epsilon:M\longrightarrow\Lie(V_{n})^{*},(a,\xi)d\psi(1)(a\xi,\xi) 
+
+ and 
+
+ γ ~ : 𝔳 n ⟶ 𝔳 n / Ad w ​ ( 𝔳 ) ≃ 𝔳 n − 1 ⟶ γ 𝔤 ​ 𝔩 ​ ( W ) . \widetilde{\gamma}:\mathfrak{v}_{n}\longrightarrow\mathfrak{v}_{n}/{\mathrm{Ad}}_{w}(\mathfrak{v})\simeq\mathfrak{v}_{n-1}\stackrel{{\scriptstyle\gamma}}{{\longrightarrow}}\mathfrak{gl}(W). 
+
+ Since ϵ − 1 ​ ( d ​ ψ ​ ( 1 ) ​ ( 0 , ⋯ , 0 , 1 ) ) = ( 0 , ⋯ , 0 , 1 ) \epsilon^{-1}(d\psi(1)(0,\cdots,0,1))=(0,\cdots,0,1) , we have a natural isomorphism defined in Proposition  2.18 : 
+
+ φ : Ψ ⁡ ( 𝒮 ⁡ ( U ⋅ w , χ ⊠ γ ) ) ≃ W . \varphi:\Psi(\mathcal{S}(U\cdot w,\chi\boxtimes\gamma))\simeq W. 
+
+ Moreover, under this isomorphism, the action of M n − 1 M_{n-1} on W W is identical to γ | M n − 1 \gamma|_{M_{n-1}} . 
+
+ Since twisted Jacquet functor is right exact, we obtain 
+
+ Ψ ⁡ ( π ) ≃ Ψ ⁡ ( 𝒮 ⁡ ( U ⋅ w , χ ⊠ γ ) ) ≃ γ | M n − 1 \Psi(\pi)\simeq\Psi(\mathcal{S}(U\cdot w,\chi\boxtimes\gamma))\simeq\gamma|_{M_{n-1}} 
+
+ by a covering argument as in  [ WZ25 , Corollary 4.3] . Therefore, the Conjecture  3.23 follows from Example  3.25 . 
+
+ 3.5. Indecomposability of mirabolic restriction 
+
+ In this subsection, we focus on the indecomposability of this restriction. Following  [ Ze80 ] , we first introduce a stronger notion of indecomposability. 
+
+ Definition 3.28 . 
+
+ Let σ ∈ 𝒮 ​ m ​ o ​ d M n \sigma\in\mathcal{S}mod_{M_{n}} . Then σ \sigma is called strongly indecomposable if σ 1 ∩ σ 2 ≠ 0 \sigma_{1}\cap\sigma_{2}\neq 0 for any two non-zero subrepresentations σ 1 , σ 2 \sigma_{1},\sigma_{2} . 
+
+ Definition 3.29 . 
+
+ Let π \pi be a Casselman-Wallach representation of GL n \mathrm{GL}_{n} . It is called homogeneous if any M n M_{n} -subrepresentation σ \sigma satisfies 
+
+ σ ​ ⋂ I d − 1 ​ ( D d ​ ( π ) ) ≠ 0 , \sigma\bigcap I^{d-1}(D^{d}(\pi))\neq 0, 
+
+ where d d is the depth of π \pi . 
+
+ In p p -adic case, [ Ze80 , Corollary 6.8] shows that any irreducible representation is homogeneous. We conjecture that it also holds for any irreducible representation in the archimedean case. In this section, we will prove this in some specific cases. 
+
+ 3.5.1. Irreducible unitary representations 
+
+ We first recall the Kirillov conjecture which considers the indecomposability of restriction of Hilbert representations. 
+
+ Theorem 3.30 (Kirillov conjecture) . 
+
+ Let Π \Pi be an irreducible unitary Hilbert representation of GL n \mathrm{GL}_{n} . Then Π | M n \Pi|_{M_{n}} is still irreducible. 
+
+ Initiated by [ Sah89 ] , this conjecture has been studied for a long time. In [ Bar03 ] , it is completely solved by the distribution method. By Mackey induction theory, there is an irreducible unitary Hilbert representation A ⁡ ( Π ) A(\Pi) of GL n − d \mathrm{GL}_{n-d} such that 
+
+ Π | M n ≃ Ind H n , d M n ​ ( A ⁡ ( Π ) ⊗ ψ n , d ) , \Pi|_{M_{n}}\simeq{\mathrm{Ind}}_{H_{n,d}}^{M_{n}}(A(\Pi)\otimes\psi_{n,d}), 
+
+ for some integer d d . It is proved in [ AGS15a ] that 
+
+ d = depth ⁡ ( π ) ​  and  ​ A ​ ( Π ) ∞ ≃ π − , d=\mathrm{depth}(\pi)\text{ and }A(\Pi)^{\infty}\simeq\pi^{-}, 
+
+ where π = Π ∞ \pi=\Pi^{\infty} . Consequently, we have a composition of continuous injective maps 
+
+ Γ : π | M n ↪ ( Π | M n ) ∞ ↪ Ind M n H n , d ∞ ​ ( π − ⊗ ψ n , d ) . \Gamma:\pi|_{M_{n}}\hookrightarrow(\Pi|_{M_{n}})^{\infty}\hookrightarrow{}^{\infty}{\mathrm{Ind}}_{H_{n,d}}^{M_{n}}(\pi^{-}\otimes\psi_{n,d}). 
+
+ On the other hand, by Frobenius reciprocity, 
+
+ Hom M n ⁡ ( π | M n , Ind M n H n , d ∞ ​ ( π − ⊗ ψ n , d ) ) ≃ Hom H n , d ⁡ ( π , π − ⊗ ψ n , d ) . \Hom_{M_{n}}(\pi|_{M_{n}},{}^{\infty}{\mathrm{Ind}}_{H_{n,d}}^{M_{n}}(\pi^{-}\otimes\psi_{n,d}))\simeq\Hom_{H_{n,d}}(\pi,\pi^{-}\otimes\psi_{n,d}). 
+
+ Since π − \pi^{-} is irreducible, Γ \Gamma corresponds to some scalar multiple of natural projection. Consequently, the injectivity of Γ \Gamma demonstrates that π \pi is homogeneous. This yields the following corollary. 
+
+ Corollary 3.31 . 
+
+ Let π \pi be an irreducible unitary representation of GL n \mathrm{GL}_{n} . Then π | M n \pi|_{M_{n}} has a unique irreducible submodule I d − 1 ​ ( D d ​ ( π ) ) I^{d-1}(D^{d}(\pi)) , where d d is the depth of π \pi . In particular, π | M n \pi|_{M_{n}} is indecomposable. 
+
+ 3.5.2. Irreducible generic representation 
+
+ We begin with a lemma that locates the irreducible generic representations in dominant principal series. 
+
+ Lemma 3.32 (Theorem 6.2, [ Vog78 ] ) . 
+
+ Each dominant principal series of GL n \mathrm{GL}_{n} has a unique irreducible submodule, which is generic. Conversely, every irreducible generic representation arises as the unique irreducible submodule of some dominant principal series. 
+
+ By the above lemma, it suffices to prove that dominant principal series is homogeneous. 
+
+ Theorem 3.33 . 
+
+ Let π = χ 1 × ⋯ × χ n \pi=\chi_{1}\times\dots\times\chi_{n} be a principal series such that 
+
+ χ i | det | 𝕂 ( det ) r 1 ( det ¯ ) r 2 ≠ χ j \chi_{i}|\det|_{\mathbb{K}}(\det)^{r_{1}}(\overline{\det})^{r_{2}}\neq\chi_{j} 
+
+ for any i < j i<j and any non-negative integer r 1 , r 2 r_{1},r_{2} , then π \pi is homogeneous. 
+
+ We introduce a lemma that will be used in the proof of Theorem  3.33 . 
+
+ Lemma 3.34 . 
+
+ Let τ \tau be a Casselman-Wallach representation of GL n − s \mathrm{GL}_{n-s} , and let σ ∈ 𝒮 ​ m ​ o ​ d M s \sigma\in\mathcal{S}mod_{M_{s}} which admits a BZ-filtration. Suppose ω \omega is a non-zero M n M_{n} -subrepresentation of τ ​ × ¯ ​ σ \tau\bar{\times}\sigma , then Ψ ⁡ ( ω ) ≠ 0 \Psi(\omega)\neq 0 . 
+
+ Proof. 
+
+ By the assumption and argument in  [ WZ25 , section 3] , we know that τ ​ × ¯ ​ σ \tau\bar{\times}\sigma admits a BZ-filtration. Consequently, ω \omega also admits a BZ-filtration, and in particular, 𝒮 ⁡ ( V n ^ ∖ { 0 } ) ⋅ ω = 0 \mathcal{S}(\widehat{V_{n}}\setminus\{0\})\cdot\omega=0 if Ψ ⁡ ( ω ) = 0 \Psi(\omega)=0 . Note that τ ​ × ¯ ​ σ \tau\bar{\times}\sigma is a subspace of 𝒞 ∞ ​ ( M n , τ ⊠ σ ) \mathcal{C}^{\infty}(M_{n},\tau\boxtimes\sigma) consisting of functions whose restriction to V n ∩ U n − s , s V_{n}\cap U_{n-s,s} are Schwartz functions. Let f ∈ ω f\in\omega such that f ⁡ ( e ) ≠ 0 f(e)\neq 0 . We write 
+
+ V n = ( V n ∩ U n − s , s ) ⊕ ( V n ∩ M s ) ≃ V n − s ⊕ V s v ⁡ ( v 1 , v 2 ) V_{n}=(V_{n}\cap U_{n-s,s})\oplus(V_{n}\cap M_{s})\simeq V_{n-s}\oplus V_{s}\quad v(v_{1},v_{2}) 
+
+ and 
+
+ V n ^ ≃ V n − s ^ ⊕ V s ^ ϕ ⁡ ( ϕ 1 , ϕ 2 ) . \widehat{V_{n}}\simeq\widehat{V_{n-s}}\oplus\widehat{V_{s}}\quad\phi(\phi_{1},\phi_{2}). 
+
+ Let g 2 ∈ 𝒮 ⁡ ( V s ^ ) g_{2}\in\mathcal{S}(\widehat{V_{s}}) such that g 2 ⋅ f ⁡ ( e ) ≠ 0 g_{2}\cdot f(e)\neq 0 . Let F F be the non-zero Schwartz section on V n − s V_{n-s} defined by F ⁡ ( v 1 ) := g 2 ⋅ f ⁡ ( v 1 ) F(v_{1}):=g_{2}\cdot f(v_{1}) . Hence F ^ ≠ 0 \widehat{F}\neq 0 , and in particular, there is some ϕ 1 ≠ 0 \phi_{1}\neq 0 such that F ^ ​ ( ϕ 1 ) ≠ 0 \widehat{F}(\phi_{1})\neq 0 . Let ℓ \ell be a continuous real functional on τ ⊠ σ \tau\boxtimes\sigma such that ℓ ​ ( F ^ ​ ( ϕ 1 ) ) > 0 \ell(\widehat{F}(\phi_{1}))>0 . Consider an open neighborhood 𝒰 \mathscr{U} of ϕ 1 \phi_{1} and a positive Schwartz function g 1 g_{1} supported on 𝒰 \mathscr{U} such that 0 ∉ 𝒰 0\notin\mathscr{U} and ℓ ​ ( F ^ ​ ( 𝒰 ) ) ⊂ ℝ > 0 \ell(\widehat{F}(\mathscr{U}))\subset\mathbb{R}_{>0} . Then for 
+
+ g ⁡ ( ϕ 1 , ϕ 2 ) := g 1 ​ ( ϕ 1 ) ⋅ g 2 ​ ( ϕ 2 ) ∈ 𝒮 ⁡ ( V n ^ ∖ { 0 } ) g(\phi_{1},\phi_{2}):=g_{1}(\phi_{1})\cdot g_{2}(\phi_{2})\in\mathcal{S}(\widehat{V_{n}}\setminus\{0\}) 
+
+ ,
+we have 
+
+ ( g ⋅ f ) ​ ( e ) = ∫ V n − s ^ g 1 ​ ( ϕ 1 ) ​ F ^ ​ ( ϕ 1 ) ​ d ​ ϕ 1 ≠ 0 . (g\cdot f)(e)=\int_{\widehat{V_{n-s}}}g_{1}(\phi_{1})\widehat{F}(\phi_{1})d\phi_{1}\neq 0. 
+
+ This leads to a contradiction.
+∎ 
+
+ We are now ready to prove Theorem  3.33 . 
+
+ Proof of Theorem  3.33 . 
+
+ We prove by induction on n n . When n = 1 n=1 , the statement is trivial. We proceed to prove the statement assuming n − 1 n-1 holds. Suppose ω \omega is a non-zero M n M_{n} -submodule of π | M n \pi|_{M_{n}} with depth ⁡ ( ω ) = d < n \mathrm{depth}(\omega)=d<n . Write π \pi as χ 1 × τ \chi_{1}\times\tau , where τ = χ 2 × ⋯ × χ n \tau=\chi_{2}\times\dots\times\chi_{n} . Then the M n M_{n} -action on P 1 , n − 1 \ GL n P_{1,n-1}\backslash\mathrm{GL}_{n} gives rise to 
+
+ 0 ⟶ π o ⟶ π | M n ⟶ π c ⟶ 0 . 0\longrightarrow\pi_{o}\longrightarrow\pi|_{M_{n}}\longrightarrow\pi_{c}\longrightarrow 0. 
+
+ Considering ω ∩ π o \omega\cap\pi_{o} and the image of ω \omega in π c \pi_{c} , it suffices to deal with following two cases. 
+
+ • 
+
+ Case 1. ω \omega is a submodule of π o ≃ τ ​ × ¯ ​ 1 \pi_{o}\simeq\tau\bar{\times}1 , where 1 1 is the trivial representation of the trivial group. By Lemma  3.34 , we know that Ψ ⁡ ( ω ) \Psi(\omega) , which is a submodule of Ψ ⁡ ( π o ) ≃ τ | M n − 1 \Psi(\pi_{o})\simeq\tau|_{M_{n-1}} , is non-zero. Consequently, it contradicts to the induction hypothesis on n n . 
+
+ • 
+
+ Case 2. ω \omega is a submodule of π c \pi_{c} . Let 
+
+ π ¯ := | det | 𝕂 − 1 π ∨ = ( | det | 𝕂 χ 1 ) − 1 × ⋯ × ( | det | 𝕂 χ n ) − 1 . \overline{\pi}:=|\det|_{\mathbb{K}}^{-1}\pi^{\vee}=(|\det|_{\mathbb{K}}\chi_{1})^{-1}\times\dots\times(|\det|_{\mathbb{K}}\chi_{n})^{-1}. 
+
+ Then there is a non-generate bilinear pairing with respect to ω \omega between ω \omega and π ¯ | M n \overline{\pi}|_{M_{n}} . By Proposition  3.21 , there is a non-generate bilinear pairing with respect to D d ​ ( ω ) D^{d}(\omega) between D d ​ ( ω ) D^{d}(\omega) and D d ​ ( π ¯ | M n ) D^{d}(\overline{\pi}|_{M_{n}}) . By explcit computation in  [ WZ25 , Theorem 3.12] , we know that D d ​ ( ω ) D^{d}(\omega) has a filtration of GL n − d \mathrm{GL}_{n-d} -representation, whose successive quotients has form 
+
+ (3.5) 
+
+ ( | det | 𝕂 1 / 2 ( det ) r 1 ( det ¯ ) r 2 χ 1 ) × γ \left(|\det|_{\mathbb{K}}^{1/2}(\det)^{r_{1}}(\overline{\det})^{r_{2}}\chi_{1}\right)\times\gamma 
+
+ for some non-negative integer r 1 , r 2 r_{1},r_{2} and some γ ∈ CW GL n − d − 1 \gamma\in\mathrm{CW}_{\mathrm{GL}_{n-d-1}} . On the other hand, we know that D d ​ ( π ¯ | M n ) D^{d}(\overline{\pi}|_{M_{n}}) has a filtration of GL n − d \mathrm{GL}_{n-d} -representation, whose successive quotients has form 
+
+ (3.6) 
+
+ λ 1 × ⋯ × λ n − d , \lambda_{1}\times\dots\times\lambda_{n-d}, 
+
+ where for each i i , λ i ≃ χ j − 1 | det | 𝕂 − 1 / 2 ( det ) k 1 ( det ¯ ) k 2 \lambda_{i}\simeq\chi^{-1}_{j}|\det|_{\mathbb{K}}^{-1/2}(\det)^{k_{1}}(\overline{\det})^{k_{2}} for some j j and some non-negative integer k 1 , k 2 k_{1},k_{2} . Consequently, by comparing infinitesimal characters, we observe that there is no non-generate pairing between any irreducible component in ( 3.5 ) and irreducible component in ( 3.6 ) , which leads to a contradiction. 
+
+ ∎ 
+
+ Corollary 3.35 . 
+
+ Let π \pi be an irreducible generic representation of GL n \mathrm{GL}_{n} . Then π | M n \pi|_{M_{n}} contains the Gelfand-Grev representation I n − 1 ​ ( ℂ ) I^{n-1}(\mathbb{C}) as the unique irreducible submodule. In particular, π | M n \pi|_{M_{n}} is indecomposable. 
+
+ The Gelfand-Kazhdan conjecture in  [ GK72 ] also follows from the theorem. 
+
+ Corollary 3.36 . 
+
+ Let π \pi be an irreducible generic representation of GL n \mathrm{GL}_{n} . Then there is a unique Kirillov model of π \pi . 
+
+ For general irreducible representations, we propose the following conjecture. 
+
+ Conjecture 3.37 . 
+
+ Let π \pi be an irreducible representation of GL n \mathrm{GL}_{n} . Then π \pi is homogeneous and π | M n \pi|_{M_{n}} is indecomposable. 
+
+ 3.6. A counter-example 
+
+ In this subsection, we exhibit an example of π ∈ 𝒮 ​ m ​ o ​ d M n \pi\in\mathcal{S}mod_{M_{n}} such that the exact sequence in Theorem  3.3 does not hold. In [ CWYZ26 ] , we conjecture that the exact sequence should hold under nuclear assumptions and provide some evidence. Here, we also show that the counter-example is not nuclear, which provides further evidence. We first recall a well-known result on irreducibility. 
+
+ Lemma 3.38 . 
+
+ Let G G be a Lie group. If E E is an irreducible unitary Hilbert representation of G G , then its smooth vector E ∞ E^{\infty} equipped with the topology defined in ( 1.3 ) is irreducible as well. 
+
+ Proof. 
+
+ Let V V be a non-zero closed sub-representation of E ∞ E^{\infty} . Note that V V is dense in E E since E E is irreducible. Since the action map a : 𝒞 c ∞ ​ ( G ) ⊗ E ∞ ⟶ E ∞ a:\mathcal{C}^{\infty}_{c}(G)\otimes E^{\infty}\longrightarrow E^{\infty} is surjective, it suffices to show that for any f ∈ 𝒞 c ∞ ​ ( G ) f\in\mathcal{C}^{\infty}_{c}(G) and e ∈ E ∞ e\in E^{\infty} , there exists a sequence of elements { v n } n = 1 ∞ ⊂ V \{v_{n}\}_{n=1}^{\infty}\subset V converging to a ⁡ ( f ⊗ e ) a(f\otimes e) . 
+
+ Let { w n } n = 1 ∞ \{w_{n}\}_{n=1}^{\infty} be a sequence of elements in V V which converges to e e in E E . Then for any X ∈ U ⁡ ( 𝔤 ) X\in\mathrm{U}(\mathfrak{g}) , 
+
+ ∥ X ⁡ ( a ⁡ ( f ⊗ w n ) − a ⁡ ( f ⊗ e ) ) ∥ ≤ ∥ X ⁡ ( f ) ∥ L 1 ⋅ ∥ w n − e ∥ . \lVert X(a(f\otimes w_{n})-a(f\otimes e))\rVert\leq\lVert X(f)\rVert_{L^{1}}\cdot\lVert w_{n}-e\rVert. 
+
+ Hence, v n = a ⁡ ( f ⊗ w n ) v_{n}=a(f\otimes w_{n}) is a sequence we want.
+∎ 
+
+ Let E = Ind V 2 M 2 ​ ( ψ ) E={\mathrm{Ind}}_{V_{2}}^{M_{2}}(\psi) be the L 2 L^{2} -induction of the unitary character ψ \psi . By Mackey induction theory, it is an irreducible Hilbert representation of M 2 M_{2} . Hence, its smooth vector E ∞ E^{\infty} equipped with the topology defined in ( 1.3 ) is an irreducible representation in 𝒮 ​ m ​ o ​ d M 2 \mathcal{S}mod_{M_{2}} . 
+
+ We realize Ind V 2 M 2 ​ ( ψ ) {\mathrm{Ind}}_{V_{2}}^{M_{2}}(\psi) as L 2 L^{2} -functions on 
+
+ ℝ × ≃ { ( x 0 0 1 ) ∣ x ∈ ℝ × } , \mathbb{R}^{\times}\simeq\left\{\begin{pmatrix}x&0\\
+0&1\\
+\end{pmatrix}\mid x\in\mathbb{R}^{\times}\right\}, 
+
+ whose right invariant measure is d ​ μ = d ​ x | x | d\mu=\frac{dx}{|x|} . Let 𝒟 \mathcal{D} be the subalgebra of the Nash differential operators on ℝ × \mathbb{R}^{\times} generated by x ​ d d ​ x x\frac{d}{dx} and polynomial functions ℂ ⁡ [ x ] \mathbb{C}[x] . Then 
+
+ E ∞ = { f ∈ 𝒞 ∞ ( ℝ × ) ∣ D f ∈ L 2 ( ℝ × , d μ ) , ∀ D ∈ 𝒟 } . E^{\infty}=\{f\in\mathcal{C}^{\infty}(\mathbb{R}^{\times})\mid Df\in L^{2}(\mathbb{R}^{\times},d\mu),\forall D\in\mathcal{D}\}. 
+
+ Now, we show that 𝒮 ​ Ind V 2 M 2 ​ ( ψ ) ⊊ E ∞ ⊊ 𝒪 ​ Ind V 2 M 2 ​ ( ψ ) \mathcal{S}\mathrm{Ind}_{V_{2}}^{M_{2}}(\psi)\subsetneq E^{\infty}\subsetneq\mathcal{O}{\mathrm{Ind}}_{V_{2}}^{M_{2}}(\psi) . 
+
+ (1) 
+
+ Let ρ ∈ 𝒞 ∞ ​ ( ℝ ) \rho\in\mathcal{C}^{\infty}(\mathbb{R}) be a cutoff function such that supp ⁡ ( ρ ) ⊂ [ − 2 , 2 ] \supp(\rho)\subset[-2,2] and ρ = 1 \rho=1 on [ − 1 , 1 ] [-1,1] . Then ρ ​ x ∈ E ∞ \rho x\in E^{\infty} but ρ ​ x ∉ 𝒮 ⁡ ( ℝ × ) \rho x\notin\mathcal{S}(\mathbb{R}^{\times}) . 
+
+ (2) 
+
+ By the definition of tempered functions, it suffices to show that for any f ∈ E ∞ f\in E^{\infty} and any positive integer n n , there exists some positive integer N N such that 
+
+ | x N ​ d n d ​ x n ​ ( f ) | ​  is bounded. |x^{N}\frac{d^{n}}{dx^{n}}(f)|\text{ is bounded.} 
+
+ Since x ​ d d ​ x ​ ( f ) ∈ V ∞ x\frac{d}{dx}(f)\in V^{\infty} , it suffices to prove when n = 0 n=0 . We observe that 
+
+ d d ​ x ​ ( ( x m ​ f ) 2 ) = 2 ​ m ​ ( x m ​ f ) ​ ( x m − 1 ​ f ) + 2 ​ ( x m ​ f ) ​ ( x m ​ d d ​ x ​ f ) \frac{d}{dx}((x^{m}f)^{2})=2m(x^{m}f)(x^{m-1}f)+2(x^{m}f)(x^{m}\frac{d}{dx}f) 
+
+ , and hence when m ≥ 1 m\geq 1 
+
+ | d d ​ x ​ ( ( x m ​ f ) 2 ) | L 1 ≤ 2 ​ m ​ | x m ​ f | L 2 ⋅ | x m − 1 ​ f | L 2 + 2 ​ | x m ​ f | L 2 ⋅ | x m ​ d d ​ x ​ ( f ) | L 2 < + ∞ . \bigg|\frac{d}{dx}((x^{m}f)^{2})\bigg|_{L^{1}}\leq 2m|x^{m}f|_{L^{2}}\cdot|x^{m-1}f|_{L^{2}}+2|x^{m}f|_{L^{2}}\cdot|x^{m}\frac{d}{dx}(f)|_{L^{2}}<+\infty. 
+
+ Here, the norm is with respect to the measure d ​ x dx . Since | d d ​ x ​ ( ( x m ​ f ) 2 ) | L 1 \big|\frac{d}{dx}((x^{m}f)^{2})\big|_{L^{1}} is larger than the total variation of ( x m ​ f ) 2 (x^{m}f)^{2} , which implies that | x m ​ f | |x^{m}f| is bounded. 
+
+ Moreover, it is not hard to see that the restriction map in x = 1 x=1 induces 
+
+ Ψ ⁡ ( E ∞ ) ≃ E ∞ / 𝔪 ψ ⋅ E ∞ ≃ ℂ , \Psi(E^{\infty})\simeq E^{\infty}/\mathfrak{m}_{\psi}\cdot E^{\infty}\simeq\mathbb{C}, 
+
+ where 𝔪 ψ \mathfrak{m}_{\psi} is the maximal ideal in 𝒮 ⁡ ( ℝ × ) \mathcal{S}(\mathbb{R}^{\times}) consisting of functions that is zero at x = 1 x=1 . On the other hand,
+ ⋂ k 𝔳 2 k ​ E ∞ ¯ = E ∞ \bigcap_{k}\overline{\mathfrak{v}_{2}^{k}E^{\infty}}=E^{\infty} since 𝔳 2 k ​ E ∞ ⊃ 𝒮 ​ Ind V 2 M 2 ​ ( ψ ) \mathfrak{v}_{2}^{k}E^{\infty}\supset\mathcal{S}\mathrm{Ind}_{V_{2}}^{M_{2}}(\psi) for any integer k k . Consequently, the exact sequence in theorem  3.3 fails in this case. This example also shows that for a fixed open L L -orbit 𝒪 ⊂ N ^ \mathcal{O}\subset\widehat{N} , 𝒮 ⁡ ( 𝒪 ) ⋅ π \mathcal{S}(\mathcal{O})\cdot\pi is not closed for arbitrary π ∈ 𝒮 ​ m ​ o ​ d P \pi\in\mathcal{S}mod_{P} . 
+
+ The failure of the nuclear property is localized in a neighborhood of 0 0 . For simplicity, we only consider ℝ > 0 \mathbb{R}_{>0} and identify the space with 
+
+ { f ∈ L 2 ( ℝ , d t ) ∣ ( d d ​ t ) k ( e m ​ t f ) ∈ L 2 , ∀ k , m ∈ ℤ ≥ 0 } \{f\in L^{2}(\mathbb{R},dt)\mid(\frac{d}{dt})^{k}(e^{mt}f)\in L^{2},\forall k,m\in\mathbb{Z}_{\geq 0}\} 
+
+ via the exponential map. Around t − ∞ t-\infty , the topology is determined by semi-norms p k ​ ( f ) := ∑ i = 0 k | ( d d ​ t ) i ​ f | L 2 p_{k}(f):=\sum_{i=0}^{k}|(\frac{d}{dt})^{i}f|_{L^{2}} , which is essentially the topology of infinite-order Sobolev space, see Example  2.5 . Then the claim follows from the lemma. 
+
+ Lemma 3.39 . 
+
+ Let E = H ∞ ​ ( ℝ ) E=H_{\infty}(\mathbb{R}) be the infinite-order Sobolev space on ℝ \mathbb{R} . Then the completion of E E with respect to p k p_{k} is H k ​ ( ℝ ) H_{k}(\mathbb{R}) . Moreover, for any k < s k<s , the continuous inclusion H s ↪ H k H_{s}\hookrightarrow H_{k} is not compact, and therefore not nuclear. 
+
+ Proof. 
+
+ We construct a uniformly bounded sequence in H s H_{s} that does not have a convergent subsequence in H k H_{k} . Let f ≠ 0 ∈ 𝒞 c ∞ ​ ( ℝ ) f\neq 0\in\mathcal{C}_{c}^{\infty}(\mathbb{R}) whose support is on [ − 1 2 , 1 2 ] [-\frac{1}{2},\frac{1}{2}] . Let f n ​ ( x ) = f ⁡ ( x + n ) f_{n}(x)=f(x+n) . Then { f n } \{f_{n}\} is a sequence we want.
+∎ 
+
+ 4. Category ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) 
+
+ In this section, P P is a standard parabolic subgroup whose unipotent radical N N is not assumed to be abelian . In the following sections, if the parabolic subgroup is clear, we will omit N N from the subscript of the Casselman-Jacquet functor for simplicity. We define a category ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) which is an algebraic analogy of the category 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} introduced in  [ WZ25 ] . We will show that this category is equivalent to the category 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} through a certain globalization functor. 
+
+ We first recall some notation in  [ WZ25 ] . For a ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -module τ \tau , we define the generalized 𝔷 L \mathfrak{z}_{L} -weight subspace of weight α ∈ 𝔷 L ∗ \alpha\in\mathfrak{z}_{L}^{*} by 
+
+ τ α := { v ∈ τ ∣ ( X − α ( X ) ) k v = 0  for some  k ∈ ℤ > 0 , ∀ X ∈ 𝔷 L } . \tau_{\alpha}:=\{v\in\tau\mid(X-\alpha(X))^{k}v=0\ \text{ for some }k\in\mathbb{Z}_{>0},\forall X\in\mathfrak{z}_{L}\}. 
+
+ Moreover, let wt ⁡ ( τ ) \mathrm{wt}(\tau) denote the set of generalized 𝔷 L \mathfrak{z}_{L} -weights of τ \tau such that the weight space is non-zero. The set of 𝔷 L \mathfrak{z}_{L} -weights in U ⁡ ( 𝔫 ) \mathrm{U}(\mathfrak{n}) is denoted by Ω \Omega . We define a partial order on 𝔷 L ∗ \mathfrak{z}_{L}^{*} as follows: 
+
+ (4.1) 
+
+ α ≤ κ  if and only if  κ − α ∈ Ω . \alpha\leq\kappa\quad\text{ if and only if }\quad\kappa-\alpha\in\Omega. 
+
+ Definition 4.1 . 
+
+ A ( 𝔤 , K L ) (\mathfrak{g},K_{L}) -module is a vector space equipped with compatible U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) -action and K L K_{L} -action. Let ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) be the category of ( 𝔤 , K L ) (\mathfrak{g},K_{L}) -modules V V such that 
+
+ (1) 
+
+ V / 𝔫 ​ V V/\mathfrak{n}V is a Harish-Chandra module of ( 𝔩 , K L ) (\mathfrak{l},K_{L}) . 
+
+ (2) 
+
+ The U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) -action is 𝔫 \mathfrak{n} -complete. That is, the canonical map 
+
+ V ⟶ lim ← k ⁡ V / 𝔫 k ​ V V\longrightarrow\varprojlim_{k}\ V/\mathfrak{n}^{k}V 
+
+ is an isomorphism. Morphisms in this category are U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) and K L K_{L} -equivariant linear maps. 
+
+ Assume that V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . Let V [ 𝔷 L ] V^{[\mathfrak{z}_{L}]} be the submodule of V V consisting of 𝔷 L \mathfrak{z}_{L} -finite vectors. Then 𝔫 ¯ \overline{\mathfrak{n}} -action on V [ 𝔷 L ] = ⊕ κ ∈ 𝔷 L ∗ V κ V^{[\mathfrak{z}_{L}]}=\oplus_{\kappa\in\mathfrak{z}_{L}^{*}}V_{\kappa} is 𝔫 ¯ \overline{\mathfrak{n}} -locally finite. For every k k and every κ ∈ 𝔷 L ∗ \kappa\in\mathfrak{z}_{L}^{*} , we have a natural projection map V / 𝔫 k ​ V ⟶ ( V / 𝔫 k ​ V ) κ V/\mathfrak{n}^{k}V\longrightarrow(V/\mathfrak{n}^{k}V)_{\kappa} since V / 𝔫 k ​ V V/\mathfrak{n}^{k}V is a Harish-Chandra module. By condition (2) of the definition, this defines a ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -equivariant projection map 
+
+ p ​ r κ : V ⟶ V κ ​  for all  ​ κ ∈ 𝔷 L ∗ . pr_{\kappa}:V\longrightarrow V_{\kappa}\text{ for all }\kappa\in\mathfrak{z}_{L}^{*}. 
+
+ Moreover, the projection map gives the isomorphism 
+
+ V ≃ ∏ κ ∈ 𝔷 L ∗ V κ ≃ lim ← S ⊂ 𝔷 L ∗ ​  finite ⁡ ⨁ κ ∈ S V κ . V\simeq\prod_{\kappa\in\mathfrak{z}_{L}^{*}}V_{\kappa}\simeq\varprojlim_{S\subset\mathfrak{z}_{L}^{*}\text{ finite}}\bigoplus_{\kappa\in S}V_{\kappa}. 
+
+ For a fixed κ ∈ 𝔷 L ∗ \kappa\in\mathfrak{z}_{L}^{*} , we have the decomposition 
+
+ V ≃ V κ ​ ⨁ ( ∏ α ≠ κ V α ) , v ⁡ ( v κ , v ≠ κ ) . V\simeq V_{\kappa}\bigoplus(\prod_{\alpha\neq\kappa}V_{\alpha}),\quad v(v_{\kappa},v_{\neq\kappa}). 
+
+ We first study the action of 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) on objects of ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) . Recall that the natural projection of 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) to U ⁡ ( 𝔭 ) \mathrm{U}(\mathfrak{p}) under 
+
+ (4.2) 
+
+ U ⁡ ( 𝔤 ) ≃ U ⁡ ( 𝔭 ) ⊕ U ⁡ ( 𝔤 ) ​ 𝔫 ¯ X ⁡ ( X 𝔭 , X 𝔫 ¯ ) \mathrm{U}(\mathfrak{g})\simeq\mathrm{U}(\mathfrak{p})\oplus\mathrm{U}(\mathfrak{g})\overline{\mathfrak{n}}\qquad X(X_{\mathfrak{p}},X_{\overline{\mathfrak{n}}}) 
+
+ is injective with the image contained in 𝒵 ⁡ ( 𝔩 ) \mathcal{Z}(\mathfrak{l}) . We introduce the notion of 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) -finite following  [ Wal92 ] . 
+
+ Definition 4.2 . 
+
+ A ( 𝔤 , K L ) (\mathfrak{g},K_{L}) -module M M is called 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) -finite if there exists an ideal I ⊂ 𝒵 ⁡ ( 𝔤 ) I\subset\mathcal{Z}(\mathfrak{g}) of finite codimension which annihilates M M . 
+
+ We need the following lemma to prove that objects in ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) are 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) -finite. 
+
+ Lemma 4.3 . 
+
+ Let V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) , and let M M be an irreducible ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -submodule. Suppose that there exists a positive integer k k such 𝔫 ¯ k ​ M = 0 \overline{\mathfrak{n}}^{k}M=0 , then there exist finitely many algebra homomorphisms α 1 , … , α s : 𝒵 ⁡ ( 𝔤 ) ⟶ ℂ \alpha_{1},\dots,\alpha_{s}:\mathcal{Z}(\mathfrak{g})\longrightarrow\mathbb{C} such that 
+
+ ( z − α 1 ( z ) ) ⋯ ( z − α s ( z ) ) m = 0 , ∀ m ∈ M  and  z ∈ 𝒵 ( 𝔤 ) . (z-\alpha_{1}(z))\cdots(z-\alpha_{s}(z))m=0,\forall m\in M\text{ and }z\in\mathcal{Z}(\mathfrak{g}). 
+
+ Proof. 
+
+ Let α : 𝒵 ⁡ ( 𝔩 ) ⟶ ℂ \alpha:\mathcal{Z}(\mathfrak{l})\longrightarrow\mathbb{C} be the infinitesimal character of M M . We also regard it as an algebra homomorphism 
+
+ 𝒵 ⁡ ( 𝔤 ) ⟶ 𝒵 ⁡ ( 𝔩 ) ⟶ ℂ \mathcal{Z}(\mathfrak{g})\longrightarrow\mathcal{Z}(\mathfrak{l})\longrightarrow\mathbb{C} 
+
+ by isomorphism  4.2 . We prove the statement by induction on k k .
+When k = 1 k=1 , we have 
+
+ ( z − α ⁡ ( z ) ) ​ m = ( z 𝔭 − α ⁡ ( z 𝔭 ) ) ​ m = 0 . (z-\alpha(z))m=(z_{\mathfrak{p}}-\alpha(z_{\mathfrak{p}}))m=0. 
+
+ Suppose that the statement holds for k k , we proceed to prove the statement assuming that 𝔫 ¯ k + 1 ​ M = 0 \overline{\mathfrak{n}}^{k+1}M=0 . 
+
+ Since 𝔫 ¯ ​ M \overline{\mathfrak{n}}M is a Harish-Chandra module, by induction hypothesis, there exists 
+
+ P ⁡ ( z ) = ∏ i = 1 s ( z − α i ​ ( z ) ) , P(z)=\prod_{i=1}^{s}(z-\alpha_{i}(z)), 
+
+ where α i \alpha_{i} is an algebra homomorphism 𝒵 ⁡ ( 𝔤 ) ​ ℂ \mathcal{Z}(\mathfrak{g})\mathbb{C} such that P ⁡ ( z ) ​ x = 0 P(z)x=0 for ∀ x ∈ 𝔫 ¯ ​ M \forall x\in\overline{\mathfrak{n}}M . Then 
+
+ P ​ ( z ) ​ ( z − α ​ ( z ) ) ​ m = P ⁡ ( z ) ​ ( z 𝔭 − α ⁡ ( z 𝔭 ) ) ​ m + ∑ j = 1 t P ⁡ ( z ) ​ X j ​ Y j ​ m = ∑ j = 1 t X j ​ P ​ ( z ) ​ ( Y j ​ m ) = 0 \begin{split}P(z)(z-\alpha(z))m&=P(z)(z_{\mathfrak{p}}-\alpha(z_{\mathfrak{p}}))m+\sum_{j=1}^{t}P(z)X_{j}Y_{j}m\\
+&=\sum_{j=1}^{t}X_{j}P(z)(Y_{j}m)=0\end{split} 
+
+ for ∀ m ∈ M \forall m\in M , where Y j ∈ 𝔫 ¯ Y_{j}\in\overline{\mathfrak{n}} and ∑ j = 1 t X j ​ Y j = z 𝔫 ¯ \sum_{j=1}^{t}X_{j}Y_{j}=z_{\overline{\mathfrak{n}}} .
+∎ 
+
+ We list some basic properties of the objects in ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) . 
+
+ Lemma 4.4 . 
+
+ Let V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . Then: 
+
+ (1) 
+
+ V [ 𝔷 L ] V^{[\mathfrak{z}_{L}]} is U ⁡ ( 𝔭 ) \mathrm{U}(\mathfrak{p}) -finitely generated. And the action of K L K_{L} on V [ 𝔷 L ] V^{[\mathfrak{z}_{L}]} is locally finite. 
+
+ (2) 
+
+ V V is 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) -finite. 
+
+ (3) 
+
+ Let M M be a submodule of V V . Then the subobject generated by M M is 
+
+ M ¯ := lim ← S ⊂ 𝔷 L ∗ ​  finit ⁡ ⨁ κ ∈ S p ​ r κ ​ ( M ) . \overline{M}:=\varprojlim_{S\subset\mathfrak{z}_{L}^{*}\text{ finit}}\bigoplus_{\kappa\in S}pr_{\kappa}(M). 
+
+ Proof. 
+
+ (1) 
+
+ Since V / 𝔫 ​ V V/\mathfrak{n}V is a Harish-Chandra module, there exists a sufficiently large k k such that wt ⁡ ( V / 𝔫 ​ V ) ∩ wt ⁡ ( 𝔫 k ​ V / 𝔫 k + ℓ ​ V ) = ∅ \mathrm{wt}(V/\mathfrak{n}V)\cap\mathrm{wt}(\mathfrak{n}^{k}V/\mathfrak{n}^{k+\ell}V)=\emptyset for any positive integer ℓ \ell . In other words, V κ V_{\kappa} is a Harish-Chandra module for any κ ∈ 𝔷 L ∗ \kappa\in\mathfrak{z}_{L}^{*} . Hence, V [ 𝔷 L ] V^{[\mathfrak{z}_{L}]} is generated by the finitely U ⁡ ( 𝔩 ) \mathrm{U}(\mathfrak{l}) -generated module 
+
+ ⨁ κ ∈ wt ⁡ ( V / 𝔫 ​ V ) V κ \bigoplus_{\kappa\in\mathrm{wt}(V/\mathfrak{n}V)}V_{\kappa} 
+
+ under U ⁡ ( 𝔫 ) \mathrm{U}(\mathfrak{n}) -action. Moreover, by the condition (2) in the definition, V [ 𝔷 L ] = ⊕ κ ∈ 𝔷 L ∗ V κ V^{[\mathfrak{z}_{L}]}=\oplus_{\kappa\in\mathfrak{z}_{L}^{*}}V_{\kappa} . Therefore, it is K L K_{L} -locally finite. 
+
+ (2) 
+
+ To prove that V V is 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) -finite, it suffices to prove that V [ 𝔷 L ] V^{[\mathfrak{z}_{L}]} is 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) -finite. By (1) of Lemma  4.4 , we can find a submodule M M which is a Harish-Chandra ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -module and generates V [ 𝔷 L ] V^{[\mathfrak{z}_{L}]} under U ⁡ ( 𝔫 ) \mathrm{U}(\mathfrak{n}) -action. Moreover, there exists some positive integer k k such that 𝔫 ¯ k ​ M = 0 \overline{\mathfrak{n}}^{k}M=0 since V [ 𝔷 L ] V^{[\mathfrak{z}_{L}]} is 𝔫 ¯ \overline{\mathfrak{n}} -locally finite. Consequently, the result follows from Lemma  4.3 . 
+
+ (3) 
+
+ It is not hard to see that M ¯ \overline{M} is a ( 𝔤 , K L ) (\mathfrak{g},K_{L}) -module. Hence, it suffices to show that M ¯ ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) \overline{M}\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . We first claim that 
+
+ M ¯ α ⟶ ( M ¯ / 𝔫 ​ M ¯ ) α \overline{M}_{\alpha}\longrightarrow(\overline{M}/\mathfrak{n}\overline{M})_{\alpha} 
+
+ is surjective for any α ∈ 𝔷 L ∗ \alpha\in\mathfrak{z}_{L}^{*} . Let x ∈ M ¯ x\in\overline{M} such that x ¯ \overline{x} , the image of x x in M ¯ / 𝔫 ​ M ¯ \overline{M}/\mathfrak{n}\overline{M} , has generalized 𝔷 L \mathfrak{z}_{L} -weight α \alpha . Then there exists some positive integer k k such that 
+
+ ( z − α ⁡ ( z ) ) k ​ x ≠ α = ( z − α ⁡ ( z ) ) k ​ ( x − x α ) ∈ 𝔫 ​ M ¯ ​  for  ​ ∀ z ∈ 𝔷 L . (z-\alpha(z))^{k}x_{\neq\alpha}=(z-\alpha(z))^{k}(x-x_{\alpha})\in\mathfrak{n}\overline{M}\text{ for }\forall z\in\mathfrak{z}_{L}. 
+
+ Since there exists some z ∈ 𝔷 L z\in\mathfrak{z}_{L} such that the action of ( z − α ⁡ ( z ) ) k (z-\alpha(z))^{k} on ∏ κ ≠ α p ​ r κ ​ ( M ) \prod_{\kappa\neq\alpha}pr_{\kappa}(M) is invertible, we have 
+
+ x ≠ α ∈ 𝔫 ​ M ¯ . x_{\neq\alpha}\in\mathfrak{n}\overline{M}. 
+
+ Thus, the claim follows. 
+
+ Note that M ¯ \overline{M} is 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) -finite by (2). Hence, M ¯ / 𝔫 ​ M ¯ \overline{M}/\mathfrak{n}\overline{M} is 𝒵 ⁡ ( 𝔩 ) \mathcal{Z}(\mathfrak{l}) -finite. In particular, it is 𝔷 L \mathfrak{z}_{L} -finite. In other words, there exist finitely many weights κ 1 , … , κ s \kappa_{1},\dots,\kappa_{s} , such that 
+
+ M ¯ / 𝔫 ​ M ¯ = ⨁ i = 1 s ( M ¯ / 𝔫 ​ M ¯ ) κ i . \overline{M}/\mathfrak{n}\overline{M}=\bigoplus_{i=1}^{s}(\overline{M}/\mathfrak{n}\overline{M})_{\kappa_{i}}. 
+
+ Since V κ i V_{\kappa_{i}} is Harish-Chandra for each i i , M ¯ / 𝔫 ​ M ¯ \overline{M}/\mathfrak{n}\overline{M} is also Harish-Chandra. Now, we can describe the natural map 
+
+ M ¯ ⟶ lim ← k ⁡ M ¯ / 𝔫 k ​ M ¯ \overline{M}\longrightarrow\varprojlim_{k}\overline{M}/\mathfrak{n}^{k}\overline{M} 
+
+ more explicitly. It is given by the projective limit of 
+
+ M ¯ ⟶ p ​ r ⨁ κ ∈ wt ⁡ ( M ¯ / 𝔫 k ​ M ¯ ) M ¯ κ ⟶ M ¯ / 𝔫 k ​ M ¯ , \overline{M}\stackrel{{\scriptstyle pr}}{{\longrightarrow}}\bigoplus_{\kappa\in\mathrm{wt}(\overline{M}/\mathfrak{n}^{k}\overline{M})}\overline{M}_{\kappa}\longrightarrow\overline{M}/\mathfrak{n}^{k}\overline{M}, 
+
+ where the last map is the quotient map. Moreover, we can construct an inverse. Let κ ∈ 𝔷 L ∗ \kappa\in\mathfrak{z}_{L}^{*} . Since V κ ≃ ( V / 𝔫 k ​ V ) κ V_{\kappa}\simeq(V/\mathfrak{n}^{k}V)_{\kappa} for a sufficiently large k k , ( M ¯ / 𝔫 k ​ M ¯ ) κ ≃ M ¯ κ (\overline{M}/\mathfrak{n}^{k}\overline{M})_{\kappa}\simeq\overline{M}_{\kappa} by a similar argument as the claim. Then the inverse is given by the projective limit of 
+
+ M ¯ / 𝔫 k ​ M ¯ ⟶ ( M ¯ / 𝔫 k ​ M ¯ ) κ ≃ M ¯ κ . \overline{M}/\mathfrak{n}^{k}\overline{M}\longrightarrow(\overline{M}/\mathfrak{n}^{k}\overline{M})_{\kappa}\simeq\overline{M}_{\kappa}. 
+
+ ∎ 
+
+ We give an equivalent characterization of the category ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) . We observe that objects in the category ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) admit an action of a partial completion of U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) . Define 
+
+ ℰ 𝔫 ​ ( 𝔤 ) := lim ← k ⁡ U ⁡ ( 𝔤 ) / 𝔫 k ​ U ​ ( 𝔤 ) . \mathcal{E}_{\mathfrak{n}}(\mathfrak{g}):=\varprojlim_{k}\mathrm{U}(\mathfrak{g})/\mathfrak{n}^{k}\mathrm{U}(\mathfrak{g}). 
+
+ When 𝔫 \mathfrak{n} is clear from the context, we omit this subscript. Let a = ( a k ) , b = ( b k ) ∈ ℰ ⁡ ( 𝔤 ) a=(a_{k}),b=(b_{k})\in\mathcal{E}(\mathfrak{g}) . We define an element a ​ b ∈ ℰ ⁡ ( 𝔤 ) ab\in\mathcal{E}(\mathfrak{g}) as follows. For any positive integer k k , we fix a pre-image X X of a k a_{k} in U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) . Then there exists a sufficiently large positive integer k ′ k^{\prime} such that X ​ 𝔫 k ′ ⊂ 𝔫 k ​ U ​ ( 𝔤 ) X\mathfrak{n}^{k^{\prime}}\subset\mathfrak{n}^{k}\mathrm{U}(\mathfrak{g}) . Let Y Y be a pre-image of b k ′ b_{k^{\prime}} in U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) . Then 
+
+ ( a ​ b ) k := p k ​ ( X ​ Y ) , (ab)_{k}:=p_{k}(XY), 
+
+ where p k p_{k} is the canonical projection U ⁡ ( 𝔤 ) ​ U ​ ( 𝔤 ) / 𝔫 k ​ U ​ ( 𝔤 ) \mathrm{U}(\mathfrak{g})\mathrm{U}(\mathfrak{g})/\mathfrak{n}^{k}\mathrm{U}(\mathfrak{g}) . It is not hard to see that the definition is independent of the choice of X , k ′ , Y X,k^{\prime},Y . Moreover, it defines an algebra structure on ℰ ( 𝔤 ) \mathcal{E}_{(}\mathfrak{g}) , such that the canonical embedding U ⁡ ( 𝔤 ) ↪ ℰ ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g})\hookrightarrow\mathcal{E}(\mathfrak{g}) 
+is an algebra homomorphism. ℰ ⁡ ( 𝔤 ) \mathcal{E}(\mathfrak{g}) contains a subalgebra 
+
+ ℰ ⁡ ( 𝔭 ) = ℰ 𝔫 ​ ( 𝔭 ) := lim ← k ⁡ U ⁡ ( 𝔭 ) / 𝔫 k ​ U ​ ( 𝔭 ) . \mathcal{E}(\mathfrak{p})=\mathcal{E}_{\mathfrak{n}}(\mathfrak{p}):=\varprojlim_{k}\mathrm{U}(\mathfrak{p})/\mathfrak{n}^{k}\mathrm{U}(\mathfrak{p}). 
+
+ Note that { 𝔫 k U ( 𝔭 ) = ( 𝔫 U ( 𝔭 ) ) k } \{\mathfrak{n}^{k}\mathrm{U}(\mathfrak{p})=(\mathfrak{n}\mathrm{U}(\mathfrak{p}))^{k}\} is a decreasing filtration of two-sided ideals in U ⁡ ( 𝔭 ) \mathrm{U}(\mathfrak{p}) . Hence, by passing to associated graded algebra, ℰ ⁡ ( 𝔭 ) \mathcal{E}(\mathfrak{p}) is a Noetherian ring by the fact that U ⁡ ( 𝔭 ) \mathrm{U}(\mathfrak{p}) is Noetherian, see  [ AM18 , Theorem 10.26] . 
+
+ Let V V be a U ⁡ ( 𝔤 ) \mathrm{U}(\mathfrak{g}) -module. Then ℰ ⁡ ( 𝔤 ) \mathcal{E}(\mathfrak{g}) acts on lim ← k ⁡ V / 𝔫 k ​ V \varprojlim_{k}V/\mathfrak{n}^{k}V via the projective limit of the U ⁡ ( 𝔤 ) / 𝔫 k ​ U ​ ( 𝔤 ) \mathrm{U}(\mathfrak{g})/\mathfrak{n}^{k}\mathrm{U}(\mathfrak{g}) -actions on V / 𝔫 k ​ V V/\mathfrak{n}^{k}V . Note that K L K_{L} acts on ℰ ⁡ ( 𝔤 ) \mathcal{E}(\mathfrak{g}) by the adjoint action. Hence, by a ( ℰ ⁡ ( 𝔤 ) , K L ) (\mathcal{E}(\mathfrak{g}),K_{L}) -module we mean a vector space equipped with compatible actions of ℰ ⁡ ( 𝔤 ) \mathcal{E}(\mathfrak{g}) and K L K_{L} that is K L K_{L} -locally finite. 
+
+ Proposition 4.5 . 
+
+ (1) 
+
+ If V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) , then V V is finitely generated over ℰ ⁡ ( 𝔭 ) \mathcal{E}(\mathfrak{p}) . 
+
+ (2) 
+
+ If V V is a finitely generated ℰ ⁡ ( 𝔭 ) \mathcal{E}(\mathfrak{p}) -module, then V ≃ lim ← k ⁡ V / 𝔫 k ​ V V\simeq\varprojlim_{k}V/\mathfrak{n}^{k}V . 
+
+ Proof. 
+
+ (1) follows by an argument similar to that of (1) Lemma  4.4 . We leave the proof for readers. We prove (2). Since ℰ ⁡ ( 𝔭 ) \mathcal{E}(\mathfrak{p}) is a Noetherian ring, we have a finite presentation of V V 
+
+ ⨁ i = 1 p ℰ ⁡ ( 𝔭 ) {\lx@inpgf@ignorespaces\bigoplus_{i=1}^{p}\mathcal{E}(\mathfrak{p})} ⨁ j = 1 q ℰ ⁡ ( 𝔭 ) {\lx@inpgf@ignorespaces\bigoplus_{j=1}^{q}\mathcal{E}(\mathfrak{p})} V {\lx@inpgf@ignorespaces V} 0 {\lx@inpgf@ignorespaces 0} ⨁ i = 1 p ℰ ⁡ ( 𝔭 ) {\lx@inpgf@ignorespaces\bigoplus_{i=1}^{p}\mathcal{E}(\mathfrak{p})} ⨁ j = 1 q ℰ ⁡ ( 𝔭 ) {\lx@inpgf@ignorespaces\bigoplus_{j=1}^{q}\mathcal{E}(\mathfrak{p})} lim ← k ⁡ V / 𝔫 k ​ V {\lx@inpgf@ignorespaces\varprojlim_{k}V/\mathfrak{n}^{k}V} 0 . {\lx@inpgf@ignorespaces 0.} 
+
+ In the diagram, we use the fact that ℰ ⁡ ( 𝔭 ) ≃ lim ← k ⁡ ℰ ⁡ ( 𝔭 ) / 𝔫 k ​ ℰ ​ ( 𝔭 ) \mathcal{E}(\mathfrak{p})\simeq\varprojlim_{k}\mathcal{E}(\mathfrak{p})/\mathfrak{n}^{k}\mathcal{E}(\mathfrak{p}) . By the Artin-Rees lemma, the bottom horizontal complex is exact, which implies the result. 
+
+ ∎ 
+
+ Corollary 4.6 . 
+
+ The category ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) is an abelian category, where kernels and cokernels are the same as those in the ambient category of ( 𝔤 , K L ) (\mathfrak{g},K_{L}) -modules. 
+
+ Proof. 
+
+ Suppose that there is an exact sequence of ( 𝔤 , K L ) (\mathfrak{g},K_{L}) -modules 
+
+ 0 ⟶ M ⟶ V ⟶ N 0\longrightarrow M\longrightarrow V\longrightarrow N 
+
+ such that N , V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) N,V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . We observe that 
+
+ 0 ⟶ M κ ⟶ V κ ⟶ N κ 0\longrightarrow M_{\kappa}\longrightarrow V_{\kappa}\longrightarrow N_{\kappa} 
+
+ is exact for any κ ∈ 𝔷 L ∗ \kappa\in\mathfrak{z}_{L}^{*} . Thus, for any κ ∈ 𝔷 L ∗ \kappa\in\mathfrak{z}_{L}^{*} , p ​ r κ ​ ( M ) = M κ pr_{\kappa}(M)=M_{\kappa} .
+Hence, we have M = M ¯ M=\overline{M} , which implies the result by Lemma  4.4 (3). 
+
+ The fact that the cokernel exists in this category directly follows from Proposition  4.5 .
+∎ 
+
+ Example 4.7 . 
+
+ When P P is a minimal parabolic subgroup of G G , then there is a functor 
+
+ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) ⟶ 𝒪 𝔭 V ​ V [ 𝔷 L ] , {\mathcal{HC}}(\mathfrak{g},K_{L})\longrightarrow\mathcal{O}^{\mathfrak{p}}\quad VV^{[\mathfrak{z}_{L}]}, 
+
+ where 𝒪 𝔭 \mathcal{O}^{\mathfrak{p}} is the parabolic category 𝒪 \mathcal{O} , and V [ 𝔷 L ] V^{[\mathfrak{z}_{L}]} forgets the K L K_{L} -action. 
+
+ Proposition 4.8 . 
+
+ Suppose that there is a short exact sequence of ( ℰ ⁡ ( 𝔤 ) , K L ) (\mathcal{E}(\mathfrak{g}),K_{L}) -modules 
+
+ 0 ⟶ M ⟶ V ⟶ N ⟶ 0 0\longrightarrow M\longrightarrow V\longrightarrow N\longrightarrow 0 
+
+ such that M , N ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) M,N\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . Then V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . 
+
+ Proof. 
+
+ By the right exactness of the Jacquet functor, V / 𝔫 ​ V V/\mathfrak{n}V is a Harish-Chandra module. Then the result follows from Proposition  4.5 .
+∎ 
+
+ 4.1. Classification of irreducible objects 
+
+ Similar to category 𝒞 ⁡ ( 𝔤 , L ) \mathcal{C}(\mathfrak{g},L) , we first define a family of standard objects in category ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) . 
+
+ Definition 4.9 . 
+
+ Given a Harish-Chandra module τ \tau of ( 𝔩 , K L ) (\mathfrak{l},K_{L}) , the formal Verma module 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) is defined as the inverse limit 
+
+ lim ← k ≥ 0 ⁡ ( U ⁡ ( 𝔤 ) ⊗ U ⁡ ( 𝔭 ¯ ) τ ) / ( 𝔫 k ​ U ​ ( 𝔤 ) ⊗ U ⁡ ( 𝔭 ¯ ) τ ) , \varprojlim_{k\geq 0}(\mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\overline{\mathfrak{p}})}\tau)/(\mathfrak{n}^{k}\mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\overline{\mathfrak{p}})}\tau), 
+
+ where τ \tau extends trivially to be a U ⁡ ( 𝔭 ¯ ) \mathrm{U}(\overline{\mathfrak{p}}) -module. 
+
+ It is easy to check that 𝒱 ⁡ ( τ ) ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) \mathcal{V}(\tau)\in{\mathcal{HC}}(\mathfrak{g},K_{L}) and the functor “ τ ​ 𝒱 ​ ( τ ) \tau\mathcal{V}(\tau) ” is an exact functor from ℋ ​ 𝒞 ​ ( 𝔩 , K L ) {\mathcal{HC}}(\mathfrak{l},K_{L}) to ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) . 
+
+ Lemma 4.10 . 
+
+ Let τ \tau be an irreducible Harish-Chandra module of ( 𝔩 , K L ) (\mathfrak{l},K_{L}) . Then the formal Verma module 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) has a unique maximal proper subobject, and hence a unique non-zero irreducible quotient object. 
+
+ Proof. 
+
+ Note that 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) is generated as an object in ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) by τ \tau under U ⁡ ( 𝔫 ) \mathrm{U}(\mathfrak{n}) -action. Hence, for any proper subobject M 1 , M 2 M_{1},M_{2} , we have p ​ r κ ​ ( M 1 ) = p ​ r κ ​ ( M 2 ) = 0 pr_{\kappa}(M_{1})=pr_{\kappa}(M_{2})=0 when κ = wt ⁡ ( τ ) \kappa=\mathrm{wt}(\tau) . This implies that p ​ r κ ​ ( M 1 + M 2 ¯ ) = 0 pr_{\kappa}(\overline{M_{1}+M_{2}})=0 . In other words, the sum of all proper subobjects is the unique maximal proper subobject.
+∎ 
+
+ We denote the unique irreducible quotient of 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) by ℒ ⁡ ( τ ) \mathcal{L}(\tau) . Note that ℒ ⁡ ( τ 1 ) ≃ ℒ ⁡ ( τ 2 ) \mathcal{L}(\tau_{1})\simeq\mathcal{L}(\tau_{2}) if and only if τ 1 ≃ τ 2 \tau_{1}\simeq\tau_{2} as L L -representation. On the other hand, we have the following lemma, the proof of which is the same as [ WZ25 , Lemma 2.22] : 
+
+ Lemma 4.11 . 
+
+ Let V V be an irreducible object in ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) . Then there exists an irreducible Harish-Chandra module τ \tau of ( 𝔩 , K L ) (\mathfrak{l},K_{L}) , such that V V is a quotient of the formal Verma module 𝒱 ⁡ ( τ ) \mathcal{V}({\tau}) . 
+
+ Hence, we get the classification of irreducible objects in ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) : 
+
+ Corollary 4.12 . 
+
+ There is a one-to-one correspondence between irreducible Harish-Chandra ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -modules and irreducible objects in ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) , given by the map 
+
+ τ ​ ℒ ​ ( τ ) . \tau\mathcal{L}(\tau). 
+
+ Moreover, if the infinitesimal character of τ \tau is χ λ \chi_{\lambda} , then the infinitesimal character of 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) is χ λ − ρ + ρ 𝔩 ¯ \chi_{\overline{\lambda-\rho+\rho_{\mathfrak{l}}}} , where λ ¯ \overline{\lambda} is the image of λ \lambda under the following natural projection: 
+
+ 𝔞 ∗ / / W L ⟶ 𝔞 ∗ / / W . \mathfrak{a}^{*}/\!\!/W_{L}\longrightarrow\mathfrak{a}^{*}/\!\!/W. 
+
+ For an infinitesimal character χ μ \chi_{\mu} of 𝔤 \mathfrak{g} , we use 𝒯 μ \mathcal{T}_{\mu} to denote the set of irreducible Harish-Chandra ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -modules τ \tau , for which 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) has infinitesimal character χ μ \chi_{\mu} . Then 𝒯 μ \mathcal{T}_{\mu} is a finite set. 
+
+ Proposition 4.13 . 
+
+ The length of the objects in ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) is finite. 
+
+ Proof. 
+
+ Let V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . Since V V is 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) -finite, there are finitely many irreducible ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -modules τ \tau such that ℒ ⁡ ( τ ) \mathcal{L}(\tau) appears in irreducible components of V V . On the other hand, since V α V_{\alpha} is Harish-Chandra for any α ∈ 𝔷 L ∗ \alpha\in\mathfrak{z}_{L}^{*} , each ℒ ⁡ ( τ ) \mathcal{L}(\tau) appears only finite many times. Consequently, the length of V V is finite.
+∎ 
+
+ We fix the datum ( L ℂ , ι ) (L_{\mathbb{C}},\iota) such that L ℂ L_{\mathbb{C}} is a complex connected reductive Lie group and ι : L ⟶ L ℂ \iota:L\longrightarrow L_{\mathbb{C}} is a Lie group homomorphism satisfying 
+
+ • 
+
+ The Kernel of d ​ ι d\iota is contained in the center of Lie ⁡ ( L ) \Lie(L) ; 
+
+ • 
+
+ the image of d ​ ι d\iota is a real form of Lie ⁡ ( L ℂ ) \Lie(L_{\mathbb{C}}) . 
+
+ For example, L ℂ = Ad ⁡ ( 𝔩 ) L_{\mathbb{C}}={\mathrm{Ad}}(\mathfrak{l}) with ι \iota the adjoint representation is one of the choices. Let Q Q be the lattice of algebraically integral weights of 𝔤 \mathfrak{g} which are analytic integral with respect to L ℂ L_{\mathbb{C}} . We identify Q Q as a lattice in 𝔞 ∗ \mathfrak{a}^{*} . Let Rep ⁡ ( 𝔤 , Q ) {\mathrm{Rep}}(\mathfrak{g},Q) be the category of finite dimensional 𝔤 \mathfrak{g} -representation whose weights are contained in Q Q . Then it is the same as the category of finite dimensional 𝔤 \mathfrak{g} -representation which can be integrated as a holomorphic L ℂ L_{\mathbb{C}} -representation. We also regard it as a ( 𝔤 , L ) (\mathfrak{g},L) -module through ι \iota . 
+
+ In future work, we will use coherent continuation to compute the Casselman-Jacquet functor. The following lemma provides the initial idea. 
+
+ Lemma 4.14 . 
+
+ Let V V be a ( 𝔤 , K L ) (\mathfrak{g},K_{L}) -module and β ∈ Rep ⁡ ( 𝔤 , Q ) \beta\in{\mathrm{Rep}}(\mathfrak{g},Q) . Then we have a natural isomorphism 
+
+ CJ ⁡ ( V ⊗ β ) ≃ CJ ⁡ ( V ) ⊗ β . \mathrm{CJ}(V\otimes\beta)\simeq\mathrm{CJ}(V)\otimes\beta. 
+
+ In particular, when V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) , it shows that V ⊗ β ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\otimes\beta\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . 
+
+ Proof. 
+
+ Let 
+
+ β = β 0 ⊃ β 1 ⊃ ⋯ ⊃ β r = 0 \beta=\beta_{0}\supset\beta_{1}\supset\dots\supset\beta_{r}=0 
+
+ be a finite ( 𝔭 , L ) (\mathfrak{p},L) -filtration such that 𝔫 \mathfrak{n} -action on β i / β i + 1 \beta_{i}/\beta_{i+1} is trivial. For any fixed k k , it is not hard to see 
+
+ 𝔫 k + r ​ ( V ⊗ β ) ⊂ 𝔫 k ​ V ⊗ β , \mathfrak{n}^{k+r}(V\otimes\beta)\subset\mathfrak{n}^{k}V\otimes\beta, 
+
+ and 
+
+ 𝔫 k + r ​ V ⊗ β ⊂ 𝔫 k ​ ( V ⊗ β ) . \mathfrak{n}^{k+r}V\otimes\beta\subset\mathfrak{n}^{k}(V\otimes\beta). 
+
+ Consequently, 
+
+ lim ← k ⁡ ( V ⊗ β ) / 𝔫 k ​ ( V ⊗ β ) ≃ ( lim ← k ⁡ V / 𝔫 k ​ V ) ⊗ β . \varprojlim_{k}(V\otimes\beta)/\mathfrak{n}^{k}(V\otimes\beta)\simeq(\varprojlim_{k}V/\mathfrak{n}^{k}V)\otimes\beta. 
+
+ Moreover, when V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) , we observe that ( V ⊗ β ) / 𝔫 ⁡ ( V ⊗ β ) (V\otimes\beta)/\mathfrak{n}(V\otimes\beta) is Harish-Chandra since 
+
+ ( V ⊗ ( β i / β i + 1 ) ) / 𝔫 ⁡ ( V ⊗ ( β i / β i + 1 ) ) ≃ ( V / 𝔫 ​ V ) ⊗ ( β i / β i + 1 ) (V\otimes(\beta_{i}/\beta_{i+1}))/\mathfrak{n}(V\otimes(\beta_{i}/\beta_{i+1}))\simeq(V/\mathfrak{n}V)\otimes(\beta_{i}/\beta_{i+1}) 
+
+ is Harish-Chandra for any integer i i .
+∎ 
+
+ 4.2. A commutative diagram 
+
+ It is not hard to see that CJ ⁡ ( π ) ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) \mathrm{CJ}(\pi)\in{\mathcal{HC}}(\mathfrak{g},K_{L}) when π ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K ) \pi\in{\mathcal{HC}}(\mathfrak{g},K) . Hence, the Casselman-Jacquet functor is a functor 
+
+ CJ : ℋ ​ 𝒞 ​ ( 𝔤 , K ) ⟶ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) , \mathrm{CJ}:{\mathcal{HC}}(\mathfrak{g},K)\longrightarrow{\mathcal{HC}}(\mathfrak{g},K_{L}), 
+
+ which is exact by the Artin-Rees lemma in  [ CO78 ] . On the other hand, following lemma shows that CJ ∞ \mathrm{CJ}^{\infty} is a functor 
+
+ CJ ∞ : CW G ⟶ 𝒞 ​ ( 𝔤 , L ) f , \mathrm{CJ}^{\infty}:\mathrm{CW}_{G}\longrightarrow\mathcal{C}(\mathfrak{g},L)_{f}, 
+
+ which is also exact by  [ CWYZ26 , Theorem 12.4] . 
+
+ Lemma 4.15 . 
+
+ Let π \pi be a Casselman-Wallach representation of G G . Then CJ ∞ ​ ( π ) ∈ 𝒞 ​ ( 𝔤 , L ) f \mathrm{CJ}^{\infty}(\pi)\in\mathcal{C}(\mathfrak{g},L)_{f} . 
+
+ Proof. 
+
+ By  [ WZ25 , Lemma 2.24] , it suffices to show that CJ ∞ ​ ( π ) ∈ 𝒞 ⁡ ( 𝔤 , L ) \mathrm{CJ}^{\infty}(\pi)\in\mathcal{C}(\mathfrak{g},L) . For simplicity, let V := CJ ∞ ​ ( π ) V:=\mathrm{CJ}^{\infty}(\pi) . On the one hand, 
+
+ V [ 𝔷 L ] = ⨁ α ∈ 𝔷 L ∗ V α . V^{[\mathfrak{z}_{L}]}=\bigoplus_{\alpha\in\mathfrak{z}_{L}^{*}}V_{\alpha}. 
+
+ On the other hand, by  [ CWYZ26 , Theorem 12.1] , we know that 
+
+ wt ⁡ ( V ) ⊂ wt ⁡ ( π / 𝔫 ​ π ¯ ) + Ω . \mathrm{wt}(V)\subset\mathrm{wt}(\pi/\overline{\mathfrak{n}\pi})+\Omega. 
+
+ Hence, V [ 𝔷 L ] V^{[\mathfrak{z}_{L}]} is 𝔫 ¯ \overline{\mathfrak{n}} -locally finite. Moreover, for any α ∈ 𝔷 L ∗ \alpha\in\mathfrak{z}_{L}^{*} , there exists a positive integer s s such that 
+
+ V α = ( π / 𝔫 s ​ π ¯ ) α , V_{\alpha}=(\pi/\overline{\mathfrak{n}^{s}\pi})_{\alpha}, 
+
+ which is Casselman-Wallach. Moreover, since two directed sets 
+
+ { ⨁ α ∈ 𝔷 L ∗ ∖ S V α ¯ ∣ S ⊂ 𝔷 L ∗ ​  finite } ​  and  ​ { 𝔫 k ​ V ¯ } \{\overline{\bigoplus_{\alpha\in\mathfrak{z}_{L}^{*}\setminus S}V_{\alpha}}\mid S\subset\mathfrak{z}_{L}^{*}\text{ finite}\}\text{ and }\{\overline{\mathfrak{n}^{k}V}\} 
+
+ are co-finial, we have 
+
+ V ≃ lim ← k ⁡ V / 𝔫 k ​ V ¯ ≃ lim ← S ⊂ 𝔷 L ∗ ​  finite ⁡ V / ⊕ α ∈ 𝔷 L ∗ ∖ S V α ¯ . V\simeq\varprojlim_{k}V/\overline{\mathfrak{n}^{k}V}\simeq\mathop{\varprojlim}\limits_{S\subset\mathfrak{z}_{L}^{*}\text{ finite}}V/\overline{\mathop{\oplus}\limits_{\alpha\in\mathfrak{z}_{L}^{*}\setminus S}V_{\alpha}}. 
+
+ ∎ 
+
+ Now, we want to define a functor ⋅ ^ \widehat{\cdot} such that the following diagram is commutative. 
+
+ (4.3) 
+
+ ℋ ​ 𝒞 ​ ( 𝔤 , K ) {\lx@inpgf@ignorespaces{\mathcal{HC}}(\mathfrak{g},K)} CW G {\lx@inpgf@ignorespaces\mathrm{CW}_{G}} ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\lx@inpgf@ignorespaces{\mathcal{HC}}(\mathfrak{g},K_{L})} 𝒞 ​ ( 𝔤 , L ) f . {\lx@inpgf@ignorespaces\mathcal{C}(\mathfrak{g},L)_{f}.} ⋅ ∞ \scriptstyle{\lx@inpgf@ignorespaces\cdot^{\infty}} CJ \scriptstyle{\lx@inpgf@ignorespaces\mathrm{CJ}} CJ ∞ \scriptstyle{\lx@inpgf@ignorespaces\mathrm{CJ}^{\infty}} ⋅ ^ \scriptstyle{\lx@inpgf@ignorespaces\widehat{\cdot}} 
+
+ We first give a definition based on the Casselman-Wallach globalization of Harish-Chandra ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -module. 
+
+ Definition 4.16 . 
+
+ Let V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . We define the ( 𝔤 , L ) (\mathfrak{g},L) -module V ^ \widehat{V} as 
+
+ V ^ := lim ← k ⁡ ( V / 𝔫 k ​ V ) ∞ . \widehat{V}:=\varprojlim_{k}(V/\mathfrak{n}^{k}V)^{\infty}. 
+
+ equipped with the inverse limit topology. 
+
+ We specify the action of the Lie algebra. It is similar as  [ CWYZ26 , Lemma 9.1] . 
+
+ • 
+
+ The 𝔫 \mathfrak{n} -action: For every k k , there is a L L -equivariant continuous map 
+
+ μ k : 𝔫 ⊗ ( V / 𝔫 k ​ V ) ∞ ⟶ ( V / 𝔫 k + 1 ​ V ) ∞ , \mu_{k}:\mathfrak{n}\otimes(V/\mathfrak{n}^{k}V)^{\infty}\longrightarrow(V/\mathfrak{n}^{k+1}V)^{\infty}, 
+
+ which is the Casselman-Wallach globalization of the action map 𝔫 ⊗ ( V / 𝔫 k ​ V ) ​ ( V / 𝔫 k + 1 ​ V ) \mathfrak{n}\otimes(V/\mathfrak{n}^{k}V)(V/\mathfrak{n}^{k+1}V) , since ( 𝔫 ⊗ ( V / 𝔫 k ​ V ) ) ∞ = 𝔫 ⊗ ( V / 𝔫 k ​ V ) ∞ \left(\mathfrak{n}\otimes(V/\mathfrak{n}^{k}V)\right)^{\infty}=\mathfrak{n}\otimes(V/\mathfrak{n}^{k}V)^{\infty} . The 𝔫 \mathfrak{n} -action is defined as 
+
+ X ⋅ ( x 1 , x 2 , ⋯ ) := ( 0 , μ 1 ​ ( X ⊗ x 1 ) , μ 2 ​ ( X ⊗ x 2 ) , ⋯ ) X\cdot(x_{1},x_{2},\cdots):=(0,\mu_{1}(X\otimes x_{1}),\mu_{2}(X\otimes x_{2}),\cdots) 
+
+ for X ∈ 𝔫 X\in\mathfrak{n} and ( x 1 , x 2 , ⋯ ) ∈ V ^ (x_{1},x_{2},\cdots)\in\widehat{V} . 
+
+ • 
+
+ The 𝔫 ¯ \overline{\mathfrak{n}} -action: For every k k , there is a sufficiently large n k n_{k} , such that 𝔫 ¯ ​ 𝔫 n k ⊂ 𝔫 k ​ U ​ ( 𝔤 ) \overline{\mathfrak{n}}\mathfrak{n}^{n_{k}}\subset\mathfrak{n}^{k}\mathrm{U}(\mathfrak{g}) . Thus, by Casselman-Wallach globalization, there is a L L -equivariant continuous map 
+
+ λ k : 𝔫 ¯ ⊗ ( V / 𝔫 n k ​ V ) ∞ ⟶ ( V / 𝔫 k ​ V ) ∞ . \lambda_{k}:\overline{\mathfrak{n}}\otimes(V/\mathfrak{n}^{n_{k}}V)^{\infty}\longrightarrow(V/\mathfrak{n}^{k}V)^{\infty}. 
+
+ The 𝔫 ¯ \overline{\mathfrak{n}} -action is defined as 
+
+ Y ⋅ ( x 1 , x 2 , ⋯ ) := ( 0 , λ 1 ​ ( X ⊗ x n 1 ) , λ 2 ​ ( X ⊗ x n 2 ) , ⋯ ) Y\cdot(x_{1},x_{2},\cdots):=(0,\lambda_{1}(X\otimes x_{n_{1}}),\lambda_{2}(X\otimes x_{n_{2}}),\cdots) 
+
+ for Y ∈ 𝔫 ¯ Y\in\overline{\mathfrak{n}} and ( x 1 , x 2 , ⋯ ) ∈ V ^ (x_{1},x_{2},\cdots)\in\widehat{V} . The 𝔫 \mathfrak{n} and 𝔫 ¯ \overline{\mathfrak{n}} -actions glue to be a Lie algebra action, namely, [ X , Y ] ⋅ x = X ⋅ Y ⋅ x − Y ⋅ X ⋅ x [X,Y]\cdot x=X\cdot Y\cdot x-Y\cdot X\cdot x for any X ∈ 𝔫 , Y ∈ 𝔫 ¯ X\in\mathfrak{n},Y\in\overline{\mathfrak{n}} and x ∈ V ^ x\in\widehat{V} by the Casselman-Wallach globalization of the following commutative diagram 
+
+ 𝔫 ⊗ 𝔫 ¯ ⊗ V / 𝔫 N ​ V {\lx@inpgf@ignorespaces\mathfrak{n}\otimes\overline{\mathfrak{n}}\otimes V/\mathfrak{n}^{N}V} V / 𝔫 k ​ V {\lx@inpgf@ignorespaces V/\mathfrak{n}^{k}V} ( 𝔫 ⊕ 𝔫 ¯ ⊕ 𝔩 ) ⊗ V / 𝔫 N ​ V {\lx@inpgf@ignorespaces(\mathfrak{n}\oplus\overline{\mathfrak{n}}\oplus\mathfrak{l})\otimes V/\mathfrak{n}^{N}V} V / 𝔫 k ​ V , {\lx@inpgf@ignorespaces V/\mathfrak{n}^{k}V,} α \scriptstyle{\lx@inpgf@ignorespaces\alpha} β \scriptstyle{\lx@inpgf@ignorespaces\beta} i ​ d \scriptstyle{\lx@inpgf@ignorespaces id} γ \scriptstyle{\lx@inpgf@ignorespaces\gamma} 
+
+ where N N is a sufficiently large integer, 
+
+ α ⁡ ( X ⊗ Y ⊗ v ) := μ k − 1 ​ ( X ⊗ λ k − 1 ​ ( Y ⊗ v ) ) − λ k ​ ( Y ⊗ μ N ​ ( X ⊗ v ) ) , \alpha(X\otimes Y\otimes v):=\mu_{k-1}(X\otimes\lambda_{k-1}(Y\otimes v))-\lambda_{k}(Y\otimes\mu_{N}(X\otimes v)), 
+
+ β ⁡ ( X ⊗ Y ⊗ v ) := [ X , Y ] ⊗ v \beta(X\otimes Y\otimes v):=[X,Y]\otimes v , and γ \gamma is the direct sum of action maps. All of the maps involved are ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -equivariant. 
+
+ By comparing the generalized weight space, we obtain 
+
+ (4.4) 
+
+ V ^ ≃ lim ← S ⊂ 𝔷 L ∗ ​  finite ⁡ ⨁ κ ∈ S ( V κ ) ∞ ≃ ∏ κ ∈ 𝔷 L ∗ ( V κ ) ∞ \widehat{V}\simeq\varprojlim_{S\subset\mathfrak{z}_{L}^{*}\text{ finite}}\bigoplus_{\kappa\in S}(V_{\kappa})^{\infty}\simeq\prod_{\kappa\in\mathfrak{z}_{L}^{*}}(V_{\kappa})^{\infty} 
+
+ In particular, the functor ⋅ ^ \widehat{\cdot} is exact. We show that this ( 𝔤 , L ) (\mathfrak{g},L) -module is in the category 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} . 
+
+ Lemma 4.17 . 
+
+ Let V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . Then V ^ ∈ 𝒞 ​ ( 𝔤 , L ) f \widehat{V}\in\mathcal{C}(\mathfrak{g},L)_{f} . 
+
+ Proof. 
+
+ By isomorphism ( 4.4 ), we know that V V is dense in V ^ \widehat{V} . Hence V ^ \widehat{V} is 𝒵 ⁡ ( 𝔤 ) \mathcal{Z}(\mathfrak{g}) -finite. By [ WZ25 , Lemma 2.24] , it suffices to show that V ^ ∈ 𝒞 ⁡ ( 𝔤 , L ) \widehat{V}\in\mathcal{C}(\mathfrak{g},L) . Then it follows from the fact that V ^ κ = ( V κ ) ∞ \widehat{V}_{\kappa}=(V_{\kappa})^{\infty} .
+∎ 
+
+ Now, we can prove that the diagram ( 4.3 ) is commutative. 
+
+ Proposition 4.18 . 
+
+ The diagram ( 4.3 ) is commutative. That is, there exists an isomorphism of functors 
+
+ ⋅ ^ ∘ CJ ≃ CJ ∞ ∘ ⋅ ∞ . \widehat{\cdot}\circ\mathrm{CJ}\simeq\mathrm{CJ}^{\infty}\circ\cdot^{\infty}. 
+
+ Proof. 
+
+ Let π ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K ) \pi\in{\mathcal{HC}}(\mathfrak{g},K) . Then 
+
+ CJ ⁡ ( π ) ^ = lim ← k ⁡ ( π / 𝔫 k ​ π ) ∞ \widehat{\mathrm{CJ}(\pi)}=\varprojlim_{k}(\pi/\mathfrak{n}^{k}\pi)^{\infty} 
+
+ and 
+
+ CJ ∞ ​ ( π ∞ ) = lim ← k ⁡ π ∞ / 𝔫 k ​ π ∞ ¯ . \mathrm{CJ}^{\infty}(\pi^{\infty})=\varprojlim_{k}\pi^{\infty}/\overline{\mathfrak{n}^{k}\pi^{\infty}}. 
+
+ Then, the natural isomorphism is given by  [ CWYZ26 , Theorem 12.1] .
+∎ 
+
+ Example 4.19 . 
+
+ The functor sends formal Verma modules to formla Verma modules. Let τ \tau be a Harish-Chandra module of ( 𝔩 , K L ) (\mathfrak{l},K_{L}) , then 
+
+ 𝒱 ⁡ ( τ ) ^ ≃ 𝒱 ⁡ ( τ ∞ ) . \widehat{\mathcal{V}(\tau)}\simeq\mathcal{V}(\tau^{\infty}). 
+
+ 4.3. Category equivalence 
+
+ In this subsection, we prove that the functor ⋅ ^ \widehat{\cdot} defined in the last subsection is a category equivalence. 
+
+ Let V ∈ 𝒞 ​ ( 𝔤 , L ) f V\in\mathcal{C}(\mathfrak{g},L)_{f} . By the argument in [ WZ25 , Proposition 2.26, Remark 2.31] , we know that V / 𝔫 k ​ V V/\mathfrak{n}^{k}V is a Casselman-Wallach representation of L L . In particular, 𝔫 k ​ V \mathfrak{n}^{k}V is closed in V V . In order to prove the category equivalence, we need the following lemma. 
+
+ Lemma 4.20 . 
+
+ If V ∈ 𝒞 ​ ( 𝔤 , L ) f V\in\mathcal{C}(\mathfrak{g},L)_{f} , then 
+
+ V ≃ lim ← k ⁡ V / 𝔫 k ​ V . V\simeq\varprojlim_{k}V/\mathfrak{n}^{k}V. 
+
+ Proof. 
+
+ On the one hand, we have the short exact sequence 
+
+ 0 ⟶ ( 𝔫 k ​ V ) κ ⟶ V κ ⟶ ( V / 𝔫 k ​ V ) κ 0\longrightarrow(\mathfrak{n}^{k}V)_{\kappa}\longrightarrow V_{\kappa}\longrightarrow(V/\mathfrak{n}^{k}V)_{\kappa} 
+
+ for any κ ∈ 𝔷 L ∗ \kappa\in\mathfrak{z}_{L}^{*} . On the other hand, since V [ 𝔷 L ] V^{[\mathfrak{z}_{L}]} is dense in V V , ( 𝔫 k ​ V ) [ 𝔷 L ] (\mathfrak{n}^{k}V)^{[\mathfrak{z}_{L}]} is also dense in 𝔫 k ​ V \mathfrak{n}^{k}V for any k k . Hence, two directed sets 
+
+ { ⨁ κ ∈ 𝔷 L ∗ ∖ S V κ ¯ ∣ S ⊂ 𝔷 L ∗ ​  finite } ​  and  ​ { 𝔫 k ​ V } \{\overline{\bigoplus_{\kappa\in\mathfrak{z}_{L}^{*}\setminus S}V_{\kappa}}\mid S\subset\mathfrak{z}_{L}^{*}\text{ finite}\}\text{ and }\{\mathfrak{n}^{k}V\} 
+
+ are co-finial, which implies the result.
+∎ 
+
+ Now, we define the quasi-inverse of the functor ⋅ ^ \widehat{\cdot} . 
+
+ Definition 4.21 . 
+
+ Let V ∈ 𝒞 ​ ( 𝔤 , L ) f V\in\mathcal{C}(\mathfrak{g},L)_{f} . We define the ( 𝔤 , K L ) (\mathfrak{g},K_{L}) -module V ♭ V^{\flat} as 
+
+ V ♭ := lim ← k ⁡ ( V / 𝔫 k ​ V ) [ K L ] . V^{\flat}:=\varprojlim_{k}(V/\mathfrak{n}^{k}V)^{[K_{L}]}. 
+
+ The Lie algebra action is defined similarly to the globalization functor ⋅ ^ \widehat{\cdot} . Details are left for interested readers. 
+
+ Lemma 4.22 . 
+
+ Let V ∈ 𝒞 ​ ( 𝔤 , L ) f V\in\mathcal{C}(\mathfrak{g},L)_{f} . Then V ♭ / 𝔫 k ​ V ♭ ≃ ( V / 𝔫 k ​ V ) [ K L ] V^{\flat}/\mathfrak{n}^{k}V^{\flat}\simeq(V/\mathfrak{n}^{k}V)^{[K_{L}]} . In particular, V ♭ ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V^{\flat}\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . 
+
+ Proof. 
+
+ Since ( V / 𝔫 p ​ V ) [ K L ] ​ ( V / 𝔫 q ​ V ) [ K L ] (V/\mathfrak{n}^{p}V)^{[K_{L}]}(V/\mathfrak{n}^{q}V)^{[K_{L}]} is surjective for any p > q p>q , the natural map 
+
+ V ♭ / 𝔫 k ​ V ♭ ⟶ ( V / 𝔫 k ​ V ) [ K L ] ( x j ) j = 1 ∞ ​ x k V^{\flat}/\mathfrak{n}^{k}V^{\flat}\longrightarrow(V/\mathfrak{n}^{k}V)^{[K_{L}]}\quad(x_{j})_{j=1}^{\infty}x_{k} 
+
+ is also surjective. Let ( x j ) ∈ V ♭ (x_{j})\in V^{\flat} such that x j ∈ ( 𝔫 k ​ V / 𝔫 j ​ V ) [ K L ] x_{j}\in(\mathfrak{n}^{k}V/\mathfrak{n}^{j}V)^{[K_{L}]} for any integer j j . It suffices to prove that ( x j ) ∈ 𝔫 k ​ V ♭ (x_{j})\in\mathfrak{n}^{k}V^{\flat} . Suppose that in the following L L -equivariant commutative diagram 𝔫 ⊗ ( V / 𝔫 j ​ V ) [ K L ] {\lx@inpgf@ignorespaces\mathfrak{n}\otimes(V/\mathfrak{n}^{j}V)^{[K_{L}]}} 𝔫 ⊗ ( V / 𝔫 j + 1 ​ V ) [ K L ] {\lx@inpgf@ignorespaces\mathfrak{n}\otimes(V/\mathfrak{n}^{j+1}V)^{[K_{L}]}} ( 𝔫 ​ V / 𝔫 j ​ V ) [ K L ] {\lx@inpgf@ignorespaces(\mathfrak{n}V/\mathfrak{n}^{j}V)^{[K_{L}]}} ( 𝔫 ​ V / 𝔫 j + 1 ​ V ) [ K L ] , {\lx@inpgf@ignorespaces(\mathfrak{n}V/\mathfrak{n}^{j+1}V)^{[K_{L}]},} a j \scriptstyle{\lx@inpgf@ignorespaces a_{j}} a j + 1 \scriptstyle{\lx@inpgf@ignorespaces a_{j+1}} d j ~ = id ⊗ d j \scriptstyle{\lx@inpgf@ignorespaces\widetilde{d_{j}}=\mathrm{id}\otimes d_{j}} d j \scriptstyle{\lx@inpgf@ignorespaces d_{j}} 
+ we have x j ∈ ( 𝔫 ​ V / 𝔫 j ​ V ) [ K L ] , x j + 1 ∈ ( 𝔫 ​ V / 𝔫 j + 1 ​ V ) [ K L ] x_{j}\in(\mathfrak{n}V/\mathfrak{n}^{j}V)^{[K_{L}]},x_{j+1}\in(\mathfrak{n}V/\mathfrak{n}^{j+1}V)^{[K_{L}]} and 
+
+ y j = ∑ i = 1 N X i ⊗ v i ∈ 𝔫 ⊗ ( V / 𝔫 j ​ V ) [ K L ] y_{j}=\sum_{i=1}^{N}X_{i}\otimes v_{i}\in\mathfrak{n}\otimes(V/\mathfrak{n}^{j}V)^{[K_{L}]} 
+
+ such that a j ​ ( y j ) = x j a_{j}(y_{j})=x_{j} and d j ​ ( x j + 1 ) = x j d_{j}(x_{j+1})=x_{j} . Here, “ d d ” is the natural quotient map, and “ a a ” is the 𝔫 \mathfrak{n} -action map. Then, the subset 
+
+ W := ∑ i = 1 N X i ⊗ ( v i + ( 𝔫 j − 1 ​ V / 𝔫 j ​ V ) [ K L ] ) ⊂ a j − 1 ​ ( x j ) W:=\sum_{i=1}^{N}X_{i}\otimes(v_{i}+(\mathfrak{n}^{j-1}V/\mathfrak{n}^{j}V)^{[K_{L}]})\subset a_{j}^{-1}(x_{j}) 
+
+ satisfies d j − 1 ~ ​ ( W ) = d j − 1 ~ ​ ( y j ) \widetilde{d_{j-1}}(W)=\widetilde{d_{j-1}}(y_{j}) and 
+
+ x j + 1 ∈ a j + 1 ​ ( d j ~ − 1 ​ ( W ) ) = d j − 1 ​ ( x j ) . x_{j+1}\in a_{j+1}\left(\widetilde{d_{j}}^{-1}(W)\right)=d_{j}^{-1}(x_{j}). 
+
+ Therefore, we can successively define ( y j ) (y_{j}) such that ( y j ) ∈ 𝔫 ​ V ♭ (y_{j})\in\mathfrak{n}V^{\flat} . This completes the proof.
+∎ 
+
+ We observe that similar to ( 4.4 ), by Lemma  4.20 , 
+
+ (4.5) 
+
+ V ♭ ≃ ∏ κ ∈ 𝔷 L ∗ ( V κ ) [ K L ] . V^{\flat}\simeq\prod_{\kappa\in\mathfrak{z}_{L}^{*}}(V_{\kappa})^{[K_{L}]}. 
+
+ In particular, the functor ⋅ ♭ \cdot^{\flat} is exact. Now, we can prove the category equivalence. 
+
+ Theorem 4.23 . 
+
+ The functor ⋅ ^ \widehat{\cdot} is an equivalence of categories, whose quasi-inverse is ⋅ ♭ \cdot^{\flat} . 
+
+ Proof. 
+
+ The theorem follows from Lemma  4.22 , isomorphism ( 4.5 ),( 4.4 ) and the fact that Casselman-Wallach globalization and taking K L K_{L} -finite vectors are quasi-inverse to each other.
+∎ 
+
+ The theorem has some direct corollaries. 
+
+ Corollary 4.24 . 
+
+ Let τ \tau be an irreducible ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -module. Then 
+
+ ℒ ⁡ ( τ ) ^ ≃ ℒ ⁡ ( τ ∞ ) . \widehat{\mathcal{L}(\tau)}\simeq\mathcal{L}(\tau^{\infty}). 
+
+ Proof. 
+
+ Since ℒ ⁡ ( τ ) \mathcal{L}(\tau) and ℒ ⁡ ( τ ∞ ) \mathcal{L}(\tau^{\infty}) are characterized as the unique irreducible quotient objects of 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) and 𝒱 ⁡ ( τ ∞ ) \mathcal{V}(\tau^{\infty}) , the statement follows from example  4.19 .
+∎ 
+
+ Corollary 4.25 . 
+
+ Let χ μ \chi_{\mu} be an infinitesimal character of 𝔤 \mathfrak{g} . If τ \tau is an element in 𝒯 μ \mathcal{T}_{\mu} such that wt ⁡ ( τ ) \mathrm{wt}(\tau) is maximal in wt ⁡ ( 𝒯 μ ) \mathrm{wt}(\mathcal{T}_{\mu}) , then 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) is irreducible. 
+
+ Proof. 
+
+ It is a direct consequence of Theorem  4.23 and  [ WZ25 , Lemma 2.25] .
+∎ 
+
+ Corollary 4.26 . 
+
+ Let E ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) E\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . Then for any integer i i , H i ​ ( 𝔫 , E ) \mathrm{H}_{i}(\mathfrak{n},E) is a Harish-Chandra module of L L . 
+
+ Proof. 
+
+ By Corollary  4.25 and the classification of irreducible objects, we can reduce the problem to formal Verma modules. For details, see step 2 of  [ WZ25 , Proposition 2.26] .
+∎ 
+
+ Actually, the result in subsection  4.1 can also be obtained from the category equivalence and the classification of irreducible objects in 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} . 
+
+ Corollary 4.27 . 
+
+ The morphism in category 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} has a closed image. Moreover, 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} is an abelian category, and its kernels and cokernels agree with those in the ambient category of ( 𝔤 , L ) (\mathfrak{g},L) -modules. 
+
+ Proof. 
+
+ Let α : A ​ B \alpha:AB be a morphism in 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} . Let C := Coker ⁡ ( A ♭ ​ B ♭ ) C:=\Coker(A^{\flat}B^{\flat}) . Since the globalization functor is exact, we have an exact sequence by Corollary  4.6 and Theorem  4.23 , 
+
+ A ⟶ B ⟶ C ^ . A\longrightarrow B\longrightarrow\widehat{C}. 
+
+ Thus Im ⁡ ( α ) \mathrm{Im}(\alpha) is closed in B B . The second assertion follows from a similar argument.
+∎ 
+
+ 5. Homological comparison conjecture 
+
+ In this section, we outline a proof of the comparison conjecture  1.1 under the assumption ♠ \spadesuit . The proof proceeds as follows. 
+
+ Step 1. 
+
+ We first prove that under the assumption ♠ \spadesuit , we have 
+
+ (5.1) 
+
+ H i ​ ( 𝔫 , π ) ≃ H i ​ ( 𝔫 , CJ ∞ ​ ( π ) ) \mathrm{H}_{i}(\mathfrak{n},\pi)\simeq\mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}^{\infty}(\pi)) 
+
+ for any Casselman-Wallach representation π \pi and integer i i . 
+
+ Step 2. 
+
+ When π \pi is a Harish-Chandra ( 𝔤 , K ) (\mathfrak{g},K) -module, we prove that 
+
+ H i ​ ( 𝔫 , π ) ≃ H i ​ ( 𝔫 , CJ ⁡ ( π ) ) . \mathrm{H}_{i}(\mathfrak{n},\pi)\simeq\mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}(\pi)). 
+
+ In fact, this was already mentioned in  [ HS83a ] . 
+
+ Step 3. 
+
+ Then we prove the homological comparison between ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) and 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} . In particular, we prove that when E ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) E\in{\mathcal{HC}}(\mathfrak{g},K_{L}) , we have 
+
+ (5.2) 
+
+ H i ​ ( 𝔫 , E ) ∞ ≃ H i ​ ( 𝔫 , E ^ ) , \mathrm{H}_{i}(\mathfrak{n},E)^{\infty}\simeq\mathrm{H}_{i}(\mathfrak{n},\widehat{E}), 
+
+ where H i ​ ( 𝔫 , E ) ∞ \mathrm{H}_{i}(\mathfrak{n},E)^{\infty} is the Casselman-Wallach globalization of H i ​ ( 𝔫 , E ) ∈ ℋ ​ 𝒞 ​ ( 𝔩 , K L ) \mathrm{H}_{i}(\mathfrak{n},E)\in{\mathcal{HC}}(\mathfrak{l},K_{L}) , see Corollary  4.26 . 
+
+ Before the detailed proof, we record a lemma that is crucial in Step 1 to show the vanishing of the homology of the non-zero spectrum. Here, the notation is the same as in subsection  3.1 and Example  3.4 . 
+
+ Lemma 5.1 ( [ WZ25 ] , Corollary 7.6) . 
+
+ Let σ ∈ 𝒮 ​ m ​ o ​ d S ℓ ∩ L \sigma\in\mathcal{S}mod_{S_{\ell}\cap L} . Then for any ℓ ≠ 0 \ell\neq 0 , we have 
+
+ H i ​ ( 𝔫 , I ℓ ​ ( σ ) ) = 0 ​  for any integer  ​ i . \mathrm{H}_{i}(\mathfrak{n},I_{\ell}(\sigma))=0\text{ for any integer }i. 
+
+ 5.1. Details of the proof 
+
+ Let J J be a generalized principal series of G G and assume ♠ \spadesuit . Then by Theorem  3.3 , we have a short exact sequence 
+
+ 0 ⟶ 𝒮 ⁡ ( N ^ ∖ { 0 } ) ⋅ J ⟶ J ⟶ CJ ∞ ​ ( J ) ⟶ 0 , 0\longrightarrow\mathcal{S}(\widehat{N}\setminus\{0\})\cdot J\longrightarrow J\longrightarrow\mathrm{CJ}^{\infty}(J)\longrightarrow 0, 
+
+ such that H i ​ ( 𝔫 , 𝒮 ⁡ ( N ^ ∖ { 0 } ) ⋅ J ) = 0 \mathrm{H}_{i}(\mathfrak{n},\mathcal{S}(\widehat{N}\setminus\{0\})\cdot J)=0 for any integer i i by Lemma  3.5 , Lemma  5.1 and  [ WZ25 , Lemma 2.9] . Therefore, for any integer i i , 
+
+ H i ​ ( 𝔫 , J ) ≃ H i ​ ( 𝔫 , CJ ∞ ​ ( J ) ) . \mathrm{H}_{i}(\mathfrak{n},J)\simeq\mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}^{\infty}(J)). 
+
+ Let π \pi be a Casselman-Wallach representation. By Casselman’s embedding theorem, there is a resolution of π \pi by generalized principal series: 
+
+ π ⟶ J 0 ⟶ J 1 ⟶ … \pi\longrightarrow J_{0}\longrightarrow J_{1}\longrightarrow\dots 
+
+ Considering the 𝔫 \mathfrak{n} -Koszul resolution P i , ∙ P_{i,\bullet} of each J i J_{i} , we obtain a double complex P ∙ , ∙ P_{\bullet,\bullet} . A standard homological argument shows that 
+
+ H i ​ ( Tot ⁡ ( P ∙ , ∙ ) ) ≃ H i ​ ( 𝔫 , π ) . \mathrm{H}_{i}(\mathrm{Tot}(P_{\bullet,\bullet}))\simeq\mathrm{H}_{i}(\mathfrak{n},\pi). 
+
+ On the other hand, we have a decreasing filtration ℱ ∙ \mathcal{F}^{\bullet} of the total complex 
+
+ ℱ j = F j ​ ( Tot ⁡ ( P ∙ , ∙ ) ) := Tot ⁡ ( P ≥ j , ∙ ) . \mathcal{F}^{j}=F^{j}(\mathrm{Tot}(P_{\bullet,\bullet})):=\mathrm{Tot}(P_{\geq j,\bullet}). 
+
+ Since the Koszul resolution is of finite length, we can find a large enough m m , such that for every i i , 
+
+ H i ​ ( ℱ 0 / ℱ m ) ≃ H i ​ ( 𝔫 , π ) . \mathrm{H}_{i}(\mathcal{F}^{0}/\mathcal{F}^{m})\simeq\mathrm{H}_{i}(\mathfrak{n},\pi). 
+
+ On the other hand, by the exactness of Casselman-Jacquet functor, we have a corresponding resolution 
+
+ 0 ⟶ CJ ∞ ​ ( π ) ⟶ CJ ∞ ​ ( J 0 ) ⟶ … , 0\longrightarrow\mathrm{CJ}^{\infty}(\pi)\longrightarrow\mathrm{CJ}^{\infty}(J_{0})\longrightarrow\dots, 
+
+ double complex P ~ ∙ , ∙ \widetilde{P}_{\bullet,\bullet} by 𝔫 \mathfrak{n} -Koszul resolution of CJ ∞ ​ ( J ∙ ) \mathrm{CJ}^{\infty}(J_{\bullet}) and decreasing filtration ℱ ~ ∙ \widetilde{\mathcal{F}}^{\bullet} . Note that there is a canonical map J p ⊗ 𝔫 q ⟶ CJ ∞ ​ ( J p ) ⊗ 𝔫 q J_{p}\otimes\mathfrak{n}^{q}\longrightarrow\mathrm{CJ}^{\infty}(J_{p})\otimes\mathfrak{n}^{q} for any pair of integers p , q p,q intertwining two double complexes, and 
+
+ H i ​ ( ℱ j / ℱ j + 1 ) ≃ H i ​ ( 𝔫 , J j ) ≃ H i ​ ( 𝔫 , CJ ∞ ​ ( J j ) ) ≃ H i ​ ( ℱ ~ j / ℱ ~ j + 1 ) . \mathrm{H}_{i}(\mathcal{F}^{j}/\mathcal{F}^{j+1})\simeq\mathrm{H}_{i}(\mathfrak{n},J_{j})\simeq\mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}^{\infty}(J_{j}))\simeq\mathrm{H}_{i}(\widetilde{\mathcal{F}}^{j}/\widetilde{\mathcal{F}}^{j+1}). 
+
+ Thus, inductively, we consider the exact sequence of complexes: 
+
+ 0 ⟶ ℱ j / ℱ j + 1 ⟶ ℱ j − r + 1 / ℱ j + 1 ⟶ ℱ j − r + 1 / ℱ j ⟶ 0 , 0\longrightarrow\mathcal{F}^{j}/\mathcal{F}^{j+1}\longrightarrow\mathcal{F}^{j-r+1}/\mathcal{F}^{j+1}\longrightarrow\mathcal{F}^{j-r+1}/\mathcal{F}^{j}\longrightarrow 0, 
+
+ which leads to 
+
+ (5.3) 
+
+ H i ​ ( 𝔫 , π ) ≃ H i ​ ( ℱ 0 / ℱ m ) ≃ H i ​ ( ℱ ~ 0 / ℱ ~ m ) ≃ H i ​ ( 𝔫 , CJ ∞ ​ ( π ) ) . \mathrm{H}_{i}(\mathfrak{n},\pi)\simeq\mathrm{H}_{i}(\mathcal{F}^{0}/\mathcal{F}^{m})\simeq\mathrm{H}_{i}(\widetilde{\mathcal{F}}^{0}/\widetilde{\mathcal{F}}^{m})\simeq\mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}^{\infty}(\pi)). 
+
+ This completes the proof of Step 1 . 
+
+ Proposition 5.2 . 
+
+ Let π \pi be a Harish-Chandra ( 𝔤 , K ) (\mathfrak{g},K) -module, then the natural map 
+
+ H i ​ ( 𝔫 , π ) ⟶ H i ​ ( 𝔫 , CJ ⁡ ( π ) ) \mathrm{H}_{i}(\mathfrak{n},\pi)\longrightarrow\mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}(\pi)) 
+
+ is an isomorphism. 
+
+ Proof. 
+
+ By Osborne’s lemma, π \pi is finitely generated by U ⁡ ( 𝔫 B ) \mathrm{U}(\mathfrak{n}_{B}) . Hence, there exists a resolution P ∙ P^{\bullet} of π \pi by finite rank free U ⁡ ( 𝔫 B ) \mathrm{U}(\mathfrak{n}_{B}) -modules. Note that 
+
+ H i ​ ( 𝔫 , U ⁡ ( 𝔫 B ) ) ≃ { U ⁡ ( 𝔫 L ) i = 0 0 i > 0 . \mathrm{H}_{i}(\mathfrak{n},\mathrm{U}(\mathfrak{n}_{B}))\simeq\begin{cases}\mathrm{U}(\mathfrak{n}_{L})&i=0\\
+0&i>0.\end{cases} 
+
+ In particular, this resolution is an acyclic resolution. On the other hand, since the CJ \mathrm{CJ} is exact, we have CJ ⁡ ( P ∙ ) \mathrm{CJ}(P^{\bullet}) is a resolution for CJ ⁡ ( π ) \mathrm{CJ}(\pi) . Moreover, 
+
+ CJ N ​ ( U ⁡ ( 𝔫 B ) ) ≃ U ⁡ [ [ 𝔫 ] ] ⊗ U ⁡ ( 𝔫 L ) \mathrm{CJ}_{N}(\mathrm{U}(\mathfrak{n}_{B}))\simeq\mathrm{U}[[\mathfrak{n}]]\otimes\mathrm{U}(\mathfrak{n}_{L}) 
+
+ as 𝔫 \mathfrak{n} -module since U ⁡ ( 𝔫 B ) ≃ U ⁡ ( 𝔫 ) ⊗ U ⁡ ( 𝔫 L ) \mathrm{U}(\mathfrak{n}_{B})\simeq\mathrm{U}(\mathfrak{n})\otimes\mathrm{U}(\mathfrak{n}_{L}) . Therefore, 
+
+ H i ​ ( 𝔫 , CJ N ​ ( U ⁡ ( 𝔫 B ) ) ) ≃ { U ⁡ ( 𝔫 L ) i = 0 0 i > 0 . \mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}_{N}(\mathrm{U}(\mathfrak{n}_{B})))\simeq\begin{cases}\mathrm{U}(\mathfrak{n}_{L})&i=0\\
+0&i>0.\end{cases} 
+
+ Consequently, CJ ⁡ ( P ∙ ) \mathrm{CJ}(P^{\bullet}) is also acyclic and 
+
+ H 0 ​ ( 𝔫 , CJ ⁡ ( P ∙ ) ) ≃ H 0 ​ ( 𝔫 , P ∙ ) , \mathrm{H}_{0}(\mathfrak{n},\mathrm{CJ}(P^{\bullet}))\simeq\mathrm{H}_{0}(\mathfrak{n},P^{\bullet}), 
+
+ which implies the result.
+∎ 
+
+ Now, we prove the comparison ( 5.2 ). We first construct the functorial map. Let V ∈ ℋ ​ 𝒞 ​ ( 𝔤 , K L ) V\in{\mathcal{HC}}(\mathfrak{g},K_{L}) . Then by ( 4.4 ), we have a natural embedding V ​ V ^ V\widehat{V} as ( 𝔤 , K L ) (\mathfrak{g},K_{L}) -modules, which will induce a ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -map for any integer i i 
+
+ H i ​ ( 𝔫 , V ) ⟶ H i ​ ( 𝔫 , V ^ ) . \mathrm{H}_{i}(\mathfrak{n},V)\longrightarrow\mathrm{H}_{i}(\mathfrak{n},\widehat{V}). 
+
+ Recall that H i ​ ( 𝔫 , V ^ ) \mathrm{H}_{i}(\mathfrak{n},\widehat{V}) is an Casselman-Wallach representation, see  [ WZ25 , Proposition 2.26] . Therefore, by the Casselman-Wallach globalization, we obtain the natural map 
+
+ (5.4) 
+
+ H i ​ ( 𝔫 , V ) ∞ ⟶ H i ​ ( 𝔫 , V ^ ) ​  for any integer  ​ i . \mathrm{H}_{i}(\mathfrak{n},V)^{\infty}\longrightarrow\mathrm{H}_{i}(\mathfrak{n},\widehat{V})\text{ for any integer }i. 
+
+ Theorem 5.3 . 
+
+ Let V V be an irreducible object in ℋ ​ 𝒞 ​ ( 𝔤 , K L ) {\mathcal{HC}}(\mathfrak{g},K_{L}) . Then the natural map ( 5.4 ) is an isomorphism. 
+
+ Proof. 
+
+ By the classification of the irreducible objects, there exists an irreducible ( 𝔩 , K L ) (\mathfrak{l},K_{L}) -module τ \tau such that V ≃ ℒ ⁡ ( τ ) V\simeq\mathcal{L}(\tau) . Consider the short exact sequence 
+
+ 0 ⟶ ι ⟶ 𝒱 ⁡ ( τ ) ⟶ ℒ ⁡ ( τ ) ⟶ 0 . 0\longrightarrow\iota\longrightarrow\mathcal{V}(\tau)\longrightarrow\mathcal{L}(\tau)\longrightarrow 0. 
+
+ To prove the comparison map ( 5.4 ) is an isomorphism, it suffices to prove that the comparison map for ι \iota and 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) is an isomorphism. Note that 
+
+ min ⁡ wt ⁡ ( ι ) > wt ⁡ ( τ ) . \min\mathrm{wt}(\iota)>\mathrm{wt}(\tau). 
+
+ Applying similar argument as above to the composition factors of ι \iota , and by  [ WZ25 , Lemma 2.26] , after finite steps, we reduce to proving that the comparison map for any formal Verma module is an isomorphism. As a 𝔫 \mathfrak{n} -module, we have 
+
+ 𝒱 ⁡ ( τ ) ≃ U ⁡ [ [ 𝔫 ] ] ⊗ τ  and  𝒱 ⁡ ( τ ) ^ ≃ 𝒱 ⁡ ( τ ∞ ) ≃ U ⁡ [ [ 𝔫 ] ] ​ ⊗ ^ ​ τ ∞ . \mathcal{V}(\tau)\simeq\mathrm{U}[[\mathfrak{n}]]\otimes\tau\quad\text{ and }\quad\widehat{\mathcal{V}(\tau)}\simeq\mathcal{V}(\tau^{\infty})\simeq\mathrm{U}[[\mathfrak{n}]]\widehat{\otimes}\tau^{\infty}. 
+
+ Consequently, 
+
+ H 0 ​ ( 𝔫 , 𝒱 ⁡ ( τ ) ) ∞ ≃ H 0 ​ ( 𝔫 , 𝒱 ⁡ ( τ ) ^ ) ≃ τ ∞ , \mathrm{H}_{0}(\mathfrak{n},\mathcal{V}(\tau))^{\infty}\simeq\mathrm{H}_{0}(\mathfrak{n},\widehat{\mathcal{V}(\tau)})\simeq\tau^{\infty}, 
+
+ and 
+
+ H i ​ ( 𝔫 , 𝒱 ⁡ ( τ ) ) ∞ ≃ H i ​ ( 𝔫 , 𝒱 ⁡ ( τ ) ^ ) = 0 \mathrm{H}_{i}(\mathfrak{n},\mathcal{V}(\tau))^{\infty}\simeq\mathrm{H}_{i}(\mathfrak{n},\widehat{\mathcal{V}(\tau)})=0 
+
+ for i > 0 i>0 .
+∎ 
+
+ Proof of the comparison conjecture. 
+
+ (5.5) 
+
+ H i ​ ( 𝔫 , π K ) ∞ ≃ H i ​ ( 𝔫 , CJ ⁡ ( π ) ) ∞ ≃ H i ​ ( 𝔫 , CJ ⁡ ( π ) ^ ) ≃ H i ​ ( 𝔫 , CJ ∞ ​ ( π ) ) ≃ H i ​ ( 𝔫 , π ) , \mathrm{H}_{i}(\mathfrak{n},\pi_{K})^{\infty}\simeq\mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}(\pi))^{\infty}\simeq\mathrm{H}_{i}(\mathfrak{n},\widehat{\mathrm{CJ}(\pi)})\simeq\mathrm{H}_{i}(\mathfrak{n},\mathrm{CJ}^{\infty}(\pi))\simeq\mathrm{H}_{i}(\mathfrak{n},\pi), 
+
+ where the first isomorphism is Proposition  5.2 , the second isomorphism is Theorem  5.3 , the third isomorphism is Proposition  4.18 and the last isomorphism is ( 5.3 ).
+∎ 
+
+ Remark 5.4 . 
+
+ When H i ​ ( 𝔫 , π ) \mathrm{H}_{i}(\mathfrak{n},\pi) is known to be Casselman-Wallach, then by the uniqueness of Casselman-Wallach globalization, there is a natural map 
+
+ H i ​ ( 𝔫 , π K ) ∞ ⟶ H i ​ ( 𝔫 , π ) \mathrm{H}_{i}(\mathfrak{n},\pi_{K})^{\infty}\longrightarrow\mathrm{H}_{i}(\mathfrak{n},\pi) 
+
+ induced by H i ​ ( 𝔫 , π K ) ​ H i ​ ( 𝔫 , π ) \mathrm{H}_{i}(\mathfrak{n},\pi_{K})\mathrm{H}_{i}(\mathfrak{n},\pi) . One can verify that it is identical to the composition ( 5.5 ). 
+
+ Lastly, we remark that the maximal parabolic subgroups of classical groups have finitely many coadjoint orbits on their unipotent radicals, see  [ HG99 , Theorem 1.1] . Hence, to complete our strategy, it is desirable to have following lemma. 
+
+ Lemma 5.5 . 
+
+ Let P ⊂ Q P\subset Q be two standard parabolic subgroups of a real reductive group G G , with Levi decompositions P = L ​ N P=LN and Q = M ​ U Q=MU . If the comparison conjecture  1.1 holds for Casselman-Wallach representations of G G with parabolic subgroup Q Q , and Casselman-Wallach representations of M M with parabolic subgroup M ∩ P M\cap P . Then, the comparison conjecture  1.1 also holds for Casselman-Wallach representations of G G with parabolic subgroup P P . 
+
+ Proof. 
+
+ The proof is similar as  [ WZ25 , Lemma 8.11] . Let π \pi be a Casselman-Wallach representation of G G . Let V := N ∩ M V:=N\cap M . Consider the double complex given by the Koszul resolution 
+
+ P p , q := ∧ p 𝔳 ⊗ ∧ q 𝔲 ⊗ π , P_{p,q}:=\wedge^{p}\mathfrak{v}\otimes\wedge^{q}\mathfrak{u}\otimes\pi, 
+
+ then 
+
+ H i ​ ( Tot ⁡ ( P ∙ , ∙ ) ) = H i ​ ( 𝔫 , π ) . \mathrm{H}_{i}(\mathrm{Tot}(P_{\bullet,\bullet}))=\mathrm{H}_{i}(\mathfrak{n},\pi). 
+
+ The total complex admits a finite increasing filtration ℱ j := Tot p ≤ j , ∙ \mathcal{F}^{j}:=\mathrm{Tot}_{p\leq j,\bullet} with 
+
+ E 2 p , q = H p ​ ( 𝔳 , H q ​ ( 𝔲 , π ) ) . E_{2}^{p,q}=\mathrm{H}_{p}(\mathfrak{v},\mathrm{H}_{q}(\mathfrak{u},\pi)). 
+
+ Similarly, since the Casselman-Wallach globalization functor is exact, there is a spectral sequence for H i ​ ( 𝔫 , π K ) ∞ \mathrm{H}_{i}(\mathfrak{n},\pi_{K})^{\infty} whose 
+
+ E 2 p , q = H p ​ ( 𝔳 , H q ​ ( 𝔲 , π K ) ) ∞ . E_{2}^{p,q}=\mathrm{H}_{p}(\mathfrak{v},\mathrm{H}_{q}(\mathfrak{u},\pi_{K}))^{\infty}. 
+
+ Then by assumption, the natural isomorphism map 
+
+ H p ​ ( 𝔳 , H q ​ ( 𝔲 , π K ) ) ∞ ≃ H p ​ ( 𝔳 , H q ​ ( 𝔲 , π ) K ) ∞ ≃ H p ​ ( 𝔳 , H q ​ ( 𝔲 , π ) ) \mathrm{H}_{p}(\mathfrak{v},\mathrm{H}_{q}(\mathfrak{u},\pi_{K}))^{\infty}\simeq\mathrm{H}_{p}(\mathfrak{v},\mathrm{H}_{q}(\mathfrak{u},\pi)_{K})^{\infty}\simeq\mathrm{H}_{p}(\mathfrak{v},\mathrm{H}_{q}(\mathfrak{u},\pi)) 
+
+ intertwines two spectral sequences, where the first isomorphism uses the comparison for Q Q , and the second uses the comparison for M M with parabolic M ∩ P M\cap P . This implies that the natural map H i ​ ( 𝔫 , π K ) ∞ ​ H i ​ ( 𝔫 , π ) \mathrm{H}_{i}(\mathfrak{n},\pi_{K})^{\infty}\mathrm{H}_{i}(\mathfrak{n},\pi) is an isomorphism for any integer i i .
+∎ 
+
+ 6. Transitivity of (co)-standard objects 
+
+ In this section, we investigate the transitivity of the Casselman-Jacquet functor. Our idea is to reduce the computation of the Casselman-Jacquet functor to maximal parabolic cases. We remark that, by Theorem  2.16 and the related discussion in  [ WZ25 , subsection 2.5] , the three families 
+
+ { [ 𝒱 ⁡ ( τ ) ] } , { [ 𝒬 ⁡ ( τ ) ] } , { [ ℒ ⁡ ( τ ) ] } , \{[\mathcal{V}(\tau)]\},\qquad\{[\mathcal{Q}(\tau)]\},\qquad\{[\mathcal{L}(\tau)]\}, 
+
+ where τ \tau runs over irreducible objects in CW L \mathrm{CW}_{L} , each forms a basis for the Grothendieck group of the category 𝒞 ​ ( 𝔤 , L ) f \mathcal{C}(\mathfrak{g},L)_{f} . Our idea is to study the relationship between the smooth Casselman-Jacquet functor and these bases. 
+
+ We first introduce the viewpoint from the dual side. Let P = L ​ N P=LN be an almost linear Nash group with a Levi decomposition. Let π ∈ 𝒮 ​ m ​ o ​ d P \pi\in\mathcal{S}mod_{P} . By  [ CWYZ26 , Proposition 5.1] , the canonical map π ​ CJ ∞ ​ ( π ) \pi\mathrm{CJ}^{\infty}(\pi) is surjective. Thus, we have a topological isomorphism 
+
+ (6.1) 
+
+ CJ N ∞ ​ ( π ) ′ ≃ lim → k ⁡ ( π ′ ) 𝔫 k , \mathrm{CJ}_{N}^{\infty}(\pi)^{\prime}\simeq\varinjlim_{k}\,(\pi^{\prime})^{\mathfrak{n}^{k}}, 
+
+ where the right-hand side is equipped with the direct limit topology, which is equivalent to the subspace topology under this circumstance. On the other hand, if we assume moreover π \pi is nuclear, then 
+
+ (6.2) 
+
+ CJ N ∞ ​ ( π ) ≃ ( lim → k ⁡ ( π ′ ) 𝔫 k ) ′ \mathrm{CJ}^{\infty}_{N}(\pi)\simeq(\varinjlim_{k}\,(\pi^{\prime})^{\mathfrak{n}^{k}})^{\prime} 
+
+ as ( 𝔤 , P ) (\mathfrak{g},P) -modules since the nuclear Fréchet space is reflexive.
+We recall two properties of the nuclear Fréchet space. 
+
+ (1) 
+
+ The closed subspace and Hausdorff quotient space of a nuclear Fréchet space is still nuclear Féchet. 
+
+ (2) 
+
+ The projective limit of a family of nuclear Fréchet spaces is still nuclear Fréchet. 
+
+ Let G G be a real reductive group. Let P ⊂ Q P\subset Q be two standard parabolic subgroups, with Levi decompositions P = L ​ N P=LN and Q = M ​ U Q=MU . Denote V := M ∩ N V:=M\cap N . 
+
+ Lemma 6.1 . 
+
+ Let π \pi be a nuclear ( 𝔤 , Q ) (\mathfrak{g},Q) -module. Then we have a natural topological isomorphism 
+
+ CJ V ∞ ​ ( CJ U ∞ ​ ( π ) ) ≃ CJ N ∞ ​ ( π ) . \mathrm{CJ}^{\infty}_{V}(\mathrm{CJ}^{\infty}_{U}(\pi))\simeq\mathrm{CJ}^{\infty}_{N}(\pi). 
+
+ In particular, as ( 𝔤 , P ) (\mathfrak{g},P) -modules, CJ N ∞ ​ ( CJ U ∞ ​ ( π ) ) ≃ CJ N ∞ ​ ( π ) \mathrm{CJ}^{\infty}_{N}(\mathrm{CJ}^{\infty}_{U}(\pi))\simeq\mathrm{CJ}^{\infty}_{N}(\pi) . 
+
+ Proof. 
+
+ The isomorphism ( 6.1 ) implies that 
+
+ CJ V ∞ ​ ( CJ U ∞ ​ ( π ) ) ≃ ( lim → k ⁡ ( lim → ℓ ⁡ ( π ′ ) 𝔲 ℓ ) 𝔳 k ) ′ . \mathrm{CJ}^{\infty}_{V}(\mathrm{CJ}^{\infty}_{U}(\pi))\simeq\left(\varinjlim_{k}\left(\varinjlim_{\ell}\,(\pi^{\prime})^{\mathfrak{u}^{\ell}}\right)^{\mathfrak{v}^{k}}\right)^{\prime}. 
+
+ since CJ U ∞ ​ ( π ) \mathrm{CJ}^{\infty}_{U}(\pi) is nuclear. Hence, it suffices to prove lim → k ⁡ ( lim → ℓ ⁡ ( π ′ ) 𝔲 ℓ ) 𝔳 k = lim → k ⁡ ( π ′ ) 𝔫 k \varinjlim_{k}\left(\varinjlim_{\ell}\,(\pi^{\prime})^{\mathfrak{u}^{\ell}}\right)^{\mathfrak{v}^{k}}=\varinjlim_{k}(\pi^{\prime})^{\mathfrak{n}^{k}} . Since 
+
+ ( π ′ ) 𝔫 k ⊂ ( π ′ ) 𝔲 k ∩ ( π ′ ) 𝔳 k , (\pi^{\prime})^{\mathfrak{n}^{k}}\subset(\pi^{\prime})^{\mathfrak{u}^{k}}\cap(\pi^{\prime})^{\mathfrak{v}^{k}}, 
+
+ the right-hand side is contained in the left-hand side. Conversely, note that 𝔫 \mathfrak{n} is nilpotent, namely, there is a positive integer N N such that 
+
+ (6.3) 
+
+ [ [ 𝔫 , 𝔫 ] … , 𝔫 ] ⏟ N = 0 . [[\mathfrak{n},\mathfrak{n}\underbrace{]\dots,\mathfrak{n}]}_{N}=0. 
+
+ Thus, for any two fixed integers k , ℓ k,\ell , there exists a sufficiently large integer t t , such that for any monomial 
+
+ X = X 1 ​ … ​ X t , X i ∈ 𝔲 ​  or  ​ X i ∈ 𝔳 , X=X_{1}\dots X_{t},X_{i}\in\mathfrak{u}\text{ or }X_{i}\in\mathfrak{v}, 
+
+ either X ∈ U ⁡ ( 𝔤 ) ​ 𝔲 ℓ X\in\mathrm{U}(\mathfrak{g})\mathfrak{u}^{\ell} or X ∈ U ⁡ ( 𝔤 ) ​ 𝔳 k X\in\mathrm{U}(\mathfrak{g})\mathfrak{v}^{k} . Consequently, we obtain the inverse containment.
+∎ 
+
+ In what follows, we discuss the relation between the Casselman-Jacquet functor and (dual) Verma modules. 
+
+ Proposition 6.2 . 
+
+ Let τ \tau be a Casselman-Wallach representation of M M . Then we have a natural isomorphism 
+
+ CJ N ∞ ​ ( 𝒬 ⁡ ( τ ) ) ≃ 𝒬 ⁡ ( CJ V ∞ ​ ( τ ) ) . \mathrm{CJ}_{N}^{\infty}(\mathcal{Q}(\tau))\simeq\mathcal{Q}(\mathrm{CJ}_{V}^{\infty}(\tau)). 
+
+ Proof. 
+
+ Since 𝒬 ⁡ ( τ ) \mathcal{Q}(\tau) is nuclear, by ( 6.2 ), 
+
+ CJ N ∞ ​ ( 𝒬 ⁡ ( τ ) ) ≃ ( lim → k ⁡ ( 𝒬 ​ ( τ ) ′ ) 𝔫 k ) ′ ≃ ( lim → k ⁡ ( U ⁡ ( 𝔤 ) ⊗ U ⁡ ( 𝔮 ) τ ′ ) 𝔫 k ) ′ . \mathrm{CJ}_{N}^{\infty}(\mathcal{Q}(\tau))\simeq\left(\varinjlim_{k}(\mathcal{Q}(\tau)^{\prime})^{\mathfrak{n}^{k}}\right)^{\prime}\simeq\left(\varinjlim_{k}(\mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\mathfrak{q})}\tau^{\prime})^{\mathfrak{n}^{k}}\right)^{\prime}. 
+
+ Hence, the result follows from the following claim: 
+
+ (6.4) 
+
+ lim → k ⁡ ( U ⁡ ( 𝔤 ) ⊗ U ⁡ ( 𝔮 ) τ ′ ) 𝔫 k = U ⁡ ( 𝔤 ) ⊗ lim → k U ⁡ ( 𝔮 ) ⁡ ( τ ′ ) 𝔳 k \varinjlim_{k}(\mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\mathfrak{q})}\tau^{\prime})^{\mathfrak{n}^{k}}=\mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\mathfrak{q})}\varinjlim_{k}(\tau^{\prime})^{\mathfrak{v}^{k}} 
+
+ since CJ V ∞ ​ ( τ ) ′ ≃ lim → k ⁡ ( τ ′ ) 𝔳 k \mathrm{CJ}_{V}^{\infty}(\tau)^{\prime}\simeq\varinjlim_{k}(\tau^{\prime})^{\mathfrak{v}^{k}} for Casselman-Wallach representation τ \tau . 
+
+ • 
+
+ “RHS ⊂ \subset LHS”: For any X ∈ U ⁡ ( 𝔤 ) X\in\mathrm{U}(\mathfrak{g}) and any positive integer k k , there exists a positive integer N N such that 𝔫 N ​ X ⊂ U ⁡ ( 𝔤 ) ​ 𝔫 k \mathfrak{n}^{N}X\subset\mathrm{U}(\mathfrak{g})\mathfrak{n}^{k} . 
+
+ • 
+
+ “LHS ⊂ \subset RHS”: Fix a set of root vectors in 𝔲 ¯ \overline{\mathfrak{u}} . This gives a set of standard PBW basis ℬ 𝔲 \mathcal{B}_{\mathfrak{u}} in U ⁡ ( 𝔲 ¯ ) \mathrm{U}(\overline{\mathfrak{u}}) . Since U ⁡ ( 𝔤 ) ⊗ U ⁡ ( 𝔮 ) τ ′ ≃ U ⁡ ( 𝔲 ¯ ) ⊗ τ ′ \mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\mathfrak{q})}\tau^{\prime}\simeq\mathrm{U}(\overline{\mathfrak{u}})\otimes\tau^{\prime} , we express an element X X in lim → k ⁡ ( U ⁡ ( 𝔤 ) ⊗ U ⁡ ( 𝔮 ) τ ′ ) 𝔫 k \varinjlim_{k}(\mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\mathfrak{q})}\tau^{\prime})^{\mathfrak{n}^{k}} under the basis ℬ 𝔲 \mathcal{B}_{\mathfrak{u}} : 
+
+ X = ∑ B i ∈ ℬ 𝔲 B i ⊗ β i , β i ∈ τ ′ . X=\sum_{B_{i}\in\mathcal{B}_{\mathfrak{u}}}B_{i}\otimes\beta_{i},\beta_{i}\in\tau^{\prime}. 
+
+ We argue by induction on the number of nonzero coefficients β i \beta_{i} . Let B j B_{j} be a minimal element in ℬ 𝔲 \mathcal{B}_{\mathfrak{u}} under the partial order defined by positive roots such that β j ≠ 0 \beta_{j}\neq 0 . Suppose 𝔫 k ⋅ X = 0 \mathfrak{n}^{k}\cdot X=0 . Then for any Y ∈ 𝔫 k Y\in\mathfrak{n}^{k} , 
+
+ Y ​ X = ∑ B i ∈ ℬ 𝔲 B i ⊗ Y ​ β i + ∑ B i ∈ ℬ 𝔲 B i ⊗ γ i , YX=\sum_{B_{i}\in\mathcal{B}_{\mathfrak{u}}}B_{i}\otimes Y\beta_{i}+\sum_{B_{i}\in\mathcal{B}_{\mathfrak{u}}}B_{i}\otimes\gamma_{i}, 
+
+ where γ i ≠ 0 \gamma_{i}\neq 0 only if B i > B ℓ B_{i}>B_{\ell} for some ℓ \ell such that β ℓ ≠ 0 \beta_{\ell}\neq 0 . Therefore, 
+
+ Y ​ β j = 0 ​  for any  ​ Y ∈ 𝔫 k , Y\beta_{j}=0\text{ for any }Y\in\mathfrak{n}^{k}, 
+
+ which implies β j ∈ ( τ ′ ) 𝔳 k \beta_{j}\in(\tau^{\prime})^{\mathfrak{v}^{k}} since U ⁡ ( 𝔫 ) ≃ U ⁡ ( 𝔫 ) ​ 𝔲 ⊕ U ⁡ ( 𝔳 ) \mathrm{U}(\mathfrak{n})\simeq\mathrm{U}(\mathfrak{n})\mathfrak{u}\oplus\mathrm{U}(\mathfrak{v}) . Thus, 
+
+ X − B j ⊗ β j ∈ lim → k ⁡ ( U ⁡ ( 𝔤 ) ⊗ U ⁡ ( 𝔮 ) τ ′ ) 𝔫 k , X-B_{j}\otimes\beta_{j}\in\varinjlim_{k}(\mathrm{U}(\mathfrak{g})\otimes_{\mathrm{U}(\mathfrak{q})}\tau^{\prime})^{\mathfrak{n}^{k}}, 
+
+ and the result follows from the induction hypothesis. 
+
+ ∎ 
+
+ Proposition 6.3 . 
+
+ Let τ \tau be a Casselman-Wallach representation of M M . Then we have a natural isomorphism 
+
+ CJ N ∞ ​ ( 𝒱 ⁡ ( τ ) ) ≃ 𝒱 ⁡ ( CJ V ∞ ​ ( τ ) ) . \mathrm{CJ}_{N}^{\infty}(\mathcal{V}(\tau))\simeq\mathcal{V}(\mathrm{CJ}_{V}^{\infty}(\tau)). 
+
+ Proof. 
+
+ By the definition of the formal Verma module, the 𝔲 \mathfrak{u} -action on 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) can be integrated, via the logarithmic map, to a smooth moderate growth U U -action. Hence, by Lemma  6.1 , we have a short exact sequence 
+
+ 0 ⟶ ⋂ k 𝔳 k ​ 𝒱 ​ ( τ ) ¯ ⟶ 𝒱 ⁡ ( τ ) ⟶ CJ V ∞ ​ ( 𝒱 ⁡ ( τ ) ) ≃ CJ N ∞ ​ ( 𝒱 ⁡ ( τ ) ) ⟶ 0 . 0\longrightarrow\bigcap_{k}\overline{\mathfrak{v}^{k}\mathcal{V}(\tau)}\longrightarrow\mathcal{V}(\tau)\longrightarrow\mathrm{CJ}_{V}^{\infty}(\mathcal{V}(\tau))\simeq\mathrm{CJ}_{N}^{\infty}(\mathcal{V}(\tau))\longrightarrow 0. 
+
+ On the other hand, since the functor 𝒱 ⁡ ( ⋅ ) \mathcal{V}(\cdot) is exact, we have another short exact sequence 
+
+ 0 ⟶ 𝒱 ( ∩ k 𝔳 k ​ τ ¯ ) ⟶ 𝒱 ( τ ) ⟶ 𝒱 ( CJ V ∞ ( τ ) ) ⟶ 0 . 0\longrightarrow\mathcal{V}(\cap_{k}\overline{\mathfrak{v}^{k}\tau})\longrightarrow\mathcal{V}(\tau)\longrightarrow\mathcal{V}(\mathrm{CJ}_{V}^{\infty}(\tau))\longrightarrow 0. 
+
+ Therefore, it suffices to show that 
+
+ ⋂ k 𝔳 k ​ 𝒱 ​ ( τ ) ¯ = 𝒱 ( ∩ k 𝔳 k ​ τ ¯ ) . \bigcap_{k}\overline{\mathfrak{v}^{k}\mathcal{V}(\tau)}=\mathcal{V}(\cap_{k}\overline{\mathfrak{v}^{k}\tau}). 
+
+ We realize 𝒱 ⁡ ( τ ) \mathcal{V}(\tau) as U ⁡ [ [ 𝔲 ] ] ​ ⊗ ^ ​ τ \mathrm{U}[[\mathfrak{u}]]\widehat{\otimes}\tau . 
+
+ • 
+
+ “ RHS ⊂ \subset LHS”: Since 𝒱 ⁡ ( τ ) = U ⁡ [ [ 𝔲 ] ] ⊗ τ ¯ \mathcal{V}(\tau)=\overline{\mathrm{U}[[\mathfrak{u}]]\otimes\tau} , it suffices to prove that for any positive integer k k , there is an integer t t , such that 
+
+ U ⁡ [ [ 𝔲 ] ] ⊗ 𝔳 t ​ τ ⊂ 𝔫 k ​ ( U ⁡ [ [ 𝔲 ] ] ⊗ τ ) . \mathrm{U}[[\mathfrak{u}]]\otimes\mathfrak{v}^{t}\tau\subset\mathfrak{n}^{k}(\mathrm{U}[[\mathfrak{u}]]\otimes\tau). 
+
+ Assume that 𝔫 \mathfrak{n} satisfies ( 6.3 ). Then for any X ∈ U ⁡ [ [ 𝔲 ] ] X\in\mathrm{U}[[\mathfrak{u}]] , 
+
+ [ [ X , 𝔳 ] … , 𝔳 ] ⏟ N ⊂ 𝔲 2 U [ [ 𝔲 ] ] . [[X,\mathfrak{v}\underbrace{]\dots,\mathfrak{v}]}_{N}\subset\mathfrak{u}^{2}\mathrm{U}[[\mathfrak{u}]]. 
+
+ Thus, t = k ⁡ ( 1 + N ) t=k(1+N) is one of the choices. 
+
+ • 
+
+ “ LHS ⊂ \subset RHS”: Let x ∈ ⋂ k 𝔳 k ​ 𝒱 ​ ( τ ) ¯ x\in\bigcap_{k}\overline{\mathfrak{v}^{k}\mathcal{V}(\tau)} , then there exists a sequence of elements { x i } \{x_{i}\} such that 
+
+ x i ∈ 𝔳 k ​ ( U ⁡ [ [ 𝔲 ] ] ⊗ τ ) ​  and  ​ x i ​ x . x_{i}\in\mathfrak{v}^{k}(\mathrm{U}[[\mathfrak{u}]]\otimes\tau)\text{ and }x_{i}x. 
+
+ Since 𝔫 \mathfrak{n} is nilpotent, for any integer k k , there exists a sufficiently large positive integer t ⁡ ( k ) t(k) such that 
+
+ 𝔳 t ​ U ​ [ [ 𝔲 ] ] ⊂ U ⁡ [ [ 𝔲 ] ] ​ 𝔲 k + U ⁡ [ [ 𝔲 ] ] ​ 𝔳 k . \mathfrak{v}^{t}\mathrm{U}[[\mathfrak{u}]]\subset\mathrm{U}[[\mathfrak{u}]]\mathfrak{u}^{k}+\mathrm{U}[[\mathfrak{u}]]\mathfrak{v}^{k}. 
+
+ Consequently, x t ⁡ ( k ) = y t ⁡ ( k ) + z t ⁡ ( k ) x_{t(k)}=y_{t(k)}+z_{t(k)} , for some 
+
+ y t ⁡ ( k ) ∈ U ⁡ [ [ 𝔲 ] ] ​ 𝔲 k ⊗ τ , x t ⁡ ( k ) ∈ U ⁡ [ [ 𝔲 ] ] ⊗ 𝔳 k ​ τ . y_{t(k)}\in\mathrm{U}[[\mathfrak{u}]]\mathfrak{u}^{k}\otimes\tau\quad,\quad x_{t(k)}\in\mathrm{U}[[\mathfrak{u}]]\otimes\mathfrak{v}^{k}\tau. 
+
+ In other words, x t ⁡ ( k ) x_{t(k)} converges to x x since y t ⁡ ( k ) y_{t(k)} converges to zero, which implies that x ∈ 𝒱 ⁡ ( 𝔳 k ​ τ ¯ ) x\in\mathcal{V}(\overline{\mathfrak{v}^{k}\tau}) for any positive integer k k . 
+
+ ∎ 
+
+ References 
+
+ [AGS15a] 
+ A. Aizenbud, D. Gourevitch and S. Sahi, Derivatives for representations of G ​ L ​ ( n , ℝ ) GL(n,\mathbb{R}) and G ​ L ​ ( n , ℂ ) GL(n,\mathbb{C}) , Israel Journal of Math. 206 (2015), 1–38; see also arXiv:1109.4374 [math.RT].
+
+ [AGS15b] 
+ by same author, Twisted homology of the mirabolic nilradical , Israel Journal of Mathematics 206 (2015), 39–88.
+
+ [AM18] 
+ M. F. Atiyah and I. G. Macdonald, Introduction to commutative algebra , CRC press, 2018.
+
+ [Bar03] 
+ E. M. Baruch, A proof of Kirillov’s conjecture ,
+Annals of Mathematics, 158 , 207-252 (2003).
+
+ [BZ77] 
+ I. N. Bernstein and A. V. Zelevinsky, Induced representations of reductive p-adic groups , I, Ann. Sci. Ecole Norm. Sup. 10 (1977), 441-472.
+
+ [Ch21] 
+ K.Y. Chan, Homological branching law for ( GL n + 1 ​ ( F ) , GL n ​ ( F ) ) (\mathrm{GL}_{n+1}(F),\mathrm{GL}_{n}(F)) : projectivity and indecomposability, Invent. math. 225 (2021), 299-345. https://doi.org/10.1007/s00222-021-01033-5.
+
+ [Ch25] 
+ K.Y. Chan, Construction of simpe quotients of Bernstein-Zelevinsky derivatives and highest derivative multisegments I: reduction to combinatorics, Transactions of the AMS (Series B) (2025).
+
+ [CO78] 
+ W. Casselman and M.S. Obsorne, The restriction of admissible representations to 𝔫 \mathfrak{n} , Math. Ann. 233 (1978), 193-198.
+
+ [CPS17] 
+
+J. W. Cogdell and I. I. Piatetski-Shapiro, Derivatives and L L -functions for GL n \mathrm{GL}_{n} ,
+in Representation Theory, Number Theory, and Invariant Theory in Honor of Roger Howe on the Occasion of His Seventieth Birthday,
+Progress in Mathematics, 323 , Birkhäuser/Springer, 2017, pp. 57–172.
+
+ [CSa21] 
+
+K. Y. Chan and G. Savin,
+ A vanishing Ext-branching theorem for ( GL n + 1 ​ ( F ) , GL n ​ ( F ) ) (\mathrm{GL}_{n+1}(F),\mathrm{GL}_{n}(F)) . Duke Math. J. 170 (2021), no. 10, 2237–2261.
+
+ [CS21] 
+ Y. Chen and B. Sun, Schwartz homologies of representations of almost linear Nash groups . J. Funct. Anal. 280 (2021), no. 7, Paper No. 108817, 50 pp.
+
+ [CWYZ26] 
+ Kei Yuen Chan, Kaidi Wu, Jun Yu, Hongfeng Zhang, Stability of the smooth Casselman-Jacuqet functor , 2026, preprint.
+
+ [Fd91] 
+
+F. du Cloux,, Sur les représentations différentiables des groupes de Lie algébriques , Ann. Sci. Ecole Norm. Sup. 24 , no. 3, 257–318 (1991).
+
+ [FJ98] 
+ F. G. Friedlander and M. Joshi, Introduction to the Theory of Distributions (2nd ed.). Cambridge University Press, (1998).
+
+ [Gou17] 
+
+D. Gourevitch,
+ Composition series for degenerate principal series of GL ⁡ ( n ) \mathrm{GL}(n) ,
+C. R. Math. Acad. Sci. Soc. R. Can., 39(1):1–12, 2017.
+
+ [GGS17] 
+ Raul Gomez, Dmitry Gourevitch, and Siddhartha Sahi. ”Generalized and degenerate Whittaker models.” Compositio Mathematica 153.2 (2017): 223-256.
+
+ [GK72] 
+ I. M. Gelfand and D. A. Kazhdan, On the representation of the group G ​ L ​ ( n , K ) GL(n,K) where K K is a local field , Functional Analysis and its Applications, vol. 6, no. 4 (1972) pp. 315-317.
+
+ [GS15] 
+
+D. Gourevitch and S. Sahi,
+ Degenerate Whittaker functionals for real reductive groups .
+Amer. J. Math. 137 (2015), no. 2, 439–472.
+
+ [HG99] 
+
+L. Hille and R. Gerhard , ”A classification of parabolic subgroups of classical groups with a finite number of orbits on the unipotent radical” , Transformation groups 4.1 (1999): 35-52.
+
+ [HS83a] 
+ H. Hecht and W. Schmid, Characters, asymptotics and 𝔫 \mathfrak{n} -homology of Harish-Chandra modules , Acta Math., 151 (1983.), 49–151.
+
+ [HS83b] 
+ by same author,
+ On the asymptotics of Harish-Chandra modules ,
+J. Reine Angew. Math., 343 (1983), pp. 169-183
+
+ [HT98] 
+ H. Hecht; J. Taylor, A remark on Casselman’s comparison theorem. Geometry and Representation
+Theory of Real and p p -adic Groups, Córdoba, 1995, Progr. Math., vol. 158 , Birkhäuser Boston, Boston, MA, 1998,
+pp. 139-146.
+
+ [JZ18] 
+
+D. Jiang and L. Zhang, Local root numbers and spectrum of the local descents for orthogonal groups: p p -adic case ,
+Algebra Number Theory 12 (2018), no. 6, 1489–1535.
+
+ [Ka93] 
+ M. Kashiwara, Equivariant derived category and
+representation of real semisimple Lie groups , Ann. Inst. Fourier, Grenoble
+43, 5 (1994), 1597-1618.
+
+ [LLY21] 
+
+N. Li, G. Liu and J. Yu, A proof of Casselman’s comparison theorem. Represent. Theory 25 (2021): 994–1020.
+
+ [Ne18] 
+ Yury A. Neretin, Restriction of representations of GL ⁡ ( n + 1 , ℂ ) \mathrm{GL}(n+1,\mathbb{C}) to GL ⁡ ( n , ℂ ) \mathrm{GL}(n,\mathbb{C}) and action of the Lie overalgebra , Algebr. Represent. Theory 21 (2018), no. 5, 1087–1117.
+
+ [Sah89] 
+ S. Sahi, On Kirillov’s conjecture for
+Archimedean fields, Compositio Math. 72 , 67-86 (1989).
+
+ [Sch66] 
+ Schwartz, Laurent, Théorie des distributions. Hermann, Paris, 1966.
+
+ [Sun15] 
+ Binyong Sun Almost linear Nash groups. Chinese Annals of Mathematics, Series B, 36 , (2015), 355–400.
+
+ [Vog78] 
+ D. A. Vogan, Gelfand-Kirillov dimension for Harish-Chandra modules , Inventiones mathematicae (1978) Volume: 48, page 75-98.
+
+ [Vog08] 
+ by same author, Unitary representations and complex analysis. Representation theory and complex analysis, 259-344,
+Lecture Notes in Math., 1931 , Springer, Berlin, 2008.
+
+ [Wal92] 
+ N. Wallach: Real Reductive groups I , Pure and
+Applied Math. 132I , Academic Press, Boston, MA (1992).
+
+ [WZ25] 
+ Kaidi Wu, Hongfeng Zhang: Archimedean Bernstein-Zelevinsky Theory and Homological Branching Laws. Preprint, arXiv:2509.08719
+
+ [WZ26] 
+ by same author, Casselman-Jacquet functor for parabolic induced representations, 2026, preprint.
+
+ [Ze80] 
+ A. Zelevinsky, Induced representations of reductive p-adic groups II , Ann. Sci. Ecole Norm. Sup. 13 (1980), 154-210.
+
+ Experimental support, please
+ view the build logs 
+ for errors. Generated by
+
+ L
+ A 
+ T
+ E 
+
+ xml 
+
+ .
+
+ Instructions for reporting errors 
+ We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+ support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+ methods listed below: 
+
+ Click the "Report Issue" ( 
+
+ ) button, located in the page header. 
+
+ Tip: You can select the relevant text first, to include it in your report. 
+ Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+ may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+ should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+ all. 
+ Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions . 
+
+ We gratefully acknowledge support from our major funders ,
+ member institutions , ,
+ and all contributors.
+
+ About · 
+ Help · 
+ Contact · 
+ Subscribe · 
+ Copyright · 
+ Privacy · 
+ Accessibility · 
+ Operational Status (opens in new tab) 
+

@@ -1,0 +1,39 @@
+# 1.2.840 — the trained amateur
+
+The founding paper's own bridge from
+two models toward one. Its last
+appendix trains the weak pole
+instead of borrowing it: take
+prompts, beam-search the expert on
+them and harvest the degeneration
+the search produces, then
+prefix-tune a small model — a soft
+prompt of length ten — on the
+harvest, and install the tuned
+model as the amateur (beamprefix).
+The weak pole is then made of the
+expert's own worst behaviour, so
+its failures rhyme with the
+expert's by construction rather
+than by family resemblance.
+Against nucleus sampling the
+trained amateur wins as the
+borrowed one does (the appendix's
+preference table reprints the main
+table's rows for its contrast); set
+against the off-the-shelf amateur
+in the appendix's full tables, its
+rows are mixed — coherence higher,
+MAUVE lower — and the paper does
+not remark the trade (Q304). The
+one-model shapes filed later in
+this book — a layer read against
+the final layer, a context withheld
+from itself — are this move carried
+inside a single network: the weak
+pole manufactured from the strong
+one's own behaviour, no second
+model bought. The book filed those
+descendants first; the ancestor's
+version stands here. (Paper 067,
+Chapter 85.)

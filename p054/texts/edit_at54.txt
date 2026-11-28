@@ -1,0 +1,37 @@
+
+Paper 054 extends the cluster (Chapter
+72): 1.2.722 self-contrast decoding;
+1.2.723 layer noise; 1.2.724 the
+optimal contrastive layer; 1.2.725 the
+quantification strategy; 1.2.726 the
+prompt–layer database; 1.2.727 the
+layer predictor; 1.2.728 the
+no-contrast label; 1.2.729 similarity
+layer selection; 1.2.730 the
+hesitation point; 1.2.731 the noisy
+half; 1.2.732 the right answer on a
+wrong path. The cluster's eleventh
+paper, and its first whose trajectory
+is a single forward pass: where the
+founding papers read the trajectory,
+Paper 039 gated a contrast by its
+confidence, Paper 040 manufactured the
+recurrence, Paper 042 priced its
+loops, Paper 043 aligned its steps,
+Paper 044 priced its prefixes, Paper
+046 constructed its steps, Paper 047
+distributed an outcome reward along
+its whole length, Paper 048 pretrained
+the trajectory itself and Paper 050
+taught it an algorithm by its final
+answer, this one replaces the
+recurrence with depth — the contrast
+drawn between the final layer and an
+early layer of the same pass — and
+spends its novelty upstream of the
+subtraction, on a machine that chooses
+the contrasted layer per input from
+labels a gold-scored search supplied.
+Standoff map for the extension
+(1.2.722-1.2.732): no new foundation;
+the extension stands on 1.2.525.

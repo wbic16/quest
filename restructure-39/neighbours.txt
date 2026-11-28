@@ -1,0 +1,270 @@
+===== 1.2.716 (708 chars) =====
+# 1.2.716 — the reference-answer judge
+
+A second model, handed a reference
+answer it did not produce, scoring a
+response against it: in the report,
+Qwen2.5-72B-Instruct judging the
+flagship's general-RL outputs. The
+judged object is the response; the
+evidence — the reference answer, and
+the judge's reading of it — lies
+beyond the response; and the verdict
+is consumed inside the training loop
+as reward, not at any grading after
+it. It is the device cluster J's
+crossing condition names — a second
+model, consulted for a verdict whose
+evidence lies beyond the judged object
+(62.2.2) — and its filing at 71.2.2 is
+the walk's first crossing. Its
+standing question is Q249: the
+reward's ceiling is the judge.
+
+===== 1.2.525 (1667 chars) =====
+Concept: contrastive decoding. A decoding
+rule (Li et al. 2022; ACL 2023): score
+each candidate next token by the
+difference of the log-probabilities a
+strong predictor (the expert) and a
+weaker, aligned reference (the amateur,
+1.2.837) assign it, and search — beam
+search in the founding paper — for the
+continuation that maximizes the
+difference, subject to the plausibility
+constraint (1.2.836): only tokens the
+expert itself finds plausible may
+compete, so the subtraction is gated by
+the expert's confidence, not leashed by
+a strength. The founding form carries
+no strength coefficient — the
+difference's weight is one. The weighted
+form z' = z_s + w(z_s - z_w), under
+which this concept was first filed, is
+the descendants' generalization —
+LoopCD (1.2.526), context-aware
+decoding, DoLa and classifier-free
+guidance each carry a strength — read
+back into the ancestor by its lineage,
+the reasoning namesake of Chapter 81
+among them; the text is corrected here
+from the founding paper (Paper 067,
+Chapter 85, 2026-11-25). The reference
+must be aligned: the same vocabulary,
+the same task, the same kinds of errors
+made more strongly (1.2.838). The known
+ways of getting one all cost something:
+a second, smaller model; a trained copy
+of the expert's own degeneration
+(1.2.840); a perturbed prompt
+(context-aware decoding); an
+intermediate layer of the same dense
+model (DoLa). Kin in diffusion models:
+classifier-free guidance and
+autoguidance, which contrast a model
+against a degraded version of itself.
+Paper 038's move is to find the pair
+inside one recurrent trajectory
+(1.2.526). Source: Paper 067 (the
+founding text); the lineage as Paper
+038 states it.
+
+===== 1.2.699 (609 chars) =====
+# 1.2.699 — the answer key
+
+The stored table of correct answers
+that scoring consults: thirty strings,
+one per problem, standing in for the
+examination's worked solutions, which
+are not in the artifact. A key is a
+reference distinct from every object it
+will ever judge, and its evidence — the
+setters' solutions — lies beyond the
+judged object by construction. It is,
+as a device, exactly what the J
+crossing statements name — a stored
+table of correct answers, consulted
+for verdicts (62.2.2) — filed here as a
+thing in itself rather than as a
+mechanism inside a method; the seam
+that filing opens is Q242.
+
+===== 1.2.708 (632 chars) =====
+# 1.2.708 — the key's borrowed authority
+
+The key is correct, where it is
+correct, because the examination's
+answers are: the artifact carries no
+derivation of any entry, so its
+verdicts inherit trust rather than earn
+it. The house's recomputation (70.1.3)
+repaid twenty-two of the thirty
+entries with derivations of its own;
+the remaining eight stand on the
+borrowed authority still (Q245). The
+one malformed string among the thirty
+(70.1.4) is the borrowing made visible:
+between the examination and the
+artifact stands a transcription layer,
+human and unaudited, and the key's
+authority passes through it unchanged
+in name only.
+
+===== 1.2.734 (927 chars) =====
+# 1.2.734 — the LoopLM scaling laws
+
+The fitted pair of laws the paper
+derives for the looped family, in the
+Chinchilla form (foundation 1.3.281):
+a total-loss law in model size,
+training tokens and maximum recurrent
+step, fitted at R² = 0.9596; and a
+step-wise law in size, tokens and the
+current step, fitted at R² = 0.8898,
+0.8146 and 0.795 for maximum steps of
+2, 4 and 8 — each shown to generalize
+to held-out sizes, data fractions and
+steps in Appendix E. The two laws are
+not independent: substituting the
+step-wise law into the training
+objective returns the total law's
+form, the gate's distribution and the
+entropy term collapsing to a near-
+constant once training stabilizes
+(the entropy term measured at one to
+five percent of the total loss).
+Where 1.2.658 names recurrence a
+third scaling axis beside stored
+parameters and training tokens, this
+concept is the axis's first fitted
+form: the axis made predictable.
+
+===== 1.2.759 (792 chars) =====
+# 1.2.759 — the five-type answer contract
+
+The benchmark's answer discipline:
+every open-ended row declares its
+answer's type from a fixed set of
+five — numerical, expression,
+equation, tuple, interval — and
+multi-answer rows declare compounds
+of them. The contract is what lets a
+grader judge answers that are
+mathematics rather than labels: an
+expression is not right or wrong as a
+string, only under simplification; an
+equation only under normalization; a
+number only within tolerance. Against
+Chapter 70's integer answer contract
+(1.2.698), which bought mechanical
+verdicts by admitting exactly one
+type, this contract buys coverage —
+6,728 graded rows across the five
+types and 58 compound rows — at the
+price of a judging machine that can
+itself err (1.2.768). (Paper 057,
+Chapter 75.)
+
+===== 1.2.811 (940 chars) =====
+# 1.2.811 — the expert–amateur gap
+
+The paper's own account of when its
+device can work (O'Brien & Lewis,
+Paper 063, Sections 3.3 and 4.2):
+contrastive decoding amplifies
+skills the expert has learned
+better than the amateur, so it
+cannot help where the expert has
+learned nothing the amateur lacks.
+The gap is the device's fuel, and
+the paper exhibits its two zeros.
+On MATH both models stand near the
+floor and the contrast gains
+nothing; and with the chains of
+thought removed from the prompt,
+performance falls for both arms and
+the contrast again provides no
+consistent improvement — in the
+paper's words, too small a gap
+between expert and amateur to
+contrastively exploit. Every other
+member of the contrast line is, on
+this reading, a way of
+manufacturing a gap where a second
+model is unaffordable (81.2.1).
+No measure of the gap is given
+that would predict a task's gain
+before the runs are spent (Q287).
+(Paper 063, Chapter 81.)
+
+===== 1.3.377 (521 chars) =====
+# 1.3.377 — pointwise mutual information
+
+The quantity log [p(a, b) /
+(p(a)·p(b))] — equivalently
+log p(a | b) − log p(a): how much
+observing b changes the standing of
+the particular outcome a, in nats. It
+is a property of the pair of
+outcomes, not of the variables:
+mutual information is its expectation
+over all pairs. It is zero exactly
+when the two are independent at that
+pair, positive when b raises a's
+probability, negative when b lowers
+it. Paper 061 spends it between a
+context and a candidate token
+(1.2.793).
+
+===== 1.2.760 (796 chars) =====
+# 1.2.760 — the automatic scoring pipeline
+
+The grader the benchmark ships, as
+Algorithm 1 of its appendix:
+preprocess both answers; accept an
+exact match at once; compare
+intervals and tuples elementwise;
+compare numbers within the problem's
+tolerance (1e-8 by default, hand-set
+where physics requires, the value
+riding in the artifact's error field
+on 346 rows); normalize equations by
+moving all terms to one side and
+dividing through; and test
+expressions by simplifying their
+difference toward zero in SymPy. The
+pipeline is the measure's moving
+part — the piece of the instrument
+that acts — and the paper files its
+limits itself: precisions set by
+hand, expression equalities it
+cannot decide, a named error class
+(1.2.768) for the correct answers it
+marks wrong. (Paper 057, Chapter 75.)
+
+===== 1.2.764 (752 chars) =====
+# 1.2.764 — leakage minimization by transcription
+
+The benchmark's anti-contamination
+device: problems are taken from
+official competition PDFs — sources
+that circulate as images and paper
+rather than as crawlable text —
+converted by Mathpix OCR, verified
+by hand, and restructured into
+markdown Problem-Solution-Answer
+triples. The claim is probabilistic,
+not absolute: a problem that exists
+in training corpora mostly as a
+scanned page is less likely to be
+memorized verbatim than one that
+circulates as text. The device is
+the curation machine's first virtue
+and its stated limit — the
+transcription is itself a
+publication, and from the moment of
+release the table joins the
+circulation it was designed to
+avoid (1.2.704). (Paper 057,
+Chapter 75.)
+

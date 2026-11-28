@@ -1,0 +1,38 @@
+
+
+Concept: the building of a cache entry — the
+five phases of Paper 034. A builder model
+takes one problem and the source model's
+trace of solving it, and works in five
+passes. First, the input and the expected
+answer are shut apart from the rest of the
+trace. Second, the reasoning is broken into
+function-sized steps, and the steps that
+look reusable anywhere are marked. Third,
+the parts of the input that may vary across
+the problem's class are named, each with a
+description, examples of its form, and its
+lawful range.
+Fourth, the program is planned: which
+functions, their order of dependence from
+the bottom up, and which one stands at the
+root — with a grain setting, set by the
+cache's keeper, deciding how small a step
+earns its own function. Fifth, the functions
+are written one by one in a loop: each
+candidate is first matched against the
+functions already kept, then written, then
+checked in form and in the fullness of its
+narration, then run on its own piece of the
+trace and judged; on failure it is rewritten
+with the failure spelled out, and only on
+passing is it registered. The finished root
+is then tested twice over — on the problem's
+own values against the trace and the given
+answer, and again with the values pulled
+fresh from the raw wording, the pull
+repeated many times. Entries are built one
+problem at a time, each in its own small
+cache, and merged on success into the master
+cache that serves. Source: Paper 034. NEW in
+Paper 034.

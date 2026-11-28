@@ -1,0 +1,16 @@
+Foundation: pro-unipotent fundamental group
+The fundamental group (1.3.12) has arithmetic forms. The
+etale fundamental group of a curve over Q-bar is the group
+of symmetries of all its finite covers at once; its
+pro-unipotent completion over Q_p — the largest quotient
+built as iterated extensions of the trivial representation
+— is U^et, with its Galois action. Its de Rham twin U^dR
+is built from vector bundles with integrable connection
+instead of covers, and carries a Hodge filtration F and a
+Frobenius. The truncations U_n = U / U^{n+1} by the
+descending central series are finite-dimensional at each
+level n, and Kim's method compares the two through them:
+the etale side receives the global points, the de Rham
+side prices them.
+Builds on: fundamental group.
+Source: Paper 025.

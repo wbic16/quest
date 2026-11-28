@@ -1,0 +1,56 @@
+# House check for Paper 082 (Kei Yuen Chan, Kaidi Wu,
+# Jun Yu and Hongfeng Zhang, 'Stability of the smooth
+# Casselman-Jacquet functor', arXiv:2606.06243v2),
+# against the held text (p083-paper.txt). Declared
+# before integration. HELD SCOPE: ENTIRE — the arXiv
+# HTML of the version of record (v2, revised
+# 2026-08-06), fetched once and extracted whole
+# (152,974 bytes, 2,238 lines). The refs leg returned
+# zero (backlog #1: the bibliography is author-year
+# bracketed); the named hand fallback parsed all 37
+# entries and classified them against the queue —
+# 9 in-queue, 28 new at would-be ranks 676-703,
+# probable tier hand-verified entire.
+# -- Identity: the version of record stamps itself --
+present p083-paper.txt arXiv:2606.06243v2 [math.RT] 06 Aug 2026
+present p083-paper.txt Stability of the smooth Casselman-Jacquet functor
+present p083-paper.txt Kei Yuen Chan
+present p083-paper.txt Kaidi Wu
+present p083-paper.txt Jun Yu
+present p083-paper.txt Hongfeng Zhang
+present p083-paper.txt Department of Mathematics, The University of Hong Kong
+present p083-paper.txt New Cornerstone Science Laboratory
+present p083-paper.txt Beijing International Center for Mathematical Research
+present p083-paper.txt Huazhong University of Science and Technology
+present p083-paper.txt 17305223
+present p083-paper.txt 12322120
+# -- The abstract's own summary of the work --
+present p083-paper.txt stability property for the intersection of Jacquet subspaces
+present p083-paper.txt family of seminorms on the Casselman-Jacquet quotient
+present p083-paper.txt full version of the real Bernstein-Zelevinsky filtrations
+present p083-paper.txt smooth Fréchet representations of moderate growth
+# -- The constructions and the key-results diagram --
+present p083-paper.txt defined with closure
+present p083-paper.txt automatically Hausdorff
+present p083-paper.txt SmnCJ: Property of seminorms on Casselman–Jacquet quotients (Proposition 4.3)
+present p083-paper.txt StabCJs: Stability of Casselman–Jacquet submodules (Corollary 5.2)
+present p083-paper.txt TrnCJ: Transitivity of Casselman-Jacquet quotient functors (Proposition 8.2)
+present p083-paper.txt Artin-Rees lemma for Casselman-Wallach
+present p083-paper.txt Theorem 19.4
+present p083-paper.txt Conjecture 19.6
+# -- The folklore conjecture the work names --
+present p083-paper.txt folklore conjecture
+present p083-paper.txt it is believed that
+# -- Designed items: the held text's own slips --
+present p083-paper.txt we choose suitable representatives
+present p083-paper.txt be as in Example 1.13
+present p083-paper.txt the functor $\mathbf{CJ}_{P,k}^{\infty}$ is right exact
+present p083-paper.txt for any $k=,1\ldots,n$
+# -- Filing arithmetic (the preregistration's sums) --
+arith 40 + 9 == 49 tol 0
+arith 9 + 28 == 37 tol 0
+arith 930 + 8 == 938 tol 0
+arith 2148 + 17 == 2165 tol 0
+arith 307 + 4 == 311 tol 0
+# -- The queue stands preserved --
+jsonl-rows p083-queue.jsonl == 624

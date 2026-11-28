@@ -1,0 +1,17 @@
+Concept: damped sub-stepping. The
+simplest endpoint-preserving loop
+(1.2.550): replace the block's single
+step of size 1 by K steps of size 1/K —
+each sub-step moves only a K-th of the
+way the block points,
+x <- (1 - 1/K)x + (1/K)g(x), a damped or
+relaxed iteration. As K grows the
+sub-stepped trajectory converges to the
+true t = 1 endpoint at rate O(1/K): the
+loop buys accuracy at the trained
+endpoint instead of distance past it. It
+is forward Euler on a finer grid,
+nothing more exotic, and in the paper's
+bench it is the configuration the
+fancier methods must beat and mostly do
+not. Source: Paper 040 (Section 2.3).

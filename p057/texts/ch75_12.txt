@@ -1,0 +1,90 @@
+# 75.1.2 — State machines
+
+M1, the curation machine [stated]:
+the artifact's manufacture. The
+competitions are SURVEYED on the
+AoPS community platform and cataloged
+by difficulty, volume, availability,
+language, discipline and years; the
+sources are SELECTED against the
+design principles of Section 3.1;
+the official PDFs are CONVERTED by
+Mathpix OCR and VERIFIED by hand;
+each problem is STRUCTURED as a
+Problem-Solution-Answer markdown
+triple; near-duplicates are REMOVED
+by a small mathematics model's
+embeddings under cosine similarity
+(1.2.765); subfield and answer type
+are ANNOTATED by hand (1.2.766,
+1.2.759); the physics problems that
+share a scenario are COMPILED into
+progressive units, their shared
+material carried in the row's
+context field (1.2.758). NAMED GAPS:
+the deduplication's similarity
+threshold is nowhere stated, so the
+removal step cannot be re-run from
+the paper; and the manual
+verification records no error rate,
+so the OCR's residue in the released
+rows is unmeasured. Home: 75.1.2;
+concepts 1.2.758, 1.2.759, 1.2.764,
+1.2.765, 1.2.766. [stated]
+
+M2, the automatic scoring machine
+[stated]: Appendix D's Algorithm 1,
+one judged answer's passage. Ground
+truth and model output are
+PREPROCESSED; an exact match RETURNS
+true at once; intervals and tuples
+are COMPARED elementwise; a numeric
+pair is COMPARED within the
+problem's tolerance — 1e-8 by
+default, hand-set per problem where
+physics demands it, the tolerance
+riding in the artifact's error field
+on 346 rows; a pair containing '='
+is NORMALIZED as an equation, all
+terms moved to one side and divided
+through; anything else is tested as
+an EXPRESSION, its difference
+simplified by SymPy toward zero
+(1.2.760). NAMED GAPS: the machine
+has a named failure of its own —
+incorrect judging (1.2.768), correct
+answers it marks wrong, through
+hand-set precisions and expression
+equalities it cannot decide — and
+the paper names the class without
+sizing it; and theorem-proving rows
+never enter the machine at all, the
+1,748 proof problems standing
+outside automatic scoring entire.
+Home: 75.1.2; concepts 1.2.759,
+1.2.760, 1.2.768. [stated]
+
+M3, the evaluation machine [stated]:
+the paper's measurement pass. Each
+model is RUN over the open-ended
+subsets; the responses the APIs
+never returned are REMOVED before
+any accuracy is computed — the four
+causes of Appendix B.3: input limits
+exceeded, inappropriate-response
+refusals, empty responses, timeouts
+(1.2.767); the survivors are SCORED
+by M2; the subset accuracies are
+COMBINED as micro-averages, weighted
+by the subsets' problem counts.
+NAMED GAP: the removal is silent in
+the tables — no column reports how
+many problems each model lost — so
+two models' averages can stand on
+different denominators with nothing
+in the printed record to say so; the
+single-image restriction on two
+open-source models narrows their
+bases further, also without a
+printed count. Home: 75.1.2; concepts
+1.2.757, 1.2.767. [stated]

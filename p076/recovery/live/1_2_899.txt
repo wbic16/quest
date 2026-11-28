@@ -1,0 +1,38 @@
+# 1.2.899 — the remainder-weighted state
+
+What a position's output is, when
+positions halt at different steps
+(1.2.896). Not the last state the
+block computed, and not the state
+at a single chosen step: a blend,
+accumulated step by step under the
+halting distribution (Paper 076,
+Appendix C, its second listing).
+At each step the transformed state
+enters the position's output with
+a weight — the step's halting
+probability while the position is
+still running, or the remainder
+(the mass still missing from one)
+at the step where it halts — and
+the state already held keeps the
+complementary weight. The output
+is therefore the trajectory's
+states mixed in the proportions
+the halting rule itself assigned,
+and the mixture is what the next
+layer, or the output head, reads.
+The device is the bridge that
+makes per-position halting
+well-defined inside a synchronous
+machine: no position's answer is
+a hard cut at an arbitrary step,
+and a position that halts early
+still contributes its early states
+at their priced weight rather
+than being copied forward as a
+frozen equal. A descendant spends
+the same shape at training time,
+weighting exits by their
+probabilities (1.2.640). (Paper
+076, Chapter 94.)

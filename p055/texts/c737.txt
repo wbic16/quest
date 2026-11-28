@@ -1,0 +1,23 @@
+# 1.2.737 — the Q-exit criterion
+
+The deterministic rule that turns the
+exit-gate distribution (1.2.736) into
+a stopping decision at inference:
+accumulate the distribution's
+cumulative sum step by step and exit
+at the first step where the CDF
+reaches a threshold q, falling back
+to the maximum step if it never does
+(the paper's Algorithm 1, adopted
+from PALBERT). The threshold is a
+deployment-time knob — one number,
+set without retraining, that trades
+compute against accuracy along the
+whole curve of Figure 5: low q exits
+early and cheap, high q buys depth.
+The criterion is what makes the
+learned distribution spendable: the
+gate proposes a distribution over
+depths, and Q-exit is the cashier
+that converts it, token by token,
+into an actual number of loops.

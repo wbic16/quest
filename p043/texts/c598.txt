@@ -1,0 +1,20 @@
+Concept: mass on unseen valid chains.
+Paper 043's generalization finding: the
+post-loop readout places graded
+probability on intermediate values from
+valid reasoning chains the model was
+never trained on. Across all four
+readouts the NLL ordering
+ground-truth-only << unseen-valid <<
+random holds, and under the direct
+readout 15.3% of the unseen-valid
+intermediates stand top-1 and 64.0%
+top-5 at some latent position. The
+latents therefore hold a distribution
+over chains, not the one memorized
+trace: the alignment (1.2.591)
+generalizes past the gold chain it was
+trained on, to other chains that reach
+the same answer through disjoint
+intermediates. Source: Paper 043
+(Sections 5.2, F.2-F.3, Table 10).

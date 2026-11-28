@@ -1,0 +1,139 @@
+# 87.1.5 — Open questions, novelty
+
+Q311, THE CONCENTRATION QUESTION.
+The construction bets everything
+on an unenforced behaviour: no
+term in the loss, no constraint in
+the machine, drives an analog bit
+toward -1 or 1 — the work's
+conjecture is that a strong
+continuous model concentrates the
+values itself, and its whole
+evidence is a histogram over 64
+generated images (Figure 7),
+read after the fact. Nothing in
+the filing measures the margin
+per bit, per dataset, per scale —
+how close to the threshold the
+mass rests, and what the decode
+loses where it rests close. When
+does a continuous model fail to
+concentrate — a weaker model, a
+larger alphabet spelled in more
+bits, a datum whose bits are near
+independent — and would the
+failure announce itself anywhere
+but in degraded samples, the one
+signal that cannot distinguish a
+concentration failure from every
+other kind? The book's other
+ports state their warrant; this
+one's warrant is a picture of it
+working.
+
+Q312, THE INVERSION QUESTION. For
+the categorical encoding, sampling
+more makes the samples worse —
+strictly, and by a factor of
+nearly seven across the work's
+own grid (8.76 at 100 DDIM
+evaluations, 58.45 at 1000) —
+while the ordinal encodings hold
+or improve over the same budgets.
+The work names over-smoothing
+under self-conditioning as the
+suspect and files two patches,
+momentum and self-guidance,
+neither of which restores the
+100-step score at 1000 steps in
+anything it prints. Three suspects
+stand unseparated: the encoding
+(no order for the trajectory to
+lean on, 1.2.853), the memory (the
+carried estimate compounding its
+own smoothing, 1.2.850), and the
+sampler itself. Which carries the
+inversion — and is refinement
+turning against itself a property
+other trajectory residents should
+expect when their cargo loses its
+geometry?
+
+Q313, THE MEMORY QUESTION.
+Self-conditioning hands the
+denoiser its own previous
+estimate, and the gain is large,
+generic across encodings, and
+present on continuous pixels where
+no bits are involved (Table 8).
+But the carried estimate is a
+function of states the trajectory
+has already visited: it contains
+no information the walk has not
+touched. What, then, does the
+network read in it? If the gain is
+informational, the estimate must
+carry something the current state
+x_t does not — a commitment, a
+partial decision the state leaves
+open. If the gain is
+computational — a second look at
+the same evidence, one extra
+evaluation folded into the step —
+then any cheap second look should
+buy it, and the book's step-count
+accounting (Q310) owes the
+trajectory country a recount:
+self-conditioning's steps are not
+the same size as the steps it is
+compared against. No filed work
+separates the two readings.
+
+Q314, THE TRANSFER QUESTION. The
+conclusion's promise is that the
+port is generic: improvements in
+continuous diffusion should cross
+to discrete data through the
+analog bits for free, and the
+work shows one crossing — the
+DPM-Solver's speedup arrives
+intact (Table 7). The same table
+shows an anti-crossing: the
+field's most basic improvement,
+more sampling steps, arrives as a
+sevenfold harm on the categorical
+encoding. What property of an
+improvement decides whether it
+crosses? A sampler that assumes
+the trajectory's smoothness may
+import exactly what the
+categorical cargo lacks; a solver
+that assumes only the trajectory's
+form crosses clean. Until the
+deciding property is named, the
+port's genericity is a hope with
+one witness on each side — and
+every future resident of the
+country that imports a continuous
+technique inherits the question.
+
+NOVELTY BY AUTHOR — Ting Chen:
+True +1 (the house check, 87.1.3),
+False +0, Unknown +9 (the five
+concepts 1.2.849-1.2.853, and
+Q311-Q314), Fiction +0.
+NOVELTY BY AUTHOR — Ruixiang
+Zhang: True +1, False +0, Unknown
++9, Fiction +0.
+NOVELTY BY AUTHOR — Geoffrey
+Hinton: True +1, False +0, Unknown
++9, Fiction +0.
+Chen and Hinton are new to the
+book; their vectors are drawn at
+1.5.6 (87.1.6). Zhang returns —
+he stands in the book as a
+co-author of Paper 038 (Chapter
+56), the very chapter whose
+bibliography queued this work —
+and his vector is updated, not
+redrawn (87.1.6).

@@ -1,0 +1,21 @@
+
+
+Concept: Invisible XML (ixml) — a method for
+treating any parsable format as if it were
+XML. Parse the external form with a
+general-purpose parsing algorithm, using a
+grammar of the format, and serialise the
+resulting parse tree as XML: the document
+enters an XML pipeline without its author
+writing XML. The parsing can be undone, so
+the XML can be serialised back to the
+original format — round-tripping. The grammar
+is written in a 1-level van Wijngaarden
+grammar, a variant of BNF: rules of
+alternatives of terminals and non-terminals,
+with the mark ^ deciding what the
+serialisation keeps (1.2.396). The founding
+concept of cluster AK: the paper's whole
+country is the claim that a format is its
+grammar, and its data the grammar's parse
+trees. Source: Paper 029. NEW in Paper 029.

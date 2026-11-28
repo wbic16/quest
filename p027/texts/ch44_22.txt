@@ -1,0 +1,52 @@
+
+# Paper 027 — Open questions Q137-Q140
+
+Q137 — diffeomorphic, or only topological? Theorem
+1.1's statement concludes that the link is
+diffeomorphic to S^{n-1}; the abstract, section 3's
+own statement of the result, and its conclusion
+after Step 3 all say the link is a topological
+sphere. The proof's last step applies the Morse
+lemma to the smooth squared-distance function on
+the expander, whose regular level sets are smooth
+spheres — which reads as the stronger conclusion —
+but the paper does not remark the difference. Which
+does the argument as written deliver, and does any
+step (the reading of the link off at infinity, say)
+cost the smoothness the level sets have? (Opened
+by the filing's own reading of the paper; the
+precedent is Q133, Paper 025's unproven direction.)
+
+Q138 — is the retraction a deformation retraction?
+The paper's closing remark: the homotopy Psi(·, t)
+is built from sphere-sections of the expander, and
+nothing in the argument shows the intermediate
+sections are links of low-entropy cones — Psi(·, t)
+may leave L(epsilon) for 0 < t < 1. If it does not
+leave, (L(epsilon), E) is a deformation-retract
+pair and the homotopy type of the link space is
+RP^n's outright. Does the section of a low-entropy
+cone's expander at finite radius always arise as
+the link of a cone of entropy below 1 + epsilon —
+and if not, what is the first obstruction?
+
+Q139 — is epsilon(n) effective? The existence of
+epsilon(n) is proved by contradiction and
+compactness (Step 1), so the paper computes no
+value and no rate. Can the argument be made
+effective — an explicit epsilon(n), or an explicit
+rate at which the curvature bound kappa follows the
+entropy excess — and if the compactness is
+essential, is there a cone sequence showing no
+effective bound of the natural form exists?
+
+Q140 — higher codimension. The entropy is defined
+for submanifolds in R^{n+m}, and cones, links and
+expanders all make sense there, but every theorem
+of the paper is codimension one: White regularity,
+the Bernstein-Wang theory and the expander equation
+are spent in their hypersurface forms. Does a
+small-entropy rigidity hold for higher-codimension
+cones — the link forced to be a sphere, the link
+space retracting — and which step of the present
+proof is the first that fails off codimension one?

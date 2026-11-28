@@ -1,0 +1,27 @@
+# 1.2.735 — the uniform depth prior
+
+The prior this work places over the
+exit step: every depth equally likely
+in advance, pi_t = 1/T_max, so the
+entropy-regularized objective of
+Stage I is exactly a variational
+bound against a uniform prior — the
+KL term reduces to negative entropy
+plus a constant. The claim is against
+the field's defaults: a geometric
+prior (PonderNet) and the log-normal
+Poisson prior of 1.2.649 (Huginn)
+both put their mass on shallow steps,
+building early exit into the prior
+itself, so the gate's lesson about
+depth is partly the prior's opinion
+repeated back. The uniform prior has
+no opinion: depth preference must be
+learned from the losses. Appendix A
+validates the choice at 776M
+parameters on 20B tokens — lower
+final loss, cleaner convergence,
+better compute–accuracy frontier than
+every geometric prior swept — and
+the production run keeps the term
+through all stages.

@@ -1,0 +1,35 @@
+# 1.2.966 — The deformation and pole removal
+
+Lemmas 4.5 and 4.6 of the work.
+Lemma 4.5 deforms: every x in I_i^0
+extends to a family x_t in
+I_i(lambda + t rho), meromorphic in
+t, holomorphic as a distribution on
+the open cell U_i, restricting to x
+at t = 0 — and the deformation
+respects the equations: Ex = 0
+implies Ex_t = 0 for every E in
+U(g). Lemma 4.6 removes the poles:
+under the criterion's three
+conditions (eta unitary; eta zero on
+Ad(w_i)n intersect n_0; the Levi
+side's generalized Jacquet module
+nonzero), the deformation can be
+chosen holomorphic at t = 0. The
+mechanism is an induction on the
+pole order: the Laurent coefficients
+of any meromorphic deformation lie
+one filtration step down, in
+I_{i-1}(lambda); by induction on i
+each coefficient is itself deformed
+holomorphically; subtracting the
+deformed coefficients drops the pole
+order, and induction on the order
+closes at a holomorphic deformation.
+This is the move the cluster already
+runs on: Paper 083's pole removal
+along the orbit filtration (1.2.945)
+names this work's Proposition 4.4
+and Lemmas 4.5-4.6 as the analytic
+input it follows — filed here at its
+source. (Paper 086, Chapter 104.)

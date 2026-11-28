@@ -1,0 +1,70 @@
+# 85.1.4 — Caveats
+
+The ablation appendix's last table
+prints one row twice. Its Context
+Ablation row and its V_head
+Ablation row are identical in all
+nine cells — and the V_head row so
+printed contradicts the main text's
+own ablation table, where removing
+the constraint collapses the method
+(MAUVE 0.01, perplexity 2x10^5)
+while the appendix's row stands at
+MAUVE 0.93. One of the two ablation
+rows was never printed from its own
+run: the appendix's evidence for
+the constraint's necessity is a
+copy of its neighbour, and the
+necessity rests on the main table
+alone — which is, to the work's
+credit, unambiguous there (85.1.3).
+
+The human evaluation's wage does
+not recompute. Appendix G prints
+4.5 dollars per task, an average
+completion of 14 minutes, an
+assigned 20 minutes, and a rate of
+18 dollars an hour. At 14 minutes
+the rate is 19.29; at the assigned
+20 it is 13.50. Neither printed
+time yields the printed rate. The
+same appendix leaves the preference
+shares without denominators — no
+judgment count per cell — so the
+headline ratios of 85.1.3 recompute
+as ratios of shares whose grain
+cannot be assessed from the work.
+
+The cross-family claim outruns its
+table. Appendix H reports a GPT-J
+expert with a GPT-2 small amateur
+at MAUVE 0.93, 'better than GPT-2
+XL's CD results' — naming no
+domain; the main table prints GPT-2
+XL's contrast at 0.94, 0.92 and
+0.94 across its three domains, so
+the appendix's figure exceeds one
+of the three. The claim stands as
+printed, attributed, and flagged.
+
+Smaller print, recorded. Table 1's
+caption names three scales — 1.5B,
+6.7B and 13B — while its body
+prints two; the 6.7B rows stand in
+the appendix's full tables, where
+the house check found them in
+agreement. The temperature's robust
+interval is printed two ways: the
+text gives tau in [0.5, 1.5] as
+attaining good performance, its
+figure caption and the appendix
+[0.5, 1.0] as robust. And the
+work's own boundary stands as a
+caveat on its generality: on
+summarization its amateur loses to
+a uniform amateur — the method
+underperforms plain beam search
+where both models are already good
+(1.2.841) — a limit the descendants
+inherited as a law (Chapter 81)
+more often than as a warning.

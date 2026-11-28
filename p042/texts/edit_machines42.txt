@@ -1,0 +1,47 @@
+CHAPTER 60 (Paper 042 — LoopCoder-v2)
+
+M1 — the PLT forward pass (the work's
+Appendix A, Algorithm 1). States: FIRST
+LOOP (the shared block applied once
+with full attention; its keys and
+values written to the shared cache);
+OFFSET HANDOFF (each later loop's input
+formed as the token embeddings plus the
+previous loop's states shifted one
+position); PARALLEL LOOPS (each loop's
+block evaluation proceeding
+concurrently across the token index,
+attending by the gated fusion of the
+frozen cache and its own
+sliding window); READOUT (the head
+applied to the final loop's states).
+The gap named for the machine: its
+parallelism is bought at the handoff —
+every state past the first refines a
+neighbour's state, not its own, and the
+machine carries no step that prices the
+substitution; the pricing had to be
+added from outside, as the work's own
+offset measure (1.2.582). Home: 60.1.2;
+concepts 1.2.576, 1.2.577, 1.2.578.
+[stated]
+
+M2 — the loop-count selection
+diagnostic (the work's Sections 3.2 and
+5). States: MEASURE (the per-loop
+lenses run over held-out samples — gain
+as output shift and attention
+re-routing, cost as the intrinsic
+offset measure); LOCATE (the loop where
+effective rank peaks and the per-loop
+gain collapses); SELECT (the loop count
+set at the peak — one offset tax paid,
+no more). The gap named for the
+machine: its LOCATE step reads the rank
+trajectory of one trained family; the
+machine cannot tell whether the peak it
+finds is the architecture's law or this
+family's accident — the range question
+stands open at Q204. Home: 60.1.2;
+concepts 1.2.579, 1.2.582, 1.2.583,
+1.2.585. [stated]

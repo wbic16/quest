@@ -1,0 +1,202 @@
+===== 1.1.1/1.1.1/1.2.931 =====
+# 1.2.931 — The smooth Casselman-Jacquet functors
+
+The pair of functors the work builds,
+for a standard parabolic P with
+nilradical n, on Rep^{infty,F}(G) —
+smooth Frechet representations of
+moderate growth. The quotient functor
+CJ^infty_P(pi) = lim<-_k pi /
+closure(n^k . pi), the inverse limit
+over the filtration by the CLOSED
+subspaces closure(n^k . pi); the
+submodule functor CJ^infty_{s,P}(pi)
+= intersection_k closure(n^k . pi).
+Both are defined WITH closure — the
+work's own emphasis — so every
+quotient is automatically Hausdorff
+and the results are unconditional.
+The pair generalizes the functor the
+book already holds (1.2.507): there
+the quotient stands at the minimal
+parabolic, inside Paper 036's
+comparison chain; here it stands for
+every standard parabolic, with its
+submodule twin, as a theory in its
+own right. The pair composes by
+transitivity (Proposition 8.2): for
+Q contained in P, CJ^infty_Q after
+CJ^infty_P is CJ^infty_Q, and
+likewise for the submodule functors
+— the functors are indexed by
+parabolics and collapse along
+inclusion. (Paper 082, Chapter 100.)
+
+
+===== 1.1.1/1.1.1/1.2.934 =====
+# 1.2.934 — Surjectivity onto the Casselman-Jacquet quotient
+
+Proposition 6.1 (Theorem 1.2(2)):
+the canonical map pi ->
+CJ^infty_P(pi) is surjective, and
+the sequence 0 -> CJ^infty_{s,P}(pi)
+-> pi -> CJ^infty_P(pi) -> 0 is a
+strict short exact sequence in
+Rep^{infty,F} — the submodule is
+exactly the quotient map's kernel.
+The work marks the contrast itself
+(Remark 1.3): for (g,K)-modules the
+corresponding canonical map is
+INJECTIVE, not surjective; the
+difference is completeness. The
+exactness profile around the result:
+both functors preserve
+epimorphisms, and the quotient
+functor preserves surjectivity
+(Propositions 7.1 and 7.2); but the
+quotient functor does NOT preserve
+injectivity — Example 7.3 is an
+explicit counterexample, built on
+S(R^x) sitting inside a larger
+Frechet space in which it is not
+complete. The surjection the book
+already holds inside 1.2.507 — q_pi,
+stated there for Paper 036's
+setting — is this proposition's
+special case, here proved for the
+whole moderate-growth category.
+(Paper 082, Chapter 100.)
+
+
+===== 1.1.1/1.1.1/1.2.939 =====
+# 1.2.939 — The equivariant extension theorem
+
+Theorem A of the work, with Theorem B as
+its minimal-parabolic case. Let P = L_P
+U_P and Q = LN be parabolic subgroups of
+a real linear reductive group G, and E_F
+the unnormalized homogeneous tempered
+bundle on X = G/P induced from a
+Casselman-Wallach representation F of
+L_P. Then (i) for every Q-stable Nash
+open W in X, the restriction map S'(X,
+E_F)^[n] -> S'(W, E_F|_W)^[n] — I_N-
+finite tempered distributions to I_N-
+finite tempered distributions — is
+surjective: every such distribution on
+the open extends to the whole flag
+variety; and (ii) the functor F |->
+S'(W, E_F|_W)^[n] is contravariantly
+exact on Casselman-Wallach
+representations. Theorem B is the case P
+minimal with principal-series
+coefficients E_lambda, for every
+parameter lambda, no exceptions. The
+theorem generalizes the extension Abe
+proved for minimal Q (the work's
+reference [1], queue rank 56) to
+arbitrary Q — the generalization is the
+work's stated main result, and its proof
+is the rest of the filing: order zero
+first (1.2.940, 1.2.941), then
+continuation (1.2.943, 1.2.944), then
+the bad parameters (1.2.945), then the
+coefficients (1.2.946). (Paper 083,
+Chapter 101.)
+
+
+===== 1.1.1/1.1.1/1.2.940 =====
+# 1.2.940 — The normal presentation
+
+Sections 3.3-3.5 of the work: along a
+Q-orbit, a supported I_N-finite tempered
+distribution is a finite sum of normal
+derivatives of distributions supported
+on the orbit itself. The normal-jet
+filtration F_r grades a distribution by
+its transverse order along the orbit;
+the local normal decomposition
+(Proposition 3.7) splits each graded
+piece in adapted charts; the global
+normal presentation (Theorem 3.9)
+assembles the charts with compatible
+local sections s_r (Remark 3.15), and
+I_N-finiteness survives the
+decomposition (Lemma 3.8). Its working
+consequence is Proposition 3.10:
+extension from an orbit reduces to
+normal order zero — extend the order-
+zero pieces, then differentiate. The
+tangential directions along the orbit
+and the normal directions across it are
+priced separately from here on: the
+orbit direction by induction on the
+orbit filtration, the normal direction
+by the fibre analysis of 1.2.941. (Paper
+083, Chapter 101.)
+
+
+===== 1.1.1/1.1.1/1.2.941 =====
+# 1.2.941 — Polynomial densities on the fibre
+
+Proposition 4.2 of the work, with
+Proposition 9.3 as its general-
+coefficient form. A Q-orbit is a bundle
+whose fibre F_w is a unipotent group
+orbit direction; the I_N-action along
+the fibre is by translations, and its
+finite vectors among tempered
+distributions are exactly the polynomial
+densities: S'(F_w)^{I_N^k} = P_k(F_w),
+the polynomials of degree bounded by k
+against the invariant density — a
+finite-dimensional space. Proposition
+9.3 carries the same regularity to
+general Casselman-Wallach coefficients:
+a supported I_N-finite distribution on
+an orbit is a distribution coefficient
+on the base tensored with a polynomial
+density along the fibre. The fibre
+direction, where the action is
+unipotent, carries no transcendental
+distributions at all — which is why the
+extension problem, after the normal
+presentation (1.2.940), has only
+finitely many scalar integrals left to
+continue (1.2.943). (Paper 083, Chapter
+101.)
+
+
+===== 1.1.1/1.1.1/1.2.942 =====
+# 1.2.942 — The comparison factor
+
+Lemma 5.7 of the work, the hinge between
+its geometry and its analysis. Resolve
+the closure of a Q-orbit equivariantly
+(Theorem 5.1, by Kollar's functorial
+resolution and principalization); in the
+adapted charts of the resolution, the
+frame pulled back from the resolution
+and the orbit's own frame differ by the
+comparison factor A_v = (prod_k |chi_k o
+Lambda-bar_v|^{lambda_k}) . m_v, where
+the chi_k are characters of the
+resolution's torus action, the lambda_k
+their exponents, and m_v a bounded Nash
+matrix-valued function. And the
+Jacobian-type factor Delta_0 o Lambda-
+bar_v — the character that measures the
+orbit frame's degeneration — vanishes to
+strictly positive order along EVERY
+boundary component of the resolution.
+The positivity is the convergence
+engine: it is what makes the Mellin
+pairing of 1.2.943 converge for Re s
+large, and what makes the single
+direction nu_0 = dDelta_0 transverse to
+every bad hyperplane at once (1.2.944).
+One character, vanishing on the whole
+boundary, prices the entire boundary.
+(Paper 083, Chapter 101.)
+
+

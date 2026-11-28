@@ -1,0 +1,20 @@
+Concept: RLTT (Reward Latent Thought
+Trajectories). Paper 047's framework:
+reinforcement learning for looped
+language models that distributes one
+outcome reward across the whole latent
+thought trajectory (1.2.636) instead
+of assigning it to the terminal loop
+alone. The policy gradient's per-token
+log-probability is replaced by a
+loop-weighted sum over every loop's
+next-token distribution (1.2.639), the
+advantages still group-normalized over
+rollouts, a KL term to the frozen
+reference policy added. On
+Ouro-2.6B-Thinking, trained on MATH
+alone, it beats the terminal-only
+baseline on every benchmark the paper
+runs, mathematical and not. Builds on
+1.2.636 and 1.2.637. Source: Paper
+047, Sections 3-4.

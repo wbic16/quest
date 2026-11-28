@@ -1,0 +1,28 @@
+Concept: the semantic anchor. Paper
+039's account of what a high-confidence
+token does inside a reasoning trace: a
+token the model produced with a sharply
+peaked distribution typically draws large
+attention weights at later steps and
+routes a large share of the context's
+information through itself — in the
+paper's terms it anchors the mapping
+from context to logits, strongly
+constraining what can be predicted next
+(its Section 2.4, Eqs. 10-11). Anchors
+are why a damaged reference must be
+damaged at exactly these positions:
+replacing an ordinary token barely moves
+the hidden state, while replacing an
+anchor moves it substantially, because
+the Jacobian of the prediction with
+respect to the anchor's embedding is
+large. The anchor is thus the load-bearing
+token of the trace — the one whose
+removal changes the future — and Paper
+039's reference construction (1.2.542)
+is precisely anchor removal, performed
+only inside the contrastive branch, so
+the main trajectory keeps its anchors
+and only the reference loses them.
+Source: Paper 039 (Section 2.4).

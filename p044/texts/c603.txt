@@ -1,0 +1,22 @@
+Concept: the reward-tilted latent
+policy. The closed form of the paper's
+optimization: maximizing expected latent
+reward subject to a Kullback-Leibler
+penalty against the reference policy
+gives, exactly, the reference policy
+re-weighted by the exponential of reward
+over temperature — the tilted policy is
+proportional to the reference times
+exp(r/beta) (the paper's Theorem 1). The
+optimum of latent reward optimization is
+therefore not a new model but a tilt of
+the old one: trajectories the reward
+model scores high become proportionally
+more likely, and beta sets how sharply
+the distribution leans. Every selector
+in the paper is an approximation to this
+one object, or — in the case of
+acceptance by reward gap (1.2.604) — an
+exact realization of it. Builds on
+1.3.371. Source: Paper 044, Section 5
+and Appendix E.1.

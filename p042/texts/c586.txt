@@ -1,0 +1,27 @@
+Concept: the matched loop-count
+comparison. This paper's experimental
+protocol for pricing the loop count
+itself: a family of models identical in
+architecture, data, instruction tuning
+and evaluation, differing only in the
+loop count R, with training and
+inference loop counts matched — a model
+trained at R is evaluated at R, never
+re-looped at test time beyond its
+training. The LoopCoder-v2 (1.2.575)
+instantiation: one 7B configuration
+(the paper's Table 5), 18T tokens at a
+1:1 text-to-code ratio, 6M
+instruction-tuning examples under one
+recipe, one benchmark suite; training
+the family consumed 1M GPU hours by
+the paper's account. The matching is
+what lets the non-monotonic curve
+(1.2.580) be read as the loop count's
+own effect rather than a protocol
+artifact — and it is also the design's
+limit: nothing here prices re-looping a
+model past its trained count, the
+regime the cluster's earlier papers
+(1.2.526, 1.2.547) work in. Source:
+Paper 042 (Sections 3.1, 4.1).

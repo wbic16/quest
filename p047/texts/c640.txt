@@ -1,0 +1,17 @@
+Concept: exit-probability weighting.
+The loop weighting (1.2.639) Paper 047
+runs: each loop is credited the
+probability the model's own learned
+exit head assigns to halting at that
+loop — omega_t = p_exit(t|x). The
+trajectory's credit is apportioned by
+the model's own halting signal: loops
+the model itself treats as unlikely
+endings receive proportionally less of
+the reward. The weighting is the
+paper's one consultation of a
+model-internal signal, and what it
+returns is an apportionment, not a
+score — nothing is verified by it.
+Builds on 1.2.639. Source: Paper 047,
+Sections 4.1 and 5.

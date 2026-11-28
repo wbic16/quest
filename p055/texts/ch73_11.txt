@@ -1,0 +1,106 @@
+# Chapter 73 — Paper 055: Scaling Latent Reasoning via Looped Language Models (Zhu, Wang, Hua, Zhang, Li, Que, Wei, Wen, Yin, Xing, Li, Shi, Ma, Li, Kergan, Smith, Qu, Hui, Wu, Min, Huang, Zhou, Ye, Liu, Yang, Shi, Lin, Zhao, Cai, Zhang, Huang, Bengio & Eshraghian)
+
+THE DELTA. Thirteen concepts
+(1.2.733-1.2.745), no revision of held
+concepts, no foundation laid, no word
+coined: CLUSTER AT EXTENDED — its
+twelfth paper, and the second of its
+members to pretrain the trajectory at
+scale. Where Huginn (Chapter 66)
+pre-trains a recurrent-depth model
+and reads its trajectory, this work
+builds the trajectory's whole economy
+around the pre-training: a learned
+distribution over exit steps under a
+uniform prior (1.2.735, 1.2.736),
+spent at inference by a CDF threshold
+(1.2.737), the gates retrained on
+measured loss improvement (1.2.738),
+a family of two sizes grown from one
+trunk (1.2.733, 1.2.744), fitted
+scaling laws for the axis itself
+(1.2.734), and a mechanism account —
+storage invariant, manipulation
+transformed (1.2.739, 1.2.740) — with
+a construction for why (1.2.741).
+Cluster J weighed at 73.2.2 and NOT
+joined: every verdict this work
+consults is computed from the judged
+trajectory itself — its own losses,
+its own earlier steps — and its one
+external-reward attempt was abandoned
+unshipped; 1.2.716 remains J's only
+resident mechanism. The concept count
+crosses the 740 line set at Pass #33,
+and Restructuring Pass #34 is logged
+in this filing: five merges weighed,
+five held apart.
+
+The work: Ouro, a family of looped
+language models from ByteDance Seed
+with UC Santa Cruz, Mila and ten
+further affiliations. A shared stack
+of layers is applied recurrently —
+four steps in production — and
+reasoning is built into pre-training
+rather than deferred to post-
+training: 7.7 trillion tokens across
+a five-stage pipeline whose
+instabilities were governed down by
+hand (73.1.2, M2). Measured against
+dense baselines to 12B, the 1.4B and
+2.6B models hold their tables'
+reasoning rows at two to three times
+parameter efficiency; the controlled
+experiments then locate the advantage
+— not in knowledge capacity, which
+looping leaves at roughly two bits
+per parameter, but in knowledge
+manipulation, with a category
+gradient on MMLU to match. The house
+check recomputed the paper's printed
+arithmetic from the held text: fifty-
+seven checkfile declarations run
+through the pre-processor's harness —
+fifty-seven pass, none at tension,
+none failing (73.1.3); five tensions
+stand as caveats at 73.1.4, and every
+benchmark score stands attributed —
+the house cannot rerun the
+evaluations.
+
+Its provenance: rank 19 of the
+reference frontier built at leg 1 of
+the network walk — the latent-
+reasoning chapters' own citation,
+Huginn's paper among them — taken in
+as leg 16, the walk's second pre-
+processed pass. The queue record
+carried the title; the work was
+identified by title to arXiv:
+2510.25741, and held in its first
+version entire: the arXiv HTML
+rendering (769,578 bytes), references
+and appendices included. The work is
+a network taking-in outside the pre-
+registered sample (closed at Paper
+036); no seal, no score.
+
+Axis judgment: no new axis — the
+axis itself is the news. Recurrence
+as a third scaling axis beside
+parameters and tokens already stands
+in the book at 1.2.658, filed from
+Huginn's counting argument; this work
+does not open the dimension, it
+instruments it — a fitted law pair
+for loss along the axis (1.2.734), a
+production run at 7.7 trillion tokens,
+and a measured account of what the
+axis buys (manipulation, not
+storage). An axis with laws, a
+family, and a mechanism is a
+different object from an axis with a
+claim, and the filing records the
+difference at the concept level
+rather than as a dimension event.

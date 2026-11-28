@@ -1,0 +1,28 @@
+Concept: The Hilbert-series bound on the central
+reduction — Propositions 3.33 and 3.34, the count that
+gives Theorem 1.1 its exponent
+Modulo p, the central reduction R-bar_lambda =
+R_lambda / p R_lambda is a domain, and its associated
+graded ring is S(h_k) / (q-bar_1, ..., q-bar_g): the
+polynomial ring on the symplectic Lie algebra over the
+field with p elements, cut down by the g reduced central
+generators (Proposition 3.34, on the Harish-Chandra
+computation of Ardakov-Wadsley, cited) — the coordinate
+ring of the nilpotent cone, of Krull dimension D - g.
+Hence dim gr_m R-bar_lambda grows at most like
+m^{D-g-1} (Proposition 3.33), with the bound independent
+of lambda although R_lambda itself depends on lambda.
+The kernel is counted off this growth. After clearing
+the maximal p-power, theta = p^{-v} eta_{lambda,s} has
+nonzero reduction lying in filtration degree at most d,
+with d independent of (lambda, s) (Lemma 3.28, by
+compactness of the weight space). Jacobson density
+(cited) makes U surject onto End V_{lambda,s} already
+at PBW filtration length 2D ceil(||lambda||) (Claim
+3.32), so dim ker theta on V_{lambda,s}, times d_lambda,
+is a difference of two filtration-piece dimensions of
+R-bar_lambda (Proposition 3.29) — a sum of d consecutive
+graded pieces at height about ||lambda||, each of size
+at most (1 + ||lambda||)^{D-g-1}. Dividing by d_lambda
+gives the nontrivial bound of 1.2.345.
+Source: Paper 025. NEW in Paper 025.

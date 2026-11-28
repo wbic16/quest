@@ -1,0 +1,40 @@
+M1 — the MLISP evaluator (the work's
+Section 2.4). States: a stack of binary
+trees over the one atom, the program's
+remaining suffix, and the bindings of
+the inputs and of every symbol the
+prefix definitions have minted.
+Transitions: PUSH 0 (the atom); CONS
+(pair the top two); TAKE (replace the
+pair i by its first or second part);
+DECIDE (continue with exactly one of
+two branches, the unchosen one never
+evaluated); RECUR (re-enter the
+function being defined); MINT (a prefix
+definition binds its symbol before the
+program runs). Terminal state: one
+value on the stack. The gaps named for
+the machine: it has no error state —
+TAKE on the atom returns no value — and
+no halting state for a recursion whose
+DECIDE never reaches its base branch.
+Home: 69.1.2; concepts 1.2.683, 1.2.685,
+1.2.686. [stated]
+
+M2 — the clone-saturation machine (the
+work's Section 3.4 and Appendix A.3).
+States: a set of generated functions
+held as tables, seeded with the
+projections and the presentation's
+constants. Transitions: COMPOSE (apply
+every generator entrywise to the tables
+present); ADD (admit every table not
+seen before). HALT: a COMPOSE round
+that adds nothing — the set is the
+clone, and sameness up to relabeling is
+read off the saturated sets. The gap
+named for the machine: its state space
+is finite but unbounded by anything
+humane — the four-element magma row
+stands uncomputed above 10^5 CPU-years.
+Home: 69.1.2; concept 1.2.694. [stated]

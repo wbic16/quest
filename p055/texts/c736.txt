@@ -1,0 +1,26 @@
+# 1.2.736 — the exit-gate distribution
+
+The learned distribution over exit
+steps from which a LoopLM's depth is
+drawn: at each step t a gate reads
+the current hidden state and emits a
+halting hazard lambda_t through a
+linear projection and a sigmoid, and
+the probability of exiting exactly at
+t is the hazard times the survival
+product — lambda_t multiplied by
+(1 - lambda_j) over all earlier j —
+so a token can stop at t only by not
+having stopped before. The
+distribution q_phi(t|x) is per token
+and per input: depth is not a
+property of the model but a random
+variable the model itself maintains
+over its own run. It is trained in
+two stages (1.2.735, 1.2.738) and
+read at inference by the Q-exit
+criterion (1.2.737). Beside Huginn's
+exit machinery (1.2.653) it differs
+in kind: a distribution carried
+through training, not a convergence
+test applied to the trajectory.

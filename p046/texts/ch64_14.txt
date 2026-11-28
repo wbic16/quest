@@ -1,0 +1,81 @@
+CAVEATS. (i) Table 1's 3B Soft-Thinking
+row: the printed average reads 44.5,
+but its four cells (24.2, 70.3, 46.1,
+43.7) mean 46.1. The filing's claims do
+not rest on the figure either way —
+LT-Tuning's 52.4 leads the row under
+both readings — but which is wrong,
+the average or a cell, the paper does
+not say, and the filing does not
+choose. (ii) Table 1's 8B SoftCoT row:
+the printed average reads 46.1, but
+its cells (36.8, 46.2, 74.4, 40.0)
+mean 49.4. The same non-choice is
+recorded; the row trails every
+LT-Tuning figure under both readings.
+(iii) Section 5.3's sentence on
+SemCoT — 'achieves 73.5% on ASDiv-Aug
+but collapses to 6.6% on MultiArith
+for the 3B model' — matches nothing
+the paper prints: Table 1's 3B SemCoT
+row reads 52.5 on ASDiv-Aug and 32.7
+on MultiArith, and neither 73.5 nor
+6.6 appears anywhere in Table 1's
+cells. The qualitative claim the
+sentence carries — assistant-based
+methods are erratic across benchmarks
+— survives on the table's actual
+numbers (SemCoT's 16.0 on 3B GSM8K-NL
+against its 77.0 on 8B ASDiv-Aug), but
+the sentence's own figures are
+unaccounted for: a different run,
+unprinted, or an error the filing
+cannot locate. No False is filed; the
+claim is recorded as a tension between
+the paper's prose and its table.
+(iv) Section 5.3's 'nearly double
+Coconut's accuracy' at 8B overstates
+its own table: 68.8 against 41.5 is a
+factor of 1.66. The collapse the
+sentence reports is real in the
+figures; the multiplier is rhetoric.
+(v) Appendix F's fourth example: the
+explicit-CoT output's printed
+annotation '25-1-20*.01-2=2' evaluates
+to 21.8, not 2. This is the baseline's
+own error, exhibited by the paper as
+the models' behaviour — the appendix
+presents outputs, not claims — and
+LT-Tuning's output on the same problem
+computes exactly (25*20*.01=5, 5+1+2=8,
+25-8=17). Recorded so the house's
+verification of the appendix is
+complete, not as a charge against the
+paper. (vi) Apparatus: Table 6's
+header names the 8B model 'Llama-3.2
+-8B', a model the paper does not use —
+its 8B is Llama-3.1-8B, as Table 6's
+own caption says; and Table 1's gain
+annotations are applied selectively —
+the un-adapted 8B LT-Tuning row
+carries none, though its GSM8K-NL,
+MultiArith and SVAMP cells each beat
+every baseline (+5.0, +7.8, +1.3), the
+annotations being given to the adapter
+row only. (vii) All accuracies,
+entropies, attention scores and
+difficulty counts stand attributed to
+the work; the house re-ran nothing.
+The difficulty score of Figure 3 is
+the paper's own construction — an 8B
+instruct model's error count over five
+samples — and the figure's per-tier
+counts are drawn, not printed, so the
+house verified the trend's existence
+in the text, not its values. (viii)
+Version 1 is filed, as the walk's
+precedent files the version the queue
+met; version 2 (10 July 2026) and the
+ICML 2026 proceedings text were not
+read, and nothing here speaks for
+them.

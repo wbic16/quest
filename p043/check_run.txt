@@ -1,0 +1,77 @@
+PASS T1 GPT-2 Explicit CoT OOD avg: got 45.2, printed 45.2
+PASS T1 GPT-2 No-CoT OOD avg: got 20.6, printed 20.6
+PASS T1 GPT-2 CODI OOD avg: got 48.03, printed 48
+PASS T1 GPT-2 CODI + SIM-CoT OOD avg: got 48.27, printed 48.3
+PASS T1 GPT-2 LOTUS OOD avg: got 47.9, printed 47.9
+PASS T1 GPT-2 LOTUS + CODI OOD avg: got 47.13, printed 47.1
+PASS T1 GPT-2 LOTUS-aux OOD avg: got 41.9, printed 41.9
+PASS T1 GPT-2 LOTUS-aux + CODI OOD avg: got 43.47, printed 43.5
+PASS T1 1B Explicit CoT OOD avg: got 58.77, printed 58.8
+PASS T1 1B No-CoT OOD avg: got 27.77, printed 27.8
+PASS T1 1B CODI OOD avg: got 55.83, printed 55.8
+PASS T1 1B CODI + SIM-CoT OOD avg: got 56.8, printed 56.8
+PASS T1 1B LOTUS OOD avg: got 57.3, printed 57.3
+PASS T1 1B LOTUS + CODI OOD avg: got 57.57, printed 57.6
+PASS T1 1B LOTUS-aux OOD avg: got 56.13, printed 56.1
+PASS T1 1B LOTUS-aux + CODI OOD avg: got 54.03, printed 54
+PASS T1 3B Explicit CoT OOD avg: got 62.1, printed 62.1
+PASS T1 3B No-CoT OOD avg: got 50.37, printed 50.4
+PASS T1 3B CODI OOD avg: got 62.1, printed 62.1
+PASS T1 3B CODI + SIM-CoT OOD avg: got 62.77, printed 62.8
+PASS T1 3B LOTUS OOD avg: got 63.87, printed 63.9
+PASS T1 3B LOTUS + CODI OOD avg: got 63.43, printed 63.4
+PASS T1 3B LOTUS-aux OOD avg: got 63.67, printed 63.7
+PASS T1 3B LOTUS-aux + CODI OOD avg: got 63.27, printed 63.3
+PASS S4.2 CODI+SIM-CoT gap at GPT-2 (42.7-42.6): got 0.1, printed 0.1
+PASS S4.2 CODI+SIM-CoT gap at 3B (71.5-62.3): got 9.2, printed 9.2
+PASS S4.2 LOTUS gap GPT-2 (44.1-42.7, LOTUS above): got 1.4, printed 1.4
+PASS S4.2 LOTUS gap 1B (58.4-57.3): got 1.1, printed 1.1
+PASS S4.2 LOTUS gap 3B (71.5-70.0): got 1.5, printed 1.5
+PASS S4.2 LOTUS+CODI gap 3B (71.5-70.6): got 0.9, printed 0.9
+PASS T13 KaVa gap 1B (58.4-56.5): got 1.9, printed 1.9
+PASS T13 KaVa gap 3B (71.5-65.7): got 5.8, printed 5.8
+PASS T2 LOTUS sum: got 181.2, printed 181.2
+PASS T2 Explicit CoT sum: got 384.2, printed 384.2
+PASS T2 SIM-CoT sum: got 251.4, printed 251.4
+PASS T2 CODI sum: got 135.1, printed 135.1
+PASS T2 thought speedup CoT/LOTUS (338.8/133.0): got 2.547, printed 2.5
+PASS T2 thought LOTUS vs SIM-CoT (162.7/133.0): got 1.223, printed 1.2
+PASS T2 total speedup (384.2/181.2): got 2.12, printed 2.1
+FAIL T3 thought ratio (963.6/140.8) vs printed 6.9x: got 6.844, printed 6.9
+PASS T3 accuracy gap (68.41-68.13): got 0.28, printed 0.28
+PASS T4 LOTUS post-loop = T1 3B LOTUS GSM8K: got 70, printed 70
+PASS T4 LOTUS-aux per-iter = T1 3B LOTUS-aux GSM8K: got 69.9, printed 69.9
+PASS T4 no-supervision 63.3 > T1 CODI+SIM-CoT 62.3: got 1, printed 1
+PASS T5 train R=2 acc as prose (14.6): got 14.6, printed 14.6
+PASS T6 infer R=7 dip (70.0-69.3): got 0.7, printed 0.7
+PASS T7 Kc c=1: got 6, printed 6
+PASS T7 Kc c=5: got 30, printed 30
+PASS T7 Kc c=10: got 60, printed 60
+PASS T7 Kc c=25: got 150, printed 150
+PASS T7 Kc c=30: got 180, printed 180
+PASS T7 c=25 vs c=30 tie: got 70, printed 70
+PASS T8 Kc c=1: got 6, printed 6
+PASS T8 Kc c=5: got 30, printed 30
+PASS T8 Kc c=10: got 60, printed 60
+PASS T8 Kc c=25: got 150, printed 150
+PASS T8 Kc c=30: got 180, printed 180
+PASS T8 Kc c=50: got 300, printed 300
+PASS T8 delta c=1 (70.0-51.4) vs prose -19: got 18.6, printed 19
+PASS T8 delta c=5 (70.0-59.4) vs prose -11: got 10.6, printed 11
+PASS T8 delta c=10 (70.0-64.2) vs prose -6: got 5.8, printed 6
+PASS T8 thought latency range (141.2-110.9) vs prose ~30ms: got 30.3, printed 30
+PASS T10 ordering LOTUS f_head: 0.07 < 4.28 < 8.16
+PASS T10 ordering aux h g_head: 3.3 < 6.04 < 9.42
+PASS T10 ordering aux z FR: 0.8 < 12.62 < 20.39
+PASS T10 ordering aux z TF: 0.18 < 13.17 < 20.83
+PASS T13 CoT GPT-2 = T1: got 42.7, printed 42.7
+PASS T13 CoT 1B = T1: got 58.4, printed 58.4
+PASS T13 CoT 3B = T1: got 71.5, printed 71.5
+PASS T13 LOTUS GPT-2 = T1: got 44.1, printed 44.1
+PASS T13 LOTUS 1B = T1: got 57.3, printed 57.3
+PASS T13 LOTUS 3B = T1: got 70, printed 70
+PASS T14 LOTUS SVAMP lead (73.40-71.93): got 1.47, printed 1.47
+PASS T14 GSM-Hard gap (18.27-16.27): got 2, printed 2
+PASS AppD GPT-2 Kc (6*13): got 78, printed 78
+
+FAILS: 1

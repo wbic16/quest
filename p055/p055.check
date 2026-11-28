@@ -1,0 +1,105 @@
+# Paper 055 house check — Ouro (Zhu et al., arXiv:2510.25741v1)
+# Declarations in the moat-prep harness shapes; values read from the
+# held text (ouro.txt). The HTML table extraction (tables.json)
+# carries shapes only — its cells are empty on this LaTeXML
+# dialect — so no tables-mean declarations are fed; every check
+# below runs on the extracted text. That gap is the instrument's
+# v2 backlog, recorded at 73.1.3, not hidden.
+
+# The reference list runs [1]..[95] in sequence
+refseq ouro.txt 95
+
+# The pipeline's token account (Table 5, Figure 4): the stages
+# sum to 7,720B, the text's 7.7T
+arith 3000 + 3000 == 6000 tol 0
+arith 6000 + 1400 == 7400 tol 0
+arith 7400 + 20 == 7420 tol 0
+arith 7420 + 300 == 7720 tol 0
+
+# Stage 1's used tokens (Table 2) sum to exactly 6,000B
+arith 4404 + 780 == 5184 tol 0
+arith 5184 + 120 == 5304 tol 0
+arith 5304 + 450 == 5754 tol 0
+arith 5754 + 246 == 6000 tol 0
+
+# Table 3's proportions sum to 100.0
+arith 73.4 + 13.0 == 86.4 tol 0.05
+arith 86.4 + 2.0 == 88.4 tol 0.05
+arith 88.4 + 7.5 == 95.9 tol 0.05
+arith 95.9 + 4.1 == 100.0 tol 0.05
+
+# Table 4's proportions sum to 100.0
+arith 66.5 + 15.0 == 81.5 tol 0.05
+arith 81.5 + 4.6 == 86.1 tol 0.05
+arith 86.1 + 0.5 == 86.6 tol 0.05
+arith 86.6 + 3.8 == 90.4 tol 0.05
+arith 90.4 + 3.4 == 93.8 tol 0.05
+arith 93.8 + 6.2 == 100.0 tol 0.05
+
+# Stage 4's effective volume (section 4.2.1): 90B new + 30B and
+# 180B replayed = the stage's 300B
+arith 90 + 30 == 120 tol 0
+arith 120 + 180 == 300 tol 0
+
+# The SFT mixture (Table 6) sums to 8.275M, the text's 8.3M
+arith 3.5 + 3.2 == 6.7 tol 0.001
+arith 6.7 + 0.808 == 7.508 tol 0.001
+arith 7.508 + 0.767 == 8.275 tol 0.001
+
+# The learned ponder weights of Appendix D.3 sum to 1.0000
+arith 0.0004 + 0.0855 == 0.0859 tol 0.0001
+arith 0.0859 + 0.3793 == 0.4652 tol 0.0001
+arith 0.4652 + 0.5348 == 1.0000 tol 0.0001
+
+# The multi-hop universe (Appendix B.3): 500 entities in five
+# layers, 20 relations, 3 hops: 100 x 20^3 = 8x10^5 questions
+arith 20 * 20 == 400 tol 0
+arith 400 * 20 == 8000 tol 0
+arith 100 * 8000 == 800000 tol 0
+# ...of which 15% is 120,000 (section 6.2 prints 12000)
+ratio 120000 / 800000 == 0.15 tol 0.001
+
+# Appendix A's step count: 20B tokens at a 50K-token batch is
+# 400,000 steps (the text says "roughly 40K")
+ratio 20000000000 / 50000 == 400000 tol 1
+
+# The faithfulness agreements (section 7.2): A[3,4] = 361 of 1000
+# is the printed 36.1%; A[2,3] = 551 of 1000 is 55.1% (the text
+# prints 44.9%, the complement — caveat at 73.1.4)
+ratio 361 / 1000 == 0.361 tol 0.001
+ratio 551 / 1000 == 0.551 tol 0.001
+
+# Table 15's improvement percentages recompute from its own cells
+arith 0.7910 - 0.3095 == 0.4815 tol 0.0001
+ratio 0.4815 / 0.3095 == 1.5556 tol 0.001
+arith 0.5794 - 0.2381 == 0.3413 tol 0.0001
+ratio 0.3413 / 0.2381 == 1.4333 tol 0.001
+arith 0.3900 - 0.3600 == 0.0300 tol 0.0001
+ratio 0.0300 / 0.3600 == 0.0833 tol 0.001
+arith 0.2626 - 0.2436 == 0.0190 tol 0.0001
+ratio 0.0190 / 0.2436 == 0.0780 tol 0.001
+
+# The upcycling arithmetic (Table 1, section 4.3.2): 24 layers
+# stacked to 48; four steps over 24 layers is a 96-layer pass
+arith 24 * 2 == 48 tol 0
+arith 24 * 4 == 96 tol 0
+
+# The Capo configuration count (Appendix B.1): the factors of S0
+arith 12 * 28 == 336 tol 0
+arith 336 * 200 == 67200 tol 0
+arith 2 * 67200 == 134400 tol 0
+arith 134400 * 200 == 26880000 tol 0
+arith 26880000 * 300 == 8064000000 tol 0
+arith 8064000000 * 100 == 806400000000 tol 0
+arith 806400000000 * 263 == 212083200000000 tol 1
+# (log2 of 2.120832x10^14 is 47.59, the text's 47.6 bits; the
+# logarithm is outside the harness's shapes, verified by hand)
+
+# Presence pins for the cross-table readings at 73.1.4, and the
+# Qwen3 report's identifier standing once in the references
+present ouro.txt 67.45
+present ouro.txt 67.35
+present ouro.txt 75.53
+present ouro.txt 75.85
+present ouro.txt 44.9%
+count ouro.txt 2505.09388 == 1

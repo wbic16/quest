@@ -1,0 +1,25 @@
+Concept: per-loop diagnostic lenses.
+This paper's measurement battery for
+opening a looped run, three lenses
+trained on three stages of the forward
+pass, plus a cost instrument: (i)
+hidden-state dynamics — step size,
+angular change, effective rank
+(1.2.583) and the fixed-point gap
+Delta_FP^(r) = ||h^(r) - f(h^(r))||_2;
+(ii) attention evolution — per-head
+entropy, the inter-loop KL divergence
+of attention distributions, head
+diversity, and the G-SWA gate's mean;
+(iii) output-distribution shift — the
+logit-lens ground-truth rank, the
+per-loop output KL Delta p^(r), and
+output entropy; and, on the cost side,
+the intrinsic offset cost (1.2.582).
+The battery's discipline is stated by
+the work itself: a mechanism is
+credited only when the lenses agree.
+It is the instrument that produced the
+gain-cost view's two sides (1.2.579)
+and the loop-2 finding (1.2.581).
+Source: Paper 042 (Section 3.2).

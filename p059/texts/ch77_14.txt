@@ -1,0 +1,73 @@
+# 77.1.4 — Caveats
+
+The records are search optima, and
+the paper says so — in its appendix.
+Every number in Table 1 is the best
+of three evaluations, chosen by an
+automated grid search of roughly
+30,000 metric evaluations over five
+parameters, run separately for each
+metric (Appendix B.1). The
+comparison methods were searched as
+well, so the table is a fair race of
+optima; but a reader of the headline
+alone meets measurements, where the
+appendix holds selections. The
+search is also the project's real
+cost: 60-150 MWh of evaluations
+against the +3.6% of extra training
+the method advertises for its guide
+(Q273). Both figures are the
+paper's own; the caveat is in their
+distance from each other, and from
+the headline.
+
+The variation claims are carried by
+figures. That autoguidance preserves
+variation where CFG collapses
+classes to canonical templates
+(1.2.781) rests on the paper's image
+grids and example readings; the text
+layer the house holds cannot
+recompute a picture, and no
+diversity metric is printed beside
+FID and FD DINOv2 for the comparison
+to be re-run against. The claim
+stands attributed, its evidence
+visible in the work and not
+reducible to its numbers.
+
+The mechanism's cleanest evidence
+occupies a regime real models never
+do. The toy example of Section 3 —
+where the inward-pointing ratio
+gradient is exhibited, not asserted
+— trains its little denoisers on the
+exact score function of a known
+distribution (Appendix C). What the
+exhibit proves about learned scores
+is by analogy to it; the paper's
+practical sections carry the
+analogy's weight, and the filing
+records the distance.
+
+Two versions stand unread. The work
+was held at v3 (19 Dec 2024); v1
+and v2 stand outside this chapter's
+evidence, and what changed between
+them is unrecorded here. The
+venue's form — NeurIPS 2024 — is
+the arXiv record's own statement.
+
+And the method's one unpriced input:
+which bad version. The paper's rule
+is a suggestion — an early snapshot
+of a smaller model — with its
+conditions named as future work
+(Section 6): no procedure in the
+work selects the guide, measures a
+pairing's compatibility (1.2.779),
+or bounds the search that finds
+them. The records stand; the recipe
+that reproduces them on a new model
+is the paper's open edge (Q272).

@@ -1,0 +1,24 @@
+Concept: LaDiR (Latent Diffusion
+Reasoner). The paper's method: reasoning
+performed by a latent diffusion model
+over a learned space of thought tokens,
+wrapped around an existing autoregressive
+LLM. A variational autoencoder first
+builds the space — each sentence of a
+text chain-of-thought encoded as one
+block of continuous latent tokens — and
+the reasoning model, initialized from
+the same pretrained LLM, generates the
+blocks one at a time, each block formed
+by iterative denoising from Gaussian
+noise under a learned velocity field,
+until a predicted stop ends the
+reasoning and the answer is generated
+autoregressively, conditioned on the
+latent blocks. On the paper's seven math
+benchmarks it holds the best average
+pass@1 of the methods compared; on
+Countdown, the best Pass@100 at both
+sizes studied. Builds on 1.2.612 and
+1.2.615. Source: Paper 045, Sections
+3-4.

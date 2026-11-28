@@ -1,0 +1,25 @@
+# Paper 101 house check — Pu, Ergodicity, CLT and asymptotic maximum of the Airy_1 process
+# (file hashes are asserted in hand_check.py — the harness grammar has no hash shape)
+present paper.txt Ergodicity, CLT and asymptotic maximum of the Airy1 process
+present paper.txt arXiv:2311.11217v3 [math.PR] 01 Dec 2024
+present abs.html last revised 1 Dec 2024 (this version, v3)
+present paper.txt Theorem 1.1.
+present paper.txt Theorem 1.2.
+present paper.txt Theorem 1.3.
+present paper.txt Theorem 1.4.
+present paper.txt Theorem 1.5.
+present paper.txt Theorem 3.1 ([11, Theorem A.4])
+present paper.txt Proposition 3.2.
+present paper.txt Proposition 6.1.
+present paper.txt is known as Newman
+count paper.txt phext == 0
+count paper.txt sbor == 0
+count before.phext Fei Pu == 7
+arith 2487 + 18 == 2505 tol 0
+arith 1098 + 8 == 1106 tol 0
+arith 367 + 1 == 368 tol 0
+arith 676 + 3 == 679 tol 0
+arith 1802 + 15 == 1817 tol 0
+arith 100 + 1 == 101 tol 0
+arith 381 + 1 == 382 tol 0
+jsonl-rows queue.jsonl == 624

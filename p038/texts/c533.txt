@@ -1,0 +1,19 @@
+Concept: depth halving at held accuracy.
+The paper's efficiency result: because
+guidance buys accuracy at fixed depth, the
+depth can be spent instead. At half the
+recurrent iterations, LoopCD matches or
+beats the unguided full-depth model on the
+seven-benchmark mean in all six settings
+tried (Huginn, Parcae, Looped-Qwen3) —
+Huginn at sixteen of thirty-two iterations
+stands +1.02 points above its full-depth
+baseline under the logit form and +0.51
+under the hidden form — at 0.52 to 0.78 of
+the full forward FLOPs, a saving of 22.5%
+to 48.2%. The saving is bounded by the
+loop's share of the pass, and the logit
+form pays back its readout layers; the
+unguided halved model loses 0.17 to 1.29
+points, which is the deficit guidance
+closes. Source: Paper 038.

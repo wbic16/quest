@@ -1,0 +1,23 @@
+Paper 039 extends the cluster (Chapter
+57): 1.2.537 Confidence-Driven
+Contrastive Decoding (CCD); 1.2.538
+token-level confidence; 1.2.539 localized
+uncertainty; 1.2.540 the low-confidence
+token; 1.2.541 the semantic anchor;
+1.2.542 the deliberately confused
+reference; 1.2.543 confidence-gated
+intervention; 1.2.544 the dual KV cache;
+1.2.545 anchor masking raises the
+reference's entropy; 1.2.546 trace-level
+confidence separation. The cluster's
+second paper, and its first from outside
+the founding paper's own family: where
+the founding paper finds its reference
+in the trajectory — an earlier state of
+the same run — this one makes its
+reference by damaging the context, and
+where the founding contrast runs at
+every step, this one is gated by
+confidence. Standoff map for the
+extension (1.2.537-1.2.546): foundation
+1.3.368.

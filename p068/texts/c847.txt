@@ -1,0 +1,40 @@
+# 1.2.847 — the guidance tradeoff
+
+What the founding device is for,
+stated by its paper as an analogy:
+what truncation is to BigGAN and
+low temperature is to Glow, guidance
+is to the diffusion model — the
+sampling-time scalar the family had
+been missing, swept to trade sample
+diversity for sample fidelity along
+a frontier, here measured as FID
+against Inception score. The
+frontier's measured shape is part
+of the concept. Inception score
+rises monotonically with the
+strength w in every column of both
+of the founding tables; FID does
+not — its minimum is shallow and
+interior (w = 0.1 on the 64x64
+models; w = 0.3, and 0.4 at the
+shortest sampling run, on the
+128x128), and past it FID worsens
+monotonically until at w = 4 the
+guided model scores far worse than
+its unguided self. The trade is
+therefore not a dial on one
+quantity: a little guidance buys
+both metrics at once, and the price
+in diversity is charged only past
+the minimum, rising with the dose.
+Every later member of the contrast
+line inherits the tradeoff under
+another name — the variation tax
+(1.2.778), the validity–quality
+split (1.2.805), the zeroed tail
+(1.2.806) — and the founding paper
+closes by pricing its dark side:
+the diversity spent is spent first
+where the data is underrepresented
+(Q309). (Paper 068, Chapter 86.)

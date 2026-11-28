@@ -1,0 +1,234 @@
+===== 1.2.800 (2046 chars) =====
+# 1.2.800 — classifier-free guidance
+
+Ho & Salimans' guidance device,
+founded for diffusion models (Paper
+068) and filed in this book first in
+its language-model construction
+(Sanchez et al., Paper 062). One
+network is trained to be two models
+— with the conditioning c, and with
+the null token ∅ in its place, the
+conditioning dropped on a random
+share of training steps (1.2.844) —
+and at sampling time the two score
+estimates (1.3.380) are combined:
+ε̃ = (1+w)·ε_θ(z, c) − w·ε_θ(z, ∅).
+At w = 0 the combination is plain
+conditional sampling; as w grows,
+what the conditioning adds is
+amplified and what the model would
+say without it is taxed — the
+negative term (1.2.846) doing the
+taxing. No classifier is trained and
+none is consulted: the model's own
+two runs supply both sides of the
+contrast, by the identity at 1.2.801
+— exact for exact scores, and for
+the estimates anyone runs an
+inspiration the founding paper is
+careful to qualify (1.2.845). The
+device is the contrast line's
+ancestor and its seventh shape of
+reference (80.2.2): every later
+member of the line contrasts states,
+depths or inputs of one run; this
+one contrasts conditionings. The
+book has presupposed it since Paper
+038, where the canonical
+contrastive-decoding scroll (1.2.525)
+names it kin, and Chapter 77 filed a
+concept inside it (1.2.780) a paper
+before the device itself arrived.
+Its strength is the guidance
+strength (1.2.529): in the founding
+paper the name is w, counted from
+plain sampling at zero; in the
+language-model port the name is γ,
+counted from one — γ = 1 + w — so
+one numeral names two doses across
+the two literatures. The text is
+corrected here from the founding
+paper (Paper 068, Chapter 86,
+2026-11-25): as first filed, the
+scroll stated the device in its
+port's construction — next-token
+logits under a dropped prefix — and
+the founding construction, jointly
+trained score estimates combined
+over a denoising trajectory, now
+stands first, the port stated as
+the port. Source: Paper 068 (the
+founding text); the port as Paper
+062 states it.
+
+===== 1.2.801 (1668 chars) =====
+# 1.2.801 — the implicit classifier
+
+The identity classifier-free guidance
+(1.2.800) spends: by Bayes' rule
+(1.3.378), the probability of a
+conditioning given a text is
+proportional to the probability of
+the text given the conditioning,
+divided by the text's unconditional
+probability — P(c | x) ∝ P(x | c) /
+P(x). A generative model that can
+score a text both ways therefore
+contains, as a ratio of its two
+runs, the classifier that classifier
+guidance used to buy separately:
+raise the conditional to the power
+γ, divide out the unconditional
+raised to γ − 1, and the sampling
+distribution tilts by that ratio.
+The founding paper (Paper 068)
+states the identity for exact scores
+— where the implicit classifier's
+gradient is exactly the difference
+of the two score estimates — and
+then withdraws it for the estimates
+anyone runs: those come from
+unconstrained networks and need not
+be the gradient of any potential
+(1.2.845), so the guided combination
+is not, in general, the
+classifier-guided score for any
+classifier. The ratio names the
+direction the device follows, not a
+verdict a classifier rendered.
+'Classifier-free' is therefore the
+founding paper's literal claim, not
+a bookkeeping fact: no classifier is
+trained, and none is secretly
+present in the arithmetic either —
+what is present is the identity,
+exact in the limit the estimates
+approach and do not reach. The text
+is corrected here from the founding
+paper (Paper 068, Chapter 86,
+2026-11-25): as first filed, the
+scroll stated the tilt as the
+classifier's own verdict, computed
+from the model's two runs and
+nothing else. Source: Paper 068
+(the founding text); the identity
+as Paper 062 states it.
+
+===== 1.2.612 (787 chars) =====
+Concept: the learned latent thought
+space. The space LaDiR reasons in: built
+before any reasoning is trained, by a
+beta-VAE whose encoder is the backbone
+LLM fine-tuned and whose decoder is the
+same LLM frozen, so the latent tokens
+stay decodable into the text they
+encode. Each reasoning sentence becomes
+one block of latent thought tokens
+(1.2.613); robustness is trained in —
+Gaussian noise added to the latents and
+random token substitution at the input —
+so the space tolerates the imperfect
+latents a generator will actually
+produce. The space is an artifact the
+method stands on: unlike the hidden-state
+spaces of the recurrent line (1.2.524),
+it is learned for the purpose,
+sentence-grained, and readable by
+construction (1.2.622). Source: Paper
+045, Section 3.1 and Appendix E.
+
+===== 1.2.615 (862 chars) =====
+Concept: the denoising trajectory. The
+founding object of cluster AV: the path
+a latent block travels from Gaussian
+noise to a formed thought — the
+straight-line interpolation z_t =
+(1-t)z_0 + t*eps run backwards under the
+model's learned velocity field — one
+such path per block. The trajectory's
+steps do not recompute a state: at t = 1
+there is no thought yet, only noise; the
+thought is what the path arrives at. Its
+intermediate points are progressively
+less noisy versions of a single forming
+sample, each individually decodable
+(1.2.622), and the path is where the
+method's test-time compute is spent:
+more steps along it, more accuracy
+(1.2.621). Held apart from the recurrent
+trajectory (1.2.524), whose steps
+recompute one state at growing depth:
+this trajectory forms a sample; that one
+deepens a computation. Source: Paper
+045, Sections 3.2 and 4.4.
+
+===== 1.2.663 (645 chars) =====
+Concept: continuous tokens. The
+token-wise family's other half:
+reasoning steps carried as learned
+continuous embeddings — hidden states
+fed back as inputs (Coconut),
+compressed explicit chains (CCoT,
+CODI), soft prompts trained to stand
+for thoughts (SoftCoT) — so that one
+step can hold a superposition of
+alternatives no single word could. The
+survey's Figure 3 sorts the family by
+who generates the tokens, the cut
+filed at 1.2.664. Where 1.2.613 (the
+thought-token block) is LaDiR's block
+of such tokens inside a diffusion
+process, this concept is the survey's
+general device: the embedding spent as
+a step. Source: Paper 049 (Chapter
+67).
+
+===== 1.2.525 (1667 chars) =====
+Concept: contrastive decoding. A decoding
+rule (Li et al. 2022; ACL 2023): score
+each candidate next token by the
+difference of the log-probabilities a
+strong predictor (the expert) and a
+weaker, aligned reference (the amateur,
+1.2.837) assign it, and search — beam
+search in the founding paper — for the
+continuation that maximizes the
+difference, subject to the plausibility
+constraint (1.2.836): only tokens the
+expert itself finds plausible may
+compete, so the subtraction is gated by
+the expert's confidence, not leashed by
+a strength. The founding form carries
+no strength coefficient — the
+difference's weight is one. The weighted
+form z' = z_s + w(z_s - z_w), under
+which this concept was first filed, is
+the descendants' generalization —
+LoopCD (1.2.526), context-aware
+decoding, DoLa and classifier-free
+guidance each carry a strength — read
+back into the ancestor by its lineage,
+the reasoning namesake of Chapter 81
+among them; the text is corrected here
+from the founding paper (Paper 067,
+Chapter 85, 2026-11-25). The reference
+must be aligned: the same vocabulary,
+the same task, the same kinds of errors
+made more strongly (1.2.838). The known
+ways of getting one all cost something:
+a second, smaller model; a trained copy
+of the expert's own degeneration
+(1.2.840); a perturbed prompt
+(context-aware decoding); an
+intermediate layer of the same dense
+model (DoLa). Kin in diffusion models:
+classifier-free guidance and
+autoguidance, which contrast a model
+against a degraded version of itself.
+Paper 038's move is to find the pair
+inside one recurrent trajectory
+(1.2.526). Source: Paper 067 (the
+founding text); the lineage as Paper
+038 states it.
+

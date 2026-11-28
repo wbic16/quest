@@ -1,0 +1,102 @@
+# 84.1.2 — State machines
+
+M1, the input generation machine:
+the EvalPlus generation pass over
+one problem (the work's section
+2.1). BUILD a prompt from the
+ground-truth implementation,
+example inputs and an instruction;
+QUERY ChatGPT for seed inputs
+(1.2.829); FILTER the seeds by
+the input contract (1.2.831);
+then LOOP — DRAW a seed from the
+pool, MUTATE it by its type
+(1.2.830), FILTER by the contract,
+ADMIT the survivors to the pool —
+until the hour's budget ends.
+NAMED GAPS: no state measures the
+corpus's coverage of the input
+space — the machine counts its
+inputs, and the code coverage of
+1.2.832 is measured later, over
+the reference, not over the
+domain the inputs were meant to
+explore; the budget is a wall
+clock, so the corpus a problem
+receives is partly a property of
+the machine the generation ran
+on; and the contract filter's
+discards are nowhere counted per
+problem, so a problem the filter
+nearly empties — the held
+artifact's minimum is two added
+inputs — is indistinguishable in
+the machine's own records from
+one the mutation could not
+grow. Home: 84.1.2; concepts
+1.2.829, 1.2.830, 1.2.831.
+[stated]
+
+M2, the differential evaluation
+machine: the scoring run (the
+work's section 3 and appendix).
+For each problem, SAMPLE the
+model's programs — two hundred
+per temperature across four
+temperatures, and one greedy —
+then for each sample and each
+test input RUN the sample and
+RUN the ground truth, COMPARE
+the outputs (exact, with the
+annotated tolerance for floating
+point), FAIL the sample on any
+disagreement or on exceeding its
+time bound of max(200ms, four
+times the ground truth's time),
+and AGGREGATE the unbiased
+pass@k. NAMED GAPS: the machine
+believes the ground truth entire
+— no state audits the reference
+it compares against, so the
+eighteen defects of 1.2.834 were
+found only by stepping outside
+the machine and running a second
+implementation against the first;
+and the time bound folds speed
+into correctness with no state
+separating them — a right answer
+delivered slowly is a failure the
+machine records identically to a
+wrong one. Home: 84.1.2; concepts
+1.2.828, 1.2.834. [stated]
+
+M3, the reduction machine: the
+distillation of a suite (the
+work's section 2.2). For each
+test COMPUTE its requirement set
+in the three currencies of
+1.2.832 — branches covered,
+mutants killed, wrong samples
+killed, the last computed
+leave-one-out for each judged
+model — then GREEDILY take the
+test covering the most
+still-uncovered requirements
+(1.3.379) until the reduced
+suite's union equals the full
+suite's, and EMIT the distilled
+suite (1.2.833). NAMED GAPS: the
+sample-killing requirements are
+drawn from the models already
+judged — no state re-derives the
+suite when a new model family
+arrives, so the distilled suite's
+equivalence silently ages with
+the population it was distilled
+from (Q301); and a test whose
+whole value is a requirement no
+currency names is dropped without
+record — the machine cannot say
+what its sieve let through.
+Home: 84.1.2; concepts 1.2.832,
+1.2.833. [stated]

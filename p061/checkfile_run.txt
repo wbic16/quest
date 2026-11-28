@@ -1,0 +1,16 @@
+[PASS] present paper.txt arXiv:2305.14739v1: found in paper.txt
+[PASS] present paper.txt $\alpha=0.5$: found in paper.txt
+[PASS] present paper.txt $\alpha=1$: found in paper.txt
+[PASS] present paper.txt 2.9x: found in paper.txt
+[PASS] present paper.txt 125M: found in paper.txt
+[PASS] present paper.txt 6.7B: found in paper.txt
+[PASS] ratio 87.8 / 76.8 == 1.1432 tol 0.001: 87.8 / 76.8 = 1.1432291666666667
+[PASS] ratio 31.8 / 25.8 == 1.2326 tol 0.001: 31.8 / 25.8 = 1.2325581395348837
+[PASS] ratio 92.2 / 88.5 == 1.0418 tol 0.001: 92.2 / 88.5 = 1.0418079096045199
+[PASS] ratio 57.3 / 37.1 == 1.5445 tol 0.001: 57.3 / 37.1 = 1.5444743935309972
+[PASS] ratio 36.8 / 16.1 == 2.2857 tol 0.001: 36.8 / 16.1 = 2.285714285714285
+[PASS] ratio 37.7 / 9.6 == 3.9271 tol 0.001: 37.7 / 9.6 = 3.927083333333334
+[PASS] ratio 50.6 / 25.8 == 1.9612 tol 0.001: 50.6 / 25.8 = 1.9612403100775193
+[PASS] arith 1.5 - 0.5 == 1 tol 0: 1.5 - 0.5 = 1
+
+14 checks: 14 PASS, 0 TENSION, 0 FAIL

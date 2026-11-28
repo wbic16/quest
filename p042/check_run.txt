@@ -1,0 +1,37 @@
+T2 avg DeepSeek-Coder-V2-Lite: computed 26.2 vs printed 26.2 -> OK
+T2 avg Qwen2.5-Coder-7B: computed 31.3 vs printed 31.3 -> OK
+T2 avg Seed-Coder-8B: computed 29.5 vs printed 29.5 -> OK
+T2 avg Qwen2.5-Coder-14B: computed 32.2 vs printed 32.2 -> OK
+T2 avg Qwen2.5-Coder-32B: computed 34.6 vs printed 34.6 -> OK
+T2 avg Qwen3-235B-A22B: computed 52.5 vs printed 52.5 -> OK
+T2 avg Kimi-Dev-72B: computed 52.8 vs printed 52.8 -> OK
+T2 avg Kimi-K2: computed 57.8 vs printed 57.8 -> OK
+T2 avg Qwen3-Coder-480B: computed 56.7 vs printed 56.7 -> OK
+T2 avg DeepSeek-V3.2: computed 60.2 vs printed 60.2 -> OK
+T2 avg GLM-4.7: computed 61.0 vs printed 61.0 -> OK
+T2 avg GPT-5.1: computed 65.4 vs printed 65.4 -> OK
+T2 avg Claude-Opus-4.5: computed 69.9 vs printed 69.9 -> OK
+T2 avg Gemini-3-Pro: computed 68.2 vs printed 68.2 -> OK
+T2 avg Baseline R=1: computed 38.0 vs printed 38.0 -> OK
+T2 avg LoopCoder-v2 R=2: computed 46.5 vs printed 46.5 -> OK
+T2 avg LoopCoder-v2 R=3: computed 36.9 vs printed 36.9 -> OK
+T2 avg LoopCoder-v2 R=4: computed 35.7 vs printed 34.3 -> DIFF +1.40
+SWE R1->R2 gain: computed 21.400000000000006 vs printed 21.4 -> OK
+SWE-M R1->R2 gain: computed 17.0 vs printed 17.0 -> OK
+SWE R3 vs baseline: computed -15.399999999999999 vs printed -15.4 -> OK
+loop-alone LCB gain: computed 8.0 vs printed 8.0 -> OK
+loop-alone MultiPL-E gain: computed 4.400000000000006 vs printed 4.4 -> OK
+T4 delta LCB: computed 26.9 vs printed 26.9 -> OK
+T4 delta CRUX: computed 6.6 vs printed 6.6 -> OK
+T4 delta MultiPL-E: computed 3.9 vs printed 3.9 -> OK
+T4 delta FullStackBench: computed 2.7 vs printed 2.7 -> OK
+T4 delta BCB-Hard: computed 2.7 vs printed 2.7 -> OK
+T4/T2 LCB agree: computed 35.4 vs printed 35.4 -> OK
+T4/T2 MultiPL-E agree: computed 73.9 vs printed 73.9 -> OK
+T3 step size: max at loop 4 (value 1014); underlined loop-2 value 846
+T3 delta p: max at loop 2 (value 1.75); underlined loop-2 value 1.75
+T3 eff rank: max at loop 2 (value 174.6); underlined loop-2 value 174.6
+T3 cos theta: max at loop 4 (value 0.04); underlined loop-2 value -0.72
+T6 shares sum: computed 99.9 vs printed 100.0 -> DIFF -0.10
+params: per-layer 487.6M; total tied 7.22B, untied 7.61B (printed: approx 7B)
+FAILS: 2

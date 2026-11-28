@@ -1,0 +1,320 @@
+===== 1.2.1132 (638 chars) =====
+Concept: the null-cone reduced
+phase space — the classical arena
+Paper 104 quantizes: for a bulk
+subregion bounded by intersecting
+null cones, the constraints of
+first-order (Plebański) gravity
+are solved on the null initial
+data itself, leaving a reduced
+phase space at finite G_N whose
+free data are the conformal
+metric along each null generator
+and the area density, the latter
+carried along the cone by the
+Raychaudhuri equation from its
+corner value. Radiative and
+corner data together carry the
+reduced symplectic form, edge
+modes included (the brackets are
+derived in the paper's
+Appendix A). Source: Paper 104.
+NEW in Paper 104.
+
+===== 1.2.1133 (620 chars) =====
+Concept: the gravitational clock
+— Paper 104's device u_*(y)
+(3.27): along each null generator
+y of the incoming cone, the
+affine length the generator
+accumulates, weighted by the area
+density, before reaching the
+corner. Shear delays it — the
+delay Ξ_y ≥ 0 of (3.26c) — so the
+clock reads focusing as well as
+size. Its maximum over the corner
+is the causal diamond's size
+ℓ(D), and the clock bounds area:
+a reading at most ℓ forces
+A ≤ 4πℓ²/(1−ε)² (5.21d). The
+clock is the paper's counting
+device: states are admitted to
+the diamond's Hilbert space by
+their clock readings (5.20).
+Source: Paper 104. NEW in
+Paper 104.
+
+===== 1.2.1134 (537 chars) =====
+Concept: the corner boost charge
+— at the corner S where the two
+null cones meet, the charge
+aspect K(y) = ϱ_S(y)²/(8πG_N),
+the area density over 8πG_N,
+generates relative boosts of the
+two cones' null frames;
+integrated, K = A/(8πG_N) (3.43).
+The corner carries edge modes —
+the relative boost, the angular
+identification and their momenta
+(Appendix A.2). The boost is the
+paper's entropy lever: a
+half-turn of it, analytically
+continued, produces the weight
+e^{−A/(4G_Nℏ)} inside the trace
+(5.23). Source: Paper 104. NEW
+in Paper 104.
+
+===== 1.2.1135 (586 chars) =====
+Concept: the reduced Hamiltonian
+as a surface charge — on Paper
+104's reduced phase space the
+Hamiltonian generating time
+evolution is not a bulk integral
+but the surface charge (3.53b) at
+the boundary, the form the
+constraints leave behind once
+they are solved on the cones.
+Observables are dressed to the
+boundary frame (3.59), and data
+on overlapping subregions match
+by (3.60)–(3.66), so neighbouring
+diamonds' descriptions agree on
+their overlap — the consistency
+the semiclassical limit (§6)
+spends to join local solutions
+into one spacetime. Source:
+Paper 104. NEW in Paper 104.
+
+===== 1.2.1136 (576 chars) =====
+Concept: the algebra of
+observables from action
+deformations — Paper 104's
+algebra A: deform the reduced
+action by a source, read the
+relative S-matrix of the
+deformation (the construction of
+§4.1, on the C*-algebraic frame
+of Buchholz and Fredenhagen, the
+paper's reference [12]), and let
+such deformations generate the
+observables. Quantization
+promotes the reduced phase
+space's Poisson brackets to
+commutators; the algebra so
+defined stands prior to any
+Hilbert space, and its
+representations are built from
+states on it (Appendix C).
+Source: Paper 104. NEW in
+Paper 104.
+
+===== 1.2.1137 (615 chars) =====
+Concept: the type I factor —
+Paper 104's central algebraic
+claim: in the GNS representation
+built from a pure extension of
+the Gaussian state on the algebra
+of observables (1.2.1136), the
+observables generate a type I
+factor (4.17) — against the
+type II crossed products the
+subregion literature had produced
+(the paper's references [18],
+[19], [20]) and against the JT
+prologue's type I∞ (1.2.1145).
+The type is representation-stated:
+it is claimed for this
+construction's representation,
+under the clock restriction of
+§5. Filed attributed; the scope
+question stands at Q473. Source:
+Paper 104. NEW in Paper 104.
+
+===== 1.2.1138 (599 chars) =====
+Concept: absolute convergence of
+the Lorentzian path integral —
+composing Paper 104's amplitudes
+across a cut sums over
+intermediate states, and the sum
+converges absolutely at finite
+G_N (4.30), by Cauchy–Schwarz on
+the amplitude's factors;
+restoring the states a projection
+omitted, cut by cut, recovers the
+full amplitude with the error
+bound of (4.31). The convergence
+is the paper's answer to the
+perturbative ultraviolet problem:
+the sums are performed before any
+expansion in G_N, and the
+divergence reappears only when
+the order is exchanged (1.2.1139).
+Source: Paper 104. NEW in
+Paper 104.
+
+===== 1.2.1139 (548 chars) =====
+Concept: the graviton pair
+amplitude — Paper 104's worked
+check: on one incoming null cone
+a quadratic insertion creates a
+graviton pair in radial mode k
+and a phased insertion
+annihilates it; with
+(Δq_k)² = 1/(2sk) and
+s = A/(4G_Nℏ), the summed
+connected amplitude is
+Li₂(e^{−2i/s})/(2s²) (4.33) —
+finite at every positive G_N.
+Expanding first in G_N diverges:
+the third derivative at G_N = 0
+extracts −(i/s³)Σ_k 1/k, a
+logarithmic divergence (4.34).
+The house recomputed both sides
+of the exchange (122.1.3).
+Source: Paper 104. NEW in
+Paper 104.
+
+===== 1.2.1140 (687 chars) =====
+Concept: finite-dimensionality
+of the causal diamond — Paper
+104's headline: a macroscopic
+causal diamond D of given maximum
+size ℓ(D) (the gravitational
+clock's bound, 1.2.1133) has a
+finite-dimensional Hilbert space
+H_D. The proof runs by
+contradiction (§5.2): a relative
+boost deforms the cross-corner
+two-point function by the factor
+4e^η/(1+e^η)² (5.29), which a
+single-phase action on infinitely
+many states in a narrow area
+interval cannot reproduce; hence
+the area spectrum is discrete
+with at most d_D values in the
+diamond (5.40). Filed at its
+stated scope — per diamond of
+given maximum size; no explicit
+bound on d_D is extracted (Q475).
+Source: Paper 104. NEW in
+Paper 104.
+
+===== 1.2.1141 (558 chars) =====
+Concept: the Lorentzian trace
+entropy — Paper 104's entropy:
+for the state ρ_D prepared on a
+causal diamond whose corner is a
+marginally trapped surface
+(5.51), the entropy of the
+Lorentzian trace is
+S(ρ_D) = ⟨A⟩/(4G_Nℏ) + log Z_{D,1}
+(5.50) — the Bekenstein–Hawking
+term from the boost weight at the
+corner (1.2.1134), the correction
+from the trace's growth as the
+clock limit rises, state by state
+(5.56)–(5.58). No Euclidean
+continuation is taken: the trace
+is formed by gluing the diamond
+to its own time reflection.
+Source: Paper 104. NEW in
+Paper 104.
+
+===== 1.2.1142 (640 chars) =====
+Concept: the logarithmic
+correction and Sen's coefficient
+— evaluating Paper 104's trace at
+one loop gives q = 257/302 (5.68)
+for the gravitational clock's
+limiting ratio, and the entropy
+of a large Schwarzschild black
+hole S = ⟨A⟩/(4G_Nℏ) +
+[q/(2(1−q))] log(⟨A⟩/(4G_Nℏ)) +
+o(log) (5.65); at fixed mass with
+angular momenta summed the
+coefficient becomes
+q/(2(1−q)) − 1/2 = 106/45 (5.69) —
+the value Sen's Euclidean
+computation published (the
+paper's reference [78]; the mixed
+ensemble of that work's equations
+(1.2) and (1.4)). The house
+verified the agreement as an
+exact-number comparison
+(122.1.3). Source: Paper 104.
+NEW in Paper 104.
+
+===== 1.2.1143 (689 chars) =====
+Concept: null states and spatial
+topology — in Paper 104, fillings
+of a spatial slice that differ by
+interior topology (added handles,
+connected against disconnected)
+prepare states whose differences
+are null once the diamond's
+dimension bound binds: the Gram
+matrix of more than d_D fillings
+has rank at most d_D (5.70), and
+a connected filling equals an
+entangled superposition of
+product states on the two
+components exactly, the
+difference vanishing in the
+physical norm (5.73). Spatial
+topology is therefore not a
+superselection sector of the
+two-boundary algebra — the
+paper's realization of the
+ER=EPR algebraic criterion of its
+reference [65]. Source: Paper
+104. NEW in Paper 104.
+
+===== 1.2.1144 (594 chars) =====
+Concept: the semiclassical
+Einstein equations at one loop —
+Paper 104's low-energy limit:
+invariance of the amplitude under
+interior field shifts gives the
+vacuum Einstein equations on the
+classical trajectory (6.3)–(6.4);
+at one loop the expectation-value
+metric obeys
+E_ab[ḡ] + ⟨E^{(2)}_ab[h,h]⟩_G =
+O(ℏ²) (6.13) — the quadratic
+Einstein tensor averaged over the
+graviton two-point function — its
+source conserved by the
+contracted Bianchi identity
+(6.15) and the correction
+propagated by the retarded
+Green's function of the
+linearized equations (6.16).
+Source: Paper 104. NEW in
+Paper 104.
+
+===== 1.2.1145 (711 chars) =====
+Concept: the JT prologue contrast
+— Paper 104's §2 foil: in
+Jackiw–Teitelboim gravity a
+causal diamond of bounded width,
+the dilaton fixed at both
+corners, still admits infinitely
+many orthogonal states with
+identical clock probabilities,
+its observables generating a
+type I∞ factor — the clock there
+grows with the diamond's width
+while the curvature stays fixed,
+and no radiation presses on the
+count. In four dimensions shear
+changes the affine parameter at
+which a null generator reaches a
+given area element, so the clock
+bound bites (1.2.1133) and the
+count collapses to finite
+(1.2.1140). The prologue is the
+paper's own statement of why
+dimension four is different.
+Source: Paper 104. NEW in
+Paper 104.
+

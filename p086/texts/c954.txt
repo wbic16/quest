@@ -1,0 +1,38 @@
+# 1.2.954 — Schwartz homology
+
+Section 5.3 of the work, with the
+Introduction's Section 1.4. For a
+representation V in the category
+Smod_G (1.2.956) of an almost linear
+Nash group G, take a strong projective
+resolution P. -> V -> 0 — relatively
+projective terms, strong arrows — and
+let V_G = V / I^ς(G).V be its
+coinvariants, the quotient by the
+augmentation ideal of the Schwartz
+density algebra D^ς(G) = S(G) d_r g
+acting by (10). The i-th Schwartz
+homology H^S_i(G; V) is the i-th
+homology of the complex (P.)_G; it is
+independent of the resolution, carries
+the subquotient topology, and may or
+may not be Hausdorff. In degree zero
+it is the coinvariants themselves
+(Proposition 5.13): H^S_0(G; V) = V_G.
+The theory is the Schwartz form of
+Blanc and Wigner's smooth homology:
+Theorem 1.8 identifies the two as
+topological vector spaces, and by
+Theorem 7.7 both are the relative Lie
+algebra homology, H^S_i(G; V) =
+H_i(g, K; V) — the homology the
+comparison theorems of this cluster
+(1.2.495, 1.2.498) are stated in,
+computed here from the analytic side.
+Finite-dimensional homology is
+Hausdorff (Proposition 1.9); in
+general Hausdorffness is not given,
+and the work's vanishing and
+finiteness criteria (1.2.960, 1.2.961)
+are its tools for buying it back case
+by case. (Paper 085, Chapter 103.)

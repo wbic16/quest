@@ -1,0 +1,80 @@
+# 85.1.2 — State machines
+
+M1, the contrastive decoding
+machine: the generation pass (the
+work's sections 3 and 4). For each
+position, RUN the expert and RUN
+the amateur on the prefix; FILTER
+the vocabulary by the plausibility
+constraint (1.2.836), keeping the
+tokens within alpha of the expert's
+best; SCORE each survivor by the
+difference of the two
+log-probabilities; and BEAM-SEARCH
+— width five — the continuation
+that maximizes the accumulated
+score, for 256 tokens. NAMED GAPS:
+no state sets alpha or the
+amateur's temperature — both are
+constants of the run, chosen by
+sweep, and the paper's own texts
+disagree on the temperature's
+robust interval (85.1.4); and no
+state tests the machine's premise,
+that the amateur's failures rhyme
+with the expert's (1.2.838) — a
+pair whose failures do not rhyme
+runs the machine entire and is
+found out only in the output's
+scores. Home: 85.1.2; concepts
+1.2.836, 1.2.837, 1.2.838, 1.2.841.
+[stated]
+
+M2, the paired-preference machine:
+the human evaluation (the work's
+section 6.2 and appendix G). PAIR
+the continuations of two methods
+on one prompt; COLLECT blind
+preference votes from qualified
+Turkers on fluency and on
+coherence; AGGREGATE the votes as
+preference shares per pair and
+domain. Its qualification funnel
+is a state of the machine: sixty
+workers sat the pre-qualification
+and about twenty passed. NAMED
+GAPS: the shares are printed
+without their denominators — no
+per-cell judgment count stands in
+the work, so the shares' grain is
+unknowable from the text; and the
+machine's wage arithmetic does not
+recompute from its own printed
+numbers (85.1.4). Home: 85.1.2; no
+concept of its own. [stated]
+
+M3, the beamprefix machine: the
+training of an amateur (the work's
+appendix M). SAMPLE prompts from
+the domain; BEAM-SEARCH the expert
+on each and HARVEST the degenerate
+continuations; PREFIX-TUNE a small
+model — a soft prompt of length
+ten — on the harvest; INSTALL the
+tuned model as the amateur of M1.
+NAMED GAPS: no state measures
+whether the tuned amateur's
+failures match the expert's better
+than the borrowed sibling's do —
+the rhyme the machine exists to
+manufacture is nowhere scored, and
+its appendix rows against the
+borrowed amateur are mixed
+(1.2.840, Q304); and the harvest is
+the expert's degeneration under one
+search width, so the amateur is
+trained against the failures of
+beam search specifically, a
+narrower mirror than the premise
+wants. Home: 85.1.2; concepts
+1.2.840, 1.2.837. [stated]

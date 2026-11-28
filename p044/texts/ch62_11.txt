@@ -1,0 +1,157 @@
+# Chapter 62 — Paper 044: Latent Thinking Optimization: Your Latent Reasoning Language Model Secretly Encodes Reward Signals in Its Latent Thoughts (Du, Dong & Ning)
+
+THE DELTA. Concepts 1.2.600-1.2.610 are
+new at this chapter (eleven): Latent
+Thinking Optimization (LTO); the latent
+reward model (LRM); correctness
+separability of latent trajectories; the
+reward-tilted latent policy; acceptance
+by reward gap; the reward-error bound on
+selection; prefix probing of latent
+trajectories; layer states read as a
+latent chain; the generalist latent
+reward model; the selection ceiling;
+latent-reward weighted voting. No held
+concept is revised: the looped
+Transformer (1.2.523) is used exactly as
+held — the recurrent-depth reasoner the
+paper studies (Huginn-3.5B, Geiping et
+al. 2025) is of its family — and the
+reasoner itself is not filed: it is
+another paper's object, itself standing
+in the frontier queue, and the delta
+files what this paper adds. One
+foundation is laid down at this chapter:
+the Kullback-Leibler divergence
+(1.3.371), the regularizer the tilt is
+defined by and the quantity the
+reward-error bound runs through, which
+stood in this book until now only as a
+component named inside the
+Jensen-Shannon foundation (1.3.366). No
+word is filed by the tracker at this
+chapter; LTO and LRM are the paper's own
+abbreviations, carried as usage.
+
+THE CLUSTER CALL. The filing EXTENDS
+cluster AT — the trajectory as its own
+reference — for the fifth time. The
+weighing. The cluster's country, at its
+founding and four extensions, is the
+recurrent trajectory of a looped or
+recurrent reasoner: what it makes
+available, and what may be done with it.
+The founding paper read it at inference
+to correct a decoding (1.2.526); Paper
+039 gated that correction by confidence
+(1.2.537); Paper 040 manufactured the
+trajectory on a frozen checkpoint and
+integrated it (1.2.547); Paper 042
+audited it loop by loop and priced it
+(1.2.582); Paper 043 trained it into
+alignment with a gold chain (1.2.591).
+Every prior member spends the trajectory
+on the answer it is producing. This
+paper spends it on a verdict about
+itself: a probe trained on the model's
+own finished trajectories reads a
+correctness price off a thought in
+progress (1.2.601, 1.2.606), and the
+sampling distribution is rebuilt around
+the price. What it adds that the
+cluster's prior members do not have: (i)
+the trajectory as evidence of its own
+outcome — the separability finding
+(1.2.602) is a claim that the thought
+announces its result before the result
+exists, where the prior members read the
+trajectory for content, correction or
+cost, never for a verdict; (ii) the
+cluster's first distribution-level
+member — the object optimized is a
+distribution over trajectories, defined
+in closed form as a tilt of the
+reference policy (1.2.603) and realized
+exactly by a sampler (1.2.604), where
+the prior members act on the single
+trajectory of the run; (iii) the
+cluster's first guarantee — the
+reward-error bound (1.2.605) prices in
+advance how much a wrong price costs,
+where the prior members' instruments
+carry no bound of the kind. AU (the
+generator as the optimized artifact) is
+held apart: no generator is rewritten
+between runs against a stated property;
+the reward model is fitted once by
+ordinary supervised training, and the
+optimized object is a sampling
+distribution, realized per question and
+discarded. AP (reasoning kept as code)
+is held apart: nothing is built or kept
+between runs — the accepted set is spent
+on one answer. The nearer pressures — a
+judge consulted (cluster J) and a search
+over executions (cluster AC) — are
+weighed at 62.2.2 and held apart there.
+The standoff stands at 62.2.1.
+
+THE STRATUM. Paper 044 is a NETWORK
+taking-in: the paper stood at rank 9 of
+the reference frontier the corpus's own
+bibliographies make (the queue record in
+thirst-quest/network/queue.jsonl), cited
+by Chapter 56's paper in its opening
+survey of the latent-reasoning methods.
+The queue record carried no identifier;
+the paper was identified by title and
+authors before the single fetch. It is
+outside the pre-registered sample
+(closed at Paper 036); no seal stands
+for it and no score is computed.
+
+THE NOVELTY INDEX for this filing is
+computed from this delta: eleven new
+canonical concepts of 610 standing after
+it, no revisions — 11/610 = 0.0180.
+
+THE AXIS: no. The filing extends a held
+cluster on its own ground; no held claim
+is re-read and no earlier paper's
+substance is reinterpreted. The one
+pressure on a neighbouring cluster — the
+reward model is a judge the run
+consults, cluster J's operational shape
+— is recorded at 62.2.2 and held apart
+there; a pressure noted is not an axis
+turned.
+
+STATE MACHINES: two are added at this
+filing, both stated in the work (the LTO
+sampler of its Algorithm 1; the latent
+correctness probe of its Sections 3.3
+and 5), bringing the held count to 206
+(177 stated, 29 inferred).
+
+RESTRUCTURING: Pass #27 falls due at
+this filing — the concept count, 610,
+crosses the 600 line set at Pass #26
+(Paper 048 or 600 canonical concepts).
+Five candidate merges were weighed and
+held apart; no splits; nothing retired.
+The log stands at 1.1.5. Next trigger:
+Paper 051 or 620 canonical concepts.
+
+REGISTRY PROOF: the TLUF solver, the
+from-first-principles decider built
+under Will's ruling of 2026-11-24, is
+the standing instrument: check and
+preserve both run on this filing's
+registry, and their verdicts stand with
+the pass's record. Lean stands exiled;
+no Lean step is taken or claimed.
+
+Two claims stand by receipt at this
+chapter: the house's recomputation of
+the paper's printed arithmetic (62.1.3)
+and its author check (62.1.6).

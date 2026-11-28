@@ -1,0 +1,42 @@
+TLUF solver leg for Paper 066 (run on ni-knight, 2026-11-25).
+Input identities verified by sha256 on the node before the run:
+before = p066/before.phext, sha256 cc7270697ef457023939b4cbe6ec075a478cefc1e0795b6b34fce6f841ed1b8c (the P065 close);
+after = p066/post066.phext, sha256 227a5ae00efcb181aa564d70070985e1660972bbb8bd4e10ef53a1ac5233f803 (the final post-regen build).
+
+before transferred (attempt 1)
+post066 transferred (attempt 1)
+binary: /home/wbic16/tluf-solver-build/target/release/tluf-solver
+cc7270697ef457023939b4cbe6ec075a478cefc1e0795b6b34fce6f841ed1b8c  /home/wbic16/p066-before.phext
+227a5ae00efcb181aa564d70070985e1660972bbb8bd4e10ef53a1ac5233f803  /home/wbic16/p066-post066.phext
+=== CHECK ===
+mode: check
+input: /home/wbic16/p066-post066.phext (4252397 bytes, xxh64 37ebb3c92419a235)
+scrolls: 1916
+registry: section 1.1.1/1.1.1/1.4. — 1910 listed entries + 6 section pages (True/stipulation by self-entry)
+counts: True 606 (stipulation 452, verified 154); False 2 (refuted 2); Unknown 1301 (attributed 1183, open 56, synthesis 60, estimate 2); Fiction 7 (construction 7)
+verdict: ACCURATE
+assumptions: none
+check exit: 0
+=== PRESERVE (paper filing) ===
+mode: preserve
+before: /home/wbic16/p066-before.phext (4202020 bytes, xxh64 2176c2010a5beedd) — 1898 scrolls, 1898 entries; counts: True 603 (stipulation 451, verified 152); False 2 (refuted 2); Unknown 1286 (attributed 1169, open 55, synthesis 60, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/p066-post066.phext (4252397 bytes, xxh64 37ebb3c92419a235) — 1916 scrolls, 1916 entries; counts: True 606 (stipulation 452, verified 154); False 2 (refuted 2); Unknown 1301 (attributed 1183, open 56, synthesis 60, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 18 additions, 0 legal transitions, 1898 unchanged
+verdict: ACCURATE
+assumptions: none
+preserve exit: 0
+=== ARITH BEFORE ===
+/home/wbic16/p066-before.phext:
+  scrolls: 1898
+  entries: 1898
+  by status: True 603, False 2, Unknown 1286, Fiction 7
+  by basis: stipulation 451, verified 152, refuted 2, attributed 1169, open 55, synthesis 60, estimate 2, construction 7
+  concepts: 827
+=== ARITH AFTER ===
+/home/wbic16/p066-post066.phext:
+  scrolls: 1916
+  entries: 1916
+  by status: True 606, False 2, Unknown 1301, Fiction 7
+  by basis: stipulation 452, verified 154, refuted 2, attributed 1183, open 56, synthesis 60, estimate 2, construction 7
+  concepts: 835

@@ -1,0 +1,21 @@
+ok  E1 record head: count 1, want 1
+ok  E1 order #40<#39<#38: #40@220 < #39@5421 < #38@9804
+ok  E1 (i) executed verdict: count 1, want 1
+ok  E1 (i) grounds: count 1, want 1
+ok  E1 (ii) missing potential: count 1, want 1
+ok  E1 (ii) grounds: count 1, want 1
+ok  E1 (iii) self-guidance: count 1, want 1
+ok  E1 (iv) hand-written examination: count 1, want 1
+ok  E1 (iv) grounds: count 1, want 1
+ok  E1 (v) negative term: count 1, want 1
+ok  E1 splits (pass-specific anchor): count 1, want 1
+ok  E1 areas + counts: count 1, want 1
+ok  E1 next trigger: count 1, want 1
+ok  E2 path entry head: count 1, want 1
+ok  E2 path entry merges line: count 1, want 1
+ok  E2 path counts: count 1, want 1
+ok  E2 new NEXT: count 1, want 1
+ok  E2 old NEXT removed: count 0, want 0
+ok  whole: operative NEXT is the scroll's last NEXT: last NEXT at 74761, total NEXT: 6
+
+19/19 markers as expected

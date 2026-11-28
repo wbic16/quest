@@ -1,0 +1,1623 @@
+                                                     Schwartz functions on Nash manifolds
+                                                          Avraham Aizenbud and Dmitry Gourevitch ∗
+arXiv:0704.2891v3 [math.AG] 5 Dec 2007
+
+
+
+
+                                                                            November 26, 2024
+
+
+                                                                                   Abstract
+                                                    In this paper we extend the notions of Schwartz functions, tempered func-
+                                                tions and generalized Schwartz functions to Nash (i.e. smooth semi-algebraic)
+                                                manifolds. We reprove for this case classically known properties of Schwartz
+                                                functions on Rn and build some additional tools which are important in rep-
+                                                resentation theory.
+
+
+                                         Contents
+                                         1 Introduction                                                                                 2
+                                           1.1 Main results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             3
+                                           1.2 Schwartz sections of Nash bundles . . . . . . . . . . . . . . . . . . . .                4
+                                           1.3 Restricted topology and sheaf properties . . . . . . . . . . . . . . . .                 4
+                                           1.4 Possible applications . . . . . . . . . . . . . . . . . . . . . . . . . . .              5
+                                           1.5 Summary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                6
+                                           1.6 Remarks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              6
+
+                                         2 Semi-algebraic geometry                                                          8
+                                           2.1 Basic notions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+                                           2.2 Tarski-Seidenberg principle of quantifier elimination
+                                               and its applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+                                           2.3 Additional preliminary results . . . . . . . . . . . . . . . . . . . . . . 10
+                                            ∗
+                                              Avraham Aizenbud and Dmitry Gourevitch, Faculty of Mathematics and Computer Science,
+                                         The Weizmann Institute of Science POB 26, Rehovot 76100, ISRAEL. E-mails: aizenr@yahoo.com,
+                                         guredim@yahoo.com.
+                                         Keywords: Schwartz functions, tempered functions, generalized functions, distributions, Nash man-
+                                         ifolds.
+
+
+
+
+                                                                                        1
+3 Nash manifolds                                                                       11
+  3.1 Nash submanifolds of Rn . . . . . . . . . . . . . . . . . . . . . . . . .        11
+  3.2 Restricted topological spaces and sheaf theory over them. . . . . . . .          12
+  3.3 Abstract Nash manifolds . . . . . . . . . . . . . . . . . . . . . . . . .        14
+      3.3.1 Examples and Remarks . . . . . . . . . . . . . . . . . . . . . .           14
+  3.4 Nash vector bundles . . . . . . . . . . . . . . . . . . . . . . . . . . .        15
+  3.5 Nash differential operators . . . . . . . . . . . . . . . . . . . . . . . .      16
+      3.5.1 Algebraic differential operators on a Nash manifold . . . . . .            17
+  3.6 Nash tubular neighborhood . . . . . . . . . . . . . . . . . . . . . . .          18
+
+4 Schwartz and tempered functions on affine Nash manifolds                         19
+  4.1 Schwartz functions . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  4.2 Tempered functions . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+  4.3 Extension by zero of Schwartz functions . . . . . . . . . . . . . . . . 20
+  4.4 Partition of unity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+  4.5 Restriction and sheaf property of tempered functions . . . . . . . . . 22
+  4.6 Extension of Schwartz and tempered functions from closed submanifolds 23
+
+5 Schwartz, tempered and generalized Schwartz sections of Nash
+  bundles over arbitrary Nash manifolds                                            24
+  5.1 Main definitions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+  5.2 Partition of unity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+  5.3 Basic properties . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+  5.4 Characterization of Schwartz functions on open subset . . . . . . . . 27
+      5.4.1 Remarks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+  5.5 Generalized Schwartz sections supported on closed submanifolds . . . 29
+
+A Appendix                                                                             30
+  A.1 Nash structures on standard bundles . . . . . . . . . . . . . . . . . .          30
+      A.1.1 The bundle of densities DM . . . . . . . . . . . . . . . . . . .           30
+  A.2 Semi-algebraic notions on Nash manifolds . . . . . . . . . . . . . . .           31
+  A.3 Covers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     32
+  A.4 Cosheaves over restricted topological spaces . . . . . . . . . . . . . .         34
+
+
+1     Introduction
+Let us start with the following motivating example. Consider the circle S 1 , let
+N ⊂ S 1 be the north pole and denote U := S 1 \ N. Note that U is diffeomorphic
+to R via the stereographic projection. Consider the space D(S 1 ) of distributions on
+S 1 , that is the space of continuous linear functionals on the Fréchet space C ∞ (S 1 ).
+Consider the subspace DS 1 (N) ⊂ D(S 1) consisting of all distributions supported
+
+                                            2
+at N. Then the quotient D(S 1 )/DS 1 (N) will not be the space of distributions on
+U. However, it will be the space S ∗ (U) of Schwartz distributions on U, that is
+continuous functionals on the Fréchet space S(U) of Schwartz functions on U. In
+this case, S(U) can be identified with S(R) via the stereographic projection.
+       The space of Schwartz functions on R is defined to be the space of all in-
+finitely differentiable functions that rapidly decay at infinity together with all their
+derivatives, i.e. xn f (k) is bounded for any n, k.
+       The goal of this paper is to extend the notions of Schwartz functions and
+Schwartz distributions to a larger geometric realm.
+       As we can see, the definition is of algebraic nature. Hence it would not be
+reasonable to try to extend it to arbitrary smooth manifolds. However, it is reason-
+able to extend this notion to smooth algebraic varieties. Unfortunately, sometimes
+this is not enough. For example, a connected component of real algebraic variety
+is not always an algebraic variety. By this reason we extend this notion to smooth
+semi-algebraic manifolds. They are called Nash manifolds1 .
+       For any Nash manifold M, we will define the spaces G(M), T (M) and S(M) of
+generalized Schwartz functions2 , tempered functions and Schwartz func-
+tions on M. Informally, T (M) is the ring of functions that have no more than
+polynomial growth together with all their derivatives, G(M) is the space of gen-
+eralized functions with no more than polynomial growth and S(M) is the space of
+functions that decay together with all their derivatives faster than any inverse power
+of a polynomial.
+       As in the classical case, in order to define generalized Schwartz functions, we
+have to define Schwartz functions first. Both G(M) and S(M) are modules over
+T (M).
+       The triple S(M), T (M), G(M) is analogous to Cc∞ (M), C ∞ (M) and C −∞ (M)
+but it has additional nice properties as we will see later.
+       We will show that for M = Rn , S(M) is the space of classical Schwartz func-
+tions and G(M) is the space of classical generalized Schwartz functions. For compact
+Nash manifold M, S(M) = T (M) = C ∞ (M).
+
+1.1     Main results
+In this subsection we summarize the main results of the paper.
+
+Result 1.1.1 Let M be a Nash manifold and Z ⊂ M be a closed Nash submanifold.
+   1
+    The necessary preliminaries on Nash manifolds are given in sections 2 and 3.
+   2
+    In this paper we distinguish between the (similar) notions of a generalized function and a
+distribution. They can be identified by choosing a measure. Without fixing a measure, a smooth
+function defines a generalized function but not a distribution. We will discuss it later in more
+details.
+
+
+                                               3
+Then the restriction maps T (M) → T (Z) and S(M) → S(Z) are onto (see theorems
+4.6.1 and 4.6.2).
+
+Result 1.1.2 Let M be a Nash manifold and U ⊂ M be a semi-algebraic open
+subset. Then a Schwartz function on U is the same as a Schwartz function on M
+which vanishes with all its derivatives on M \ U (see theorem 5.4.3).
+      This theorem tells us that extension by zero S(U) → S(M) is a closed imbed-
+ding, and hence restriction morphism G(M) → G(U) is onto.
+Classical generalized functions do not have this property. This was our main moti-
+vation for extending the definition of Schwartz functions.
+
+1.2    Schwartz sections of Nash bundles
+Similar notions will be defined for Nash bundles, i.e. smooth semi-algebraic bundles.
+      For any Nash bundle E over M we will define the spaces G(M, E), T (M, E)
+and S(M, E) of generalized Schwartz, tempered and Schwartz sections of E.
+      As in the classical case, a generalized Schwartz function is not exactly a func-
+tional on the space of Schwartz functions, but a functional on Schwartz densities,
+i.e. Schwartz sections of the bundle of densities.
+      Therefore, we will define generalized Schwartz sections by G(M, E) =
+        e ∗ , where E
+(S(M, E))            e = E ∗ ⊗ DM and DM is the bundle of densities on M.
+      Let Z ⊂ M be a closed Nash submanifold, and U = M \ Z. Result 1.1.2 tells
+us that the quotient space of G(M) by the subspace G(M)Z of generalized Schwartz
+functions supported in Z is G(U). Hence it is useful to study the space G(M)Z . As
+in the classical case, G(M)Z has a filtration by the degree of transversal derivatives
+of delta functions. The quotients of the filtration are generalized Schwartz sections
+over Z of symmetric powers of normal bundle to Z in M, after a twist.
+      This result can be extended to generalized Schwartz sections of arbitrary Nash
+bundles (see corollary 5.5.4).
+
+1.3    Restricted topology and sheaf properties
+Similarly to algebraic geometry, the reasonable topology on Nash manifolds to con-
+sider is a topology in which open sets are open semi-algebraic sets. Unfortunately, it
+is not a topology in the usual sense of the word, it is only what is called restricted
+topology. This means that the union of an infinite number of open sets does not
+have to be open. The only open covers considered in the restricted topology are
+finite open covers.
+       The restriction of a generalized Schwartz function (respectively of a tempered
+function) to an open subset is again a generalized Schwartz (respectively a tempered
+
+
+                                          4
+function). This means that they form pre-sheaves. We will show that they are
+                                                                 S
+                                                                 n
+actually sheaves, which means that for any finite open cover M =   Ui , a function
+                                                                    i=1
+α on M is tempered if and only if α|Ui is tempered for all i. It is of course not
+true for infinite covers. For definitions of a pre-sheaf and a sheaf in the restricted
+topology see section 3.2. We denote the sheaf of generalized Schwartz functions by
+GM and the sheaf of tempered functions by TM . By result 1.1.2, GM is a flabby
+sheaf.
+      Similarly, for any Nash bundle E over M we will define the sheaf TME of tem-
+                                E
+pered sections and the sheaf GM    of generalized Schwartz sections.
+      As we have mentioned before, Schwartz functions behave similarly to com-
+pactly supported smooth functions. In particular, they cannot be restricted to an
+open subset, but can be extended by zero from an open subset. This means that
+they do not form a sheaf, but an object dual to a sheaf, a so-called cosheaf. The
+exact definition of a cosheaf will be given in the appendix (section A.4). We de-
+note the cosheaf of Schwartz functions by SM . We will prove that SM is actually a
+cosheaf and not just pre-cosheaf by proving a Schwartz version of the partition of
+unity theorem. Similarly, for any Nash bundle E over M we will define the cosheaf
+  E
+SM  of Schwartz sections.
+
+1.4    Possible applications
+Schwartz functions are used in the representation theory of algebraic groups. Our
+definition coincides with Casselman’s definition (cf. [Cas1]) for algebraic groups.
+Our paper allows to use Schwartz functions in additional situations in the repre-
+sentation theory of algebraic groups, since an orbit of an algebraic action is a Nash
+manifold, but does not have to be an algebraic group or even an algebraic variety.
+      Generalized Schwartz sections can be used for “devisage”. We mean the fol-
+lowing. Let U ⊂ M be an open (semi-algebraic) subset. Instead of dealing with gen-
+eralized Schwartz sections of a bundle on M, we can deal with generalized Schwartz
+sections of its restriction to U and generalized Schwartz sections of some other bun-
+dles on M \ U (see 5.5.4).
+      For example if we are given an action of an algebraic group G on an algebraic
+variety M, and a G-equivariant bundle E over M, then devisage to orbits helps
+us to investigate the space of G-invariant generalized sections of E. One of the
+implementations of this argument appears in [AGS]. There we also use the fact that
+S(Rn ) is preserved by Fourier transform.
+
+
+
+
+                                          5
+1.5    Summary
+To sum up, for any Nash manifold M we define a sheaf TM of algebras on M (in the
+restricted topology) consisting of tempered functions, a sheaf GM of modules over
+TM consisting of generalized Schwartz functions, and a cosheaf SM of modules over
+TM consisting of Schwartz functions.
+      Moreover, for any Nash bundle E over M we define sheaves TME and GM          E
+                                                                                      of
+modules over TM consisting of tempered and generalized Schwartz sections of E
+                              E
+respectively and a cosheaf SM   of modules over TM consisting of Schwartz sections
+of E.
+      Let us list the main properties of these objects that we will prove in this paper:
+                                                           E              E|
+ 1 . Compatibility: For open semi-algebraic subset U ⊂ M, SM |U = SU U , TME |U =
+  E|U  E         E|
+TU , GM  |U = GU U .
+
+2 . S(Rn ) = Classical Schwartz functions on Rn (see corollary 4.1.3).
+
+3 . For compact M, S(M, E) = T (M, E) = C ∞ (M, E) (see theorem 5.3.1).
+     E     e ∗
+           E           e = E ∗ ⊗ DM and DM is the bundle of densities on M .
+4 . GM = (SM ) , where E
+
+ 5 . Let Z ⊂ M be a closed Nash submanifold. Then the restriction maps S(M, E)
+onto S(Z, E|Z ) and T (M, E) onto T (Z, E|Z ) (see section 5.3).
+
+6 . Let U ⊂ M be a semi-algebraic open subset, then
+          E
+         SM (U) ∼
+                = {φ ∈ S(M, E)|       φ is 0 on M \ U with all derivatives}.
+
+(see theorem 5.4.3).
+
+ 7 . Let Z ⊂ M be a closed Nash submanifold. Consider G(M, E)Z = {ξ ∈
+G(M, E)|ξ is supported in Z}. It has a canonical filtration such that its factors
+are canonically isomorphic to G(Z, E|Z ⊗ S i (NZM ) ⊗ DM
+                                                       ∗
+                                                         |Z ⊗ DZ ) where NZM is the
+                               i
+normal bundle of Z in M and S means i-th symmetric power (see corollary 5.5.4).
+
+1.6    Remarks
+Remark 1.6.1 Harish-Chandra has defined a Schwartz space for every reductive
+Lie group. However, Harish-Chandra’s Schwartz space does not coincide with the
+space of Schwartz functions that we define in this paper even for the algebraic group
+R× .
+
+
+
+                                           6
+Remark 1.6.2 There is a different approach to the concept of Schwartz functions.
+Namely, if M is embedded as an open subset in a compact manifold K then one can
+define the space of Schwartz functions on M to be the space of all smooth functions
+on K that vanish outside M together with all their derivatives. This approach is
+implemented in [CHM], [KS], [Mor] and [Pre]. In general, this definition depends
+on the embedding into K. Our results show that for Nash manifolds M and K it
+coincides with our definition and hence does not depend on the embedding.
+
+Remark 1.6.3 After the completion of this project we found out that many of the
+properties of Schwartz functions on affine Nash manifolds, that is most of section 4
+have been obtained already in [dCl].
+
+Remark 1.6.4 In fact, tempered functions can be defined in terms of Schwartz
+functions or in terms of generalized Schwartz functions by
+
+                T (M, E) = {α ∈ C ∞ (M, E)| αS(M) ⊂ S(M, E)} =
+
+                         = {α ∈ C ∞ (M, E)| αG(M) ⊂ G(M, E)},
+but the proof is rather technical and lies out of the scope of this paper.
+
+Remark 1.6.5 Throughout the whole paper “smooth” means infinitely differentiable
+and “bounded” means bounded in absolute value, unless stated otherwise.
+
+Acknowledgements
+We would like to thank our teacher Prof. Joseph Bernstein for teaching us most of
+the mathematics we know and for his help in this work.
+      We would also like to thank Prof. William Casselman who dealt with similar
+things in the early 90s and sent us his unpublished material.
+      We thank Prof. Michel Duflo for drawing our attention to the work [dCl] and
+Prof. Pierre Schapira for drawing our attention to the works [KS], [Mor] and [Pre]
+which are related to this paper.
+      We would like to thank Prof. Semyon Alesker, Lev Buhovski, Prof. Alexan-
+der Braverman, Vadim Kosoy, Prof. Pierre Milman, Prof. Vitali Milman, Dr.
+Omer Offen, Dr. Eitan Sayag, Dr. Michael Temkin and Dr. Ilya Tyomkin for
+helpful discussions.
+      Also we would like to thank Dr. Ben-Zion Aizenbud, Shifra Reif, Ilya Surdin
+and Frol Zapolsky for proof reading.
+      Finally, we would like to thank Prof. Paul Biran, Prof. Vladimir Berkovich,
+Prof. Stephen Gelbart, Prof. Eugenii Shustin, Prof. Sergei Yakovenko for their
+useful remarks.
+
+
+                                           7
+2     Semi-algebraic geometry
+In this section we give some preliminaries on semi-algebraic geometry from [BCR].
+
+2.1    Basic notions
+Definition 2.1.1 A subset A ⊂ Rn is called a semi-algebraic set iff it can be
+presented as a finite union of sets defined by a finite number of polynomial equalities
+and inequalities. In other words, there exist finitely many polynomials fij , gik ∈
+R[x1 , . . . , xn ] such that
+            r
+            [
+      A=        {x ∈ Rn |fi1 (x) > 0, . . . , fisi (x) > 0, gi1 (x) = 0, . . . , giti (x) = 0}.
+           i=1
+
+Lemma 2.1.1 The collection of semi-algebraic sets is closed with respect to finite
+unions, finite intersections, and complements.
+The proof is immediate.
+
+Definition 2.1.2 Let A ⊂ Rn and B ⊂ Rm be semi-algebraic sets. A mapping
+ν : A → B is called semi-algebraic iff its graph is a semi-algebraic subset of
+Rm+n .
+
+2.2    Tarski-Seidenberg principle of quantifier elimination
+       and its applications
+One of the main tools in the theory of semi-algebraic spaces is the Tarski-Seidenberg
+principle of quantifier elimination. Here we will formulate and use a special case of
+it. We start from the geometric formulation.
+
+Theorem 2.2.1 Let A ⊂ Rn be a semi-algebraic subset and p : Rn → Rn−1 be the
+standard projection. Then the image p(A) is a semi-algebraic subset of Rn−1 .
+By induction and a standard graph argument we get the following corollary.
+
+Corollary 2.2.2 An image of a semi-algebraic subset of Rn under a semi-algebraic
+map is semi-algebraic.
+Sometimes it is more convenient to use the logical formulation of the Tarski-
+Seidenberg principle. Informally it says that any set that can be described in semi-
+algebraic language is semi-algebraic. We will now give the logical formulation and
+immediately after that define the logical notion used in it.
+
+
+                                                  8
+Theorem 2.2.3 (Tarski-Seidenberg principle) Let Φ be a formula of the language
+L(R) of ordered fields with parameters in R. Then there exists a quantifier - free
+formula Ψ of L(R) with the same free variables x1 , . . . , xn as Φ such that ∀x ∈
+Rn , Φ(x) ⇔ Ψ(x).
+For the proof see Proposition 2.2.4 on page 28 of [BCR].
+
+Definition 2.2.1 A first-order formula of the language of ordered fields
+with parameters in R is a formula written with a finite number of conjunctions,
+disjunctions, negations and universal and existential quantifiers (∀ and ∃) on vari-
+ables, starting from atomic formulas which are formulas of the kind f (x1 , . . . , xn ) = 0
+or g(x1 , . . . , xn ) > 0, where f and g are polynomials with coefficients in R. The free
+variables of a formula are those variables of the polynomials which are not quantified.
+We denote the language of such formulas by L(R).
+
+Notation 2.2.2 Let Φ be a formula of L(R) with free variables x1 , . . . , xn . It defines
+the set of all points (x1 , . . . , xn ) in Rn that satisfy Φ. We denote this set by SΦ . In
+short,
+                                      SΦ := {x ∈ Rn |Φ(x)}.
+
+Corollary 2.2.4 Let Φ be a formula of L(R). Then SΦ is a semi-algebraic set.
+Proof. Let Ψ be a quantifier-free formula equivalent to Φ. The set SΨ is semi-
+algebraic since it is a finite union of sets defined by polynomial equalities and in-
+equalities. Hence SΦ is also semi-algebraic since SΦ = SΨ .                        ✷
+
+Proposition 2.2.5 The logical formulation of the Tarski-Seidenberg principle im-
+plies the geometric one.
+Proof. Let A ⊂ Rn be a semi-algebraic subset, and pr : Rn → Rn−1 the standard
+projection. Then there exists a formula Φ ∈ L(R) such that A = SΦ . Then pr(A) =
+SΨ where
+                      Ψ(y) = “∃x ∈ Rn (pr(x) = y ∧ Φ(x))”.
+Since Ψ ∈ L(R), the claim follows from the previous corollary.
+
+Remark 2.2.6 In fact, it is not difficult to deduce the logical formulation from the
+geometric one.
+Let us now demonstrate how to use the logical formulation of the Tarski-Seidenberg
+principle.
+
+Corollary 2.2.7 The closure of a semi-algebraic set is semi-algebraic.
+
+
+                                             9
+Proof. Let A ⊂ Rn be a semi-algebraic subset, and let A be its closure. Then
+A = SΨ where
+                   Ψ(x) = ”∀ε > 0 ∃y ∈ A |x − y|2 < ε”.
+Clearly, Ψ ∈ L(R) and hence A is semi-algebraic.                                         ✷
+
+Corollary 2.2.8 Images and preimages of semi-algebraic sets under semi-algebraic
+mappings are semi-algebraic.
+
+Proposition 2.2.9 Let ν be a bijective semi-algebraic mapping. Then the inverse
+mapping ν −1 is also semi-algebraic.
+Proof. The graph of ν is obtained from the graph of ν −1 by switching the coordinates.
+                                                                                    ✷
+
+Proposition 2.2.10
+(i) The composition of semi-algebraic mappings is semi-algebraic.
+(ii) The R-valued semi-algebraic functions on a semi-algebraic set A form a ring,
+and any nowhere vanishing semi-algebraic function is invertible in this ring.
+Proof.
+(i) Let µ : A → B and ν : B → C be semi-algebraic mappings. Let Γµ ⊂ Rm+n be
+the graph of µ and Γν ⊂ Rn+p be the graph of ν. The graph of ν ◦ µ is the projection
+of (Γµ × Rp ) ∩ (Rm × Γν ) onto Rm+p and hence is semi-algebraic.
+(ii) follows from (i) by noting that F + G is the composition of (F, G) : A → R2
+with + : R2 → R, F G is the composition of (F, G) : A → R2 with × : R2 → R and
+ 1
+F
+   is the composition of F with x1 : R \ 0 → R \ 0.                                ✷
+
+Lemma 2.2.11 Let X ⊂ Rn be a closed semi-algebraic subset. Then any continuous
+semi-algebraic function F : X → R can be majorated 3 by the restriction to X of
+some polynomial on Rn .
+Proof Let G : R → R be defined by G(r) :=            max        F (x). By Tarski-Seidenberg
+                                                  {x∈X||x|≤r}
+principle, G is semi-algebraic. The lemma now reduces to its one-dimensional case,
+which is proven on page 43 of [BCR] (proposition 2.6.2).                        ✷
+
+
+2.3      Additional preliminary results
+Theorem 2.3.1 Let F : A → R be a semi-algebraic function on a locally closed
+semi-algebraic set. Let Z(F ) := {x ∈ A|F (x) = 0} be the set of zeros of F and let
+AF := A \ Z(F ) be its complement. Let G : AF → R be a semi-algebraic function.
+  3
+      By majorated we mean bounded by absolute value from above.
+
+                                             10
+Suppose that F and G are continuous. Then there exists an integer N > 0 such that
+the function F N G, extended by 0 to Z(F ), is continuous on A.
+The proof can be found on page 43 of [BCR] (proposition 2.6.4).
+
+Theorem 2.3.2 (Finiteness). Let X ⊂ Rn be a semi-algebraic set. Then every
+open semi-algebraic subset of X can be presented as a finite union of sets of the
+form {x ∈ X| pi(x) > 0, i = 1 . . . n}, where pi are polynomials in n variables.
+The proof can be found on page 46 of [BCR] (theorem 2.7.2).
+
+Theorem 2.3.3 Every semi-algebraic subset of Rn has a finite number of connected
+components, which are semi-algebraic
+The proof can be found on page 35 of [BCR] (theorem 2.4.5).
+
+
+3         Nash manifolds
+In this section we give some preliminaries on Nash manifolds4 from [BCR], [DK] and
+[Shi] and some of their technical extensions that will be necessary for us to proceed.
+Most of section 4 does not rely on subsections 3.2-3.6. However, section 5 will use
+all of this section.
+       The theory of Nash manifolds is similar both to differential topology and al-
+gebraic geometry. Our approach to Nash manifolds comes from algebraic geometry.
+
+3.1         Nash submanifolds of Rn
+Definition 3.1.1 A Nash map from an open semi-algebraic subset U of Rn to an
+open semi-algebraic subset V of Rm is a smooth (i.e. infinitely differentiable) semi-
+algebraic map. The ring of R-valued Nash functions on U is denoted by N (U). A
+Nash diffeomorphism is a Nash bijective map whose inverse map is also Nash.
+
+Remark 3.1.1 In fact, a Nash map is always real analytic (cf. [Mal] or [Shi],
+Corollary I.5.7) but we will not use this.
+
+Remark 3.1.2 A Nash map which is a diffeomorphism is a Nash diffeomorphism,
+since the inverse of a semi-algebraic map is semi-algebraic. Note also that a partial
+derivative of Nash function is Nash by the Tarski-Seidenberg principle.
+As we are going to work with semi-algebraic differential geometry, we will need a
+semi-algebraic version of implicit function theorem.
+    4
+        What we mean by Nash manifold is sometimes called C ∞ Nash manifold or C ω Nash manifold.
+
+
+                                                 11
+Theorem 3.1.3 (Implicit Function Theorem) Let (x0 , y 0) ∈ Rn+p and let f1 , . . . , fp
+be Nash functions on an open neighborhood of (x0 , y 0) such that fj (x0 , y 0) = 0 for
+                              ∂f
+j = 1, .., p and the matrix [ ∂yji (x0 , y 0)] is invertible. Then there exist open semi-
+algebraic neighborhoods U and V of x0 (resp. y 0 ) in Rn (resp. Rp ) and a Nash
+mapping ν, such that ν(x0 ) = y 0 and f1 (x, y) = · · · = fp (x, y) = 0 ⇔ y = ν(x) for
+every (x, y) ∈ U × V.
+The proof can be found on page 57 of [BCR] (corollary 2.9.8).
+
+Definition 3.1.2 A Nash submanifold of Rn is a semi-algebraic subset of Rn
+which is a smooth submanifold.
+By the implicit function theorem it is easy to see that this definition is equivalent
+to the following one, given in [BCR]:
+
+Definition 3.1.3 A semi-algebraic subset M of Rn is said to be a Nash subman-
+ifold of Rn of dimension d if, for every point m of M, there exists a Nash
+diffeomorphism ν from an open semi-algebraic neighborhood Ω of the origin in Rn
+onto an open semi-algebraic neighborhood Ω′ of m in Rn such that ν(0) = m and
+ν(Rd × {0}) ∩ Ω) = M ∩ Ω′ .
+
+Theorem 3.1.4 5 Any Nash submanifold of Rn is Nash diffeomorphic to a closed
+Nash submanifold of RN .
+       For proof see Corollary I.4.3 in [Shi] or theorems 8.4.6 and 2.4.5 in [BCR].
+
+Definition 3.1.4 A Nash function on a Nash submanifold M of Rn is a semi-
+algebraic smooth function on M. The ring of R-valued Nash functions on M is
+denoted by N (M).
+      The rest of section 3 is not necessary for readers interested only in Schwartz
+functions on affine Nash manifolds.
+
+3.2     Restricted topological spaces and sheaf theory over
+        them.
+Now we would like to define Nash manifolds independently of their embedding into
+Rn . Analogously to algebraic geometry we will define them as ringed spaces. Hence
+we will need to introduce topology and structure sheaf on Nash manifolds. The
+natural topology to consider is topology of open semi-algebraic sets. Unfortunately,
+infinite unions of semi-algebraic sets are not necessary semi-algebraic, hence it is
+   5
+     We will use this theorem since it makes several formulations and proofs shorter, but in each
+case it can be avoided.
+
+                                               12
+not a topology in the usual sense of the word. Therefore, we will need to define a
+different notion of topology and introduce an appropriate sheaf theory over it. In
+this section we follow [DK]. A similar use of restricted topology appears in [Mor]
+and [Pre].
+
+Definition 3.2.1 A restricted topological space M is a set M equipped with
+         ◦
+a family S(M) of subsets of M, called the open subsets which contains M and the
+empty set, and is closed with respect to finite unions and finite intersections.
+
+Remark 3.2.1 Pay attention that in general, there is no closure in restricted topol-
+ogy since infinite intersection of closed sets does not have to be closed. In our case,
+open sets will have closure.
+
+Remark 3.2.2 A restricted topological space M can be considered as a site in the
+sense of Grothendieck. The category of the site has the open sets of M as objects
+and the inclusions as morphisms. The covers (Ui → U)i∈I are the finite systems of
+                Sn
+inclusions with    Ui = U. The standard machinery of Grothendieck topology gives
+                i=1
+us the notions of a pre-sheaf and a sheaf on M. Now we will repeat the definitions
+of these notions in simpler terms.
+
+Definition 3.2.2 A pre-sheaf F on a restricted topological space M is an assign-
+ment U 7→ F (U) for every open U of an abelian group, vector space, etc., and for
+every inclusion of open sets V ⊂ U a restriction morphism resU,V : F (U) → F (V )
+such that resU,U = Id and for W ⊂ V ⊂ U, resV,W ◦ resU,V = resU,W .
+
+Definition 3.2.3 A sheaf F on a restricted topological space M is a pre-sheaf
+fulfilling the usual sheaf conditions, except that now only finite open covers are ad-
+mitted. The conditions are: for any open set U and any finite cover Ui of M by
+open subsets, the sequence
+                                             n
+                                             Y                  n−1
+                                                                Y     n
+                                                                      Y
+                                       res               res
+                  0 → F (U) →1                     F (Ui ) →2               F (Ui ∩ Uj )
+                                             i=1                i=1 j=i+1
+
+is exact.
+                                            Q
+                                            n
+The map res1 above is defined by res1 (ξ) =   resU,Ui (ξ) and the map res2 by
+                                                            i=1
+
+                        n
+                        Y              n−1
+                                       Y     n
+                                             Y
+               res2 (         ξi ) =                resUi ,Ui ∩Uj (ξi) − resUj ,Ui ∩Uj (ξj )
+                        i=1            i=1 j=i+1
+
+.
+
+                                                       13
+Definition 3.2.4 An R-space is a pair (M, OM ) where M is a restricted topological
+space and OM a sheaf of R-algebras over M which is a subsheaf of the sheaf CM of
+all continuous real-valued functions on M.
+      A morphism between R-spaces (M, OM ) and (N, ON ) is a continuous map
+ν : M → N, such that for every open set U ⊂ N and every function f ∈ ON (U),
+the composition f ◦ ν|ν −1 (U ) lies in OM (ν −1 (U)).
+
+Remark 3.2.3 In a dual way, one can define the notion of a cosheaf over a re-
+stricted topological space. We will use this notion only in section 5 and give the
+exact definition in subsection A.4.
+
+3.3     Abstract Nash manifolds
+Example 3.3.1 To any Nash submanifold M of Rn we associate an R-space in the
+                         ◦
+following way. Take for S(M) the family of all open subsets of M which are semi-
+algebraic in Rn . For any open (semi-algebraic) subset U of M we set OM (U) to be
+the algebra N (U) of Nash functions U → R.
+
+Definition 3.3.1 An affine Nash manifold is an R-space which is isomorphic
+to an R-space associated to a closed Nash submanifold of Rn .
+
+Definition 3.3.2 A Nash manifold is an R-space (M, NM ) which has a finite
+cover (Mi )ni=1 by open sets Mi such that the R-spaces (Mi , NM |Mi ) are affine Nash
+manifolds. A morphism between Nash manifolds is a morphism of R-spaces between
+them.
+
+Remark 3.3.2 A map between two closed Nash submanifolds of Rn is Nash if and
+only if it is a morphism of Nash manifolds. Hence we will call morphisms of Nash
+manifolds Nash maps, and isomorphisms of Nash manifolds Nash diffeomorphisms.
+The following proposition is a direct corollary of theorem 3.1.4.
+
+Proposition 3.3.3 1. Any open (semi-algebraic) subset U of an affine Nash man-
+ifold M is an affine Nash manifold.
+2. Any open (semi-algebraic) subset U of a Nash manifold M is a Nash manifold.
+
+3.3.1   Examples and Remarks
+Example 3.3.4 Any smooth affine algebraic variety over R is an affine Nash man-
+ifold.
+
+
+
+
+                                         14
+Remark 3.3.5 A union of several connected components of an affine Nash manifold
+is an affine Nash manifold. This is true since every semi-algebraic subset of Rn has
+a finite number of connected components and each of them is semi-algebraic (see
+[BCR], theorem 2.4.5).
+
+Remark 3.3.6 Any affine Nash manifold is Nash diffeomorphic to a smooth real
+affine algebraic variety (see Chapter 14 of [BCR] for compact Nash manifold, and
+remark VI.2.11 in [Shi] for non-compact Nash manifold). However, the category
+of affine Nash manifolds is richer than the category of smooth real affine algebraic
+varieties, because it has more morphisms. In particular, two non-isomorphic smooth
+real affine algebraic varieties can be Nash diffeomorphic. For example, the hyperbola
+                                                                               F
+{xy = 1} is Nash diffeomorphic to the union of two straight lines {x+y = 1/2} {x+
+y = −1/2}.
+
+Remark 3.3.7 Note that the Nash groups (R>0 , ×) and (R, +) are not isomorphic
+as Nash groups, although they are both Nash diffeomorphic and isomorphic as Lie
+groups.
+
+Remark 3.3.8 Any quasiprojective Nash manifold is affine since any projective
+Nash manifold is affine (see page 23 in [Shi] after the proof of lemma I.3.2).
+
+Remark 3.3.9 Any Nash manifold has an obvious natural structure of a smooth
+manifold.
+
+3.4    Nash vector bundles
+Definition 3.4.1 Let π : M → B be a Nash map of Nash manifolds. It is called a
+Nash locally trivial fibration with fiber Z if Z is a Nash manifold and there exist
+                   S
+                   n
+a finite cover B =    Ui by open (semi-algebraic) sets and Nash diffeomorphisms
+                      i=1
+νi of π −1 (Ui ) with Ui × Z such that the composition π ◦ νi−1 is the natural projection.
+
+Definition 3.4.2 Let M be a Nash manifold. As in differential geometry, a Nash
+vector bundle E over M is a Nash locally trivial fibration with linear fiber and
+such that trivialization maps νi are fiberwise linear. By abuse of notation, we use
+the same letters to denote bundles and their total spaces.
+
+Definition 3.4.3 Let M be a Nash manifold and E a Nash bundle over M. A
+Nash section of E is a section of E which is a Nash map.
+
+Remark 3.4.1 In some books, for example [BCR] such a bundle is called pre-Nash.
+In these books, a bundle is called Nash if it can be embedded into a trivial one.
+
+                                           15
+For affine manifold M this property implies that for open U ⊂ M there exists a
+finite open cover U =P∪Ui such that for any i, any Nash section s : Ui → E
+is a combination s =      fj tj |Ui where tj : M → E are global Nash sections and
+fj ∈ N (Ui ) are Nash functions on Ui . For proof see [BCR].
+
+Remark 3.4.2 Direct sums, tensor products, external tensor products, the dual,
+exterior powers, etc., of Nash vector bundles all have canonical structures of Nash
+vector bundles.
+
+Theorem 3.4.3 Tangent, normal and conormal bundles, the bundle of differential
+k-forms, etc., of a Nash manifold have canonical structures of Nash bundles.
+For the construction see section A.1 in the Appendix.
+
+Theorem 3.4.4 The bundle of densities of a Nash manifold M has a canonical
+structure of a Nash bundle.
+For the construction see subsection A.1.1 in the Appendix.
+
+Notation 3.4.4 We denote the bundle of densities of a Nash manifold M by DM .
+                                                        e E ∗ ⊗ DM .
+Notation 3.4.5 Let E be a Nash bundle over M. We denote E:=
+
+Definition 3.4.6 Let M be a Nash manifold. Then a Nash vector field on M
+is a Nash section of the tangent bundle of M. A Nash covector field on M is a
+Nash section of the cotangent bundle of M. A Nash differential k-form on M
+is a Nash section of the bundle of differential k-forms on M.
+
+Proposition 3.4.5 Let M ⊂ Rn be a closed Nash submanifold. Then the space of
+Nash covector fields on M is generated over N (M) by dxi .
+For the proof see proposition A.1.3 in the Appendix.
+
+3.5    Nash differential operators
+As we have seen in the introduction, classical Schwartz functions can be defined
+using polynomial differential operators. In order to define Schwartz functions on
+Nash manifolds, we will use Nash differential operators, that will be defined in this
+subsection.
+
+Definition 3.5.1 Let M be a smooth real affine algebraic variety. The alge-
+bra of algebraic differential operators on M is the subalgebra with 1 of
+HomR (C ∞ (M), C ∞ (M)) generated by multiplications by polynomial functions and
+by derivations along algebraic vector fields.
+
+                                         16
+     Let M be an affine Nash manifold. The algebra of Nash differential
+operators on M is the subalgebra with 1 of HomR (C ∞ (M), C ∞ (M)) generated by
+multiplications by Nash functions and by derivations along Nash vector fields.
+        The following lemma immediately follows from the Tarski-Seidenberg theorem.
+
+
+Lemma 3.5.1 Any Nash differential operator maps N (M) to N (M).
+
+Remark 3.5.2 One could give equivalent definition of the algebra of Nash differ-
+ential operators on M as Grothendieck’s algebra of differential operators over the
+algebra N (M).
+        We will use the following trivial lemma
+
+Lemma 3.5.3 Let U ⊂ Rn be open (semi-algebraic)
+                                        P              subset. Then any Nash differ-
+ential operator D on U can be written as ki=1 fi (Di |U ) where fi are Nash functions
+on U and Di are Nash differential operators on Rn .
+
+Remark 3.5.4 A similar but weaker lemma holds for any affine Nash manifold and
+its open subset. It can be proven using remark 3.4.1.
+
+3.5.1     Algebraic differential operators on a Nash manifold
+The following ad hoc definition will be convenient for us for technical reasons.
+
+Definition 3.5.2 Given a closed embedding of M to Rn we can define the notion of
+algebraic differential operators on M, which depends on the embedding. Alge-
+braic vector fields on M are defined as Nash vector fields obtained by composition of
+the restriction to M and the orthogonal projection to TM from algebraic vector fields
+on Rn . The algebra of algebraic differential operators on M is the subalgebra with 1
+of HomR (C ∞ (M), C ∞ (M)) generated by multiplications by restriction of polynomial
+functions and by derivations along algebraic vector fields.
+
+Lemma 3.5.5 Let M ⊂ Rn be a closed affine Nash submanifold. Then the space of
+Nash differential operators on M is generated as a module over N (M) by algebraic
+differential operators.
+Proof. Consider the algebraic vector fields ∂x∂ i |M obtained from the standard vector
+fields ∂x∂ i on Rn by restriction to M and orthogonal projection to TM . By proposition
+3.4.5, ∂x∂ i |M generate Nash vector fields over N (M). The lemma now follows from
+lemma 3.5.1, the chain rule and the Leibnitz rule.                                    ✷
+
+
+
+                                          17
+3.6    Nash tubular neighborhood
+We will need a Nash analog of the tubular neighborhood theorem from differential
+geometry.
+
+Notation 3.6.1 Let M be a Nash manifold. Let Z ⊂ M be a closed Nash subman-
+ifold. We denote by NZM the normal bundle of Z in M. In case M is equipped with
+a Nash Riemannian metric, we consider NZM as a subbundle of the tangent bundle
+of M.
+
+Notation 3.6.2 Let x ∈ Rn and r ∈ R. We denote the open ball with center x and
+radius r by B(x, r).
+     Let M be a Nash manifold with a Nash Riemannian metric on it. Let Z ⊂
+M be a closed Nash submanifold and F : Z → R a function on it. We define
+BM (Z, F ) ⊂ NZM by BM (Z, F ) := {(z, v) ∈ NZM | ||v|| < F (z)} .
+
+Remark 3.6.1 Note that if F is strictly positive and semi-algebraic then BM (Z, F )
+is Nash.
+
+Definition 3.6.3 Let M be a Nash manifold with a Nash Riemannian metric on
+it. Let Z ⊂ M be a closed Nash submanifold. A Nash tubular neighborhood
+of Z in M is the following data: an open Nash neighborhood T ube(Z, M) of Z
+in M, a strictly positive Nash function ρM
+                                         Z ∈ N (Z) and a Nash diffeomorphism
+νZM : BM (Z, ρM
+              Z ) ≃ T ube(Z, M).
+
+Theorem 3.6.2 (Nash Tubular Neighborhood). Let Z ⊂ M ⊂ Rn be closed affine
+Nash submanifolds. Equip M with the Riemannian metric induced from Rn . Then
+Z has a Nash tubular neighborhood. Moreover, for any closed Nash submanifold
+Y ⊂ M disjoint from Z, Z has a Nash tubular neighborhood in M \ Y .
+    Proof. Denote by ν1 the map ν1 : NZM → Rn given by ν1 (z, v) = z + v. Denote
+by W the set of all points x ∈ Rn such that there exists a unique point of M closest
+                    o
+to x. Denote U := W . It is open semi-algebraic, and the projection pr : U → M is
+also semi-algebraic. Denote V = ν1−1 (U) and ν = pr ◦ ν1 : V → M.
+      From differential topology we know that there exists a smooth strictly positive
+function σ such that ν|BM (Z,σ) is a diffeomorphism to its image. For any z ∈ Z
+denote Zz := B(z, 1) ∩ Z. For any z ∈ Z there exists ε > 0 such that ν|BM (Zz ,ε) is a
+diffeomorphism to its image, for example ε = minZz (σ). Denote by G(z) the supre-
+mum of all such ε. Let ρM                                                         M
+                            Z (z) := min(G(z)/2, 1/10), T ube(Z, M) := ν(B(Z, ρZ ))
+and νZM := ν|B(Z,ρM Z )
+                        . It is easy to see that (T ube(Z, M), ρM    M
+                                                                Z , νZ ) form a Nash
+tubular neighborhood.
+                                      M \Y
+      Clearly we can always find ρZ        < ρMZ such that the corresponding Nash
+tubular neighborhood in M does not intersect Y .                                    ✷
+
+                                         18
+Corollary 3.6.3 Let M be an affine Nash manifold and Z ⊂ M be closed affine
+Nash submanifold. Then Z has a neighborhood U in M which is Nash diffeomorphic
+to the total space of the normal bundle NZM .
+This corollary follows from the theorem using the following technical lemma.
+
+Lemma 3.6.4 Let E → M be a Nash bundle. Let f ∈ N (E) be a Nash fiberwise
+homogeneous function of even degree l ≥ 2. Suppose f (M) = {0} and f (E \M) > 0.
+Let U := {x ∈ E|f (x) < 1}. Then U is Nash diffeomorphic to E.
+Proof. Define a Nash diffeomorphism by stereographic projection, i.e. ν : U → E
+                     1
+by ν(m, v) = (m, 1−f (m,v) v).                                                ✷
+
+
+4         Schwartz and tempered functions on affine
+          Nash manifolds
+4.1         Schwartz functions
+Definition 4.1.1 Let M be an affine Nash manifold. We define the space of
+Schwartz functions on M by S(M) := {φ ∈ C ∞ (M)| for any Nash differential
+operator D on M, Dφ is bounded }. We introduce a topology on this space by the
+following system of semi-norms : ||φ||D := sup |Dφ(x)|.
+                                                        x∈M
+
+Proposition 4.1.1 Let M ⊂ Rn be a closed affine Nash submanifold, and φ be a
+smooth function on M. Suppose that for any algebraic differential operator D on
+M, Dφ is bounded. Then φ ∈ S(M).
+                                                                                           P
+                                                                                           n
+          Proof. Let D ′ be a Nash differential operator. By lemma 3.5.5, D ′ φ =                g i Di φ
+                                                                                           i=1
+where Di are algebraic differential operators on M and gi are Nash functions
+                                                                         P on M.
+                                                                  ′
+By lemma 2.2.11, gi can be majorated by polynomials hi , hence |D φ| = | gi Di φ| ≤
+Pn
+   |(hi Di )φ|. The functions (hi Di )φ are bounded since hi Di is also an algebraic
+i=1
+differential operator.                                                                                ✷
+
+Corollary 4.1.2 S(M) is a Fréchet space. 6
+
+Corollary 4.1.3 If M is a smooth algebraic variety then S(M) can be defined as the
+space of smooth functions φ such that Dφ is bounded for every algebraic differential
+operator D on M. In particular, S(Rn ) is the space of classical Schwartz functions.
+    6
+        This follows from the proof of the previous proposition rather than from its formulation.
+
+
+                                                   19
+Remark 4.1.4 It is easy to see that:
+1. Nash differential operators act on Schwartz functions.
+2. Schwartz functions form an algebra.
+
+Remark 4.1.5 One could give an equivalent definition of Schwartz functions us-
+ing a system of L2 Rnorms. Namely, choosing a Nash non-vanishing density µ and
+defining ||φ||D,µ := M |Dφ|2 dµ.
+
+4.2       Tempered functions
+Definition 4.2.1 Let M be an affine Nash manifold. A function α ∈ C ∞ (M) is
+said to be tempered if for any Nash differential operator D there exists a Nash
+function f such that |Dα| ≤ f .
+
+Proposition 4.2.1 Let M be an affine Nash manifold and α be a tempered function
+on M. Then αS(M) ⊂ S(M).
+Proof. Let φ be a Schwartz function and D be a Nash differential operator on M.
+                              Pn
+By the Leibnitz rule, D(αφ) = (Di α)(Di′ φ) for some Nash differential operators
+                                    i=1
+Di and Di′ . Since α is tempered, there exist positive Nash functions fi such that
+                                                    P
+                                                    n                 P
+                                                                      n
+|Di α| ≤ fi . Denote Di′′ := fi Di′ . So |D(αφ)| = | (Di α)(Di′ φ)| ≤    |fi Di′ φ| =
+                                                        i=1            i=1
+P
+n
+      |Di′′ φ|, which is bounded since φ is Schwartz.                              ✷
+i=1
+
+
+Remark 4.2.2 One can prove that the converse statement is also true, namely if
+αS(M) ⊂ S(M) then α is tempered. We will neither use nor prove that in this
+paper.
+The proof of the following lemma is straightforward.
+
+Lemma 4.2.3 1. Nash differential operators act on tempered functions.
+2. Tempered functions form a unitary algebra and every tempered function whose
+absolute value is bounded from below by a strictly positive constant is invertible in
+this algebra.
+
+4.3       Extension by zero of Schwartz functions
+Proposition 4.3.1 (Extension by zero). Let M be an affine Nash manifold and
+U ⊂ M be an open (semi-algebraic) subset. Then the extension by zero of a Schwartz
+function on U is a Schwartz function on M which vanishes with all its derivatives
+outside U.
+
+                                             20
+The proposition follows by induction from the following lemma.
+
+Lemma 4.3.2 For any φ : U → R denote by φe : M → R its extension by 0 outside
+U. Let φ ∈ S(U). Then φe is differentiable at least once and for any Nash differential
+operator D of order 1 on M, D φe = D|] U φ.
+
+Proof. We have to show that for any z ∈ M \ U, φe is differentiable at least once
+at z and its derivative at z in any direction is 0. Embed M ֒→ Rn and denote
+Fz (x) := ||x − z||. Clearly, 1/Fz2 ∈ N (U). Hence φ/Fz2 is bounded in U and
+          e 2 is bounded on M \ z, which finishes the proof.
+therefore φ/F                                                                  ✷
+              z
+
+
+
+4.4    Partition of unity
+In the proofs in this subsection we use the technical cover tools developed in appendix
+(subsection A.3).
+
+Theorem 4.4.1 (Partition of unity). Let M be an affine Nash manifold, and let
+(Ui )ni=1 be a finite open (semi-algebraic) cover of M. Then
+                                                                                 P
+                                                                                 n
+1) there exist tempered functions α1 , . . . , αn on M such that supp(αi) ⊂ Ui ,   αi =
+                                                                               i=1
+1.
+2) Moreover, we can choose αi in such a way that for any φ ∈ S(M), αi φ ∈ S(Ui ).
+Proof of 1. By lemma A.3.1, which follows from the finiteness theorem, we can
+assume Ui = {x ∈ M|Fi (x) 6= 0} and Fi |Ui is a positive Nash function. By
+proposition A.3.2, there exists a strictly positive Nash function f such that the
+sets Vi = {x ∈ M|Fi (x) > f (x)} also cover M. Let ρ : R → [0, 1] be a smooth
+function such that ρ((−∞, 0.1]) = {0}, ρ([1, ∞)) = {1}. Define βi := ρ(Fi /f ). It is
+easy to see that they are tempered on M. Denote αi := Pβiβi .The functions βi are
+           P
+tempered,     βi ≥ 1 hence αi are tempered functions by lemma 4.2.3. Hence the αi
+form a tempered partition of unity.                                                ✷
+In the proof of part 2 we will need the following technical lemma.
+
+Lemma 4.4.2 Let M ⊂ Rd be an affine closed Nash submanifold and
+
+                        U = {x ∈ M| ∀1 ≤ i ≤ n, pi (x) > 0}
+
+where pi are polynomials on Rd . Let g > 0 be a Nash function and
+
+                      U ′ = {x ∈ M| ∀1 ≤ i ≤ n, pi (x) > g(x)}.
+
+Then any Schwartz function φ on M which is 0 outside U ′ is a Schwartz function
+on U.
+
+                                          21
+Proof. There is a standard closed embedding ν ′ : U ֒→ Rd+n whose last n coordi-
+nates are defined by 1/pi . By proposition 4.1.1, it is enough to check that for any
+differential operator D on U algebraic with respect to ν ′ , Dφ|U is bounded. Stan-
+dard algebraic geometry arguments show that D is a sum of differential operators
+of the form Q1pk (D ′|U ) where k is a natural number and D ′ is a differential operator
+                i
+on M algebraic with respect to the imbedding M ⊂ Rd . The lemma follows now
+from the fact that inside U ′ , Q1pi ≤ g n .                              ✷
+
+Remark 4.4.3 In fact, more is true: any Schwartz function on M which vanishes
+outside U together with all its derivatives is Schwartz on U. We will prove that in
+subsection 5.4, but the proof uses partition of unity.
+Proof of part 2 of theorem 4.4.1. Fix a closed imbedding M ⊂ Rd . By finiteness
+theorem (2.3.2), we can suppose Ui = {x ∈ M|pi (x) > 0} where pi are polynomials
+on Rd . By proposition A.3.2, there exists a Nash function g > 0 such that the sets
+Vi = {x ∈ M|pi (x) > g} also cover M. Let αi be the tempered partition of unity
+for the cover Vi . By the previous lemma, αi satisfy 2.                          ✷
+
+Definition 4.4.1 Let M be an affine Nash manifold. We define the cosheaf SM
+of Schwartz functions on M in the following way. For any open (semi-algebraic)
+subset U define SM (U) to be S(U) and for V ⊂ U define the extension map extV,U :
+SM (V ) → SM (U) to be the extension by zero.
+
+Proposition 4.4.4 SM is a cosheaf (in the restricted topology).
+     Proof. It follows from partition of unity (theorem 4.4.1) and extension by zero
+(proposition 4.3.1).                                                              ✷
+
+
+4.5     Restriction and sheaf property of tempered functions
+In the proofs given in this subsection we use the technical tools developed in the
+Appendix (subsection A.2).
+
+Theorem 4.5.1 (Tempered restriction). Let M ⊂ Rn be an affine Nash manifold,
+p1 , . . . , pn be polynomials on Rn and U = Up1 ,...,pn = {x ∈ M| p1 (x) > 0, . . . , pn > 0}
+be a basic open semi-algebraic subset. Then the restriction to U of any tempered
+function α on M is tempered.
+Proof. It is enough to prove the statement for n = 1. Denote p = p1 . Let D be a
+Nash differential operator on U. We will prove that |Dα| is bounded by some Nash
+function.
+Step 1. Reduction to the case D = f D′ |U , where D ′ is a Nash differential operator
+
+                                             22
+on M and f is a Nash function on U.
+By lemma 3.5.5, we may assume that there exist an algebraic differential operator
+D1 and a Nash function f1 on U such that D = f1 D1 . From algebraic geometry we
+know that there exist a natural number n and an algebraic differential operator D ′
+on M such that D1 = p−n D ′ |U . Now we take f = f1 p−n .
+Step 2. Proof of the theorem.
+Since α is a tempered function on M, there exists a positive Nash function f2 on
+M such that |D ′ α| ≤ f2 . So |Dα| ≤ |f | · f2 |U . By lemma A.2.1 there exists a Nash
+function f3 on U such that |f | · f2 |U ≤ f3 and hence also |Dα| ≤ f3 .             ✷
+
+Theorem 4.5.2 (The sheaf property of tempered functions). Let M be an affine
+Nash manifold and (Ui )ni=1 its open cover. Let α be a smooth function on M. Suppose
+α|Ui is tempered on Ui . Then α is tempered on M.
+Proof. Embed M ֒→ Rn and let d be the global metric induced from Rn . Let D be
+a Nash differential operator on M. We know that there exist strictly positive Nash
+functions fi on Ui such that |Dα| ≤ fi on Ui . Let Gi (x) := min(fi (x)−1 , d(x, M \Ui )).
+Extend Gi by zero to M and define G := max Gi . Let F := G−1 and let f be a
+Nash function that majorates F , which exists by lemma A.2.1. It is easy to see that
+|Dα| ≤ f .                                                                              ✷
+
+Definition 4.5.1 Let M be an affine Nash manifold. We define the sheaf TM
+of tempered functions on M in the following way. For any open (semi-algebraic)
+subset U define TM (U) to be T (U) and for V ⊂ U define the usual restriction map
+resU,V : TM (V ) → TM (U).
+We can summarize the previous 2 theorems in the following proposition:
+
+Proposition 4.5.3 TM is a sheaf (in the restricted topology).
+
+4.6    Extension of Schwartz and tempered functions from
+       closed submanifolds
+Theorem 4.6.1 Let M be an affine Nash manifold and Z ֒→ M be a closed Nash
+submanifold. The restriction S(M) → S(Z) is defined, continuous and onto. More-
+over, it has a section s : S(Z) → S(M) such that if φ ∈ S(Z) is 0 at some point p
+with all its derivatives, then s(φ) is also 0 at p with all its derivatives.
+Proof. Clearly, the restriction is well defined and continuous. Let us show that it is
+onto.
+
+
+
+
+                                           23
+Case 1 M = N × Rn , Z = N × {0}.
+Choose a Schwartz function ψ ∈ S(Rn ) such that ψ = 1 in a neighborhood of the
+origin. For any φ ∈ S(Z) we define s(φ)(n, v) := φ(n, 0)ψ(v). Clearly, s is the
+required section.
+
+Case 2 There exists a Nash diffeomorphism between M and a Nash vector bundle
+over Z which maps Z to the zero section.
+In this the claim follows from case 1 and theorem 4.4.1.
+
+Case 3 General.
+Follows from case 2, corollary 3.6.3 of the Nash tubular neighborhood theorem and
+extension by zero 4.3.1.                                                        ✷
+
+In the same way one can prove an analogous theorem for tempered functions.
+
+Theorem 4.6.2 Let Z ֒→ M be a closed Nash embedding of affine Nash manifolds.
+The restriction T (M) → T (Z) is defined, continuous and onto. Moreover, it has a
+section s : T (Z) → T (M) such that if α ∈ T (Z) is 0 at some point p with all its
+derivatives, then s(α) is also 0 at p with all its derivatives.
+
+
+5     Schwartz, tempered and generalized Schwartz
+      sections of Nash bundles over arbitrary Nash
+      manifolds
+5.1    Main definitions
+To define tempered and Schwartz functions on abstract Nash manifolds we use these
+notions on affine Nash manifolds and glue them using sheaf and cosheaf properties
+respectively.
+
+Definition 5.1.1 Let M be a Nash manifold, and E be a Nash bundle over it. Let
+     Sk
+M =     Ui be an affine Nash trivialization of E. A global section s of E over M
+      i=1
+is called tempered if for any i, all the coordinate components of s|Ui are tempered
+functions. The space of global tempered sections of E is denoted by T (M, E).
+
+Proposition 5.1.1 The definition does not depend on the choice of Ui .
+Proof. It follows from the sheaf properties of tempered functions (proposition 4.5.1
+and theorem 4.5.2).                                                               ✷
+
+
+                                        24
+Definition 5.1.2 Let M be a Nash manifold, and let E be a Nash bundle over
+              S
+              k
+it. Let M =     Ui be an affine Nash trivialization of E. Then we have a map
+                  i=1
+     L
+     k
+φ:         S(Ui )n → C ∞ (M, E). We define the space S(M, E) of global Schwartz
+     i=1
+sections of E by S(M, E) := Imφ. We define the topology on this space using the
+                      Lk
+isomorphism S(M, E) ∼
+                    =    S(Ui )n /Kerφ.
+                           i=1
+
+Proposition 5.1.2 The definition does not depend on the choice of Ui .
+Proof. It follows from theorems on partition of unity (theorem 4.4.1) and extension
+by zero (proposition 4.3.1).                                                      ✷
+
+Definition 5.1.3 Let M be a Nash manifold, and let E be a Nash bundle over it.
+                          E                                   E
+We define the cosheaf SM    of Schwartz sections of E by SM     (U) := S(U, E|U ).
+                               E
+We also define the sheaf GM of generalized Schwartz sections of E by
+ E           e ∗
+             E           e = E ∗ ⊗ DM , and the sheaf T E of tempered sections
+GM (U) := (SM  ) , where E                             M
+of E by TME (U) := T (U, E|U ).
+                   E
+Proposition 5.1.3 SM is a cosheaf, and TME and GM
+                                                E
+                                                  are sheaves.
+Proof. It follows from the definitions.                                               ✷
+
+Remark 5.1.4 TM and GM are functors from the category of Nash bundles over M
+to the categories of sheaves on M. Also, SM , is a functor from the category of Nash
+bundles over M to the categories of cosheaves on M. The mappings of morphisms
+are obvious.
+
+5.2        Partition of unity
+This subsection is rather similar to subsection 4.4 about partition of unity for affine
+Nash manifolds. In particular, in the proofs in this subsection we use the technical
+cover tools and definitions given in the Appendix (subsection A.3).
+
+Theorem 5.2.1 (Partition of unity for any Nash manifold). Let M be a Nash
+manifold, and let (Ui )ni=1 be a finite open cover. Then
+                                                                               P
+                                                                               n
+1) there exist tempered functions α1 , ..., αn on M such that supp(αi ) ⊂ Ui ,   αi = 1.
+                                                                             i=1
+2) Moreover, we can choose αi in such a way that for any φ ∈ S(M), αi φ ∈ S(Ui ).
+
+
+
+
+                                          25
+      Proof of 1.
+      Let {Fj } be a basic collection of continuous semi-algebraic functions such that
+MFj is a refinement of {Ui } . It exists by proposition A.3.4. Let ρ : R → [0, 1] be a
+smooth function such that ρ((−∞, 0.1]) = {0}, ρ([1, ∞)) = {1}. Denote βj := ρ ◦ Fj
+           β
+and γj = P jβj . It is easy to see that γj are tempered. Now for every j we choose i(j)
+                                          P
+such that MFj ⊂ Ui(j) . Define αi :=           γj . It is easy to see that αj is a tempered
+                                       j|i(j)=i
+partition of unity.                                                            ✷
+As in the proof of affine partition of unity theorem, part 2 follows from part 1,
+proposition A.3.3 and the following lemma, similar to lemma 4.4.2.
+
+Lemma 5.2.2 Let M be a Nash manifold. Let V ⊂ U ⊂ M be open (semi-algebraic)
+sets such that V ⊂ U. Let α be a tempered function on M supported in V . Let φ be
+a Schwartz function on M. Then αφ|U is a Schwartz function on U.
+In order to prove this lemma we need the following technical lemma.
+
+Lemma 5.2.3 Let M be an affine Nash manifold. Let φ be a Schwartz function on
+M. Let U ⊂ M be an open (semi-algebraic) subset. Denote φ′ := φ1U where 1U is
+the characteristic function of U. Suppose that φ′ is smooth. Then φ′ is Schwartz.
+Proof. Denote W := U ∪ (U)c . Let D be a Nash differential operator on M. It is
+easy to see that |Dφ′ |W | ≤ |Dφ|W | and W is dense in M. Hence |Dφ′| ≤ |Dφ| which
+is bounded.                                                                      ✷
+      Proof of lemma 5.2.2. Without loss of generality we can assume that M is
+affine. Denote W := M \ V . Note that M = U ∪ W . Since Schwartz functions form
+a cosheaf, φ = φU +φW where φU and φW are extensions by zero of Schwartz functions
+on U and on W , respectively. Note that φ|V = φU |V so φ|U = (φU )|U · (1V )|U and
+therefore by the lemma φ|U is Schwartz.                                          ✷
+
+Remark 5.2.4 Partitions of unity clearly exist for Schwartz sections, generalized
+Schwartz sections and tempered sections of any Nash bundle, i.e. for any Nash
+bundle E over M and any finite open cover Ui of M there exists a tempered partition
+of unity αi such that for any φ ∈ S(M, E), φαi ∈ S(Ui , E) and for any ξ ∈ G(M, E),
+ξαi ∈ G(Ui , E).
+
+5.3    Basic properties
+Let us now prove properties 1 - 5 mentioned in section 1.5.
+Property 1 holds by definition. Clearly, for affine M and trivial 1-dimensional E,
+S(M, E) = S(M) and property 2 holds. Property 4 is satisfied by definition. Prop-
+erty 5 follows from theorems 4.6.1 and 4.6.2.
+
+                                             26
+Theorem 5.3.1 Property 3 holds, i.e. for compact Nash manifold M, S(M, E) =
+T (M, E) = C ∞ (M, E).
+Proof Let α be a smooth section of a Nash bundle E over a compact Nash manifold
+M. We have to show that it is also a Schwartz section. Since M is a Nash manifold,
+any point m ∈ M has a neighborhood Um Nash diffeomorphic to an open ball in Rn
+of radius 1. Denote by Vm ⊂ M the preimage of the ball of radius 0.9 under this Nash
+diffeomorphism. {Vm }m∈M is a cover of M. Let us choose   P a finite subcover Vmi . By
+classical partition of unity, α can be represented as α =   αi where supp(αi ) ⊂ Vmi .
+αi are clearly Schwartz on Ui . Hence α is Schwartz on M.                            ✷
+
+
+5.4     Characterization of Schwartz functions on open subset
+Let us now prove property 6. First we will prove it for trivial 1-dimensional bundle.
+
+Theorem 5.4.1 (Characterization of Schwartz functions on open subset)
+Let M be a Nash manifold, Z be a closed (semi-algebraic) subset and U = M \Z. Let
+WZ be the closed subspace of S(M) defined by WZ := {φ ∈ S(M)|φ vanishes with
+all its derivatives on Z}. Then restriction and extension by 0 give an isomorphism
+S(U) ∼ = WZ .
+      We will use the following elementary lemma from calculus.
+
+Lemma 5.4.2 Suppose α ∈ C ∞ (R) vanishes at 0 with all its derivatives. Then for
+any natural number n, α(t) = tn α(n) (θ) for some θ ∈ [0, t].
+      Proof of the theorem.
+
+Case 1 M = RN .
+Let φ ∈ S(U) and let φe be its extension by 0. By proposition 4.3.1 on extension by
+zero, φe ∈ W .
+      Now, let φ ∈ WZ . For any point x ∈ RN define r(x) := dist(x, Z). Let
+S := S(0, 1) ∈ RN be the unit sphere. Consider the function ψ on S × Z × R
+defined by ψ(s, z, t) := φ(z + ts). From the previous lemma 5.4.2 we see that
+                 ∂n
+ψ(s, z, t) = tn (∂t)n ψ(x, s, t)|t=θ for some θ ∈ [0, t]. As φ is Schwartz, it is easy to see
+       ∂n
+that (∂t)n ψ(x, s, t) is bounded on Z × S × R. Therefore |ψ(s, z, t)| ≤ C|t|n for some
+constant C and hence φ/rn is bounded on RN for any n.
+      Let h be a Nash function on U. By lemma 2.3.1, r n h extends by 0 to a
+continuous semi-algebraic function on RN for n big enough. It can be majorated
+by f ∈ N (RN ). Therefore |φh| = |(φ/rn)r n h| ≤ |φf |/r n. φf ∈ W , thus |φf |/r n is
+bounded and hence |φh| is bounded.
+
+
+
+                                             27
+      For any Nash differential operator D on RN , Dφ ∈ W . Hence hDφ is bounded.
+By lemma 3.5.3, every Nash differential operator on U is a sum of differential op-
+erators of the form hD|U , where D is a Nash differential operator on RN and h a
+Nash function on U. Hence φ|U ∈ S(U).
+
+Case 2 M is affine.
+Follows from the previous case and theorem 4.6.1 (extension from a closed Nash
+submanifold).
+
+Case 3 General case.
+Choose an affine cover of M. The theorem now follows from the previous case and
+partition of unity.                                                           ✷
+
+      Property 6 is an immediate corollary of the previous theorem and partition of
+unity. Let us remind it.
+
+Theorem 5.4.3 (Characterization of Schwartz sections on open subset)
+Let M be a Nash manifold, Z be a closed (semi-algebraic) subset and U = M \
+Z. Let WZ be the closed subspace of S(M, E) defined by WZ := {φ ∈ S(M, E)|φ
+vanishes with all its derivatives on Z}. Then restriction and extension by 0 give an
+isomorphism SM E
+                 (U) ∼= WZ .
+                                                                   E
+Corollary 5.4.4 Let E → M be a Nash bundle. Then the cosheaf SM       and the sheaf
+  E
+GM are flabby. In other words, let V ⊂ U ⊂ M be open (semi-algebraic) subsets.
+               E         E                                         E         E
+Then extV,U : SM (V ) → SM (U) is a closed embedding and resU,V : GM (U) → GM  (V )
+is onto.
+    Proof. The map extV,U is a closed embedding by the theorem. Hence by the
+Hahn Banach theorem the dual map resU,V is onto.                          ✷
+
+5.4.1   Remarks
+Remark 5.4.5 Some of the ideas of the proof of theorem 5.4.1 are taken from Cas-
+selman’s unpublished work [Cas2].
+
+Remark 5.4.6 Since extension by zero S(U) ∼    = WZ is a continuous linear isomor-
+phism, the inverse map is also continuous by Banach open map theorem. In fact, as
+it often happens, our proof that extension is onto can be easily refined to prove that
+the inverse map is continuous.
+
+
+
+
+                                         28
+5.5    Generalized Schwartz sections supported on closed sub-
+       manifolds
+Definition 5.5.1 Let M be a restricted topological space, and F be a sheaf on M.
+Let Z ⊂ M be a closed subset. A global section of F is said to be supported in Z
+if its restriction to the complement of Z is zero.
+
+Remark 5.5.1 Unfortunately, if we try to define support of a section, it will not
+be a closed set in general, since infinite intersection of closed sets in the restricted
+topology does not have to be closed. Also, we cannot in general consider its closure,
+because there is no closure in restricted topology by the same reason.
+
+Proposition 5.5.2 Let E → M be a Nash bundle and Z ⊂ M be a closed (semi-
+                            E
+algebraic) subset. Let ξ ∈ GM (M). Then ξ is supported in Z if and only if for any
+      e
+      E
+φ ∈ SM (M) which vanishes with all its derivatives on Z, ξ(φ) = 0.
+     Proof. It is an immediate corollary of the characterization of Schwartz sections
+on an open subset (theorem 5.4.3).                                                 ✷
+
+Lemma 5.5.3 Let M be a Nash manifold and let Z ⊂ M be a closed Nash subman-
+ifold. Let ∆ be the map
+
+       {φ ∈ S(M)|φ is 0 on Z with first i-1 derivatives} → S(Z, S i (CNZM )),
+
+given by the i-th derivative, where S i means i-th symmetric power and CNZM is the
+conormal bundle. Then ∆ is well defined and onto.
+      Proof. For M = Z × Rd the lemma is trivial. For the general case, it is proved
+in the same way as theorem 4.6.1 - using Nash tubular neighborhood.                ✷
+
+Corollary 5.5.4 Property 7 holds. Namely, let Z ⊂ M be a closed Nash subset.
+Consider V = {ξ ∈ G(M, E)|ξ is supported in Z}. It has a canonical filtration Vi
+such that its factors are canonically isomorphic to G(Z, E|Z ⊗S i (NZM )⊗DM
+                                                                          ∗
+                                                                            |Z ⊗DZ )
+        M
+where NZ is the normal bundle.
+                             Ee              E e
+      Proof. Denote K := SM    (M), L := SM    (U). Then V = (K/L)∗ . Define Ki :=
+{φ ∈ K| for any Nash differential operator D of degree ≤ i − 1, Dφ|Z = 0}. K0 = K
+    T                                                      e Z ⊗S i (CN M )). Define
+and Ki = L and by the previous lemma Ki /Ki+1 = S(Z, E|                Z
+Vi = (K/Ki)∗ . It is the requested filtration.                                    ✷
+This corollary appeared in a similar form in Casselman’s unpublished work [Cas2]
+and in another similar form in [CHM].
+
+
+
+                                          29
+A       Appendix
+A.1     Nash structures on standard bundles
+In this section we construct Nash structures on standard bundles from differential
+geometry.
+
+Theorem A.1.1 The tangent bundle of any Nash manifold has a canonical struc-
+ture of a Nash bundle.
+
+Corollary A.1.2 Tangent, normal and conormal bundles, the bundle of differential
+k-forms, etc., of a Nash manifold have canonical structure of Nash bundles.
+       Proof of the theorem. In order to prove this theorem we have to prove two
+statements:
+1. The total space of the tangent bundle has a canonical structure of a Nash mani-
+fold.
+2. There is a finite cover of M by Nash trivializations of the tangent bundle.
+       Proof of 1. It is enough to prove the proposition for a closed affine Nash
+submanifold M ⊂ Rn . In this case, the tangent bundle of M is defined in R2n by
+semi-algebraic conditions. Hence, by the Tarski-Seidenberg principle it is a closed
+affine Nash submanifold of R2n . So the proposition holds true for the tangent bundle,
+and hence also for normal and conormal bundles, the bundle of differential k-forms,
+etc.
+       Proof of 2. It is sufficient to prove for the cotangent bundle instead of the
+tangent one. Also, we can suppose that the manifold is affine.
+Let M ⊂ Rn be a closed Nash embedding. We have a map π from (Rn )∗ to covector
+fields on M. Let {ei } be a basis of (Rn )∗ , d := dim M. For any subset S ⊂ {1, . . . , n}
+of cardinality d we define fS := det(π(ei ), i ∈ S). Let US := {x ∈ M|fS (x) 6= 0}.
+Since π is fiberwise onto, we know from linear algebra that US cover M. Clearly,
+every US is an open semi-algebraic subset and the cotangent bundle is trivializable
+on it.                                                                                    ✷
+
+Proposition A.1.3 Let M ⊂ Rn be a closed Nash submanifold. Then the space of
+Nash covector fields on M is generated over N (M) by the covector fields dxi .
+     Proof. The fields dxi are exactly the fields π(ei ) from the proof of the last
+theorem.                                                                         ✷
+
+A.1.1    The bundle of densities DM
+Now we wish to define structure of Nash bundle on the bundle of densities. It is
+done in the same way as in differential geometry.
+
+                                            30
+      We remind that the Z/2Z- torsor OrientM of orientations is defined as the
+quotient of the bundle Ωtop
+                        M of top differential forms by the multiplicative action of
+R>0 . The standard correspondence
+                               N between torsors and bundles gives us a bundle
+of orientations BOr = OrientM     R.
+                                 Z/2Z
+     The bundle of densities DM is defined as the tensor product of BOrM and
+ top
+ΩM , and its global smooth sections are smooth measures on M.
+
+Definition A.1.1 Let M be a Nash manifold. We would like to define a Nash
+structure on the bundle BOrM of orientations on M. Consider the Z/2Z torsor
+OrientM of orientations on M. Since Ωtop  M is a Nash
+                                                    S bundle, there exists a finite
+cover of M by open (semi-algebraic) subsets M = Ui such that OrientM |Ui is
+isomorphic to Z/2Z × Ui as a smooth locally trivial fibration. Choose such iso-
+morphisms βi . These βi define the structure of a Nash locally trivial fibration on
+OrientM . It does not depend on the choice of βi since the fiber is finite. We de-
+fine the bundle BOrM of orientations on M to be the bundle corresponding
+to the Z/2Z-torsor OrientM and the sign representation of Z/2Z. In other words,
+BOrM = (OrientM × R)/(Z/2Z) where Z/2Z acts diagonally, and on R it acts by
+sign. It has an obvious structure of a Nash bundle.
+
+Definition
+      N topA.1.2 We define the bundle DM of densities on M by DM =
+BOrM     ΩM .
+       M
+
+
+A.2     Semi-algebraic notions on Nash manifolds
+Definition A.2.1 A subset A of an affine Nash manifold M ⊂ Rn is called semi-
+algebraic iff it is semi-algebraic in Rn . Clearly this notion does not depend on the
+embedding M ֒→ Rn .
+      A subset A of a Nash manifold M is called semi-algebraic iff its intersection
+with any open affine Nash submanifold is semi-algebraic .
+      A map ν between Nash manifolds M and N is called semi-algebraic iff its graph
+is a semi-algebraic subset of M × N.
+We will need the following technical lemma, which is a direct consequence of lemma
+2.2.11 about majoration of semi-algebraic functions by polynomials.
+
+Lemma A.2.1 Let M be an affine Nash manifold. Then any continuous semi-
+algebraic function on it can be majorated by a Nash function, and any continuous
+strictly positive semi-algebraic function on it can be bounded from below by a strictly
+positive Nash function.
+
+
+
+
+                                          31
+Remark A.2.2 Let φ : M → N be a semi-algebraic map between Nash manifolds.
+Clearly, φ is continuous as a map of classical topological spaces if and only if φ is
+continuous as a map of restricted topological spaces.
+
+Theorem A.2.3 Let M be a Nash manifold. Then there exists a semi-algebraic
+continuous embedding ν : M ֒→ Rn , that means a semi-algebraic map ν : M → Rn
+which is a homeomorphism to its image.
+For proof see [Shi], page 142, theorem III.1.1 .
+
+Corollary A.2.4 Let M be a Nash manifold. Then there exists a semi-algebraic
+continuous metric d : M × M → R.
+
+Remark A.2.5 This corollary can be proven directly by defining the metric for open
+affine Nash subsets that cover M and then gluing.
+
+Proposition A.2.6 Let U be an open (semi-algebraic) subset of a Nash manifold
+M. Then its closure U in the usual topology is closed semi-algebraic, that is its
+            c
+complement U is open semi-algebraic.
+Proof. It is enough to prove for affine M. This case easily follows from Tarski-
+Seidenberg principle.                                                         ✷
+
+Remark A.2.7 The last proposition shows that open sets have closure in the re-
+stricted topology.
+
+A.3     Covers
+In this section we give some definitions and propositions that help us to work with
+covers. The propositions of this subsection are versions of a general statement which
+says that any open cover of a Nash manifold can be replaced by a finer cover that has
+some nice properties. This subsection is used in the proofs of partition of unity both
+for affine and general Nash manifolds (sections 4.4 and 5.2). The central statement
+of this section is proposition A.3.4.
+
+Notation A.3.1 Let M be a Nash manifold and F be a continuous semi-algebraic
+function on M. We denote MF := {x ∈ M|F (x) 6= 0}.
+
+Definition A.3.2 Let M be a Nash manifold. A continuous semi-algebraic function
+F on M is called basic if F |MF is a positive Nash function.
+The the above definition is motivated by the following lemma.
+
+
+
+                                         32
+Lemma A.3.1 Let M be an affine Nash manifold. Then it has a basis of open sets
+of the form MF where F is a basic function.
+This lemma follows directly from the finiteness theorem (2.3.2).
+                                                             S
+                                                             m
+Definition A.3.3 We say that a cover M =                          Vj is a refinement of the cover
+                                                            j=1
+      S
+      n
+M=         Ui if for any j there exists i such that Vj ⊂ Ui .
+     i=1
+                              S
+                              m                                                             S
+                                                                                            n
+We say that a cover M =             Vj is a proper refinement of the cover M =                    Ui
+                              j=1                                                           i=1
+if for any j there exists i such that Vj ⊂ Ui .
+                                     S
+                                     n
+Proposition A.3.2 Let M =                  Ui be a finite open (semi-algebraic) cover of an
+                                     i=1
+affine Nash manifold M such that Ui = {x ∈ M|Fij (x) > 0 for j = 1 . . . ni } for
+certain continuous semi-algebraic functions Fij : M → R. Then there exists a
+strictly positive Nash function g such that the sets Vi := {x ∈ M|Fij (x) > g(x) for
+j = 1 . . . ni } also cover M.
+Proof.
+                                              n        n
+Denote Gij := max(Fij , 0), G′ := 21 max min Gij . By lemma A.2.1 there exists a
+                                              i=1   j=1
+Nash function g such that 0 < g ≤ G′ .                                                            ✷
+
+                                      S
+                                      n
+Proposition A.3.3 Let M =                  Ui be a finite open (semi-algebraic) cover of a
+                                     i=1
+                                                                                            S
+                                                                                            n
+Nash manifold M. Then there exists a finite open (semi-algebraic) cover M =                       Vi
+                                                                                            i=1
+which is a proper refinement of {Ui }.
+Proof. Let d be the metric from corollary A.2.4. If a set A is closed in the classical
+topology, then the distance d(x, A) := inf d(x, y) is strictly positive for all points x
+                                              y∈A
+outside A. Now define Fi : M → R by Fi (x) = d(x, M \ Ui ). It is semi-algebraic by
+                                             P
+                                             n
+the Tarski-Seidenberg principle. Define G = ( Fi )/2n and Vi = {x ∈ M| Fi (x) >
+                                                           i=1
+G(x)}. It is easy to see that Vi is a proper refinement of Ui .                   ✷
+In order to formulate the central proposition of this section, we need to define one
+technical notion.
+
+Definition A.3.4 A collection of continuous semi-algebraic functions {Fi } is called
+basic collection if every one of them is basic, and in every point of M one of them
+is larger than 1.
+
+                                                  33
+                                  S
+                                  n
+Proposition A.3.4 Let M =               Ui be a finite open (semi-algebraic) cover of a
+                                  i=1
+Nash manifold M. Then there exists a basic collection of continuous semi-algebraic
+functions Fj on M such that the cover MFj is a refinement of {Ui }.
+      Proof. Cover Ui by affine open subsets Vij . By proposition A.3.3 there exist
+  ′
+Vij ⊂ Vij′ ⊂ Vij which also cover M. By proposition A.3.1 which follows from the
+                                                                          ′
+finiteness theorem, there exist functions Gijk : Vij → R and open sets
+                                                                    S  Vijk such that
+  ′
+Vijk = {x ∈ Vij |Gijk (x) 6= 0}, Gijk |Vijk
+                                         ′
+                                                                        ′
+                                            is positive and Nash and Vijk = Vij′ . In
+                                                                    k
+order to have a unified system of indexes we denote Vijk := Vij . It gives a finite cover
+of M which is a refinement of Ui , we re-index it to one index cover Vl . By the same
+re-indexation we define Gl and Vl′ . Extend Gl by zero to a function G   fl on M. It is
+                             Pf
+continuous. Denote G = ( Gl )/(2n) where n is the number of values of the index
+l. Consider G|Vl . This is a strictly positive continuous semi-algebraic function on
+an affine Nash manifold, hence by proposition A.2.1 it can be bounded from below
+by a strictly positive Nash function gl′. Denote Hl := Gl /gl′. Extending Hl by zero
+outside Vl we obtain a collection of continuous semi-algebraic functions Fl to M. It
+is easy to see that {Fl } is a basic collection and MFl is a refinement of Ui .        ✷
+
+Remark A.3.5 We do not know whether the sets MF , where F is a basic function,
+form a basis of the restricted topology for a non-affine Nash manifold M. May be
+this statement is difficult to verify for the following reason: the notion of basis is
+not an appropriate notion for restricted topology. The property we have just proven
+is slightly weaker, but enough for our purposes and probably can be formulated for
+any Grothendieck site, unlike the usual notion of basis.
+
+A.4     Cosheaves over restricted topological spaces
+Since Schwartz functions cannot be restricted to open subsets, but can be extended
+by 0 from open subsets, we need the notions of a pre-cosheaf and a cosheaf. There
+are such notions for any Grothendieck site (namely, a pre-sheaf and a sheaf with
+values in the opposite category). We will now repeat their definitions for restricted
+topology.
+
+Definition A.4.1 A pre-cosheaf F on a restricted topological space M is a co-
+variant functor from the category (T op(M) which has open sets as its objects and
+inclusions as morphisms) to the category of abelian groups, vector spaces, etc.
+      In other words, it is an assignment U 7→ F (U) for every open U of an abelian
+group, vector space, etc., and for every inclusion of open sets V ⊂ U an extension
+morphism extV,U : F (V ) → F (U) which satisfy: extU,U = Id and for W ⊂ V ⊂ U,
+extV,U ◦ extW,V = extW,U .
+
+                                             34
+Definition A.4.2 A cosheaf F on a restricted topological space M is a pre-cosheaf
+on M fulfilling the conditions dual to the usual sheaf conditions, and with only finite
+open covers allowed. This means: for any open set U and any finite cover Ui of M
+by open subsets, the sequence
+                  n−1 M
+                  M   n                             n
+                                                    M
+                               F (Ui ∩ Uj ) →                 F (Ui ) → F (U) → 0
+                   i=1 j=i+1                            i=1
+
+is exact.
+Here, the first map is defined by
+              n−1 M
+              M   n                n−1 X
+                                   X   n
+                          ξij 7→               extUi ∩Uj ,Ui (ξij ) − extUi ∩Uj ,Uj (ξij )
+              i=1 j=i+1            i=1 j=i+1
+
+
+and the second one by
+                                   n
+                                   M              n
+                                                  X
+                                          ξi 7→         extUi ,U (ξi ).
+                                    i=1           i=1
+
+
+
+References
+[AGS] Avraham Aizenbud, Dmitry Gourevitch, Eitan Sayag: GL(n+1,F),GL(n,F))
+    is a Gelfand pair for any local field F. arXiv:0709.1273v2
+
+[BCR] Bochnak, J; Coste, M; Roy, M-F: Real Algebraic Geometry (1998)
+
+[Cas1] Casselman, W: Introduction to the Schwartz Space of Γ\G. Canadian Journal
+    Mathematics Vol.XL, No2 , 285-320 (1989)
+
+[Cas2] Casselman,W: Bruhat Filtration. Unpublished
+
+[CHM] Casselman, William; Hecht, Henryk; Miličić, Dragan:
+   Bruhat filtrations and Whittaker vectors for real groups. The mathematical
+   legacy of Harish-Chandra (Baltimore, MD, 1998), 151-190, Proc. Sympos. Pure
+   Math., 68, Amer. Math. Soc., Providence, RI, (2000)
+
+[dCl] du Cloux, Fokko: Sur les reprsentations diffrentiables des groupes de Lie al-
+     gbriques. Annales scientifiques de l.N.S. 4e srie, tome 24, no 3, p. 257-318
+     (1991).
+
+[DK] Delfs, H; Knebush, M: Semialgebraic Topology Over a Real Closed Field II.
+    Mathematische Zeitschrift 178, 175-213 (1981)
+
+
+                                                   35
+[HC] Harish-Chandra: Automorphic Forms on Semi-Simple Lie Groups. Bulletin of
+    American Mathematical Society 76, 529-551 (1970)
+
+[KS] Kashiwara, M.; Schapira, P.: Ind-Sheaves. Asterisques 271, (2001)
+
+[Mal] Malgrange, B: Ideals of Differentiable Functions, Oxford University Press
+    (1966)
+
+[Mor] Morando, G.:An existence theorem for tempered solutions of D-modules on
+    complex curves, arXiv: math.AG/0505498 (2006)
+
+[Pre] Prelli, L.: Sheaves on subanalytic sites, arXiv: math.AG/0505498 (2007)
+
+[Shi] Shiota, M: Nash Manifolds. Lecture Notes in Mathematics 1269 (1987)
+
+
+
+
+                                       36
+

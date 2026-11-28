@@ -1,0 +1,216 @@
+PRE-REGISTRATION — Paper 089 (leg 53 of the network walk)
+Written before Phase A, itemized per scroll, in the
+classifier's own terms; the summary is recomputed from the
+itemization. EE 724, 2026-11-25.
+
+The work: W. Casselman, H. Hecht and D. Milicic,
+'Bruhat filtrations and Whittaker vectors for real
+groups', in The Mathematical Legacy of Harish-Chandra
+(Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol.
+68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190
+— the version of record is the published version itself,
+held from the first author's own UBC papers page
+(personal.math.ubc.ca/~cass/research/pdf/
+chm-whittaker.pdf), the published text entire: 40 pages
+= the chapter's length (190-151+1), its contents — nine
+sections, two appendices, references — matching the
+citing records' form. Queue rank 59 — a work record,
+key w:casselman|2000|bruhat filtrations and whittaker
+vectors for real groups the mathematical legacy of
+harish chandra baltimore md 1998 proc, its title
+carrying the proceedings tail, its authors standing as
+'W. Casselman, H. Hecht, D. Milicic', cited by Chapter
+54. The citing chapter's bibliography carries it as
+[CHM00] in the proceedings form entire, and its body
+spends it twice: at its Section 1, where Li-Liu-Yu's
+direct proof is 'building on [CHM00]', and at its
+Borel-lemma facts, '[CHM00, Section 2]'. Paper 083's
+introduction spends it in one sentence entire —
+'Casselman-Hecht-Milicic developed the Bruhat filtration
+for Schwartz sections and tempered distributions and
+applied it to Whittaker functionals and the holomorphic
+continuation of Jacquet integrals [8]' — and its
+bibliography carries it as [8]. Paper 086's text spends
+it for the Bruhat filtration itself and for its Theorem
+5.12 (Remark 3.8). Filed as Chapter 107, cluster AR
+(weighed). Held scope: ENTIRE — the published PDF
+fetched once from the author's page (paper.pdf 430,023
+bytes, sha256 0dc32b8b...; extracted text paper.txt
+139,805 bytes, 2,118 lines, sha256 aceebf16...).
+
+ITEMIZATION — 20 additions, 0 revisions, 0 transitions:
+
+Concepts (11, all Unknown/attributed):
+  1.2.997 The relative Schwartz space and tempered
+          distributions (Section 2: S(U,E), the smooth
+          sections of E vanishing with all derivatives
+          on the closed complement Z, an NF-space
+          (Lemma 2.2); its strong dual the tempered
+          E-distributions on U; the point case is
+          Borel's theorem — Example 2.3's exact
+          sequence 0 -> S(R^n) -> C^infty(S^n) ->
+          C[[X_1,...,X_n]] -> 0, the Taylor map
+          surjective)
+  1.2.998 Tempered distributions supported on a
+          submanifold, and the transversal degree
+          (Section 2: T(Y,E), independent of the
+          subanalytic neighbourhood by Lemmas 2.5-2.6;
+          the filtration F_p T(Y,E) by transversal
+          degree, exhaustive (Lemma 2.7, Prop 2.8),
+          a filtered right Diff(E)-module (Lemma
+          2.10); the model case 2.11: F_p T(Y) =
+          {T : x_n^{p+1} T = 0}, T(Y) the direct sum
+          of the normal derivatives of F_0)
+  1.2.999 The stratification filtration and its graded
+          object (Section 3: Thm 3.1 — Gr C^infty(E)
+          is the direct sum of the T(Z_p - Z_{p-1},
+          E)'; the orbit form, Thm 3.4 — for N acting
+          with finitely many orbits, Gr is the sum
+          over orbits of J(O,E), the duals of the
+          T(O,E); Lemma 3.5: the transversal-degree
+          pieces are U(n)-invariant)
+  1.2.1000 The Bruhat filtration of the smooth
+          principal series (Section 4: X = P\G, the
+          Bruhat cells C(w) the N-orbits, Z_p the
+          unions of cells of dimension < p; C_p^infty
+          (sigma) the sections flat on Z_p; Thm 4.1:
+          the graded module is the sum over p and
+          w in W(p) of J(w, sigma), with the short
+          exact sequences at each step — the founding
+          form of the filtration 1.2.505, 1.2.952 and
+          1.2.963 each descend from)
+  1.2.1001 The graded pieces over a Bruhat cell
+          (Section 4: Lemma 4.2 — T(C(w),E) is
+          T(N cap U^w) tensor E_w^*; Lemma 4.3 —
+          Gr_p T(C(w),E) is L_p(w) tensor over
+          R(C(w)) of S(C(w))' tensor E_w^*, a
+          U(p)-module isomorphism; Lemma 4.4 —
+          L_p(w) carries a finite N-equivariant
+          filtration whose graded pieces are copies
+          of R(C(w)) itself)
+  1.2.1002 The twisted regular representation and its
+          homology (Section 5: Thm 5.6 — H_p(n,
+          S(U\N) tensor C_eta) is finite-dimensional,
+          zero for p > dim U, and zero for all p if
+          Re eta != 0 or eta|_u != 0; proved by the
+          central step, Prop 5.4 — the exact sequence
+          0 -> S(U\N) -> S(U\N) -> S(V\N) -> 0 gives
+          H_p(c, S(U\N)) = S(V\N) at p = 0 and 0
+          else — the Fourier argument in the abelian
+          case, Hochschild-Serre and downward
+          induction in general)
+  1.2.1003 The dual vanishing and the one-dimensional
+          Whittaker homology (Section 5: Thm 5.12,
+          the cohomology dual of 5.6 by Lemma 5.11;
+          Prop 5.13 — for Re eta = 0, H_0(n, S(N)
+          tensor C_eta) = C, the isomorphism induced
+          by the tempered distribution f |-> the
+          integral of f(n) psi(n)^{-1} dn; Cor 5.14 —
+          H^0(n, S(N)' tensor C_eta) is
+          one-dimensional, spanned by f |-> the
+          integral of f(n) psi(n) dn)
+  1.2.1004 Whittaker vectors for smooth principal
+          series (Section 6: Thm 6.1 — for
+          nondegenerate eta and irreducible
+          finite-dimensional sigma, the Whittaker
+          vectors in Ind^infty(sigma)' are zero if
+          eta is not purely imaginary, and of
+          dimension dim_C(sigma) if it is; Thm 6.2
+          its cohomological form: H^p(n, Ind^infty
+          (sigma)' tensor C_eta) = 0 for p > 0)
+  1.2.1005 The restriction isomorphism to the open
+          cell (Section 6: Lemma 6.3 — restriction
+          to the open Bruhat cell C(w_0) induces
+          isomorphisms on all n-cohomology of the
+          twisted dual; in particular a nontrivial
+          Whittaker vector has support equal to X;
+          the engine is Lemma 6.5/6.7 — on every
+          other cell eta restricts nontrivially to
+          n cap n^w, so 5.12(iii) kills the graded
+          pieces)
+  1.2.1006 The sheaf of Whittaker vectors and the
+          holomorphic continuation of Jacquet
+          integrals (Section 7: Thm 7.1 — the sheaf
+          W_eta(sigma) over a^* is a free module
+          over the holomorphic functions, of rank
+          dim_C(sigma), Phi its isomorphism with
+          H tensor E_0^*; Thm 7.2 — the Jacquet
+          integral, convergent in the cone C_rho,
+          extends to a holomorphic map on all of
+          a^*; the result of [29] by a different
+          method, here by the filtration)
+  1.2.1007 The Whittaker functor and its exactness
+          (Sections 8-9: Psi_eta(V) = H_0(n, V
+          tensor C_eta), its left derived functors
+          the H_p (Lemma 8.1); Thm 8.2 — on the
+          category M^infty(G) of smooth
+          representations of moderate growth and
+          finite length, Psi_eta is nonzero iff
+          Re eta = 0, is finite-dimensional on
+          every object, and is exact, by the
+          acyclic-embedding criterion 8.4 and the
+          principal-series computation 8.5; Cor
+          8.3 — Whittaker vectors counted by
+          Psi_eta of the dual; Thm 9.1/9.2 — for
+          linear quasisplit G, multiplicity one:
+          Psi_eta(V) is zero- or one-dimensional
+          for irreducible V)
+
+Chapter 107 scrolls (9):
+  107.1.1 Unknown/attributed (the delta)
+  107.1.2 Unknown/attributed (the formal core: six
+          stated machines)
+  107.1.3 True/verified (the house check)
+  107.1.4 Unknown/attributed (caveats)
+  107.1.5 Unknown/open (Q399-Q402)
+  107.1.6 True/verified (author check #97)
+  107.2.1 Unknown/synthesis
+  107.2.2 Unknown/attributed (AR extended; J weighed
+          36th, not joined; no revision)
+  107.3.1 Unknown/attributed (references and the
+          frontier)
+
+No foundation. No revision in place (weighed: 1.2.505
+states Paper 036's own smooth Bruhat filtration (J_a)
+truly — the founding chapter's construction on its
+principal series, with its Corollary 1.5 closedness
+package; this work's is the ancestor construction on
+the minimal flag variety, filed at 1.2.1000 — the held
+scroll states the descendant's construction, not this
+work's under another name. 1.2.508 states Paper 036's
+orbit comparison truly. 1.2.952 states Paper 084's
+refinement truly — and itself names this work as the
+refined source ('reviewing and refining
+Casselman-Hecht-Milicic (the work's reference [8])',
+its two refinements stated); the founding form is
+filed here, not read back into the refinement.
+1.2.963 states Paper 086's distribution-valued
+filtration truly, itself the 'distribution-valued
+sibling' of 1.2.505. The Paper 080 ground — a held
+scroll stating another work's construction under the
+founder's name — is absent in each).
+
+SUMMARY (recomputed from the itemization):
+  additions: 20 (11 concepts + 9 chapter scrolls)
+  True +2 (both verified) -> 654 (stipulated 454,
+    verified 200)
+  Unknown +18 -> 1,634 (attributed +16 -> 1,483;
+    open +1 -> 79; synthesis +1 -> 70; estimate 2
+    unchanged)
+  False 2, Fiction 7 (unchanged)
+  entries: 2,277 -> 2,297
+  concepts: 996 -> 1,007 — THE 1,000 LINE IS CROSSED,
+    at this filing's fourth concept (1.2.1000, the
+    Bruhat filtration itself); Restructuring Pass #47
+    stands due before Paper 090
+  NI = (11 + 0.5 x 0) / 1007 = 0.0109
+  machines: 340 + 6 stated -> 346 (309 stated, 37
+    inferred)
+  researchers: 488 named (William Casselman, Henryk
+    Hecht and Dragan Milicic all new to the book by
+    full name as researcher entries; the surnames
+    stood 250, 32 and 15 times before this filing,
+    every standing inside the cluster's citations and
+    concept names); 457 + 3 -> 460 across 89 papers
+  novelty increments (each author, carried whole):
+    True +1, Unknown +15 (11 concepts + 4 questions)

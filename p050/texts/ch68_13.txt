@@ -1,0 +1,61 @@
+THE HOUSE CHECK — the paper's printed
+arithmetic recomputed from its held v1
+text by script (~/workspace/thirst-
+quest/p050/check_arithmetic.py; run
+record check_run.txt): forty-seven
+checks, forty-four exact, three
+tensions, no failures. The three
+contributions of Section 1, in order.
+The six tasks of Section 6.1.1. The step
+laws of Propositions 3.2-3.4: parity
+T(n)=n, copy T(n)=n, addition T(n)=n+1.
+The worked examples of Section 6.1.1,
+recomputed from the tasks' definitions:
+the parity of 00011 is 0; 10+11 is 101;
+the binary sum of 1011 is 11; the unique
+set of 142243 is 1423; 11×110 is 18,
+0b10010. The training ranges: [1,20) for
+five tasks, [1,12) for Multiplication,
+whose step count is the product of the
+two lengths. The baselines: NTP at a
+depth 20 times the looped block's; NTP-
+Loop at a fixed 20 steps; pause tokens 3
+in the figures, 20 in the experiments.
+Appendix E's Table 2 whole: block depths
+1, 2, 3, 4, 3, 3 and incremental
+intervals 1000, 1000, 1600, 500, 1000,
+1000. Appendix D's Table 1 whole —
+0.1967s, 0.2190s, 0.1117s, 0.1262s,
+0.1229s, 0.1315, 0.1527s — its ascending
+order matching the text: FAP fastest,
+then NTP, FAP-pause, NTP-pause, the
+weight-tied NTP, and the looped model
+last under both its rules, the maximum-
+confidence rule's time above the oracle
+rule's, as the text's 'slightly longer'
+requires. Appendix D's complexity
+statements: the oracle rule at
+O(k·a(n′)·n′²), the maximum-confidence
+rule at O(k·N′·n′²), NTP and FAP held at
+C ≈ k·T(n). The reference list, [1] to
+[37] in sequence. The four listings of
+Appendix A. The test lengths of Figures
+6 and 9, subfigure by subfigure. The
+evaluation arithmetic: 100 times the
+batch size in samples, five training
+runs with different random seeds. The
+training setup: up to 100K gradient
+steps at batch size 64, AdamW with
+cosine decay from 10^-4, the GPT-2 block
+with NoPE, 8 heads, 256 embedding
+dimensions. The Unique Set alphabet of
+50 tokens. The three tensions — the
+Multiplication example's length against
+its stated convention, Addition's step
+count between Section 6.1.1 and
+Proposition 3.4, a missing unit in Table
+1 — stand as caveats at 68.1.4. The
+script's own first-run failures were its
+asserted phrases, corrected against the
+held text before filing and kept in the
+run record.

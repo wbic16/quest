@@ -1,0 +1,19 @@
+Concept: materialized parameters. The
+parameter count a recurrent-depth
+model computes with at a given depth,
+as against the count it stores. For
+Huginn (1.2.647): 0.5B stored in the
+embedding, 1.5B in the fixed prelude
+and head, and the 1.5B core counted
+once per recurrence — 3.5B stored,
+but 0.5 + 1.5 + 1.5r billion
+materialized at depth r: 50.0B at the
+headline depth of 32. The abstract's
+'computation load equivalent to 50
+billion parameters' is this identity.
+Recurrence is thereby a third scaling
+axis, beside stored parameters and
+training tokens: depth bought at
+inference, paid in time, not memory.
+Source: Paper 048, Sections 1, 3.2
+and 9.

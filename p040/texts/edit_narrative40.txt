@@ -1,0 +1,35 @@
+Paper 040: Training-Free Looped
+Transformers — Lizhang Chen, Jonathan
+Li, Chen Liang, Ni Lao and Qiang Liu at
+the University of Texas at Austin, the
+second paper the book has taken in by
+reference traversal: it stood in the
+bibliography of Paper 038's paper as the
+source of Looped-Qwen3, and the network
+queue brought it forward in its turn.
+Its claim is that recurrence is not a
+training decision: a lightweight wrapper
+loops a frozen checkpoint's mid-stack
+block at inference, and — reading the
+block as one coarse Euler step on its
+own residual field — integrates the same
+endpoint the network was trained to
+expect, more finely, instead of
+travelling past it. The gains are modest
+and honestly bounded: up to +2.64 points
+on MMLU-Pro, a transfer run at a
+pre-fixed window improving all nine of
+its benchmarks, and a failure log that
+records the collapses alongside the
+wins. The house checked the paper's
+arithmetic against its tables and found
+it sound at printed precision, with one
+framing tension — a recipe described as
+unsearched in the captions and searched
+in the appendix — recorded at 58.1.4.
+Filed as Chapter 58, extending cluster
+AT: the trajectory manufactured rather
+than trained, and integrated rather than
+read. The same pass writes the owed
+Chapter 50 addendum at 50.1.7. Author
+check: no evidence.

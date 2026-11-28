@@ -1,0 +1,90 @@
+# 93.1.4 — Caveats
+
+The construction counting is
+round at the top. The collected
+77k questions stand against the
+38k twins' derived 76k (93.1.3);
+the valid share is printed as
+53k where 68 percent of the
+printed 77k derives 52,360; and
+the filter's pool accounting
+closes only at the same grain —
+the 47,000 embedded less the
+12,282 debiased leaves 34,718
+removed, against the released
+residue's 31,690, the difference
+of 3,028 standing six adrift of
+the development and test splits'
+3,034. The exact splits close
+entire; the totals they were
+drawn from do not, and the filed
+figures are the derivable ones.
+
+A borrowed split does not sum.
+The DPR training set is stated
+at 1,332 and divided into 1,200
+and 122, which make 1,322
+(93.1.3). The ten missing
+problems are Q335; the transfer
+results that use the split are
+filed as printed.
+
+The headline range mixes
+splits. The abstract's best
+methods 'achieve 59.4-79.1%':
+79.1 is the best model's test
+score, but 59.4 is the
+DPR-transfer model's development
+score — its test score is 58.9.
+The results section's own
+account gives the range as the
+learning curve's, 59 percent at
+800 training instances on the
+development set; the abstract
+prints the two ends without the
+distinction.
+
+The debiased training split
+teaches at chance, by the work's
+own footnote. The headline
+scores train on the full 40,938,
+residue included (1.2.892); the
+work's ninth footnote states
+that trained on the debiased
+9,248 alone, both BERT and
+RoBERTa showed only chance-level
+performance. No table in the
+work prices the kept training
+split's contribution apart from
+the residue's (Q336).
+
+The 118K figure is an
+extrapolation. 'To achieve
+human-level performance, current
+state-of-the-art models would
+need over 118K training
+instances' — the largest size
+trained is 40,938, the curve is
+a development curve, and no
+functional form for the
+extension is stated (Q337).
+
+The human score is the
+validators' own instrument.
+Human performance is the
+majority vote of three crowd
+workers per question — the same
+pool and the same vote that
+validated the questions — and no
+independent or expert human
+measurement stands in the work.
+The reported model scores are
+the work's, as printed, and
+cannot be re-run from this desk;
+the sixth table's daggered rows
+stand on evaluation data the
+work itself marks as not exactly
+its own, and one of its COPA
+figures carries the work's own
+note that it could not reproduce
+the leaderboard number.

@@ -1,0 +1,56 @@
+===== 1.1.1/1.1.1/1.2.507 =====
+Concept: the Casselman-Jacquet functor —
+algebraic CJ_U and smooth CJ_U^infinity — the
+object of Paper 036. The completion functors
+at the proof's centre. For a Harish-Chandra
+module V, CJ_U(V) = lim<-_k V / u^k V, its
+u-adic completion; for a Casselman-Wallach
+representation pi, CJ_U^infinity(pi) =
+lim<-_k pi / closure(u^k pi), with the
+inverse-limit topology, and q_pi : pi ->
+CJ_U^infinity(pi) the canonical surjection.
+The comparison chain (1.3) of the paper runs
+through them: homology passes from V to its
+completion E = CJ_U(V), E is globalized by
+total weights (Section 2.2 — complete
+modules, their generalized central-weight
+decomposition, and globalization assembled
+weight by weight), and Theorem 5.1 shows q_pi
+induces isomorphisms on u-homology. Filed
+under the instrument rule: the functor is
+used at three distinct points of the chain
+and again in Section 6.2 for the Bruhat
+pieces.
+Source: Paper 036. NEW in Paper 036.
+
+
+===== 1.1.1/1.1.1/1.2.508 =====
+Concept: the orbit comparison — Bruhat and
+normal filtrations, reduced to the scalar
+case — the object of Paper 036. The
+distributional heart of Paper 036 (Sections
+3-4). On the dual J' of a principal series,
+the Bruhat filtration by supports I_k =
+tempered distributions supported in Z_k has
+graded pieces T_{O_w} on single Q-orbits;
+each piece carries the normal filtration F_p
+by transverse order (jets along the orbit),
+whose graded pieces are tempered
+distributions on the orbit tensored with
+symmetric powers of the conormal bundle.
+Theorem 3.1: for every Bruhat subquotient D,
+inclusion of the generalized invariants D^[u]
+induces an isomorphism on u-cohomology.
+Section 4 proves the orbit case: a finite
+filtration reduces the normal graded pieces
+to a scalar distribution space on a unipotent
+homogeneous space, where central-subgroup
+induction (the Li-Liu-Yu method, varied)
+computes the cohomology. Filed as one
+concept: the two filtrations and the scalar
+reduction are one machine with one output —
+the generalized-invariant comparison (1.4)
+the main proof consumes.
+Source: Paper 036. NEW in Paper 036.
+
+

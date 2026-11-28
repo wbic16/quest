@@ -1,0 +1,132 @@
+THE WORK. Haoqiang Kang, Yizhe Zhang,
+Nikki Lijing Kuang, Nicklas Majamaki,
+Navdeep Jaitly, Yi-An Ma and Lianhui Qin
+(University of California, San Diego,
+and Apple), 'LaDiR: Latent Diffusion
+Enhances LLMs for Text Reasoning',
+arXiv:2510.04573v1 [cs.CL], 6 October
+2025 — read entire in HTML form
+(appendices A-G included) on 2026-11-24.
+A version 6 stands (23 April 2026) and
+the work appears at ICLR 2026; the
+filing reads v1 (63.1.4). The paper asks
+whether a latent reasoner's steps can be
+formed the way a diffusion model forms
+an image: not emitted, but refined into
+being — so that a step can be revisited
+before it is committed, and many paths
+can be explored in parallel.
+
+THE CONSTRUCTION (the paper's Section
+3). First the space: a beta-VAE (beta =
+1e-5) encodes each sentence of a text
+chain-of-thought into one block of
+latent thought tokens — the learned
+latent thought space (1.2.612), the
+thought-token block (1.2.613) — its
+encoder the backbone LLM (LLaMA 3.1 8B)
+fine-tuned, its decoder the same model
+frozen, trained with latent Gaussian
+noise and input token substitution so
+the space tolerates imperfect latents.
+Then the reasoner: the same pretrained
+LLM, generating blocks in sequence under
+block diffusion over thought tokens
+(1.2.614) — causal attention across
+blocks, bidirectional within — each
+block denoised along its own denoising
+trajectory (1.2.615) under a velocity
+field trained by flow matching
+(1.3.372). A binary head at each block's
+end-token predicts the stop: predicted
+stopping (1.2.618). The answer is then
+generated autoregressively, conditioned
+on the latent blocks. The losses combine
+flow matching, answer and stopping terms
+at weights 5, 1 and 2.
+
+THE TRAINING (Section 3.3). Two stages:
+teacher forcing on oracle latents from
+gold chains, then rollout training
+through the trajectory (1.2.617) — the
+model conditioning on its own generated
+blocks, gradients kept through the
+generation, the flow-matching loss
+retained against latent collapse, the
+denoising steps of the rollout reduced
+from 50 to 10. At inference, diversity
+is engineered two ways: noise scale as
+exploration (1.2.620) — the starting
+Gaussian inflated to variance 2 — and
+the repulsion field for parallel
+diversity (1.2.619), pushing a batch's
+latent tokens apart under a decaying
+scale. Compute is spent as adaptive
+test-time compute by denoising steps
+(1.2.621).
+
+THE STUDY (Section 4). On seven math
+benchmarks (Table 1) LaDiR's average
+pass@1 of 41.8 is the best of the ten
+methods compared — ahead of CoT SFT
+(40.4) and of the best prior latent
+method, Discrete Latent (40.8) — and
+the stage-2 ablation falls on every
+benchmark. On Countdown (Table 2), in a
+configuration that disables answer
+generation and compresses the reasoning
+to a single four-token block, LaDiR
+posts Pass@1/Pass@100/Diversity of
+76.6/96.4/7.3 on CD-4 and 38.5/75.2/8.9
+on CD-5: the best Pass@100 and the best
+diversity at both sizes, Pass@1 ahead of
+every general-purpose baseline and
+behind only the task-specific MGDM on
+CD-5. The ablations rank flow matching
+first among five latent prediction
+objectives (Table 4) and find interior
+optima for both diversity dials. The
+interpretability claim is structural:
+decodable latent blocks (1.2.622) let
+the paper print a forming thought at
+successive timesteps, and the print
+shows self-correction along the
+denoising path (1.2.616) — errors early,
+stable correct reasoning by t = 0.25.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The
+LaDiR inference machine (its Sections
+3.2 and 3.4): BLOCK START (a <BOT>
+marker emitted; a fresh Gaussian drawn
+at the inflated noise scale for the new
+block); DENOISE (velocity-field steps
+from t = 1 to t = 0 form the block, the
+batch's repulsion field applied across
+parallel trajectories, the step count
+the compute dial); STOP CHECK (the
+classification head at <EOT> chooses
+another block or the answer); ANSWER
+(the answer generated autoregressively,
+conditioned on the latent blocks). The
+gap named for the machine: it has no
+revision state across blocks — a
+committed block is never revisited; all
+correction happens inside a block's
+formation, none after. (ii) The
+two-stage training machine (its Sections
+3.1 and 3.3): SPACE FIT (the beta-VAE
+trained on gold chains, encoder
+fine-tuned, decoder frozen, robustness
+augmentations on); TEACHER FORCING (the
+diffusion reasoner trained on oracle
+latents); ROLLOUT (the reasoner trained
+on its own generated latents, gradients
+through the trajectory, the
+flow-matching loss retained). The gap
+named for the machine: its stages run
+one way — the thought space is never
+refit to the latents the trained
+reasoner actually forms, so the space
+stays fitted to gold text rather than to
+the model's own thoughts.

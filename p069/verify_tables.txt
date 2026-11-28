@@ -1,0 +1,44 @@
+PASS T1 intro claim: best AR FID 12.75 vs BD uint8(rand) 6.93 
+PASS T1 BD uint8 beats every discrete-state entry (uncond) 
+PASS T1 BD uint8(rand) beats every entry of its own (categorical) section 
+PASS T1 BD uint8(rand) does NOT beat the ordinal section's tauLDR-10 3.74 
+PASS T1 BD uint8 conditional 2.72 beats continuous DDPM repro 2.95 
+PASS T1 BD uint8 uncond 3.48 near continuous DDPM 3.17 (gap 0.31) 
+PASS CIFAR-10 tokens 32*32*3 = 3072 (the '3K' and the 3072 steps) 
+PASS ImageNet-64 tokens 64*64*3 = 12288 (the '12K') 
+PASS captioning bits: ceil(log2 32000) = 15; 64 tokens * 15 = 960 
+PASS bits for K=256: ceil(log2 256) = 8 
+PASS T2 prose order: continuous best, uint8 < gray < rand worst 
+PASS T3 BD20 beats AR on BLEU-4 (34.7 > 33.9) and ROUGE-L (0.58 > 0.57) 
+PASS T3 BD never reaches AR on CIDEr (best 1.15 < 1.18) 
+PASS T3 BD10 already beats AR on BLEU-4 (34.5 > 33.9) 
+PASS T4 td=0 is the worst cell of every row 
+PASS T4 every row gains >= 13.7 BLEU from td=0 to its best 5: +14.5; 10: +17.0; 20: +14.7; 40: +13.7
+PASS T4 40-step row max 34.4 == T3 40-step BLEU 34.4 
+PASS T4 20-step row max 34.7 == T3 20-step BLEU 34.7 
+FAIL T4 5-step row max 31.6 == T3 5-step BLEU 31.5 (DESIGNED NEGATIVE) T4 max 31.6 vs T3 31.5
+FAIL T4 10-step row max 34.6 == T3 10-step BLEU 34.5 (DESIGNED NEGATIVE) T4 max 34.6 vs T3 34.5
+PASS T6 one-hot l2 46.32 is an order worse than uint8 l2 3.48 
+PASS T6 rand under logistic loss 49.29 vs l2 6.93 (7x worse) 
+PASS T6 uint8/gray rows agree with Table 1 unconditional cells 
+PASS T7 rand under DDIM worsens strictly as NFE grows (8.76 < 38.44 < 58.45) 
+PASS T7 headline uint8 4.84 == DDPM@400 uint8 cell (best-over-sweep) 
+PASS T7 headline gray 5.14 == DDIM@1000 gray cell 
+PASS T7 headline rand 8.76 == DDIM@100 rand cell (fewest steps wins) 
+PASS T7 DPM-Solver@30 rand 10.39 far above DDIM@1000 rand on quality terms 
+PASS T8 self-conditioning improves all four cells 
+PASS T9 default row == Table 2 row entire 
+PASS T9 self-guidance is the best rand strategy (7.87 < 8.51 < 8.76) 
+PASS T9 self-guidance is the worst uint8 strategy (5.15 > 4.85 > 4.84) 
+PASS Fig10 DDPM caption 3.14 == T1 reproduction cell 
+PASS Fig10 rand caption 6.93 == T1 rand cell 
+FAIL Fig10 uint8 caption 3.71 == T1 uint8 cell 3.48 (DESIGNED NEGATIVE) caption 3.71 vs table 3.48
+FAIL Fig10 gray caption 3.88 == T1 gray cell 3.86 (DESIGNED NEGATIVE) caption 3.88 vs table 3.86
+PASS Fig11 captions == Table 2 entire 
+PASS gamma(0) within 1e-6 of 1 0.999999901
+PASS gamma(1) within 1e-4 of 0 6.17e-09
+PASS gamma strictly decreasing on (0,1) 
+PASS DDIM step (Alg. 4) round-trips the forward noising exactly worst deviation 4.44e-16 over 2000 draws
+PASS Alg.6 combination w*a + (1-w)*b == b + w*(a-b) (the 1.2.800 form) 
+
+42 checks: 38 PASS, 4 FAIL

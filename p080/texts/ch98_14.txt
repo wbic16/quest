@@ -1,0 +1,67 @@
+# 98.1.4 — Caveats
+
+1. THE INDEX IS ANNOTATED, NOT
+MEASURED. Every score in the work is
+one model's judgment under a rubric.
+The robustness check varies the
+annotator across three LLMs reading
+the same prompt; it cannot vary the
+method, and biases the three share —
+the work itself cites the LLM-judge
+literature on exactly this — are
+untested by construction. Rank
+stability (1.2.926) shows the rubric
+disciplines the ordering; it does not
+show the ordering is right.
+
+2. THE GATE IS A CLIFF, AND THE CLIFF
+IS MOST OF THE SIGNAL. A task at the
+embodiment boundary scores zero or
+full; with 43.9% of tasks at zero, an
+occupation's index is in large part a
+measure of its digital share. The
+work's own gated analysis (1.2.925)
+shows how much of the headline
+agreement with rival indices the cliff
+manufactures; readers who take the
+full-sample correlations at face value
+will inherit the manufacture.
+
+3. EXPOSURE IS NOT AUTOMATION, AND
+THE WORK SAYS SO. Fixed environment
+costs, wages, and adoption frictions
+decide timing; some of the highest-
+scoring occupations are low-paid,
+weakening the business case for
+building their environments — a
+consideration the index by design
+cannot see. The wage analysis finds
+no salary relationship distinguishable
+from zero once seniority is held.
+
+4. THE COMPARISON'S GROUND SHIFTS.
+Eloundou et al.'s labels were assigned
+on O*NET 27.2 and are re-aggregated
+onto 30.0 with this work's own
+importance weights; the celebrated
+correlations are between this work's
+index and its own re-aggregation of
+the rival's, not the rival's published
+numbers. The collapse (1.2.925) is
+therefore a fact about the two
+constructions as aligned here.
+
+5. ONE COUNTRY, ONE VINTAGE. US
+occupations, O*NET 30.0 (August
+2025); the employment linkage covers
+888 of the 894 occupations, on an
+October 2022 position sample.
+
+6. THE AUDIT DEVICE HAS NO REPORTED
+YIELD. The protocol's one internal
+consistency check — the binding-
+constraint prediction inside the
+structured reasoning (1.2.923) — is
+described as flagging inconsistent
+annotations, and its mismatch rate
+appears nowhere in the work (Q358).

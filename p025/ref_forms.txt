@@ -1,0 +1,48 @@
+==================== 1.1.1/1.1.1/1.2.343 ====================
+Concept: The rule of thumb — the price practice actually sees, unproved
+The third practical tool of the paper (Section 6), stated by
+its author as a heuristic and filed here at exactly that
+standing: across every configuration the paper's searches
+found — 909 optimised Poisson-limit configurations over
+selection with decoys, strict selection, outlier detection,
+non-null signal families and global-null families, at q in
+{0.05, 0.1, 0.2} and m from 2 to 1024, plus the bottom-placed
+and stacked structures — with kappa = B/n <= 0.1, the relative
+excess never exceeded 0.17 sqrt(Bm/(nq)); at any kappa the FDR
+never exceeded 1.52 q. The scaled worst case falls with m and
+levels off: 0.167 at m = 2, 0.115 at m = 8, 0.057 at m = 32,
+close to 0.054 from m = 64 to 256. Used as a deflation it
+suggests solving q' (1 + 0.17 sqrt(Bm/(n q'))) = q; its
+constant is about ten times smaller than the proved one of
+1.2.342. The paper's own cautions stand in the concept, not
+under it: the worst cases were not rerun at the lowered
+levels, and the rule provides no guarantee. It is the
+empirical face of the rate (1.2.338) — what the failure costs
+on the configurations a search can find, against what the
+bound (1.2.336) proves it could cost at worst.
+Source: Paper 024. NEW in Paper 024.
+
+==================== 1.1.1/1.1.1/1.3.287 ====================
+Foundation: Poisson limit
+A limit model in which counts of rare events are taken as
+independent Poisson variables and the remaining structure is
+taken at its limit law exactly. Paper 024's form: as the
+calibration size n grows at fixed kappa = B/n, the numbers of
+calibration points in the heavy cells become independent
+Poisson(lambda) variables and the light scores become exactly
+uniform, so fluctuations that are asymptotic in truth are
+exact in the model — and results proved in it carry the
+model's boundary with them.
+Builds on: Poisson distribution; limit.
+Source: Paper 024.
+
+==================== 1.1.1/1.1.1/1.3.290 ====================
+Defined word: deflation
+Paper 024's word (in its Section 6 heading, 'provable level
+deflation') for the repair of running a procedure at a lowered
+level q' chosen so that a proved excess bound, evaluated at
+q', brings the guaranteed false discovery rate back to the
+target q: the level is deflated by exactly the priced size of
+the failure it repairs.
+Source: Paper 024.
+

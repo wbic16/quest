@@ -1,0 +1,18 @@
+# 1.2.682 — sequential compute
+
+Compute bought as more steps in
+sequence, against horizontal compute —
+more positions processed in parallel.
+Paper 050 draws the distinction to
+explain its pause-token result: pause
+tokens widen a fixed-depth model's
+single pass, adding horizontal compute,
+and fail on the n-RASP-L tasks where the
+looped model succeeds, because what
+those tasks demand is depth that grows
+with the problem, and only sequential
+compute grows. The distinction is a
+claim about what a device buys, filed
+apart from the horizontal–vertical axis
+(1.2.661), which is a sorting cut over a
+field: a cut sorts, this asserts.

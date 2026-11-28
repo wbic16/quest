@@ -1,0 +1,106 @@
+===== 1.1.1/1.1.1/1.2.495 =====
+Concept: Casselman's comparison theorem — the
+object of Paper 036. Theorem 1.1 of Paper
+036, with its cohomological form (Corollary
+1.2). For a standard parabolic Q = LU of a
+real linear reductive group G (1.2.497) and
+every Casselman-Wallach representation pi of
+G (1.2.496), the inclusion of the Harish-
+Chandra module pi_K (1.2.499) induces, for
+every i >= 0, a topological L-equivariant
+isomorphism H_i(u, pi_K)^infinity -> H_i(u,
+pi): the smooth completion (1.2.500) of the
+algebraic side's Lie algebra homology
+(1.2.498) IS the smooth side's homology. In
+particular every differential of the
+Chevalley-Eilenberg complex C.(u, pi) has
+closed image and the homology is a Casselman-
+Wallach representation of L. This is the
+conjecture Casselman stated for parabolic
+subgroups, proved here for real LINEAR
+reductive groups; the minimal-parabolic case
+was the prior held result of the field
+(Hecht-Taylor; Li-Liu-Yu).
+Source: Paper 036. NEW in Paper 036.
+
+
+===== 1.1.1/1.1.1/1.2.496 =====
+Concept: the Casselman-Wallach representation
+— the object of Paper 036. The representation
+class the comparison quantifies over. A
+Casselman-Wallach representation of a real
+reductive group G is a smooth Frechet
+representation of moderate growth whose
+K-finite vectors form a Harish-Chandra module
+(1.2.499) and which is the Casselman-Wallach
+globalization (1.2.500) of that module: the
+analytic object and the algebraic object
+determine each other. The class is the
+paper's universe: pi ranges over it in the
+theorem (1.2.495), in the Tor and Ext
+comparisons (1.2.501, 1.2.502), and in the
+closedness results (1.2.504).
+Source: Paper 036. NEW in Paper 036.
+
+
+===== 1.1.1/1.1.1/1.2.498 =====
+Concept: Lie algebra homology H_i(u, pi) of
+the unipotent radical — the object of Paper
+036. For a Lie algebra h and an h-module V,
+the Chevalley-Eilenberg chain complex C.(h,
+V) = wedge^. h tensor V and its homology
+H_i(h, V); dually the cochain complex and
+cohomology H^i(h, V), carrying quotient
+topologies when V is topological. In Paper
+036 the algebra is u, the nilradical of the
+parabolic (1.2.497), and the modules are pi
+and pi_K: the homology is the quantity the
+comparison (1.2.495) identifies across the
+algebraic/analytic divide, and its closed-
+differential, Casselman-Wallach character is
+part of what the theorem buys.
+Source: Paper 036. NEW in Paper 036.
+
+
+===== 1.1.1/1.1.1/1.2.504 =====
+Concept: closedness of u^k M in the (co)chain
+spaces — the object of Paper 036. Corollary
+1.4 of Paper 036. For every j >= 0 and k >=
+1, the algebraic subspaces u^k C_j(u, pi) and
+u^k C^j(u, pi) — the spans of k-fold
+u-actions inside the Chevalley-Eilenberg
+chain and cochain spaces, taken WITHOUT
+closure — are already closed. Closedness is
+the analytic content behind the comparison:
+it is what makes the quotient topologies on
+homology Hausdorff and the isomorphisms of
+1.2.495 topological rather than merely
+algebraic. The proof reads the subspace as
+the kernel of a continuous map into a
+Hausdorff H_0, via the finite-dimensional-
+coefficient comparison (Proposition 6.2).
+Source: Paper 036. NEW in Paper 036.
+
+
+===== 1.1.1/1.1.1/1.2.505 =====
+Concept: the smooth Bruhat filtration (J_a)
+and its quotients — the object of Paper 036.
+For a principal series representation
+(1.2.506) J = Ind_P^G sigma = C^infinity(X,
+E) on the flag variety X = G/P, order the
+Q-orbits O_1..O_r so the unions Z_j are
+closed, and let J_j be the sections flat
+along Z_j: J = J_0 superset J_1 superset ...
+superset J_r = 0, each J_j a closed (q,
+L)-submodule with its Frechet topology, the
+quotients J_{j-1}/J_j carrying quotient
+topologies. Corollary 1.5: on M = J_j and M =
+J_{j-1}/J_j the (co)chain differentials have
+closed images, the homology is Casselman-
+Wallach for L, and u^k M is closed in M for
+every k >= 1 — the comparison's closedness
+package (1.2.504) carried onto the Bruhat
+pieces.
+Source: Paper 036. NEW in Paper 036.
+
+

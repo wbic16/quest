@@ -1,0 +1,109 @@
+# 80.3.1 — References
+
+Guillaume Sanchez, Honglu Fan,
+Alexander Spangher, Elad Levi,
+Pawan Sasanka Ammanamanchi & Stella
+Biderman, 'Stay on Topic with
+Classifier-Free Guidance',
+arXiv:2306.17806v1 [cs.CL]
+(submitted 30 Jun 2023; the arXiv
+record carries no later version;
+ICML 2024, PMLR 235 — whose
+proceedings form as rendered names
+five authors, Ammanamanchi absent,
+and gives the first author's
+affiliation as LightOn, the work
+done while at Hexaglobe) — the
+held text, read entire: the arXiv
+HTML form (465,443 bytes, sha256
+65c89befb6ad470e847b0605eef8a34b577
+513882f3ef5d0819d305277b10c17), its
+text layer held beside it (106,035
+bytes, sha256 d7b85978d826ee5f13be1
+3a9831fa076e3d6b917f337bc5d3acd65b
+ba23e87dc). The authors'
+affiliations as printed in the held
+version: Hexaglobe (Sanchez),
+University of Geneva (Fan),
+Information Sciences Institute,
+University of Southern California
+(Spangher), Sightful (Levi), IIIT
+Hyderabad (Ammanamanchi) and Booz
+Allen Hamilton (Biderman), with
+Sanchez, Fan and Biderman also of
+EleutherAI; the first three authors
+contributed equally. Appendix A
+records a spontaneous collaboration
+begun on the EleutherAI Discord:
+Sanchez the theory, code and
+preliminary experiments; Fan the
+Section 3.1 experiments and the
+compute; Spangher the primary
+writing and editing; Levi the
+chain-of-thought experiments;
+Ammanamanchi the translation
+experiments; Biderman the
+supervision. The queue record:
+rank 26 of the reference frontier,
+cited by Chapter 56's paper
+(LoopCD) in its bibliography — the
+citation that carried the work into
+the walk's queue at leg 1.
+Imports: classifier-free diffusion
+guidance itself (reference [37],
+Ho & Salimans — the queue's rank
+32 holds the same work in its
+arXiv form); contrastive decoding
+(1.2.525; reference [45], queue
+rank 31); context-aware decoding,
+filed as Paper 061 (reference
+[73], queue rank 25); the guidance
+strength (1.2.529); and the
+evaluation harness of Section 3.1
+(reference [33]) — EleutherAI's own
+instrument, co-authored by this
+paper's last author, so the
+benchmarks of the filing's central
+table were run on the group's own
+measure. The filing's frontier:
+eighty-five references, classified
+by hand entire — the
+pre-processor's references leg
+panicked on this bibliography (an
+en-dash at its truncation boundary
+in reference [8]) and the count and
+classification were made by held
+scripts over the held text. Six
+entries already stand in the queue:
+the ARC dataset at rank 42, GSM8K
+at rank 36 (cited twice, the
+list's own duplicate), Ho &
+Salimans at rank 32, contrastive
+decoding at rank 31, and
+context-aware decoding at rank 25,
+filed. Six duplicate pairs inside
+the list (GSM8K, VQGAN-CLIP, BERT
+in two forms, InstructGPT, latent
+diffusion, BLOOM in two forms)
+leave seventy-nine unique works, of
+which seventy-four are new
+(would-be ranks 625-698): the
+diffusion line the device descends
+from (DDPM, DDIM, GLIDE, latent
+diffusion, Imagen), the model
+records (GPT-2, GPT-3, LLaMA,
+Pythia, BLOOM, Falcon), the
+benchmark records (PIQA, WinoGrande,
+HellaSwag, HumanEval), and the
+group's own (Pythia, the harness,
+VQGAN-CLIP, Spangher et al. 2023).
+Surname collisions were rejected on
+inspection: three of the queue's
+mathematics records matched mangled
+fragments of this list's author
+lines in the pass's first crude
+classification and are other
+fields entire. No queue record is
+touched by them; the walk's
+connection to this work is inbound,
+from Chapter 56.

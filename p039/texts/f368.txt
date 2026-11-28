@@ -1,0 +1,21 @@
+Foundation: the quantile threshold. For
+a set of numbers, the q-th quantile is
+the value below which a fraction q of
+them fall; a threshold set at a quantile
+of a reference set therefore admits a
+fixed proportion of that set, whatever
+the numbers' absolute scale. A quantile
+threshold is relative where an absolute
+threshold is fixed: it moves with the
+reference set it is computed from. Paper
+039's two gates are quantile thresholds
+over a sliding window of recent token
+confidences — the intervention threshold
+at the window's low q_cd-th quantile,
+the masking threshold at its high q_r-th
+quantile — so the share of positions
+intervened on is set by the choice of q,
+while which positions those are follows
+the trace's own local spread. Source:
+the definition as Paper 039 uses it
+(its Sections 2.2 and 2.6).

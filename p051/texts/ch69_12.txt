@@ -1,0 +1,61 @@
+# 69.1.2 — State machines
+
+(M1) THE MLISP EVALUATOR (stated by
+the work, its Section 2.4 and Table 2).
+States: a stack of binary trees over
+the one atom, with the program's
+remaining suffix and the bindings of
+the inputs i, j, k and of every symbol
+the prefix definitions have minted.
+Transitions: one per command (1.2.685)
+— PUSH 0 (the atom); CONS (c: pair the
+top two); TAKE (a or b: replace the
+pair i by its first or second part);
+DECIDE (d: inspect the first of three
+values and continue with exactly one
+of the other two, the unchosen branch
+never evaluated); RECUR (f: re-enter
+the function being defined on the
+current arguments); MINT (a prefix
+definition X<program># binds X before
+the program runs). Terminal state: one
+value on the stack. The gaps named for
+the machine: it has no error state —
+a or b applied to the atom is
+undefined, and the machine returns no
+value rather than a wrong one (the
+prime string at input 1, outside its
+stated domain, stops exactly there);
+and it has no halting state for a
+recursion whose decide never reaches
+its base branch — such a string runs
+forever, which is the price of the
+Turing-completeness the corpus needs.
+
+(M2) THE CLONE-SATURATION MACHINE
+(stated by the work, its Section 3.4
+and Appendix A.3). States: a set of
+generated functions, held as tables,
+seeded with the projections and the
+presentation's constants.
+Transitions: COMPOSE — apply every
+generator entrywise to the tables
+present, a unary generator to one
+table, a binary generator to a pair;
+ADD — admit every table not seen
+before. HALT: a COMPOSE round that
+adds nothing — the set is the clone
+(1.2.691), and two presentations
+generate each other exactly when their
+saturated sets coincide up to
+relabeling. The gap named for the
+machine: its state space is finite but
+not bounded by anything humane — the
+binary part of a four-element magma's
+clone can hold some 4.3 billion
+tables, and the work leaves that row
+uncomputed at a cost above 10^5
+CPU-years (Q240); the machine decides
+in principle what it cannot always
+reach in practice, and the work says
+so in its own footnote.

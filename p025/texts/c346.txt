@@ -1,0 +1,30 @@
+Concept: The power-saving bound — Theorem 1.4, the price
+of the error term in the graded pieces
+For the curve of 1.2.344, let n (the paper's frak n) be
+the Lie algebra of the etale pro-unipotent fundamental
+group, L its associated graded, L_n the n-th graded
+piece — a finite-dimensional representation of
+G_{Q,Sigma} — and b_n the dimension of L_n. Theorem 1.4:
+there is a constant A = A(p, S, C) such that for all
+n at least 1, dim H^2(G_{Q,Sigma}, L_n) < A b_n
+n^{-1/(D+1)}, with D as in 1.2.345. The H^2 that Kim's
+reduction leaves unpaid is not merely smaller than the
+main term; it is smaller by a power of n. The assembly:
+L_n splits as a direct sum of the pieces V_{lambda,n}
+with multiplicities m_n(lambda); the multiplicities are
+priced by 1.2.354, the large weights are controlled by
+the second moment (1.2.355), and Theorem 1.1 is applied
+piece by piece, its trivial and nontrivial bounds
+balanced at ||lambda|| about R sqrt(n) with
+R = n^{1/(2(D+1))} — the small weights cost
+b_n R^{D-1} / sqrt(n), the large weights cost b_n R^{-2},
+and the two meet at the stated exponent. Against the
+growth of b_n (1.2.356) it is this power saving that
+makes the dimension inequality of 1.2.344 strict for all
+large n. A discrepancy inside the paper's own text is
+filed at 42.2.2 as Q133: the restatement of this theorem
+in the paper's section 4.1 prints the exponent
+-1/(2(D+1)); the statement in section 1, the summary,
+and both computations of the balance give -1/(D+1), and
+the concept is filed at the proved exponent.
+Source: Paper 025. NEW in Paper 025.

@@ -1,0 +1,39 @@
+# 1.3.382 — association
+
+A random vector is ASSOCIATED when
+every two
+coordinatewise-nondecreasing
+readouts of it covary
+nonnegatively: Cov(h_1(X), h_2(X))
+≥ 0 for all nondecreasing h_1, h_2
+with the covariances defined
+(Esary, Proschan and Walkup,
+1967). A random field is
+associated when every finite
+vector of its values is.
+Association is positive dependence
+of the monotone kind: large values
+come together, small values come
+together, and no monotone readout
+can be made to move against
+another. It implies positive
+quadrant dependence, P{X ≤ x, Y ≤
+y} ≥ P{X ≤ x} P{Y ≤ y} — the name
+the literature also gives the FKG
+inequalities in this setting — and
+it is preserved under
+coordinatewise-nondecreasing maps
+and under convergence in
+distribution. Builds on: a random
+variable, a covariance, and
+monotonicity — ordinary words.
+Paper 101 spends the definition
+entire: its Airy_1 process is
+associated (1.2.1099), reached by
+a transfer that uses the
+preservation under limits as a
+working step (1.2.1100), and the
+whole of its limit theory is
+bought with that one property
+through Newman's inequality
+(1.2.1101).

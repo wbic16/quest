@@ -1,0 +1,17 @@
+
+
+Foundation: lossless compression To compress
+a text is to write it in fewer bits; the
+compression is lossless when a decoder,
+given only the compressed form and the
+decoding machinery, rebuilds the original
+exactly, byte for byte. Lossy compression
+buys smaller size by giving up exactness;
+nothing in this chapter is lossy. A
+compressor's size is honestly counted only
+with its decoder beside it: the pair —
+compressed text plus everything needed to
+undo it — is the artifact whose size is the
+score (1.2.448). Builds on: the token
+(1.3.36), and the everyday notions of text
+and counting. Source: Paper 031.

@@ -1,0 +1,19 @@
+Concept: token-efficient reasoning
+(emergent response shortening). Paper
+047's inference-side finding: policies
+trained with trajectory-level credit
+(1.2.637) converge to substantially
+shorter responses than terminal-only
+training under a reward that scores
+only final-answer correctness, with no
+brevity term anywhere — the shortening
+is a downstream effect of aligning the
+intermediate loops with the outcome,
+which removes the late-stage correction
+and redundant verification that pad
+terminal-only policies' outputs. The
+effect is measured in training time
+(about a tenth saved) and explained by
+the optimal-length theorem (1.2.642).
+Builds on 1.2.637. Source: Paper 047,
+Sections 5.1.2 and 6.1.

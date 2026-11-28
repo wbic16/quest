@@ -1,0 +1,28 @@
+# 1.2.785 — the truncated loss window
+
+The training device of Yang et al.
+(Paper 060, Equation 1): with b the
+training loop count and T the window,
+the loss is charged only on the last
+T iterates — t from b0 = max(b - T, 0)
+to b — averaged over all prompt
+prefixes; the loop's early wandering
+is free, only its arrival is graded.
+Two pressures set the pair: b must be
+large enough that the loop learns to
+settle rather than to stop (1.2.786),
+and T trades memory — the window is
+what backpropagation must hold —
+against stability, a too-large window
+destabilizing training without
+regularization. The device is
+borrowed from truncated
+backpropagation through time, and the
+paper's practice pairs it with
+b-scheduling: b grows over the course
+of training and the window slides
+from [1, T] to [b - T, b], a schedule
+the paper declines to call a
+curriculum, since its early window is
+the harder one to fit. (Paper 060,
+Chapter 78.)

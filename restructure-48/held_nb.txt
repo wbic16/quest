@@ -1,0 +1,94 @@
+===== 1.1.1/1.1.1/1.2.498 =====
+Concept: Lie algebra homology H_i(u, pi) of
+the unipotent radical — the object of Paper
+036. For a Lie algebra h and an h-module V,
+the Chevalley-Eilenberg chain complex C.(h,
+V) = wedge^. h tensor V and its homology
+H_i(h, V); dually the cochain complex and
+cohomology H^i(h, V), carrying quotient
+topologies when V is topological. In Paper
+036 the algebra is u, the nilradical of the
+parabolic (1.2.497), and the modules are pi
+and pi_K: the homology is the quantity the
+comparison (1.2.495) identifies across the
+algebraic/analytic divide, and its closed-
+differential, Casselman-Wallach character is
+part of what the theorem buys.
+Source: Paper 036. NEW in Paper 036.
+
+
+===== 1.1.1/1.1.1/1.2.985 =====
+# 1.2.985 — The four canonical globalizations
+
+The theory's frame (Theorem 1.5,
+summarizing Casselman, Wallach and
+Schmid). Let V_K be an irreducible
+admissible Harish-Chandra module. It
+carries four canonical completions,
+nested: the analytic or minimal
+globalization V^omega, the smooth
+globalization V^infty, a Hilbert space
+globalization V, the distribution
+globalization V^-infty, and the
+hyperfunction or maximal globalization
+V^-omega, each depending only on the
+infinitesimal equivalence class of
+V_K, never on the Hilbert space chosen
+to build it. The chain's engine is the
+theorem's last clause: an invariant
+Hermitian form on V_K extends uniquely
+to continuous forms on V^omega and on
+V^infty, and — unless V_K is
+finite-dimensional — admits no
+continuous extension to V^-infty or to
+V^-omega. Which globalization a
+representation is realized on is
+therefore not a bookkeeping choice:
+the forms the unitarity problem
+(1.2.986) asks for live at the chain's
+small end, and the work's whole
+apparatus is built to construct
+representations at the ends where
+forms can and cannot reach. The
+assertions about forms are proved as
+Theorem 9.16 (1.2.996). (Paper 088,
+Chapter 106.)
+
+
+===== 1.1.1/1.1.1/1.2.987 =====
+# 1.2.987 — Casselman-Wallach norm canonicity
+
+The technical heart of the
+globalization theory (Theorem 4.17). A
+Hilbert space globalization X of a
+Harish-Chandra module determines, for
+each K-type mu, a norm on the
+mu-isotypic part, and the family of
+these norms (4.16) measures the growth
+of K-finite vectors; the smooth and
+analytic vectors are then cut out by
+growth conditions against the family.
+The theorem: the family is canonical
+up to polynomial factors in |mu| — the
+dimension-weighted size of the K-type
+— so any two Hilbert globalizations
+give the same smooth globalization and
+the same analytic vectors, and the
+comparison (4.16)(f) between a
+vector's Hilbert norm and its isotypic
+norms is a theorem about the module,
+not about the choice. It is this
+canonicity that makes the four
+globalizations of 1.2.985 canonical
+rather than constructed, and it is
+what the sequence-space descriptions
+of 1.2.988 silently spend: rapidly or
+exponentially decreasing is
+well-defined only because the
+measuring norms are. The result is
+Casselman's and Wallach's; the work
+states it as the load-bearing fact of
+its Section 4. (Paper 088, Chapter
+106.)
+
+

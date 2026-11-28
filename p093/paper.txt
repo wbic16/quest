@@ -1,0 +1,1215 @@
+                                         FRÉCHET COMPLETIONS OF MODERATE GROWTH
+                                              OLD AND (SOMEWHAT) NEW RESULTS
+arXiv:1403.3658v2 [math.RT] 8 Aug 2014
+
+
+
+
+                                                                     NOLAN R. WALLACH
+
+
+
+
+                                                Abstract. This article has two objectives. The first is to give a
+                                                guide to the proof of the (so-called) Casselman-Wallach theorem
+                                                as it appears in Real Reductive Groups II. The emphasis will be on
+                                                one aspect of the original proof that leads to the new result in this
+                                                paper which is the second objective. We show how a theorem of van
+                                                der Noort combined with a clarification of the original argument in
+                                                my book lead to a theorem with parameters (an alternative is one
+                                                announced by Berstein and Krötz). This result gives a new proof
+                                                of the meromorphic continulation of the smooth Eisenstein series.
+                                            Dedicated to David Vogan in honor of his 60th birthday. His deep con-
+                                         tributions to the algebraic aspects of representation theory helped me to
+                                         realize that I am an analyst.
+
+                                                                      1. Introduction.
+                                            In the past three years there has been new activity related to what
+                                         has come to be called the Casselman-Wallach Theorem (CW Theorem)
+                                         notably in the thesis of Vincent van der Noort [vdN] and the paper of
+                                         Bernstein and Krötz [BK]. These works are concerned with the prob-
+                                         lem of inserting dependence on parameters in our theory of Fréchet
+                                         completions of moderate growth. In [vdN] there is a development of
+                                         the theory of admissible (g, K)–modules depending on parameters with
+                                         a goal of finding criteria that imply that these families are imbeddable
+                                         in families of smooth Fréchet completions. In [BK] another stated goal
+                                         is to give a more elementary proof of the CW Theorem. The complica-
+                                         tions in “the” original proof in part, stem from the fact that there is no
+                                         joint proof by Casselman and me of the theorem. Casselman’s proof
+                                         (appearing in [C]) and the proof of [BK] apply only to linear groups.
+                                         My version, which can only be found in my second volume on real re-
+                                         ductive groups ([RRGII]), proves the theorem in the context of the class
+                                         of reductive groups that appear in my book with Borel ([BW]) .It had
+                                         been my hope to include in this paper a proof of the theorem for general
+                                         semi-simple groups with a finite number of connected components (i.e.
+                                         allow infinite center for the identity component) but time constraints
+                                                                                 1
+2                          NOLAN R. WALLACH
+
+made it impossible for me to complete the foundational work necessary.
+The version in this paper implies the theorem for the case of connected
+semi-simple Lie groups with finite center (e.g. the metaplectic group or
+the metalinear group). Except for the greater generality of my version
+the proof in [C] and that in [RRGII] are essentially the same (and is
+basically the same as that of [BK], except for the handling of spherical
+representations). In hindsight I must admit that Casselman’s article
+is more carefully written than my development (however, his version
+also has typos). Beyond its obvious defects in exposition my argument
+can be deemed complicated or at least “non-elementary” because it re-
+lies on results that are necessary in other contexts in the study of real
+reductive groups. These results include, the asymptotic expansions of
+generalized matrix coefficients of admissible representations, the theory
+of intertwining operators developed by Vogen and me ([VW]) and the
+Langlands quotient theorem. In each case the results are easily stated
+but their use in a proof can certainly allow one to say that a proof
+that doesn’t use these results is more elementary (however [BK] uses
+the Langlands quotient theorem). It is definitely not true that more
+elementary implies easier to understand (compare Hadamard’s proof of
+the prime number theorem to Selberg’s “elementary proof”).
+   This paper is, for the most part, an attempt to explain my proof of
+the theorem with some simplifications and (we hope) clarifications. It
+emphasizes the places where it differs from that in [C] which can be
+seen most clearly in the construction of the minimal completion. This
+result is given in here detail with several simplifications. Also in the
+appendix to the construction, there are a few results on C ∞ vectors
+that I couldn’t find in the literature. The last section of this paper will
+show that the beautiful theory of of van der Noort combined with an
+extended version of the argument in subsection 4.3 allows us to add
+dependence on parameters. In particular we show that the C ∞ Eisen-
+stein series has a meromorphic continuation from the tube in which it
+is initially defined. Another reason for an extended explanation of a 20
+year old result is that the unique reference for the general result is in
+a book that is out of print.
+
+                      2. A litany of notation
+   We purpose of this section is to set up the standard notation. Let GC
+be a reductive algebraic group defined over R and let GR be its group
+of real points. Then a real reductive group in the sense of [BW] is a
+finite covering group of an open subgroup of GR . This can be described
+in elementary terms (as in [RRGI]) as follows: Let GR be a subgroup of
+                        FRÉCHET COMPLETIONS                           3
+
+GL(n, R) that is the locus of zeros of polynomial functions on Mn (R)
+and is invariant under matrix transpose. Then G is a finite covering of
+an open subgroup of Go ⊂ GR (for a proof that these notions are the
+same see e.g. [W]).
+   It is convenient to assume that G is given by the more elementary
+definition. We make that assumption. So KR = GR ∩ O(n) is a maxi-
+mal compact subgroup. If p : G → Go is the covering homomorphism
+(Go ⊂ GR open) and if Ko = KR ∩Go then K = p−1 (KR ∩Go ) is a max-
+imal compact subgroup of G. We also fix an Iwasawa decomposition
+GR = KR AR NR (AR a maximal abelian subgroup consisting of positive
+definite self adjoint elements and NR a maximal unipotent subgroup)
+so Go = Ko AR NR is an Iwasawa decomposition of Go and if A and N
+are the identity components of p−1 (AR ) and p−1 (NR ) respectively then
+KAN is an Iwasawa decomposition of G. Let M denote the centralizer
+of A in K then MAN is a minimal parabolic subgroup of G. As usual,
+we will call a parabolic subgroup of G containing MAN a standard
+parabolic subgroup.
+   We will write kgk for the Hilbert-Schmidt norm of
+                                        
+                           p(g)    0
+                 r(g) =                    ∈ GL(2n, R)
+                            0 p(g −1 )T
+for g ∈ G. Then k...k is a right and left K–invariant norm on G (in
+the sense of [RRGI]). Recall that a norm is a function on G, g 7→ kgk,
+such that if S ⊂ R is compact then {g ∈ G| kgk ∈ S} is compact and
+kxyk ≤ kxk kyk , x, y ∈ G. We also recall that if k...k is a norm on G
+and if (π, H) is a strongly continuous Banach representation of G then
+there exist constants C and r such that kgkH ≤ C kgkr (see [RRGI]
+2.A.2.2)
+   We use the standard notation g for the complexified Lie algebra of G
+(thought of as left invariant complex vector fields on G), U(g) for the
+universal enveloping algebra (left invariant differential operators) and
+Z(g) for the center of U(g) (thought of as bi–invariant differential op-
+erators). We define the form B(X, Y ) = trXY on Lie(G) = Lie(GR ).
+Then B is non-degenerate and negative definite on Lie(K). We set C
+(resp. CK ) equal to the Casimir operator on G (resp. K) corresponding
+to B.
+   As usual, a (g, K)–module is a module V for g that is also a K
+module with the following compatibility properties
+   1. Set Wv = SpanC (Kv) then dim Wv < ∞ the action of K on Wv is
+smooth and the action of Lie(K) ⊂ g on Wv is the same as its action
+as a real subalgebra of g.
+   2. if k ∈ K, X ∈ g and v ∈ V then kXv = (Ad(k)X) kv.
+4                          NOLAN R. WALLACH
+
+   We say that a (g, K)–module is finitely generated if it is finitely
+generated as a U(g)–module.
+   We denote by H(g, K) the category of (g, K)–modules that are ad-
+missible (if W is a finite dimensional K–module then dim HomK (W, V ) <
+∞ with morphisms the g and K module homomorphisms) and finitely
+generated.
+   If V is a (g, K)–module and if γ is an equivalence class of irreducible
+representations of K (that is, an element of K) b then we chose a repre-
+                                                    P
+sentative, Vγ , for this class and denote by V (γ) = T Vγ the sum over
+all T ∈ HomK (Vγ , V ). That is, V (γ) is the γ–isotypic component of
+V.
+   A smooth Fréchet module, (π, V ) for G is a homomorphism, π, of G
+to the continuous invertible operators on a Fréchet space V such that
+the map
+                              G×V →V
+given by
+                              g, v 7→ π(g)v
+is of class C ∞ in G and jointly continuous. If we have a smooth Fréchet
+module (π, V ) then we can differentiate to get a g–module structure
+on V . We use the notation VK for the space of all v ∈ V such that
+dim SpanC (π(K)v) < ∞. Then VK is a (g, K) module. If VK is admis-
+sible or finitely generated then we say that V is admissible or finitely
+generated.
+   If V is a smooth Fréchet module then we say that V is of moderate
+growth if for every λ, a continuous seminorm on V , there exists µ a
+continuous semi-norm on V and r real such that
+                  λ(π(g)v) ≤ kgkr µ(v), g ∈ G, v ∈ V.
+   We denote by HF mod (G) the category of all smooth admissible finitely
+generated Fréchet G–modules of moderate growth with morphisms con-
+tinuous intertwiners with images that are direct summands (in the cat-
+egory of Fréchet spaces).
+   We now recall the definition of a parabolically induced representa-
+tion. We will give details since we will be using the construction in the
+last section of this article. In the first sections we will only need the
+concept for P and for induction from finite dimensional representations.
+Let Q be a standard parabolic subgroup of G and let (σ, W ) be a Hilbert
+representation of Q on the Hilbert space (W, (..., ...)) that is unitary as
+a representation of K ∩ Q. We define IndK     Q∩K (W ) to be the space of
+functions f : K → W such that f (mk) = σ(m)f (k), m ∈ K ∩Q, k ∈ K
+                          FRÉCHET COMPLETIONS                              5
+
+and such that k 7→ kf (k)k is in L2 (K). We set for f, h ∈ IndK
+                                                              K∩Q (W )
+                               Z
+                      hf, hi =    (f (k), h(k))dk.
+                                   K
+
+thus yielding a Hilbert space structure on IndK     K∩Q (W ). We define π(k)
+for k ∈ K to be the right regular action that is π(k)f (x) = f (xk), x,
+k ∈ K this yields a unitary representation of K. If f ∈ IndK          K∩Q (W )
+and q, q ∈ Q, k, k ∈ K then it is easily seen that if qk = q ′ k ′ then
+          ′            ′
+
+σ(q)f (k) = σ(q ′ )f (k ′ ). Since G = QK we can define fσ (g) = σ(q)f (k)
+for qk = g and q ∈ Q and k ∈ K. We define the Hilbert representation
+IndG                                                     K
+     Q∩K (σ) to have underlying Hilbert space IndK∩Q (W ) and the ac-
+tion of G given by (πσ (g)f )(x) = fσ (xg) for g ∈ G and x ∈ K. This de-
+fines a Hilbert representation of G, IndG    Q (σ). If the representation, W ,
+of Q is finite dimensional then the space of C ∞ vectors of IndG    Q (σ) with
+                             ∞                   K
+respect to G are the C functions in IndK∩Q (W ) with the topology
+defined by the seminorms, pl (f ) = (I + CK )l f . Let Q = MQ AQ NQ
+be a standard Langlands decomposition of Q (c.f. [RRGI]). If (σ, W )
+is an admissible representation of MQ , ν ∈ (Lie(AQ ))∗C then we set
+σν (man) = aν+ρQ σ(m) for m ∈ MQ , a ∈ AQ , n ∈ NQ here aµ = eµ(log(a))
+and ρQ (h) = 21 tr(adh)|Lie6(NQ ) . We will use the notation IQ,σ,ν for
+IndG           ∞             G
+     Q (σν ), IQ,σ,ν for IndQ (σν )
+                                    ∞
+                                      and VQ,σ,ν for IndG       ∞
+                                                         Q (σν )K .
+                                                         ′
+   If V is a topological vector space over C then V denotes the contin-
+uous elements of , V ∗ , the full dual space of V .
+
+             3. The theorem and some applications
+  The theorem referenced as the Casselman–Wallach theorem is
+Theorem 1. The functor V → VK from HF mod (G) to H(g, K) is an
+equivalence of categories.
+  In this section we will give some implications. We will sketch the
+proof in [RRGII] in the next section. First, since there is an inverse
+functor we see that if V is an admissible finitely generated (g, K) mod-
+ule then there exists a smooth Fréchet module of moderate growth,
+W , such that WK is isomorphic with V . This existence is a direct
+implication of Casselman’s theorem since Banach representations have
+moderate growth and Casselman has shown that there is a Hilbert
+representation of G (π, H) such that the smooth K–finite vectors of
+H yield a (g, K)–module isomorphic with V . However, our theorem
+says something much stronger: W is unique up to isomorphism in the
+category HF mod (G).
+6                        NOLAN R. WALLACH
+
+  The above says that if V ∈ H(g, K) and (π, H) is a Banach repre-
+sentation of G such that (H ∞ )K is isomorphic with V then although
+there are many different representations in the Banach category with
+this property there is only one object up to isomorphism in HF mod (G)
+whose K–finite vectors yield a module isomorphic with V .
+  The most important implication is just the expansion of what an
+equivalence of categories means for the two categories in the theorem.
+Let V, W be admissible finitely generated (g, K) modules and let T :
+V → W be a morphism. Let V and W be any elements of HF mod (G)
+such that V K and W K are respectively isomorphic with V and W then
+the induced map L : V K → W K extends to a continuous G intertwining
+operator from V to W with closed image that is a direct summand of
+W . Thus the theorem turns analysis into algebra. We will now give
+several applications. We denote by V an element of HF mod (G) with
+V K = V . We will call V a completion of V in HF mod (G) and note
+that it is unique up to isomorphism.
+
+3.1. Continuous functionals and automorphic forms. In this sub-
+section we give an application to automorphic forms. We first describe
+                                                                ′
+an implication of the proof in [RRGII] which characterizes V |V for
+V ∈ H(g, K).
+  Define Amod (G) to be the space of all C ∞ functions f : G → C
+satisfying the following three conditions
+  1. There exists d > 0 and for each x ∈ U(g), Cx > 0 such that
+|xf (g)| ≤ Cx kgkd .
+  2. dim Z(g)f < ∞.
+  3. f is right K–finite.
+Theorem 2. Let V ∈ H(g, K) and λ ∈ V ∗ = HomC (V, C) and let V be
+its completion in HF mod (G) then λ extends to a continuous functional
+on V if and only if for each v ∈ V there exists fλ,v ∈ Amod (G) such
+that xfλ,v (k) = λ(kxv) for all k ∈ K and x ∈ U(g).
+   We will come back to this theorem in the next section.
+   We recall that f ∈ C ∞ (G) is an automorphic form on G with re-
+spect to a discrete subgroup of finite covolume, Γ, if f ∈ Amod (G) and
+f (γg) = f (g) for γ ∈ Γ. We denote the space of automorphic forms on
+Γ\G by Amod (Γ\G).
+   We now apply the theorem to automorphic forms. Let for f ∈
+Amod (Γ\G) the space W be the span of the right translates of f under
+K and let V = U(g)W . Then V ∈ H(g, K). Let δ(h) = h(e) (e the
+identity element of G). We note that if x ∈ U(g) and k ∈ K then
+                           FRÉCHET COMPLETIONS                          7
+
+δ(kxf ) = xf (k). Theorem implies 2 that δ extends to V . This proves
+that f (g) = λ(gv) for v ∈ V and
+                       ′             ′
+                λ ∈ (V )Γ = {µ ∈ V |µ ◦ γ = µ, γ ∈ Γ}.
+
+   For example, this implies that the analytically continued Eisenstein
+series initially shown to exist for K–finite elements of an induced repre-
+sentations from cuspidal parabolic subgroups extend to the C ∞ vectors
+of these representations. At the end of the paper we will look at the
+implications to the meromorphic continuation of C ∞ –Eisenstein series.
+
+3.2. C ∞ Helgason conjecture and related results. Let G be con-
+nected with compact center and let P = MAN be a standard minimal
+parabolic subgroup with given Langlands decomposition. Here M ⊂ K
+is compact, A is the identity component of a maximal split torus over
+R and N is the unipotent radical. We say that an irreducible repre-
+sentation of K, (τ, Vτ ), is small if τ|M is irreducible. Clearly a one
+dimensional representation is small (e.g. the trivial representation).
+There are more interesting representations that are small. For exam-
+ple the spin representation of Spin(2n + 1) (thought of as K for for the
+two–fold cover of SL(2n + 1, R)) or either half spin representation of
+Spin(2n) (thought of as K for the two fold cover of SL(2n, R)).
+   We first describe a general Poisson “integral representation” for ele-
+ments of Amod (G). If (σ, H) is a finite dimensional representation of P
+         ∞
+we set IP,σ equal to the representation C ∞ –induced of G from σ on P .
+That is the Fréchet space of C ∞ vectors of IndG P (σ) as in section 2.
+
+Theorem 3. Let f ∈ Amod (G) then there exists a finite dimensional
+                                                               ∞ ′
+representation, σ, of P , a continuous linear functional λ ∈ IP,σ   and
+      ∞
+         
+h ∈ IP,σ K such that f (g) = λ(πP,σ (g)h) = f (g) for all g ∈ G.
+
+   For a proof see [RRGII,Theorem 11.9.2]
+   Now suppose that (τ, Hτ ) is a small K–type. Let σ = τ|M . Let
+  ∞
+IP,σ.ν and VP,σ.ν be as in Section 2. Then Frobenius reciprocity implies
+                        ∞
+that dim HomK (Hτ , IP,σ.ν  ) = 1. This implies there is a homomorphism
+             K
+γτ,ν : U(g) → C such that πP.σ,ν (x)f = γτ,ν (x)f for all f in the τ
+                          ∞
+isotypic component of IP,σ.ν  and all x ∈ U(g)K . One checks easily that
+γτ,ν (x) is polynomial in ν. Furthermore since σ = τ|M we see that
+if k ∈ NK (M) (normalizer of M in K) the representation σ k (m) =
+σ(k −1 mk) = τ (k)−1 σ(m)τ (k) this implies that γτ,ν = γτ,sν for s ∈
+W (A) = NK (A)/M. The analogue in this context of the C ∞ –Helgason
+conjecture is
+8                          NOLAN R. WALLACH
+
+Theorem 4. Let f ∈ Amod (G)(τ ) be such that xf = γτ,ν (x)f for
+x ∈ U(g)K then if VP,σ.ν = U(g)VP,σ.ν (τ ) there exists λ ∈ (IP,σ.ν
+                                                              ∞
+                                                                    )′ and
+u ∈ IP,σ.ν (τ ) such that f (g) = λ(πP.σ,ν (g)u) for g ∈ G.
+   We note that if τ is the trivial representation then Kostant [K] has
+shown that the condition of the theorem is satisfied for Re ν in the
+closed positive Weyl chamber. So Theorem 4 implies the distribution
+version of the Helgason Conjecture due to [OS]. We note that using the
+                                    ∞
+fact that the analytic vectors of IP,σ.ν are the real analytic elements of
+IP,σ.ν we see that the distributional version of the conjecture implies the
+hyperfunction version that is the same assertion (the original Helgason
+conjecture) but with f ∈ C ∞ (G) satisfying only the K–condition and
+xf = γτ,ν (x)f for x ∈ U(g)K and λ in the continuous dual of the
+analytically induced representation.
+   In his work on split groups over R, Seung Lee [Le] has shown that
+if τ is small, dim Vτ > 1 and G is split over R and simply laced then
+the analogue of Kostant’s result is true and so the above theorem com-
+pletely describes Amod (G)(τ ), In the non-simply laced case there are
+some exceptions see [Le] for a complete discussion.
+
+                4. The main aspects of our proof
+   We divide the proof into the construction of a left exact functor
+(maximal globalization) and a right exact functor (minimal globaliza-
+tion) from H(g, K) to HFmod (G) and then prove that the two functors
+are equivalent. The theorems involved in the proof of the left exact
+functor will only be sketched. This is the most complicated part of our
+proof. It is the argument proving the existence of the right exact func-
+tor that will be given in detail since it plays a role in the extension of
+the theorem in the last section of this paper and also since the original
+version in [RRGII] was rather convoluted and had some misprints in
+unfortunate places.
+
+4.1. Step one: A left exact functor. The first step is to construct
+what will be an inverse functor to the K–finite functor. Let P = MAN
+be a minimal parabolic subgroup of G (as in section 2). Let n = Lie(N)
+and let V ∈ H(g, K). We first sketch the proof of
+Theorem 5. Let V ∈ H(g, K). Then there exists an object V ∈
+HF mod (G) such that
+  1. V K is isomorphic with V .
+  2. If W ∈ H(g, K) and T : W → V is a (g, K)–homomorphism
+and if X ∈ HFmod (G) is such that XK is isomorphic with W then
+                         FRÉCHET COMPLETIONS                             9
+
+there exists a HF mod (G)–morphism S : X → V in such that S(XK ) =
+T (W ).
+  Using standard methods, one can reduce the proof to the groups G
+that are connected and simple with finite center. It is for these groups
+we will sketch the proof . We consider the simply connected (complex)
+Lie group with Lie algebra g, GC and the connected subgroup, GR , cor-
+responding to Lie(G). Then we may assume that G is a finite covering
+group of GR . Let Z denote that kernel of the covering homomorphism.
+By our assumption Z is a finite abelian group. The first step in the
+argument is to prove (see [RRGII,11.8.2)
+Theorem 6. If χ ∈ Zb then there exists τ an irreducible representation
+of K such that τ|M is irreducible and τ|Z = χI .
+   A complete classification of representations of K whose restriction
+to M is irreducible was given in Seung Lee’s thesis [Le]. If (σ, V ) is an
+finite dimensional representation of P then we denote by IndG P (σ)
+                                                                    ∞
+                                                                       the
+                                                             ∞
+smoothly induced representation from P to G that is, the C vectors of
+IndG                                        G    ∞
+     P (σ) (defined in Section 2) and by IndP (σ)K the K–finite induced
+representation of P to G. If µ is a finite dimensional unitary repre-
+sentation of M and if ν ∈ a∗C then IP,µ,ν
+                                        ∞
+                                            and VP,σ,ν are as in section
+2.
+   An application of the above theorem is (see [RRGII],Lemma 11.4.5).
+Lemma 7. Let (σ, V ) be an irreducible finite dimensional representa-
+tion of P such that σ|Z = χI. Let τ be a small representation of K
+with τ (z) = χ(z)I and set µ = τ|M . Then there exist finite dimensional
+G–representations F1 , ..., Fr and ν1 , ..., νr ∈ a∗C such that IndG
+                                                                   P (σ)K is
+equivalent to a quotient of ⊕VP,µ,νi ⊗ Fi .
+  Using Casselman’s imbedding theorem and the Artin-Rees Lemma
+we see that if V ∈ H(g, K) then dim V /nk V < ∞ and ∩k nk V = {0}.
+We note that we have natural morphisms
+                             Tk
+                         V   → IndG      k   ∞
+                                  P (V /n V )K
+and an that there exists ko such that Tk is injective for all k ≥ ko .
+We will take ko to be the minimal choice. Using this and the theory
+of intertwining operators we prove: If V ∈ H(g, K) and if W is any
+element of Fmod (G) such that WK is isomorphic with V then the map
+Tk extends to a homomorphism of W into IndK             k   ∞
+                                                 P (V /n V ) . Using this
+we take V to be the closure of Tko (V ) in IndK       k   ∞
+                                              P (V /n V ) . We then use
+the theory of asymptotic expansions of elements of Amod (G) restricted
+to MA, the above lemma and the result in [VW] to prove what we
+10                         NOLAN R. WALLACH
+
+call the automatic continuity theorem [RRGII, Theorem 11.4.1]. This
+result is complicated and we will content ourself to just giving the
+reference to it and the following implication.
+Theorem 8. Let V ∈ HF mod (G). If F is a finite dimensional repre-
+sentation of P and if T : VK → IndG     ∞
+                                  P (F )K is a morphism in H(g, K)
+then T extends to a morphism V → IndP (F )∞ .
+                                       G
+
+
+     This result implies
+Corollary 9. If V, W ∈ H(g, K) and if T : W → V is an injec-
+tive morphism then the closure of W in V is isomorphic with W in
+HF mod (G).
+   This easily implies 2. in Theorem 5
+   This completes the sketch of the existence of the maximal completion
+in Fmod (G).
+   We note that for any V ∈ H(g, K), there exists a Hilbert completion
+of V , H such that the K–C ∞ vectors of H are the same as the G–C ∞
+vectors and H ∞ = V . This implies that V → V defines a left exact
+faithful functor from H(g, K) to HF mod (G).
+4.2. Step two: A right exact functor. The next step is the dual
+assertion: the existence of a minimal completion.
+Theorem 10. Let V ∈ H(g, K) then there exists an object V ∈
+HF mod (G) such that V K is isomorphic with V and if W ∈ HF mod (G)
+and T : WK → V K is a surjective morphism then T extends to contin-
+uous surjection of W onto V .
+   We note that there is up to isomorphism only one object in HF mod (G)
+with the property above enjoyed by V . Also V → V is a right exact
+functor from H(g, K) to the category HF mod (G). The CW Theorem
+will therefore be proved if we can show that V and V are isomorphic
+in HF mod (G). If this condition is satisfied for V then we say that V is
+good (obviously, we want to prove that all admissible finitely generated
+(g, K) modules are good). We now devote a subsection to the proof of
+this theorem.
+4.3. The proof of Theorem 10. If V ∈ H(g, K) we denote by Vb its
+conjugate dual module. That is, Vb ∈ H(g, K) consists of all of the real
+linear functionals, λ, on V satisfying
+     1. λ(zv) = z̄λ(v) for z ∈ C.
+     2. Set kλ = λ ◦ k −1 then dim SpanC Kλ < ∞.
+                          FRÉCHET COMPLETIONS                             11
+
+   The action of g on Vb is given by Xλ = −λ ◦ X for λ ∈ Vb , X ∈ g.
+   Vb is clearly a vector space over C. If (π, H) is a Hilbert represen-
+tation of G then we define the conjugate dual representation to (π, H)
+to be (π̂, H) with π̂(g) = π(g −1)∗ . Obviously, if π is unitary π̂ = π. If
+(π, H) is a Hilbert representation of G then we denote by (π, H ∞ ) the
+G–C ∞ vectors and by (π, H ∞K ) the K − C ∞ vectors. We denote the
+C ∞ –vectors of G relative to π
+                              b by H  b ∞.
+   We first relate Theorem 2 to Theorem 10. We note that if V ∈
+HF mod (G) and if λ ∈ V ′ and v ∈ VK then f (g) = λ(gv) defines an
+                                                              ∗
+element of Amod (G). If V ∈ H(g, K) then we denote by Vmod       the space
+               ∗
+of all λ ∈ V such that for each v ∈ V there exists fλ,v ∈ Amod (G)
+such that λ(kxv) = xfλ,v (k) for k ∈ K and x ∈ U(g)(i.e. λ satisfies
+                                         ∗             ′
+the condition in Theorem 2). Thus Vmod     contains Z|V   for any object of
+HF mod (G) such that ZK = V . We start our argument with
+Lemma 11. Let V ∈ H(g, K) then there exists a Hilbert representation
+                          ∞
+of G, (π, H), such that HK  is isomorphic with V , (π, H ∞ ) = (π, H ∞K ),
+(b  b ∞ ) = (b
+ π, H           b ∞K ) and (b
+             π, H              b ∞ ) is isomorphic with (Vb ) .
+                            π, H
+                                                          b ∞K .
+  Note that we may assume that π|K is unitary thus H ∞k = H
+Proof. We note that according to the discussion at the end of subsection
+4.1 (and in the notation thereof) (Vb ) is isomorphic with the space of
+C ∞ vectors in the closure of Tk (Vb ) in the induced Hilbert representation
+IndG   b kb                                      ∞
+    P (V /n V ) for an appropriate k. The C         vectors in this represen-
+                     ∞
+tation are the K–C vectors (this is true for any parabolically induced
+representation from a finite dimensional Hilbert representation). We
+note that taking C ∞ vectors defines an exact functor from the category
+of Hilbert representations to the category of smooth Fréchet represen-
+tations. Thus the C ∞ –vectors in the closure of Tk (Vb ) in IndG     b kb
+                                                                   P (V /n V )
+are the K–C ∞ vectors. We take H to be the closure of Tk (Vb ). We
+now observe that the conjugate dual representation of IndG            b kb
+                                                                   P (V /n V )
+                                          \
+is the induced representation IndG         b k b ⊗ δP )with δP the mod-
+                                       P ( V /n V
+
+ular function of P and with underlying Hilbert space IndK             b kb
+                                                                  M (V /n V )
+               ∞                                         ∞
+and the G–C vectors are the same as the K–C . Let h...|...i de-
+note the conjugate linear G–invariant pairing between IndG            b kb
+                                                                   P (V /n V )
+            \
+and IndG     b k b ⊗ δP ) and set Z = H ⊥ relative to h...|...i. Then
+         P ( V /n V
+                                                         \
+as a Hilbert space the conjugate dual of H is IndP ( Vb /nk Vb ⊗ δP )/Z
+                                                       G
+
+. If (π, H) is the corresponding Hilbert representation of G then the
+12                          NOLAN R. WALLACH
+
+underlying object of H(g, K) is isomorphic with V . The assertions of
+the lemma are now clear.                                           
+   The crux of the matter is the following theorem which will be proved
+after we give two implications.
+Theorem 12. Let V ∈ H(g, K) and let (π, H) be a Hilbert represen-
+tation such that V is isomorphic with HK   ∞                    b ∞ ) is
+                                             . Assume that (π̂, H
+as an object in HF mod (G) isomorphic with (Vb ) then denoting (π, H ∞)
+                ′      ∗
+by Z we have Z|V  = Vmod  (see the definition preceding Lemma 11).
+Corollary 13. If X, Y ∈ HF mod (G) are such that XK is isomorphic
+              ′
+with YK and X|X K
+                  = (XK )∗mod , Y|X
+                                  ′
+                                    K
+                                      = (YK )∗mod then X is isomorphic
+with Y in HF mod (G).
+Proof. We will use a theorem of Banach which we now recall. Assume
+that Z and W are Fréchet spaces and let u : Z → W be a continuous
+linear map. Set uT (λ) = λ ◦ u for λ ∈ W ′ so uT : W ′ → Z ′ . Then the
+theorem says that u is surjective if uT is injective and the image of uT
+is weakly closed in Z ′ (see Treves [T,3.7.2]). We will identify XK and
+YK and call them both V . Theorem 5 implies that the identity map
+V → V induces continuous morphisms A : X → V and B : Y → V .
+Let Z = A(X) ∩ B(Y ) with topology given by the seminorms for both
+X and Y . Then Z is complete, G–invariant and hence an element of
+HF mod (G) and ZK = V . There are two morphisms α : Z → X and
+                                    ′       ′
+β : Z → Y in HF mod (G). Now Z|V       ⊃ X|V   = Y|V′ = Vmod
+                                                          ∗       ′
+                                                              ⊃ Z|V thus
+  T       T
+α and β are bijective. Hence, α and β are surjective by Banach’s
+theorem. This implies X = Y (under our identification of K–finite
+vectors).                                                              
+  We note that Lemma 11 combined with the above theorem implies
+that if V ∈ H(g, K) then there is up to isomorphism exactly one Z ∈
+                                             ′
+HF mod (G) with ZK isomorphic with V and Z|Z   K
+                                                 = (ZK )∗mod . We will
+choose one such Z and denote it V . Then V → V defines a functor
+from H(g, K) to HF mod (G). We will show that it has the property
+described in Theorem 10 after we prove Theorem 12.
+
+   The idea of the proof of Theorem 12 is to show that if λ ∈ (HK )∗mod
+then there exists a Hilbert representation of G, (π1 , H1 ) such that
+(H1 )K = Vb , so (πb1 , H1 )K is isomorphic with V, under the isomor-
+phism T , and there exists an element u ∈ H1 so that hT v, ui = λ(v)
+for v in V here h..., ...i is the inner product on H1 . In other words, there
+is a Hilbert completion of V so that λ is an element of the conjugate
+                                FRÉCHET COMPLETIONS                        13
+
+dual Hilbert representation. We will give a complete proof since we
+will use the technique in last section. We write (..., ...) for the inner
+                                                              ∗
+product on H which we assume is K–invariant. If µ ∈ Vmod         , v ∈ V
+we will use the notation fµ,v for the element f of Amod (G) such that
+xf (k) = µ(kxv) for x ∈ U(g) and k ∈ K.
+  Let v1 , ..., vn be an orthonormal basis of a K and Z(g)–invariant
+subspace of W in V such that V = U(g)W . Fix λ ∈ (HK )∗mod . Let d
+and C be such that for every g ∈ G we have
+  1. kbπ (g)k ≤ C kgkd and
+  2. |fλ,vi (g)| ≤ C kgkd for i = 1, ..., n.
+  We also choose do such that
+                            Z
+                                kgk−do dg < ∞.
+                                      G
+     If v, w ∈ H then we define a new inner product
+                       n Z
+                       X
+              hv, wi =      (vi , π      π(g)v, vi ) kgk−2d−do dg.
+                                  b(g)w)(b
+                          i=1   G
+
+We note that since
+              π(g)w, vi)| ≤ kvi k2 kvk kwk kb
+       b(g)v)(b
+|(vi , π                                    π (g)k2 ≤ C 2 kvi k2 kvk kwk kgk2d
+the above integral converges for all v, w ∈ H and defines a new inner
+product on H that is K–invariant (since kgkk = kgk for g ∈ G and
+k ∈ K). Furthermore, if we set kvk21 = hv, vi for v ∈ H then
+                         kvk1 ≤ C1 kvk        (∗)
+             q R
+with C1 = C n G kgk−do dg. We set H1 equal to the Hilbert space
+completion of H relative to k...k1 . The above inequality implies that
+H imbeds continuously into H1 via the canonical injection (v 7→ v).
+Noting that Vb is dense in H1 we have (H1 )K = Vb .
+  We next observe that if v ∈ H
+                       X n Z
+                    2
+          kbπ (x)vk1 =           π(gx)v, vi )|2 kgk−2d−do dg =
+                               |(b
+                                i=1   G
+
+            n Z
+            X                                 −2d−do
+                        π (g)v, vi )|2 gx−1
+                      |(b                              dg ≤ kxk2d+do kvk1
+            i=1   G
+
+Here we use
+                          kgk = gx−1 x ≤ gx−1 kxk
+so
+                                −2d−do
+                        gx−1              ≤ kgk−2d−do kxk2d+do .
+14                             NOLAN R. WALLACH
+
+This implies that π b(g) on H extends to a strongly continuous repre-
+sentation (π1 , H1) of G. Let X ∈ Lie(G) and t ∈ R× . If v is a C ∞
+vector in H relative to πb then using (*) above we have
+     π1 (exp(tX))v − v             b(exp(tX))v − v
+                                   π
+                          π (X)v =
+                       − db                           π (X)v ≤
+                                                   − db
+              t                 1         t                 1
+                            b(exp(tX))v − v
+                            π
+                   C1                       − db
+                                               π(X)v .
+                                   t
+Thus, dπ1 (X)v = db  π(X)v. So (π1 , H1 ) is a Hilbert completion of Vb .
+Iterating this argument we see that if Z ⊂ H is the space of C ∞ vectors
+            b with the usual Fréchet topology then the imbedding of Z
+relative to π
+into H1 maps it continuously into H1∞ . On the other hand, we have Z
+is isomorphic in HF mod (G) with (Vb ) so Theorem 5 implies that the
+identity map on Vb induces a continuous isomorphism of H1∞ into Z.
+This implies that Z = H1∞ .
+          b let Eγ denote the orthogonal projection to the K–isotypic
+   If γ ∈ K
+component H1 (γ) = Vb (γ) we note that Eγ|H is also the orthogonal
+projection onto H(γ). If µ ∈ V ∗ then denote µ ◦ Eγ by µγ , then there
+is a unique element τ (µγ ) ∈ V (γ) such that
+                            µγ (v) = (v, τ (µγ )), v ∈ V.
+  Note that τ is conjugate linear and we will identify µγ with τ (µγ ) as
+an element of Vb (γ). Let for µ ∈ Vmod
+                                    ∗
+                                       and v ∈ V , fµ,v ∈ Amod (G) be
+as in the beginning of this proof. We note that if µ ∈ V (γ)∗ then
+                                               b(g)−1 τ (µ)).
+               fµ,v (g) = (π(g)v, τ (µ)) = (v, π
+We now return to the element λ in the beginning of the proof. We will
+     the τ and consider λγ to be an element of Vb (γ). We now prove
+drop P
+that   λγ converges in H1 . Observe that 2. above implies that
+                   Z
+                      |fλ,v (g)|2 kgk−2d−do dg < ∞.
+                        G
+We note that if χγ is the character of γ then
+                                  Z
+                fλγ ,v (g) = d(γ)   χγ (k −1 )fλ,v (kg)dk.
+                                        K
+Thus, using fact that kk1 gk2k = kgk for all k1 , k2 ∈ K and g ∈ G, the
+Schur orthogonality relations combined with the convergence of the
+K–Fourier series in L2 (G, kgk−2d−do dg) imply that
+     Z                             XZ
+                       −2d−do
+                   2
+        |fλ,vi (g)| kgk       dg =        |fλγ ,vi (g)|2 kgk−2d−do dg.
+         G                                 b   G
+                                         γ∈K
+                           FRÉCHET COMPLETIONS                               15
+
+Hence
+                    n XZ
+                    X
+              ∞>                      |fλγ ,vi (g)|2 kgk−2d−do dg =
+                    i=1 γ∈K
+                          b       G
+
+              n XZ
+              X
+                                     b(g)−1 λγ )|2 kgk−2d−do dg =
+                              |(vi , π
+              i=1 γ∈K
+                    b     G
+
+              n XZ
+              X                                        −2d−do
+                                     b(g)λγ )|2 g −1
+                              |(vi , π                          dg =
+              i=1 γ∈K
+                    b     G
+
+         n XZ
+         X                                                  X
+                               b(g)λγ )|2 kgk−2d−do dg =
+                        |(vi , π                                  kλγ k21 .
+          i=1 γ∈K
+                b   G
+
+
+Lemma 14. The topology of H1∞ is given by the seminorms
+                           pl (v) = (1 + CK )l v 1 .
+   We will give a proof in the appendix below, there is also a more
+elementary proof in [RRGII] pp. 91-93. In the appendix we prove that
+this is also true for any Hilbert representation for which the Casimir
+operator of G acts by a scalar on the C ∞ –vectors. We now continue
+with the proof of Theorem 12.
+   We note that pl (v) ≤ pl+1 (v) for all v ∈ H1∞ . Since (b π, H ∞) =
+H1∞ , k...k defines a continuous norm on H1∞ . This implies that there
+exists l and B > 0 such that
+                          kvk ≤ B (1 + CK )l v 1 .
+Let µ(γ)I be the action of CK on Vγ . Then the above inequality implies
+that
+                     (1 + µ(γ))−l kλγ k ≤ B kλγ k1 .
+This implies that          X
+                              (1 + µ(γ))−l λγ
+converges in H, to an element u. Thus if v ∈ V then
+                           ((I + CK )l v, u) = λ(v).
+Hence
+                    |λ(v)| ≤ B kuk (1 + Ck )l v .
+Thus λ extends to a continuous functional on (π, H ∞ ). This completes
+the proof of Theorem 12.
+
+  We now complete the proof of Theorem 10. Let S : V → W be a
+surjective morphism in H(g, K) then we have Sb : W
+                                                 c → Vb is an injective
+16                           NOLAN R. WALLACH
+
+
+morphism. Let F = Vb /nko Vb as a P module then Vb is the closure of
+Tko (Vb ) in (π, H ∞ ) where H is the closure of Tko (Vb ) in the Hilbert
+representation IndG                                       b            b
+                      p (F ). For simplicity we replace V with Tko (V ) and
+c with it’s image in Vb . Let H1 (not the same as the one in the proof
+W
+above) be the closure of W  c in H and if π1 is the corresponding action of
+G on H1 then (π1 , H1∞ ) is equivalent with W   c . Now (b π , H) and (πb1 , H1 )
+are Hilbert realizations of V and W respectively. The corresponding
+C ∞ vectors are therefore respectively V and W by Theorem 12. If
+v ∈ H then λv (w) = (v, w) defines an element of the conjugate dual.
+The restriction of λv , v ∈ H to H1 yields a Hilbert representation
+surjection of (bπ , H) to (πb1 , H1 ) taking C ∞ vectors completes the proof.
+4.3.1. Appendix: A proof of Lemma 14. Recall that we have fixed a
+form B on Lie(G) given by B(X, Y ) = tr(XY ). We also note that
+hX, Y i = tr(XY T ) defines an inner product on Lie(G). Let C and CK
+be the Casimir operators of G and K respectivelyP     corresponding to B
+and we set ∆ = C − 2CK . We observe that ∆ =            Xi2 for X1 , ..., Xm
+an orthonormal basis of Lie(G) relative to h..., ...i. As a left invariant
+operator on G, ∆ is an elliptic and bi–invariant under K. Let (π, H)
+be a Hilbert representation of G and set V = (H ∞ )K . Let Z be the
+completion of V relative to the seminorms ql (v) = ∆l v , l = 0, 1, 2, ...
+Then since q0 = k...k, Z can be looked upon as a subspace of H. Also
+H ∞ is the completion of V using the seminorms sx (v) = kxvk with
+x ∈ U(g). Thus Z ⊃ H ∞ .
+Lemma 15. Z = H ∞ . Furthermore, the topology on H ∞ is given by
+the semi-norms ql .
+Proof. We note that the second assertion is a direct consequence of the
+closed graph theorem (c.f. [T]) and the first assertion. We will now
+prove the first assertion. Let v ∈ Z ⊂ H. We must prove that v ∈ H ∞ .
+Let vj ∈ V be a sequence converging to v in the topology of Z. Let
+w ∈ H then for all j
+                      ∆k (π(g)vj , w) = (π(g)∆k vj , w).
+Furthermore, since ql (∆k v) = ql+k (v) and ql (v) ≤ ql+1 (v), we see that
+for fixed k the sequence {∆k vj }j converges to uk in Z.
+   We assert that the function g 7→ (π(g)v, w) is C ∞ . Since w ∈ H
+is arbitrary this would imply that the map g 7→ π(g)v is weakly C ∞ .
+But a weakly C ∞ map of a finite dimensional manifold into a Hilbert
+space is strongly C ∞ (c.f. [S]). This is exactly the statement that v is a
+C ∞ vector. We now prove the assertion. We first show that if we look
+                                   FRÉCHET COMPLETIONS                                              17
+
+upon the continuous function h(g) = (π(g)v, w) as a distribution on G
+(using the Haar measure on G) then in the distribution sense
+                                     ∆k h(g) = (π(g)uk , w).
+Indeed, let f ∈ Cc∞ (G) then
+          Z                       Z
+                    k
+              h(g)∆ f (g)dg = lim   (π(g)vj , w)∆k f (g)dg =
+               G                                 j→∞        G
+           Z                                                      Z
+                     k
+     lim           ∆ (π(g)vj , w)f (g)dg = lim                            (π(g)∆k vj , w)f (g)dg =
+     j→∞       G                                            j→∞       G
+                                     Z
+                                             (π(g)uk , w)f (g)dg
+                                         G
+as asserted. Since ∆ is elliptic, local Sobelev theory (c.f. [F, Chapter
+6]) implies that h ∈ C ∞ (G).                                         
+  We will now assume that V ∈ H(g, K) and give a proof of Lemma
+14. We note that
+                        Xk         
+                    k            j k        j
+                   ∆ =      (−2)     C k−j CK .
+                        j=0
+                                   j
+
+If v ∈ Vb then
+                               n Z
+                               X
+                   kCvk21 =                              π(C)v)|2 kgk−2d−do =
+                                                    b(g)db
+                                             |(vi , π
+                               i=1     G
+
+                         n Z
+                         X
+                                               b(g)v)|2 kgk−2d−do .
+                                   |(dπ(C)vi , π
+                         i=1   G
+                         P                               P
+Now dπ(C)vi =        aji vj hence (dπ(C)vi , π b(g)v) = aji (vj , πb(g)v).Hence
+setting A = maxij {|aij |}
+                               X                         X
+                  b(g)v)| = |
+      |(dπ(C)vi , π                          b(g)v)| ≤ A
+                                   aji (vj , π                    b(g)v)|
+                                                           |(vj , π
+                                             j                                     j
+so                                                                                      !2
+           X                                                      X
+                                                 2           2
+                               b(g)v)| ≤ nA
+                    (dπ(C)vi , π                                                  b(g)v)|
+                                                                           |(vj , π          ≤
+               i                                                      j
+                                                 X
+                                     n2 A2                      b(g)v)|2.
+                                                         |(vi , π
+                                                     i
+Thus
+                                      kCvk1 ≤ nA kvk1 .
+18                         NOLAN R. WALLACH
+
+Set B = nA.Then
+                             k
+                             X     
+                    k              k j       j
+                  ∆ v 1=     (−2)     C k−j CK v          ≤
+                         j=0
+                                   j
+                                                      1
+
+       k
+       X                       Xk        
+             j  k   k−j  j               j k
+           (2)    B     CK v 1 ≤     (2)      B k−j (1 + CK )j v 1
+       j=0
+                j                j=0
+                                           j
+  This completes the proof of Lemma 14.
+  We conclude this appendix with a result about general Hilbert rep-
+resentations.
+Proposition 16. If (π, H) is a Hilbert representation of G such that
+C acts as the scalar c on H ∞ then topology of H ∞ is given by the
+semi-norms pl (v) = (I + CK )l v , l = 0, 1, 2, ...
+Proof. Notice that in the proof of Lemma 15 the assumption of admis-
+sibility is never used. Assume that C acts by c on H ∞ . So if v ∈ H ∞
+                            Xk         
+                     k               j k        j
+                   ∆ v =        (−2)     C k−j CK v ≤
+                            j=0
+                                       j
+
+       k
+       X                        Xk        
+             j  k           j             j k
+           (2)     |c| k−j
+                           CK v ≤     (2)      |c|k−j (1 + CK )j v .
+       j=0
+                j                 j=0
+                                            j
+                                                                       
+
+   We leave it to the reader to prove the analogous result with C sat-
+isfying p(C) = 0 on H ∞ , p(x) ∈ C[x].
+
+4.4. Step 3: All objects in H(g, K) are good. We first give some
+functorial properties of goodness (see for the proofs [RRGII,11.7.2],
+[C,7.16]] Casselman uses the term regular for our good and uses a
+single bar for our double bar completion and vice-versa). Recall that
+good means V and V are isomorphic as elements of HF mod (G).
+Lemma 17. Let V ∈ H(g, K)
+  1. If V is good then Vb is good
+  2. If V is good and if W is a summand of V then W is good.
+  3. If V ∈ H(g, K) and if every irreducible subquotient of V is good
+then V is good.
+     We also have (see [RRGII,11.7.3])
+                        FRÉCHET COMPLETIONS                           19
+
+Lemma 18. Let Q = LQ NQ be a standard parabolic subgroup of G(i.e.
+Q ⊃ P ) with LQ = Q ∩ θ(Q) and NQ the unipotent radical of Q. Then
+if W is a good object in H(Lie(LQ ), K ∩LQ ) and NQ acts locally finitely
+then the corresponding induced (g, K)–module is good.
+  This combined with the proof that square integrable representations
+are good ( [RRGII,11.7.4]) implies that tempered representations are
+good,
+  Finally we defer to Casselman’s much cleaner version of the end game
+([C,Section 9]).which involves the Langlands quotient theorem and a
+deformation argument due to him (you can also see a repetition of the
+argument in [RRGII] in [BK]). So
+Theorem 19. If V ∈ H(g, K) then V is good.
+
+                       5. Adding parameters
+5.1. Some results of van der Noort. Let Ω be an open subset of
+Cn then following [vdN] we will define a holomorphic family of objects
+in H(g, K) in terms of the two conditions below. Before we can give
+the second condition we will need to give a consequence of the first.
+Let V be a (Lie(K) ⊗ C, K)−module and let π : Ω × g → End(V ) be
+such that
+  1. For each z ∈ Ω the operators π(z, X) for X ∈ g define a repre-
+sentation of g compatible with the K–action.
+  Thus we have a map π : Ω × U(g) → End(V ).
+Lemma 20. If W ⊂ U(g) is a finite dimensional subspace and v ∈ V
+then dim SpanC π(Ω, W )v < ∞.
+Proof. We may assume that W is invariant L under Ad(K). Let Z =
+spanC Kv then dim Z < ∞. Let W ⊗ Z =          γ∈S (W ⊗ Z) (γ) be its
+K–isotypic decomposition. Here S is the subset of K  b consisting of
+those γ such that (W ⊗ Z) (γ) 6= {0}. We note that S is finite. Then
+1. implies that
+                                      M
+                    SpanC π(Ω, W )v ⊂     V (γ)
+                                          γ∈S
+
+which is finite dimensional.                                           
+  The second condition (holomorphy) is
+  2. For each W ⊂ U(g), L ⊂ V respectively finite dimensional sub-
+spaces the map Ω × W × L → spanC π(Ω, W )L given by (z, w, u) 7→
+π(z, w)u is holomorphic.
+20                          NOLAN R. WALLACH
+
+  A triple (Ω, π, V ) will be called a holomorphic family of objects in
+H(g, K) if Ω is open in Cn for some n, V is an admissible (Lie(K) ⊗
+C, K)–module and π satisfies 1. and 2.
+Example 21. We first note that we can define the same concept for a
+standard parabolic subgroup Q of G and Q ∩ K. Let (Ω, σ, W )be holo-
+morphic family of H(Lie(Q) ⊗ C, K ∩ Q)–modules. We form the K–
+finite induced representation V = IndK            ∞
+                                        M ∩Q (W )K and let π(z, X) be the
+action on IndG            ∞
+               Q (σ(z, ·))K . Then (Ω, π, V ) will be called a parabolically
+induced holomorphic family. This includes the parabolically induced
+representations VQ,σ,ν with σ admissible for MQ and Ω = Lie(AQ )∗C .
+  We will now state one of the main results in [vdN] which is a special
+case of his Theorem 3.2.11.
+Theorem 22. Let (π, V, Ω) be a holomorphic family of objects in H(g, K)
+then for each zo ∈ Ω there exists U ⊂ Ω an open neighborhood of zo and
+W ⊂ V a finite dimensional subspace of V such that π(z, U(g))W = V
+for all z ∈ U.
+  Fix a Cartan subalgebra, h, of g. Denote by Z(g) the center of
+U(g). We use the Harish–Chandra parametrization of homomorphisms
+of Z(g) to C. That is, χ = χΛ , with Λ ∈ h∗ (determined up to the
+action of the Weyl group). As part of his proof of the theorem above
+he proves (Proposition 3.2.5 in [vdN])
+Theorem 23. If X is a compact subset of Ω then the set of Harish–
+Chandra parameters of the generalized infinitesimal characters of the
+π(z, ·), z ∈ X is contained in a compact subset of h∗ .
+5.2. Families of Hilbert representations. We now define a holo-
+morphic family of admissible Hilbert representations of G to be a triple
+(Ω, π, H) with Ω an open subset of Cn invariant under complex con-
+jugation, (τ, H) a unitary representation of K such that the K–finite
+vectors form an admissible (Lie(K) ⊗ C, K)–module and π a map from
+Ω × G to the bounded invertible operators on H satisfying:
+   1. π is a strongly continuous map of Ω × G to the bounded operators
+on H such that g 7→ π(z, g) defines an admissible finitely generated
+representation of G for each z ∈ Ω.
+   2. If (..., ...) is the inner product on H then the map z 7→ (π(z, g)v, w)
+is holomorphic for all g ∈ G, v, w ∈ H.
+   We define the conjugate dual family to be π       b(z, g) = π(z, g −1 )∗ we
+note that this family is antiholomorphic (i.e. π   b(z̄, g) defines a holomor-
+phic family).
+                         FRÉCHET COMPLETIONS                             21
+
+   Let C be the Casimir operator of G chosen as as in section 2, For
+simplicity, we will assume that on the K–finite vectors of H, dπ(z, C)
+acts by a scalar (depending on z). Thus if V is the space of K–finite
+vectors then the space of C ∞ vectors for π(z, ·) is equal to the comple-
+tion of V relative to the seminorms pl (v) = (I + CK )l v , l = 1, 2, ...
+(see Proposition 16).
+   Example. Let Q be a standard parabolic subgroup of G. We
+can define a holomorphic family of Hilbert representations of the pair
+(Q, Q ∩ K) exactly as above. Let (Ω, σ, W ) be a holomorphic fam-
+ily of Hilbert representations. Thus σ(z, .)|K∩Q is independent of z
+that defines a unitary representation of K ∩ Q and the continuity
+and holomorphic conditions are satisfied. Then IndG    Q (σ(z, ·)) defines a
+holomorphic family of Hilbert representations of G. This includes the
+parabolically induced representations IQ,σ,ν with σ an admissible rep-
+resentation of MQ on which the Casimir operator of MQ corresponding
+to B (as above) acts by a scaler.
+   Let (Ω, π, H) be a holomorphic family of Hilbert representations of
+G and let dπ(z, x) denote the corresponding action of x ∈ U(g) on H ∞
+and on V .
+Proposition 24. 1. (Ω, dπ, V ) is a holomorphic family of objects in
+H(g, K).
+  2. If λ ∈ (H ∞ )′ , v ∈ H ∞ then the map z, g 7→ λ(π(z, g)v) is C ∞
+and holomorphic in Ω.
+Proof. We leave the first assertion to the reader. The second assertion
+follows from the fact that there exists l ∈ Z≥0 and u ∈ H such that
+λ(v) = ((I + CK )l v, u) for v ∈ H ∞ .                                
+  We will say that a holomorphic family of Hilbert representations,
+(Ω, π, H) is locally of uniform moderate growth if for each zo ∈ Ω
+there exist dzo , Czo and Uzo ⊂ Ω an open neighborhood of zo such
+that kπ(z, g)k ≤ Czo kgkdzo for z ∈ Uzo , g ∈ G. One can check that a
+parabolically induced family satisfies this condition.
+5.3. Theorem 2 with parameters. The CW theorem can be re-
+stated in the following form: If V ∈ HF mod (G) then V is isomorphic
+with (VK ) which is isomorphic with (VK ). The theorem therefore says
+                                              ′
+Theorem 25. Let V ∈ HF mod (G) then V |VK = (VK )∗mod (see subsec-
+tion 4.3).
+  Let (Ω, σ, V ) be a holomorphic family of objects in H(g, K). We
+define Vz ∈ HF mod (G) to be (σ(z, ·), V ) for z ∈ Ω. If λz ∈ (Vz )∗mod
+22                          NOLAN R. WALLACH
+
+for each z ∈ Ω then z 7−→ λz will be called holomorphic if the corre-
+spondence z 7→ λz (v) is holomorphic for all v ∈ V . We will say that
+this family is locally of uniform moderate growth if for each v ∈ V and
+zo ∈ Ω there is Uzo ⊂ Ω an open neighborhood of zo and CUzo ,v and
+dUzo ,v such that (in the notations of subsection 4.3)
+                   |fλz ,v (g)| ≤ CUzo ,v kgkdUzo ,v , z ∈ U.
+Our main result is
+Theorem 26. Assume that (Ω, σ, V ) is a Holomorphic family of objects
+in H(g, K) such that there is a holomorphic family of admissible Hilbert
+representations (Ω, π, H) of local uniform moderate growth such that
+σ = dπ and V = H|K . If z 7→ λz ∈ (Vz )∗mod is a holomorphic on Ω
+of local uniform moderate growth on Ω and if we (also) denote the
+extension of λz to H ∞ by λz then z 7→ λz is weakly holomorphic from
+Ω to (H ∞ )′ .
+Proof. We will follow the proof of Theorem 12 which can be found in
+subsection 4.3. We will use notation from that subsection. Let zo ∈ Ω
+and let U ⊂ Ω be an open neighborhood of zo such that there exists d
+and C > 0 so that the following 3 conditions are satisfied for all z ∈ U
+   1. kbπ (z, g)k ≤ C kgkd for some C > 0 and
+   2. v1 , ..., vn an orthonormal basis of a finite sum of K–isotypic com-
+ponents W ⊂ V such that V = dπ(z, U(g))W for z ∈ U.
+   3. |fλz ,vi (g)| ≤ C kgkd for i = 1, ..., n.
+   We note that 2. is possible by Theorem 22 above. 3. is a consequence
+of the local uniformity.
+   If z ∈ U, v, w ∈ H we define (do is as in section 4.3)
+                      Xn Z
+          hv, wiz =         (vi , π̂(z, g)v)(vi , π̂(z, g)w) kgk−2d−do dg.
+                  i=1   G
+
+  We observe that if we argue as in Theorem 12 and kvkz            is the
+corresponding norm we have for all z ∈ U, v ∈ H
+                          kvkz ≤ C1 kvk      (∗)
+                q R
+   with C1 = C n G kgk−do dg. The inequality (*) implies that (Hz∞ )K
+is isomorphic with Vbz . As in the proof of the theorem without param-
+eters if λz,γ = λz ◦ Eγ then we have
+                      X
+                         kλz,γ k2z ≤ C2 < ∞      (∗∗)
+                       b
+                     γ∈K
+                          FRÉCHET COMPLETIONS                             23
+                 R
+with C2 = nC 2 G kgk−do dg. Thus λz defines an element of Hz . We
+now note that hv, wiz = (Az v, w) for v, w ∈ H and Az is a bounded
+self adjoint positive operator on H. We also note that z 7→ Az is
+real analytic in the strong operator topology (this is because weak
+analyticity is the same as strong analyticity). Here we use
+                   Xn Z
+        hv, wiz =        (π(z, g)vi , v)(π(z, g)vi , w) kgk−2d−do dg.
+                   i=1   G
+
+                               d H ∞ ) is given by the seminorms
+  Also, since the topology of (π(z), z
+                                          1
+v 7→   (I + CK )l v z =      (I + CK )l Az2 v       or by the semi-norms v 7→
+                                                1
+ (I + CK )l v this implies that Bz = Az defines an isomorphism of
+                                                2
+
+
+Hz∞ . The upshot is
+                        X
+                            Bz λz,γ = uz ∈ H.
+The map z 7→ uz is real analytic. We therefore have λz = Bz−1 uz so it
+is real analytic from U into (H ∞ )′ . Since z 7→ λz (v) is holomorphic for
+v in the dense set V we see that z 7→ λz is weakly holomorphic from U
+into (H ∞ )′ .                                                           
+
+5.3.1. Holomorphic families of automorphic forms and Eisenstein se-
+ries. We assume that G has compact center and we consider the ex-
+ample of automorphic forms in subsection 3.1. Let Γ be subgroup of
+G of finite covolume and let Ω be open in Cm . Let f : Ω × G → C be
+real analytic such that f (z, g), is holomorphic in z and automorphic on
+G relative to Γ then the theory of the constant term implies the local
+uniformity of the previous theorem.
+   We note that the next result will use the work in Langlands [L] so
+all one needs is to assume that G and Γ satisfy the hypotheses in the
+first chapter of [L]. This material is difficult and (amazingly) the fact
+that his properties are actually satisfied is not proved until the end of
+his (the notorious) Chapter 7. We will therefore work in the simpler
+context of arithmetic groups. That is we assume that G is the set of
+real points of an algebraic group defined over Q and Γ is arithmetic
+with respect to this Q–structure. Let Q be the real points of a parabolic
+subgroup of G defined over Q. We choose K so that Q is K–standard.
+Before we can state the application to Eisenstein series we need some
+notation. Let U be the unipotent radical of Q and let Q = LAQ U
+be a standard Q–Langlands decomposition of Q (i.e. AQ is the set
+of real points of a Q–split torus that projects onto the real points of
+a maximal Q–split torus of Q/U). We identify L with Q/AQ U. Set
+24                         NOLAN R. WALLACH
+
+ΓL = (Γ ∩ Q) / (Γ ∩ (AQ U)) and define I(ΓL ) to be the space of all
+f ∈ C ∞ (ΓL \L × K) such that
+  1. If x ∈ L, u ∈ K ∩ L, k ∈ K then f (xu, u−1k) = f (x, k).
+  2. With Z(Lie(L)) (the center of U(Lie(L)) acting on the first factor
+we have dim Z(Lie(L))f < ∞.
+  3. With U(Lie(L)) acting on the first factor and U(Lie(K)) acting
+on the second here exist Cf,x,y and df such that
+|xyf (u, k)| ≤ Cf,x,y |u|df , x ∈ U(Lie(L)), y ∈ U(Lie(K)), k ∈ K, u ∈ L.
+   4. For each k ∈ K the map x 7−→ f (x, k) is a ΓL –cusp form. That
+is, if P is the group of real points of parabolic subgroup of L defined
+over Q with unipotent radical UP then
+                        Z
+                                  f (ux, k)du = 0
+                         UP ∩ΓL \UP
+
+for all x ∈ L and k ∈ K.
+   Let µ : Z(Lie(L)) → C be a homomorphism and let Iµ (ΓL ) be the
+subspace of I(ΓL ) consisting of elements h such that uh = µ(u)h. We
+define an inner product on Iµ (ΓL ):
+                             Z
+                (h1 , h2 ) =        h1 (u, k)h2 (u, k)dudk.
+                             ΓL \L×K
+
+We have an admissible unitary representation of K on the Hilbert space
+completion Hµ (ΓL ) of Iµ (ΓL ) by right translation in the second variable.
+For ν ∈ Lie(AQ )∗C and f ∈ Iµ (ΓL ) we define feν (uaxk) = aν+ρQ f (x, k)
+for u ∈ U, a ∈ AQ , x ∈ L and k ∈ K. Then feν ∈ C ∞ (G). We define
+π(ν, x)f (u, k) = R(x)feν (uk) (here R(x)φ(g) = φ(gx)). This defines a
+holomorphic family of Hilbert representations on Hµ,ν (ΓL ) of local (in
+ν) uniform moderate growth.
+   We note that (AQ U ∩ Γ) / (U ∩ Γ) is finite. If f ∈ Iµ (ΓL ) we define
+                                     X
+                    fν (g) =                     ff
+                                                  ν (γg).
+                              γ∈(AQ U ∩Γ)/(U ∩Γ)
+
+Finally, the corresponding Eisenstein series is
+                                      X
+                    E(Q, f, ν)(g) =         fν (γg).
+                                       γ∈Γ∩U \Γ
+
+Langlands has proven a meromorphic continuation of K–finite Eisen-
+stein series ([L]) (that is f is right K–finite in the K variable). We
+can think of these series as giving a meromorphic family, λν , of ele-
+ments of ((π(ν), Hµ (ΓL ))K )∗mod . For each such and each νo ∈ Lie(AQ )”C
+                        FRÉCHET COMPLETIONS                            25
+
+there exists an open neighborhood of νo , Ω1 , and a holomorphic func-
+tion, h on Ω1 such that h(ν)E(Q, f, ν) is holomorphic on Ω1 . Let
+νo ∈ Ω ⊂ Ω ⊂ Ω1 with Ω open with compact closure. Then on Ω the
+family is of local moderate growth. So Theorem 26 implies
+Theorem 27. If f ∈ I(ΓL ) then the Eisenstein series E(Q, f, ν) ini-
+tially defined and holomorphic for Re ν(α̌) > CρQ (α̌) for some C de-
+pending on f and Q and all coroots of roots appearing in the unipotent
+radical of Q has a meromorphic continuation to (Lie(A) ⊗ C)∗ .
+
+                             References
+[BK] J. Bernstein and B. Krötz, Smooth Fréchet globalizations of Harish-
+Chandra modules, to appear
+[BW] A. Borel and N. Wallach, Continuous cohomology, discrete sub-
+groups and representations of reductive groups, Second Edition, Math-
+ematical Surveys and Monographs,Volume 67, AMS, Providence, RI,
+2000.
+[C] W. Casselman, Canonical extensions of Harish-Chandra modules
+to representations of G,Canadian J, Math. 41(1989),286-320.
+[F] Gerald B. Folland, Introduction to partial differential equations,
+second edition, Princeton University Press, Princeton, NJ, 1995.
+[K] B. Kostant,On the existence and irreducibility of certain series of
+representations, Bull. Amer. Math. Soc. , 75(1969), 627-642.
+[L] Robert P. Langlands, On the functional equations satisfied by Eisen-
+stein series, Lecture Notes in Mathematics 544, Springer-Verlag, Berlin,
+1974.
+[Le] Seung Lee, Representations with small K–types, to appear.
+[OS] T. Oshima and J. Sekiguchi, Eigenspaces of invariant differential
+operators on an affine symmetric space, Inventiones Math., 57(1980).
+[Sc] G. Schiffman, Integrals d’interlacement et fonctions de Whittaker,
+Bull. Soc. Math. France, 99(1971), 3-27.
+[S] Laurant Schwartz, Espaces de fonctiones différentielles a valeurs
+vectorielles, J. Analyse Math. (1954/55), 78-148.
+[T] François Treves, Topological vector spaces distributions and kernels,
+Academic Press, New York, 1967.
+[VW] D. A. Vogan and N.R. Wallach, Intertwining operators for real
+reductive groups, Ad. in Math.,82(1990),203-243.
+26                       NOLAN R. WALLACH
+
+[vdN] Vincent van der Noort, Analytic parameter dependence of Harish-
+Chandra modules for real reductive groups, A family affair, Thesis
+University of Utrecht, 2009.
+[RRGI,II] Nolan R. Wallach, Real reductive groups,I,II, Academic Press,
+San Diego, 1988,1992.
+[W] Nolan R. Wallach, Basic geometric invariant theory, to appear.
+

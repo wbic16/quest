@@ -1,0 +1,16 @@
+# Paper 072 house check (harness leg) — Cobbe et al.,
+# 'Training Verifiers to Solve Math Word Problems',
+# arXiv:2110.14168v2. The work prints no results tables —
+# its evidence stands in eight figures — and the held HTML
+# holds exactly one table (Appendix B's hyperparameters),
+# which the arm kept at 23 rows x 1 column with every cell
+# empty (backlog #5); the declaration asserts the shape
+# only, and the numerics run as named hand work against
+# the held text (verify_tables.py, 23 checks).
+tables-count paper.html.tables.json 0 == 23
+arith 7500 + 1000 == 8500 tol 0
+ratio 175 / 6 == 29.1667 tol 0.001
+arith 20.6 - 5.2 == 15.4 tol 0.0001
+ratio 5.2 / 20.6 == 0.2524 tol 0.0005
+present paper.txt less than 2 percent of problems contain breaking errors
+present paper.txt 1.7% of problems still produce disagreements

@@ -1,0 +1,109 @@
+PRE-REGISTRATION — Paper 083 (leg 46 of the network walk)
+Written before Phase A, itemized per scroll, in the
+classifier's own terms; the summary is recomputed from the
+itemization. EE 700, 2026-11-25.
+
+The work: Junyan Xiao, 'Equivariant extension of I_N-finite
+tempered distributions on real flag varieties',
+arXiv:2611.27202v1 (submitted 2026-11-20; the arXiv record
+shows a single version — v1 is the version of record).
+Queue rank 52 — a work-keyed record mined from Chapter 54's
+held bibliography, where Paper 036's reference list cites
+it as [Xiao26], 'manuscript, 2026'; the queue record's own
+title carries extraction noise ('I N I_N') and the word
+'manuscript'. The manuscript has since been posted: the
+located text stamps 'arXiv:2611.27202v1 [math.RT] 20 Nov
+2026' on its own first page, and Paper 036's held text
+spends it at line 762 ('A direct proof of (3.4) is given
+in [Xiao26]'). Filed as Chapter 101, cluster AR (weighed).
+Held scope: ENTIRE — the arXiv HTML of v1, fetched once
+(paper.html 1,260,798 bytes, sha256 7e34a94a...; extracted
+text paper.txt 132,762 bytes, 1,847 lines, sha256
+5fa3f6a6...).
+
+ITEMIZATION — 17 additions, 0 revisions, 0 transitions:
+
+Concepts (8, all Unknown/attributed):
+  1.2.939 the equivariant extension theorem (Theorem A:
+          restriction of I_N-finite tempered distributions
+          to a Q-stable Nash open is surjective, and the
+          functor F -> S'(W, E_F|_W)^[n] is contravariantly
+          exact; Theorem B, the minimal-parabolic
+          principal-series case, in the body)
+  1.2.940 the normal presentation (Thm 3.9 and Prop 3.7:
+          supported distributions are finite normal
+          derivatives of orbit distributions, with
+          compatible sections; Prop 3.10's reduction of
+          extension to normal order zero in the body)
+  1.2.941 polynomial densities on the fibre (Prop 4.2:
+          S'(F_w)^{I_N^k} = P_k(F_w), finite-dimensional;
+          Prop 9.3's fibre regularity for general
+          Casselman-Wallach coefficients in the body)
+  1.2.942 the comparison factor (Lemma 5.7: the orbit
+          frame and the resolution frame differ by
+          prod |chi_k o Lambda-bar_v|^{lambda_k} times a
+          bounded Nash matrix, and ord_D(Delta_0 o
+          Lambda-bar_v) > 0 on every boundary component)
+  1.2.943 Mellin continuation with Nash coefficients
+          (Thm 6.1: the pairing of a polynomial density
+          against |Delta_0|^s times a Nash density
+          continues meromorphically in s, poles on
+          finitely many hyperplane families)
+  1.2.944 good parameters (Thm 6.3: the bad set is a
+          locally finite union of proper affine
+          hyperplanes l(lambda) = N; the single direction
+          nu_0 = dDelta_0 is transverse to all of them,
+          for every orbit at once; Remark 6.4 in the body)
+  1.2.945 pole removal along the orbit filtration
+          (Prop 8.2, with Prop 8.1: Laurent coefficients
+          of the deformed family are supported one
+          stratum down; induction on the finite orbit
+          filtration, following Abe's Lemmas 4.5-4.6,
+          removes every pole)
+  1.2.946 coefficient lifting with support (Prop 9.1:
+          supported I_N-finite distributions lift along
+          embeddings of coefficient modules with support
+          and normal order preserved; the reduction of
+          general parabolics to the minimal case,
+          consuming the strict exactness of CJ^infty
+          from the work's ref [10] in the body)
+
+Chapter 101 scrolls (9):
+  101.1.1 Unknown/attributed (the delta)
+  101.1.2 Unknown/attributed (the formal core: four stated
+          machines)
+  101.1.3 True/verified (the house check)
+  101.1.4 Unknown/attributed (caveats)
+  101.1.5 Unknown/open (Q371-Q375)
+  101.1.6 True/verified (author check #91)
+  101.2.1 Unknown/synthesis
+  101.2.2 Unknown/attributed (AR extended; J weighed 30th,
+          not joined; no revision)
+  101.3.1 Unknown/attributed (references and the frontier)
+
+No foundation. No revision in place (weighed: 1.2.505,
+the smooth Bruhat filtration, and 1.2.508, the orbit
+comparison, are Paper 036's claims about homology on
+orbits; this work's constructions — tempered distributions
+on the flag variety under I_N-finiteness — are objects no
+held scroll states. The Paper 080 ground for revision, a
+held scroll stating another work's construction under the
+founder's name, is absent).
+
+SUMMARY (recomputed from the itemization):
+  additions: 17 (8 concepts + 9 chapter scrolls)
+  True +2 (both verified) -> 642 (stipulated 454,
+    verified 188)
+  Unknown +15 -> 1,531 (attributed +13 -> 1,392; open +1
+    -> 73; synthesis +1 -> 64; estimate 2 unchanged)
+  False 2, Fiction 7 (unchanged)
+  entries: 2,165 -> 2,182
+  concepts: 938 -> 946 — Pass #43's 940 trigger CROSSED:
+    this pass files and stops; Restructuring Pass #44
+    stands due before Paper 084
+  NI = (8 + 0.5 x 0) / 946 = 0.0085
+  machines: 311 + 4 stated -> 315 (278 stated, 37 inferred)
+  researchers: 477 named (Junyan Xiao already stands,
+    Paper 036); 448 + 1 -> 449 across 83 papers
+  novelty increments (the author, carried whole):
+    True +1, Unknown +13 (8 concepts + 5 questions)

@@ -1,0 +1,40 @@
+# 1.2.950 — Exactness of the Casselman-Jacquet functor on the Bruhat sequences
+
+Lemmas 3.5-3.10 of the work. The
+Casselman-Jacquet functor (1.2.949) is
+only left exact in general; on the
+short exact sequences the comparison
+proof is built from, this work proves
+it exact, by computing the nilpotent
+part at every graded piece. Lemma 3.5:
+T(C(w), E(sigma))^[n] = J_{w,sigma} —
+the span of the derivatives, under the
+left action of U(n^{ww_0} cap n-bar),
+of the regular densities (1.2.951).
+Lemma 3.6: the transversal filtration
+is respected degree by degree,
+F_p T(C(w), E(sigma))^[n] = J_{p,w,sigma}.
+Lemma 3.7: the graded pieces commute
+with the functor, Gr^p T(C(w),
+E(sigma))^[n] = J_{p,w,sigma} /
+J_{p-1,w,sigma} — so Lemma 3.8's
+sequence 0 -> F_{p-1}^[n] -> F_p^[n] ->
+(Gr^p)^[n] -> 0 is exact, and Lemma 3.9
+lifts the exactness up the Bruhat
+filtration, 0 -> I_{k-1,sigma}^[n] ->
+I_{k,sigma}^[n] -> (I_k/I_{k-1})^[n] ->
+0. Lemma 3.10 closes the coefficient
+direction: a short exact sequence
+0 -> sigma_1 -> sigma_2 -> sigma_3 -> 0
+of coefficient modules induces a short
+exact sequence of the induced
+representations' Jacquet modules
+0 -> I(sigma_1)'^[n] -> I(sigma_2)'^[n]
+-> I(sigma_3)'^[n] -> 0. The proofs run
+on the H-grading where Abe's ran on
+backward induction, and use only the
+left action of U(g) by differential
+operators where Abe defined a right
+action as well — the work names both
+simplifications itself. (Paper 084,
+Chapter 102.)

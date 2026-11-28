@@ -1,0 +1,48 @@
+QUESTIONS. Q234, the confidence-without-
+convergence question: the maximum-
+confidence rule (1.2.678) picks near-
+perfect steps on Parity and Binary Sum,
+where the loop does not converge, as
+well as on the four tasks where it does
+(1.2.679). If the chosen step is not
+where the output has settled, what is
+the confidence reading — and when the
+most confident step is the wrong one,
+what in the run says so? Q235, the step-
+law question: step-dependent supervision
+(1.2.674) needs the task's step law T(n)
+at training time. For the reasoning
+tasks elsewhere in this book no step law
+is known — LOTUS (Chapter 61) answers
+with gold chains. Can the count itself
+be learned, and what would supervise it?
+Q236, the known-iteration question:
+every task here has a known n-RASP-L
+solution before training begins
+(1.2.672). Does the method discover
+iterations, or only fit them — what
+experiment would separate the two? Q237,
+the anchor question: input injection
+(1.2.680) re-presents the input at every
+step, and the ablation without it
+degrades unevenly across tasks. How much
+of the length generalization is the
+loop's, how much the anchor's — and on
+which held system could the shares be
+separated?
+
+NOVELTY BY AUTHOR. The filing's
+increments, per author — each author of
+the work is credited alike; the split of
+credit among them is not the
+instrument's to make. Ying Fan: True +1,
+False +0, Unknown +16, Fiction +0. Yilun
+Du: True +1, False +0, Unknown +16,
+Fiction +0. Kannan Ramchandran: True +1,
+False +0, Unknown +16, Fiction +0.
+Kangwook Lee: True +1, False +0, Unknown
++16, Fiction +0. (True: the verified
+internal arithmetic, 68.1.3. Unknown:
+the twelve new concepts standing
+attributed, 1.2.671-1.2.682, and the
+four questions, Q234-Q237.)

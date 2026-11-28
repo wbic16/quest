@@ -1,0 +1,40 @@
+# 1.2.824 — the length-normalized choice
+
+The harness's correction to the
+ranking its own primitive invites
+(Gao et al., Paper 065; the device
+is Gao's 2021 note, mechanized in
+the multiple-choice task): rank the
+candidate continuations not by
+their raw log-probability but by
+log-probability divided by the
+choice's length in characters —
+acc_norm, reported beside the raw
+ranking's acc. The ground is a
+bias in the raw rule: a longer
+continuation multiplies more
+probabilities below one, so raw
+likelihood prefers the short
+answer whatever the model believes;
+dividing by length prices each
+choice per character, and the
+ranking can change. Two properties
+are the concept's own. The unit is
+characters, not tokens: the
+normalization is deliberately
+tokenizer-free, so two models with
+different tokenizers face the same
+correction — and pay for it by
+having length priced in a unit
+neither of them computes in. And
+the correction is a second verdict
+beside the first, not a repair of
+it: the harness reports both
+numbers and does not say which is
+the measurement — the question
+Q296 keeps open. The device stands
+inside scoring, but it grades no
+generation: it decides what a model
+is taken to have chosen among
+continuations it never produced.
+(Paper 065, Chapter 83.)

@@ -1,0 +1,119 @@
+{
+ "status": 200,
+ "response": {
+  "sha": "18c41ac9c9e08f501210770d5db987a251a8cd05",
+  "url": "https://api.github.com/repos/mtegmark/mlisp9/git/trees/18c41ac9c9e08f501210770d5db987a251a8cd05",
+  "tree": [
+   {
+    "path": ".gitignore",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "ac9f69f15183114cad2416719354a596c61fad1f",
+    "size": 34,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/ac9f69f15183114cad2416719354a596c61fad1f"
+   },
+   {
+    "path": "LICENSE",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "8dada3edaf50dbc082c9a125058f25def75e625a",
+    "size": 11357,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/8dada3edaf50dbc082c9a125058f25def75e625a"
+   },
+   {
+    "path": "README.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "81b3cc8bb7f3fedde23e009ccc31de1ee06a51a7",
+    "size": 3882,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/81b3cc8bb7f3fedde23e009ccc31de1ee06a51a7"
+   },
+   {
+    "path": "lean",
+    "mode": "040000",
+    "type": "tree",
+    "sha": "a79d337e6c49e401e104c1b338d83696b32e1d37",
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/trees/a79d337e6c49e401e104c1b338d83696b32e1d37"
+   },
+   {
+    "path": "lean/.gitignore",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "ec452ff9164c26edd7b392c7af7796c893ae7b0d",
+    "size": 105,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/ec452ff9164c26edd7b392c7af7796c893ae7b0d"
+   },
+   {
+    "path": "lean/KEY_THEOREMS.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "3b13477dc79a782cf6274cd61666f3d5e060a7cd",
+    "size": 76202,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/3b13477dc79a782cf6274cd61666f3d5e060a7cd"
+   },
+   {
+    "path": "lean/LICENSE",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "8dada3edaf50dbc082c9a125058f25def75e625a",
+    "size": 11357,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/8dada3edaf50dbc082c9a125058f25def75e625a"
+   },
+   {
+    "path": "lean/MathTree.lean",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "2b54717ae14e1c1598776e63b71c3c0ce110c3ee",
+    "size": 14156,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/2b54717ae14e1c1598776e63b71c3c0ce110c3ee"
+   },
+   {
+    "path": "lean/MathTree",
+    "mode": "040000",
+    "type": "tree",
+    "sha": "b8ce08a52be721063075acd8fdda70bc6edf6c49",
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/trees/b8ce08a52be721063075acd8fdda70bc6edf6c49"
+   },
+   {
+    "path": "lean/MathTree/Arithmetic.lean",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "6b550a70128fbc4304dccdb8a2c3b20a57cf88dc",
+    "size": 1201,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/6b550a70128fbc4304dccdb8a2c3b20a57cf88dc"
+   },
+   {
+    "path": "lean/MathTree/Clones.lean",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "cd7b42c1c71af0486dfb155f1a6ffe225e26d169",
+    "size": 15244,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/cd7b42c1c71af0486dfb155f1a6ffe225e26d169"
+   },
+   {
+    "path": "lean/MathTree/DoubleField.lean",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "7b186e60e907be59dcabdef54b74a6f6e74c99fd",
+    "size": 1620,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/7b186e60e907be59dcabdef54b74a6f6e74c99fd"
+   },
+   {
+    "path": "lean/MathTree/MLISP.lean",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "69c9d89b43fe532723faff856c8cbf8af3d8ff6e",
+    "size": 86866,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/69c9d89b43fe532723faff856c8cbf8af3d8ff6e"
+   },
+   {
+    "path": "lean/MathTree/MLISPTuring.lean",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "5c018f2f1f70f8b6cde6642904de1eb182f4c2c9",
+    "size": 37990,
+    "url": "https://api.github.com/repos/mtegmark/mlisp9/git/blobs/5c018f2f1f70f8b6cde6642904de1eb182f4c2c9"
+   },
+   {
+    "path": "lean/MathTree/Octonion.lean",
+    "mode": "10064

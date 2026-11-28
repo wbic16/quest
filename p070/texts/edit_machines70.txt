@@ -1,0 +1,37 @@
+Paper 070's machines (Chapter 88):
+the HumanEval grading machine
+[stated] — ASSEMBLE the prompt,
+SAMPLE two hundred completions at
+the chosen temperature, EXECUTE
+each in the sandbox against the
+problem's tests, COUNT the
+correct, ESTIMATE pass@k by the
+unbiased form. Its named gaps: no
+state chooses the temperature,
+whose optimum moves with the
+budget, and no state audits the
+tests. The continuous-integration
+tracing machine [stated] — READ
+the CI configuration, BUILD the
+environment, RUN the integration
+tests under a profiling hook,
+RECORD every called function's
+inputs and outputs, HARVEST the
+pairs as unit tests. Its named
+gaps: the harvest bounded by what
+can be pickled out of the room —
+some 40,000 functions of millions
+— and builtin and library calls
+swept in with the project's own.
+The self-filtering machine
+[stated] — SAMPLE one hundred
+solutions a curated problem from
+the largest held model, KEEP the
+problem if one passes, DISCARD it
+otherwise, REPEAT to remove the
+stateful. Its named gap: the
+filter's standard is the filter
+model's own reach, and ambiguity
+cannot be told from difficulty.
+Home: 88.1.2; concepts 1.2.854,
+1.2.855, 1.2.857. [stated]

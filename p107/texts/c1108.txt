@@ -1,0 +1,26 @@
+Concept: latent prior transport —
+Paper 102's central distinction:
+a diffusion or flow path whose
+work is to transport a latent
+PRIOR — carrying a base Gaussian
+to the learned distribution of a
+semantic latent variable — rather
+than to recover an observation.
+In Cola DLM the path runs
+z_1 ~ N(0, I) to z_0 under the
+learned vector field (3.2), and
+text is then drawn from the
+conditional decoder; at no point
+does the path denoise a corrupted
+text or a token-aligned code.
+Filed against the two recovery
+shapes the paper names: LLaDA's
+discrete observation recovery and
+Plaid's continuous token-aligned
+observation recovery — same
+machinery family, different object
+transported. The distinction is
+what lets the latent carry global
+semantics while the decoder owns
+local realization. Source: Paper
+102. NEW in Paper 102.

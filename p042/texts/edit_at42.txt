@@ -1,0 +1,32 @@
+Paper 042 extends the cluster (Chapter
+60): 1.2.575 LoopCoder-v2; 1.2.576 the
+parallel loop Transformer; 1.2.577
+cross-loop parallelism; 1.2.578
+shared-KV gated sliding-window
+attention; 1.2.579 the gain-cost view
+of loop count; 1.2.580 the
+non-monotonic loop-count effect;
+1.2.581 loop 2 as the principal
+refinement site; 1.2.582 the intrinsic
+offset cost; 1.2.583 effective-rank
+narrowing across loops; 1.2.584
+oscillatory refinement; 1.2.585
+per-loop diagnostic lenses; 1.2.586 the
+matched loop-count comparison; 1.2.587
+latent-explicit complementarity. The
+cluster's fourth paper, and the one
+that prices its founding object: where
+the founding papers read the trajectory
+to correct a decoding and Paper 040
+manufactured it on frozen checkpoints,
+this one trains the trajectory's
+architecture for parallelism — its
+states neighbour-shifted, its cache
+frozen at the first loop — and audits
+the trajectory loop by loop, finding
+refinement concentrated at the first
+extra loop and a fixed per-loop offset
+tax past it. Standoff map for the
+extension (1.2.575-1.2.587): no new
+foundation; the extension stands on
+1.3.36.

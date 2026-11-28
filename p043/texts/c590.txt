@@ -1,0 +1,22 @@
+Concept: the padded latent prefix.
+Paper 043's workspace: K blocks of c
+learnable latent tokens, delimited by
+learnable BoT/EoT markers, placed
+between the question and the answer,
+with block i pinned by position to
+gold CoT step i across every loop
+iteration. The pinning is the device:
+because a block's step identity is
+fixed by where it sits, the block can
+be supervised against its own step's
+tokens (1.2.591) — the alignment the
+autoregressive latent methods cannot
+state, their latents being produced one
+after another and aligned only by order
+of production. The budget K is fixed
+across examples and chosen to cover the
+data's step counts (K = 6 covers 99% of
+GSM8k-Aug); chains longer than K fall
+back to autoregressive completion of
+the tail. Source: Paper 043 (Sections
+2, 3.1, Appendix D).

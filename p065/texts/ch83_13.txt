@@ -1,0 +1,107 @@
+# 83.1.3 — The house check
+
+THE HOUSE CHECK — the work's own
+claims about itself, recomputed
+against the held deposit:
+twenty-nine declarations through
+the pre-processor's harness
+(p065.check), twenty-nine PASS, no
+tension, no failure. The work is a
+software deposit, and its printed
+numbers are its README's claims
+and its library's contents; the
+declarations therefore run on the
+artifact itself — the deposit's
+zip verified byte-for-byte against
+the Zenodo record's own checksum
+(md5 1edd09dc16ff3deda2f77b9efdd
+d670; 1,805,987 bytes) before any
+count was taken. The harness's
+arith grammar evaluates each
+declaration's expression entire
+(the amendment of EE 629); the
+declarations are written clean and
+explicit regardless.
+
+The deposit's identity closes.
+The Zenodo record states version
+v0.4.0 and publication date
+2023-12-04, and the README's
+citation block carries the concept
+DOI, 10.5281/zenodo.5371628. The
+README's two size claims recompute
+against the library: 'over 60
+standard academic benchmarks' —
+sixty-seven task directories stand
+in lm_eval/tasks, seven past the
+printed floor; 'hundreds of
+subtasks and variants' — 1,459
+distinct task names and 65 group
+names across 1,501 task YAML
+files, 21.78 tasks to a directory.
+The tree census closes entire:
+2,442 files, of which the six
+largest kinds (1,503 YAML, 342
+JSON, 115 Python, 72 Markdown, 23
+pickle, 3 YML) sum to 2,058,
+leaving 384 of every other kind;
+two of the 1,503 YAML files live
+outside the task library; 1,432 of
+the task files parse under a plain
+YAML reader, the remaining
+sixty-nine carrying the Jinja
+templates of 83.1.4. Seven model
+backends stand in lm_eval/models.
+
+The interface closes in the code,
+read from copies held by their
+hashes: the model API defines
+loglikelihood twice over — the
+method and its rolling variant —
+and generate_until once; the
+multiple-choice scoring divides by
+the choice's character length at
+exactly one place, the acc_norm
+line of 1.2.824; the janitor's
+n-gram width stands at thirteen,
+as filed at 1.2.826. The library
+against the book's queue closes:
+GSM8K — rank 36, Cobbe et al. —
+stands in the library (three
+files, six occurrences of its name
+in the index); AIME, HumanEval,
+MBPP and OlympiadBench occur zero
+times among the 1,501 — the
+absences carried at 83.1.4. The
+citation forms close as
+differences: the README block's
+twenty-four authors stand seven
+past CITATION.bib's seventeen, and
+the Zenodo record's thirty
+contributors six past the block.
+
+One piece of work was made by hand
+over the held deposit, outside the
+harness, and is recorded as hand
+work: the artifact census
+(p065/census_artifact.py) — the
+tree and library counts the
+declarations read, computed by
+walking the deposit and parsing
+its YAML entire (the census's
+first pass counted task names by
+their inline form and got 841; the
+parsed count, 1,459, is the filed
+one, and the difference — names
+carried in block lists — is
+recorded in the script). The
+pre-processor's references and
+frontier legs returned 0 on the
+README, its standing shape for a
+text with no numbered bibliography;
+the work's references are its
+library, classified by hand at
+83.3.1. No model was run from this
+desk: the scores the harness
+exists to produce stand attributed
+wherever the filing touches them.

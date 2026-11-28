@@ -1,0 +1,25 @@
+
+
+Concept: the semantic function — the unit of
+the caches of Paper 034. One logical step of
+a reasoning trace, made executable: a small
+program that takes a shared context and
+returns a set of values, each under a
+natural-language description of what it is.
+Inside, the step works through a small set
+of moves: plain computation; a call to
+another such function, made by describing
+what is to be done; a pull of a described
+value out of the context; a small language
+question put to the target model; a value
+pulled out of raw text; a value rewritten
+into a usable form, checked by a strict
+reader before it is trusted; a call to an
+outside tool; and a line of narration — a
+running account of the computation, kept so
+that an entry explains itself as it runs.
+Functions are kept to one step each, so that
+any of them can be reused wherever its
+description fits — in entries built for
+other problems entirely. Source: Paper 034.
+NEW in Paper 034.

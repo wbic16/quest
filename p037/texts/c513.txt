@@ -1,0 +1,17 @@
+Concept: the substep decomposition — each
+SciNet task broken into the steps a
+researcher goes through to perform it, in
+the order they are done: 90,583 substeps
+in the release. Produced by a model call
+separate from the timing call, shown the
+neighbouring tasks so it does not repeat
+them. A task is broken down wherever it is
+performed: a subfield task in its
+subfield, a field or domain task in every
+subfield it reaches, a universal task once
+per field (1,020 task-field pairs). The
+decomposition is the task's process model,
+held as data: states are the steps, the
+order is the path, and the time estimates
+(1.2.514) are sums over it. Source: Paper
+037 (METHODOLOGY.md Section 5).

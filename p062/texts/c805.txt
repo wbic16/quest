@@ -1,0 +1,23 @@
+# 1.2.805 — the validity–quality split
+
+Under rising guidance strength,
+chain-of-thought generations keep
+their form while losing their truth
+(Sanchez et al., Paper 062): the
+outputs stay well-formed — the
+reasoning format holds, the answer
+slot is filled in the expected
+shape — as their accuracy falls,
+steeply past γ = 1.5 (the paper's
+GSM8K curve drops from 26.5% at
+γ = 1 toward single digits at
+γ = 2, its format intact). Adherence
+to a format and correctness of
+content are separate axes of a
+generation, and guidance moves them
+in opposite directions past a point:
+the scalar that buys prompt
+adherence cannot tell the prompt's
+shape from its substance, and pays
+for the one with the other. (Paper
+062, Chapter 80.)

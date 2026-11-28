@@ -1,0 +1,26 @@
+Concept: the low-confidence token
+(LC-token). In Paper 039's method, a
+generated token whose confidence (1.2.538)
+falls below the intervention threshold —
+the q_cd-th quantile of the sliding
+confidence window — while the decoder is
+inside the reasoning region (the
+model-generated chain of thought,
+question tokens excluded). The LC-token
+is the method's unit of action: it is
+the only position at which the contrast
+is applied (1.2.543), the position whose
+prediction the deliberately confused
+reference (1.2.542) is subtracted from.
+Its complement, the high-confidence token
+(HC-token) — confidence above the window's
+q_r-th quantile — is never intervened on;
+its role is the opposite one, to be
+masked in the reference branch as a
+semantic anchor (1.2.541). Both classes
+are defined relative to the trace's own
+recent window, so the same absolute
+confidence can make a token an LC-token
+in a confident stretch and an ordinary
+token in a troubled one. Source: Paper
+039 (Section 2.2, Eqs. 5-6).

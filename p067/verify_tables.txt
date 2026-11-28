@@ -1,0 +1,12 @@
+PASS  diversity identity (Tables 7-9): 57 rows recomputed; worst |pred - printed| = 0.0050 at (14, 'p-0.95', 0.94498443123, 0.94)
+PASS  Table 10 ablation rows duplicated: context ['0.92', '0.93', '0.63', '0.88', '0.88', '0.6', '0.88', '0.9', '0.53'] == vhead ['0.92', '0.93', '0.63', '0.88', '0.88', '0.6', '0.88', '0.9', '0.53']
+PASS  Table 10 full CD == 1.5B search row: ['0.92', '0.94', '0.69', '0.89', '0.92', '0.69', '0.83', '0.94', '0.64'] vs ['0.92', '0.94', '0.69', '0.89', '0.92', '0.69', '0.83', '0.94', '0.64']
+PASS  Table 1 CD rows == appendix CD-1.0 rows: 18/18 values equal
+PASS  Appendix A rankings: likelihood ranks repetitive first (-222.1 > -658.6 > -863.1); contrastive ranks reference first (185.9 > 158.9 > 56.7)
+PASS  NetMessage contrast 10.6: ln(3e-9/8e-14) = 10.532; printed 10.6 inside the printed inputs' rounding envelope [10.29, 10.75]
+PASS  Appendix C PMI identity: identity exact to 1.78e-15 over 2000 draws; argmax coincides over 500 candidates
+PASS  Appendix G wage (paper's $18 FAILS): 4.5 * 60 / 14 = $19.29/hr recomputed vs $18 printed; at the assigned 20 minutes it is $13.50 — neither printed time gives $18
+PASS  Table 2 row sums: 24 triples sum to 1 within 0.002
+PASS  Table 18 reprint == Table 2: [(0.714, 0.083, 0.202, 0.548, 0.083, 0.369), (0.708, 0.042, 0.25, 0.583, 0.12, 0.297), (0.636, 0.045, 0.318, 0.404, 0.106, 0.49)]
+
+HAND WORK: ALL PASS

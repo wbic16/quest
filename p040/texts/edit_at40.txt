@@ -1,0 +1,26 @@
+Paper 040 extends the cluster (Chapter
+58): 1.2.547 the training-free loop
+wrapper; 1.2.548 the window residual
+field; 1.2.549 the block as a forward
+Euler step; 1.2.550 endpoint
+preservation; 1.2.551 damped
+sub-stepping; 1.2.552 the anchored
+Runge-Kutta blend; 1.2.553 block-mode
+iteration; 1.2.554 layer-mode iteration;
+1.2.555 routing thrash; 1.2.556 the depth
+fraction rule; 1.2.557 non-contraction
+of the looped block; 1.2.558 the
+snapshot/restore cache protocol; 1.2.559
+the frozen-knowledge refiner; 1.2.560
+position-search overfitting. The
+cluster's third paper, and the one that
+manufactures its founding object: where
+the founding papers run on models trained
+to loop, this one retrofits the loop
+onto frozen checkpoints, and where they
+read the trajectory to correct a
+decoding, this one corrects the
+trajectory itself, integrating the
+block's field to its trained endpoint.
+Standoff map for the extension
+(1.2.547-1.2.560): foundation 1.3.369.

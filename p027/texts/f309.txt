@@ -1,0 +1,20 @@
+
+Foundation: mean curvature and the second
+fundamental form
+For a hypersurface Sigma with unit normal n, the
+second fundamental form A is the normal part of the
+ambient derivative: A(X, Y) = <nabla_X Y, n> n for
+tangent fields X, Y — the rate at which the surface
+bends away from its tangent plane, direction by
+direction. The mean curvature H is its trace, the
+sum of the principal curvatures; the paper's sign
+convention is H = -(div_Sigma n) n, the normal
+pointing inward where Sigma bounds a domain. A
+hypersurface is minimal exactly when H = 0. The
+norm ||A|| prices total bending; the paper's first
+step is a bound on it (||A|| < kappa), and the
+expander equation H = (1/2)<x, n> is a prescription
+of H by position.
+Builds on: smooth submanifold; tangent space;
+trace.
+Source: Paper 027.

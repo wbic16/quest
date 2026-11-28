@@ -1,0 +1,34 @@
+Paper 048 extends the cluster (Chapter
+66): 1.2.647 Huginn; 1.2.648
+sampled-depth training; 1.2.649 the
+log-normal Poisson depth law; 1.2.650
+truncated backpropagation through the
+last k iterations; 1.2.651 path
+independence; 1.2.652 recurrence
+collapse; 1.2.653 the convergence exit;
+1.2.654 KV-cache sharing across
+iterations; 1.2.655 state carryover;
+1.2.656 self-speculative decoding by
+depth; 1.2.657 latent trajectory
+geometries; 1.2.658 materialized
+parameters. The cluster's ninth
+paper, and the first to pretrain the
+trajectory rather than operate on it:
+where the founding papers read the
+trajectory, Paper 039 gated a contrast
+by its confidence, Paper 040
+manufactured the recurrence, Paper 042
+priced its loops, Paper 043 aligned
+its steps, Paper 044 priced its
+prefixes, Paper 046 constructed its
+steps and Paper 047 distributed an
+outcome reward along its whole length,
+this one builds the architecture and
+the training regime that make a
+trajectory with those properties exist
+at scale — the ground the other eight
+stand on, filed last of the nine.
+Standoff map for the extension
+(1.2.647-1.2.658): no new foundation;
+the extension stands on 1.3.371,
+1.3.29 and 1.3.118.

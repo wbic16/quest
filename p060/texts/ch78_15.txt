@@ -1,0 +1,107 @@
+# 78.1.5 — Open questions, novelty
+
+Q275, THE ALGORITHM QUESTION. The
+loop's iterates refine the task's own
+statistics (1.2.789) and settle where
+the classical solver settles
+(1.2.786) — but the paper's own
+discussion concedes the loop
+'emulates the algorithm with the
+particular input distribution it is
+trained on' rather than identifying
+the algorithm. What measurement on
+the iterates would separate an
+implemented algorithm from a
+distribution-shaped imitation — the
+step directions read against the true
+gradient field, say, or the iterate's
+response to a prompt drawn against
+the training grain — and on this
+paper's models, which side of the
+line does the evidence fall?
+
+Q276, THE DIFFICULTY-MEASURE
+QUESTION. The loop budget (1.2.787)
+is offered as a measure of a task's
+difficulty for the transformer, and
+the paper's own table inverts the
+obvious ranking: the 2-layer network,
+2,100 parameters, settles at b = 12
+where linear regression, 20
+parameters, needs b = 20. If the
+budget does not price the function's
+size, what does it price — the depth
+of iteration the fit's computation
+requires, the conditioning of the
+surface the loop must traverse, or
+the distance from the prompt's
+statistics to the solution's? The
+paper leaves its own measure
+unexplained ('the reason remains
+unclear'), and a measure without a
+theory of itself is a ranking in
+search of a quantity.
+
+Q277, THE EXIT-TRAINED ITERATION
+QUESTION. Q252 asks whether a loop's
+completed iterations can serve as
+references, and locates the
+difference in whether the layers were
+trained as exits. This paper trains
+its iterations as exits — the loss
+charged on the last T of them
+(1.2.785) — and its iterates refine
+monotonically toward the target
+statistics where a dense stack's
+layers peak and move on (1.2.789).
+Would a contrast method of the
+Chapter 56/72 family find usable
+references in a Yang-style loop's
+iterates — and if exit-training is
+what makes an inner state
+reference-grade, is Q252's line
+between depth and recurrence a line
+between two trainings, not two
+architectures?
+
+Q278, THE HORIZON QUESTION. The fixed
+point holds past the trained horizon
+inside the training distribution and
+degrades outside it — held, under a
+scaling shift, with undiminished
+stability at the wrong answer
+(1.2.786, 1.2.788). Is the
+horizon-stability a property of the
+learned map — a region in which the
+block is a contraction — or of the
+data, the region where prompts live?
+The two readings predict different
+failures: a contraction region would
+announce itself by divergence at its
+edge, a distribution boundary by
+confident settling anywhere the map
+was never schooled. Which does the
+loop do, at the edge of its world?
+
+NOVELTY BY AUTHOR — Liu Yang:
+True +1 (the house check, 78.1.3),
+False +0, Unknown +11 (the seven
+concepts 1.2.784-1.2.790, and
+Q275-Q278), Fiction +0.
+NOVELTY BY AUTHOR — Kangwook Lee:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Robert Nowak:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Dimitris
+Papailiopoulos: True +1, False +0,
+Unknown +11, Fiction +0.
+Three of the four authors are new to
+the book and their vectors are drawn
+fresh at 1.5.6. The fourth is not:
+Kangwook Lee's vector stands from
+Paper 043 and was updated at Paper
+050; this filing's increments are
+added to it in place, not drawn
+again (78.1.6).

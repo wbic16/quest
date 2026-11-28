@@ -1,0 +1,71 @@
+Caveats, standing on the
+record beside the filing:
+
+The stability result is about a
+linearization. The LTI surrogate
+drops the nonlinear operator, and
+the work's own late-stage
+explosion at 1.3B arrived
+through the nonlinear side — a
+prelude layer, after some 150k
+steps of stable training. The
+spectral constraint is necessary
+in the work's telling; its
+sufficiency is an empirical
+record — five learning rates,
+four scales — not a proof about
+the full system.
+
+"Parameter-matched" is exact at
+100M and approximate at 350M:
+Table 17 prints Parcae-350M at
+378,558,464 parameters against
+the baseline's 382,765,056 —
+4,206,592 fewer, 1.1%, in
+Parcae's disfavor, so the
+comparison's direction survives
+its own looseness. Against the
+Transformers, the dynamical
+parameters add 0.35-0.83%
+(Table 19).
+
+Parcae never receives a
+hyperparameter sweep of its own:
+in both setups it inherits the
+baselines' best settings, by the
+work's stated fairness design.
+Its margins are therefore lower
+bounds in one direction and
+untested in the other, and the
+work says so.
+
+The laws are fitted at 140M and
+370M, and the work calls them
+"initial" itself. The tandem
+exponents' agreement across two
+scales is the whole of the
+evidence for their universality;
+the two largest models were
+trained at μ_rec = 8 fixed, not
+at their laws' optima, and no
+run in the work tests the laws
+at the scales of the models the
+laws would most like to price.
+
+The test-time ceiling is the
+trained depth: gains plateau
+near μ_rec, so test-time looping
+spends compute approaching a
+floor that training set. The
+unified law prices the approach;
+it does not lift the floor.
+
+The work's state initialization
+is Gaussian in its equations and
+algorithms and "like-init" in
+its tables, while the citing
+chapter's measurements (1.2.536)
+rest on this family's start being
+deterministic where Huginn's is
+noise. The two records stand
+unreconciled (Q356).

@@ -1,0 +1,64 @@
+
+
+# Paper 029 — Open questions Q145-Q148
+
+Q145 — a criterion for lossless
+round-tripping. The paper repairs the loss of
+elided material case by case: where a
+distinction must survive, split the rule so
+the distinction is marked (pexpr against
+bexpr). It gives no general test. Is there a
+decidable property of a grammar — some
+condition on its marked and unmarked
+structure — that prices exactly when its
+serialisation loses nothing, so that a
+grammar could be certified round-trip-safe
+before any document is parsed with it? Or is
+loss a property of grammar-and-corpus pairs,
+checkable only per text?
+
+Q146 — the ambiguity of parsing a parse tree.
+Rebuilding a tree from its serialisation can
+be ambiguous, the paper notes, and leaves the
+matter there. When several trees fit one
+serialisation, the serialiser that continues
+the round trip must in effect choose one.
+Does the choice ever change the data — can
+two trees that fit the same serialisation
+serialise onward to different texts — or is
+the ambiguity always confined to the
+clothing, the trees being representations of
+one datum in the paper's own sense (1.2.400)?
+The paper's neutrality claim suggests the
+second; no argument is given.
+
+Q147 — deciding the subset relation. The
+subset corollary (1.2.403) prices
+compatibility by inclusion between normalised
+grammars, but the paper gives no procedure
+for deciding that inclusion, and for grammars
+of the strength the paper uses — 1-level van
+Wijngaarden grammars, context-free in their
+working power — language inclusion is the
+classical hard case. For which restricted
+classes of ixml grammars is the subset test
+effective, and does the normalisation of
+1.2.401 shrink the problem — is inclusion
+between normalised grammars easier to decide
+than inclusion between the languages they
+came from?
+
+Q148 — where the regress of syntax grounds
+out. Representation neutrality moves the
+declaration up one level: a delivery must
+name the syntax of its grammar as well as the
+grammar (the mediatype example of 1.2.400).
+The paper also exhibits the ixml grammar
+describing itself, in two notations. Is that
+self-description the grounding — a fixed
+point at which the regress stops because the
+grammar's own syntax is the grammar — and if
+so, what exactly must be held fixed by
+convention for the fixed point to hold: the
+mark, the rule punctuation, the character
+ranges?

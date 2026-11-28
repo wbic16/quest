@@ -1,0 +1,27 @@
+
+
+Concept: the Gumbel limit theorem — Theorem
+1.1 of Paper 035, the paper's centre. With
+the centering a_N (1.2.484) and the scale
+b_N (1.2.485) as filed there, the maximum
+M_N (1.2.482) of the Airy_1 process obeys
+P{(M_N - a_N)/b_N <= z} -> exp(-e^{-z}) as
+N grows: centred and scaled, the maximum
+converges in law to the Gumbel distribution
+(1.3.352) — the same limit law that governs
+maxima of independent light-tailed draws,
+reached here for a strongly dependent
+process whose dependence must first be
+proved harmless at the extreme scale. The
+theorem is assembled by the big-block /
+small-block machine (1.2.494) from the
+fixed-interval tail (1.2.486), its two-term
+expansion (1.2.487), and the anti-clustering
+bounds (1.2.490-1.2.492). A second route to
+the same theorem, through the persistence
+estimates of Ferrari and Liu, is sketched in
+the paper's Remark 5.3; the paper's own
+proof is the classical extreme-value route,
+built directly on the local description of
+exceedances. Source: Paper 035. NEW in
+Paper 035.

@@ -1,0 +1,20 @@
+# 1.2.680 — input injection
+
+The device, imported by Paper 050 from
+Yang et al.: the original input's
+embedding is added to the block's input
+at every loop step, so the problem
+itself is re-presented to every
+iteration instead of surviving only in
+the carried state. The paper's ablation
+removes it and degrades unevenly —
+heavily on some tasks, lightly on others
+(Q237) — which is the evidence that the
+loop's memory alone is not what carries
+the input through long runs. The same
+device is spent inside LOTUS's input-
+injected recurrence (1.2.594), in
+another construction; filed here as the
+general device, and the merge weighed
+and held apart at Restructuring Pass
+#31.

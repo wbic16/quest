@@ -1,0 +1,25 @@
+# 1.2.765 — embedding deduplication
+
+The curation machine's removal step:
+each problem is embedded by a small
+mathematics language model
+(Bloom-1.7B, fine-tuned for Chinese
+mathematics), and pairs whose
+embeddings sit too close under
+cosine similarity are treated as
+duplicates and thinned. Deduplication
+by a model's geometry rather than by
+string match — near-duplicates that
+differ in wording, numbers or
+language can be caught, and the
+catcher's own blind spots become the
+table's: whatever the small model
+judges similar is removed, whatever
+it judges distinct is kept, and the
+paper states no threshold, so the
+step's exact appetite cannot be
+re-run from the record. The
+artifact's id range keeps the
+shadow of the removals: 8,476 rows
+spanning ids 0 to 8,976. (Paper 057,
+Chapter 75.)

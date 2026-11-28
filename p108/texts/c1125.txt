@@ -1,0 +1,32 @@
+Concept: biased KL-stable sign
+matrices — the object Paper 103's
+Theorem 3.1 proves does not exist
+at high rank, and from whose
+nonexistence Theorem 1.1 follows.
+Fix ε = 5×10^{−6},
+R0 = ⌈e^{4×10^6}⌉, B0 = r^{3ε},
+κ+ = r^{−1/2+ε}. For integer
+r ≥ R0 there are no finite
+nonempty X, Y, no full-support
+product measure μ = μX × μY, and
+no sign matrix S ∈ {−1,+1}^{X×Y}
+of real rank ≤ r + 1 satisfying
+all four: (1) positive bias
+μ0 = E_μ[S] ∈ [3 r^{−1.6ε},
+1 − 2 r^{−3.2ε}]; (2) (S, μ)
+B0-Bregman regular (1.2.1127);
+(3) sub-Gaussian marginals,
+(E_ν[cX])^2 ≤ 4κ+ DKL(ν∥μX) and
+likewise on Y; (4) one-sided KL
+stability of the doubly-centered
+part A_dc at scale κ+ (1.2.1126).
+§3.1 of the paper builds such a
+tuple from any high-rank Boolean
+matrix lacking a large
+monochromatic rectangle, so the
+impossibility is the theorem.
+Filed attributed: the proof of
+the impossibility (§§4–6) stands
+unchecked by the house (121.1.3).
+Source: Paper 103. NEW in
+Paper 103.

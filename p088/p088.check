@@ -1,0 +1,61 @@
+# House check for Paper 086 (Noriyuki Abe, 'Generalized
+# Jacquet modules of parabolically induced representations',
+# Publ. Res. Inst. Math. Sci. 48 (2012), 419-473, DOI
+# 10.2977/PRIMS/75), against the held text (p088-paper.txt),
+# the citing chapter's held text (p088-citing036.txt) and
+# Paper 083's held text (p088-xiao.txt). Declared before
+# integration. HELD SCOPE: ENTIRE — the publisher's PDF of
+# the journal version of record (no arXiv form exists),
+# fetched once from EMS Press and extracted whole with
+# pdftotext -layout (175,385 bytes, 3,117 lines). The refs
+# leg returned 0 on the alpha-keyed bibliography (moat-prep
+# backlog #1's dialect), so the bibliography was read
+# entire by hand and the frontier hand-verified entire
+# against the queue: 4 in-queue, 0 already filed, 16 new.
+# -- Identity: the journal version stamps itself --
+present p088-paper.txt Publ. RIMS Kyoto Univ. 48 (2012), 419–473
+present p088-paper.txt 10.2977/PRIMS/75
+present p088-paper.txt Generalized Jacquet Modules of Parabolically Induced Representations
+present p088-paper.txt Noriyuki Abe
+present p088-paper.txt abenori@ms.u-tokyo.ac.jp
+present p088-paper.txt Graduate School of Mathematical Sciences, University of Tokyo
+present p088-paper.txt 22E46
+present p088-paper.txt 11F70
+present p088-paper.txt Communicated by M. Kashiwara
+present p088-paper.txt Received April 10, 2010
+present p088-paper.txt Japan Society for the Promotion of Science
+present p088-paper.txt Hisayosi Matumoto
+# -- The citing records: Chapter 54's bibliography, Paper 083's spend --
+present p088-citing036.txt Publ. Res. Inst. Math. Sci. 48 (2012), no. 2, 419–473
+present p088-citing036.txt N. Abe, Generalized Jacquet modules
+present p088-xiao.txt Abe used the Bruhat filtration to study generalized Jacquet modules
+present p088-xiao.txt Lemmas 4.5–4.6
+present p088-xiao.txt Proposition 4.4
+# -- The theorems and the machinery --
+present p088-paper.txt Definition 2.1
+present p088-paper.txt Definition 3.9
+present p088-paper.txt Proposition 4.4
+present p088-paper.txt Lemma 4.5
+present p088-paper.txt Lemma 4.6
+present p088-paper.txt Theorem 4.7
+present p088-paper.txt Theorem 6.1
+present p088-paper.txt Proposition 7.1
+present p088-paper.txt Theorem 7.5
+present p088-paper.txt Theorem 8.8
+present p088-paper.txt Theorem 8.16
+present p088-paper.txt Theorem 8.20
+present p088-paper.txt Proposition A.4
+present p088-paper.txt Corollary A.5
+present p088-paper.txt announced by T. Oshima
+present p088-paper.txt automatic continuity theorem
+# -- Designed items: the held text's own slips --
+present p088-paper.txt sugbgoup
+# -- Filing arithmetic (the preregistration's sums) --
+arith 961 + 12 == 973 tol 0
+arith 2215 + 21 == 2236 tol 0
+arith 324 + 6 == 330 tol 0
+arith 4 + 0 + 16 == 20 tol 0
+arith 453 + 1 == 454 tol 0
+arith 481 + 1 == 482 tol 0
+# -- The queue stands preserved --
+jsonl-rows p088-queue.jsonl == 624

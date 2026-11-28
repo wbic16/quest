@@ -1,0 +1,21 @@
+Paper 038: Decoding Looped Transformers
+Better for (Almost) Free — Weihao Liu and
+seven co-authors at Apple, posted by Will
+as a bare link. A looped Transformer reads
+out a prediction after every recurrent
+iteration and ordinary decoding keeps only
+the last; LoopCD contrasts the final state
+against the first, steering each token by
+the direction recurrence itself travelled
+— no second model, no training. The gains
+are large where decisions are close, and
+they let the loop run at half its
+iterations for 22.5% to 48.2% fewer FLOPs.
+The house checked the paper's arithmetic
+against its own tables and found it exact,
+bar one caption that overstates its table
+by a single displayed unit. Filed as
+Chapter 56, founding cluster AT, the
+trajectory as its own reference — the
+book's first country of decoding. Author
+check: no evidence.

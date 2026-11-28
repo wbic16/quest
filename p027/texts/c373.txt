@@ -1,0 +1,20 @@
+
+Concept: Ding's existence theorem — every regular
+cone has a minimizing expander (Theorem 2.1)
+The paper's starting point, quoted from Ding's
+work: for every regular cone C in R^{n+1} there
+exists a smooth self-expander (1.2.372) asymptotic
+to C. Two properties of the expander Ding builds
+are used downstream and are folded in here because
+the paper never separates them from the existence:
+it has multiplicity one, and it minimizes the
+weighted area E among the hypersurfaces asymptotic
+to C — the variational construction is what buys
+both. Existence alone would not serve the paper:
+the argument of Section 3 runs on one chosen
+expander per cone, and the retraction of Section 4
+needs the choice to be canonical, which existence
+cannot give and uniqueness (1.2.374) does. Filed as
+the paper states it: a cited theorem, load-bearing,
+on an attributed basis.
+Source: Paper 027. NEW in Paper 027.

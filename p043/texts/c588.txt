@@ -1,0 +1,21 @@
+Concept: LOTUS (Looped Transformers
+with parallel supervision on latents).
+Paper 043's method: a looped padded
+Transformer whose K latent blocks, one
+pinned to each gold CoT step (1.2.590),
+are refined in parallel for R
+iterations and supervised directly —
+every latent position scored by
+cross-entropy against its step's gold
+token through the base model's own LM
+head (1.2.591), with the answer loss
+computed in a final forward over the
+post-loop latents. The first latent-CoT
+method to bridge the latent-explicit
+gap at scale (1.2.589): at
+Llama-3.2-3B-Instruct within 1.5 points
+of explicit CoT in-domain on GSM8K and
+above it on the out-of-domain average,
+at 2.5x-6.9x lower thought-phase
+latency. Source: Paper 043 (Fan, Svete
+& Lee, Sections 1, 3, 4.2).

@@ -1,0 +1,19 @@
+# 1.2.679 — emergent convergence of the loop
+
+An observed property of Paper 050's
+trained loops, reported in its Section
+6.4: on four of the six tasks (Addition,
+Copy, Multiplication, Unique Set), the
+decoded output stabilizes after the
+solving step — accuracy saturates and
+the loss flattens — although training
+supervises only the answer at the exact
+step count and never asks for stability
+beyond it. The property is what makes
+overshooting the step count safe, and
+what the maximum-confidence rule rides
+on those tasks. Its absence is as
+informative as its presence: on Parity
+and Binary Sum the output does not
+settle, and the confidence rule still
+finds its step (Q234).

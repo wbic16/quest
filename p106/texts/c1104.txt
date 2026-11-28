@@ -1,0 +1,25 @@
+Concept: the Poisson limit theorem
+for high-level exceedances — Paper
+101's Theorem 1.3 (§1, proved in
+§5): fix λ > 0 and points x_{1,N},
+..., x_{N,N} whose minimal
+separation outgrows (3 log
+N)^{1/3} (condition (1.3)); then
+the count of points where A_1
+exceeds the level (1/2) T(λ/N) — T
+the inverse of s ↦ 1 − F_1(s), so
+the expected count is exactly λ —
+converges in distribution to
+Poisson(λ). For an associated
+process, whose high values
+attract, exceedances at
+separations beyond the (log
+N)^{1/3} scale behave as if
+independent; the separation is
+what buys the independence. The
+proof runs on the
+characteristic-function inequality
+(1.2.1102) and the tail estimates
+(2.10)–(2.11) for the one-point
+law F_1. Source: Paper 101. NEW in
+Paper 101.

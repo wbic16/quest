@@ -1,0 +1,20 @@
+Concept: trajectory-level credit
+assignment. Paper 047's mechanism: a
+single outcome reward — the final
+answer right or wrong — is made to
+supervise every loop of the latent
+thought trajectory (1.2.636) at once,
+by weighting each loop's
+log-probability of the emitted token
+into the policy gradient (1.2.639).
+The credit-assignment horizon collapses
+from the whole refinement chain to one
+step: no intermediate state is decoded,
+scored or believed, and no external
+verifier is consulted about the
+trajectory — the trajectory is trained
+as one object against its own rollout's
+outcome. The repair for terminal-only
+credit (1.2.638). Builds on 1.2.636.
+Source: Paper 047, Sections 3.2 and
+5.1.1.

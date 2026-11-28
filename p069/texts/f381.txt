@@ -1,0 +1,32 @@
+# 1.3.381 — the bit
+
+The smallest named piece of
+information: a single choice
+between two values, written 0 or 1.
+A variable that takes one of K
+values can be spelled in bits —
+ceil(log2 K) of them — and the
+spelling is an address: the bits,
+read as a binary number, name
+which of the K values stands. A bit
+can also be carried as a real
+number: cast 0 and 1 to -b and b
+and the bit becomes a point on a
+line, free to sit anywhere along
+it, and it is read back by a
+threshold — the sign of the number
+says which value stands, negative
+for 0, positive for 1, the zero of
+the line the whole of the reading
+rule. Builds on: a choice, a
+number, and the sign of a number —
+ordinary words. Paper 069 spends
+the definition entire: its analog
+bits (1.2.849) are bits carried as
+real numbers through a diffusion
+trajectory and read by the
+threshold only at the end, and the
+paper's wager is that the carried
+numbers gather near the two poles
+-b and b on their own, so the
+threshold reads them cleanly.

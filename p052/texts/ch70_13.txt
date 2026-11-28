@@ -1,0 +1,93 @@
+# 70.1.3 — The house check
+
+THE HOUSE CHECK — the key re-derived
+from the problems, by script
+(check_answers.py, kept with this
+taking-in; run record check_run.txt):
+twenty-nine checks, twenty-nine exact,
+no failures. The artifact's structure
+first: fifteen rows in each sitting;
+every row's keys exactly question and
+answer; thirty distinct questions;
+twenty-nine answers bare integers in
+[0, 999] — the thirtieth is II-5's,
+whose string carries its unit and
+whose numeric content the same script
+verifies below (70.1.4); the repo's
+inventory exactly the card, the two
+data files and the attributes file;
+the card's two configs naming the two
+files, its licence MIT as the card's
+front matter states. One cross-check
+against the book itself: Chapter 57's
+case study names 821 as the right
+answer, against a base decoder's 271,
+on an AIME 2025 combinatorics problem
+— and the pairing problem of sitting I,
+the set's one combinatorics problem of
+that shape, carries 821 in the key.
+
+Then the key itself, re-derived from
+the problem statements, twenty-two of
+thirty. Sitting I: the base sum (b + 7
+divides 56, the bases 21 and 49, their
+sum 70); the heptagon, whose given
+quadrilateral fixes sin of the apex
+angle at 6/13 and whose area then reads
+588 exactly in radicals; the flavor
+assignments (2,016 in all, 16 mod
+1000); the lattice pairs of the
+quadratic (117, counted whole); the
+permutations divisible by 22 (N − 2025
+= 279); the tangential trapezoid
+(r² + s² = 504 from r + s = 24 and the
+leg 12); the pairing probability over
+all 10,395 pairings of twelve letters
+(821 as m + n); the tangent condition
+on the complex system (the two k values
+23/8 and 123/8, m + n = 77); the
+rotated parabola's fourth-quadrant
+intersection (a + b + c = 62); the
+Sudoku band's count, factorized
+(a-weighted sum 81); the sawtooth's
+thirty-five intersection ordinates,
+summed exactly to (1 + 5√185)/68
+(a + b + c + d = 259); and the cube
+triples modulo 3^7, counted by residue
+convolution (735). Sitting II: the
+collinear area (G at height 24 over
+the base BE = 39, area 468); the
+divisor sum (n + 2 divides 39, giving
+1 + 11 + 37 = 49); the grid colorings
+(82 of 4,096); the telescoping log
+product (106); the nine-point circle's
+arcs (DE + 2·HJ + 3·FG = 336 degrees,
+the numeric content of II-5's
+malformed string); the divisor-lcm
+subsets (27,904 of 32,768, m + n = 237);
+the greedy coin count (greedy optimal
+for 610 of the thousand values); the
+trigonometric zeros (149 — the sine's
+zero level contributing nine roots in
+the interval, not ten, its endpoints
+excluded); the chair subsets (907 mod
+1000); and the 24-gon's equal-length
+matchings (113, the diameter step
+contributing exactly one). The eight
+answers not re-derived stand at 70.1.4
+on the examination's authority. The
+script's first run failed four of the
+twenty-nine — every failure its own: a
+probability taken over 2^15 − 1 subsets
+where the sample space is all 2^15;
+the negative-sine branch of II-9
+missing its period offset, six roots
+short; the diameter step of II-11
+counted as 2^12 matchings where the
+step graph is itself the single
+matching; and the sawtooth sum's
+constant term dropped in extraction,
+one short of 259. Each was corrected
+against the problem statements and the
+run re-made clean before filing; the
+failures stand in this record.

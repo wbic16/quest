@@ -1,0 +1,23 @@
+Concept: inference-time budget
+adaptation. Paper 043's robustness
+finding: a trained LOTUS checkpoint
+accepts changed latent budgets at
+inference without retraining,
+asymmetrically. Width is nearly free —
+varying c from 1 to 50 on a c = 25
+checkpoint moves thought latency only
+about 30 ms, the positions being
+consumed in parallel, and widening past
+the trained value slightly helps before
+plateauing (70.5 at c = 30 and c = 50),
+while narrowing costs accuracy (-19
+points at c = 1). Depth is capped by
+training: accuracy climbs with
+inference-time R to the trained R = 6
+and dips past it (69.3 at R = 7). The
+workspace can be resized and the loop
+shortened at deployment, but the
+trajectory cannot be extended beyond
+the depth it was trained to refine.
+Source: Paper 043 (Sections 4.3.2,
+Tables 6, 8).

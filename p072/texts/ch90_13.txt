@@ -1,0 +1,91 @@
+# 90.1.3 — The house check
+
+Seven declarations ran under the
+harness, and seven pass — one
+shape only: the pre-processor's
+tables arm kept the work's single
+table (Appendix B's
+hyperparameters) at twenty-three
+rows by one column with every
+cell empty on this dialect, so
+the table stands at its shape and
+the numerics ran as named hand
+work against the held text;
+twenty-three further checks were
+worked by hand (verify_tables.py),
+and all twenty-three pass — one
+of them the check working as
+designed against the work's own
+pages, carried at 90.1.4: the
+work's headline claims stand in
+its figures, with no number in
+the text to recompute.
+
+The counting closes entire. The
+examination's split is 7,500 and
+1,000 — 8,500, the printed total.
+The bibliography counts to
+twenty-nine references. The
+related-dataset census the work
+prints stands as printed:
+Dolphin18K at 18K problems,
+AQuA-RAT at 100K, Ape210K at
+210K, ASDiv at 2.3K, and MathQA
+carrying some thirty percent
+inconsistencies in its options.
+The size sweep closes: the
+work's smallest training set, 175
+problems against a 6B model, is
+the 29.2-fold the text calls
+approximately thirty times
+smaller than the full set. The
+no-reasoning ablation closes:
+training without solution steps
+costs 15.4 points, 20.6 down to
+5.2, and the fallen share is the
+quarter the text claims (5.2 of
+20.6 is 0.2524). The error census
+closes, and tightens as it
+closes: Appendix A bounds
+breaking errors below two percent
+of problems, and the body text
+stands inside its own bound, at
+1.7 percent of problems still
+producing disagreements. The
+learning-rate table closes: the
+four base rates fall strictly
+with size — 1.6, 1.2 and 1.0 in
+units of 10^-5 for the 3B, 6B and
+12B models, 6.0 x 10^-6 at 175B —
+and the fifth 1.0 x 10^-5 in the
+table is the verifier's own rate,
+not a fifth model's. The recipe
+closes across the work: two
+epochs for the generator and one
+for the verifier, twenty percent
+dropout, one hundred completions
+a problem, the batch-size factor
+of four between finetuning and
+verification — each stated in the
+body and again in the appendix,
+and agreeing. Figure 8(c)'s three
+hundred completions stand against
+the headline hundred, and the
+exception is declared in the note
+to Table 1 itself. And the
+designed negative stands as the
+check's sharpest finding: the
+body text's percentages are
+exactly four — 20.6 and 5.2, the
+ablation pair; 20, the dropout;
+30, the related-dataset census —
+and the claim the work is known
+by, that a judged 6B matches a
+finetuned 175B, exists only as
+two curves in Figure 5. The work
+prints its evidence as figures
+and its numbers as ablations; the
+check can recompute everything
+the work numbers, and the work
+numbers almost nothing it is
+cited for.

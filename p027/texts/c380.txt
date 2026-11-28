@@ -1,0 +1,24 @@
+
+Concept: The trace at infinity and the expander
+operator — solving on the expander with data at
+infinity
+The analytic tool of Theorem 1.2's last leg, from
+Bernstein and Wang's operator theory. For maps into
+a manifold that are asymptotically homogeneous of
+degree d, the trace at infinity tr^d_infinity(u) is
+the 0-homogeneous limit map read off by rescaling,
+u(Rx)/R^d as R grows — the map's value at infinity,
+as a boundary condition at an end rather than at a
+boundary. The drift operator of an expander,
+L = Delta + (1/2) x . grad - (1/2) on functions and
+its Jacobi-type form L_E on maps, is the
+linearization the theory solves: Corollary 5.8 of
+the cited work produces solutions with prescribed
+trace at infinity. The paper spends it thus: a
+sphere-section of the expander, read as a map, and
+the link of its cone have the same trace at
+infinity — both are the expander's own end read at
+two scales — and the operator theory turns that
+coincidence into the convergence the retraction
+needs at t = 1 (with 1.2.379).
+Source: Paper 027. NEW in Paper 027.

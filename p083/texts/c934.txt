@@ -1,0 +1,32 @@
+# 1.2.934 — Surjectivity onto the Casselman-Jacquet quotient
+
+Proposition 6.1 (Theorem 1.2(2)):
+the canonical map pi ->
+CJ^infty_P(pi) is surjective, and
+the sequence 0 -> CJ^infty_{s,P}(pi)
+-> pi -> CJ^infty_P(pi) -> 0 is a
+strict short exact sequence in
+Rep^{infty,F} — the submodule is
+exactly the quotient map's kernel.
+The work marks the contrast itself
+(Remark 1.3): for (g,K)-modules the
+corresponding canonical map is
+INJECTIVE, not surjective; the
+difference is completeness. The
+exactness profile around the result:
+both functors preserve
+epimorphisms, and the quotient
+functor preserves surjectivity
+(Propositions 7.1 and 7.2); but the
+quotient functor does NOT preserve
+injectivity — Example 7.3 is an
+explicit counterexample, built on
+S(R^x) sitting inside a larger
+Frechet space in which it is not
+complete. The surjection the book
+already holds inside 1.2.507 — q_pi,
+stated there for Paper 036's
+setting — is this proposition's
+special case, here proved for the
+whole moderate-growth category.
+(Paper 082, Chapter 100.)

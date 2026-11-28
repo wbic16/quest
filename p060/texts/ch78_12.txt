@@ -1,0 +1,55 @@
+# 78.1.2 — State machines
+
+M1, the looped in-context solver: the
+paper's inference machine (Sections
+3-4). From PROMPT EMBEDDED, the
+machine sets the state to zero and
+LOOP-STEPS: each step applies the one
+block to the state plus the prompt —
+the input injection (1.2.680) spent
+at every step — until the run is
+stopped, when it READS OUT the
+prediction at the query position.
+NAMED GAPS: no state counts the steps
+against any budget — at inference the
+loop runs as long as it is run, and
+the paper's fixed point (1.2.786) is
+the only stopping story it has; no
+state tests convergence — no
+iterate-difference is ever compared
+to a tolerance, so the machine cannot
+know it has settled, only be observed
+to have settled; and no state detects
+that the prompt has left the training
+distribution, where the settled
+solution is held with the same
+stability and is wrong (1.2.788).
+Home: 78.1.2; concepts 1.2.680,
+1.2.784, 1.2.786. [stated]
+
+M2, the fixed-point training machine:
+the paper's stated procedure for
+making M1 settle (Section 4,
+Appendices B and E). A prompt is
+SAMPLED from the function class; the
+block is UNROLLED b times under input
+injection; the LOSS IS COMPUTED on
+the last T iterates only (1.2.785)
+and averaged over all prompt
+prefixes; over training, b is
+SCHEDULED upward, the window sliding
+from [1, T] to [b - T, b]; the
+parameters are UPDATED by Adam. The
+pair (b, T) is chosen per task by
+search for the minimum that prevents
+divergence past the horizon (1.2.787).
+NAMED GAPS: no state verifies that
+the learned map is a contraction —
+stability is empirical, per task,
+never certified; and no state chooses
+(b, T) — the pair is searched by hand
+per task, the paper itself naming
+adaptive looping as the future work
+that would close the gap (Section 6).
+Home: 78.1.2; concepts 1.2.784,
+1.2.785, 1.2.787. [stated]

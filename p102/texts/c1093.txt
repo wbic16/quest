@@ -1,0 +1,37 @@
+Concept: exactness of the
+derivative functors — Paper 100's
+Proposition 1.8 (Corollary 3.14).
+Each derivative functor D^{k+1} :
+CW_{GL_n} → Smod_{M_{n−k}} of
+1.2.1092 is exact on the
+Casselman-Wallach category: short
+exact sequences of
+Casselman-Wallach representations
+of GL_n(ℝ) or GL_n(ℂ) map to short
+exact sequences of smooth
+M_{n−k}-modules. The proof runs
+through the spectral decomposition
+(1.2.1091): Ψ^k is exact on the
+layers the decomposition supplies
+(Ψ^k(σ_{i,j}) Hausdorff by
+[WZ25]), and the successive
+quotients of the
+Bernstein-Zelevinsky filtration
+are closed in the derivative. This
+settles, affirmatively, the
+question Aizenbud-Gourevitch-Sahi
+left open at [AGS15a, §3.1, (3)] —
+whether the archimedean
+derivatives, defined through a
+Hausdorff quotient that need not
+preserve exactness in general, are
+exact on the representations that
+matter. With exactness, the
+derivatives behave as functors of
+the category and not only of its
+objects: the filtration of
+1.2.1092 is functorial, and the
+highest derivative is a
+well-defined invariant of short
+exact sequences. Source: Paper
+100. NEW in Paper 100.

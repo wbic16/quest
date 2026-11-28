@@ -1,0 +1,23 @@
+# 1.2.806 — the zeroed tail
+
+Classifier-free guidance can set a
+task's small nonzero success rate to
+exactly zero (Sanchez et al., Paper
+062, on HumanEval): problems the
+unguided model solves rarely — a low
+but nonzero pass rate over many
+samples — are solved never under
+guidance, so the method's pass@1
+gain inverts as the sample budget
+grows, pass@100 falling even where
+pass@1 rises. The mechanism is the
+device itself: sharpening the
+distribution toward the conditioning's
+mode spends the tail where the rare
+correct samples live. A guidance
+gain quoted at one sample is
+therefore a claim about the head of
+the distribution only; the tail's
+price is part of the method, not an
+accident of its settings (Q285).
+(Paper 062, Chapter 80.)

@@ -1,0 +1,12 @@
+Foundation: an Elo rating. A number kept
+for each competitor in a field of pairwise
+comparisons: when two are compared, the
+higher-rated is expected to win more
+often, and a gap of 400 points means the
+judge picks the higher about ten times as
+often as the other. Ratings built this way
+rank their field; they are not rates of
+success, and a rating means nothing
+outside the comparisons that made it.
+Builds on: comparison, probability.
+Source: Paper 037 (TASK_DIMENSIONS.md).

@@ -1,0 +1,50 @@
+# 1.2.870 — the ranked selection
+
+Sample many, keep the judge's
+favourite. The procedure: draw
+one hundred completions of the
+problem at temperature 0.7, score
+each with the trained verifier
+(1.2.869), and return the one it
+ranks first — or, in the work's
+softened variant, let the top
+solutions vote by their final
+answers, weighted by the judge's
+scores. Its delta against the
+counted measures is what makes it
+a concept and not a recipe.
+pass@k (1.2.855) prices an oracle:
+any sample passing counts, as if
+a perfect judge picked among the
+draws. This procedure is the
+oracle pick made real with an
+imperfect judge — the country's
+first attempt to cash the
+pass-at-hundred it had only been
+counting — and the work measures
+what the substitution costs and
+gains at every budget: at small
+budgets the judge's pick beats
+even majority voting over the
+draws; at one hundred it beats
+the single guess by a wide
+margin; and the margin is not
+free. Past roughly four hundred
+candidates the selection stops
+improving and then worsens:
+search long enough against a
+fallible judge and the search
+finds the solutions that fool
+it — adversarial completions the
+judge scores above honest ones.
+The ceiling is the concept's
+second half: a ranked selection
+carries its judge's error surface
+as its own limit, and the better
+the search, the more surely it
+finds the surface's holes. Where
+the ceiling sits for other judges
+— including the book's one
+resident judge, spent as reward
+across a whole training run — is
+Q325. (Paper 072, Chapter 90.)

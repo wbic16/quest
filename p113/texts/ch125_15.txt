@@ -1,0 +1,60 @@
+# 125.1.5 — Open questions, Paper 107 (Q486–Q488)
+
+Q486 — The boundary at ε = 0: the
+class of 1.2.1194 lets ε approach
+0, so the decay may sit
+arbitrarily close to the critical
+rate log^{-1} k of Mittal and
+Ylvisaker, but Theorem 1 needs
+εk* ≥ 1. At exactly the critical
+rate, does the worst-case FDR
+U(α;0,C) of 1.2.1193 stay bounded
+in m, or does the logarithm
+return? A counterexample at the
+rate, or a proof that reaches it,
+settles the sharpness of the
+paper's condition — and with it
+how much of Lei's conjecture
+(that the worst-case Gaussian FDR
+does not grow with m) this route
+can carry.
+
+Q487 — Past the distance
+geometry: equicorrelation and
+one-factor structures stand
+outside the class (1.2.1200), and
+on factor ground Lei's bound has
+the better rate, O(α√log(1/α)).
+Is there a dimension-free bound
+uniform over the union — decaying
+classes and factor classes
+together — or is decay in index
+distance essential to any proof,
+the Hermite route's or another's?
+What invariant separates the
+dependence shapes BH tolerates
+for free from those it pays for?
+
+Q488 — The constants in practice:
+the bound's flat values at
+working settings (0.97-1.0 at
+α = 0.1, π0 = 1) stand an order of
+magnitude above the empirical FDR
+the paper simulates (0.09-0.11).
+Is the gap the worst case's own
+price — the supremum over μ and Σ
+buying configurations practice
+never meets — or slack in the
+route (the Ψ-integral's min{1,g},
+the τ-pricing of strong lags)?
+A matching lower bound on U over
+the class, or a tightened upper
+route, decides which.
+
+NOVELTY BY AUTHOR — Zuofeng
+Shang: True +2, False +0,
+Unknown +18, Fiction +0.
+
+NOVELTY BY AUTHOR — Wenge Guo:
+True +2, False +0, Unknown +18,
+Fiction +0.

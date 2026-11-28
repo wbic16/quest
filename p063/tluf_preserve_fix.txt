@@ -1,0 +1,12 @@
+before transferred (attempt 1)
+7e256c3bcc76b4f01e10187d50022dadb570b2da4fa9c82c28ace0d16a2dc703  /home/wbic16/p063-before.phext
+9818e200e88c6045931eddeda20d3388616e13b78bbfce83458b9060bf53fd24  /home/wbic16/p063-after.phext
+=== PRESERVE (true before) ===
+mode: preserve
+before: /home/wbic16/p063-before.phext (4068521 bytes, xxh64 59cc59c68a985ccc) — 1851 scrolls, 1851 entries; counts: True 597 (stipulation 451, verified 146); False 2 (refuted 2); Unknown 1245 (attributed 1131, open 52, synthesis 60, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/p063-after.phext (4111333 bytes, xxh64 0bf66d8f4c082d05) — 1869 scrolls, 1869 entries; counts: True 599 (stipulation 451, verified 148); False 2 (refuted 2); Unknown 1261 (attributed 1146, open 53, synthesis 60, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 18 additions, 0 legal transitions, 1851 unchanged
+verdict: ACCURATE
+assumptions: none
+preserve exit: 0

@@ -1,0 +1,19 @@
+Concept: gradient signal-to-noise at
+the latent level (latent GSNR). Paper
+047's diagnostic: the GSNR instrument
+of Liu et al. (2020) computed on
+gradients taken with respect to the
+final loop's latent-thought logits,
+per prompt over sampled rollouts, then
+averaged in log space. It prices the
+learning signal, not the policy: on
+the hardest benchmarks trajectory-level
+credit (1.2.637) raises it significantly,
+on the saturated benchmark it falls —
+which the paper reads as gradient
+saturation at mastery, not degradation.
+The measurement is the paper's evidence
+that the richer signal lands where
+credit assignment is hardest. Builds
+on 1.2.637. Source: Paper 047,
+Appendix A.7.

@@ -1,0 +1,154 @@
+===== 1.2.1034 (971 chars) =====
+Concept: moderate growth, the paper's
+form — the growth condition of Paper
+093 (its Introduction, p. 385). A
+continuous representation of G on a
+Frechet space V is of moderate growth
+if for every semi-norm p on V there
+exist a positive integer N and a
+semi-norm v with p(pi(g)v) bounded by
+||g||^N v(v) for all v in V and g in
+G, where ||g|| is the Banach norm of
+an algebraic embedding of G in a
+matrix algebra. The condition is the
+paper's ground: the representations
+it builds all live under it, any
+Banach-space representation satisfies
+it, and Paper 086 spends this paper
+at p. 391 for the class it defines
+its Jacquet modules over — finite-
+length moderate growth Frechet
+representations. Filed in the paper's
+own seminorm form, beside the
+exposition's form at 1.2.1022 (which
+runs through U(g)-translates and
+carries the category HF^mod(G)); the
+two forms are one condition, and
+neither scroll states the other's
+construction.
+Source: Paper 093. NEW in Paper 093.
+
+===== 1.2.390 (1028 chars) =====
+
+
+Concept: the spherical conormal identities — the
+boundary's curvature bookkeeping Lemma 4.1 of
+the paper. Along a spherical free boundary, in
+the boundary frame with e_n = mu: A_{a mu} = 0
+for a < n; R nabla_{e_a} mu = e_a; R
+nabla^perp_mu H = H; and the conormal
+derivatives of the second fundamental form are R
+(nabla_mu A)_{ab} = delta_{ab} A_{mu mu} -
+A_{ab} and R (nabla_mu A)_{mu mu} = 2H - n A_{mu
+mu}. These identities are the paper's boundary
+instrument: they are spent at three distinct
+points of the argument — the pinching
+calculation of Section 4 (the identity (4.3)
+behind 1.2.391), the planarity sign of Section 5
+(1.2.392), and the boundary exclusion of Section
+7 (the boundary leg of 1.2.386) — and so stand
+as a concept of their own under the instrument
+rule, not folded into any one of their products.
+Everything the sphere gives the proof is in
+these five lines: the boundary is not a wall the
+estimates stop at, but a source of exact
+identities the estimates consume. Source: Paper
+028. NEW in Paper 028.
+
+===== 1.2.622 (702 chars) =====
+Concept: decodable latent blocks. A
+property of LaDiR's construction:
+because the thought space's decoder is
+the frozen backbone LLM, any latent
+block — finished or mid-formation — can
+be decoded to the text it encodes, and
+the paper's Tables 3, 5, 6 and 7 are
+exactly such decodes. Interpretability
+here is not an instrument applied after
+the fact but a consequence of the
+space's construction: the latent
+vocabulary was built to be read. It is
+also the property that makes
+self-correction along the path (1.2.616)
+observable at all — and the property
+Q214 presses, since what the decoder
+renders and what the latent holds are
+separable questions. Source: Paper 045,
+Sections 3.1 and 4.4, Appendix D.
+
+===== 1.2.388 (1074 chars) =====
+
+
+Concept: the dimension split — where quadratic
+convexity supplies its own quadratic bound, and
+where one must be assumed beside it Both
+convergence theorems divide at n = 8. For n >=
+8, quadratic convexity with kappa = 14/5 itself
+gives |A|^2 < (4/3n) |H|^2 (Section 2 of the
+paper), the quadratic control the curvature
+estimates spend, and no second hypothesis is
+needed. Below the split the bound does not
+follow, and each theorem assumes its own: the
+closed theorem, for 5 <= n <= 7, assumes |A|^2 <
+c_n |H|^2 with c_n = 3(n+1)/(2n(n+2)); the free
+boundary theorem, for 4 <= n <= 7, assumes |A|^2
+< (4/3n) |H|^2. Below the theorems' floors the
+picture changes again: for 2 <= n <= 4 the
+additional pinching of the closed theorem
+coincides with strict Andrews-Baker pinching, so
+no new statement is made there. Filed as its own
+concept under the grain rule: the split is a
+load-bearing clause of both stated theorems, not
+a remark — each side of it carries a different
+hypothesis, and the low dimensions it leaves out
+stand as Q141. Source: Paper 028. NEW in Paper
+028.
+
+===== 1.2.603 (823 chars) =====
+Concept: the reward-tilted latent
+policy. The closed form of the paper's
+optimization: maximizing expected latent
+reward subject to a Kullback-Leibler
+penalty against the reference policy
+gives, exactly, the reference policy
+re-weighted by the exponential of reward
+over temperature — the tilted policy is
+proportional to the reference times
+exp(r/beta) (the paper's Theorem 1). The
+optimum of latent reward optimization is
+therefore not a new model but a tilt of
+the old one: trajectories the reward
+model scores high become proportionally
+more likely, and beta sets how sharply
+the distribution leans. Every selector
+in the paper is an approximation to this
+one object, or — in the case of
+acceptance by reward gap (1.2.604) — an
+exact realization of it. Builds on
+1.3.371. Source: Paper 044, Section 5
+and Appendix E.1.
+
+===== 1.2.484 (898 chars) =====
+Concept: the centering a_N — the level about
+which the maximum of Paper 035 fluctuates.
+With kappa = 4 sqrt(2)/3 and gamma =
+kappa^{-2/3} = (1/2)(3/2)^{2/3}, the
+centering is a_N = gamma (log N)^{2/3} +
+(gamma/9)(log log N + log(3/(2 pi^3))) /
+(log N)^{1/3}: a leading term of order
+(log N)^{2/3} — the first-order growth of
+M_N (1.2.482) — corrected by a second-order
+term of order (log log N)/(log N)^{1/3}
+whose two pieces each carry a load: the
+coefficient gamma/9 is exactly what kills
+the log log N term in the calibration
+identity H(a_N) = log N + o(1), and the
+constant log(3/(2 pi^3)) is exactly what
+kills the constant term (the paper's Lemma
+5.1, whose two cancellations the house
+verified by reading, 53.1.3). The centering
+is read off the fixed-interval tail
+(1.2.486): it is the level at which one
+unit interval expects to exceed about once
+in N. Source: Paper 035. NEW in Paper 035.
+

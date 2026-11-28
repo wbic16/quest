@@ -1,0 +1,19 @@
+Concept: the window residual field. For
+a loop block g — the composition of the
+window's layers — the field
+F_g(x) = g(x) - x: the change the block
+works on its input, separated from the
+input itself. Because each layer is
+residual, the block's field telescopes
+into the sum of its layers' fields along
+the trajectory (the paper's Eq. 9,
+proved in its Appendix B.1): the block's
+total change is the sum of the changes
+its layers make one after another.
+Naming the field is what lets the paper
+treat the block as a single object with
+a dynamics, rather than a stack of
+separate maps — every strategy the
+wrapper offers is a way of following
+this one field. Source: Paper 040
+(Section 2.3).

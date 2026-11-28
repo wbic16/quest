@@ -1,0 +1,65 @@
+# Chapter 121 — Paper 103: Breaking the Square-Root Barrier for the Log-Rank Conjecture (Cogentic)
+
+'Breaking the Square-Root Barrier
+for the Log-Rank Conjecture' — a
+paper with no human byline. Its
+first page carries only a
+footnote: 'This paper was
+entirely obtained by Cogentic
+[4], an agentic framework for
+mathematical discovery, using
+Gemini 4 as the base model.
+There was no human interaction
+other than the initial prompt
+for Cogentic to generate a full
+proof.' The directory record
+(google-research/google-research,
+cogentic_research_papers/
+logrank_conjecture/, tree at
+commit 4a7bc8ab0bc7) adds that a
+Lean 4 formalization 'has also
+been completed and will be
+released in a companion
+submission' — announced, not
+held; and the harness was built
+by Yang Cai, Vineet Gupta,
+Yanchen Jiang, Christopher Liaw,
+Aranyak Mehta, Grigoris Velegkas
+and Di Wang (Google Research and
+Google DeepMind), the system's
+makers, not this work's authors.
+A Will-directed test-filing: Will
+chose this paper from the
+Cogentic directory assessment in
+the MOAT chat (2026-11-25) to be
+filed end to end, the filing
+itself the grade. No queue rank —
+the queue is untouched by this
+filing. The text is held entire:
+paper.pdf, 823,350 bytes, 37
+pages, fetched once from the
+tree at the named commit and
+reused for every leg; no
+partial-text clause applies. The
+claim (Theorem 1.1): with
+ε := 5×10^{−6}, C := 2^{38} and
+C′ := 750 C, every Boolean matrix
+of real rank r ≥ 1 has a
+monochromatic rectangle of
+density at least 2^{−C r^{1/2−ε}},
+and every rank r ≥ 2 matrix
+satisfies D^cc(M) ≤ C′ r^{1/2−ε}
+— past the square-root line of
+Lovett (2016) and Sudakov and
+Tomon (2023). Cluster BA's first
+paper (121.2.2). Twelve concepts
+(1.2.1120–1.2.1131), no
+foundation, five questions
+(Q467–Q471), two state machines
+stated. TRIGGER CROSSED: the
+concept ledger reaches 1,131,
+and its first concept (1.2.1120)
+crosses the 1,120 line set by
+Restructuring Pass #52 —
+Pass #53 stands due and is NOT
+run by this filing.

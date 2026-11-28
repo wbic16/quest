@@ -1,0 +1,129 @@
+THE WORK. Lizhang Chen, Jonathan Li,
+Chen Liang, Ni Lao and Qiang Liu
+(University of Texas at Austin),
+'Training-Free Looped Transformers',
+arXiv:2605.23872v1 [cs.LG], 22 May 2026
+— read entire in HTML form (appendices
+included) on 2026-11-24. Chen and Li are
+co-first authors. The experiments
+consumed about 20,000 H100-80GB
+GPU-hours by the paper's own account
+(its Appendix F).
+
+THE WRAPPER (the paper's Section 2). A
+frozen checkpoint
+f = L_{N-1} o ... o L_0; a contiguous
+window [a, b] names the loop block
+g = L_b o ... o L_a; the wrapped pass is
+post-loop o g^(K) o pre-loop (1.2.547),
+at (b - a + 1)(K - 1) extra block-layer
+evaluations. Iteration comes in two
+modes: block-mode (1.2.553), the block
+composed then iterated, and layer-mode
+(1.2.554), each layer iterated in place
+— the necessary mode on
+mixture-of-experts backbones, where
+block-mode re-evaluates gating on
+perturbed states and spends itself on
+routing thrash (1.2.555).
+
+THE READING (Section 2.3). A pre-norm
+residual block is one forward Euler step
+at h = 1 on its own residual field
+(1.2.548, 1.2.549): F_g telescopes as the
+sum of the window's layer fields (Eq. 9;
+proof at Appendix B.1, read by the house
+and sound). Naive looping therefore
+integrates to t = K — past the endpoint
+the post-loop layers were trained to
+receive — and the paper's programme
+follows from endpoint preservation
+(1.2.550): integrate the same t = 1
+endpoint more finely. Damped
+sub-stepping (1.2.551) is the first
+correction; the shipped strategy is a
+three-stage anchored Runge-Kutta scheme
+whose output is exactly
+beta*g(x_0) + (1 - beta)*F^K(x_0)
+(1.2.552, Eq. 16; proof at Appendix B.2,
+read by the house and sound, one
+cosmetic typo). Around these the paper
+benches the classical alternatives —
+midpoint and Heun, RK4, heavy-ball
+momentum, Anderson acceleration, Aitken
+extrapolation, step schedules, norm
+stabilization, polynomial blending — and
+they fail in an instructive order
+(1.2.557).
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The
+looped forward pass (Algorithms 1-3,
+Appendix C.1): PRE-LOOP (the layers
+before the window applied once; the
+window's input stashed as the anchor)
+gives way to STAGES (the K stage
+evaluations, each a damped step read
+against the anchor, the running field
+accumulated), then BLEND (the window's
+output formed as the anchored blend),
+then POST-LOOP (the remaining layers
+applied once to the blended state).
+(ii) The decode-time cache protocol
+(Appendix C): SNAPSHOT (each loop
+layer's cache length recorded),
+LOOP-WRITE (an iteration attends to the
+past cache and writes its own entries),
+RESTORE (the cache cropped back to the
+snapshot, the iteration's writes
+annulled), STASH (after the final
+iteration, exactly one canonical entry
+per loop layer, from the blended output
+or the window's input) — the machine
+that keeps the invariant of 1.2.558.
+
+THE EXPERIMENTS (Section 3). Seven
+checkpoint families by the paper's count
+— Qwen3 dense (base and instruct),
+Qwen3-30B-A3B and Qwen1.5-MoE, Llama-3.2,
+DeepSeek-V2-Lite, Moonlight — under a
+fixed recipe: a three-stage Runge-Kutta
+loop at the mid four layers, block-mode
+for dense backbones, layer-mode for MoE.
+Of the 45 (model, benchmark) cells the
+paper surveys, 27 improve by more than
+0.3 points, 12 stand neutral inside that
+band, and 6 regress, the regressions
+concentrated in sub-3B distilled
+checkpoints on knowledge
+multiple-choice. The main table's
+largest gains: Qwen3-4B-Instruct +2.64
+on MMLU-Pro and +2.01 on GPQA-Main,
+Qwen1.5-MoE +2.30 on ARC-Challenge. A
+leakage-free transfer run — the 30B MoE
+at a window fixed in advance by the
+depth fraction rule (1.2.556), no
+per-cell search — improves all nine of
+its benchmarks. The failed-configuration
+log (Appendix G) is the paper's honesty
+instrument and the filing leans on it:
+naive looping's collapse, the
+catastrophic cache settings, wide
+windows, the screen that position search
+overfits (1.2.560). Wall-clock (Appendix
+I): looping the prefill only costs
+nothing measurable; looping every decode
+step costs about 22% at K = 3 on the one
+profiled configuration.
+
+THE LIMITATIONS, as the paper states
+them (Section 5): gains are real but
+modest and conditional — they depend on
+window placement, cache handling and the
+iteration strategy, and are not
+universal across model families; sub-1B
+and heavily distilled checkpoints can
+regress on knowledge-heavy multiple
+choice even after tuning. The paper's
+own framing of its selection protocol is
+weighed at 58.1.4.

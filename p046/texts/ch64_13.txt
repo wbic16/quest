@@ -1,0 +1,62 @@
+THE HOUSE CHECK — the paper's printed
+arithmetic, recomputed (the checker's
+script and its run record are kept
+with the pass's papers). One hundred
+and one checks; ninety-five exact;
+six tensions, all carried to 64.1.4 as
+caveats. No claim of the filing's
+rests on a tensioned figure, and no
+False is filed.
+
+VERIFIED EXACT, in the paper's own
+figures: of Table 1's eighteen row
+averages, sixteen stand within
+rounding of their cells — including
+every LT-Tuning row (36.4, 52.4, 68.8
+and the adapter's 70.3) — and all ten
+of Table 1's printed gain annotations
+recompute exactly, each measured
+against the best baseline cell of its
+column (the adapter row's +5.4 on
+GSM8K-NL, +11.1 on MultiArith, +4.7 on
+SVAMP and +4.3 on the average among
+them). The introduction's headline,
+'up to a 4.3% average improvement over
+the strongest prior method', is exact
+as a points reading (70.3 over
+Soft-Thinking's 66.0). Section 5.3's
+scale claims stand: LT-Tuning's
+average is the best at all three
+scales, and Coconut's printed averages
+read 50.3 at 3B and 41.5 at 8B as the
+prose says. The adapter's MultiArith
+gain reads 92.8 to 96.1 in the table,
+as in the prose. Table 2 stands whole:
+all ten ablation averages within
+rounding, its LT-Tuning rows identical
+to Table 1's, and all eight printed
+drops exact against the full method
+(-3.9, -8.0, -11.3 and -9.1 at 3B;
+-6.7, -23.5, -7.2 and -6.5 at 8B);
+Section 5.4's orderings stand with
+them — at 8B the pause-token ablation
+(61.6) does outperform the fusion-less
+one (45.3), and the largest drops fall
+where the prose puts them. Table 6
+stands: all three layer averages
+within rounding, the last-layer row
+identical to Table 1's 8B row, and the
+last layer the best, as claimed.
+Appendix F's worked examples stand
+under recomputation: of the
+thirty-four printed calculation
+annotations across the five problems,
+thirty-three evaluate exactly; all
+eighteen of LT-Tuning's own
+annotations are exact, and its five
+final answers
+are the correct answers to the five
+problems — the explicit-CoT outputs
+shown beside them err semantically on
+four problems and arithmetically on
+the fifth (64.1.4, item v).

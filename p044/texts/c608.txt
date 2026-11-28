@@ -1,0 +1,22 @@
+Concept: the generalist latent reward
+model. The paper's transfer finding: a
+latent reward model trained on one
+domain's trajectories scores another
+domain's trajectories well enough to
+select by, and a single general LRM
+trained on the pooled domains performs
+on par with the domain-specific models.
+The correctness signal the probe reads
+is therefore not a dialect of one task
+family: whatever geometry separates
+right thinking from wrong thinking is
+substantially shared across arithmetic,
+commonsense and code. The finding is
+what makes the instrument cheap to keep
+— one probe held across domains rather
+than a probe per problem kind — and it
+is evidence about the signal, not about
+the sampler: transfer is a property of
+what the trajectories carry. Builds on
+1.2.601. Source: Paper 044, Section 6.3
+and Figure 4.

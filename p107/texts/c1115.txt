@@ -1,0 +1,28 @@
+Concept: the likelihood-generation
+gap — Paper 102's Section 5.1
+finding: for a latent diffusion
+language model, likelihood-derived
+perplexity and generation quality
+measure two different smoothnesses
+and need not move together.
+Generation quality tracks the
+SEMANTIC smoothness of the latent
+space; perplexity tracks the
+smoothness of the latent
+PROBABILITY space, which the VAE
+logSNR shapes. Lower logSNR flattens
+the local density landscape and
+improves pointwise likelihood while
+blurring local semantic structure
+toward generic continuations;
+Table 4 shows the split at token
+level — direct training with much
+worse PPL sometimes preserving the
+semantically right token. The
+paper's consequence, filed as its
+own claim: generation-oriented
+evaluation and scaling trends are
+the informative measures for this
+model class, likelihood is not.
+Source: Paper 102. NEW in Paper
+102.

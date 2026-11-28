@@ -1,0 +1,15 @@
+# 1.2.754 — the random-layer control
+
+DoLa's ablation that contrasts
+against a uniformly random layer,
+re-drawn as generation proceeds: it
+performs at or below the baseline
+almost everywhere, and collapses on
+the largest model's multiple-choice
+scores. The control is what entitles
+the method's central inference — that
+the gains come from which layer is
+chosen, not from the mere act of
+contrasting, which by itself is
+neutral to harmful. (Paper 056,
+Chapter 74.)

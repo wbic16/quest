@@ -1,0 +1,23 @@
+Concept: The de Rham lower bound — Proposition 4.15,
+the right side of the inequality priced from below
+Proposition 4.15: dim U_n^dR / F^0 is at least a constant
+times (the sum of b_k for k up to n) minus g^n. The
+right side of the dimension inequality is the whole sum
+of the graded pieces, less a term exponential in the
+genus alone. Two cited inputs carry the proof: dim
+U_n^dR equals the sum of the b_k, by Olsson's comparison
+between the etale and de Rham fundamental groups (cited
+through Corwin-Zehavi); and dim F^0 gr_k U is at most
+g^k, Kim's bound on the zero step of the Hodge
+filtration (cited). Against the growth of 1.2.356 —
+alpha^n / n with alpha > g — the subtracted g^n is of
+smaller order: the de Rham side is, to main order, the
+full sum of the b_k. That is the mark the Selmer side
+must be beaten below, and it is beaten by the half of
+1.2.358 together with the power saving of 1.2.346. The
+paper prices the two sides of its inequality in two
+separate propositions on different inputs, and the
+filing keeps them apart under the split rule: this
+concept is the right side; 1.2.358 is the left side's
+main term.
+Source: Paper 025. NEW in Paper 025.

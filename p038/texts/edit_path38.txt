@@ -1,0 +1,43 @@
+PAPER 038 (2026-11-24) — Decoding Looped
+Transformers Better for (Almost) Free
+(Liu, Zheng, Chen, Dilip, Bai, Jiao, Wang,
+Zhang), a training-free contrastive
+decoding method for looped Transformers:
+the final recurrent state contrasted
+against the first, in logit space at one
+extra readout or in hidden space at none,
+across the Ouro, Huginn, Parcae and
+Looped-Qwen3 families. Chapter 56. Cluster
+AT founded — the trajectory as its own
+reference: the looped Transformer; the
+recurrent trajectory; contrastive
+decoding; LoopCD; LoopCD-Logits;
+LoopCD-Hidden; the guidance strength; the
+weak-to-strong trajectory; the two parts
+of the contrast; the concentration on
+close decisions; depth halving at held
+accuracy; coda attenuation; the
+completed-iteration reference; burn-in
+under noise initialization. Two
+foundations laid down: pass@k (1.3.365)
+and the Jensen-Shannon divergence
+(1.3.366). One word filed by the tracker:
+coda (1.3.367). No revision of held
+concepts. One claim stands by receipt:
+the house's check of the paper's internal
+arithmetic (56.1.3). Questions Q186-Q189
+opened; none closed. A Will-posted
+taking-in: no seal, no score, the
+pre-registered sample untouched (it closed
+at Paper 036). The Novelty Index stands at
+0.0261 and the Oracle holds, about 75%,
+entered in the ledger only, on the grounds
+at 1.1.4. Its author check stands at
+56.1.6. No restructuring pass fell due:
+the count, 536, stands short of the 560
+line and Paper 038 of the Paper 042 line
+set at Pass #24.
+
+NEXT: the next restructuring pass falls due
+at Paper 042 or 560 canonical concepts;
+questions stand open at Q189.

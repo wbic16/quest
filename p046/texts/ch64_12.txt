@@ -1,0 +1,140 @@
+THE WORK. Weihao Liu, Dehai Min and Lu
+Cheng (Department of Computer Science,
+University of Illinois Chicago),
+'Latent Thoughts Tuning: Bridging
+Context and Reasoning with Fused
+Information in Latent Tokens',
+arXiv:2602.10229v1 [cs.CL], 10 February
+2026 — read entire in HTML form
+(appendices A-F included) on
+2026-11-24. A version 2 stands (10 July
+2026) and the work appears at ICML
+2026 (PMLR 306); the filing reads v1
+(64.1.4). The paper asks why latent
+reasoning breaks as models grow, and
+answers with a diagnosis before a
+method: feeding a model's hidden state
+back as its next input crosses two
+spaces that were never the same — the
+output contextualized space and the
+input embedding manifold — and the
+crossing compounds until the latent
+tokens of different problems collapse
+onto one another. Assistant-model
+methods avoid the crossing and pay in
+misalignment; probability-weighted
+embeddings stay in the input space and
+pay in context. LT-Tuning is the
+repair built from the diagnosis.
+
+THE CONSTRUCTION (the paper's Sections
+3 and 4). Latent reasoning is framed
+as a recurrent evolution, h_t =
+F(h_{t-1}, z_t), and the work is the
+choice of z_t. Stage 1 of the
+three-stage latent curriculum
+(1.2.631) fine-tunes the base model on
+explicit chain-of-thought. Stage 2
+builds the dynamic data: the stage-1
+model's confidence is read along each
+gold chain, and at every position
+where it falls below the threshold tau
+a run of <thinking> placeholders —
+the thinking token as control signal
+(1.2.627) — is inserted, a random
+count from 0 to k: confidence-driven
+latent insertion (1.2.626). The latent
+tokens are initialized from the
+preceding hidden state at a chosen
+layer. Stage 3 replaces that raw state
+with the context-prediction fusion
+(1.2.624): the predictive component
+(1.2.625) — the previous step's output
+distribution, temperature-scaled,
+top-p filtered, masked of the thinking
+token, renormalized and projected onto
+the vocabulary embeddings — blended
+with the hidden state at alpha = 0.6.
+For the 8B model, whose embeddings are
+untied, an embedding-bridge adapter
+(1.2.633) is trained across the gap in
+stages 2 and 3. Inference is greedy;
+the trained model interleaves text and
+latent steps on its own learned
+confidence behaviour: interleaved
+latent and explicit reasoning
+(1.2.628).
+
+THE STUDY (Section 5). Trained on
+GSM8K alone and read on four math
+benchmarks, LT-Tuning holds the best
+average accuracy at each of Llama-3.2
+1B and 3B and Llama-3.1 8B — 36.4, 52.4
+and 68.8 against the strongest
+baselines' 33.2, 50.5 and 66.0 — and
+the adapter row reaches 70.3. The raw
+recurrence (Coconut) degrades exactly
+where the diagnosis says it should:
+50.3 at 3B, 41.5 at 8B, below explicit
+chain-of-thought. The ablations price
+every part: removing the fusion costs
+23.5 points at 8B, the paper's largest
+single drop, while at 3B removing
+latent reasoning itself costs most
+(11.3) — and at 8B the pause-token
+variant (61.6) beats the unfused one
+(45.3): a badly built latent step is
+worse than none. The analyses show the
+mechanism working: latent token counts
+rising with externally scored problem
+difficulty (difficulty-adaptive latent
+allocation, 1.2.632); generation
+entropy lower and attention to the
+latent tokens higher than the
+pause-token control; and the collapse
+geometry itself, the fused tokens
+still separated at step six where the
+recurrence's have merged by step two.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The
+LT-Tuning generation machine (its
+Algorithm 1, Sections 4.2-4.3 and
+Appendix D): EXPLICIT RUN (the model
+forwards over text to the next
+<thinking> site, carrying the KV
+cache); FUSE (the context state read
+at layer I; the predictive component
+computed from the last distribution,
+temperature and top-p applied, the
+thinking token masked; the fused
+embedding installed as the site's
+input); LATENT STEP (the position
+consumed on its derived representation,
+never verbalized); ANSWER (greedy
+decoding to the final number, extracted
+by pattern). The gap named for the
+machine: the sites are placed by
+learned behaviour, not by any checkable
+rule at inference — nothing in the
+machine verifies that a latent step was
+well placed, and a misplaced one is
+spent silently. (ii) The three-stage
+curriculum machine (its Sections
+4.1-4.3 and Appendices B-C): WARM-UP
+(explicit CoT fine-tuning); DYNAMIC
+INSERTION (a confidence scan of gold
+text by the stage-1 checkpoint; sites
+below tau marked; 0 to k latent tokens
+inserted per site; latents initialized
+from raw hidden states); FUSION (the
+latent representations replaced by the
+fused construction; the adapter trained
+where embeddings untie). The gap named
+for the machine: its stages run one
+way — the insertion sites are drawn by
+the least-trained model in the pipeline
+and never re-scanned as the model
+changes, so the curriculum's map of
+where thinking is needed is the
+warm-up model's map, kept.

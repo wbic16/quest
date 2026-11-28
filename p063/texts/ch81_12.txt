@@ -1,0 +1,84 @@
+# 81.1.2 — State machines
+
+M1, the contrastive decoding
+machine: the paper's inference
+machine (Sections 2 and 3). At
+each token the machine runs TWO
+models — the expert and the
+amateur — MASKS the candidate set
+by the expert's own plausibility
+(the α-mask: tokens below a
+proportion of the expert's maximum
+probability are excluded), COMBINES
+the two logit streams as
+(1 + β)·expert − β·amateur
+(1.2.809), and DECODES — greedily
+for the reasoning runs, by sampling
+at temperature for the
+self-consistency runs. NAMED GAPS:
+no state sets β or α — both are
+fixed outside the machine (0.5 and
+0.1 across the paper's runs) though
+the paper's own sweeps show β = 1
+collapsing the largest expert below
+its greedy score (81.1.4); no state
+measures the expert–amateur gap
+the machine spends (1.2.811) — it
+contrasts as willingly where the
+gap is zero, on MATH and without
+chain-of-thought, as where the gap
+is wide; and no state checks the
+arithmetic of what it generates —
+the error trade (1.2.815) is
+measured by a separate census,
+outside the machine. Home: 81.1.2;
+concepts 1.2.808, 1.2.809, 1.2.810,
+1.2.811. [stated]
+
+M2, the contrastive ranking
+machine: the instrument of Section
+3.5. For each candidate completion
+of a multiple-choice item, SCORE
+the completion by the contrastive
+objective, length-normalized, RANK
+the candidates by score, and
+SELECT the highest. NAMED GAPS: no
+state calibrates β per task — the
+paper's ranking table peaks at
+different strengths by column
+(HellaSwag at β = 1, BoolQ at
+β = 0.5) and the machine carries
+one β for all; and the machine
+cannot abstain — it renders a
+choice among the given answers
+however flat the contrast runs,
+with no state that reports the
+margin it decided by. Home:
+81.1.2; concepts 1.2.810, 1.2.814.
+[stated]
+
+M3, the error-census machine: the
+instrument of Section 4.1's manual
+analysis. SAMPLE a hundred GSM8K
+problems, TAKE each arm's wrong
+answers, CLASSIFY every wrong
+answer by its primary failure —
+arithmetic error, missing step,
+semantic misunderstanding, or
+degeneration, the taxonomy after
+Wang et al. (2023a) with the fourth
+category added — and COUNT by
+category and arm. NAMED GAPS: the
+classification is manual and
+single-label — a chain that both
+skips a step and slips a sum is
+forced into one bin by its
+'primary' failure, and no second
+rater or agreement count stands in
+the record; and the census reads
+errors only, so the trade it
+measures (1.2.815) is a trade among
+failures — what the contrast does
+to answers that were previously
+right is outside its frame. Home:
+81.1.2; concept 1.2.815. [stated]

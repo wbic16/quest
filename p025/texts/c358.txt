@@ -1,0 +1,24 @@
+Concept: The conjugation eigenspace — Proposition 4.16,
+half of every graded piece is odd
+Proposition 4.16: dim L_k^- = b_k / 2 + O(alpha^{k/2} / k),
+where L_k^- is the -1 eigenspace of complex conjugation
+on L_k and alpha is as in 1.2.356 — to main order,
+exactly half of each graded piece is odd under
+conjugation. Through the Euler characteristic formula
+(Milne, cited), dim H^1(G_{Q,Sigma}, L_k) =
+dim H^2(G_{Q,Sigma}, L_k) + dim L_k^-, the H^0 term
+vanishing by purity of weight; so the Selmer side's main
+term is the half-sum (1/2) sum b_k, against the de Rham
+side's full sum in 1.2.357, and the dimension inequality
+is won at the level of main terms before the power
+saving of 1.2.346 is spent at all. The concept is filed
+with the author's own judgment attached (Remark 4.17):
+the proposition is redundant for the conjecture — Kim's
+Hodge-type argument already gives dim L_k^- = b_k / 2
+exactly at odd k — and is included as elegant and of
+independent interest, for the uniform bound at every k.
+The error term is written with the variable of the
+proof's n in the paper's statement where k is meant;
+the content — an error negligible against b_k — is
+unambiguous, and no question is opened on it.
+Source: Paper 025. NEW in Paper 025.

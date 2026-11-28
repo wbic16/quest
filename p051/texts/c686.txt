@@ -1,0 +1,37 @@
+# 1.2.686 — definition by prefix string
+
+How the MLISP corpus grows. A new
+symbol is defined by writing
+X<program># before the program that
+uses it: the definition is itself a
+string, prefixed to the string it
+serves, and a text in the corpus is
+therefore a chain of such prefixes
+ending in the program proper — the
+arithmetic of the naturals is the
+seventeen-prefix chain of Table 3
+(1.2.687), and a presentation tableau
+(1.2.689) is a longer chain of the
+same kind, its helper definitions
+shown in gray. A defined symbol's
+arity is read off its body: it takes
+as many arguments as the highest input
+its body mentions, so a definition
+carries its own interface in its
+characters. Nothing is imported and
+nothing is ambient: a string means
+what its prefixes define, and two
+strings that share a prefix chain
+share the definitions exactly. The
+bootstrap order of the corpus is
+therefore a property of strings, not
+of the mathematics drawn over them:
+each prefix can only spend symbols the
+earlier prefixes minted, and the order
+in which mathematics becomes definable
+is the order in which the chain can be
+written. Filed from Paper 051; the
+house executed chains of up to
+nineteen prefixes (Table 1 plus the
+integer helpers A, R and S) in the
+check at 69.1.3.

@@ -1,0 +1,62 @@
+# Paper 038 — the results, as claimed, and the work's limits
+
+THE RESULTS, AS REPORTED. At full depth,
+across four families: Ouro-2.6B-Thinking
+under adaptive LoopCD-Logits — AIME 2024
+pass@1 (1.3.365) 61.88% to 73.33%, AIME
+2025 49.58% to 56.88%, OlympiadBench
+64.05% to 67.29%; mean reasoning gains of
+5.27 to 7.33 points over the four
+configurations. Huginn under LoopCD-Hidden
+— HumanEval pass@1 22.56% to 31.71% at
+R = 32. Every multiple-choice configuration
+improves its seven-benchmark mean under
+the logit form (+0.29 to +1.59); the hidden
+form improves every configuration it is
+run on. At half depth, all six settings
+match or beat the full-depth unguided
+baseline at 22.5% to 48.2% fewer forward
+FLOPs (1.2.533). The mechanism findings
+stand at 1.2.530-1.2.536: gains track the
+reference's disagreement; the re-ranking
+part of the contrast carries them; they
+concentrate on the least confident fifth
+of questions; and on Looped-Qwen3's
+reasoning block pass@1 falls while pass@10
+rises — guidance widening coverage across
+sampled trajectories, as the authors read
+it.
+
+THE LIMITS, AS THE WORK STATES OR SHOWS
+THEM. The FLOP counts are theoretical
+arithmetic at a 512-token prefill, not
+wall-clock measurements (the paper's own
+note). Strengths were chosen by screening
+sweeps on the same suites that report them
+(Appendix B.4, G.1) — the paper discloses
+the procedure; the suites are not held
+out from the tuning. The AIME sets hold 30
+problems each: a three-point pass@10 swing
+is one problem. GSM8K moves both ways
+under guidance (six of ten rows up, the
+worst -1.29). The two Huginn HumanEval
+baselines differ between tables — 23.17
+for the logit runs, 22.56 for the hidden
+runs — by the paper's stated design:
+hidden-state runs are paired with their
+own dedicated baselines (Appendix B.1),
+and the changes, not the absolutes, are
+the comparable quantities.
+
+THE ONE TENSION. Table A5's caption claims
+LoopCD-Logits 'holds or raises MMLU-Pro in
+every configuration'; its Looped-Qwen3
+fixed cell stands at 58.85 against a
+baseline of 58.86 — down one displayed
+unit — and Appendix C.1's own text counts
+MMLU-Pro improving in nine of ten rows.
+The caption overstates the table it
+captions by the smallest unit the table
+prints. Recorded as found; the filing
+carries the appendix text's count, which
+the house's check confirms.

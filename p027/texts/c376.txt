@@ -1,0 +1,23 @@
+
+Concept: Convexity of the squared distance — one
+minimum, and the level sets are spheres
+The engine of Theorem 1.1. On the unique expander
+Sigma of a low-entropy cone, with the curvature
+bound ||A|| < kappa in hand (1.2.377, Step 1), the
+function f = |x|^2 restricted to Sigma has Hessian
+Hess f (X, Y) = 2<X, Y> + 2<x, A(X, Y)>, and the
+expander equation <x, n> = 2H turns this into the
+lower bound Hess f >= (2 - 4 kappa |H|) g — strictly
+positive once kappa is small, since |H| is itself
+bounded by the curvature. So f is a strictly convex
+function (1.3.312), and it is proper; a proper
+strictly convex function has exactly one critical
+point, its global minimum, and the paper places
+that minimum within c kappa of the origin (at the
+origin itself after the translation of Section 4).
+One critical point is the whole topology: by the
+Morse lemma the level sets of f change only at
+critical points, so every level set above the
+minimum is a sphere, out to infinity — where the
+level sets become the link (1.2.371).
+Source: Paper 027. NEW in Paper 027.

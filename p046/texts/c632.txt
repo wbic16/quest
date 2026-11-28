@@ -1,0 +1,25 @@
+Concept: difficulty-adaptive latent
+allocation. Paper 046's measured
+payoff of confidence-driven insertion
+(1.2.626): a trained model's latent
+spending tracks the difficulty of the
+problem in front of it. The paper
+scores difficulty externally — the
+error count of a Llama-3.1-8B-Instruct
+over five samples per question — and
+counts the latent tokens its models
+generate per difficulty tier: the
+count rises with the tier at all three
+scales, most consistently at 8B.
+Latent computation is thereby
+allocated as a budget the run sets for
+itself, against static allocation's
+fixed count. Held apart from adaptive
+test-time compute by denoising steps
+(1.2.621) and from inference-time
+budget adaptation (1.2.599): those
+dials set the depth of a refinement or
+a loop; this one sets how much of the
+sequence is latent at all. Builds on
+1.2.626 and 1.2.628. Source: Paper
+046, Section 5.3 and Figure 3.

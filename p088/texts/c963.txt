@@ -1,0 +1,39 @@
+# 1.2.963 — The Bruhat filtration by support
+
+Section 2 of the work. Let
+I(sigma, lambda) = C^infinity-Ind
+from a parabolic P containing the
+minimal P_0, and enumerate the Weyl
+coset representatives W(M) = {w_1,
+..., w_r} so that the Bruhat cells
+O_i = N_0 w_i P/P of G/P ascend in
+dimension. With U_i the complement of
+the closed union Z_{i-1} of the
+smaller cells and Res_i the
+restriction of distributions to U_i,
+the Bruhat filtration is the chain of
+submodules I_i of I(sigma, lambda)
+whose elements are the distributions
+supported on the closed unions:
+Res_i maps I_i injectively into the
+tempered distributions on U_i
+supported on the closed cell O_i-bar.
+Each step isolates one cell; the
+quotient I_i/I_{i-1} is the cell's own
+contribution, and the filtration is
+the skeleton the whole description
+hangs on — the model of each step
+(1.2.964), its analytic construction
+(1.2.965, 1.2.966), its pricing
+(1.2.967) and its algebraic form
+(1.2.969). The filtration is the
+distribution-valued sibling of the
+smooth Bruhat filtration of Paper 036
+(1.2.505): the same Bruhat order, run
+on the induced representation itself
+rather than on the Jacquet functor's
+domain, and the construction Paper
+083's chapter cites this work for
+('Abe used the Bruhat filtration to
+study generalized Jacquet modules').
+(Paper 086, Chapter 104.)

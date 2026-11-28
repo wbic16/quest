@@ -1,0 +1,27 @@
+Concept: joint latent evolution —
+Paper 102's RQ2 answer (Section
+4.3): the latent space of a latent
+diffusion language model should
+EVOLVE with its prior model,
+continuously and at full update
+strength, from a stable pretrained
+initialization — neither frozen
+nor trained from scratch. Five
+strategies compared at matched
+compute: a fixed pretrained VAE
+saturates early; joint training
+from scratch is worst throughout
+(its latent space collapses, only
+partly relieved by dimension);
+weak joint updates (0.01x) and
+interval freezing both land
+between. The winning shape, Joint
+DiT x1, starts from the pretrained
+VAE and co-adapts it with the DiT
+under a reference-encoder leash.
+Filed with its condition: the
+benefit depends on the
+initialization and on semantic
+guidance (the BERT-style loss),
+not on trainability alone. Source:
+Paper 102. NEW in Paper 102.

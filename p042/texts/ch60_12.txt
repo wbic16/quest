@@ -1,0 +1,88 @@
+THE WORK. Jian Yang, Shawn Guo, Wei
+Zhang, Tianyu Zheng, Yaxin Du,
+Haau-Sing Li, Jiajun Wu, Yue Song, Yan
+Xing, Qingsong Cai, Zelong Huang, Chuan
+Hao, Ran Tao, Xianglong Liu, Wayne Xin
+Zhao, Mingjie Tang, Weifeng Lv, Ming
+Zhou and Bryan Dai (Beihang University;
+IQuest Research; Langboat; Renmin
+University of China), 'LoopCoder-v2:
+Only Loop Once for Efficient Test-Time
+Computation Scaling', arXiv:2606.18023v1
+[cs.LG], 16 June 2026 — read entire in
+HTML form (appendices included) on
+2026-11-24. The experiments consumed
+1M GPU hours by the paper's own account
+(its Section 3.1).
+
+THE ARCHITECTURE (the paper's Section
+2). The parallel loop Transformer
+(1.2.576, PLT; Wu et al. 2025) attacks
+the two costs of sequential looping —
+latency multiplying by R, cache growing
+as O(R*L*S*d) — with cross-loop
+parallelism (1.2.577) and shared-KV
+gated sliding-window attention
+(1.2.578), leaving latency near a
+single block pass and the cache
+independent of R (its Table 1). The
+price is structural and stated by the
+paper itself: at every loop boundary
+each token is refined from its
+neighbour's state, not its own.
+
+THE STUDY (Sections 3-4). LoopCoder-v2
+(1.2.575): one 7B configuration (14
+layers, hidden size 5120, 40 heads,
+FFN 27,648, vocabulary 76,800 — its
+Table 5) trained from scratch on 18T
+tokens and instruction-tuned, at R = 1,
+2, 3, 4 under the matched loop-count
+comparison (1.2.586). The macroscopic
+result is the non-monotonic loop-count
+effect (1.2.580). The microscopic
+result, from the per-loop diagnostic
+lenses (1.2.585) over 500 held-out
+samples: loop 2 as the principal
+refinement site (1.2.581),
+effective-rank narrowing across loops
+(1.2.583) and oscillatory refinement
+(1.2.584) past it, and the intrinsic
+offset cost (1.2.582) roughly fixed
+while the gains collapse — the
+gain-cost view of loop count (1.2.579)
+with both sides measured. Section 4.3
+adds latent-explicit complementarity
+(1.2.587): at R = 2 an explicit
+reasoning trace compounds with the
+latent loop, super-additively on the
+paper's reading.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The PLT
+forward pass (its Appendix A,
+Algorithm 1): FIRST LOOP (the shared
+block applied once with full attention;
+its keys and values written to the
+shared cache), OFFSET HANDOFF (each
+later loop's input formed as the token
+embeddings plus the previous loop's
+states shifted one position), PARALLEL
+LOOPS (each loop's block evaluation
+proceeding concurrently across the
+token index, attending by the gated
+fusion of the frozen cache and its own
+window), READOUT (the head applied to
+the final loop's states). (ii) The
+loop-count selection diagnostic (its
+Sections 3.2 and 5): MEASURE (the
+per-loop lenses run over held-out
+samples — gain as output shift and
+re-routing, cost as the offset
+measure), LOCATE (the loop where
+effective rank peaks and the gain
+collapses), SELECT (the loop count set
+at the peak, one offset tax paid, no
+more) — the machine that turns the
+gain-cost view into a deployment
+decision without an exhaustive sweep.

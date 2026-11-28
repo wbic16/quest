@@ -1,0 +1,89 @@
+# 95.1.3 — The house check
+
+Forty-four declarations ran
+under the harness and all
+forty-four pass; twenty-six
+further checks were worked by
+hand (verify_tables.py), and all
+twenty-six pass — one of them
+the designed negative the check
+was built to catch, the check
+working as designed against the
+work's own pages, carried at
+95.1.4: the appendix that gives
+the human evaluators five endings
+while calling their task the
+models' own four-way one.
+
+The counting closes where the
+work prints exact figures. The
+splits: 5,000 in-domain and 5,000
+zero-shot make each 10,000; by
+source, 3.2 and 6.8 thousand make
+the validation ten, 3.5 and 6.5
+the test ten. The kept sets sum
+to the stated whole: 25,000
+ActivityNet and 45,000 WikiHow
+make the printed 70,000. The
+investigation's headline
+difference closes exactly: 86.7
+less 74.8 is the printed 11.9 —
+the ending-only control's slip,
+to the tenth.
+
+Table 1's overall column is the
+mean of its in-domain and
+zero-shot parts at the rounding
+grain. Exact: BERT-Base
+validation (42.9 and 36.1 average
+to the printed 39.5), ESIM+ELMo
+validation (33.6), the human
+validation row (95.7). Within
+half a grain everywhere else
+checked, and the source-weighted
+form closes beside it: BERT-Large
+test weights to 47.345 against
+the printed 47.3, BERT-Base test
+to exactly 40.5, the human
+validation row to exactly 95.7.
+One cell stands a full grain
+outside, carried at 95.1.4. The
+caption's two gap claims close
+against the table it captions:
+the in-domain gap is 45.9 points
+on test and 45.4 on validation —
+the printed "over 45"; the
+zero-shot gap is 50.7 and 52.5 —
+the printed "50".
+
+The ablation's printed 4.3 is
+the test fold's difference (40.5
+less 36.2, the frozen-encoder row
+against BERT-Base); the
+validation fold's difference is
+3.6, unprinted. The zero-shot
+drop, printed as "roughly 5%", is
+4.7 points on the test fold. The
+transfer section's printed twelve
+closes by derivation: 46.7 less
+34.6 is 12.1. The compute
+estimate's own arithmetic closes:
+a billion GPU-hours at 8,760
+hours to a year is 114,155
+GPU-years, over the printed
+hundred thousand. The length
+ratio closes: 41 tokens against
+13 is 3.15, the printed "three
+times as many opportunities".
+
+What the harness could not
+recompute — the figure-carried
+numbers (the 34.6 transfer score
+itself, the 69 and 28 percent
+cross-scores, the 63 percent
+filter ablation, the filtering
+curves) and every score requiring
+a training run — stands
+attributed in the chapter, not
+here; no model was run from this
+desk.

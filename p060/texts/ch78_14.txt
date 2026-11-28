@@ -1,0 +1,77 @@
+# 78.1.4 — Caveats
+
+One caption disagrees with its own
+paper. Figure 5's caption sets the
+sample-efficiency experiment at d = 10
+and k = 21; Section 5.2's text and
+Appendix C both set it at k = 20. The
+reading that reconciles them — the
+caption counting the prompt's
+positions, the query included, the
+text counting the in-context examples
+— is natural and is nowhere stated;
+the filing carries both numbers as
+printed and rests nothing on the
+difference.
+
+Appendix G's dataset table prints
+3,848 instances for two different
+datasets — 871 (pollen) and 42192
+(compas-two-years). The identity is
+possible; it is also the shape of a
+copied cell. The house did not consult
+OpenML's own records, and the count
+is filed as printed, flagged: it is
+the one cell of the paper's two loose
+tables that a reader should not carry
+elsewhere unverified.
+
+Nearly every result in the paper is a
+curve, not a table. Sections 5.2-5.4
+report in figures — error against
+loop iterations, against in-context
+samples, against sparsity — and the
+house check reaches only the numbers
+the text prints beside them. The
+curves' claims (the fixed point's
+flatness past the horizon, the
+probing's steady refinement, the
+simplicity bias's shape) stand
+attributed, their evidence visible in
+the work and not reducible to its
+printed numbers.
+
+The paper's most quotable sentence is
+corrected by the paper itself, four
+paragraphs later. The looped
+transformer 'outperforms' the Lasso
+on sparse regression — by the trend
+across in-context sample counts, the
+text then says, not by precision: at
+40 samples the Lasso's error is the
+smaller by a factor of 4.64 (78.1.3).
+A reader of the first sentence alone
+carries away the opposite of the
+section's finding; the filing carries
+the correction with the claim
+(1.2.788).
+
+And the fixed point is a property of
+a distribution, not of the model
+alone — the paper says this too, in
+its discussion, and the filing holds
+it against the headline: trained on
+one input distribution, the loop
+'emulates the algorithm with the
+particular input distribution it is
+trained on' and fails to identify one
+that generalizes (Section 6). The
+concepts file the emulation and its
+boundary together (1.2.784, Q278).
+
+Two versions stand unread. The work
+was held at v3 (16 Mar 2024); v1 and
+v2 stand outside this chapter's
+evidence. The venue's form — ICLR
+2024 — is the arXiv record's own
+statement.

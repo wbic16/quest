@@ -1,0 +1,27 @@
+# 1.2.740 — the knowledge-manipulation advantage
+
+The positive half of the paper's
+central pair: where looping adds
+nothing to storage (1.2.739), it adds
+a great deal to the manipulation of
+what is stored. On Mano — modular
+arithmetic over expression trees,
+answered without intermediate steps —
+looped models beat their iso-
+parameter counterparts at every size
+and match or beat iso-FLOP dense
+models of four times the depth; on
+synthetic multi-hop question
+answering they reach perfect
+generalization from fewer unique
+examples and learn faster at fixed
+sample counts. The gradient appears
+on real benchmarks too: across
+MMLU's 57 categories the gain from
+one loop to four runs from +155.6%
+(elementary mathematics) and +143.3%
+(formal logic) down to +8.3% (global
+facts) and +7.8% (moral scenarios) —
+the advantage is largest exactly
+where answers must be composed, and
+smallest where they must be recalled.

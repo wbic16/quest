@@ -1,0 +1,39 @@
+Paper 072's machines (Chapter 90):
+the verifier-training machine
+[stated] — FINETUNE the generator
+two epochs on the worked key,
+SAMPLE one hundred completions
+per training problem, LABEL each
+by its final answer, TRAIN the
+verifier one epoch on the joint
+objective. Its named gaps: the
+labels bless flawed reasoning
+with right answers, and no state
+regenerates the training
+solutions as the verifier
+improves. The rank-and-select
+machine [stated] — SAMPLE one
+hundred completions at
+temperature 0.7, SCORE each with
+the verifier, RETURN the argmax
+or the top-ranked answers' vote.
+Its named gaps: no state bounds
+the search — past roughly four
+hundred completions the output
+worsens as the judge is fooled —
+and no state prunes a partial
+solution, though the judge can
+read one. The calculator-override
+machine [stated] — WATCH for a
+<<...>> annotation, OVERRIDE the
+tokens after the equals sign with
+the evaluated result, CONTINUE
+sampling. Its named gaps: the
+annotation habit is learned from
+imperfect annotations, and the
+original instrument's disclosed
+bugs make every score it produced
+a slight underestimate. Home:
+90.1.2; concepts 1.2.868, 1.2.869,
+1.2.870, 1.2.871, 1.2.874.
+[stated]

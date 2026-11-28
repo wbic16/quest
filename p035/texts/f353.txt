@@ -1,0 +1,22 @@
+
+
+Foundation: a Fredholm determinant of a
+trace-class operator. An operator is a rule
+that turns functions into functions; it is
+trace-class when its size, summed over every
+direction at once (its trace norm), is
+finite. For such an operator K the Fredholm
+determinant det(I - K) is a number built as
+an infinite product over the operator's
+eigen-directions, expanded as a series of
+traces of its powers — the continuous
+counterpart of the determinant of a matrix.
+In probability it is the form in which
+edge laws are handed over: the chance that
+a process stays below a level on an interval
+is written as one such determinant, and
+Paper 035 takes its trace apart term by
+term (1.2.488). Builds on: the determinant
+and the matrix (the foundations of Paper
+019), and the eigenvalue. Source: Paper
+035.

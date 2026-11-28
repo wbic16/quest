@@ -1,0 +1,38 @@
+# 1.2.957 — Shapiro's lemma for Schwartz homology
+
+Theorems 1.10 and 1.11 of the work,
+proved as Theorems 6.8 and 7.5. For a
+Nash subgroup H of G and V_0 in
+Smod_H, the Schwartz produced
+representation is the coinvariants
+pro_H^G V_0 = (D^ς(G) ⊗̂ V_0)_H — by
+Proposition 6.6 du Cloux's Schwartz
+induction up to character twists,
+pro V_0 ≅ (ind (V_0 ⊗ δ_H)) ⊗ δ_G^{−1},
+and by Proposition 6.7 the Schwartz
+sections of the homogeneous tempered
+bundle G ×^H V_0 over G/H (1.2.958).
+Frobenius reciprocity (Theorem 1.10)
+is the degree-zero identity: the
+integration map induces an
+identification (pro_H^G V_0)_G =
+(V_0)_H of topological vector spaces.
+Shapiro's lemma is its derived form:
+H^S_i(G; pro_H^G V_0) = H^S_i(H; V_0)
+for every i — proved by producing a
+strong projective resolution of V_0
+termwise, which stays a resolution
+because Schwartz induction is exact,
+takes strong homomorphisms to strong
+ones, and preserves relative
+projectivity (Propositions 7.1,
+7.3), and then reading the two
+coinvariant complexes as one by
+Frobenius reciprocity. It is the
+computation tool of the theory
+(1.2.954): homology over the big
+group of anything induced is homology
+over the subgroup, and the automatic
+extension theorems (1.2.960) spend it
+at every stratum's stabilizer.
+(Paper 085, Chapter 103.)

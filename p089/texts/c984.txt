@@ -1,0 +1,40 @@
+# 1.2.984 — The Nash tubular neighborhood
+
+The geometric engine (Section 3.6).
+A closed Nash submanifold Z of a
+Nash manifold M has a tubular
+neighborhood of Nash type: there is
+a strictly positive Nash function
+epsilon on Z and a Nash open
+neighborhood U of Z in M such that
+U is Nash diffeomorphic to the part
+of the normal bundle N_Z^M cut out
+by epsilon — the vectors of length
+below epsilon(z) at each z
+(Theorem 3.6.2). The radius is a
+Nash function, not a constant: the
+neighborhood may narrow where the
+geometry demands, but it narrows
+semi-algebraically, inside the
+category. The neighborhood can
+further be chosen disjoint from any
+closed Y disjoint from Z (Corollary
+3.6.3), so tubes around disjoint
+closed submanifolds can be kept
+apart. Everything local in the
+theory is bought here: the
+extension theorems (1.2.982) reduce
+the general closed submanifold to
+the total space of its normal
+bundle along this diffeomorphism,
+and the transversal filtration
+(1.2.983) differentiates in the
+normal directions the tube
+trivializes. In the smooth category
+the tubular neighborhood is
+classical; here both the radius and
+the identifying map are Nash, so the
+tube is an object of the theory's
+own category, and the reductions
+spent on it never leave Nash
+geometry. (Paper 087, Chapter 105.)

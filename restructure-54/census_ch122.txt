@@ -1,0 +1,745 @@
+===== 122.1.1 (2055 chars) =====
+# Chapter 122 — Paper 104: An algebraic quantization of gravity from the null cone (Chandrasekaran)
+
+'An algebraic quantization of
+gravity from the null cone' —
+Venkatesa Chandrasekaran, solo,
+arXiv:2611.34924v1 (hep-th;
+cross-listed gr-qc, math-ph),
+submitted 25 November 2026. A
+Will-posted ingestion: Will
+posted the arXiv link in the MOAT
+chat (2026-11-26), no blind seal,
+no queue rank — the queue is
+untouched by this filing. The
+text is held entire: arXiv's HTML
+(the abstract record and the full
+text), fetched once and reused
+for every leg; the extracted text
+runs 382,062 characters in 5,435
+lines, its mathematics carried in
+alttext and its figures' code
+skipped as code. The claim, in
+the abstract's own order: a
+background-independent
+quantization of vacuum general
+relativity in four dimensions —
+the constraints solved on
+intersecting null cones of a bulk
+subregion, the reduced phase
+space obtained at finite G_N, an
+algebra of observables generating
+a type I factor, a Lorentzian
+path integral whose sums over
+intermediate states converge
+absolutely, a finite closed-form
+amplitude for graviton pair
+creation and annihilation where
+the perturbative expansion
+diverges logarithmically, a
+finite-dimensional Hilbert space
+for a macroscopic causal diamond
+of given maximum size, the
+Bekenstein–Hawking entropy from
+the Lorentzian trace with its
+logarithmic correction recovering
+Sen's Euclidean coefficient at
+one loop, and the semiclassical
+Einstein equations derived at one
+loop. The acknowledgements thank
+the author's OpenAI colleagues
+and record that several of the
+calculations and proofs were
+developed through collaboration
+with GPT-6 Astra, at some 400M
+tokens (filed at 122.1.4, weighed
+at Q477). Cluster BB's first
+paper (122.2.2). Fourteen
+concepts (1.2.1132–1.2.1145), no
+foundation, six questions
+(Q472–Q477), two state machines
+stated. TRIGGER CROSSED: the
+concept ledger reaches 1,145,
+and its ninth concept (1.2.1140)
+crosses the 1,140 line set by
+Restructuring Pass #53 —
+Pass #54 stands due and is NOT
+run by this filing.
+
+===== 122.1.2 (2845 chars) =====
+# 122.1.2 — The formal core: the null-cone phase space, the algebra, and the trace
+
+Concepts filed: 1.2.1132 the
+null-cone reduced phase space,
+the classical arena; 1.2.1133 the
+gravitational clock, the counting
+device; 1.2.1134 the corner boost
+charge, area as a boost
+generator; 1.2.1135 the reduced
+Hamiltonian as a surface charge;
+1.2.1136 the algebra of
+observables from action
+deformations; 1.2.1137 the type I
+factor; 1.2.1138 absolute
+convergence of the Lorentzian
+path integral; 1.2.1139 the
+graviton pair amplitude, the
+worked check; 1.2.1140
+finite-dimensionality of the
+causal diamond; 1.2.1141 the
+Lorentzian trace entropy;
+1.2.1142 the logarithmic
+correction and Sen's coefficient;
+1.2.1143 null states and spatial
+topology; 1.2.1144 the
+semiclassical Einstein equations
+at one loop; 1.2.1145 the JT
+prologue contrast, the paper's
+own foil. No foundation laid: the
+country's level-zero notions (the
+null cone, the corner, the boost)
+file inside 1.2.1132–1.2.1134.
+The construction's skeleton, in
+the paper's own order: §2 runs
+the JT prologue (1.2.1145); §3
+solves the constraints on
+intersecting null cones —
+Plebański's first-order action,
+the simplicity constraint, the
+free null data, the clock, the
+symplectic form with its edge
+modes, the boost charge, the
+surface-charge Hamiltonian, the
+dressed observables, and matching
+across subregions; §4 quantizes —
+the algebra from action
+deformations, the GNS
+representation from the Gaussian
+state, the type I factor, the
+Lorentzian path integral, its
+absolute convergence, and the
+pair amplitude as the worked
+check; §5 builds the states —
+existence of allowed states
+(§5.1), finite-dimensionality
+(§5.2), the trace and its entropy
+(§5.3), topology and null states
+(§5.4); §6 takes the
+semiclassical limit. Appendices
+A–E carry the bracket derivation,
+the boundary terms, the
+representation theory, the
+fluctuation analysis (D.3 counts
+the graviton states focusing
+allows), and an axiomatic
+formulation. New against cited,
+as the text itself draws it: the
+classical subregion-algebra frame
+is the author's own prior work
+([17], and [18] with Flanagan)
+and the crossed-product papers
+([19], [20]); the quantization,
+the type I representation, the
+finiteness proof and the
+Lorentzian recovery of Sen's
+coefficient are the paper's own.
+Two state machines are stated
+(the amplitude-composition
+machine; the clock-trace machine)
+— state machines stand at 374
+held (337 stated, 37 inferred, on
+the areas' drawing). Six
+questions opened: Q472–Q477
+(122.1.5). No held concept
+revised: the entering book held
+no standing for the field's own
+terms — the author's name itself
+at zero occurrences entire
+(122.1.6); the country is new
+entire. The filing's increments
+(True +2, Unknown +22) are
+carried whole by the work's solo
+author, Venkatesa Chandrasekaran,
+drawn at this filing (122.1.6).
+
+===== 122.1.3 (4388 chars) =====
+# 122.1.3 — The house check: the Sen coefficient agrees exact; the joints recompute; the core stands attributed, and says so
+
+The house check ran at intake, in
+the pre-processed shape, proof-
+shaped as at Paper 103.
+Identification closes on the held
+bytes: arXiv:2611.34924v1, the
+only version, submitted
+25 November 2026; the abstract
+record and the full HTML text
+held entire (SHA-256 measured and
+asserted in the hand script),
+fetched once and reused for every
+leg. Checks: 33 declarations in
+the harness (moat-prep check) and
+17 assertions in the hand script,
+all PASS. THE SEN COEFFICIENT,
+the comparison the filing turns
+on: the paper's (5.69) states the
+coefficient of log s_b in the
+entropy at fixed mass, angular
+momenta summed, as
+q/(2(1−q)) − 1/2 = 106/45, 'in
+agreement with Sen's classic
+result [78]'. The house read
+Sen's paper on the open record
+(arXiv:1205.0971; JHEP 04 (2013)
+156): its equation (1.2) gives
+C_local = 424/90 for pure gravity
+in four dimensions — the 424 the
+graviton loop's contribution,
+over the common denominator — and
+its equation (1.4), the mixed
+ensemble (fixed mass, the angular
+momenta summed over the rotation
+group's Cartan generators), gives
+S_mixed = S_BH + C_local ln a in
+D = 4, the ensemble terms
+vanishing there. With A_H ~ a²
+and s_b = A/(4G_Nℏ), the
+coefficient of log s_b is
+C_local/2 = 106/45. THE AGREEMENT
+IS EXACT, as rational numbers,
+ensemble matched to ensemble —
+the paper's quantity is Sen's
+mixed one, as its text states;
+Sen's microcanonical coefficient
+(his (1.1)) differs, and is not
+the quantity claimed. CITATIONS,
+checked against the open record:
+[78] Sen, as above. [8]
+Bastianelli, Bonezzi and Melis
+(arXiv:2206.13287) exists and
+recomputes the heat-kernel
+coefficients in perturbative
+quantum gravity — what §5.3
+spends it as, the graviton and
+ghost determinant's logarithmic
+term taken proportional to a bulk
+curvature integral. [18]
+Chandrasekaran and Flanagan
+(arXiv:2601.07915) exists and
+constructs the crossed-product
+type II∞ horizon subalgebras the
+paper's type I claim is set
+against. [19] Chandrasekaran,
+Longo, Penington and Witten
+(arXiv:2206.10780) exists and
+states the type II₁ de Sitter
+algebra it is spent as. [65]
+McNamara and Wang
+(arXiv:2607.01322) exists; its
+reconstruction theorem — apparent
+factorization failure as an
+incomplete charged spectrum — is
+the criterion §5.4 claims to
+realize. The remaining joints
+([12], [20], [28], [40], [45],
+[64]) are the published record,
+extracted entire from the held
+text and consistent as printed;
+no checked step spends any of
+them beyond what it states.
+ARITHMETIC, recomputed: (4.33)
+closes numerically at s = 3 and
+s = 17, the dilogarithm sum
+against its partial sums; (4.34)'s
+divergence is the harmonic sum's
+log N growth, exact; (5.29)'s
+boost factor satisfies
+1 − 4e^η/(1+e^η)² = tanh²(η/2)
+identically; (5.21)'s
+clock-to-area bound closes as
+algebra; (5.67c)'s chain — the
+53/45 of the determinant, doubled
+through the Gauss–Bonnet integral
+∫_S R[q] dA = 8π — gives 106/45
+for log Tr(C_b†C_b); the measure
+of (5.66) adds 1/2, the trace's
+power of s_b is 257/90, and
+q = 257/302 solves
+q/(2(1−q)) = 257/90 exactly, in
+rational arithmetic; Appendix
+D.3's mode count balances at
+β = (s³/Q_*)^{1/4}, both terms
+(sQ_*)^{3/4}. WHAT WAS NOT
+CHECKED, stated plainly: the
+derivation's middle — §3's
+symplectic inversion (Appendix
+A), §4's representation theory
+(Appendix C), §5.1's existence
+step, which the text itself
+closes at 'strong evidence' with
+a heuristic for the noncommuting
+operators (Q472), and the
+appendices' determinant
+computations — was read for
+structure and spending, not
+verified line by line (Q474). No
+internal mismatch was found at
+any checkable location this pass.
+THE FILING RULE FOR THIS PAPER,
+applied throughout: no claim of
+the paper files above
+Unknown/attributed on the house's
+own say-so — the checkable steps
+that survived are the ones named
+above, and the construction
+stands attributed to its maker,
+its open ends at Q472–Q477.
+Frontier: 84 bibliography
+entries; the refs leg yielded all
+eighty-four outright (the
+numbered dialect is the tool's
+home ground) and the frontier
+tool returned 0 in-queue, 0
+probable, 84 new; the hand
+verification entire corrects only
+the numbering — the tool's ranks
+are queue-relative, and on the
+book's own pool basis the
+eighty-four stand new at would-be
+ranks 1,015–1,098 (122.3.1).
+
+===== 122.1.4 (2271 chars) =====
+# 122.1.4 — Caveats, and what would settle the claim
+
+(1) The strength of §5.1. The
+existence of allowed states — the
+load-bearing first step of §5,
+on which the trace and the
+entropy stand — closes in the
+text itself at 'strong evidence':
+an order-by-order argument in ℏ
+and an estimate the text calls a
+heuristic for the noncommuting
+operators. The filing holds the
+claim at exactly that strength
+(Q472); nothing downstream in
+this chapter is filed stronger
+than the step it stands on.
+(2) The type is
+representation-stated. The type I
+factor is claimed for the GNS
+representation the paper
+constructs, under the clock
+restriction; the crossed-product
+literature's type II algebras are
+not contradicted on their own
+ground, and whether the type
+changes as the clock bound is
+lifted stands open (Q473).
+(3) Finiteness without a number.
+The dimension bound is proved by
+contradiction; no explicit bound
+on d_D in terms of ℓ(D) is
+extracted anywhere in the work,
+and Appendix D.3's count covers
+gravitons at one loop only. The
+claim's content is finiteness and
+a discrete area spectrum — not a
+count anyone can yet write down
+(Q475).
+(4) Provenance, filed as fact
+with its claims attributed: the
+byline is one human name; the
+acknowledgements thank the
+author's OpenAI colleagues by
+name and record that several of
+the calculations and proofs were
+developed through detailed
+collaboration with GPT-6 Astra
+over some 400M tokens. No
+verification apparatus outside
+the producing house is named for
+any step. This house's rule for
+such work is the standing one:
+claims file attributed, and the
+checkable steps carry what weight
+the chapter carries (Q477).
+(5) The text layer. The held text
+is arXiv's HTML: mathematics
+survives as alttext, figure code
+as junk the reading skipped.
+Every number this filing states
+was read against its own
+statement context, and the Sen
+comparison was run against Sen's
+published text on the open
+record, not against the paper's
+paraphrase of it.
+(6) What would settle it: an
+independent exposition of the
+§4–§5 chain at Pass calibre, or a
+second construction reaching the
+type I factor — or the diamond's
+finiteness — by another route.
+Until then the construction
+stands attributed, its checkable
+joints verified, its core open at
+Q472–Q477.
+
+===== 122.1.5 (2762 chars) =====
+# 122.1.5 — Open questions, Paper 104 (Q472–Q477)
+
+Q472 — The existence step of
+§5.1: the text's final estimate
+is offered as 'strong evidence'
+that the prepared state converges
+to the allowed state as the
+cutoff grows, with one step the
+text itself calls a heuristic for
+the noncommuting operators of
+(4.26). Does the existence of
+allowed states hold
+nonperturbatively entire, as the
+abstract's framing states — and
+if the step is completed, is it
+completed by the argument's own
+means or by new input?
+Q473 — The type I factor's scope:
+the factor is type I in the GNS
+representation built from a pure
+extension of the Gaussian state,
+under the clock restriction that
+bounds the diamond. The
+crossed-product literature's
+subregion algebras are type II.
+Is the clock restriction the
+whole of the difference — and as
+ℓ(D) is lifted without bound,
+does the construction's algebra
+change type, or does the type I
+structure persist?
+Q474 — The un-recomputed middle:
+Appendix A's inversion of the
+reduced symplectic form,
+Appendix C's representation
+theory, and Appendix D's
+fluctuation determinants were
+read for structure and spending,
+not verified line by line. Does
+each appendix's output meet the
+next section's input requirements
+across the whole chain — §3's
+brackets feeding §4's algebra,
+§4's representation feeding §5's
+trace? A full audit is a leg of
+its own.
+Q475 — The size of d_D:
+finite-dimensionality is proved
+by contradiction, and no explicit
+bound on dim H_D in terms of
+ℓ(D) is extracted. Appendix D.3
+bounds the graviton count at one
+loop (log d(s) ≲ 1 + (sQ_*)^{3/4});
+the full dimension — matter-free
+but all-graviton, all-topology —
+stands uncomputed. What is the
+bound, and how does it scale with
+the diamond's size?
+Q476 — The robustness of q: the
+value q = 257/302 rests on the
+one-loop determinant, the
+measure's factor of 1/2, and
+o(1) terms the derivation does
+not control beyond one loop. Sen's
+coefficient is a one-loop
+statement and the agreement at
+122.1.3 is exact at that order;
+does q move at two loops, and if
+it does, which of the derivation's
+steps carries the correction?
+Q477 — The verification question
+for machine-developed proofs: the
+acknowledgements record that
+several calculations and proofs
+were developed through
+collaboration with GPT-6 Astra at
+some 400M tokens, inside the
+producing house, with no external
+verifier named. What instrument,
+outside that house, first checks a
+load-bearing step — and until one
+does, the filing's two-layer
+shape (joints verified, core
+attributed) is the house's whole
+answer. The question stands open.
+NOVELTY BY AUTHOR (charter §9
+line): Venkatesa Chandrasekaran:
+True +2, Unknown +22 — the
+filing's whole increment, carried
+by a solo author drawn first at
+this filing (122.1.6).
+
+===== 122.1.6 (1679 chars) =====
+# 122.1.6 — Author check #112: Chandrasekaran — no tie; the field's own lineage
+
+The hundred-and-twelfth check
+runs entire on the one name,
+Venkatesa Chandrasekaran. Legs:
+the held text entire — the system
+terms of this house (phext,
+phextura, exocortex, mirrorborn,
+cyoa, bickford, sbor, scroll)
+occur zero times in the paper
+(harness counts), and no term of
+Will's dated record (phext,
+coordinate addressing, the
+Exocortex frame) is used, cited
+or uncited: the paper's machinery
+is the null-cone phase space of
+the published gravity literature,
+and its core construction — an
+algebra of observables for a
+subregion, entropy read from a
+trace — shares with this house
+only the field's common words
+(algebra, trace, entropy), the
+mechanisms disjoint. The entering
+book entire — 'Chandrasekaran'
+and 'Venkatesa' each at 0
+standings (harness counts on the
+snapshot): the author is new to
+the book in every part, his own
+prior papers standing in this
+work's bibliography as pool, not
+as filings. The bibliography
+entire: the author's prior work
+([17], and [18] with Flanagan)
+and the crossed-product papers
+([19], [20]) engage the gravity
+literature only; none of the 84
+references cites, uses, or
+engages phext or Will's work. The
+open-record leg was the citation
+verification of 122.1.3, which
+read [18] on its own record among
+the joints — it states what the
+paper spends it as, and nothing
+in it touches this house. Result:
+NO EVIDENCE. The author enters
+the book with his novelty vector
+drawn at this filing: the opening
+balance drawn first at
+(0, 0, 0, 0), and this filing's
+increments (True +2, Unknown +22)
+carried whole, standing at
+True 2, False 0, Unknown 22,
+Fiction 0.
+
+===== 122.2.1 (1371 chars) =====
+# 122.2.1 — [synthesis] A quantization that counts its states with a clock inside the region
+
+The book's first quantum-gravity
+paper arrives with its own foil
+built in: the JT prologue exists
+so the four-dimensional result
+can say what it is not. In JT the
+clock is honest and the count is
+infinite; in four dimensions the
+same clock, pressed by shear,
+caps the count. The paper's
+centre is therefore not the
+algebra but the counting device —
+an instrument inside the region,
+reading affine length against
+area, whose bound is what makes
+the region's entropy a finite
+number of states rather than a
+formal trace. A tracker built on
+bounded, addressable records will
+recognize the shape: what a
+region can hold is set by the
+instrument that reads it, and the
+reading is part of the physics.
+[synthesis]
+
+The filing's two layers mirror
+the paper's own honesty. Its one
+contact with another house's
+published constant — Sen's
+coefficient — lands exact, and
+the house could check it entire
+because Sen published the number
+and the ensemble it belongs to.
+Everything load-bearing past that
+joint is the paper's own chain,
+and the paper marks its weakest
+link itself, in words: 'strong
+evidence', 'a heuristic'. The
+chapter files those words as part
+of the claims. A tracker that
+upgraded them in silence would be
+filing a different paper than the
+one Will posted. [synthesis]
+
+===== 122.2.2 (2216 chars) =====
+# 122.2.2 — Cluster BB founded: the null cone; J weighed a fifty-first time and declined; infrastructure declined a thirty-fifth time
+
+CLUSTER BB IS FOUNDED at this
+filing — quantum gravity and
+algebraic quantum field theory,
+the book's first country of the
+kind. The weighing, on the
+record: the entering book holds
+no standing for the field's own
+terms — the author's name at zero
+occurrences entire, and the
+construction (a classical phase
+space solved on characteristic
+null data; an algebra generated
+by deformations of an action; a
+representation built from a
+state; a trace formed by gluing;
+an entropy read off the trace)
+matches no existing country's
+arrangement. The nearest
+neighbours were weighed and held
+apart: AX, first strings — level-
+zero mathematical structure; this
+work's mathematics serves a
+physical construction, and its
+algebra is of observables, not of
+strings. BA, communication
+against rank — a shared flavour
+of pricing one quantity against
+another, and no shared object:
+nothing here is communicated, and
+nothing here is a rank. AS, the
+anatomy of research work — a
+country about the conduct of
+research, subject disjoint from a
+quantization of gravity. AT and
+AW, whose arrangements
+(trajectory-as-reference, the
+survey form) the work does not
+meet. The founding block stands
+at the concept map (1.5.2).
+CLUSTER J WEIGHED A FIFTY-FIRST
+TIME, DECLINED: nothing in the
+work consults a reference
+distinct from the judged object
+for a verdict spent inside a
+computation — its amplitudes and
+traces are computed, not judged;
+the ER=EPR criterion of its
+reference [65] is a criterion the
+work claims to meet, not a
+mechanism the work runs, and
+Q323's shape (a verdict spent
+inside the episode, on finished
+candidates) is not met; 1.2.716
+remains J's only resident.
+INFRASTRUCTURE FOUNDING DECLINED
+A THIRTY-FIFTH TIME, under
+Chapter 84's restated condition:
+the candidate would be Appendix
+E's axiomatic formulation — an
+axiomatization of this work's own
+theory, offered as its
+foundation, not a field apparatus
+the work founds or measures; the
+condition is not met. REVISIONS:
+none — no held concept was
+weighed for revision, the
+country's every term standing at
+zero in the entering book.
+
+===== 122.3.1 (2674 chars) =====
+# 122.3.1 — References (84): the gravity literature entire, and a frontier of eighty-four new
+
+The bibliography, as printed
+([1]–[84]); the load-bearing
+joints: [8] Bastianelli, Bonezzi,
+Melis, Gauge-invariant
+coefficients in perturbative
+quantum gravity (2022) — the
+heat-kernel coefficients §5.3
+spends, verified at 122.1.3. [12]
+Buchholz, Fredenhagen, A
+C*-algebraic approach to
+interacting quantum field
+theories (2020) — the frame of
+§4.1's algebra. [17]
+Chandrasekaran, Flanagan, Horizon
+phase spaces in general
+relativity (2023); [18]
+Chandrasekaran, Flanagan,
+Subregion algebras in classical
+and quantum gravity (2026) — the
+author's own prior frame, [18]
+verified at 122.1.3. [19]
+Chandrasekaran, Longo, Penington,
+Witten, An algebra of observables
+for de Sitter space (2023) —
+verified at 122.1.3; [20]
+Chandrasekaran, Penington,
+Witten, Large N algebras and
+generalized entropy (2023) — the
+crossed-product backdrop. [28]
+Colin-Ellerin, Dong, Marolf,
+Rangamani, Wang, Real-time
+gravitational replicas (2021) —
+the Lorentzian trace's gluing.
+[40] Fursaev, Patrushev,
+Solodukhin, Distributional
+geometry of squashed cones
+(2013) — the angle variation at
+(5.67). [45] Harlow, Jafferis,
+The factorization problem in
+Jackiw-Teitelboim gravity (2020),
+and [64] Marolf, Maxfield,
+Transcending the ensemble (2020)
+— §5.4's frame. [65] McNamara,
+Wang, Wormholes as red herrings
+(2026) — the ER=EPR criterion,
+verified at 122.1.3. [78] Sen,
+Logarithmic corrections to
+Schwarzschild and other
+non-extremal black hole entropy
+in different dimensions (2013) —
+the coefficient, verified exact
+at 122.1.3. The remaining
+seventy-two are the field's
+classical and modern record —
+Ashtekar; Bekenstein; Bousso;
+DeWitt; Donnelly and Freidel;
+Haag; Harlow; Hartle and Hawking;
+Hawking; Hayward; Hollands and
+Wald; Iyer and Wald; Lehner et
+al.; Maldacena; Maldacena and
+Susskind; Plebański; Regge and
+Teitelboim; Reisenberger; Ryu and
+Takayanagi; Wald; and the
+null-geometry and edge-mode
+literature — extracted entire
+from the held text and consistent
+as printed. FRONTIER: the refs
+leg yielded all eighty-four
+outright (the bibliography is
+numbered, the tool's home
+ground); the frontier tool
+returned 0 in-queue, 0 probable,
+84 new, its would-be ranks
+queue-relative (625–708);
+hand-verified entire against the
+queue, the filed book and the
+would-be pool — the famous names
+checked under their variant keys
+— none already filed, none
+in-queue, none pool-standing; on
+the book's own pool basis the
+eighty-four stand new at would-be
+ranks 1,015–1,098 in bibliography
+order, the pool standing at 1,014
+after Paper 103: the country's
+bibliography is as new to the
+book as the country.
+

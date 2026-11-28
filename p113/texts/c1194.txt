@@ -1,0 +1,30 @@
+Concept: the slowly decaying
+correlation class — the ground
+the bound stands on. The envelope
+ρ_{ε,C}(0) = 1 and ρ_{ε,C}(k) =
+min{1, C log^{-(1+ε)}(k+e)} for
+k ≥ 1; the class C_m(ε,C) holds
+the correlation matrices Σ with
+|Σ_ij| ≤ ρ_{ε,C}(|i-j|) for all
+i ≠ j: the correlation between
+two test statistics is bounded by
+the envelope at the distance
+between their indices. The signs
+are free — correlations may
+change sign arbitrarily — and no
+stationarity is required, though
+stationary dependence with
+|ρ(k)| ≤ ρ_{ε,C}(k) is the
+standing special case. Since
+ρ_{ε,C}(k) log k → 0, every
+sequence in the class satisfies
+Berman's condition; as ε → 0 the
+envelope approaches the critical
+rate log^{-1} k of Mittal and
+Ylvisaker (1975). The decay may
+be arbitrarily slow — barely
+faster than the inverse logarithm
+— and the class still admits the
+dimension-free bound of 1.2.1195.
+Source: Paper 107, §2.1. NEW in
+Paper 107.

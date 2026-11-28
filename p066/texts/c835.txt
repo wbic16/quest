@@ -1,0 +1,40 @@
+# 1.2.835 — the insufficiency reversal
+
+The phenomenon the paper catches
+its title asking about: grow the
+test suite, and the ranking of
+the judged can turn over.
+WizardCoder-CodeLlama stands
+level with ChatGPT on the base
+suite — 73.2 against 73.2 — and
+ahead of it on the augmented one,
+64.6 against 63.4; Phind-CodeLlama
+trails on the base suite, 71.3
+against 73.2, and leads on the
+augmented, 67.1 against 63.4. The
+small suite's error is usually
+imagined as noise around a true
+ordering — scores a little high,
+a little low, the order intact.
+The reversal shows the ordering
+itself is a function of how much
+of each problem the measure can
+see: with an average of 9.6 tests
+a problem is mostly unexamined,
+and what the unexamined part
+conceals is not distributed
+evenly among the judged. It is
+the country's second law (75.2.1)
+in its sharpest form — every
+increase in what a measure can
+judge is paid for in ways it can
+be wrong — read backwards: here
+the increase did not add a new
+way to be wrong, it exposed the
+old one's size. Nothing about
+the models changed between the
+two rankings, and nothing about
+the problems; only the depth of
+the examination moved, and the
+verdict of the field moved with
+it. (Paper 066, Chapter 84.)

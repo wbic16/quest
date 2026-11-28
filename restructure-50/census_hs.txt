@@ -1,0 +1,411 @@
+===== 1.2.1055 (1473 chars) =====
+Concept: Osborne's conjecture —
+the character identity — the
+object of Paper 095 (its Theorem
+3.6). For a parabolic P = MAN
+with Levi L = MA and nilradical
+n, and every Harish-Chandra
+module V, the paper proves: the
+character of V, restricted to
+(MA)- n G' — the part of MA cut
+out by the sign condition (3.4)
+against the negative chamber —
+equals the Euler characteristic
+of the n-homology's characters
+divided by that of the exterior
+algebra of n:
+[sum_p (-1)^p Th_MA(H_p(n, V))] /
+[sum_p (-1)^p Th_MA(L^p n)]. In
+the introduction's formal form
+(1.1), on L itself: Th_G(V)|_L
+times sum_p (-1)^p Th_L(L^p n)
+equals sum_p (-1)^p Th_L(H_p(n,
+V)). The restriction loses
+nothing: by (3.8)-(3.9) an
+MA-character is completely
+determined by its restriction to
+(MA)- n G', so the homology
+determines Th_G(V) on all of L,
+and conversely. The set (MA)- is
+large in the sense of (1.2) —
+its G-conjugates are dense open
+in L — and contains the domain
+Casselman predicted. The
+conjecture is Osborne's, from
+his 1972 thesis (the paper's
+[33]); the paper was conceived
+as deducing it from Langlands'
+classification and
+Harish-Chandra's tempered
+estimates, then rewritten to
+prove it ab initio, re-proving
+its known ingredients as it
+goes. Chapter 54's founding
+proof and Papers 082 and 084
+spend this work's lemmas as
+working steps; the identity
+itself is the bridge they
+presuppose, between the
+character on the group and the
+homology on the Levi.
+Source: Paper 095. NEW in Paper 095.
+
+===== 1.2.1056 (1322 chars) =====
+Concept: the vanishing theorem
+and leading homology exponents —
+the objects of Paper 095 (its
+(1.5), (2.29)-(2.31)). The
+n-homology of a Harish-Chandra
+module V decomposes under the
+split torus's Lie algebra a into
+generalized eigenspaces
+H_p(n, V) = the direct sum over
+nu of H_p(n, V)_nu, the summands
+labelled by linear forms nu on
+a, shifted by rho_P — half the
+trace of ad n on n — so the
+labelling matches
+Harish-Chandra's parametrization
+of the center's characters
+(2.29)-(2.30). A nu with
+H_p(n, V)_nu nonzero for some p
+is a homology exponent; the
+exponents carry a partial order
+(2.31), and a leading homology
+exponent is one that cannot be
+written as another homology
+exponent plus a non-zero sum of
+positive restricted roots. The
+vanishing theorem (1.5): if nu
+is a leading homology exponent
+and p > 0, then H_p(n, V)_nu =
+0. In particular there is no
+cancellation in the character
+identity (1.1) among the terms
+at a leading exponent — the
+Euler characteristic there is
+H_0's character alone — which
+is what lets the leading
+homology exponents measure the
+growth of the character and of
+the matrix coefficients on the
+negative chamber alike (the
+ground of 1.2.1064). The theorem
+is deduced in section 2 from a
+lemma of Casselman-Osborne and
+the Artin-Rees lemma for U(n).
+Source: Paper 095. NEW in Paper 095.
+
+===== 1.2.1057 (980 chars) =====
+Concept: the homology groups are
+Harish-Chandra modules for the
+Levi — the object of Paper 095
+(its Proposition 2.24). Let V be
+a Harish-Chandra module for G
+and P = MAN a parabolic with
+nilradical n. Proposition 2.24:
+with respect to the natural
+actions of U(m + a) and M n K,
+the n-homology and n-cohomology
+groups of V become
+Harish-Chandra modules for MA.
+The proof resolves V by free
+U(p)-modules of finite rank —
+possible by the finite
+generation of Corollary 2.23 —
+identifies H_p(n, V) with the
+homology of the coinvariant
+complex (2.26), and checks the
+four Harish-Chandra conditions
+on the complex's terms, the
+center-finiteness carried across
+by Lemma 2.21's annihilation
+transport. This is the result
+Chapter 54 spends, twice, for
+its H_i(u, V) standing in
+HC(l, K_L) — in degree zero,
+E/uE as H_0(u, V): the guarantee
+that the homology the character
+identity (1.2.1055) prices never
+leaves the category the identity
+is stated in.
+Source: Paper 095. NEW in Paper 095.
+
+===== 1.2.1058 (1191 chars) =====
+Concept: finite generation over
+U(n) and over U(p) — the object
+of Paper 095 (its Lemma 2.22 and
+Corollary 2.23). Lemma 2.22
+(Casselman-Osborne, the paper's
+[10]): every Harish-Chandra
+module V is finitely generated
+over U(n_m), the enveloping
+algebra of a maximal nilpotent
+subalgebra. Since n_m contains
+the parabolic's nilradical n up
+to K-conjugacy, Corollary 2.23
+follows: every Harish-Chandra
+module is finitely generated
+over U(p). The finiteness is the
+load-bearing one of the paper's
+second section: it is what makes
+the free resolutions of
+Proposition 2.24 finite-rank,
+and with Lemma 2.21 — an ideal
+of the center annihilating V has
+its image annihilating the
+homology — it carries the
+center's finiteness from V to
+its homology groups. Chapter 54
+spends Lemma 2.22 directly,
+jointly with Casselman-Osborne
+[CO78]: 'V is finitely generated
+over U(n) and hence over A' —
+the finiteness beneath its
+coresolution step. One of the
+two algebraic lemmas the
+introduction names as assumed
+ingredients; its sibling, the
+n-cohomology paper of 1975,
+stands in the walk's would-be
+pool at 722, and the restriction
+paper of 1978 stands queued at
+rank 68.
+Source: Paper 095. NEW in Paper 095.
+
+===== 1.2.1059 (1237 chars) =====
+Concept: the [n]-part of the
+dual — the object of Paper 095
+(its (2.33)-(2.35), Lemmas
+2.36-2.37). For a finitely
+generated U(n_m)-module V, the
+[n]-part V^[n] is the locally
+n-finite part of the algebraic
+dual V*: the subspace of vectors
+annihilated, each, by some power
+of n acting through the dual —
+the part of the dual on which n
+acts locally nilpotently. The
+assignment V to V^[n] is a
+contravariant duality functor
+(2.35); Lemma 2.36: restricted
+to finitely generated
+U(n_m)-modules it is exact, by
+the Artin-Rees lemma for U(n).
+Lemma 2.37: the inclusion
+V^[n] into V* induces
+isomorphisms H^p(n, V^[n]) =
+H^p(n, V*) in every degree — the
+[n]-part, though far smaller
+than the dual, computes the
+dual's whole n-cohomology. This
+is the ancestor form of a
+mechanism the book already holds
+twice in its descendants'
+dresses: the Casselman-Jacquet
+module as the locally nilpotent
+part (1.2.949, Paper 084's
+construction following Abe) and
+the n-adic completion's dual as
+the union of subspaces
+annihilated by some n^k
+(1.2.1037, Casselman's 1989
+form). Paper 084 spends this
+lemma itself, in its
+introduction, as 'a theorem of
+Hecht-Schmid ([10, Lemma
+2.37])': H^i(n, V_K*) =
+H^i(n, (V_K*)^[n]).
+Source: Paper 095. NEW in Paper 095.
+
+===== 1.2.1060 (1162 chars) =====
+Concept: Frobenius reciprocity —
+the object of Paper 095 (its
+Theorem 4.9, Casselman's [7]).
+For U a Harish-Chandra module
+for MA and V one for G, the
+paper states and sketches the
+proof of the natural isomorphism
+Hom_G(V, Ind(U)) = Hom_MA(H_0(n,
+V), U tensor C_{rho_P}): maps
+from V into the module induced
+from U are the same as maps, on
+the Levi, from the zeroth
+n-homology of V into U with its
+rho_P twist. The isomorphism is
+evaluation at the identity: a
+K-finite induced function is
+evaluated at e, the resulting
+map descends through the
+coinvariants H_0(n, Ind(U)) =
+Ind(U)/n Ind(U) to U tensor
+C_{rho_P}, and (4.10) rebuilds
+the intertwining operator from
+its value. In the introduction's
+form (1.3) it is the bridge that
+makes H_0(n, V) the object of
+interest for intertwining
+operators into induced
+representations — and, derived,
+it relates all the homology
+groups to Ext groups in the
+category. Paper 082 spends this
+theorem, citing it as [HS83,
+Theorem 4.9] (with Borel-Wallach
+as the alternative source), for
+the Frobenius reciprocity its
+stability proof runs on. The
+concept on which the ledger
+crosses 1,060.
+Source: Paper 095. NEW in Paper 095.
+
+===== 1.2.1061 (969 chars) =====
+Concept: the descent of
+exponents — the object of Paper
+095 (its Proposition 2.32). If
+H_p(n, V)_mu is nonzero for some
+p > 0 — higher homology at the
+exponent mu — then there exists
+a strictly smaller exponent nu <
+mu, in the partial order (2.31)
+of 1.2.1056, with H_0(n, V)_nu
+nonzero: higher homology never
+stands alone at an exponent;
+below it, in the order, the
+zeroth homology already stands.
+The proposition is the weak form
+of the vanishing theorem's
+descent — at a leading exponent
+there is nothing below, so the
+higher homology must vanish
+(1.2.1056) — and the paper says
+so plainly: in the
+minimal-parabolic case the
+statement is Casselman's
+(unpublished); a much more
+precise version stands in
+Schmid's vanishing theorems
+[36], whose general-parabolic
+analogue the paper expressly
+does not pursue (Q429). The
+descent is the combinatorial
+spine of section 2: exponents
+are chased downward until only
+degree zero remains.
+Source: Paper 095. NEW in Paper 095.
+
+===== 1.2.1062 (1068 chars) =====
+Concept: coherent continuation —
+the object of Paper 095 (its
+section 3). The paper's proof of
+Osborne's conjecture does not
+attack the character identity
+(1.2.1055) directly: it reduces
+the conjecture to equating the
+contributions of certain extreme
+exponential terms on the two
+sides of (1.1), and the mechanism
+that performs the reduction is
+coherent continuation — the
+transport of character identities
+along coherent families of
+representations, in which a
+module's data is continued
+across the space of infinitesimal
+characters so that identities
+proved at a special, tractable
+member of the family propagate
+to the general member. The
+process originates with Schmid
+[35] and Speh-Vogan [37]; the
+paper develops it 'in the form
+most suited to our purposes',
+and it is what lets the proof
+run the minimal-parabolic case
+(section 6) first and the
+general case (section 7) after.
+One of the paper's two stated
+machines: not a construction on
+a module but a transport on the
+identity itself, across the
+family of judged objects.
+Source: Paper 095. NEW in Paper 095.
+
+===== 1.2.1063 (989 chars) =====
+Concept: the Cartan form of the
+identity — the object of Paper
+095 (its Theorem 7.22). Where
+Theorem 3.6 states Osborne's
+identity on the Levi MA of a
+parabolic, section 7 restates
+the whole theory on a Cartan
+subgroup B: Theorem 7.22 — the
+b-homology groups of a
+Harish-Chandra module V are
+finite-dimensional, and for b in
+B- n G' the character identity
+holds in Cartan form, with the
+Weyl denominator: the identity
+(7.23) prices Th_G(V) on the
+Cartan by the alternating sum of
+the b-homology's characters
+against the denominator, as the
+Levi form prices it by homology
+against the exterior algebra.
+Corollary 7.24: the Weyl
+numerator of the character
+extends real-analytically. The
+Cartan form is the general case
+of the proof (section 7, after
+the minimal-parabolic case of
+section 6) and the form in which
+the identity meets the character
+theory's classical dress — a
+numerator over the Weyl
+denominator, on the compact
+Cartan's negative chamber.
+Source: Paper 095. NEW in Paper 095.
+
+===== 1.2.1064 (1199 chars) =====
+Concept: leading exponents
+coincide, and the temperedness
+criterion — the objects of Paper
+095 (its Theorem 8.1 and
+Corollary 8.10). Theorem 8.1:
+the set of leading character
+exponents of V along P coincides
+with the set of leading homology
+exponents along P, and at a
+leading exponent mu the
+character's leading term is the
+zeroth homology's: Th_G(V)_mu =
+Th_MA(H_0(n, V)_mu) on (MA)- n
+G'. Corollary 8.3: for P minimal
+these are also the leading
+exponents of the asymptotic
+expansion of matrix coefficients
+(Theorem 4.16, on Milicic's
+characterization [31]);
+Corollary 8.4: V and its
+semisimplification have the same
+leading exponents. The section
+closes the paper's arc: the
+character and the matrix
+coefficients have exactly the
+same asymptotic behavior on the
+negative chamber, and both are
+read off the homology.
+Corollary 8.10 [19, 39, 31]: a
+Harish-Chandra module V is
+tempered if and only if its
+character has order of growth
+zero; and its matrix
+coefficients lie in L^p(G) if
+and only if the character's
+order of growth is less than
+1 - 2/p — Harish-Chandra's and
+Trombi's tempered estimates,
+recovered as corollaries of the
+identity the paper proves.
+Source: Paper 095. NEW in Paper 095.
+

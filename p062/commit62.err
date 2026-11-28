@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/custom-connectors/custom.github/bin/github_api.py", line 44, in <module>
+    status, out = call("GET", sys.argv[2])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/custom-connectors/custom.github/bin/github_api.py", line 31, in call
+    add_surrogate_to_request(req, "custom.github", allowed_hosts=[HOST])
+  File "/opt/muse/skills/custom-connector-setup/bin/dynamic_credentials.py", line 116, in add_surrogate_to_request
+    ensure_allowed_url(request.full_url, allowed_hosts)
+  File "/opt/muse/skills/custom-connector-setup/bin/dynamic_credentials.py", line 101, in ensure_allowed_url
+    raise DynamicCredentialError(
+dynamic_credentials.DynamicCredentialError: refusing authenticated request to api.github.comrepos; allowed hosts: api.github.com

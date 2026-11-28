@@ -1,0 +1,22 @@
+
+
+Concept: gated use — the serving shape of
+Paper 034, drawn in its Figure 1. A request
+is offered to the cache first. If the cache
+answers, the answer is served. If the cache
+misses — no entry near enough to the request
+— or its run fails outright, the request
+falls through to the full model, and the
+model's answer is served instead. The gate
+is what makes the cache safe to keep: the
+cache can only ever be wrong by answering,
+never by blocking, and every failure of the
+cache costs a fall-through rather than an
+error served. The gate is also, in the
+paper's placement of the work, the cache's
+growth path: the misses are exactly the
+problems the building has not yet reached,
+and a system that watches its own
+requests fall through knows where its cache
+is thin.
+Source: Paper 034. NEW in Paper 034.

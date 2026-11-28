@@ -1,0 +1,27 @@
+Concept: the worst-case FDR — the
+question this paper prices. For
+the class C_m(ε,C) of 1.2.1194,
+U(α;ε,C) = sup over m ≥ 1, over
+Σ in the class, and over all
+signal configurations μ in R^m,
+of FDR(α;m,μ,Σ) — the Benjamini-
+Hochberg false discovery rate
+taken at its worst over every
+dimension, every admissible
+correlation matrix, and every
+placement and strength of the
+signals. A bound on U that stays
+finite as m grows is a guarantee
+under unknown dependence of this
+shape; a bound that grows leaves
+open whether dependence itself
+can inflate BH without limit.
+Benjamini and Yekutieli's
+α π0 H_m grows like log m and is
+sharp over all joint laws, but
+the attaining laws are not
+Gaussian; whether the logarithm
+is genuinely needed on Gaussian
+ground is the open question the
+paper takes up. Source: Paper
+107, §2.1. NEW in Paper 107.

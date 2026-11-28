@@ -1,0 +1,33 @@
+(M1) The recurrent-depth forward
+machine (Paper 048, its Sections
+3.1-3.2): EMBED (the prelude maps the
+tokens to the latent input e); INIT
+(the state s_0 sampled from the
+scaled prior); ITERATE (the shared
+core applied to s and e, e re-injected
+at every step, r times); READ (the
+coda and tied head turn any state
+into a distribution). The gap named
+for the machine: its depth is set
+from outside — r arrives from the
+sampler, the budget, or the exit
+criterion, never from the machine.
+Home: 66.1.2; concepts 1.2.647,
+1.2.653. [stated]
+
+(M2) The sampled-depth training
+machine (Paper 048, its Sections 3.2
+and 4.1): SAMPLE (one depth per
+sequence from the log-normal Poisson
+law, locked across workers); UNROLL
+(the forward machine run r
+iterations); TRUNCATE (the backward
+pass through the last k = 8
+iterations only); STEP (Adam updates
+all weights). The gap named for the
+machine: the gradient never sees the
+early iterations — the trajectory's
+beginning is shaped only through the
+states its last k steps inherit.
+Home: 66.1.2; concepts 1.2.648,
+1.2.650. [stated]

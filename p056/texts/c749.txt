@@ -1,0 +1,16 @@
+# 1.2.749 — the layer bucket
+
+A contiguous range of candidate
+premature layers — the lower or upper
+half of the network for the smaller
+models, one of three or four ranges
+for the larger — fixed per task by a
+validation run before generation
+begins. The bucket is DoLa's only
+tuned choice: two to four validation
+runs replace the sixteen to forty
+that scoring every even layer would
+cost. Inside the bucket, selection is
+dynamic (1.2.748); across tasks, the
+bucket itself does not move. (Paper
+056, Chapter 74.)

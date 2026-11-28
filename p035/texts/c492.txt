@@ -1,0 +1,27 @@
+
+
+Concept: mesoscopic anti-clustering —
+Proposition 4.3 of Paper 035. Across the
+middle range of gaps, from about
+chi sqrt(2M) out to R_M of order sqrt(M),
+the summed joint exceedance probability is
+still o(rho(M)). The method changes with
+the range: each unit interval is meshed at
+size h_M = M^{-4}; an oscillation event, on
+which the process moves too much inside one
+mesh cell, has probability at most
+C M^4 e^{-cM^2}; off that event, an
+exceedance of the interval forces a mesh
+point above M-1; and pairs of mesh points
+are priced by Newman's inequality, using
+the association of A_1, together with the
+covariance law Cov(A_1(0), A_1(d)) =
+exp{-(4/3 + o(1)) d^3}. The range closes
+because of the cutoff: chi^3 > 1/2 makes
+(4/3)(chi sqrt(2M))^3 = 2 chi^3
+kappa M^{3/2} beat the tail exponent
+kappa M^{3/2} — the covariance dies faster
+than the tail is rare, exactly past the
+point where the two-interval bound
+(1.2.491) stops. Source: Paper 035. NEW in
+Paper 035.

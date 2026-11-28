@@ -1,0 +1,29 @@
+# 1.2.812 — the partially-trained amateur
+
+The amateur need not be finished
+to be useful — it must be
+unfinished (O'Brien & Lewis, Paper
+063, Table 33): checkpoints of a
+7B training run taken at 130B and
+300B tokens, a tenth and a quarter
+of the way through training,
+improve the 65B expert on GSM8K
+(57.0 and 56.8 against 51.0
+greedy), where the same run's
+finished 7B, at 1.3T tokens, harms
+it (49.9). Size cuts the same way:
+the headline amateur is 1.5B, and
+a fully-trained 7B is too strong
+to contrast against. The paper's
+reading is that the contrast with
+an early checkpoint isolates the
+behaviors training learns late —
+contrastive decoding as a
+first-order step along the
+training trajectory, taken at
+inference instead. The amateur's
+virtue is not weakness in general
+but a specific, ordered ignorance:
+everything the expert knows except
+what it learned last. (Paper 063,
+Chapter 81.)

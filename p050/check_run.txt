@@ -1,0 +1,49 @@
+[PASS] contributions count: Section 1: "Our contributions can be summarized as follows: (1) ... (2) ... (3) ..." in order
+[PASS] six tasks: Section 6.1.1: Parity, Copy, Addition + sum, multiplication, unique set = 6 tasks
+[PASS] Prop 3.2 parity T(n)=n: Proposition 3.2: parity program with T(n)=n
+[PASS] Prop 3.3 copy T(n)=n: Proposition 3.3: copy program with T(n)=n
+[PASS] Prop 3.4 addition T(n)=n+1: Proposition 3.4: addition program with T(n)=n+1
+[PASS] example parity 00011: recomputed parity(00011) = 0 (two ones); paper prints *****0##
+[PASS] example copy 101: paper prints ***101##; the identity holds
+[PASS] example addition 10+11: recomputed 2+3 = 0b101; paper prints *****101##
+[PASS] example binary sum 1011: recomputed popcount(1011) = 3 = 0b11; paper prints ****11### (reversed order; 11 reversed is 11)
+[PASS] example unique set 142243: recomputed first-occurrence dedup = 1423; paper prints ******1423##
+[PASS] example multiplication value: recomputed 3*6 = 18 = 0b10010; printed output token string: ******010010#
+[TENSION] multiplication example length vs stated convention: TENSION: stated convention is reversed order with length = sum of the lengths (2+3 = 5 -> 01001); the printed output is 010010, six digits — the value is right (18 in binary; the string is a palindrome, so reversal cannot be checked from it), only the length disagrees with the stated rule
+[TENSION] addition step-count tension: Section 6.1.1 sets T to the problem length for Parity, Copy, Addition, Binary Sum and Unique Set (4 occurrences of the rule); Proposition 3.4 and Figure 3 give addition T(n)=n+1 — a one-step discrepancy between the experiment prose and the paper's own proposition
+[PASS] training range [1,20): five tasks train with length [1,20)
+[PASS] multiplication range [1,12): Multiplication trains with length [1,12)
+[PASS] NTP depth 20x: NTP baseline trained "with a depth 20 times the depth of the looped block" (Section 6.1.2)
+[PASS] NTP-Loop 20 steps: NTP-Loop: "we fix the number of looped steps as 20"
+[PASS] pause tokens 3 in figures / 20 in experiments: Appendix B: pause tokens "(3 in the figures, 20 in our experiments)"
+[PASS] Table 2 Parity: depth 1, incremental interval 1000
+[PASS] Table 2 Copy: depth 2, incremental interval 1000
+[PASS] Table 2 Addition: depth 3, incremental interval 1600
+[PASS] Table 2 Multiplication: depth 4, incremental interval 500
+[PASS] Table 2 Binary Sum: depth 3, incremental interval 1000
+[PASS] Table 2 Unique Set: depth 3, incremental interval 1000
+[PASS] Table 1 shape: 7 labels and 7 values in the table block
+[PASS] Table 1 Ours (1): 0.1967s
+[PASS] Table 1 Ours (2): 0.219s
+[PASS] Table 1 FAP: 0.1117s
+[PASS] Table 1 FAP-pause: 0.1262s
+[PASS] Table 1 NTP: 0.1229s
+[PASS] Table 1 NTP-pause: 0.1315 (no unit printed)
+[PASS] Table 1 NTP (weight-tied): 0.1527s
+[TENSION] Table 1 NTP-pause unit: TENSION: NTP-pause's value 0.1315 is printed without the seconds suffix every other entry carries
+[PASS] Table 1 ordering: ascending: FAP 0.1117 < NTP 0.1229 < FAP-pause 0.1262 < NTP-pause 0.1315 < NTP (weight-tied) 0.1527 < Ours (1) 0.1967 < Ours (2) 0.219 — matches the text: ours slightly longer than FAP/NTP; criterion 2 (runs to T_max) longer than criterion 1
+[PASS] complexity statements: Appendix D: oracle rule O(k*a(n')*n'^2), maximum-confidence rule O(k*N'*n'^2), NTP/FAP held at C ~ k*T(n)
+[PASS] references count: reference list runs [1]..[37] in sequence (37 entries)
+[PASS] listings count: Listings 1-4 (Parity, Copy, Addition, Library)
+[PASS] Figure 6 lengths: Figure 6 subfigure test lengths: Parity 50, Addition 30, Copy 35, Multiplication 16, Binary Sum 30, Unique Set 35
+[PASS] Figure 9 lengths: Figure 9 subfigure test lengths: Parity 40, Addition 25, Copy 30, Multiplication 15, Binary Sum 25, Unique Set 30
+[PASS] eval samples: evaluation uses 100 x the batch size number of samples (batch 64 at Table 1 -> 6,400)
+[PASS] five seeds: mean and standard error from five training runs with different random seeds
+[PASS] 100K steps / batch 64: training: up to 100K gradient steps at batch size 64
+[PASS] 8 heads / 256 dims: GPT-2 block with NoPE, 8 heads, 256 embedding dimensions
+[PASS] learning rate: AdamW, cosine decay from 10^-4 to 0
+[PASS] unique set alphabet 50: Unique Set alphabet of 50 tokens
+[PASS] multiplication T = product of lengths: Multiplication step count is the product of the two lengths
+[PASS] convergence in four of six tasks: Section 6.2 reports convergence observed in Addition, Copy, Multiplication, Unique Set — not Parity or Binary Sum
+
+47 checks: 44 PASS, 3 TENSION, 0 FAIL

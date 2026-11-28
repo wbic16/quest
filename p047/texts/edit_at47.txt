@@ -1,0 +1,33 @@
+Paper 047 extends the cluster (Chapter
+65): 1.2.635 RLTT; 1.2.636 the latent
+thought distribution trajectory;
+1.2.637 trajectory-level credit
+assignment; 1.2.638 terminal-only
+credit assignment; 1.2.639 loop
+weighting; 1.2.640 exit-probability
+weighting; 1.2.641 token-efficient
+reasoning; 1.2.642 uncertainty-cost
+dominance; 1.2.643 gradient
+signal-to-noise at the latent level;
+1.2.644 early-loop competence;
+1.2.645 decode-budget robustness;
+1.2.646 controlled confidence. The
+cluster's eighth paper, and the first
+to train the trajectory by reward:
+where the founding papers read the
+trajectory, Paper 039 gated a contrast
+by its confidence, Paper 040
+manufactured the recurrence, Paper 042
+priced its loops, Paper 043 aligned
+its steps, Paper 044 priced its
+prefixes and Paper 046 constructed its
+steps, this one takes the single
+outcome reward a rollout earns and
+distributes it along the trajectory's
+whole length — the repair for the
+terminal-only credit it diagnoses as
+the reason outcome-reward RL had
+failed on looped models. Standoff map
+for the extension (1.2.635-1.2.646):
+no new foundation; the extension
+stands on 1.3.371.

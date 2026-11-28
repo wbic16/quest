@@ -1,0 +1,29 @@
+Concept: The torsion Iwasawa module — one module that
+carries the whole family's H^2
+X is the rational form of cal X = H^2_Iw(K_infinity / F;
+Z_p(1)): the inverse limit, over the finite layers
+between F and K_infinity, of the second Galois
+cohomology with Tate-twist coefficients, under
+corestriction — Iwasawa cohomology in Lim's formalism
+(cited). Two facts about it are proved in the paper.
+Finite generation (Proposition 2.14): X is finitely
+generated over the rational Iwasawa algebra Lambda, by
+the Iwasawa Shapiro lemma, compact Nakayama, the
+finiteness of H^2 with finite coefficients (Milne,
+cited), and p-cohomological dimension at most 2 for odd
+p. Torsionness (Proposition 2.17): X is torsion over
+Lambda, by Lim's criterion (Theorem 2.16, cited), which
+reduces it to the vanishing of H^2 over the top of the
+tower with mu_{p^infinity} coefficients; that vanishing
+is proved by Kummer theory — the group is a colimit of
+the p-primary parts of Brauer groups, killed by
+adjoining p-power roots of unity, the local invariant
+maps doing the bookkeeping, and the archimedean places
+contributing nothing because p is odd and the Brauer
+group of R is Z/2. Torsionness is what gives every
+generator of X an annihilator in Lambda, and the
+annihilators are the operators whose kernels Theorem
+1.1 prices (through the reduction, 1.2.347): a single
+finitely generated torsion module carries every H^2 of
+the family at once.
+Source: Paper 025. NEW in Paper 025.

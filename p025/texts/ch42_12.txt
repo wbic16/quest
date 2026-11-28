@@ -1,0 +1,80 @@
+# Paper 025 — the formal core: the setting, the tower,
+and the reduction to kernels
+
+THE SETTING (section 1 of the paper; concepts 1.2.344,
+1.2.359). C over Q is smooth, projective, geometrically
+connected, of genus g at least 2, with a rational
+basepoint b; p is an odd prime of good reduction; Sigma
+contains p, infinity, and the primes of bad reduction.
+Kim's diagram sends the S-integral points of the model
+of C into the p-adic points, and below, the global
+Selmer scheme H_f^1(G_{Q,Sigma}, U_n^et) by localization
+at p into H_f^1(G_{Q_p}, U_n^et), which the Bloch-Kato
+logarithm identifies with U_n^dR / F^0. The dimension
+condition (2) is dim H_f^1 < dim U_n^dR / F^0. When it
+holds, a nonzero algebraic function on U_n^dR / F^0
+vanishing on the image of the Selmer side pulls back by
+Kim's period map to a Coleman function on each residue
+disk, whose zeros are finite — Kim's finiteness
+argument, reproduced in the paper from Kim's section 3.
+The same section gives the reduction the whole paper
+serves: with L = gr Lie(U^et), the Selmer side is at
+most the sum over k up to n of dim H^1(G_{Q,Sigma}, L_k)
+(the closed embedding of H_f^1 into H^1 and induction
+along the descending central series), and the Euler
+characteristic formula (Milne, cited) prices each
+dim H^1(L_k) as dim H^2(L_k) + dim L_k^-, the H^0
+vanishing by purity of weight. Everything therefore
+rests on a power-saving bound for dim H^2(G_{Q,Sigma},
+L_n), and on the two side estimates (1.2.357, 1.2.358).
+
+THE AMBIENT SETTING (sections 1-2; concepts 1.2.345,
+1.2.348). For the H^2 bound the paper works with a
+principally polarized abelian variety A over Q of
+dimension g, good reduction outside S (in the
+application, the Jacobian of C). Its Tate module
+V = T_p A tensored with Q_p carries the Weil pairing,
+so the Galois representation factors through
+GSp(V, omega) = GSp_{2g}(Q_p). The irreducible
+representations V_{lambda,s} of GSp_{2g} — lambda a
+highest weight for Sp_{2g}, s the central weight — are
+the coefficients of Theorem 1.1. The tower
+K_a = Q(A[p^a]), K_infinity the union, F = K_c for the
+fixed large c of the uniform splitting (1.2.348), has
+Gamma = Gal(K_infinity / F) = Z_c x H_c, and over it
+the Iwasawa algebras Omega = Z_p[[Gamma]] and
+Lambda = Omega[1/p], noetherian domains (Lim, cited).
+
+THE MODULE AND THE REDUCTION (section 2; concepts
+1.2.349, 1.2.347). The Iwasawa cohomology module
+cal X = H^2_Iw(K_infinity / F; Z_p(1)) is finitely
+generated (Proposition 2.14) and torsion (Proposition
+2.17, by Lim's criterion and the Brauer-group
+vanishing). Its rational form X, through the duality
+of Theorem 2.18 and the Hochschild-Serre step of
+Corollary 2.19, turns every dim H^2(G_{Q,Sigma}, W)
+into a space of Gamma-maps out of X, and the choice of
+generators with annihilators delta_i embeds that space
+into the sum of the kernels ker delta_i on W (display
+(13) of the paper). The trivial bound of Theorem 1.1 —
+dim H^2 at most a constant times d_lambda, for every
+weight — is Proposition 2.20, read off the embedding.
+
+STATE MACHINES IN THIS PART. The Iwasawa tower: states
+are the finite layers E between F and K_infinity; the
+moves are corestriction maps from each layer's H^2 to
+the layer below; the machine's rest state is the
+inverse limit, the module cal X, in which every layer's
+cohomology stands at once. Stated in the paper (its
+section 2.2, the definition of Iwasawa cohomology).
+The descending central series tower: states are the
+truncations U_n = U / U^{n+1} of the pro-unipotent
+fundamental group, for U^et and U^dR alike; the moves
+are the quotient maps U_{n+1} to U_n and the maps they
+induce on Selmer schemes and de Rham quotients; the
+dimension inequality is a property the machine acquires
+at some state n and keeps at every later state. Gap:
+the paper gives no effective state at which the
+acquisition happens — no n_0 is computed, and the gap
+is filed as Q130. Stated in the paper (its Definition
+1.2 and section 1.1).

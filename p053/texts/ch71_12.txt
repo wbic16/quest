@@ -1,0 +1,44 @@
+# 71.1.2 — State machines
+
+M1, the four-stage post-training
+pipeline [stated]: the flagship's road
+from base model to release. A base
+model is COLD-STARTED on verified
+long-chain data (1.2.712); the
+cold-started model is REASONING-TRAINED
+by RL on query–verifier pairs
+(1.2.713); the RL model is FUSED by
+continual fine-tuning on the mixture
+of both regimes (1.2.710); the fused
+model is GENERAL-TUNED by RL under the
+threefold reward (1.2.717). The small
+models never enter this machine: they
+take the DISTILLED branch (1.2.714)
+from the flagship's outputs instead.
+NAMED GAPS: no transition back — a
+fused model cannot be un-fused, and a
+distilled model cannot be returned to
+the pipeline's earlier states; and the
+two branches produce models the report
+prints in one table, with no state
+recording which road each row took.
+Home: 71.1.2; concepts 1.2.710,
+1.2.712, 1.2.714, 1.2.717. [stated]
+
+M2, the thinking-budget machine
+[synthesis]: the metered life of one
+generation in the thinking regime. The
+model THINKS, token by token, under a
+threshold held by the harness; at the
+threshold the harness INSERTS the
+stop-thinking instruction, and the
+model ANSWERS from its partial
+thought; with no threshold set, it
+thinks to its own close and answers
+whole. NAMED GAPS: no state for
+resuming thought after a forced answer
+— the budget, once spent, is spent;
+and the threshold lives outside the
+weights, invisible to any audit of the
+model alone (1.2.711). Home: 71.1.2;
+concepts 1.2.711, 1.2.710. [synthesis]

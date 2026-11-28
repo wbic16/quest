@@ -1,0 +1,35 @@
+# 1.2.910 — the tie-credit rubric
+
+The scoring rule under which a
+solver earns one point for naming
+the keyed answer and 1/k points
+for a k-way tie that includes it.
+The rule is what lets the failure
+partition's defining solvers
+score 1.02 and 2.03 on the set
+defined by their failure rather
+than zero: run over the whole
+set they tie constantly, and the
+ties that happen to cover the key
+pay fractional credit. The rule
+also fixes the floor exactly — a
+solver that guesses all options
+on every question scores exactly
+the printed random baseline, so
+the baseline is the rubric's
+fixed point, not an estimate.
+Distinct from pass@k (1.2.855),
+which credits any success among
+k independent samples drawn from
+a generator: the tie here is one
+solver's simultaneous indecision
+on a single pass, scored once.
+Kin to the chance floor
+(1.2.878), which names what
+guessing earns on a set of this
+shape; the rubric is the
+mechanism that pays it, and the
+device that makes a set defined
+by failure still scorable by the
+solvers who defined it.
+(Paper 078, Chapter 96.)

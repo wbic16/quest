@@ -1,0 +1,37 @@
+# 1.2.836 — the plausibility constraint
+
+The gate the founding contrast runs
+behind. Before any token is scored,
+the candidate set is cut to V_head:
+the tokens the expert itself finds
+plausible, p_exp(x) at least alpha
+times the expert's best token's
+probability, with alpha 0.1
+throughout the founding paper. The
+set is adaptive — when the expert is
+sure, one token survives, and the
+contrast falls silent exactly where
+it would do harm: the paper's own
+example has the amateur and the
+expert agree on a wrong token at
+0.99 each, and the constraint, not
+the difference, is what keeps the
+method from amplifying the shared
+error. Remove the gate and the
+ungated objective's argmax is a
+string no model would write — the
+paper's NetMessage token, contrast
+10.6 at probability 3e-9 — and the
+method collapses entire: diversity
+1.0, MAUVE 0.01, coherence 0.23,
+perplexity 2x10^5 (its Table 4). The
+constraint is therefore not a
+guard-rail on the method but half
+of it: the expert judges its own
+confidence first, and only inside
+that judgement may the amateur be
+subtracted. No descendant filed in
+this book carries the gate — each
+replaced it with a strength on the
+difference (Q303). (Paper 067,
+Chapter 85.)

@@ -1,0 +1,61 @@
+QUESTIONS. Q218, the placement
+question: the insertion sites are
+chosen by the stage-1 model's
+confidence on gold text, and never
+re-scanned as the model changes. Do
+the sites track the model's present
+ignorance or its initial ignorance —
+and would re-scanning between stages
+move latent steps to where the fused
+model still needs them, or does the
+warm-up model's map suffice because
+the hard places are stable? Q219, the
+material-and-verdict question: the
+fusion spends the model's own
+predictive distribution as material
+for the next step; Chapter 62's probe
+reads the same distribution's hidden
+precursor as a verdict on the last.
+Is the line between material and
+verdict in the signal or only in the
+use — could the predictive component
+be weighted by a correctness signal
+read off the run without becoming the
+consulted reference Q215 asks about?
+Q220, the collapse-pricing question:
+feature collapse is shown by
+projection geometry on twenty samples.
+Does collapse, so measured, price
+accuracy — is there a diversity level
+below which a latent step carries no
+sample-specific information, the way
+Chapter 62's separability prices a
+prefix — and would the fusion's alpha
+then have a principled floor instead
+of an empirical 0.6? Q221, the scale
+question: the mismatch the fusion
+repairs is an artifact of post-training
+models never built to consume their
+own states, worst where embeddings
+untie. In a model raised latent from
+the start — or at scales where the
+embedding geometry differs — does the
+fusion's advantage survive, or is
+LT-Tuning a repair for a transitional
+architecture class, excellent exactly
+as long as the class lasts?
+
+NOVELTY BY AUTHOR. The filing's
+increments, per author — each author
+of the work is credited alike; the
+split of credit among them is not the
+instrument's to make. Weihao Liu:
+True +1, False +0, Unknown +16,
+Fiction +0. Dehai Min: True +1,
+False +0, Unknown +16, Fiction +0. Lu
+Cheng: True +1, False +0, Unknown +16,
+Fiction +0. (True: the verified
+internal arithmetic, 64.1.3. Unknown:
+the twelve new concepts standing
+attributed, 1.2.623-1.2.634, and the
+four questions, Q218-Q221.)

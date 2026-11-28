@@ -1,0 +1,37 @@
+# 1.2.831 — the input contract
+
+A precondition written as
+assertions on a function's inputs
+— assert n > 0 — stating the
+domain the problem intends, in
+code. It is spent twice. As a
+filter: generated inputs that
+violate it are discarded before
+they can manufacture false
+failures, since a program's
+behavior outside its intended
+domain is undefined and grading
+it there grades nothing. And as
+a clarification: the contract
+rides with the prompt as an
+orthogonal descriptor, saying
+precisely what the natural
+language description left vague —
+which inputs exist, and what
+shape they take. It binds the
+input's admissibility, where the
+answer contracts the book already
+holds (1.2.698, 1.2.759) bind the
+output's form: the two face
+opposite ways across the same
+function. In the held artifact,
+every one of the 164 rows
+carries contract assertions,
+marked in the row's contract
+field; the paper prints 83 of
+the 164 tasks as annotated with
+hand-crafted contracts, and the
+difference between the printed
+count and the artifact stands
+unreconciled at 84.1.4. (Paper
+066, Chapter 84.)

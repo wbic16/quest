@@ -1,0 +1,19 @@
+# 1.2.674 — step-dependent supervision
+
+Paper 050's training rule: for each
+example, run the loop exactly T_i steps
+— the task's step law at that example's
+length — and take the loss only on the
+final answer produced after those steps.
+No intermediate state is supervised, no
+reasoning trace is given, no scratchpad
+is taught. The supervision is step-
+dependent in both directions: which
+depth is supervised varies across
+examples, and the only label beyond the
+input–output pair is the count itself.
+The rule is the deliberate opposite of
+step-aligned supervision (Paper 043),
+which spends a gold token on every step;
+this spends the gold once, at the end,
+and lets the loop invent the middle.

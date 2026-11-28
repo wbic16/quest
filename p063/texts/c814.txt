@@ -1,0 +1,30 @@
+# 1.2.814 — contrastive ranking
+
+The contrastive objective read out
+as a score (O'Brien & Lewis, Paper
+063, Section 3.5): on multiple-
+choice tasks nothing is generated —
+each candidate completion is scored
+by the CD objective, length-
+normalized after Touvron et al.,
+and the ranking is the answer.
+LLaMA-65B reaches 88.0 on HellaSwag
+at β = 1, above the scores the
+paper prints for LLaMA-2, GPT-3.5
+and PaLM 2-Large. The filing
+records the mode for what it does
+to the device: the signal that
+everywhere else in the contrast
+line steers a generation is here
+consumed as a verdict among given
+answers — the line's nearest
+approach to cluster J since the
+crossing (81.2.2). Its evidence,
+though, never leaves the pair: the
+score is the two models' own
+ratio (1.2.810), no standard
+outside them is consulted, and the
+benchmark's labels grade the
+ranking only afterwards, outside
+the computation. (Paper 063,
+Chapter 81.)

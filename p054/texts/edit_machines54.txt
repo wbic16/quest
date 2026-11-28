@@ -1,0 +1,28 @@
+
+Paper 054's machines (Chapter 72): the
+quantification-and-decoding pipeline
+[stated] — SCORE a training prompt
+under every candidate contrast of the
+noisy half; LABEL it with the winning
+layer, or NO-CONTRAST; ACCUMULATE the
+pairs into the database; TRAIN the
+predictor; then, at inference,
+CLASSIFY each prompt, CONTRAST the
+two readouts under the plausibility
+gate, and DECODE from the difference.
+Its named gaps: no transition back
+from inference to labelling, and no
+state for the prompts the gate, not
+the contrast, decided. The hesitation
+machine [synthesis] — the final layer
+CONFIDENT or HESITANT over a token;
+HESITANT, the shallow lean tips it
+and the token SETTLES; CONFIDENT, the
+subtraction passes through without
+effect. Its named gaps: no state for
+a hesitation the contrast itself
+made, and no appeal for conviction.
+Home: 72.1.2; concepts 1.2.722,
+1.2.725, 1.2.726, 1.2.727, 1.2.728,
+1.2.730. [the first stated, the
+second synthesis]

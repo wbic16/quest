@@ -1,0 +1,117 @@
+# 84.1.5 — Open questions, novelty
+
+Q299, THE ORACLE QUESTION. The
+differential oracle (1.2.828)
+grades agreement with a reference
+program, and the reference proved
+fallible (1.2.834): eighteen of
+its 164 implementations departed
+from the intent, found by running
+a second implementation against
+the first. But two implementations
+agreeing is not the intent either
+— it is two readings of a
+docstring, and the docstring is
+the only statement of intent there
+is. Is there a level at which a
+reference can be audited without
+another reference of the same
+kind? The paper's own practice
+stops at one round of the regress
+and repairs what the round finds;
+the question is whether that is a
+method or a habit — and it is the
+answer-key country's founding
+question, since every key in it
+(1.2.699) is a reference whose
+audit would take the same shape.
+
+Q300, THE SEED QUESTION. The
+seed-writer (1.2.829) is among the
+judged: ChatGPT read the ground
+truths and proposed the corner
+cases from which the suite that
+grades ChatGPT's own samples was
+grown. A seed set aims where its
+writer's understanding aims — the
+writer's blind spots are inherited
+by the examination as regions no
+seed starts from, and mutation
+explores near its seeds. Does a
+model grade itself on a curve
+when it has stocked the
+examination's idea of difficulty?
+The effect is measurable in
+principle — suites grown from
+different seed-writers, or from
+no model at all, set against each
+other on the same judged samples —
+and unmeasured in the work, whose
+seeds have one writer.
+
+Q301, THE POPULATION QUESTION.
+The distilled suite's equivalence
+is certified against the failures
+of the models already judged: its
+requirements include the wrong
+samples those models happened to
+produce (1.2.832), drawn
+leave-one-out so no model is
+sieved by its own failures. A
+later model whose failures are of
+a new kind — wrong in places no
+2023 model was wrong — may pass
+the distilled suite precisely
+where the full suite would have
+caught it, the catching tests
+having been reduced away as
+redundant against the old
+population. Is a distilled
+suite's equivalence a property of
+the suite, or of the pair (suite,
+population)? A post-2023 model
+family run on both suites decides
+how much of the equivalence
+travels.
+
+Q302, THE SECOND TABLE QUESTION.
+EvalPlus is stated generally —
+any benchmark with ground-truth
+implementations can be augmented
+— and instantiated once, on
+HumanEval. The package's later
+life applies it to MBPP, the
+queue's rank 35, which this
+filing does not hold. Does the
+insufficiency reversal (1.2.835)
+replicate on the second table,
+at the same depth of augmentation
+and the same defect rate in the
+key? The reversal is the work's
+claim to generality — that the
+field's code rankings generally
+rest on too few tests — and one
+table, however deep, is one
+witness. The question stands for
+the walk's own road: ranks 34 and
+35 are both in the queue, and
+this filing's frontier (84.3.1)
+puts the base tables next.
+
+NOVELTY BY AUTHOR — Jiawei Liu:
+True +1 (the house check, 84.1.3),
+False +0, Unknown +12 (the eight
+concepts 1.2.828-1.2.835, and
+Q299-Q302), Fiction +0.
+NOVELTY BY AUTHOR — Chunqiu
+Steven Xia: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Yuyao Wang:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Lingming
+Zhang: True +1, False +0,
+Unknown +12, Fiction +0.
+All four are new to the book and
+their vectors are drawn fresh at
+1.5.6 (84.1.6).

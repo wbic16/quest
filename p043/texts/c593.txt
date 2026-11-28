@@ -1,0 +1,23 @@
+Concept: coverage and selection. Paper
+043's division of labour between its
+two losses. The step loss plays support
+coverage: by the support inclusion (the
+paper's Equation 8), every gold chain
+lies inside the Cartesian product of
+the per-position gold-token supports,
+and minimizing the step loss pulls each
+position's mass onto the right gold
+tokens — without reproducing the joint
+distribution, which LOTUS never
+samples. The answer loss plays joint
+selection: trained while conditioning
+on the entire latent configuration, its
+gradients favour jointly computed
+states that can actually support the
+correct answer. Neither suffices alone
+(its Table 11): step-only is worst on
+every column, and answer-only settles
+the latents into an answer-consistent
+neighbourhood without aligning them to
+the gold chain. Source: Paper 043
+(Sections 3.3.2, 5.3).

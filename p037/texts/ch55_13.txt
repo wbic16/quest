@@ -1,0 +1,45 @@
+# Paper 037 — the house's check record
+
+THE FETCH. The repository's documentation
+was read entire on 2026-11-24: README.md
+(the data dictionary), METHODOLOGY.md,
+TASK_DIMENSIONS.md, TIME_USE.md,
+WORK_ACTIVITIES.md and SURVEYS.md, at the
+repository's main branch; the site's own
+text was read the same day (its About
+carries the work's thesis, at 55.1.4).
+
+THE HOUSE VERIFICATION. The release's
+headline arithmetic was checked against
+its own data files, downloaded from the
+repository on 2026-11-24 and counted by
+the house: tasks.csv holds 7,262 rows,
+and its level column counts 30 universal,
+134 domain, 321 field and 6,777 subfield —
+the sum is the headline 7,262 exactly.
+The same file carries exactly 6 distinct
+domains, 34 distinct fields, 318 distinct
+subfields, and the ten categories.
+work_activities.csv holds 140 rows.
+task_ratings.csv holds 26,803 rows — the
+release's stated count of ratings.
+task_dimensions.csv holds 7,262 rows, one
+per task. substeps.csv.gz, streamed and
+counted row by row, holds 90,583 data
+rows — the headline step count exactly.
+researchers.csv holds 43,458 rows. These
+counts stand by receipt: this scroll is
+the receipt.
+
+WHAT STANDS ATTRIBUTED. Everything the
+models generated — the task statements,
+ratings, times, dimension scores, Elo
+ratings — stands as the authors report
+it, checked by the validations they
+publish (55.1.4), not re-run by the house.
+The version discrepancy stands as found:
+the repository's README names the current
+release v1.10.0; the site's footer reads
+v1.9.1. The counts above are the
+repository's, at its main branch on the
+day of the taking-in.

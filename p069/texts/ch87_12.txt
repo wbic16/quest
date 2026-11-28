@@ -1,0 +1,69 @@
+# 87.1.2 — State machines
+
+M1, the Bit Diffusion training
+machine: the work's Algorithm 1.
+ENCODE the datum to bits and CAST
+them to analog bits, shifted and
+scaled to -1..1 (1.2.849); SAMPLE
+a time t uniform on (0, 1) and a
+noise; CORRUPT the analog bits to
+x_t by the forward transition;
+ESTIMATE the clean bits with the
+self-conditioning input zeroed,
+and with probability one half KEEP
+that estimate, gradient stopped,
+as the conditioning signal
+(1.2.850); PREDICT the clean bits
+again with the signal concatenated;
+and TAKE THE REGRESSION LOSS
+against the true analog bits.
+Repeat to convergence. NAMED GAPS:
+no state sets the one-half drop
+rate — it is a constant of the
+run, nowhere swept in the work;
+and no state measures whether the
+model's generated bits actually
+concentrate at the poles — the
+conjecture the whole construction
+rests on is checked only after the
+fact, by a histogram over finished
+samples (Figure 7), never by the
+machine that bets on it (Q311).
+Home: 87.1.2; concepts 1.2.849,
+1.2.850. [stated]
+
+M2, the Bit Diffusion sampling
+machine: the work's Algorithm 2.
+DRAW the state from the standard
+normal and SET the carried estimate
+to zero; at each step, FORM the
+current time and the next — the
+next advanced by the td offset, so
+the state's clock and the network's
+told time part by exactly the
+asymmetry of 1.2.851 — PREDICT the
+clean bits with the carried
+estimate concatenated (zeroed
+throughout if self-conditioning is
+off), STEP the state by the DDIM
+or DDPM rule, and CARRY the
+prediction forward as the next
+step's conditioning signal; at the
+end THRESHOLD the final estimate
+at zero and DECODE the bits to the
+discrete datum. NAMED GAPS: no
+state sets the step count or the
+td offset — both are swept outside
+the machine, and the work's own
+Table 7 shows the choice is not a
+detail (the categorical run's best
+cell stands at the fewest steps
+tried, Q312); and no state reads
+the threshold's margin — an analog
+bit resting near zero decodes on
+whichever side the noise left it,
+and the machine keeps no count of
+how many bits were read that
+closely. Home: 87.1.2; concepts
+1.2.849, 1.2.850, 1.2.851.
+[stated]

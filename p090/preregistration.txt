@@ -1,0 +1,231 @@
+PRE-REGISTRATION — Paper 088 (leg 52 of the network walk)
+Written before Phase A, itemized per scroll, in the
+classifier's own terms; the summary is recomputed from the
+itemization. EE 722, 2026-11-25.
+
+The work: David A. Vogan Jr., 'Unitary representations
+and complex analysis', in Representation Theory and
+Complex Analysis, Lecture Notes in Math. 1931, Springer,
+Berlin, 2008, pp. 259-344 — the version of record is the
+author's final version of 2 January 2008 (veniceCORR.pdf
+on the author's MIT papers page, described there in the
+author's own words as the version of that date, 86 pages,
+the manuscript reset in LaTeX by Andrea D'Agnolo, the
+volume's editor), 86 pages = the published chapter's
+length (344-259+1), its contents matching the published
+chapter's section titles entire. Queue rank 58 — a work
+record, key w:vogan|2008|jr unitary representations and
+complex analysis representation theory and complex
+analysis, its title carrying extraction noise ('Jr.,'
+leading, the volume title doubled into it), its author
+standing as 'D. A. Vogan', cited by Chapter 54 alone.
+The citing chapter's bibliography carries it as [Vog08]
+in the LNM form, and its body spends it once, by number:
+'The broader comparison problem for canonical
+globalizations is discussed in [Vog08, Conjecture 10.3];
+see also the historical discussion in [LLY21,
+Introduction]' — and its question Q180 stands open on
+'the full generality of Vogan's Conjecture 10.3 for
+canonical globalizations'. Paper 084's bibliography
+carries it as its reference [19] in the same form.
+Paper 036's acknowledgements thank David Vogan. Filed
+as Chapter 106, cluster AR (weighed). Held scope:
+ENTIRE — the author's PDF fetched once over plain HTTP
+after two HTTPS attempts on this VM returned empty
+replies and two on ni-knight failed on certificates
+(paper.pdf 506,558 bytes, sha256 5ba68e39...; extracted
+text paper.txt 218,697 bytes, 4,229 lines, sha256
+39ee62df...).
+
+ITEMIZATION — 21 additions, 0 revisions, 0 transitions:
+
+Concepts (12, all Unknown/attributed):
+  1.2.985 The four canonical globalizations (Thm 1.5:
+          V^omega (analytic, minimal) inside V^infty
+          (smooth) inside V (Hilbert) inside V^-infty
+          (distribution) inside V^-omega (hyperfunction,
+          maximal), each depending only on the
+          infinitesimal equivalence class of V_K; an
+          invariant Hermitian form on V_K extends
+          uniquely to V^omega and V^infty and, unless
+          V_K is finite-dimensional, never continuously
+          to V^-infty or V^-omega — the notes' engine,
+          proved as Thm 9.16)
+  1.2.986 The unitarity problem (Problem 1.2, in two
+          parts: (A) does an irreducible admissible
+          representation admit a non-zero invariant
+          Hermitian form; (B) is such a form positive
+          definite; the admissible dual and the unitary
+          dual of Def 1.3, Harish-Chandra's inclusion
+          of the second in the first — the problem the
+          whole work is organized to attack)
+  1.2.987 Casselman-Wallach norm canonicity (Thm 4.17:
+          the norm family of (4.16), built from a
+          Hilbert globalization of X, is canonical up
+          to polynomial factors in |mu| — any two
+          choices give the same smooth and analytic
+          vectors; the technical heart of the
+          globalization theory)
+  1.2.988 The sequence-space globalizations (Thm 4.18
+          and Def 4.19: X^infty is the rapidly
+          decreasing sequences in a K-type expansion,
+          a nuclear Frechet space; Thm 4.20 and Def
+          4.21: X^omega the exponentially decreasing
+          sequences, the minimal or analytic
+          globalization (Schmid); Def 4.22: X^-infty
+          the slowly increasing sequences, the
+          distribution globalization; Def 4.23:
+          X^-omega the maximal or hyperfunction
+          globalization; the chain (4.24) from X^K to
+          X^-K with its six growth conditions)
+  1.2.989 Real parabolic induction in the compact
+          picture (Section 5: a real parabolic P with
+          Levi factor chosen by the Cartan involution,
+          L = P cap theta P (5.2), the structure
+          package of Prop 5.3; induction realized on
+          functions on K, its Hilbert globalization
+          the L^2 sections (Prop 5.11); the four
+          canonical globalizations read off as
+          analytic, smooth, distribution and
+          hyperfunction functions on K with values in
+          the Levi factor's own globalizations (5.15))
+  1.2.990 The measurable complex partial flag variety
+          (Def 6.2: X = G_C/Q_C; Thm 6.3 (Wolf): G has
+          finitely many orbits, the open ones complex
+          homogeneous; Def 6.5: q nice when q cap q-bar
+          is a Levi subalgebra, very nice when also
+          theta-stable; the measurable ones X_0 = G/L;
+          Prop 6.6: the compact core Z = K/(L cap K)
+          meets every component once; the Grassmannian
+          computation (6.8): for n/2 < m < n the open
+          GL(n,R) orbit is not measurable, its
+          q cap q-bar carrying a nil radical of
+          dimension 2(n-m)(2m-n); Prop 6.9: at n = 2m
+          the open orbit is the space of complex
+          structures on R^2m; Prop 6.11: U(p,q)'s open
+          orbits are all measurable, indexed by
+          signature sequences)
+  1.2.991 The maximal Hausdorff quotient (Prop 7.19:
+          Dolbeault cohomology as first defined need
+          not be Hausdorff; H_top^{p,q} is cohomology
+          modulo the closure of the image of d-bar,
+          and it is H_top that carries the smooth
+          representation of G — the quotient every
+          later theorem in the work is stated for)
+  1.2.992 Cohomological parabolic induction, the
+          maximal form (Thm 7.21 (Wong): for V the
+          maximal globalization of an admissible
+          (q,L)-module, d-bar on the Dolbeault complex
+          over X = G/L has closed range, and every
+          H^{p,q}(X,V) is admissible and the maximal
+          globalization of its Harish-Chandra module;
+          reached through Prop 7.17 (Kostant): the
+          cohomology is Lie algebra cohomology of q
+          with values in smooth functions on G)
+  1.2.993 The dominance transfer theorem (Thm 7.27:
+          under weak dominance of lambda_L + rho(u),
+          H^{n,q} vanishes unless q = s = dim_C Z, and
+          for L = L_max the surviving H^{n,s} is
+          irreducible or zero, with Hermitian-ness and
+          unitarity of the Harish-Chandra module
+          transferring from V; under strict dominance
+          the transfers are if and only if; the
+          infinitesimal characters shift by -rho(u)
+          in degree 0 and +rho(u) in degree n,
+          Prop 7.25; Thm 7.28: Borel-Weil in top
+          degree is its compact case)
+  1.2.994 Serre duality for Dolbeault cohomology
+          (Thm 8.13: (H_top^{p,q}(X,V))* is
+          H_{c,top}^{n-p,n-q}(X, V*); built on Prop
+          8.12 — the dual of a cohomology space is the
+          transpose complex's cohomology, under the
+          reflexivity and nuclearity of Prop 8.7 and
+          the Banach closed-range theorem 8.11; the
+          duality that turns the maximal theory of
+          Section 7 into the minimal theory of
+          Section 8)
+  1.2.995 Cohomological induction with compact
+          supports, the minimal form (Cor 8.14,
+          Bratten's theorem in Dolbeault form: for V
+          the minimal globalization, the compactly
+          supported d-bar has closed range and each
+          H_c^{p,q}(X,V) is admissible and the minimal
+          globalization of its module; Cor 8.15:
+          Thm 7.27 dualized — under weak
+          antidominance of lambda_L - rho(u),
+          H_c^{0,q} vanishes unless q = r = codim Z,
+          with the same transfers, if and only if
+          under strict antidominance; Borel-Weil is
+          Cor 8.15 at r = 0)
+  1.2.996 Invariant Hermitian forms as cohomology
+          classes (Thm 9.16: an invariant Hermitian
+          form on X^K is a (g,K)-map X -> (X^herm)^-K,
+          its continuous forms on X^omega and X^infty
+          the G-maps into (X^herm)^-omega and
+          (X^herm)^-infty, restriction an isomorphism
+          of the three spaces; Cor 9.18: the forms on
+          the compactly supported cohomology
+          X^{p,omega} are the G^Delta-invariant real
+          classes in H^{(n,n),(p,p)}(Y x Y^op, F^-omega),
+          computed by the integral (9.19)(g); Cor
+          9.20: the construction of unitary
+          representations — weak antidominance gives
+          H_c^{0,r} a natural positive definite form,
+          strict antidominance makes it non-zero)
+
+Chapter 106 scrolls (9):
+  106.1.1 Unknown/attributed (the delta)
+  106.1.2 Unknown/attributed (the formal core: five
+          stated machines)
+  106.1.3 True/verified (the house check)
+  106.1.4 Unknown/attributed (caveats)
+  106.1.5 Unknown/open (Q394-Q398)
+  106.1.6 True/verified (author check #96)
+  106.2.1 Unknown/synthesis
+  106.2.2 Unknown/attributed (AR extended; J weighed
+          35th, not joined; no revision)
+  106.3.1 Unknown/attributed (references and the
+          frontier)
+
+No foundation. No revision in place (weighed: 1.2.500
+states Paper 036's smooth completion truly — the
+completion of pi_K as the citing work defines it;
+this work's X^infty is the smooth globalization as a
+sequence space and as functions on K, the same theory
+from its own side, filed at 1.2.988 and 1.2.989 — the
+held scroll states the descendant's construction, not
+this work's under another name. 1.2.496 states Paper
+036's Casselman-Wallach representation and 1.2.499 its
+Harish-Chandra module, each truly, each its own
+paper's. The Paper 080 ground — a held scroll stating
+another work's construction under the founder's name —
+is absent in each).
+
+Testimony on Q180: this filing holds Conjecture 10.3
+entire at its source (106.1.5, Q395) — the conjecture
+Chapter 54's body names and Q180 asks after. The
+conjecture stands open in the work itself; the filing
+testifies to its exact shape and does not close Q180.
+
+SUMMARY (recomputed from the itemization):
+  additions: 21 (12 concepts + 9 chapter scrolls)
+  True +2 (both verified) -> 652 (stipulated 454,
+    verified 198)
+  Unknown +19 -> 1,616 (attributed +17 -> 1,467;
+    open +1 -> 78; synthesis +1 -> 69; estimate 2
+    unchanged)
+  False 2, Fiction 7 (unchanged)
+  entries: 2,256 -> 2,277
+  concepts: 984 -> 996 — short of the 1,000 line;
+    the next restructuring pass still falls due at
+    Paper 110 or 1,000 canonical concepts
+  NI = (12 + 0.5 x 0) / 996 = 0.0120
+  machines: 335 + 5 stated -> 340 (303 stated, 37
+    inferred)
+  researchers: 485 named (David A. Vogan Jr. new to
+    the book by full name as a researcher entry; the
+    surname stood nine times before this filing,
+    every standing inside this work's own citations);
+    456 + 1 -> 457 across 88 papers
+  novelty increments (the author, carried whole):
+    True +1, Unknown +17 (12 concepts + 5 questions)

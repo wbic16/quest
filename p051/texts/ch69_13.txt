@@ -1,0 +1,85 @@
+THE HOUSE CHECK — the strings executed
+and the corpus counted, by script
+(~/workspace/thirst-quest/p051/
+check_execution.py; run record
+check_run.txt): sixty-nine checks,
+sixty-nine exact, no failures. The
+paper's two worked traces run as
+printed: the successor string 0ic on
+the input 3 leaves 4; the minus string
+jibjbfid — the very program the
+abstract names — on (3, 1) leaves 2.
+The whole of Table 3's ladder executed
+through the reference implementation
+(mlisp.py, held from the site): the
+constants 1 and 2; successor of 5;
+3 + 4 = 7; 5 - 2 = 3; 3 * 4 = 12;
+2 ^ 3 = 8 and 3 ^ 2 = 9; 4! = 24 and
+0! = 1; equality, not, and, or;
+2 < 3 and not 3 < 2; 7 % 3 = 1 and
+17 % 5 = 2; divisibility of 12 by 3
+and not by 5; P at (7, 3); the prime
+test true at 2, 7 and 13, false at 8.
+Figure 3's raw strings verified by
+construction: the natural 3 as
+0000ccc, the integer 2 as 000cc0c,
+the integer -3 as 00000cccc, the
+rational -2/3 as 0000ccc0000cccc. The
+ladder's upper storeys executed from
+the paper's own Section 2.3 tableaus:
+integer addition (2 + -3 reducing to
+the standard form of -1) and integer
+subtraction (5 - 2 = 3) through the
+helper strings A, R and S, and the
+congruence-mod-2 relation (3 ~ 5,
+4 ~ 6, not 3 ~ 4) through its strings
+E and the equality rung. Figure 5's
+isomorphism pair executed: the string
+f carries the unary strings of 0, 1,
+2, 3, 5 and 6 to exactly the binary
+strings the tableau's grammar gives,
+and its inverse g carries each one
+back. The seven-symbol packing
+executed (mlisp7.py): 3 + 4 = 7,
+7 - 2 = 5, the prime test at 7 and 9.
+The C implementation (mlisp.c,
+compiled by the house) agrees with
+the Python on every computation run
+in both: addition, the minus string,
+multiplication, the prime test at 13,
+5! = 120. All seventeen definition
+bodies of the paper's Table 3 agree,
+character for character, with Table 1
+as the Python implementation carries
+it. The corpus counted from the
+work's own data files: the model
+atlas enumerates exactly 88
+structures; the theory tree's 75
+nodes resolve, under the paper's own
+classification — seven foundational
+concepts in the data, Functions a
+foundational concept in its Figure 1,
+Triple Fields styled a specific
+structure, Quadruple Fields marked
+inconsistent — to exactly 65 theories.
+The paper's internal numbers: the
+19,683 binary operations on three
+elements (3^9); the reference sequence
+[1] to [41]; Table 5's group row
+against A000001 as printed. A speed
+spot check on 7!: the C implementation
+runs the computation in about 0.9 ms
+against the Python's about 0.1 s
+including its startup — the same order
+as the site's claim of roughly eighty
+times faster, which itself stands
+attributed (69.1.4). The script's own
+first-run failures were its misstated
+expectations — a binary zero built by
+the general rule where the tableau
+gives the atom itself, a prime input
+below the table's stated domain, a
+reference count taken over the whole
+text layer — each corrected against
+the held text before filing, and kept
+in the run record.

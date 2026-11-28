@@ -1,0 +1,36 @@
+# 1.2.800 — classifier-free guidance
+
+Ho & Salimans' diffusion device in its
+language-model construction (Sanchez
+et al., Paper 062): sample each token
+from a distribution built by running
+one model under two conditionings —
+the prompt c and a reference
+conditioning c̄, empty by default —
+and combining the two next-token
+logits as log P̂(w) = log P(w | c̄) +
+γ·(log P(w | c) − log P(w | c̄)). At
+γ = 1 the combination is plain
+conditional sampling; above 1, what
+the conditioning adds to a token is
+amplified and what the model would
+say without it is taxed. No
+classifier is trained and none is
+consulted: the model is its own
+classifier (1.2.801), read off the
+ratio of its two runs. The device is
+the contrast line's ancestor and its
+seventh shape of reference (80.2.2):
+every later member of the line
+contrasts states, depths or inputs of
+one run; this one contrasts
+conditionings. The book has presupposed
+it since Paper 038, where the
+canonical contrastive-decoding scroll
+(1.2.525) names it kin, and Chapter
+77 filed a concept inside it
+(1.2.780) a paper before the device
+itself arrived. Its strength is the
+guidance strength (1.2.529) under
+its native name γ. (Paper 062,
+Chapter 80.)

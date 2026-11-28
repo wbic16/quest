@@ -1,0 +1,56 @@
+CHAPTER 57 (Paper 039 — Thinking by
+Subtraction: Confidence-Driven
+Contrastive Decoding)
+
+M1 — the CCD decoding loop (the paper's
+Sections 2.2-2.3 and Algorithm 1).
+States: WARM-UP (the confidence window
+not yet full; the thresholds set inert —
+the replacement threshold at +infinity,
+the intervention threshold at -infinity —
+so the loop decodes plainly); ESTIMATE
+(the step's confidence read from the
+main logits as the top-k mean, the
+window updated); GATE (the window's
+quantiles taken; the position classed
+LC, HC or ordinary, inside the reasoning
+region only); CONTRASTED (LC positions
+only: the reference logits read from the
+contrastive cache and fused, (1+alpha)
+main minus alpha reference); EMITTED
+(the token drawn from the final
+distribution; both caches updated; the
+loop returns to ESTIMATE). The gap named
+for the machine: its gate is relative —
+the quantiles are the trace's own, so in
+a uniformly confident trace the loop
+still finds a lowest tail to intervene
+on, whether or not anything there is
+wrong in absolute terms; the machine
+cannot tell a hard trace from an easy
+one, only a position from its
+neighbours. Home: 57.1.2; concepts
+1.2.537, 1.2.538, 1.2.543. [stated]
+
+M2 — the dual-cache maintenance (the
+paper's Section 2.5, Eq. 15). States:
+MAIN (the main cache appends each
+emitted token, ordinary autoregressive
+practice); SUBSTITUTED (inside the
+reasoning region, a high-confidence
+token is written into the contrastive
+cache as the placeholder instead of
+itself); FAITHFUL (every other token is
+written into the contrastive cache as
+itself); READ (at LC positions only, the
+contrastive cache is read for the
+reference logits). The gap named for the
+machine: a substitution is permanent —
+the contrastive cache never recovers
+the anchor it replaced, so the
+reference's confusion compounds along
+the trace with every substitution, and
+late references are read from contexts
+damaged at many points; the paper does
+not measure the compounding. Home:
+57.1.2; concept 1.2.544. [stated]

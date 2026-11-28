@@ -1,0 +1,53 @@
+Paper 076's machines (Chapter 94):
+the universal recurrence machine
+[stated] — INITIALIZE the state
+with the symbols' embeddings;
+STEP: add the two-dimensional
+coordinate embedding, ATTEND
+across all positions, TRANSITION
+by one shared position-wise
+function, with residuals and
+layer normalization; REPEAT T
+times; READ the final state; the
+decoder runs the same machine
+over the output positions,
+attending also to the encoder's
+final state, generating
+autoregressively. Its named
+gaps: the step count arrives
+from outside, and the block
+tells its steps apart only
+through the coordinate
+embedding. The dynamic halting
+machine [stated] — per position
+still running: PREDICT a halting
+probability from the state,
+ACCUMULATE it, HALT at the
+threshold with the remainder
+completing the mass, BLEND the
+output state by the
+remainder-weighted rule, COPY
+halted states forward; STOP when
+all have halted or the maximum
+is reached. Its named gaps: the
+threshold is a hyperparameter
+set outside the run; halted
+positions still occupy their
+steps in the synchronous form;
+and the work's own translation
+headline runs without it. The
+universality reduction [stated]
+— SET the self-attention with
+its residual to the identity,
+the transition to a convolution,
+and the step count to the
+input's length, yielding a
+Neural GPU. Its named gap: the
+reduction runs over
+parameterizations, not over any
+trained instance, and the
+length-scaling count it needs is
+supplied by no experiment.
+Home: 94.1.2; concepts 1.2.523,
+1.2.896, 1.2.897, 1.2.898,
+1.2.899, 1.2.900.

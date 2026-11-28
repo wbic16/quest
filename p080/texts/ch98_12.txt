@@ -1,0 +1,75 @@
+# 98.1.2 — The formal core: five stated machines
+
+THE THREE-STAGE ANNOTATION MACHINE:
+one LLM call per occupation–task pair
+at temperature 0, the rubric prompt
+printed entire in the work's Appendix
+B. Stage 1, the physical gate
+(1.2.922): pass, or fail to zero.
+Stage 2, structured task reasoning
+(1.2.923): type classification, core
+output, verification bottleneck, tool
+requirements, predicted binding
+constraint. Stage 3, the eight
+dimensions (1.2.921), each scored 1
+to 10 with a justification written
+before the number; the index itself
+is computed externally, not by the
+model. The full prompt runs to some
+five thousand words with worked
+examples — the instrument is the
+prompt, and it is published.
+
+THE CONCURRENT SCORING MACHINE: the
+annotation runs over OpenRouter with
+up to 50 parallel requests, at most
+three attempts per task, exponential
+backoff of 2^attempt seconds, a
+120-second timeout, and provider
+Retry-After headers honoured. Tasks
+still failing after three attempts
+are recorded missing, not retried
+indefinitely and not imputed.
+
+THE OCCUPATION AGGREGATION MACHINE:
+the occupation score is the
+importance-weighted mean of its
+tasks' indices, weights renormalized
+to sum to one over the occupation's
+valid tasks — tasks missing a score
+are excluded from the denominator,
+not zeroed; the weighted and
+unweighted occupation scores correlate
+0.9995, reported as a check that the
+weighting is not doing the work.
+
+THE MEDIAN-QUADRANT MACHINE: each
+occupation is placed by its β exposure
+and its RL feasibility against both
+medians (β 0.36, RL 28.9), giving four
+quadrants; employment weights come
+from Revelio Labs' October 2022
+position sample (93.7 million
+positions), so the machine prices the
+quadrants in jobs and salaries, not
+just in occupation counts. The
+off-diagonal quadrants — high exposure
+but low learnability, low exposure but
+high learnability — hold 8.2 million
+positions between them.
+
+THE PCA DIMENSIONALITY MACHINE: a
+principal component analysis over the
+eight dimension scores of the
+gate-passing tasks, with Horn's
+parallel analysis and the Kaiser
+criterion both retaining two
+components — the first a general
+feasibility factor (69.0% of
+variance, near-uniform loadings), the
+second loading 0.95 on tool
+accessibility alone — used by the
+work to argue the rubric is nearly
+unidimensional (Cronbach's α 0.919)
+with interface access as the one
+separable practical barrier.

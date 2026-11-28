@@ -1,0 +1,14 @@
+p071.check transferred (attempt 1)
+paper.txt transferred (attempt 1)
+paper.html.tables.json transferred (attempt 1)
+613cd83f4cedd4e7c7f7a0d99b4dce80922b044880a5409741d8b052702caf62  paper.txt
+52299c61b4e96ef75aec13fef53d154b39c53e067d6952eca6314f6dd2d209d3  paper.html.tables.json
+[PASS] tables-count paper.html.tables.json 0 == 5: table 0: 5 rows == 5
+[PASS] tables-count paper.html.tables.json 1 == 7: table 1: 7 rows == 7
+[PASS] tables-count paper.html.tables.json 2 == 5: table 2: 5 rows == 5
+[PASS] tables-count paper.html.tables.json 3 == 6: table 3: 6 rows == 6
+[PASS] tables-count paper.html.tables.json 4 == 10: table 4: 10 rows == 10
+[PASS] tables-count paper.html.tables.json 5 == 5: table 5: 5 rows == 5
+
+6 checks: 6 PASS, 0 TENSION, 0 FAIL
+check exit: 0

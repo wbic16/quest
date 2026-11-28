@@ -1,0 +1,23 @@
+Concept: The Casimir second-moment estimate —
+Proposition 4.14, the large weights priced by their own
+weight
+Proposition 4.14: the sum over lambda of m_n(lambda)
+d_lambda ||lambda||^2 is at most a constant times n b_n
+— the multiplicities of 1.2.354, weighted by dimension
+and by the squared size of the weight, total no more
+than n times the whole graded piece. The proof prices
+the Casimir operator C = -sum X_i^2 at the identity:
+its eigenvalue on V_lambda is c_lambda = (1/2) sum_j
+lambda_j^2 + sum_j (g - j + 1) lambda_j (Etingof, cited
+as Theorem 4.13), which is comparable to ||lambda||^2,
+and its trace on L_n is computed from Filip's formula
+(1.2.353); the eigenvalue formula is folded into this
+concept, as the paper folds it into the estimate's
+proof. In the assembly of Theorem 1.4 the estimate is
+the large-weight control: by Rankin's trick, the total
+dimension carried by the weights above the split
+R sqrt(n) is at most the second moment divided by
+R^2 n, so the tail costs b_n R^{-2} — the price the
+balance at R = n^{1/(2(D+1))} spends against the small
+weights' b_n R^{D-1} / sqrt(n).
+Source: Paper 025. NEW in Paper 025.

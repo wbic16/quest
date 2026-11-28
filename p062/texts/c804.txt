@@ -1,0 +1,27 @@
+# 1.2.804 — the doubling exchange
+
+Sanchez et al.'s exchange rate
+between guidance and size (Paper
+062, Section 4): classifier-free
+guidance doubles a model's inference
+compute — two forward passes per
+token — so the paper prices it
+against the other way of spending a
+doubling, a model of twice the
+parameters at equal FLOPs. Across
+the nine tasks of its covariance
+analysis the exchange splits: five
+tasks statistically indistinguishable
+between the two spendings, two
+settled for guidance (LAMBADA,
+SciQ), two for size (WinoGrande,
+TriviaQA). The abstract quotes the
+rate flatly — 'improvements
+equivalent to a model with twice
+the parameter-count' — where the
+section's own test carries the
+split; the filing carries the
+section's version. What property of
+a task settles which side of the
+exchange it lands on stands open
+(Q284). (Paper 062, Chapter 80.)

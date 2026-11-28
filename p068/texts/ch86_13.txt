@@ -1,0 +1,77 @@
+# 86.1.3 — The house check
+
+Six declarations ran under the
+harness against the held HTML's
+extracted tables, and six pass;
+thirty-six further checks were
+worked by hand against the held
+text, and twenty-nine pass — the
+seven that do not are the check
+working as designed against the
+work's prose, carried at 86.1.4.
+
+The tables' own arithmetic is
+sound wherever the desk could reach
+it. Inception score rises strictly
+monotonically with the guidance
+strength in all six columns of the
+two tables — the prose's claim for
+it exact. FID's minimum stands
+where the text's summary says the
+best FID stands: at w = 0.1 in all
+three unconditional-training
+columns of the 64x64 table, and at
+w = 0.3 in the 128x128 table at
+256 and 1024 steps. The two
+comparison claims of section 4.1
+recompute: at w = 4.0 the model
+beats BigGAN-deep at its best-IS
+truncation on both metrics at every
+step count (FID 21.45-21.55 against
+25; IS 419.06-422.29 against 253);
+and at w = 0.3 its FID beats the
+classifier-guided ADM-G's 2.97 at
+256 and 1024 steps (2.43) — the
+step counts at which the claim
+fails are the check's other
+finding, at 86.1.4. Section 4.2's
+frontier claim holds in its
+frontier sense: every p_uncond =
+0.5 point is dominated by the 0.1
+and 0.2 curves' envelope, and its
+Inception score is the lowest in
+every cell. Section 4.3's balance
+claim measures out: the 256-step
+and 1024-step FID curves differ by
+at most 0.21 over the fourteen
+strengths. The appendix figures'
+printed scores are the tables'
+cells exactly, all six captions.
+
+The algebra is exact. Section 3.1's
+identity — classifier guidance at
+weight w+1 on an unconditional
+model is classifier guidance at
+weight w on the conditional — was
+verified as distributions on a
+discrete toy space, worst deviation
+2.2e-16 over two thousand draws;
+and the guided combination of
+section 3.2 is the implicit
+classifier's classifier-guided
+score under exact scores, the
+log-space identity (1+w)·a − w·b =
+a + w·(a − b) holding to 7.1e-15 —
+exact, as the work states it, in
+the limit its own warning names
+(1.2.845).
+
+The generation scores themselves —
+every FID and Inception figure, the
+50,000 samples behind each — are
+not recomputable from the held text
+and stand attributed; the check
+covers the work's internal
+arithmetic and the agreement of its
+prose with its tables, which is
+sound except where 86.1.4 records.

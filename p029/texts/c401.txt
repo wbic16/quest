@@ -1,0 +1,24 @@
+
+
+Concept: grammar normalisation — the
+procedure that turns an ixml grammar into the
+definition of its own parse trees. For each
+symbol in every rule: if it is an implicit
+terminal, delete it; if it is a refinement,
+replace it with the definition of that
+refinement enclosed in brackets, unless the
+refinement is already part of it — that is,
+unless it is recursive. Then delete all rules
+that are no longer used. The paper runs the
+procedure on its expression grammar, where
+every rule collapses onto the one surviving
+choice (^letter; ^digit; ^prod; ^div; ^sum;
+^diff), and on a fragment of the ixml grammar
+for itself, where rule: @name, colon,
+definition, stop becomes rule: @name,
+(^alternative)+ by substitution and deletion
+in stages. What survives is only what the
+serialisation can contain: the parse-tree
+definition, which the paper then reads as a
+schema (1.2.402). Source: Paper 029. NEW in
+Paper 029.

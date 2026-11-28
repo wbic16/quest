@@ -1,0 +1,55 @@
+Concept: the looped Transformer — the
+object of Paper 038. A Transformer that
+runs one shared block of layers again and
+again: the block's parameters are stored
+once, and depth is bought with repetitions
+(recurrent iterations) instead of
+parameters. Families differ in what loops:
+Ouro repeats its whole decoder stack;
+Huginn, Parcae and Looped-Qwen3 repeat a
+middle block between fixed layers before
+it (the prelude) and after it (the coda,
+1.3.367). Each iteration takes the state
+the last one left and refines it, so one
+network holds a whole trajectory of states
+(1.2.524) for a single input. The lineage
+as the paper gives it: Dehghani et al.
+2019, and the latent-reasoning families of
+2025-2026 (Zhu et al.; Geiping et al.;
+Prairie et al.; Chen et al.). Source:
+Paper 038.
+
+REVISED at Paper 076 (Chapter
+94), 2026-11-25: the lineage head
+this scroll names — Dehghani et
+al. 2019 — is now filed in its
+own right (Chapter 94), and the
+founding form stands here from
+its source. The Universal
+Transformer (Dehghani, Gouws,
+Vinyals, Uszkoreit & Kaiser,
+arXiv:1807.03819v3) is one
+Transformer block — multi-head
+self-attention followed by a
+transition, a separable
+convolution or a position-wise
+feed-forward layer — applied
+recurrently over depth: both the
+attention weights and the
+transition weights are tied
+across steps (the work's own
+footnote against the Recursive
+Transformer, which ties its
+attention layers only). At one
+step the construction is a
+Transformer; at a fixed step
+count, a multi-layer Transformer
+with tied parameters; with its
+per-position halting (1.2.896)
+the count is chosen inside the
+run. The families this scroll
+lists descend from this
+construction by citation, and
+the scroll's general form stands
+unchanged; its ground now stands
+in the book beside its uses.

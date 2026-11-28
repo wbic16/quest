@@ -1,0 +1,22 @@
+# 1.2.719 — the three-stage pre-training curriculum
+
+The family's pre-training as a staged
+narrowing: a general stage (some
+thirty trillion tokens at context
+4,096), a reasoning stage (some five
+trillion, STEM- and code-heavy, with a
+faster learning-rate decay), and a
+long-context stage (hundreds of
+billions of tokens at 32,768, three
+quarters of it documents of sixteen to
+thirty-two thousand tokens, the
+position encoding's base frequency
+raised a hundredfold). Each stage's
+data and schedule answer the previous
+stage's lack; nothing is trained at
+full length or full difficulty from
+the start. The curriculum is the
+report's quiet claim that order is a
+hyperparameter — the same tokens in
+another order would make another
+model.

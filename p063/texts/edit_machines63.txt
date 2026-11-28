@@ -1,0 +1,35 @@
+Paper 063's machines (Chapter 81):
+the contrastive decoding machine
+[stated] — at each token RUN the
+expert and the amateur, MASK by
+the expert's plausibility (the
+α-mask), COMBINE the logit streams
+as (1 + β)·expert − β·amateur,
+DECODE greedily or by sampling.
+Its named gaps: no state sets β or
+α, no state measures the
+expert–amateur gap it spends, and
+no state checks the arithmetic of
+what it generates. The contrastive
+ranking machine [stated] — SCORE
+each candidate completion by the
+contrastive objective,
+length-normalized, RANK the
+candidates, SELECT the highest.
+Its named gaps: no state
+calibrates β per task, and the
+machine cannot abstain or report
+its margin. The error-census
+machine [stated] — SAMPLE a
+hundred problems, CLASSIFY each
+arm's wrong answers by primary
+failure (arithmetic, missing step,
+semantic, degeneration), COUNT by
+category and arm. Its named gaps:
+the classification is manual and
+single-label with no agreement
+count, and the census reads errors
+only.
+Home: 81.1.2; concepts 1.2.808,
+1.2.809, 1.2.810, 1.2.811, 1.2.814,
+1.2.815. [stated]

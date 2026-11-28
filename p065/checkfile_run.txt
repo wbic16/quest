@@ -1,0 +1,49 @@
+p065.check transferred (attempt 1)
+paper.txt transferred (attempt 1)
+CITATION.bib transferred (attempt 1)
+zenodo_v040.json transferred (attempt 1)
+all_files.jsonl transferred (attempt 1)
+tasks_index.jsonl transferred (attempt 1)
+task_names.jsonl transferred (attempt 1)
+task_groups.jsonl transferred (attempt 1)
+task_dirs.jsonl transferred (attempt 1)
+backends.jsonl transferred (attempt 1)
+model_api.py transferred (attempt 1)
+task_api.py transferred (attempt 1)
+janitor.py transferred (attempt 1)
+53d3bac9b594b81b73536c8d632f5886bcd7d2f4b61c9587d7500bc490d82964  model_api.py
+7969e0bfe7bdd857056d7e904934759c5b5df8a18e1d5097218b999e32095123  task_api.py
+be9ad3ab6758b905258a66e5807cae2574007e8474869bf19a54e26f5db43282  janitor.py
+76c67c941633d69dbeebf9b4b3dbb910ff4c0f23d27f5a880ba50af2b4a923ec  paper.txt
+[PASS] json zenodo_v040.json metadata.version == v0.4.0: metadata.version == v0.4.0
+[PASS] json zenodo_v040.json metadata.publication_date == 2023-12-04: metadata.publication_date == 2023-12-04
+[PASS] present paper.txt 10.5281/zenodo.5371628: found in paper.txt
+[PASS] present CITATION.bib v0.0.1: found in CITATION.bib
+[PASS] present paper.txt Over 60 standard academic benchmarks: found in paper.txt
+[PASS] present paper.txt hundreds of subtasks and variants: found in paper.txt
+[PASS] jsonl-rows task_dirs.jsonl == 67: 67 rows
+[PASS] arith 67 - 60 == 7 tol 0: 67 - 60 = 7
+[PASS] jsonl-rows task_names.jsonl == 1459: 1459 rows
+[PASS] ratio 1459 / 67 == 21.78 tol 0.01: 1459 / 67 = 21.776119402985074
+[PASS] jsonl-rows all_files.jsonl == 2442: 2442 rows
+[PASS] arith 1503 + 342 + 115 + 72 + 23 + 3 == 2058 tol 0: 1503 + 342 + 115 + 72 + 23 + 3 = 2058
+[PASS] arith 2442 - 2058 == 384 tol 0: 2442 - 2058 = 384
+[PASS] jsonl-rows tasks_index.jsonl == 1501: 1501 rows
+[PASS] arith 1503 - 1501 == 2 tol 0: 1503 - 1501 = 2
+[PASS] arith 1501 - 69 == 1432 tol 0: 1501 - 69 = 1432
+[PASS] jsonl-rows task_groups.jsonl == 65: 65 rows
+[PASS] jsonl-rows backends.jsonl == 7: 7 rows
+[PASS] count model_api.py def loglikelihood == 2: count 2 == 2
+[PASS] count model_api.py def generate_until == 1: count 1 == 1
+[PASS] count task_api.py np.argmax(results / completion_len) == 1: count 1 == 1
+[PASS] present janitor.py ngram_n: int = 13: found in janitor.py
+[PASS] count tasks_index.jsonl gsm8k == 6: count 6 == 6
+[PASS] count tasks_index.jsonl aime == 0: count 0 == 0
+[PASS] count tasks_index.jsonl humaneval == 0: count 0 == 0
+[PASS] count tasks_index.jsonl mbpp == 0: count 0 == 0
+[PASS] count tasks_index.jsonl olympiad == 0: count 0 == 0
+[PASS] arith 24 - 17 == 7 tol 0: 24 - 17 = 7
+[PASS] arith 30 - 24 == 6 tol 0: 30 - 24 = 6
+
+29 checks: 29 PASS, 0 TENSION, 0 FAIL
+check exit: 0

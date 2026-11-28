@@ -1,0 +1,77 @@
+THE HOUSE CHECK — the paper's printed
+arithmetic, recomputed (the checker's
+script and its run record are kept
+with the pass's papers). Forty-nine
+checks; forty-six exact; three
+tensions, all carried to 66.1.4 as
+caveats. No claim of the filing's
+rests on a tensioned figure, and no
+False is filed.
+
+VERIFIED EXACT, in the paper's own
+figures: the architecture's arithmetic
+— the effective depth at the headline
+recurrence, 2 + 4 x 32 + 2 = 132,
+printed in both Section 3.2's
+unfolding and Section 4.1's
+initialization; the 8 'real' layers
+(2 + 4 + 2, read from the source's own
+markup — the stripped text's '88' is
+this pass's extraction artifact, not
+the paper's figure); 55 heads of 96
+making the hidden width 5280; the
+parameter split 1.5 + 1.5 + 0.5 =
+3.5B; and the materialized-parameter
+identity (1.2.658): 0.5 + 1.5 + 1.5 x
+32 = 50.0B, the abstract's
+'computation load equivalent to 50
+billion parameters' to the digit. The
+training run's arithmetic: single-node
+108.75 TFLOP/s against the measured
+125 peak is 87.0% AFU exactly, and
+56.6% of the nominal 192 peak,
+printed as about 57% MFU; at scale
+52-64 TFLOP/s per GPU is 41.6-51.2%
+of the same peak, printed as
+41%-51%; the fleet is 512 nodes of 8
+devices, 4096 in all; a step is 4096
+sequences of 4096 tokens, 16,777,216,
+printed as 16M; 795B tokens at that
+step size imply about 47,400 steps
+against the printed 47,000; the
+abstract's 800B and Section 4.2's
+795B agree within their rounding; the
+21 segments of at most 12 hours hold
+the run's 184-221 hours at its
+printed 1-1.2M tokens per second; and
+the depth law's median factor
+exp(-sigma^2/2) = 0.8825 bears out
+'samples most often below the mean'.
+The results tables: OpenBookQA's
+delta column in Table 5 recomputes
+exactly in all ten rows, and its
+32-iteration closed-book figure is
+Table 1's r = 32 figure, 38.80 in
+both; Table 4's final r = 32 GSM8K
+CoT pair is Table 2's with-prompt
+pair, cell for cell; the '5 times
+better' of Section 5.3 recomputes to
+4.96 like-for-like on Table 4's
+GSM8K CoT columns; the comparison
+prose of Section 5.2 holds as printed
+— the model above OLMo-7B-0724 on
+GSM8K and Minerva Math, below OLMo-2
+on both, best of the general-purpose
+rows on both code benchmarks and
+below the dedicated StarCoder2 there;
+the EMA's 'further improves' holds
+against Table 2's GSM8K column in
+both extractions; and Table 6's prose
+roundings (5.56 for the exit, 5.86
+for the stride-4 cache) are exact.
+Table 1's r-progression rises in 23
+of its 24 steps; the one reversal is
+SciQ from r = 16 to r = 32, 93.60 to
+93.50 — a tenth of a point the paper
+nowhere claims against, recorded here
+as an observation, not a caveat.

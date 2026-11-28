@@ -1,0 +1,25 @@
+# 1.2.739 — knowledge-capacity invariance under looping
+
+The measured invariance at the centre
+of the paper's mechanism claim: on
+the Capo task — synthetic biographies
+memorized to an information-theoretic
+accounting, in the Physics of
+Language Models line — looped and
+non-looped models of the same
+parameter count store the same
+knowledge, approximately two bits per
+parameter, across sizes from 1M to
+40M parameters, and looping improves
+neither the capacity nor its scaling
+with size. Recurrence buys no
+storage: what a LoopLM knows is
+bounded by its parameters exactly as
+a dense model's is. The concept is
+the null half of the paper's central
+pair — the advantage must therefore
+live in the use of stored knowledge,
+which is 1.2.740 — and it disciplines
+every parameter-efficiency claim in
+the cluster: the efficiency is real,
+and it is not a memory effect.

@@ -1,0 +1,27 @@
+Neighbours weighed and held apart, as at
+the cluster's founding. J (the look back
+inside a run) is held apart on the
+founding's grounds, unchanged: J keeps
+states for the forward pass itself,
+where this work keeps a second context
+only to read a reference from it, and
+the model it runs on has no recurrence
+to look back through. AP (reasoning kept
+as code) is held apart: nothing here is
+built, kept, or executed between runs —
+the only artifact of a run is its trace,
+and the second cache is discarded with
+it. B (a harness reshaped while running)
+is held apart: the model is untouched,
+no component is rewritten, and the only
+thing that moves is the readout at the
+gated positions. The nearest held
+machinery outside the cluster is
+DeepConf's, which the paper cites and
+the book does not hold: DeepConf filters
+whole traces on confidence after or
+during generation, where CCD corrects
+single tokens inside the trace — the
+difference between judging a trajectory
+and repairing it, and the comparison
+Q193 asks to have run.

@@ -1,0 +1,32 @@
+# 1.2.991 — The maximal Hausdorff quotient
+
+The quotient that makes Dolbeault
+cohomology a representation
+(Proposition 7.19). Dolbeault
+cohomology H^{p,q}(X,V), formed
+naively as kernel modulo image of
+d-bar, need not be Hausdorff: the
+image of d-bar need not be closed, and
+a non-Hausdorff locally convex space
+carries no reasonable representation
+theory. The work therefore defines
+H_top^{p,q} as kernel modulo the
+closure of the image — the maximal
+Hausdorff quotient of the naive
+cohomology — and it is H_top, not H,
+that carries the smooth representation
+of G. Every theorem of Sections 7-9 is
+stated for the top form: Wong's
+theorem (1.2.992) is precisely that
+for maximal coefficients the d-bar has
+closed range, so the quotient is
+unnecessary there; Bratten's theorem
+(1.2.995) is the same closedness on
+the compactly supported side; and
+Serre duality (1.2.994) is a duality
+of top spaces. The concept is small
+and the whole analytic weight of the
+theory passes through it: closed range
+is the difference between a cohomology
+group and a representation. (Paper
+088, Chapter 106.)

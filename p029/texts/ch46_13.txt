@@ -1,0 +1,101 @@
+
+
+# Paper 029 — the formal core: the
+processors, and the consequences
+
+SERIALISATION BY TREE WALKING (concept
+1.2.398). With the parse tree that generated
+the XML, serialising back is trivial — a
+depth-first traversal copying each terminal
+to the output:
+
+    serialise(t)=
+       for node in children(t):
+          select:
+             terminal(node): output(node)
+             nonterminal(node): serialise(node)
+
+Without the tree, the tree must be re-created
+by parsing the XML serialisation with the
+original grammar: a marked terminal must be
+present in the XML, as must a marked
+nonterminal, which is then treated as a
+nonterminal in the original algorithm; a
+non-marked terminal is assumed present; an
+unmarked nonterminal is treated the same as
+any nonterminal. That parsing can itself
+produce an ambiguous result.
+
+THE EARLEY MACHINE (concept 1.2.399). The
+literature calls Earley parsing [earley] a
+state-chart algorithm [aho]; the paper
+recasts it as a serialised parallel
+processor. A rule is a process, its
+right-hand side instructions executed
+sequentially from the current position;
+alternatives fork the process, one
+sub-process per alternative from the same
+start. Processes queue ordered by input
+position — all of position n before any of
+n+1 — and a process that matches a symbol
+pauses into the queue for n+1; one that
+finishes succeeds, one that meets an
+unexpected symbol fails, each returning to
+its parent rule. A rule already queued for a
+position is not added again but linked to the
+queued version: a process can have more than
+one parent, and if it succeeds all its
+parents must be restarted. With an ambiguous
+grammar — the paper's div: "i"; div, "÷", div
+— the string i÷i÷i parses both as i÷(i÷i) and
+as (i÷i)÷i, and both alternatives succeed.
+
+REPRESENTATION NEUTRALITY (concept 1.2.400).
+A major consequence: the external
+representation of any format is relatively
+unimportant — it is the data represented that
+matters, and in particular the resulting
+parse tree; any external representation is
+equivalent as long as it has the same parse
+tree. The paper exhibits its own grammar in a
+second notation — <ixml> ::= (^<rule>)+, and
+so on — noting that the two fragments both
+describe and use the format described. The
+one repercussion: at delivery one must
+declare not only the document's syntax but
+the syntax of that syntax, when it is not the
+standard one; the paper's mediatype carries
+both.
+
+NORMALISATION AND THE SCHEMA (concepts
+1.2.401, 1.2.402; foundations 1.3.320; the
+word at 1.3.321). To find a grammar's parse
+tree, process it: for each symbol in every
+rule, delete it if it is an implicit
+terminal; if it is a refinement, replace it
+with the refinement's definition in brackets,
+unless the refinement is already part of it —
+recursive; then delete all rules no longer
+used. The expression grammar collapses until
+every rule is a choice over the one surviving
+alternative-set; the ixml fragment's rule:
+@name, colon, definition, stop becomes, by
+substitution and deletion in stages, rule:
+@name, (^alternative)+. The resulting
+parse-tree definition is essentially a
+definition of the data structure of the
+internal representation — a form of schema.
+As type definitions: semicolons are unions,
+commas structs, repetitions lists.
+
+SUBSETS AND CONVERSION (concepts 1.2.403,
+1.2.404). The corollary: if a format's
+normalised grammar is a subset of another's,
+with the same root node, the first language
+is compatible with the second, but not the
+other way round. And since external
+representation is no longer important,
+transforming one format to another whose
+normalised grammar is compatible is as simple
+as parsing it with one grammar and
+serialising it with another.

@@ -1,0 +1,35 @@
+# 1.2.992 — Cohomological parabolic induction, the maximal form
+
+The construction of representations in
+Dolbeault cohomology (Section 7).
+Plain holomorphic sections fail: for
+U(1,1) on the disc the section spaces
+are irreducible only off the
+antidominant range, and for U(2,1)
+they vanish unless antidominant, when
+they are finite-dimensional
+(Propositions 7.2 and 7.4). The
+derived construction replaces sections
+by cohomology. An equivariant
+holomorphic bundle over X = G/L is the
+same as a (q,L)-representation
+(Definition 7.14, Proposition 7.15:
+sections are functions on G satisfying
+the Cauchy-Riemann equations
+(rho(Z)f)(g) = Z.f(g) for Z in q), and
+Kostant's proposition (7.17)
+identifies its Dolbeault cohomology
+with Lie algebra cohomology H^q(q, L;
+C^infty(G,V)). Wong's theorem (Theorem
+7.21): when V is the maximal
+globalization of an admissible
+(q,L)-module, d-bar has closed range
+and every H^{p,q}(X,V) is admissible
+and the maximal globalization of its
+Harish-Chandra module. Cohomological
+parabolic induction is this functor —
+parabolic induction carried out by a
+derived functor on a complex flag
+variety instead of by functions on a
+real one (1.2.989). (Paper 088,
+Chapter 106.)

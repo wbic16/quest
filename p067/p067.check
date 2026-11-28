@@ -1,0 +1,26 @@
+# Paper 067 house check — Li et al., 'Contrastive Decoding:
+# Open-ended Text Generation as Optimization', arXiv:2210.15097v2.
+# The four headline human-evaluation ratios of section 6.2 are
+# means of the per-row ratios of Table 2. The harness grammar
+# has no parentheses, so each is declared as the sum of the six
+# per-row ratios against six times the printed mean (values as
+# printed in the held text).
+arith 0.714 / 0.202 + 0.556 / 0.242 + 0.708 / 0.25 + 0.585 / 0.195 + 0.636 / 0.318 + 0.616 / 0.283 == 15.6 tol 0.4
+arith 0.887 / 0.067 + 0.773 / 0.121 + 0.771 / 0.078 + 0.693 / 0.208 + 0.506 / 0.238 + 0.626 / 0.172 == 38.4 tol 0.4
+arith 0.548 / 0.369 + 0.419 / 0.384 + 0.583 / 0.297 + 0.518 / 0.359 + 0.404 / 0.49 + 0.449 / 0.258 == 8.4 tol 0.4
+arith 0.703 / 0.215 + 0.687 / 0.162 + 0.755 / 0.094 + 0.49 / 0.214 + 0.387 / 0.25 + 0.52 / 0.268 == 21.0 tol 0.4
+# Table shapes in the extraction (rows, header included).
+tables-count paper.html.tables.json 5 == 14
+tables-count paper.html.tables.json 6 == 14
+tables-count paper.html.tables.json 8 == 5
+tables-count paper.html.tables.json 10 == 4
+tables-count paper.html.tables.json 12 == 20
+tables-count paper.html.tables.json 13 == 20
+tables-count paper.html.tables.json 14 == 20
+tables-count paper.html.tables.json 16 == 14
+tables-count paper.html.tables.json 24 == 8
+# Named cells standing in the extraction.
+tables-contains paper.html.tables.json 16 Context Ablation
+tables-contains paper.html.tables.json 8 0.01
+tables-contains paper.html.tables.json 24 beamprefix
+tables-contains paper.html.tables.json 5 CD

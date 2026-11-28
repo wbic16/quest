@@ -1,0 +1,26 @@
+# 1.2.801 — the implicit classifier
+
+The identity classifier-free guidance
+(1.2.800) spends: by Bayes' rule
+(1.3.378), the probability of a
+conditioning given a text is
+proportional to the probability of
+the text given the conditioning,
+divided by the text's unconditional
+probability — P(c | x) ∝ P(x | c) /
+P(x). A generative model that can
+score a text both ways therefore
+already contains the classifier that
+classifier guidance used to buy
+separately: raise the conditional to
+the power γ, divide out the
+unconditional raised to γ − 1, and
+the sampling distribution tilts by
+the classifier's own verdict,
+computed from the model's two runs
+and nothing else. 'Classifier-free'
+is a bookkeeping fact, not an
+absence — the classifier was not
+removed but identified, inside the
+model, as a ratio. (Paper 062,
+Chapter 80.)

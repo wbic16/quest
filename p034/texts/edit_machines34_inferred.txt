@@ -1,0 +1,19 @@
+
+
+M7 — the life of a cache. States: BUILT
+APART (one problem, one small cache); MERGED
+(into the master cache, on passing its
+gates); GROWING (entries added, none
+rebuilt); SETTLED (the set of functions
+steady); COMPILED (the searches settled in
+advance, the network frozen). The one
+backward move: COMPILED returns to GROWING
+only through a fresh compiling after a
+change. The illegal combination it cannot
+rule out: COMPILED taken while still GROWING
+— the freeze applied before the cache has
+settled; the piece puts the compiling late in
+words, but no state measures
+settledness, so the move rests on a keeper's
+unchecked judgment. Home: 52.2.1; concepts
+1.2.477, 1.2.471. [synthesis]

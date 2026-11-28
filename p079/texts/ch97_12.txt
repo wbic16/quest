@@ -1,0 +1,58 @@
+State machines stated in the
+work (five):
+
+The Parcae forward machine:
+normalize the prelude's output,
+e = LN(P(s)); draw the initial
+state from a Gaussian; loop T
+times, h ← Āh + B̄e + R̄(h, e),
+with Ā and B̄ discretized from
+the continuous A, B and the
+learned step Δ; read the final
+state out through C and the
+coda.
+
+The per-sequence depth-sampling
+machine: draw a recurrence count
+for each sequence in the batch;
+run the batch to its maximum
+draw; hold each sequence's state
+unchanged through a lead-in equal
+to the difference from the
+maximum; run the remaining steps
+without gradients until the final
+μ_bwd window, and with gradients
+inside it; read every sequence's
+output at the common end.
+
+The faithful truncated sampler:
+draw the total depth T from the
+depth law at its full mean; take
+n = max(T − μ_bwd, 0) forward
+steps without gradients and
+k = min(T, μ_bwd) with; the
+backward window is a consequence
+of the draw, never a term in it.
+
+The isoFLOP frontier machine:
+at each FLOP budget, train the
+grid over mean recurrence with
+token counts adjusted to hold
+the budget; take each budget's
+parabolic minimum as its optimal
+recurrence-token pair; fit power
+laws across budgets; fit the
+parametric loss form by Huber
+loss under L-BFGS, best of 500
+restarts.
+
+The unified-fit machine: fit the
+saturating exponential to each
+test-time curve; read each fitted
+floor against the loss at the
+trained depth; fit the unified
+law's eight parameters jointly
+over the isoFLOP models' test-
+time evaluations, best of 1,000
+restarts; validate on held-out
+models trained outside the sweep.

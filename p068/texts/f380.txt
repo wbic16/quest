@@ -1,0 +1,36 @@
+# 1.3.380 — the score
+
+Given a distribution p(z) over
+noised data, its score is the
+gradient of its log-density,
+∇_z log p(z): at each point, the
+direction in which the density
+rises fastest, and by how much. A
+diffusion model never holds the
+score directly. It trains a network
+ε_θ to predict the noise ε that was
+added to a sample — denoising score
+matching, over many noise scales at
+once — and the prediction reads as
+the score, ε_θ(z_λ) ≈
+−σ_λ·∇log p(z_λ), the minus and the
+σ_λ the bookkeeping of the noising.
+Sampling is then a walk steered by
+the estimated score from noise
+toward density. Because ε_θ is an
+unconstrained network's output, the
+estimate need not be the gradient
+of anything (1.2.845). Builds on: a
+density, its logarithm, and a
+gradient — ordinary words. Paper
+068 spends the definition entire:
+classifier guidance adds a
+classifier's score to the model's,
+and classifier-free guidance
+combines two of the model's own
+(1.2.800). The second foundation of
+cluster AV, beside flow matching
+(1.3.372): the same denoising
+trajectory, parameterized there by
+a velocity field and here by the
+score.

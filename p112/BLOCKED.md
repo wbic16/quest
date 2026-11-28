@@ -1,0 +1,79 @@
+# Paper 107 filing leg — BLOCKED at the fetch (2026-11-27, EE 1101)
+
+The paper: Shuchang Liu, Bingsheng Zhang, Kui Ren, "A Deterministic
+Subexponential-time Algorithm for the Discrete Logarithm Problem",
+Cryptology ePrint Archive, Paper 2026/3020.
+
+WHAT IS DONE (verified first-hand, nothing else touched):
+- Charter read entire (exo_rd_tracker SKILL.md incl. the TLUF
+  standoff-register closing section).
+- Live research.phext sha256 = fff59bcced79dd2125bd29b90d56e8f43782610666d33089835f855fe0c76591
+  (post-Pass-#55 state, exactly as the brief states). Copied to
+  p112/before.phext, hash re-verified on the copy.
+- Builder sha256 = 2e16d53ddcfcd4f1fd74f4a6f2bb4c364a347ff24b39dc3ffa85e9b9588124ae.
+  Entering backup at p112/build_research_phext.pre107.py.
+- Entering registry drawing (from restructure-55/registry.json, the
+  post-106 extraction; Pass #55 changed no standings): 2,636 entries —
+  True 689 (455 stipulated / 234 verified); Unknown 1,938 (1,753
+  attributed / 96 open / 87 synthesis / 2 estimate); False 2; Fiction 7.
+  Concepts 1,192 (last 1.2.1192). All match the brief's claims.
+- Abstract page fetched and held (p112/abs.html, 16,882 B): title,
+  authors, and abstract agree with the brief entire — the conditional
+  claim (Cauchy–Hermite Boolean tensor contraction, OpenAI Oct 2026),
+  the ETH-refutation premise, Akshima et al. (2026) and Kaarelson
+  (2026), time 2^{O(b/√(log log b))} = p^{o(1)}, space
+  2^{O(b/(log b)^{1/4})}, zero random bits, no GRH, no smoothness
+  heuristics, ingredients (i) and (ii) as briefed.
+- Live mastery-source.json confirmed stale at 61 entries (the known
+  carried defect; the operative chain is the per-pass pre-sources —
+  p111/mastery-source.pre106.json carries 98).
+
+THE BLOCK: the version of record (the ePrint PDF,
+https://eprint.iacr.org/2026/3020.pdf) could not be fetched from
+this subagent's routes:
+- curl (default UA): Cloudflare "Just a moment..." challenge HTML
+  (5,434 B; held as cloudflare-challenge-1.html).
+- curl (browser UA, ≥3 s later): challenge HTML again (3,280 B;
+  held as cloudflare-challenge-2.html).
+- browser.open on the PDF URL: HTTP 403, upstream access denied.
+Fetching stopped there — no further endpoint was tried, per the
+access-denial rule. The abstract page itself loads fine; only the
+PDF sits behind the bot challenge.
+
+WHAT IS NEEDED: the PDF fetched through the live browser (which
+can pass the challenge) and placed at
+~/workspace/thirst-quest/p112/paper.pdf. The filing then resumes
+at: pdftotext → moat-prep census → entering extraction on
+before.phext → PREREGISTERED-SPLIT.md → drafting → integrate →
+build → paragraph rule → extraction → regen → final build → TLUF
+(EV-1) → phextura → mastery 100 → distillation.md.
+
+Nothing downstream was started: no pre-registration was written
+(it must be drawn from the paper's bytes, not its abstract), no
+builder edit was made, the live phext and builder are untouched
+(hashes above are the entering state, unchanged).
+
+---
+
+RE-SLOT TO PAPER 108 (2026-11-28, by the Paper 107 history-fallback
+filing, p113): the Paper 107 slot was taken on 2026-11-28 by the
+history-fallback filing (Shang & Guo, arXiv:2611.32898, Chapter 125,
+registry 2,636 → 2,654). This ePrint ingestion therefore re-slots to
+**Paper 108** (Chapter 126, concepts from 1.2.1202, questions from
+Q489, author check #116, mastery entry 101).
+
+SUPERSEDED STAGING: p112/before.phext and
+p112/build_research_phext.pre107.py were staged against registry
+2,636 and are SUPERSEDED by the Paper 107 filing — marked here, not
+deleted. At resume, the entering state must be re-staged and
+re-verified fresh against the then-live book (registry 2,654 at the
+re-slot; verify first-hand, do not trust this note's figures).
+
+RESUME POINT (unchanged but for the slot): the PDF fetched through
+the live browser and placed at ~/workspace/thirst-quest/p112/paper.pdf;
+then pdftotext → moat-prep census → entering extraction on the
+FRESHLY staged before.phext → PREREGISTERED-SPLIT.md → drafting →
+integrate → build → paragraph rule → extraction → regen → final
+build → TLUF (EV-1) → phextura → mastery 101 → distillation.md.
+The mastery step in the resume list above supersedes the "mastery
+100" named in the 2026-11-27 text (entry 100 was taken by Paper 107).

@@ -1,0 +1,36 @@
+# 1.2.994 — Serre duality for Dolbeault cohomology
+
+The duality that exchanges the
+theory's two ends (Theorem 8.13). For
+X = G/L of complex dimension n and V a
+globalization coefficient bundle, the
+continuous dual of the maximal
+Hausdorff cohomology is compactly
+supported cohomology of the dual
+coefficients: (H_top^{p,q}(X,V))* is
+H_{c,top}^{n-p,n-q}(X, V*). The
+proof's infrastructure is Section 8's
+functional analysis: the four
+globalizations are reflexive, being
+nuclear or duals of nuclear Frechet
+spaces (Proposition 8.7, through
+Montel spaces); duals of subspaces and
+quotients behave as needed
+(Proposition 8.8); the Banach
+closed-range theorem (8.11) converts
+closed range into dual closed range;
+and Proposition 8.12 identifies the
+dual of a cohomology space with the
+cohomology of the transpose complex
+under those hypotheses. Serre's
+original formula (1.6) for an open X
+in C^n — H(X)' as compactly supported
+forms modulo d-bar — is the local
+ancestor, and Theorem 1.7 its first
+duality. The theorem's work in the
+theory is directional: applied to
+Wong's maximal construction it
+produces Bratten's minimal one
+(1.2.995) without a second
+construction. (Paper 088, Chapter
+106.)

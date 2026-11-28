@@ -1,0 +1,21 @@
+p069.check transferred (attempt 1)
+paper.txt transferred (attempt 1)
+paper.html.tables.json transferred (attempt 1)
+4b9552602a56f0902ee3cf29f3744fd1fb9908bcf8b533f5724455066b9ae615  paper.txt
+fe7e3bbece0dd46f5447733d9ae7a8fc401763253b2249ab7c6d956db76aa90f  paper.html.tables.json
+[PASS] tables-count paper.html.tables.json 3 == 15: table 3: 15 rows == 15
+[PASS] tables-count paper.html.tables.json 4 == 3: table 4: 3 rows == 3
+[PASS] tables-count paper.html.tables.json 5 == 6: table 5: 6 rows == 6
+[PASS] tables-count paper.html.tables.json 6 == 6: table 6: 6 rows == 6
+[PASS] tables-count paper.html.tables.json 10 == 5: table 10: 5 rows == 5
+[PASS] tables-count paper.html.tables.json 11 == 9: table 11: 9 rows == 9
+[PASS] tables-count paper.html.tables.json 12 == 5: table 12: 5 rows == 5
+[PASS] tables-count paper.html.tables.json 13 == 4: table 13: 4 rows == 4
+[PASS] tables-contains paper.html.tables.json 11 58.45: table 11 contains the literal
+[PASS] tables-contains paper.html.tables.json 11 38.44: table 11 contains the literal
+[PASS] tables-contains paper.html.tables.json 11 10.39: table 11 contains the literal
+[PASS] tables-contains paper.html.tables.json 12 4.24: table 12 contains the literal
+[PASS] tables-contains paper.html.tables.json 12 12.13: table 12 contains the literal
+
+13 checks: 13 PASS, 0 TENSION, 0 FAIL
+check exit: 0

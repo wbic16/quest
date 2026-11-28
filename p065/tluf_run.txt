@@ -1,0 +1,34 @@
+TLUF solver leg A for Paper 065 (run on ni-knight, 2026-11-25).
+Input identities verified by sha256 on the node before the run:
+before = p065-before.phext, sha256 5eb1cbbe40d08cbfc18f507039e58c68f03a05c71b424c84c86eb22d71ded8dc (the P064 close);
+after = p065-post065.phext, sha256 20d4b90f97a0b4854618d0f5d41a352d2c7ddb734c9cc2bb72054274b604740c (the post-filing, pre-restructure build).
+
+post065 transferred (attempt 1)
+binary: /home/wbic16/tluf-solver-build/target/release/tluf-solver
+5eb1cbbe40d08cbfc18f507039e58c68f03a05c71b424c84c86eb22d71ded8dc  /home/wbic16/p065-before.phext
+20d4b90f97a0b4854618d0f5d41a352d2c7ddb734c9cc2bb72054274b604740c  /home/wbic16/p065-post065.phext
+=== CHECK ===
+mode: check
+input: /home/wbic16/p065-post065.phext (4198456 bytes, xxh64 7c661eb56b4848e4)
+scrolls: 1898
+registry: section 1.1.1/1.1.1/1.4. — 1892 listed entries + 6 section pages (True/stipulation by self-entry)
+counts: True 603 (stipulation 451, verified 152); False 2 (refuted 2); Unknown 1286 (attributed 1169, open 55, synthesis 60, estimate 2); Fiction 7 (construction 7)
+verdict: ACCURATE
+assumptions: none
+check exit: 0
+=== PRESERVE (paper filing) ===
+mode: preserve
+before: /home/wbic16/p065-before.phext (4150892 bytes, xxh64 bfbff30bd137f5d6) — 1882 scrolls, 1882 entries; counts: True 601 (stipulation 451, verified 150); False 2 (refuted 2); Unknown 1272 (attributed 1156, open 54, synthesis 60, estimate 2); Fiction 7 (construction 7)
+after: /home/wbic16/p065-post065.phext (4198456 bytes, xxh64 7c661eb56b4848e4) — 1898 scrolls, 1898 entries; counts: True 603 (stipulation 451, verified 152); False 2 (refuted 2); Unknown 1286 (attributed 1169, open 55, synthesis 60, estimate 2); Fiction 7 (construction 7)
+registry: section 1.1.1/1.1.1/1.4. — section pages entered True/stipulation by self-entry on both sides
+diff: 16 additions, 0 legal transitions, 1882 unchanged
+verdict: ACCURATE
+assumptions: none
+preserve exit: 0
+=== ARITH AFTER ===
+/home/wbic16/p065-post065.phext:
+  scrolls: 1898
+  entries: 1898
+  by status: True 603, False 2, Unknown 1286, Fiction 7
+  by basis: stipulation 451, verified 152, refuted 2, attributed 1169, open 55, synthesis 60, estimate 2, construction 7
+  concepts: 827

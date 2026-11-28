@@ -1,0 +1,31 @@
+# 1.2.912 — coverage without retrievability
+
+The condition, measured by a work
+on its own companion corpus, in
+which the knowledge a question
+needs is present in the text and
+unusable by the retrieval meant
+to spend it. A sampled analysis
+finds the corpus mentions
+knowledge relevant to about 95%
+of the Challenge questions, while
+the retrieval solver over that
+same corpus scores below the
+random baseline on the Challenge
+Set. The work's own diagnosis is
+chaining: answering typically
+needs several sentences jointly,
+and retrieval favors the single
+sentence most similar to the
+question over the set of
+sentences that together would
+explain the answer. Presence of
+knowledge in a body of text and
+a solver's ability to retrieve
+and spend it are separate
+properties, and this filing names
+their measured separation: a
+library can cover an examination
+almost entire and still leave
+the examined at chance.
+(Paper 078, Chapter 96.)

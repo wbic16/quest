@@ -1,0 +1,105 @@
+file: /home/wbic16/p107-paper.txt
+  bytes: 372268
+  sha256: 613a097869536014cf1b9e645aa9e664d6cd86c7a354add2e26e27fd23fe05e9
+  lines: 5306
+  kind: text
+  sections:
+    L71: 1 Introduction
+    L97: 2 Related Work
+    L99: 2.1 Autoregressive Language Models
+    L103: 2.2 Discrete Diffusion Language Models
+    L107: 2.3 Continuous Diffusion Language Models
+    L111: 3 Continuous Latent Diffusion Language Model
+    L115: 3.1 Theoretical Foundations of Cola DLM
+    L119: 3.1.1 Theoretical Formulation of Cola DLM
+    L222: 3.1.2 Probability Estimation for Cola DLM
+    L282: 3.2 Workflow of Cola DLM
+    L286: 3.2.1 Text VAE Pretraining
+    L306: 3.2.2 Prior Learning with Block-Causal DiT
+    L327: 3.2.3 Inference: Prefix Encoding, Block-wise Generation, and Conditional Decoding
+    L350: 3.3 A Unified View of Cola DLM and Existing Methods
+    L354: 3.3.1 Text Modeling under a Unified Stochastic-Path View
+    L482: 3.3.2 Theoretical Advantages of Cola DLM
+    L552: 4 Experiments
+    L572: 4.1 Experimental Setup
+    L586: 4.2 Evidence of Global Semantic Structures in Cola DLM (RQ1)
+    L605: 4.3 Analysis of Different Latent Spaces in Cola DLM (RQ2)
+    L761: 4.4 Ablation on the Diffusion Process in Cola DLM (RQ3)
+    L767: 4.4.1 Training Stage
+    L806: 4.4.2 Inference Stage
+    L841: 4.5 Comparison of Scaling Performance (RQ4)
+    L865: 5 Discussion
+    L869: 5.1 The Structural Gap Between Likelihood-Oriented Estimation and Generation Quality
+    L1120: 5.2 Impact of Conditioning and Padding Strategies in the First Generation Block
+    L1128: 5.3 Compression of the Latent Space
+    L1193: 5.4 Robustness of VAE Latent Reconstruction
+    L1201: 5.5 Towards a Unified Approach with Image Modalities
+    L1241: 6 Limitations & Future Prospects
+    L1245: 7 Conclusion
+    L1249: 8 Afterword: Research Objectives and Significance
+    L1303: 8.1 Rethinking Text Modeling Paradigms: From State Space in the System to Hierarchical Text Generation
+    L1339: 8.2 Understanding the Continuous Extension of Discrete Text: From Objective Mismatch to a Shift in Evaluation Emphasis
+    L1359: 8.3 Exploring Unified Models: Model-Environment Interaction and the Value of Multimodal Unification
+    L1413: 8.4 The Three Themes Under a Unified Perspective
+    L2564: 9 Strict Probabilistic Formulation and Training Objective Details of Cola DLM
+    L2568: 9.1 Probabilistic Objects, CNF Prior, and Generative Distribution
+    L2647: 9.2 Explicit Density of the CNF Prior and the Outer ELBO
+    L2725: 9.3 Average ELBO, Aggregated Posterior, and Prior Matching
+    L2781: 9.4 The Role of Flow Matching: A Prior Solver Rather Than the Model Definition
+    L2831: 9.5 Strict Form of the Training Objective
+    L2864: 10 Sampling, Inference, and Probability Estimation Details
+    L2868: 10.1 Sampling and Inference Procedure
+    L2912: 10.2 Unconditional Log-Likelihood and PPL Estimation
+    L2942: 10.3 Conditional Probability Estimation and Block-Level Conditional Scoring
+    L3020: 10.4 Numerical Evaluation of the CNF Prior and Estimation Algorithms
+    L3118: 11 Comparison Under a Unified Markov Path View
+    L3122: 11.1 A Unified Framework for Process-Based Generative Models
+    L3152: 11.2 Difference from Autoregressive Models: Why Diffusion
+    L3210: 11.3 Difference from Discrete Denoising Language Models: Why Continuous
+    L3244: 11.4 Difference from Plaid: Why Latent
+    L3270: 11.5 Why Cola DLM Is Not Merely a Latent Reverse-Diffusion LM
+    L3304: 12 Theoretical Advantages, Applicability, and Limitations
+    L3308: 12.1 A Unified Population-Level Comparison Criterion
+    L3375: 12.2 Rate-Distortion and the Applicability Boundary of the Latent Bottleneck
+    L3417: 12.3 Structured Generation Regime: When Cola DLM Better Matches the True Mechanism
+    L3441: 12.4 Three Curves, Theoretical Advantages, and Limitations
+    L3476: 13 Existence of Global Semantic Structures
+    L3684: 14 Theoretical Analysis of Likelihood Estimation Bias
+    L3706: 14.1 Why the Flow Matching Training Objective Is Naturally Misaligned with Conditional PPL
+    L3708: 14.1.1 Flow Matching optimizes vector-field regression rather than gold-specific local log-density
+    L3756: 14.1.2 Why the prior mean may be far from the ground truth while generation remains good
+    L3797: 14.2 Why This Further Leads to Good Generation but Poor PPL
+    L3799: 14.2.1 Generation quality and conditional PPL correspond to two different geometric objects
+    L3876: 14.2.2 Why good reconstruction does not imply good PPL
+    L3907: 14.3 Even If the Prior Mean Is Close to the Ground Truth, PPL May Still Be Poor
+    L3911: 14.3.1 Under a local Gaussian approximation, center alignment is necessary but not sufficient
+    L3940: 14.3.2 An overly sharp posterior further amplifies this issue
+    L3956: 14.4 Why PPL and Generation Are Usually More Strongly Correlated in Discrete Models Such as AR / LLaDA
+    L3958: 14.4.1 AR: training, evaluation, and generation share the same discrete probabilistic object
+    L3980: 14.4.2 Discrete models optimize the probability mass of the correct event more directly
+    L4012: 14.4.3 LLaDA: the main discrepancy arises at the discrete observation level rather than the latent calibration level
+    L4016: 15 A Unified Theoretical View of Noise Schedule, logSNR, and Flow Matching
+    L4036: 15.1 Noise Schedule and logSNR as Equivalent Parameterizations
+    L4088: 15.2 Reparameterization of the Flow Matching Objective
+    L4217: 15.3 Equivalent Derivation Under the Signal–Noise Parameterization
+    L4261: 15.4 The Optimal Schedule as Calibration of the Effective Semantic Information Regime
+    L4305: 15.5 Why Latent Dimension and VAE logSNR Shift the Optimum
+    L4353: 16 Experiments Details
+    L4355: 16.1 Dataset Introduction
+    L4393: 16.2 Baseline Details
+    L4409: 16.3 Metrics and Evaluation
+    L4423: # Shots
+    L4424: # Options
+    L4529: 16.4 Setup Details
+    L4764: 16.5 Why VAE Pretraining Does Not Compromise Fairness
+    L4782: 16.6 Fixed vs. Evolving Latent Space Additional Results
+    L4788: 16.7 VAE LogSNR Formula
+    L4818: 16.8 Noise Schedule Timestep Shift Visualization
+    L4824: 16.9 Timestep Shift Formula
+    L4866: 17 Discussion
+    L4868: 17.1 Understanding the Conditioning Strategies in the First Generation Block
+    L5014: 17.2 More Unified Approach Results with Image Modalities
+    L5018: 17.2.1 Text to Text
+    L5052: 17.2.2 Text to Image
+    L5148: 17.2.3 Image \times ×\times Text to Text
+  numbers: 744 distinct literals

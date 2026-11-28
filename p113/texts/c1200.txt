@@ -1,0 +1,36 @@
+Concept: the scope boundary —
+where the class of 1.2.1194 ends,
+priced by the paper itself (§2.4,
+Table 3). Covered: AR(1), whose
+correlations a^k decay
+geometrically; MA(q), zero past
+lag q; fractional Gaussian noise
+with H in (1/2,1), whose
+correlations ~ H(2H-1)k^{2H-2}
+are not summable — the class
+admits genuine long-range
+dependence; and independent
+blocks of bounded size, with
+arbitrary correlation inside a
+block. Not covered: equicorrelation
+at any fixed r > 0, whose lag-(m-1)
+correlation never decays; one-
+factor models with loadings
+bounded below, whose distant
+pairs keep correlation ≥ λ²; and
+blocks of growing size at fixed
+within-block correlation, which
+would force C → ∞. The boundary
+is structural, not technical:
+every one-factor correlation
+matrix satisfies the tetrad
+identity Σ12Σ34 = Σ13Σ24, while
+AR(1) gives a² ≠ a⁴ — so AR(1)
+is produced by no one-factor
+model, and the factor-model
+results of Lei (2026) and Lyu and
+Wang (2026) cover ground this
+theorem cannot reach, as it
+covers ground they cannot.
+Source: Paper 107, §2.4. NEW in
+Paper 107.

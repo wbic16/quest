@@ -1,0 +1,36 @@
+# 1.2.683 — MLISP
+
+A Turing-complete language whose
+programs are strings over nine
+single characters: a b c d f 0 i j k.
+A program acts in turn on a stack of
+binary trees over a single atom, as
+when parsing reverse Polish notation.
+The language exists in the work for
+one purpose: to define the functions
+of countably infinite presentations
+(1.2.689) in strings short enough to
+stand in a tableau — often fewer than
+ten characters — so that a definition
+rests on nine commands and nothing
+else: no library, no ambient language,
+no unspecified intuition about triple
+dots. A program's arity is not
+declared; it is read off the string —
+three, two, one or zero arguments
+according to whether the string
+mentions k, j, i or none of them.
+Undefined symbols in a string are
+ignored; new symbols are minted by
+prefix definitions (1.2.686). The work
+also claims a program implementing
+and running MLISP can be written in
+195 characters in MLISP itself; the
+string is not printed in the paper and
+the claim stands attributed (Q241).
+Filed from Paper 051, where the
+language is the ground the whole
+corpus stands on: executed by the
+house in three implementations, its
+arithmetic ladder (1.2.687) verified
+string by string.

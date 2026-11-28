@@ -1,0 +1,21 @@
+
+
+Concept: the touching-block asymptotic —
+Corollary 1.3 of Paper 035. For two unit
+blocks that touch, stationarity and
+inclusion-exclusion give P(Y_0 > M, Y_1 > M)
+= 2 pi_1(M) - pi_2(M), and the two-term
+expansion (1.2.487) prices the difference at
+rho(M)/(4M): the leading terms cancel
+exactly, and the expansion's second term is
+what survives. So the conditional
+probability that the next block also exceeds,
+given that this one does, is about 1/(4M),
+which tends to zero — exceedances do not
+cluster at touching range. The corollary is
+the first leg of the anti-clustering
+estimate the assembly (1.2.494) consumes,
+and it is the reason the expansion had to
+be carried to two terms: at one term, this
+price is invisible. Source: Paper 035. NEW
+in Paper 035.

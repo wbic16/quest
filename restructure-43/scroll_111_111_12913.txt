@@ -1,0 +1,34 @@
+# 1.2.913 — the entailment conversion
+
+The answering construction by
+which a multiple-choice question
+is sat by an entailment model:
+the question and one of its
+options are converted into a
+fill-in-the-blank assertion,
+candidate premises are retrieved
+for that assertion, each premise
+is scored for whether it entails
+the assertion, and the option
+whose assertion draws the maximum
+entailment score over its
+premises is the answer. Each
+option is priced in its own pass,
+against its own retrieved
+evidence; the options are never
+held against each other, and the
+key is never consulted at
+answering time. The conversion is
+what lets models built for
+premise–hypothesis pairs — trained
+on entailment corpora, never on
+the examination — sit a
+multiple-choice test at all.
+It is the work's strongest
+baseline family and still scores
+at chance on the Challenge Set,
+which is the work's point: the
+conversion is sound, the
+retrieval beneath it is where
+the answering fails (1.2.912).
+(Paper 078, Chapter 96.)

@@ -1,0 +1,60 @@
+files: 18 parquet configs
+  OE_MM_maths_en_COMP.parquet: 150
+  OE_MM_maths_zh_CEE.parquet: 1910
+  OE_MM_maths_zh_COMP.parquet: 56
+  OE_MM_physics_en_COMP.parquet: 456
+  OE_MM_physics_zh_CEE.parquet: 1483
+  OE_TO_maths_en_COMP.parquet: 674
+  OE_TO_maths_zh_CEE.parquet: 1240
+  OE_TO_maths_zh_COMP.parquet: 408
+  OE_TO_physics_en_COMP.parquet: 236
+  OE_TO_physics_zh_CEE.parquet: 115
+  TP_MM_maths_en_COMP.parquet: 62
+  TP_MM_maths_zh_CEE.parquet: 652
+  TP_MM_maths_zh_COMP.parquet: 81
+  TP_MM_physics_en_COMP.parquet: 19
+  TP_TO_maths_en_COMP.parquet: 503
+  TP_TO_maths_zh_CEE.parquet: 207
+  TP_TO_maths_zh_COMP.parquet: 199
+  TP_TO_physics_en_COMP.parquet: 25
+total rows: 8476
+subject: {'Math': 6142, 'Physics': 2334}
+language: {'Chinese': 6351, 'English': 2125}
+difficulty: {'Chinese College Entrance Exam': 5607, 'Competition': 2869}
+question_type: {'Open-ended': 6728, 'Theorem proof': 1748}
+modality: {'Multimodal': 4869, 'Text-only': 3607}
+answer_type: {'Numerical': 4261, None: 1748, 'Expression': 1492, 'Interval': 456, 'Equation': 355, 'Tuple': 106, 'Expression,Numerical': 17, 'Numerical,Expression': 7, 'Equation,Numerical': 6, 'Expression,Interval': 5, 'Tuple,Numerical': 4, 'Numerical,Tuple': 3, 'Equation,Interval': 3, 'Numerical,Equation': 2, 'Equation,Expression': 2, 'Numerical,Numerical,Expression': 2, 'Tuple,Expression': 2, 'Expression,Tuple': 1, 'Interval,Numerical': 1, 'Expression,Equation': 1, 'Numerical,Interval': 1, 'Tuple,Equation': 1}
+rows with image_1: 4869 (Math 2911, Physics 1958)
+rows without solution: 0
+rows without final_answer: 1712 (by type: {'Theorem proof': 1712})
+theorem-proof rows WITH final_answer: 36
+open-ended rows without final_answer: 0
+is_multiple_answer true: 1405
+rows with context: 728
+rows with explicit tolerance (error field): 346
+rows with unit: 1070
+distinct ids: 8476; id range 0-8976
+subfield:
+  Solid Geometry: 1322
+  Mechanics: 1010
+  Plane Geometry: 790
+  Probability and Statistics: 758
+  Electromagnetism: 714
+  Geometry: 535
+  Algebra: 525
+  Combinatorics: 369
+  Conic Sections: 350
+  Derivative: 334
+  Sequence: 258
+  Number Theory: 256
+  Thermodynamics: 248
+  Trigonometric Functions: 236
+  Modern Physics: 209
+  Elementary Functions: 158
+  Optics: 153
+  Inequality: 138
+  Polar Coordinates and Parametric Equations: 80
+  Set Theory: 22
+  Complex Numbers: 8
+  Logic: 3
+physics EN rows: 736; with context 728; distinct contexts 597

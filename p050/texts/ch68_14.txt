@@ -1,0 +1,49 @@
+# 68.1.4 — Caveats and the state of the text
+
+Three tensions, all found by the house
+check at 68.1.3, carried here as
+caveats; none rises to a False filing.
+(1) The Multiplication worked example
+(Section 6.1.1): the paper states its
+convention — the output in reversed
+order, its length the sum of the lengths
+of the two numbers — and prints, for
+11×110, the output 010010, six digits
+where the convention gives five (3×6 =
+18 = 0b10010, reversed 01001). The value
+is right; the printed string is 18 in
+binary, and being a palindrome it cannot
+be checked for reversal — only its
+length disagrees with the paper's own
+rule. (2) Addition's step count:
+Proposition 3.4 and Figure 3 give the
+addition program T(n) = n+1, while
+Section 6.1.1 sets T 'to be the same as
+the problem length' for Addition as for
+the other tasks — a one-step discrepancy
+between the experiment section's prose
+and the paper's own proposition, and
+which count the experiments ran is not
+stated beyond that prose. (3) Table 1
+(Appendix D) prints NTP-pause's
+inference time as 0.1315 without the
+seconds suffix every other entry
+carries.
+
+The state of the text: the version filed
+is v1 (24 September 2024), read entire
+in its HTML form; v2-v5 and the ICLR
+2025 proceedings version stand and were
+not re-read. The length-generalization
+results are read from the paper's
+figures and text; the filing recomputed
+the paper's printed arithmetic, not its
+experiments — the authors' code stands
+public (github.com/UW-Madison-Lee-
+Lab/looped-tf) and was not run. The
+method's reach is bounded by its own
+stated assumption: the task's step law
+T(n) must be known at training time, and
+every task studied has a known n-RASP-L
+solution before training begins (Q235,
+Q236).

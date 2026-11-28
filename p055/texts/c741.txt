@@ -1,0 +1,27 @@
+# 1.2.741 — reachability by repeated squaring
+
+The paper's expressivity construction
+(Theorem 2 of Appendix B.5, stated
+informally as Theorem 1 in Section
+6.3): a one-layer, single-head
+looped transformer can decide graph
+reachability on a knowledge graph
+split between its parameters and its
+context in O(log D) loops, D the
+graph's diameter — against O(n²)
+sequential steps for discrete chain
+of thought and O(D) for continuous
+thought in the paper's comparison
+table. The construction is Warshall's
+algorithm run by doubling: each loop
+squares the current reachability
+relation, the attention aggregating
+every node's recorded neighbours and
+the feed-forward layer adding the
+parametric graph's edges, so after i
+loops every node carries all vertices
+within distance 2^i. It is offered as
+the mechanism-shaped explanation of
+1.2.740: manipulation is search, and
+the loop is a search whose frontier
+doubles per step.

@@ -1,0 +1,23 @@
+Paper 061's machines (Chapter 79):
+the context-aware decoding machine
+[stated] — at each token RUN the
+model twice, once with the context
+and once with it withheld, COMBINE
+the logit streams as (1 + α) times
+the first minus α times the second,
+SAMPLE from the adjusted distribution.
+Its named gaps: no state sets α, no
+state asks whether the context
+deserves its amplification, and no
+state prices the second forward pass.
+The entity-swap construction machine
+[stated] — IDENTIFY the named-entity
+questions, TAKE each gold document,
+REPLACE its answer entity at random,
+SCORE exact match against the planted
+entity. Its named gaps: the random
+draw is unrecorded, and no state
+separates reading from compliance.
+Home: 79.1.2; concepts 1.2.791,
+1.2.792, 1.2.793, 1.2.794, 1.2.796,
+1.2.797. [stated]

@@ -1,0 +1,26 @@
+
+
+Concept: the two-interval bound —
+Proposition 1.4 of Paper 035. For blocks
+separated by a gap r in the range 1 <= r <=
+chi sqrt(2M), with chi in ((1/2)^{1/3}, 1),
+the joint exceedance probability is at most
+C M^K (1+r)^K (e^{-J_M(r)} +
+e^{-2 kappa M^{3/2}}), where the action
+J_M(r) = (2/3)(2M + r^2)^{3/2} + 2Mr +
+(2/3) r^3 is at least kappa M^{3/2} + 2Mr:
+joint exceedance across a gap costs an extra
+factor about e^{-2Mr} over a single block's
+price, and summed over all gaps in the range
+the total is o(rho(M)) — negligible against
+one block's tail. At unit gap the bound
+reads C M^K rho(M) e^{-2M}. The proof prices
+a two-interval Fredholm determinant whose
+cross terms are Laplace-type integrals with
+exponents minimised at the action, the
+determinant itself reached by the dyadic
+continuum-limit machine (53.1.2). The bound
+is an upper bound only — no matching
+asymptotic across growing gaps is proved,
+and Q176 holds that place. Source: Paper
+035. NEW in Paper 035.

@@ -1,0 +1,21 @@
+# 1.2.675 — supervision shared across depths
+
+The mechanism (Paper 050, its Section
+4.2.2) that lets step-dependent
+supervision teach steps it never labels.
+Because the training set mixes lengths,
+the same block is supervised at many
+different final depths: an example whose
+law says T steps trains the block's
+behaviour at every earlier step as a
+prefix of its own run, and other
+examples — shorter ones — supervise
+those earlier depths directly, as their
+own final answers. Depth is multiplexed
+across the dataset, so a block that has
+only ever been graded on finished
+answers has nevertheless been graded at
+every depth the data contains. This, and
+not any intermediate signal, is the
+paper's account of how the intermediate
+steps get learned.

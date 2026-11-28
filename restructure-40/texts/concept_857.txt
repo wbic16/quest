@@ -1,0 +1,36 @@
+# 1.2.857 — the sandbox
+
+The execution room the executed
+verdict requires. To grade a
+program by running it (1.2.854) is
+to run untrusted code — code from
+a public host of unknown intent,
+and code a model generated, often
+wrong in ways that include the
+dangerous — so the examination
+builds a room where running it
+cannot hurt the house: a container
+runtime that emulates the host's
+resources to interpose a security
+boundary (gVisor, in the founding
+work), ringed by firewall rules
+that refuse every network
+connection except the ones the
+experiment's control requires. The
+room's goals are stated as four
+refusals: the judged program must
+not modify its environment, gain
+persistence, reach sensitive
+resources, or carry data out. The
+concept is the verdict's shadow
+price: every examination in this
+country that grades by execution
+either builds such a room or
+borrows one, and the room is part
+of the measure — a verdict reached
+in a room with different refusals
+is a different verdict's evidence.
+The same room serves the work's
+second harvest, the tracing of
+other projects' tests (88.1.2).
+(Paper 070, Chapter 88.)

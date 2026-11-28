@@ -1,0 +1,42 @@
+# 70.3.1 — References and imports
+
+OpenCompass, 'AIME 2025',
+huggingface.co/datasets/opencompass/
+AIME2025, at repo HEAD
+a6ad95f611d72cf628a80b58bd0432ef6638f958
+(last modified 2025-02-25) — the held
+text, read entire: README.md (448
+bytes, sha256 43ac9ef2…),
+aime2025-I.jsonl (5,764 bytes, sha256
+b91b3c96…) and aime2025-II.jsonl (6,285
+bytes, sha256 16a2dcfb…), with the
+repo's API record held beside them
+(12,318 downloads at the held state).
+OpenCompass is the Shanghai AI
+Laboratory's open evaluation platform;
+the dataset's card states only that it
+contains problems from the American
+Invitational Mathematics Examination
+(AIME) 2025-I & II, under the MIT
+licence. The examination transcribed:
+the Mathematical Association of
+America's AIME of February 2025,
+sittings I and II, fifteen problems
+each; the problems and their official
+answers are the examination's, and the
+artifact carries no solutions. The
+queue record that sent the walk here:
+rank 16 of the reference frontier,
+cited by Chapter 56's paper (LoopCD)
+in its evaluation apparatus; the same
+set's scores stand in Chapters 57 and
+65. Imports the filing leans on:
+pass@k (1.3.365), the statistic the key
+feeds, laid at Paper 038; the
+thirty-problem grain's earlier life as
+a caveat inside Chapter 57's filing
+(57.1.4), here promoted to the
+artifact's own concept (1.2.705); and
+the J crossing condition (62.2.2),
+weighed at 70.2.2 from the reference's
+side for the first time.

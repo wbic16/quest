@@ -1,0 +1,117 @@
+# 96.3.1 — References
+
+References and provenance.
+The work: Peter Clark, Isaac
+Cowhey, Oren Etzioni, Tushar
+Khot, Ashish Sabharwal, Carissa
+Schoenick and Oyvind Tafjord,
+"Think you have Solved Question
+Answering? Try ARC, the AI2
+Reasoning Challenge",
+arXiv:1803.05457v1 — submitted
+2018-03-14, the only version,
+and so the version of record.
+Chapter 56's citation context
+was verified against it: the
+citing chapter's scrolls spend
+the 1,172 ARC-Challenge
+questions, which is v1's
+Challenge test cell exactly.
+Held texts: the arXiv HTML of
+v1 (183,111 bytes, sha256
+3dec820086bed296192820f3be4a4
+3f3a98db6500a466e70424205dc28
+b59fda), from which the reading
+text was extracted (46,690
+characters, sha256
+6bf55f96d16b453a06a59709f3dd7
+4ba08f27283552a0f1acd4d867696
+66250a); the arXiv abstract
+page held beside it (sha256
+20553393a64d781afb46b74a51377
+ef07b755ff8ca4b7154e7b519df0e
+d9de05). The queue record
+(rank 42) carried the key, the
+title, the seven authors, the
+year and the identifier, with
+cited_by_chapters [56]; it is
+completed at this filing with
+the version and the chapter.
+The work's own bibliography
+carries 32 entries for 31
+distinct works — one paper
+stands entered twice, under
+2018a and 2018b — and names,
+among others, the sources of
+three of its baselines and of
+part of its question pool.
+
+Frontier: the pre-processor's
+references and frontier legs
+return 0 on this bibliography
+(unnumbered author-year form);
+a fallback written fresh for
+the dialect parsed 32 headings,
+and every entry was classified
+by hand against the queue
+entire. All 32 are new to the
+queue; in citation order they
+would stand at ranks 644-675:
+Brachman (2005), the grand
+challenges report; Church and
+Hanks (1989), word association
+norms; Clark and Etzioni
+(2016), standardized tests as
+an AI driver; Clark et al.
+(2016), retrieval, statistics
+and structure combined — the
+defining co-occurrence solver's
+home; Davis (2016), writing
+questions easy for people and
+hard for computers; Fujita et
+al. (2014), the Todai Robot
+project; Gururangan et al.
+(2018), annotation artifacts —
+new also at Paper 077's
+frontier and still unwalked;
+Henaff et al. (2016), entity
+networks; Hermann et al.
+(2015), teaching machines to
+read; Jia and Liang (2017),
+adversarial examples for
+reading comprehension — new
+also at Paper 077's frontier;
+Joshi et al. (2017), TriviaQA;
+Kembhavi et al. (2017),
+textbook question answering;
+Khashabi et al. (2016), the
+table solver's home; Khashabi
+et al. (2018a) and (2018b),
+one work under two entries;
+Khot et al. (2017), the tuple
+solver's home; Khot et al.
+(2018), SciTail; NII (2017),
+the NTCIR proceedings; Parikh
+et al. (2016), the decomposable
+attention model; Rajpurkar et
+al. (2016), SQuAD; Richardson
+(2013), MCTest; Schoenick et
+al. (2017), moving beyond the
+Turing test; Seo et al.
+(2017a), query-reduction
+networks; Seo et al. (2014),
+diagram understanding; Seo et
+al. (2017b), the span model's
+home; Simonite (2018), the
+reading-comprehension press
+account; Strickland (2013),
+the Todai press account;
+Trischler et al. (2016),
+NewsQA; Welbl et al. (2017a),
+crowdsourced science questions
+— a source of part of the
+pool; Welbl et al. (2017b),
+WikiHop; Weston et al. (2015),
+towards AI-complete question
+answering; Weston et al.
+(2014), memory networks.

@@ -1,0 +1,282 @@
+{
+  "sha": "ba5b26a7e2849940b598a9159c1190daa2b9175f",
+  "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/trees/ba5b26a7e2849940b598a9159c1190daa2b9175f",
+  "tree": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e39027e3c5c1002fd250308585efe70d4b32aed7",
+      "size": 1064,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/e39027e3c5c1002fd250308585efe70d4b32aed7"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "510039e5e4c4c5bf89fe60fef13ef866573b224a",
+      "size": 8148,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/510039e5e4c4c5bf89fe60fef13ef866573b224a"
+    },
+    {
+      "path": "eval",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0152337d73dea250d3f4b447c0dea0e460574f03",
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/trees/0152337d73dea250d3f4b447c0dea0e460574f03"
+    },
+    {
+      "path": "eval/auto_scoring_judge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac406f65ddab9697adeac2801db2a4525dee61fa",
+      "size": 13708,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/ac406f65ddab9697adeac2801db2a4525dee61fa"
+    },
+    {
+      "path": "eval/scoring_examples.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b65ea232d895a227f4d1aa5fb545b34f412e5ed2",
+      "size": 6446,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/b65ea232d895a227f4d1aa5fb545b34f412e5ed2"
+    },
+    {
+      "path": "inference",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "713f6cf45be241ffc3fcc7f3c9b0983426d5df03",
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/trees/713f6cf45be241ffc3fcc7f3c9b0983426d5df03"
+    },
+    {
+      "path": "inference/api_requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba8149830791733f47aa52cc468bd423b1408138",
+      "size": 801,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/ba8149830791733f47aa52cc468bd423b1408138"
+    },
+    {
+      "path": "inference/calculate_accuracy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0342a48229e1b485fa76ac00403902ebf5ac4ffa",
+      "size": 2564,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/0342a48229e1b485fa76ac00403902ebf5ac4ffa"
+    },
+    {
+      "path": "inference/code",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d705631c813392166dbba5154bb00e50556cf830",
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/trees/d705631c813392166dbba5154bb00e50556cf830"
+    },
+    {
+      "path": "inference/code/evaluate_all.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34012fbac490fa5de133469afbb98f7677b26191",
+      "size": 3022,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/34012fbac490fa5de133469afbb98f7677b26191"
+    },
+    {
+      "path": "inference/code/evaluators",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2aec3ed2763fed5dc0cde0f2af40a2169fd8d672",
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/trees/2aec3ed2763fed5dc0cde0f2af40a2169fd8d672"
+    },
+    {
+      "path": "inference/code/evaluators/check_prompt.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "891f93308b7774784fdc87f67d74078dc0405726",
+      "size": 1193,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/891f93308b7774784fdc87f67d74078dc0405726"
+    },
+    {
+      "path": "inference/code/evaluators/deepseek_evaluator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e97c13a9ca762ba891205e92450166f65f68e32",
+      "size": 1658,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/9e97c13a9ca762ba891205e92450166f65f68e32"
+    },
+    {
+      "path": "inference/code/evaluators/evaluator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "473d24e0d6e2a3c0c519f87a717b39f75b28d540",
+      "size": 7452,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/473d24e0d6e2a3c0c519f87a717b39f75b28d540"
+    },
+    {
+      "path": "inference/code/evaluators/gemini_pro_vision.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee11f64a8dfdedfc5dcfdc63ea6ee9cc988d216c",
+      "size": 2110,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/ee11f64a8dfdedfc5dcfdc63ea6ee9cc988d216c"
+    },
+    {
+      "path": "inference/code/evaluators/gpt_4v.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc5ba2140b67abaf7e2e953c7f97d374e7d28a82",
+      "size": 2723,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/dc5ba2140b67abaf7e2e953c7f97d374e7d28a82"
+    },
+    {
+      "path": "inference/code/evaluators/qwen_vl.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b01da881febc9358d50158018b407057393c253f",
+      "size": 3792,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/b01da881febc9358d50158018b407057393c253f"
+    },
+    {
+      "path": "inference/code/evaluators/text_only_gpt_4.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cec69280ba1040a1cb0b4d1b5656ddf53a8f7051",
+      "size": 4786,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/cec69280ba1040a1cb0b4d1b5656ddf53a8f7051"
+    },
+    {
+      "path": "inference/code/math_judger.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "640f3dd8b40f164091c1803a203bd95fbefc69d3",
+      "size": 16968,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/640f3dd8b40f164091c1803a203bd95fbefc69d3"
+    },
+    {
+      "path": "inference/judge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a90197123f7bd2199bb304817129d98b3846b949",
+      "size": 4276,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/a90197123f7bd2199bb304817129d98b3846b949"
+    },
+    {
+      "path": "inference/readme.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03d7f128ea95db5f1016bd247e01d5a947f31a2e",
+      "size": 3179,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/03d7f128ea95db5f1016bd247e01d5a947f31a2e"
+    },
+    {
+      "path": "resources",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9a199ee91efd82d3e2d3b75a3afd2f410f39e071",
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/trees/9a199ee91efd82d3e2d3b75a3afd2f410f39e071"
+    },
+    {
+      "path": "resources/.DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b57bd94a7e939ff3d9f599573ba65827b250b16",
+      "size": 6148,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/1b57bd94a7e939ff3d9f599573ba65827b250b16"
+    },
+    {
+      "path": "resources/Statistics_of_OlympiadBench.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49358b4647a67229a1420e9a3323aa125cbc1176",
+      "size": 502943,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/49358b4647a67229a1420e9a3323aa125cbc1176"
+    },
+    {
+      "path": "resources/comparison.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91136d55296e9beaa5e648bc739c851ea371dbe1",
+      "size": 248521,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/91136d55296e9beaa5e648bc739c851ea371dbe1"
+    },
+    {
+      "path": "resources/data_process.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48d523c52b15c68c9072b668adad50ca8463b730",
+      "size": 837216,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/48d523c52b15c68c9072b668adad50ca8463b730"
+    },
+    {
+      "path": "resources/example_of_imo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "027d21c1885bf335d82e7cf06f8d06adb97a925c",
+      "size": 1831644,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/027d21c1885bf335d82e7cf06f8d06adb97a925c"
+    },
+    {
+      "path": "resources/imo_example.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc60c41982dbe9fa920721f8bb30cf5dbe89643b",
+      "size": 3801978,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/fc60c41982dbe9fa920721f8bb30cf5dbe89643b"
+    },
+    {
+      "path": "resources/new_Statistics_of_OlympiadBench.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1a722af5f762d9df712079a560ae3cafd50eae0",
+      "size": 5100892,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/b1a722af5f762d9df712079a560ae3cafd50eae0"
+    },
+    {
+      "path": "resources/new_results.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74714f8913f808ca4f807cf19721c49722ad7edb",
+      "size": 620261,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/74714f8913f808ca4f807cf19721c49722ad7edb"
+    },
+    {
+      "path": "resources/pipeline.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24d81c0420b171a1b1d71a0eaba57cb9b6dee16f",
+      "size": 240255,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/24d81c0420b171a1b1d71a0eaba57cb9b6dee16f"
+    },
+    {
+      "path": "resources/prompt.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "091524f2b1569c1a9cb3554958a16a6483d1bf70",
+      "size": 833774,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/091524f2b1569c1a9cb3554958a16a6483d1bf70"
+    },
+    {
+      "path": "resources/results.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02e02f16411b0f73d2ba5eb245d62f26fb787eb8",
+      "size": 267314,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/02e02f16411b0f73d2ba5eb245d62f26fb787eb8"
+    },
+    {
+      "path": "resources/score.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a500b281ded9e8113295dbe549f46d6c02b1b2fb",
+      "size": 534778,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/a500b281ded9e8113295dbe549f46d6c02b1b2fb"
+    },
+    {
+      "path": "resources/title.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fb78e91697f5ddb0411b865562231209ad0d24f",
+      "size": 1325317,
+      "url": "https://api.github.com/repos/OpenBMB/OlympiadBench/git/blobs/6fb78e91697f5ddb0411b865562231209ad0d24f"
+    }
+  ],
+  "truncated": false
+}

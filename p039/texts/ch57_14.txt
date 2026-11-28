@@ -1,0 +1,44 @@
+CAVEATS ON THIS FILING. (i) Two
+prose-versus-table loosenesses, found by
+the house check at 57.1.3 and filed
+here, neither rising to a False filing.
+Section 3.2.1 states that on Qwen dense
+models from 4B to 14B 'CCD improves
+Mean8 accuracy by approximately 3-5%
+over the Base method': eight of the
+twelve cells do fall in 3-5, but the
+14B row runs +2.09, +2.16 and +1.66 on
+three of its four benchmarks and the 8B
+BRUMO cell +2.92 — the family's true
+range is 1.66 to 5.00, and 'approximately'
+carries the claim only loosely.
+Section 3.3 states that under all four
+threshold settings the configurations
+'consistently outperform the Base
+decoding' on AIME25: eleven of the
+twelve cells do, but the (2,5) setting
+at Qwen3-8B ties Base exactly at 67.91 —
+a tie at printed precision, not an
+outperformance. (ii) The evaluation is
+four mathematics benchmarks and nothing
+else; every accuracy claim in this
+chapter is a claim about competition
+mathematics, and the paper itself names
+the general-domain question as open
+(Q192). (iii) The method's thresholds
+were fixed at their best AIME25 values
+and then frozen for the other
+benchmarks — a stated design the paper
+reports openly, which makes the
+cross-benchmark numbers a transfer
+result rather than a tuned one, and is
+recorded here so the filing does not
+read them as either more or less than
+that. (iv) The results are the paper's
+own runs, attributed; the house checked
+the paper's arithmetic against its
+tables, not the benchmarks themselves,
+and has not examined the promised code.
+(v) The theory at 1.2.545 is the paper's
+derivation, filed as stated; the house
+has not re-derived it.

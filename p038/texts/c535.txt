@@ -1,0 +1,21 @@
+Concept: the completed-iteration
+reference. The paper's boundary on what
+may serve as a contrastive reference in a
+looped model: only states at the end of a
+complete iteration. Inside a pass the
+prediction drifts wildly — the divergence
+(1.3.366) from the final prediction spikes
+to 0.57-0.84 bits across a pass's inner
+layers even in the last pass — and
+sweeping inner layers as references costs
+up to 20.6 and 24.9 points below ordinary
+decoding on the two Ouro models, where the
+completed first state gains 2.1 and 2.6.
+The contrast with dense models is the
+point: layer-contrast methods (DoLa, at
+1.2.525) work because a dense network's
+layers are trained exit points; a loop's
+inner layers are not exits at all. The
+axis of contrast in a looped model is
+time — completed iterations — not depth
+within a pass. Source: Paper 038.

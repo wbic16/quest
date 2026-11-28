@@ -1,0 +1,39 @@
+# 1.2.904 — the zero-shot category split
+
+An examination split not by
+examples but by categories: some
+activity or topic categories
+appear in training, others are
+withheld entire, so every
+evaluation split divides into an
+in-domain part, whose categories
+were trained on, and a zero-shot
+part, whose categories the
+examined has never seen in
+training. The split measures
+transfer to the unseen rather
+than fit to the seen, and the gap
+between the two parts is the
+examination's second result —
+here roughly five points for the
+strongest model, against a human
+gap of nothing. The device is
+distinct from the paired
+examination (1.2.882), which
+splits each question against
+itself, and from the twin schema
+(1.2.889), which splits a sentence
+against its sibling: the category
+split divides the inventory of
+situations, so what is tested is
+whether the examined's competence
+is a property of the task or of
+the categories it was fed. Its
+grain is inherited from the
+sources' own category systems —
+an activity labeler's taxonomy on
+one side, a how-to site's on the
+other — and a category withheld
+is only as unseen as that
+taxonomy is honest. (Paper 077,
+Chapter 95.)

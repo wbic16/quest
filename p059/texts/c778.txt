@@ -1,0 +1,34 @@
+# 1.2.778 — the shared-error difference
+
+The mechanism autoguidance (1.2.776)
+runs on. A finite-capacity score
+network fits the data distribution
+conservatively — score matching,
+like maximum likelihood, is punished
+for abandoning any training sample —
+so its implied density spreads past
+the manifold and sampling throws
+outliers into low-probability
+regions. A weaker version of the
+same model (1.2.777) spreads further
+in the same places: the two models
+suffer the same inability to fit, to
+different degrees. Their difference
+therefore identifies the stronger
+model's errors without naming them
+in advance: where the models agree,
+the extrapolation's push is
+negligible; where they disagree, the
+difference points inward, toward the
+manifold — in score terms, the
+gradient of the log ratio of the two
+implied densities, whose contours
+follow the manifold's local
+orientation and branching. Guidance
+is the difference, amplified by
+(w − 1) and spent at every step of
+the trajectory (1.2.615). The signal
+is a direction, not a score: nothing
+in it ranks, accepts or rejects a
+sample (77.2.2). (Paper 059,
+Chapter 77.)

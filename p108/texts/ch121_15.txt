@@ -1,0 +1,95 @@
+# 121.1.5 — Open questions, Paper 103 (Q467–Q471)
+
+Q467 — Lemma 3.4(3) states
+∥Σ^{1/2} E^Y∥_2 < r^{−1+5.6ε} and
+∥E^Y_{[m],I1}∥_op < r^{−1/2+3ε},
+while the closing paragraph of
+its own proof derives
+∥E^Y_{[m],I1}∥_op < r^{−1/2+2.8ε}
+and ∥E^Y_{[m],I1}∥_op <
+r^{−1/4+1.5ε}. Which bounds hold?
+The one downstream use the house
+traced — Proposition 5.3's proof,
+spending r^{−1/2+2.8ε} — uses the
+weaker derived form, so the
+contradiction the proof builds
+does not rest on the stronger
+statement; but the mismatch is
+unreconciled in the text, and
+extraction garbling of subscripts
+cannot be excluded from the
+house's side. (The mismatch is
+filed here as a question; no
+claim of the paper is filed False
+on it.)
+Q468 — The crossover: the house
+computed that the claimed bound
+first beats Lovett's √r log2 r at
+ln r ≈ 3.50×10^6 and reaches
+parity with the bare √r curve
+only at ln r ≈ 6.59×10^6 (the
+parity point is exact on the
+paper's constants: ln r =
+ln C′ / ε). The paper states no
+onset. Is the house's crossover
+arithmetic right on the paper's
+own constants, and does any step
+of the proof improve the onset —
+in particular, is the factor 750
+of Proposition A.3, or the
+2^{38} of the low-rank case, the
+binding term?
+Q469 — The directory record
+announces a complete Lean 4
+formalization of the paper,
+unreleased at this filing. When
+released, does it cover Theorem
+3.1 entire, including the §3.1
+derivation of Theorem 1.1 from
+it — and, Lean being exiled in
+this house, what instrument
+could ever read it for us? The
+question stands open on both
+legs; the formalization carries
+no weight here either way.
+Q470 — The exponent bookkeeping
+of §§4–6, end to end: does each
+proposition's output exponents
+meet the next step's input
+requirements across the whole
+chain — Proposition 4.3's
+r^{1−Ω(ε)} removal and
+ψ = r^{1/8+O(ε)} tails feeding
+§5's extraction (τ_w ≤
+r^{1/2−Ω(ε)}, energy r^{−O(ε)})
+feeding §6's annihilation
+(trace < r^{1/2−760ε}, energy
+≤ r^{−3400ε}, tilt constants to
+23600ε)? The house checked the
+chain's endpoints (§3.1, A.3)
+and read the middle for
+structure only. A full audit is
+a leg of its own.
+Q471 — Is the proof self-contained
+apart from the classical appendix
+lemmas, as its organization
+claims? The appendix proves
+Lemma A.1 (Fejér–Bernstein),
+Lemma A.2 (Gaussian tails,
+Slepian comparison) and
+Proposition A.3 (the explicit
+Nisan–Wigderson reduction) in
+full; the cited externals
+(Beckner, Bonami, Pisier, Slepian,
+John) are spent as inequalities
+stated in the text. Does any
+step in §§2–6 spend an external
+result beyond the form the text
+states for it?
+NOVELTY BY AUTHOR (charter §9
+line): Cogentic (the work's
+author as it names itself):
+True +2, Unknown +19 — the
+filing's whole increment, carried
+by a machine author drawn first
+at this filing (121.1.6).

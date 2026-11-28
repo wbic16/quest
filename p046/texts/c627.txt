@@ -1,0 +1,23 @@
+Concept: the thinking token as control
+signal. Paper 046's placeholder for a
+latent step: a special token,
+<thinking>, inserted into the sequence
+whose input representation is not a
+static embedding looked up from a table
+but a vector derived at run time from
+the preceding hidden state (and, in
+the framework's third stage, from the
+context-prediction fusion, 1.2.624).
+The token is never verbalized and
+carries no text; it marks a position
+where the model computes without
+speaking. The paper's ablation that
+treats the same placeholders as
+ordinary pause tokens — static
+embeddings, no derived representation —
+is its largest single degradation at
+3B, which is the separation this
+concept records: the placeholder is
+the same, the representation is the
+method. Builds on 1.2.626. Source:
+Paper 046, Sections 4.2 and 5.4.

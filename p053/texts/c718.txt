@@ -1,0 +1,19 @@
+# 1.2.718 — the instance-level mixture
+
+Pre-training data mixing decided per
+instance rather than per source: over
+thirty trillion tokens individually
+annotated — educational value, field,
+domain, safety — and the mixture
+optimized at that grain by proxy-model
+ablations. The older practice mixes at
+the level of the corpus, so much web
+to so much code; the instance level
+dissolves the corpus boundary, and a
+document's fate no longer follows its
+source's reputation. The annotation is
+itself model labour — the previous
+generation scoring the text its
+successor will read — so the mixture
+is the older models' judgment, frozen
+into the younger one's diet.

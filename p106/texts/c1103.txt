@@ -1,0 +1,30 @@
+Concept: ergodicity and the
+central limit theorem for the
+Airy_1 process — Paper 101's
+Theorem 1.1 (§1, proved in §4):
+the Airy_1 process is ergodic, and
+the normalized spatial average
+(1/√N) ∫_0^N (A_1(x) − E[A_1(x)])
+dx converges in distribution to a
+centred Gaussian of variance σ² =
+∫ Cov(A_1(x), A_1(0)) dx, with σ²
+in (0, ∞). The variance is finite
+and positive on the covariance law
+the introduction takes from
+Basu–Busani–Ferrari [5]:
+Cov(A_1(x), A_1(0)) = e^{−(4/3 +
+o(1)) x³} as x → ∞, the cubic
+decay that also gives the law of
+large numbers the paper starts
+from. Ergodicity is proved from
+association through Newman's
+inequality (1.2.1101); the CLT
+from the characteristic-function
+inequality (1.2.1102). The
+spatial-averages line is the
+author's own: [10] and [11] prove
+ergodicity and CLTs for the
+stochastic heat equation by
+Poincaré and Malliavin–Stein
+methods. Source: Paper 101. NEW in
+Paper 101.

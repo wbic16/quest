@@ -1,0 +1,18 @@
+# 1.2.698 — the integer answer contract
+
+The examination's form: every answer an
+integer from 0 to 999. The contract is
+what makes a verdict mechanical — a
+response is right or wrong by
+comparison, with no judgement in the
+loop and no partial credit for a proof
+— and it bounds what the measure can
+ask: only problems whose answers
+compress to three digits can be set, so
+the set's mathematics is pre-filtered
+by its answer form. The one stored
+answer that breaks the form, carrying
+its unit as a string, is recorded at
+70.1.4: the contract is a convention of
+the key, not a property the artifact
+enforces.

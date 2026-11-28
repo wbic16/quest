@@ -1,0 +1,22 @@
+# 1.2.794 — the adjustment level
+
+The single scalar α of context-aware
+decoding (1.2.791): the exponent on
+the context–token PMI ratio (1.2.793)
+and the weight of the withheld-context
+logits in the adjusted distribution.
+At α = 0 the adjustment vanishes and
+decoding is regular decoding; the
+paper spends α = 0.5 on summarization
+and α = 1 where the context must
+override the prior (1.2.796), and its
+analysis finds the conflict gains
+still rising with α past 1. The level
+is set per task family, by hand,
+before any judged run: the machine
+carries no state that measures how
+much adjustment a token, an instance
+or a conflict needs (Q281). Kin:
+1.2.529, the guidance strength — the
+contrast family's other hand-set
+scalar. (Paper 061, Chapter 79.)

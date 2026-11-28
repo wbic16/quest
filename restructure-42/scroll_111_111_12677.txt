@@ -1,0 +1,22 @@
+# 1.2.677 — the oracle step count
+
+Paper 050's first stopping rule: at
+inference, run the loop exactly the
+task's ground-truth step count T(n) for
+the input's length — the same law that
+supervised training, supplied from
+outside the run. It is named an oracle
+rule because the count comes from the
+problem's known structure, not from
+anything the model computes. Its role in
+the paper is as the upper-bound
+instrument: the headline length-
+generalization results are reported
+under it, and the second rule (1.2.678)
+is measured by how nearly it finds the
+steps this one is given. Weighed under
+the J condition at 68.2.2: a property of
+the task, known before the run,
+returning a count — not a reference
+consulted about the run, and not a
+verdict.

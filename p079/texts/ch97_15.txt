@@ -1,0 +1,80 @@
+Open questions filed by this
+chapter:
+
+Q352, THE SIX-POINT-THREE. The
+abstract claims Parcae "achieves
+up to 6.3% lower validation
+perplexity" over prior looped
+models; Section 5.1 claims "up
+to 6.2 %"; Table 3's 350M cells
+recompute to 6.23%. Which figure
+does the record hold — is the
+abstract's a rounding of an
+unprinted run, or a tenth of a
+point slipped between the
+abstract and the body?
+
+Q353, THE FOUR-POINT-THREE TO
+NINE-POINT-TWO. Section 5.1
+reports validation perplexity
+reduced "by 4.3–9.2%" against
+Transformers; Table 5's four
+scales recompute to 11.27, 8.23,
+4.51 and 4.44 percent, so
+neither printed endpoint is any
+scale's value and the printed
+range is not the range. What
+pairing of models, or what
+quantity, produces 4.3 and 9.2?
+
+Q354, THE FRONTIER'S LOW
+BUDGETS. Table 6's looped
+frontier loses to fixed-depth
+training on Core at four of nine
+budgets (by up to 1.6 points),
+ties one, and wins four; the
+printed translation of the loss
+frontier — "1.2-2.0 points
+higher Core scores" — spans
+exactly the three largest-budget
+wins. Does the claim govern only
+the extended budgets, and at
+what budget does the frontier
+cross?
+
+Q355, APPENDIX I'S BACKWARD
+DEPTH. Figure 15's caption says
+the μ_rec sweep models were
+"pretrained with a fixed μ_bwd
+of 8"; the appendix prose and
+Table 9's caption say the fixed
+value was 4. The sweep's
+conclusion — μ_rec = 8 trains
+best — is drawn from runs whose
+backward depth the text states
+two ways. Which ran?
+
+Q356, THE FIRST STATE. This
+work's equations and algorithms
+draw the initial state from a
+Gaussian at every pass, and its
+tables name the initialization
+"like-init" after Geiping et
+al.; the citing chapter's filed
+measurements (1.2.536) rest on
+Parcae's start being
+deterministic, grouped against
+Huginn's noise start. Which
+describes the systems as
+released and run — a sampled
+state, or a fixed one?
+
+NOVELTY BY AUTHOR (this
+chapter's increments, whole
+chapter carried by each author):
+Hayden Prairie: True +1,
+Unknown +12. Zachary Novack:
+True +1, Unknown +12. Taylor
+Berg-Kirkpatrick: True +1,
+Unknown +12. Daniel Y. Fu:
+True +1, Unknown +12.

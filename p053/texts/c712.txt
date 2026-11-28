@@ -1,0 +1,23 @@
+# 1.2.712 — the long-CoT cold start
+
+The first post-training stage: a
+deliberately minimal supervised pass
+over problems paired with verified
+reference answers or code test cases,
+filtered twice — queries a strong
+teacher already answers without
+thought are removed as teaching
+nothing, and candidate long chains are
+filtered on answer mismatch,
+repetition, overlength and language
+mixing. Its stated aim is not
+performance but a stable starting
+point for reinforcement learning:
+basic chain-of-thought behaviour and
+readable formatting, with the
+exploration deliberately left to the
+RL stage. A cold start is a floor, not
+a recipe — the report keeps the
+dataset small on purpose, and what the
+stage withholds is as much its content
+as what it teaches.

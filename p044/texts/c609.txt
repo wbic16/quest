@@ -1,0 +1,23 @@
+Concept: the selection ceiling. The
+structural limit of every method that
+optimizes by choosing among sampled
+trajectories, stated by the paper itself
+in its limitations: selection cannot
+raise the pool it is given. Where the
+base policy's samples for a problem are
+all incorrect, no reward model however
+exact and no sampler however sharp
+produces a correct answer; where they
+are all correct, selection adds nothing.
+The paper measures the ceiling directly
+(Appendix G.4): the fraction of problems
+whose sampled pool contains a correct
+answer bounds every selector's accuracy
+from above, step count by step count.
+The ceiling is a property of the
+proposal's diversity, not of the reward
+— the reason latent thinking
+optimization (1.2.600) complements, and
+cannot replace, methods that change what
+the model can think. Source: Paper 044,
+Appendices G.4 and H.

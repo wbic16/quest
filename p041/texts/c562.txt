@@ -1,0 +1,22 @@
+Concept: the generator as the optimized
+artifact. In classical property-based
+testing (1.3.370) the generator is
+infrastructure — written once, by hand,
+at significant cost in time and
+expertise — and the search spends itself
+on the inputs it emits. The agentic form
+inverts the expenditure: the generator
+is the artifact under optimization, a
+program an agent rewrites against
+execution feedback, and the inputs are
+its exhaust. The inversion rests on a
+measured premise the work cites from its
+own evaluation line (ETNA): the quality
+of the generator has a significant
+effect on bug-finding performance — the
+generator, not the sample count, is
+where testing power lives. What the
+engineer still supplies is the property;
+everything downstream of it is machine
+work. Source: Paper 041 (blog; companion
+paper, Sections 1-2).

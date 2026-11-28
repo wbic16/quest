@@ -1,0 +1,18 @@
+# 1.2.748 — dynamic premature layer selection
+
+DoLa's per-token choice of the
+premature layer: at each decoding
+step, every candidate layer in the
+selected bucket is projected, its
+distribution compared with the final
+layer's by Jensen-Shannon divergence,
+and the layer of maximum divergence
+chosen — the layer whose beliefs the
+final layer has moved farthest from,
+where the contrast has the most to
+amplify. The choice is recomputed at
+every token; two adjacent tokens may
+contrast against different layers.
+(Paper 056, Chapter 74; the divergence
+itself is 1.3.366, held since the
+foundations.)

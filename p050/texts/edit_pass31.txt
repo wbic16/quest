@@ -1,0 +1,62 @@
+- Pass #31 (2026-11-24; Paper 050
+filing; standing trigger — the
+680-concept line set at Pass #30): all
+682 canonical concepts reviewed. Merges:
+NONE — candidates weighed and held
+apart: 1.2.680 (input injection) into
+1.2.594 (the input-injected recurrence)
+— HELD APART: the general device,
+imported from Yang et al. and spent by
+works in several constructions, and
+LOTUS's one construction of it, a
+recurrence over a padded latent prefix;
+other works spend the device without the
+construction. 1.2.676 (the adaptive loop
+count) into 1.2.599 (inference-time
+budget adaptation) — HELD APART: a
+budget spent against a learned schedule
+over a fixed architecture's latent
+steps, and a count set by the task's own
+step law or read off the run's own
+confidence; the number's source differs,
+and the source is the concept. 1.2.678
+(maximum-confidence stopping) into
+1.2.653 (the convergence exit) — HELD
+APART: the exit stops online when
+successive states cease to move, a
+reading of the trajectory's motion; the
+stopping rule runs to a cap and
+retrospectively keeps the most confident
+output, a reading of confidence — and it
+succeeds on tasks where the trajectory
+never settles, where the exit's
+precondition is absent. 1.2.682
+(sequential compute) into 1.2.661 (the
+horizontal–vertical axis) — HELD APART:
+a sorting cut over a field, and a claim
+about what a device buys; the claim is
+evidence the cut must accommodate, not
+an instance of it. 1.2.672 (n-RASP-L)
+into 1.2.523 (the looped Transformer) —
+HELD APART: a property of problems and a
+machine that learns them; the class is
+stated without reference to the
+architecture, and classes outlive
+architectures. Splits: NONE. Retired:
+NONE. Area claims checked on this pass's
+own counts: the standoff companions at
+1.5.4 stand at 67; the machines tally at
+1.5.3 stands at 218 held (187 stated, 31
+inferred) after this filing. Registry
+proof step: RUN at this taking-in — the
+TLUF solver's check and preserve
+verdicts on this filing's registry, the
+house's instrument since Paper 043, kept
+with the pass's record; the Lean re-
+proofs of earlier passes stand as they
+were, under the exile. Action taken:
+cluster AT extended (addendum at 1.1.5);
+one foundation laid (1.3.374); no
+defined word. Next pass due at Paper 057
+or 700 canonical concepts, or on overlap
+revealed by a delta.

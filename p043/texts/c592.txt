@@ -1,0 +1,25 @@
+Concept: parallel chain likelihood
+(PCL). The likelihood Paper 043's step
+loss optimizes: the product over all
+latent positions of the per-position
+probability of the gold token given the
+question alone (the paper's Equation
+7) — the chain's probability factorized
+without the autoregressive conditionals.
+What the factorization drops, each
+token's dependence on the chain's
+earlier tokens, is not modelled by the
+loss at all; the paper's claim is that
+the dependence is carried instead by
+the shared latent computation, the
+blocks being computed jointly over the
+padded workspace. A measurable
+consequence stands in its Appendix E:
+the PCL negative-log-likelihood floor
+is strictly higher than the
+autoregressive factorization's whenever
+residual dependence remains, so
+gold-chain NLLs are comparable only
+within one factorization. Source:
+Paper 043 (Sections 3.3.2, 5.1,
+Appendix E).

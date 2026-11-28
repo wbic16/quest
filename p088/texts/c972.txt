@@ -1,0 +1,37 @@
+# 1.2.972 — The finite-dimensional collapse
+
+Theorem 8.20 of the work (Theorem
+1.5), stated in the Introduction as
+'the following theorem announced by
+T. Oshima' — from a talk at the
+National University of Singapore,
+January 11, 2006 — and proved in
+Section 8 as a corollary of Theorems
+8.8 and 8.16. When sigma is the
+irreducible finite-dimensional
+representation of M of highest weight
+nu-hat, the cell-by-cell sums of the
+Whittaker dimension formulas
+(1.2.971) collapse to a product: dim
+Wh_eta(I(sigma, lambda)') =
+#W(supp eta, Theta) x dim_{M_0}
+(lambda + nu-hat), where W(Theta_1,
+Theta_2) counts the Weyl elements
+carrying one support set clear of the
+other (Definition 8.17) and
+dim_{M_0} is the dimension of the
+finite-dimensional irreducible of
+M_0 A_0 at the shifted weight; and
+the K-finite dual count is the same
+product with one further factor,
+#W_{supp eta}. The Levi side's
+Whittaker spaces are then
+one-dimensional-or-zero by Lemma
+8.19's highest-weight computation,
+so nothing remains to sum: the count
+is a Weyl-group cardinality times a
+single dimension. The statement is
+the work's only result it credits to
+another's announcement; its proof is
+the work's own. (Paper 086, Chapter
+104.)

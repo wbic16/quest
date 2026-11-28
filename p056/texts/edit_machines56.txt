@@ -1,0 +1,24 @@
+MACHINE — THE DOLA DECODING MACHINE
+(Paper 056). Project the final layer
+and every candidate premature layer
+through the affine head; score each
+candidate against the final layer by
+Jensen-Shannon divergence; select the
+most divergent; contrast the two
+logit vectors; zero the tokens
+outside the plausibility set; apply
+the repetition penalty; sample;
+repeat.
+Home: 74.1.2; concepts 1.2.746,
+1.2.747, 1.2.748, 1.2.752, 1.2.755.
+[stated]
+
+MACHINE — THE BUCKET-VALIDATION
+MACHINE (Paper 056). Partition the
+candidate layers into two to four
+contiguous buckets; run the
+validation split once per bucket;
+keep the winner; freeze it for the
+task.
+Home: 74.1.2; concepts 1.2.749,
+1.2.753. [stated]

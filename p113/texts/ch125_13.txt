@@ -1,0 +1,86 @@
+# 125.1.3 — The house check: the separation point, the BY price, and Table 1 recompute from the held text
+
+The house check ran at intake, in
+the p113 working directory
+(hand_check.py; the checkfile
+p113.check carries the text-side
+declarations):
+
+THE BENJAMINI-YEKUTIELI PRICE AT
+m = 2^20 AGREES. Section 3 prints
+the BY bound reaching 1.44 at
+m = 2^20 under α = 0.1, π0 = 1.
+Recomputed entire: H_{2^20} =
+14.4401597529..., and α·H_m =
+1.4440159752... — the printed
+1.44 at its two decimals.
+
+THE SEPARATION POINT AGREES
+EXACTLY. Section 3 prints the new
+bound separating from the BY
+bound between m = 2^13 and 2^14
+in the one-sided case. The new
+term binds exactly where H_m
+crosses F; Table 1's F at
+(ε, C, k*) = (0.5, 0.01, 2),
+π0 = 1, α = 0.1 is 9.98, and the
+recomputed harmonic numbers
+bracket it: H_{2^13} = 9.5882 <
+9.98 < H_{2^14} = 10.2813. The
+printed separation interval is
+the arithmetic's own.
+
+THE FLAT VALUES AGREE. At ε = 1,
+Table 1's F(α = 0.1, π0 = 1) =
+9.74 gives αF = 0.974, inside
+§3's printed '0.97 to 0.98'. At
+ε = 0.5, C = 0.01, Table 1's
+9.98 gives 0.998 against §3's
+printed 0.996 — the two routes
+(Table 1 tabulates F; §3
+evaluates (8) on the envelope
+with K from Plackett's formula)
+agree to 0.002, stated at that
+precision.
+
+TABLE 1 IS INTERNALLY CONSISTENT:
+F decreases in α at every row
+checked and in π0 down every
+column; across m = 10^4 to 10^8
+the values move by at most 4.4%
+relative (the π0 = 0.1 row of the
+first block: 4.85 → 4.64) — the
+paper's 'change little with m' at
+its own strength. THE TETRAD
+CLOSES: AR(1) gives Σ12Σ34 = a²
+and Σ13Σ24 = a⁴, distinct for
+0 < |a| < 1, as §2.4's one-factor
+argument requires. THE CONSTANTS
+AGREE WITH THEIR DERIVATION: the
+printed Ē of (11) is identically
+the 2^{k*+1}·a_*·C^{k*}·M_{k*} of
+§4.5's Step 2 (verified
+symbolically and numerically),
+and Lemma 3's 3√b bound holds at
+spot values (b = 37: sum 17.247
+≤ 18.248).
+
+Not recomputed, stated plainly:
+the Monte Carlo body of §3 (the
+empirical FDR at 0.09-0.11 and
+the figures are the paper's own,
+filed attributed at 1.2.1201);
+the proof's analytic joints
+(Lemmas 4-7, Propositions 1-2)
+were read for structure and
+spending, not re-derived line by
+line. One defect of the text
+noted, not weighted: Theorem 1's
+preamble reads 'the FDR of HG
+procedure' — a typographical
+slip for BH, in a paper whose
+acknowledgment credits Claude
+Opus 5.5 with assistance on
+several proofs and the editing.
+The checkable joints close; the
+rest stands attributed.

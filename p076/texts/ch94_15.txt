@@ -1,0 +1,112 @@
+# 94.1.5 — Open questions, novelty
+
+Q340, THE HALTING SIGN. Dynamic
+halting improves the work's
+bAbI, agreement and LAMBADA
+results, and marginally degrades
+its machine translation, whose
+headline model is run without
+it (94.1.4). What property of a
+task decides the sign? And on
+LAMBADA, is the gain the
+allocation — more steps spent
+where the symbol is ambiguous —
+or the regularization the work
+itself proposes, the pressure
+toward fewer steps somewhere
+acting as a prior? The work's
+fixed-step controls price the
+step counts but not the
+allocation apart from the
+pressure; no experiment in it
+holds one constant and varies
+the other.
+
+Q341, THE SUPPLIED COUNT. The
+universality argument (1.2.900)
+needs the step count to grow
+with the input's length; every
+run in the work takes its count
+fixed at configuration, from
+halting under a maximum, or —
+in the descendant line — from a
+task's own law (1.2.677). Does
+any trained looped model choose
+a length-growing count from the
+input itself, from something the
+run computes? Or is universality
+a property of the family alone,
+true of the class and exercised
+by no member?
+
+Q342, THE PONDER CONFOUND. The
+ponder time (1.2.897) grows with
+the supporting facts a question
+needs — 2.3, 3.1, 3.8 steps for
+one, two, three facts — and the
+work itself notes that the
+three-fact stories are longer,
+with more irrelevant facts for
+the model to ignore. Is the
+per-symbol step count reading
+the reasoning's depth, or
+reading length and distraction?
+The two accounts predict the
+same averages on this data; the
+work prints both observations
+and does not separate them, and
+its sharpening exhibits
+(1.2.901) are a handful of
+stories, not a statistic.
+
+Q343, THE TENFOLD GAP. The
+algorithmic tasks train at
+length forty and test at length
+four hundred. Character accuracy
+holds — 0.91 on copy, 0.96 on
+reverse — while sequence
+accuracy falls to 0.35 and 0.46,
+and on addition to 0.02. What
+fails at tenfold length: the
+step count, which the work
+leaves fixed; the positions,
+which it randomizes at training
+to teach relative
+transformations; or the carried
+state itself? The work prints
+the two accuracies side by side
+and does not localize the
+failure.
+
+NOVELTY BY AUTHOR — Mostafa
+Dehghani: True +1 (the house
+check, 94.1.3), False +0,
+Unknown +10 (the six concepts
+1.2.896-1.2.901, and Q340-Q343),
+Fiction +0.
+NOVELTY BY AUTHOR — Stephan
+Gouws: True +1, False +0,
+Unknown +10, Fiction +0.
+NOVELTY BY AUTHOR — Oriol
+Vinyals: True +1, False +0,
+Unknown +10, Fiction +0.
+NOVELTY BY AUTHOR — Jakob
+Uszkoreit: True +1, False +0,
+Unknown +10, Fiction +0.
+NOVELTY BY AUTHOR — Łukasz
+Kaiser: True +1, False +0,
+Unknown +10, Fiction +0.
+One held concept is revised by
+this filing (1.2.523, the
+looped Transformer, standing on
+its source); the revision is
+counted in the Novelty Index at
+half weight and adds no author's
+Unknown, the concept already
+standing. Dehghani, Gouws,
+Vinyals and Uszkoreit are new
+to the book; Kaiser returns
+from Papers 070 and 072, and
+his vector is drawn in this
+chapter's researchers entry
+(94.1.6).

@@ -1,0 +1,42 @@
+# 1.2.900 — universality by scalable depth
+
+The founding paper's theoretical
+claim for the looped form (Paper
+076, its Section 4 and Appendix
+B). At finite precision, a
+standard Transformer's number of
+sequential operations is a
+constant — its layer count —
+independent of the input's size,
+and so it cannot be computationally
+universal. A looped model escapes
+the bound when its step count is
+allowed to be a non-constant
+function of the input length: the
+work shows the escape by reduction,
+parameterizing the Universal
+Transformer's self-attention (with
+its residual) to the identity and
+its transition to a convolution,
+and setting the step count equal
+to the input length, which yields
+exactly a Neural GPU — a known
+universal machine — and argues the
+same reach toward the Neural
+Turing Machine. The universality
+therefore lives in the family's
+freedom to spend steps as the
+input grows, bought by the weight
+tying that lets a step count be
+chosen after the architecture is
+drawn; it is not a property any
+single fixed-depth run exercises.
+The claim is filed as the work
+states it — under its own
+assumptions (sufficient memory; a
+step count that may scale), by a
+reduction sketch rather than a
+theorem with hypotheses — and
+what would exercise it in a
+trained model is Q341. (Paper
+076, Chapter 94.)

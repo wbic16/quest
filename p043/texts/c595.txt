@@ -1,0 +1,23 @@
+Concept: LOTUS-aux. Paper 043's
+auxiliary-decoder routing of the same
+supervision: an auxiliary autoregressive
+decoder — a full-size copy of the base
+LM, trained together with it and
+discarded at inference — scores the
+gold CoT under teacher forcing, reading
+block t at iteration t, the t-th
+block's c latents serving as its prefix
+(the paper's Equations 9-10). The
+autoregressive factorization lives in
+the loss only; the computation stays
+parallel, all blocks produced by the
+looped backbone at once. At 3B the
+routing matches the direct one (69.9
+against 70.0); at smaller scales it
+degrades where the direct routing stays
+robust (35.5 at GPT-2 against LOTUS's
+44.1) — the paper's evidence that the
+looped backbone and the parallel
+supervision, not the routing, carry the
+gain. Source: Paper 043 (Sections 3.4,
+4.2, Table 1).

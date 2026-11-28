@@ -1,0 +1,22 @@
+Concept: confidence-driven latent
+insertion. Paper 046's placement rule
+for latent steps: during training-data
+construction, the stage-1 model's
+next-token confidence is read along
+each gold chain, and wherever it falls
+below a threshold tau (0.7 at 1B and
+3B, 0.6 at 8B) a latent step is
+inserted — a random count from 0 to k
+per site — so latent computation is
+spent where the model is uncertain and
+withheld where it is fluent. At
+inference the placement is no longer a
+rule applied to gold text but a
+behaviour the model has learned. Held
+apart from confidence-gated
+intervention (1.2.543): that gate acts
+at decoding time on a live run; this
+one acts before training, on the data
+the run is made from. Builds on
+1.2.538. Source: Paper 046, Sections
+4.2 and C.2.

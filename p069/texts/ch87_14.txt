@@ -1,0 +1,103 @@
+# 87.1.4 — Caveats
+
+Two of Figure 10's caption scores
+disagree with the table they
+illustrate. The figure prints its
+unconditional CIFAR-10 samples
+with FIDs of 3.14 (DDPM), 3.71
+(Bit Diffusion on uint8), 3.88
+(gray code) and 6.93 (uint8
+(rand)); Table 1 prints 3.14 for
+the DDPM reproduction and 6.93
+for uint8 (rand) — exact agreement
+— but 3.48 for uint8 and 3.86 for
+gray code. The figure's two middle
+models were therefore scored in a
+run the table does not report, or
+the captions carry stale numbers;
+the work gives no way to tell
+which, and a reader quoting the
+figure quotes scores the table
+contradicts. Figure 11's captions,
+by contrast, agree with Table 2 in
+all four cells — the disagreement
+is local to Figure 10, which is
+what makes it a caveat rather than
+a pattern.
+
+Table 3's captioning rows are not
+Table 4's maxima, and the
+operating point is never stated.
+Table 4 sweeps the time difference
+for each step count: its 5-step
+row reaches 31.6 and its 10-step
+row 34.6, where Table 3 prints
+31.5 and 34.5 for the same step
+counts; at 20 and 40 steps the two
+tables agree exactly (34.7, 34.4).
+Table 3's numbers are therefore
+read at some time difference the
+work does not name — a small
+thing, except that the offset is
+worth up to seventeen BLEU points
+in the work's own sweep, so the
+headline table's recipe cannot be
+rebuilt from the paper.
+
+The ImageNet headline row is three
+different runs wearing one label.
+Section 3.1 discloses the sweep —
+samplers, step counts, time
+differences — and Table 7 prints
+the grid: Table 2's uint8 score
+(4.84) is the DDPM sampler at 400
+evaluations, its gray code score
+(5.14) is DDIM at 1000, and its
+uint8 (rand) score (8.76) is DDIM
+at 100 — where the same encoding
+under DDIM at 1000 evaluations
+scores 58.45. Table 2 prints the
+three bests side by side as one
+model's row on one dataset, which
+they are; what the row conceals is
+that no single sampling recipe
+earns all three, and that the
+categorical best is the grid's
+most fragile cell, not its most
+robust.
+
+The abstract's widest claim has a
+narrower base than its wording.
+It claims state-of-the-art
+improved 'on both CIFAR-10 and
+ImageNet 64 x 64'; the text
+concedes that for ImageNet 'we
+have not found other competing
+methods that report FIDs', so the
+ImageNet leg compares the discrete
+encodings only against the
+authors' own continuous DDPM —
+which beats every one of them
+(3.43 against 4.84, 5.14, 8.76).
+The CIFAR-10 leg carries the
+claim, and carries it honestly;
+the ImageNet leg is a comparison
+the field had not shown up for.
+
+Smaller print, recorded. The
+introduction's 'one third of the
+model size of the autoregressive
+model' cannot be recomputed from
+the held text — the work prints
+its own 51M parameters for
+CIFAR-10 and nowhere prints the
+autoregressive model's, so the
+ratio stands attributed, as does
+the 'less than 25%' training-cost
+figure for self-conditioning. And
+the concentration the construction
+bets on (1.2.849) is evidenced by
+histograms over 64 generated
+images — the only direct look at
+the load-bearing conjecture the
+work takes (Q311).
