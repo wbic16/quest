@@ -1,0 +1,55 @@
+# 126.1.4 — Caveats, and what would settle the claim
+
+(1) The means are given. Sections
+3–5 treat the regime means (and,
+for design, σ and the switching
+probabilities) as known; the
+learnability question — how long a
+trajectory must be to estimate
+them, with or without hindsight
+labels — is expressly not treated,
+and the unsupervised thresholds of
+the paper's reference [1] govern
+that separate problem. The window
+rule's robustness to a mis-
+estimated switch rate is shown
+(§3.3), but a decoder fed wrong
+means is outside the filing's
+ground.
+
+(2) The lower bound is Markov's.
+Theorem 3.2(ii) relies on the
+Markov property, and Experiment I
+shows the reliance is real: under
+bursty sojourns at the same switch
+rate the error is substantially
+smaller than A(m) and the optimal
+window longer than m_A. The law's
+upper half is stationary-general;
+its sharpness is not (Q490).
+
+(3) A single window cannot adapt
+to switch size. The window's cost
+grows as 2d(2d−1) across d gaps
+where the filter's does not; the
+multi-scale decoder that might
+close this is proposed, not built
+(Q489).
+
+(4) The bouncing-wall loss is
+unexplained by the paper's own
+theory: the position-aware decoder
+loses much less than the fraction
+of uninformative wall steps
+suggests, and Proposition 5.2's
+clock does not by itself explain
+the classification error (Q491).
+
+(5) The asymptotics are slow: at
+the paper's own experimental κ the
+optimal error is still 0.62–0.72
+of the leading term. The constants
+are limits, approached as log(1/κ)
+rates approach — the filing's
+numbers are filed as limits, not
+as working values.

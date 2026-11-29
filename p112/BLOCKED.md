@@ -77,3 +77,29 @@ integrate → build → paragraph rule → extraction → regen → final
 build → TLUF (EV-1) → phextura → mastery 101 → distillation.md.
 The mastery step in the resume list above supersedes the "mastery
 100" named in the 2026-11-27 text (entry 100 was taken by Paper 107).
+
+---
+
+RE-SLOT TO PAPER 110 (2026-11-29, by the Paper 109 history-fallback
+filing, p114): the Paper 108 slot reserved above was taken on
+2026-11-29 by the history-fallback filing (Pambukyan & Nersisyan,
+arXiv:2611.34905, Chapter 126, registry 2,654 → 2,674, concepts
+1.2.1202–1.2.1212, questions Q489–Q491, author check #116, mastery
+entry 101). This ePrint ingestion therefore re-slots to
+**Paper 110** (Chapter 127, concepts from 1.2.1213, questions from
+Q492, author check #117, mastery entry 102).
+
+SUPERSEDED STAGING (again): the re-staging directed at the Paper 108
+resume was never performed (the fetch remains blocked); no p112
+staging exists against registry 2,674. At resume, the entering state
+must be staged and verified fresh against the then-live book
+(registry 2,674 at this re-slot; verify first-hand, do not trust
+this note's figures).
+
+RESUME POINT (unchanged but for the slot): the PDF fetched through
+the live browser and placed at
+~/workspace/thirst-quest/p112/paper.pdf; then pdftotext → moat-prep
+census → entering extraction on the FRESHLY staged before.phext →
+PREREGISTERED-SPLIT.md → drafting → integrate → build → paragraph
+rule → extraction → regen → final build → TLUF (EV-1) → phextura →
+mastery 102 → distillation.md.

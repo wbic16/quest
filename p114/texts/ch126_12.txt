@@ -1,0 +1,44 @@
+# 126.1.2 — The formal core: the half-window law and the price of a switch
+
+Concepts filed: 1.2.1202 the
+window decoder; 1.2.1203 κ;
+1.2.1204 the baseline bound;
+1.2.1205 the half-window law;
+1.2.1206 the window rule and sharp
+asymptotics; 1.2.1207 exponential
+weights; 1.2.1208 Bayes-rate
+weights; 1.2.1209 centred windows;
+1.2.1210 the switch-cost law;
+1.2.1211 the geometry of a switch;
+1.2.1212 the information clock.
+
+The chain: the baseline bound
+(1.2.1204) prices every switch in
+the window as an error; the half-
+window law (1.2.1205) corrects the
+price to exactly one half by the
+window's mirror symmetry, and its
+Markov lower bound makes the
+correction sharp at the optimum.
+The window rule (1.2.1206)
+minimizes the corrected bound: in
+resolution times everything is a
+function of κ (1.2.1203), and the
+Gaussian optimum is 4κ log(1/κ),
+twice the Bayes filter's price.
+The shape propositions then spend
+the factor: exponential weights
+(1.2.1207) pay at most 2 log 2,
+κ-shaped weights (1.2.1208) pay
+nothing to first order, and the
+centred window (1.2.1209) prices
+causality itself. At K regimes the
+single switch price becomes a cost
+functional (1.2.1210) whose values
+are geometry (1.2.1211). The
+reflected-walk application (§5)
+replaces step count by information
+(1.2.1212). For an agent acting on
+the decoded regime, the paper's
+Remark 3.7 makes the same factors
+ratios of avoidable regret.

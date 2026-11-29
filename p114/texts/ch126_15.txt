@@ -1,0 +1,43 @@
+# 126.1.5 — Open questions, Paper 109 (Q489–Q491)
+
+Q489 — The multi-scale decoder:
+the paper proposes (§7) a decoder
+combining windows of several
+lengths, with no more information
+than the window rule, that may
+attain the Bayes rate for all
+switch sizes at once, as the
+Khasminskii–Zeitouni simple
+filters do asymptotically. Does a
+non-asymptotic analysis of such a
+decoder exist, and what does it
+pay at small switches for its
+reach at large ones?
+
+Q490 — Beyond the switch rate:
+under bursty (non-Markov) sojourns
+at the same rate, windows
+frequently contain several
+switches, the error falls
+substantially below A(m), and the
+optimal window lengthens past m_A.
+Which features of the switching
+law, beyond its rate — the joint
+distribution of the switches
+within a window — determine the
+window decoder's error sharply?
+
+Q491 — The bouncing-wall surplus:
+with bouncing boundaries the
+position-aware decoder loses much
+less accuracy than the fraction of
+uninformative wall steps (4–21%
+across the paper's settings)
+predicts — best error 0.111 at M =
+20 against thinning's 0.133. What
+mechanism carries the surplus? The
+distribution of the information
+clock controls one term of
+Proposition 5.2 but does not by
+itself explain the classification
+error.

@@ -1,0 +1,30 @@
+# 1.2.1202 — The window decoder
+
+The paper's object
+(arXiv:2611.34905v1, §2.3): given
+known regime means μ_i and
+observations Y_s whose law is set
+by an unobserved regime E_s, the
+window decoder averages the last m
+observations and returns the
+regime whose mean is nearest the
+average (5); for two regimes it is
+the linear decoder (6) with
+uniform weights and threshold θ.
+The general linear form —
+nonnegative weights summing to one
+over any finite time set —
+contains the trailing uniform
+window, exponential weights, and
+the centred window as shapes of
+one machine. The decoder uses only
+the regime means: no transition
+matrix, no emission laws. It is
+judged by the stationary
+probability of misclassifying the
+current regime, windows containing
+several switches included — the
+criterion that separates this
+filing from the change-point
+literature's delay/false-alarm
+pricing.

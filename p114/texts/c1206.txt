@@ -1,0 +1,25 @@
+# 1.2.1206 — The window rule and its sharp asymptotics
+
+Corollary 3.3 (§3). Minimizing the
+half-window law's bound A(m) gives
+a near-optimal window m_A,
+explicit for Gaussian noise with
+common variance. As all switching
+probabilities tend to zero at
+fixed ratio, under exponential-
+moment conditions, the optimal
+error is P* = (the Chernoff-
+exponent form in κ and the single-
+regime exponent I); for Gaussian
+noise with common variance P* = 4κ
+log(1/κ)(1+o(1)) — exactly twice
+the error of the Bayes filter
+(Khasminskii–Zeitouni). The factor
+two is the price of uniform
+weighting. In resolution times the
+rule depends only on κ (1.2.1203).
+Section 6's experiments find the
+asymptotics approached slowly: at
+κ = 10⁻⁴ the optimal error is
+still 0.66–0.72 of the leading
+term.

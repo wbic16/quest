@@ -1,0 +1,28 @@
+Paper 109's machines (Chapter
+126): two machines drawn as
+stated. The window-decoder machine
+— states: ACCUMULATE (the last m
+observations held), AVERAGE (their
+mean formed), VERDICT (the nearest
+regime mean returned, ties at
+random) — its gap: the machine is
+only as good as its length and
+weights; a window mis-sized to κ
+runs the verdict on ground the law
+does not price. The information-
+clock machine of §5 — states: STEP
+(an increment arrives with its
+starting position), ADVANCE (the
+clock moves by the step's signal-
+to-noise ratio), DECODE (the
+position-weighted average read
+when the clock fills the window) —
+its gap: under bouncing boundaries
+the wall steps advance the clock
+not at all, and the surplus the
+experiments show beyond the
+clock's account stands open
+(Q491). The Bayes filter is the
+work's stated benchmark machine,
+named in the delta without a new
+entry.

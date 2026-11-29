@@ -1,0 +1,18 @@
+# 1.2.1207 — Window shape: exponential weights
+
+Proposition 3.4 (§3). Replacing
+the uniform window by exponential
+(geometric) weights — the
+discounted average of practice,
+and the single-agent form of
+adaptive social learning's
+discounted log-likelihoods —
+reduces the uniform window's
+factor 2 over the Bayes filter to
+at most 2 log 2 ≈ 1.39, for
+adaptation times up to the mean
+sojourn. The shape of the weights,
+not their length alone, carries a
+constant: memory that forgets
+geometrically loses less than
+memory that forgets all at once.

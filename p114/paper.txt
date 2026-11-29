@@ -1,0 +1,1535 @@
+ 
+
+ Sliding-Window Detection of Hidden Regimes under Stochastic Switching 
+
+ Skip to main content 
+
+ Report GitHub Issue 
+ × 
+
+ Title: 
+
+ Content selection saved. Describe the issue below: 
+
+ Description: 
+
+ Submit without GitHub 
+ Submit in GitHub 
+
+ Why HTML? 
+
+ Report Issue 
+
+ Back to Abstract 
+
+ Download PDF 
+
+ Contents 
+
+ Reading mode 
+
+ Colour theme 
+
+ Abstract. 
+ 1 Introduction 
+
+ 1.1 Main results 
+ 1.2 Related work 
+
+ 2 Model and Decoders 
+
+ 2.1 Regime-conditioned observations 
+ 2.2 Persistence and switches per resolution time 
+ 2.3 Window decoders 
+
+ 3 Two Regimes: The Half-Window Law 
+
+ 3.1 A baseline bound 
+ 3.2 The half-window law 
+ 3.3 The optimal window 
+ 3.4 Comparison with the Bayes filter 
+
+ 4 More Than Two Regimes: Switch Costs 
+
+ 4.1 The switch-cost law 
+ 4.2 Switch costs and the regime means 
+ 4.3 The optimal window and comparison with the Bayes filter 
+
+ 5 Application: The Reflected Walk 
+
+ 5.1 Raw increments 
+ 5.2 Position-aware decoding and the information clock 
+
+ 6 Numerical Experiments 
+
+ 6.1 Simulation models 
+ 6.2 Experiment I: two regimes 
+ 6.3 Experiment II: more than two regimes 
+ 6.4 Experiment III: the reflected walk 
+
+ 7 Discussion 
+ References 
+ A Proofs 
+
+ A.1 Proofs for Section  
+ A.2 Proofs for Section  
+ A.3 Proof for Section  
+
+ B Additional Experiments 
+
+ B.1 The half-window effect 
+ B.2 ± 1 \pm 1 observations 
+
+ License: arXiv.org perpetual non-exclusive license
+
+arXiv:2611.34905v1 [math.PR] 25 Nov 2026 
+
+ Sliding-Window Detection of Hidden Regimes under Stochastic Switching 
+
+ A. Pambukyan
+
+ and 
+ H. Nersisyan
+
+ Date: November 25, 2026 
+
+ Abstract. 
+
+ A sliding-window average is a simple estimator of the current state of a hidden regime-switching process, such as a hidden Markov model. A longer window averages out more noise but is more likely to contain a switch, and the question is what such a switch costs. We analyse the decoder that assigns the average of the last m m observations to the nearest regime mean. For two regimes with conditionally independent, stochastically ordered observations, a switch inside the window, averaged uniformly over its positions and directions, causes an error with probability exactly 1 / 2 1/2 . Consequently, for every stationary switching law, the error is at most P ¯ ​ ( m ) + s ¯ ​ ( m − 1 ) / 2 \bar{P}(m)+\bar{s}(m-1)/2 , where P ¯ ​ ( m ) \bar{P}(m) is the stationary-weighted single-regime error and s ¯ \bar{s} the switch rate. Under Markov switching, time reversal shows that a window whose oldest and current regimes differ is misclassified with probability exactly 1 / 2 1/2 , however many switches it contains, and the bound is attained up to a factor p min m − 1 p_{\min}^{m-1} . For Gaussian noise with common variance, minimizing the bound gives an explicit window length which, in units of σ 2 / Δ 2 \sigma^{2}/\Delta^{2} , depends only on the expected number of switches in that time. As switching probabilities vanish proportionally, the optimal error is s ¯ ​ log ⁡ ( 1 / s ¯ ) / ( 2 ​ I ) ​ ( 1 + o ⁡ ( 1 ) ) \bar{s}\log(1/\bar{s})/(2I)\,(1+o(1)) , with I I the single-regime Chernoff exponent. In the Gaussian case this is twice the Bayes error. For symmetric switching, exponentially weighted moving averages reduce this factor to at most 2 ​ log ⁡ 2 ≈ 1.39 2\log 2\approx 1.39 , and two-block weights adapted to the switch rate attain the Bayes rate. For three or more regimes, long-window switch costs are set by the geometry of the regime means. For Markov-modulated random walks with ± 1 \pm 1 steps on a reflecting lattice, a position-aware decoder learns as fast as without walls under holding boundaries, while steps at bouncing boundaries carry none. 
+
+ Key words and phrases:  Hidden Markov models, regime switching, regime detection,
+Markov additive processes, sliding windows, moving averages,
+exponentially weighted moving averages, window length selection,
+Bayesian filtering, large deviations
+
+ 2020 Mathematics Subject Classification Primary 60J10, 62M05; Secondary 60E15, 60G35, 60G50, 62M20
+
+ 1. Introduction 
+
+ Many processes alternate between a few regimes that are not observed directly. An unobserved regime ( E t ) (E_{t}) with finitely many values determines the law of each observation Y t Y_{t} , and when ( E t ) (E_{t}) is a Markov chain the pair is a hidden Markov model. Asset returns alternate between bull and bear markets [ 16 , 2 ] , animals between foraging and travelling [ 21 ] , tracked molecules between diffusive states [ 25 ] , and queues between periods of high and low load [ 26 ] . Often the current regime has to be estimated from noisy observations. The Bayes filter does this optimally, but it requires the transition matrix and the full law of the observations [ 7 ] . In practice simpler estimators, such as a sliding window or a discounted average of recent observations, can be useful, as in sliding-window and discounted bandit algorithms [ 14 , 13 ] and in rolling-window regime detection [ 28 ] . They, however, require choosing how much of the past to use. Once its length is fixed, a window decoder uses only the regime means. A longer window averages out more noise but is more likely to contain a switch, and bounding the two effects separately (Proposition  3.1 ) treats every window that contains a switch as an error. Such a bound determines neither the optimal window nor its error. What is less obvious is how much a switch inside the window actually costs. 
+
+ A window whose k k most recent observations come from the current regime and whose other m − k m-k come from the previous one has the same composition as the mirrored window, in which the two regimes exchange roles, and the decoder errs on complementary events in the two. Averaged uniformly over its m − 1 m-1 possible positions and both directions, a switch inside the window therefore causes an error with probability exactly one half, whatever the emission laws. This is a probabilistic counterpart, in the presence of noise, of the lag of ( m − 1 ) / 2 (m-1)/2 steps of a moving average. Under Markov switching, time reversal gives an exact conditional statement. Any decoder unchanged by reversing the window misclassifies a window whose oldest and current regimes differ with probability one half, however many switches it contains. The asymptotics of the Bayes filter are due to Khasminskii and Zeitouni [ 18 ] , and the baseline bound is standard. To our knowledge, the exact cost of a switch and its consequences, summarized below, have not been stated before. 
+
+ The question arose for Markov-modulated random walks (MMRWs), in which a hidden finite-state Markov chain ( E t ) (E_{t}) , the environment, selects at each step the transition kernel of an observed walk ( X t ) (X_{t}) . Without reflection, such a walk is a Markov additive process [ 3 ] and a hidden Markov model observed through its increments [ 7 ] . Pambukyan, Saudagar and Kumar [ 24 ] established ergodicity of finite MMRWs on a reflecting lattice and observed that standard supervised learners recover the regime from short windows of increments. Sections  3 and  4 apply to any regime-switching process with conditionally independent observations. The reflected MMRW, in which the law of an increment also depends on the position of the walk, is treated as an application in Section  5 . 
+
+ 1.1. Main results 
+
+ A useful dimensionless parameter is the expected number of switches per resolution time
+ κ = s ¯ ​ σ 2 / Δ 2 \kappa=\bar{s}\sigma^{2}/\Delta^{2} , where s ¯ \bar{s} is the probability of a switch at a given step and σ 2 / Δ 2 \sigma^{2}/\Delta^{2} is the number of observations needed to separate the regime means. 
+
+ Two regimes (Section  3 ). Suppose that, given the regime path, the observations are independent and their two laws are stochastically ordered. Then the error probability of the uniform window of length m m is at most 
+
+ A ​ ( m ) = P ¯ ​ ( m ) + s ¯ ​ m − 1 2 , A(m)=\bar{P}(m)+\bar{s}\,\frac{m-1}{2}, 
+
+ where P ¯ ​ ( m ) = ∑ i π i ​ P ( i ) ​ ( m ) \bar{P}(m)=\sum_{i}\pi_{i}P^{(i)}(m) is the stationary-weighted single-regime error, P ( i ) ​ ( m ) P^{(i)}(m) being the error of a window that lies entirely in regime  i i . The bound holds for every stationary switching law. Under Markov switching the error is also at least p min m − 1 ​ A ​ ( m ) p_{\min}^{m-1}A(m) , where p min p_{\min} is the smallest diagonal entry of the transition matrix, and both bounds hold without any ordering of the emission laws. The factor p min m − 1 p_{\min}^{m-1} tends to one at the optimal window as switches become rare (Theorem  3.2 ). Minimizing A A gives a near-optimal window, explicit for Gaussian noise with common variance. As all switching probabilities tend to zero at a fixed ratio, and under exponential-moment conditions on the emission laws, the optimal error is 
+
+ P ⋆ = s ¯ ​ log ⁡ ( 1 / s ¯ ) 2 ​ I ​ ( 1 + o ⁡ ( 1 ) ) , P^{\star}=\frac{\bar{s}\log(1/\bar{s})}{2I}\,(1+o(1)), 
+
+ where I I is the Chernoff exponent of a window without switches (Corollary  3.3 ). For Gaussian noise with common variance P ⋆ = 4 ​ κ ​ log ⁡ ( 1 / κ ) ​ ( 1 + o ⁡ ( 1 ) ) P^{\star}=4\kappa\log(1/\kappa)(1+o(1)) , twice the error of the Bayes filter [ 18 ] . The factor two is due to uniform weighting. Exponential weights reduce it to at most 2 ​ log ⁡ 2 ≈ 1.39 2\log 2\approx 1.39 (Proposition  3.4 ), weights whose shape changes with κ \kappa attain the Bayes rate in the limit (Proposition  3.5 ), and for nearly noiseless ± 1 \pm 1 steps the factor tends to one. For an agent who acts on the decoded regime, these factors are also ratios of avoidable regret (Remark  3.7 ). 
+
+ More than two regimes (Section  4 ). A window that contains a switch may now be assigned to a third regime. Defining the cost of a switch as the error averaged over its position in the window, the error is bounded by the single-regime error plus the expected total cost of the switches in the window, up to the probability of two or more switches (Theorem  4.1 ). Asymptotically, a switch between adjacent regimes costs 1 / 2 1/2 , and a switch from μ j \mu_{j} to μ i \mu_{i} costs 1 − h i ​ j / | μ i − μ j | 1-h_{ij}/|\mu_{i}-\mu_{j}| , where h i ​ j h_{ij} is the half-gap of μ i \mu_{i} on the side of μ j \mu_{j} (Proposition  4.2 ). The window must be long enough to separate the closest regimes, whereas the Bayes filter detects a large jump faster than a small one, so the ratio of the two errors grows with the size of the jumps. For Gaussian noise with common variance and equally spaced means, a switch across d d gaps costs the window 2 ​ d ​ ( 2 ​ d − 1 ) 2d(2d-1) times what it costs the filter. 
+
+ Application to the reflected walk (Section  5 ). Near a reflecting boundary the law of an increment depends on the position of the walk, and visits to the boundary can reduce the accuracy of a window of raw increments. A decoder that weights each increment by its starting position is governed by an information clock, which advances at each step by the signal-to-noise ratio of that step (Proposition  5.2 ). For ± 1 \pm 1 steps and holding boundaries, every step has the same signal-to-noise ratio as in the interior, because a blocked step is observed as a zero increment. Under bouncing boundaries the steps at a boundary carry none. 
+
+ Section  6 checks the results against exact computation and simulation. Proofs and additional experiments are in the appendices. 
+
+ 1.2. Related work 
+
+ Filtering of hidden Markov chains. Khasminskii and Zeitouni [ 18 ] obtained the asymptotic error of the Bayes filter for rare switches and any irreducible chain (see also [ 8 ] ). Their upper bound uses simple filters that sum log-likelihood ratios over windows of length of order log ⁡ ( 1 / ε ) / KL \log(1/\varepsilon)/\mathrm{KL} and need the emission laws but not the transition rates. We quantify what is lost by using only the regime means. Adaptive social learning, in which agents discount past log-likelihoods geometrically, attains the order ε ​ log ⁡ ( 1 / ε ) \varepsilon\log(1/\varepsilon) of the Bayes error under rare transitions [ 17 ] . For a single agent, two symmetric regimes and Gaussian noise with common variance it reduces to exponential weights, and Proposition  3.4 gives its constant for adaptation times of order at most the mean sojourn, which include those used there. This constant exceeds that of the Bayes filter by a factor 2 ​ log ⁡ 2 2\log 2 . For two hidden states, Abraham, Gassiat and Naulet [ 1 ] prove matching minimax bounds for parameter estimation, and Gassiat, Kaddouri and Naulet [ 15 ] relate the risk of clustering the hidden states to the Bayes risk of classifying them. Both concern the unsupervised problem, in which the emission laws are unknown. Here the regime means are given, and the object of study is the decoder. 
+
+ Window methods. Moving averages and weighted sums are classical tools for detecting a change in quality control [ 20 , 5 ] , with detection delay and false alarms as criteria. In the Window-Limited CUSUM of Xie, Moustakides and Xie [ 29 ] , a sliding window estimates the unknown post-change parameter inside a test for a single change, and its length is chosen for first-order optimality as the average run length tends to infinity. Moving sums also estimate multiple change points, including random ones generated by hidden Markov and regime-switching models [ 12 ] and switches in the drift of multivariate processes [ 19 ] . The bandwidth balances detection power against resolution for change points with a minimum spacing, and the criteria are consistency and localization. Schwier, Brooks and Griffin [ 27 ] bound the window needed to distinguish switching Markov models, trading the false positives of short windows against the delay of long ones. In non-stationary bandits, sliding windows and discounting are tuned to the number of changes [ 14 ] , and Boot and Pick [ 6 ] weight observations optimally for forecasting under Markov switching. In this paper the regime means are known and switches recur, the window is the decoder itself, and the criterion is the stationary probability of misclassifying the current regime, windows with several switches included. Under Markov switching with Gaussian noise of common variance, the continuous window rule, in units of σ 2 / Δ 2 \sigma^{2}/\Delta^{2} , is determined by κ \kappa . Sheikh and Bhat [ 28 ] detect a predictive regime from a rolling window, with a bound that counts every switch in the window and a window length logarithmic in the switching frequency. Under the assumptions of Theorem  3.2 , the switching term is half as large, and the optimal window and its asymptotic constant are explicit. 
+
+ Decision-making under hidden regimes. Regime recovery is a component of decision-making in hidden-mode Markov decision processes [ 9 ] , regime-switching bandits [ 31 ] and portfolio trading under regime switching [ 10 ] . 
+
+ 2. Model and Decoders 
+
+ The latent environment is a time-homogeneous Markov chain ( E t ) t ≥ 0 (E_{t})_{t\geq 0} on ℰ := { 1 , … , K } \mathcal{E}:=\{1,\dots,K\} with transition matrix Q Q and stationary distribution π \pi . Unless stated otherwise, Q Q is irreducible and aperiodic. The regime E t E_{t} governs the law of a real observation Y t Y_{t} . In the motivating example, the MMRW, the observations are the increments 
+
+ Y t := X t − X t − 1 Y_{t}:=X_{t}-X_{t-1} 
+
+ of a walk ( X t ) t ≥ 0 (X_{t})_{t\geq 0} on the lattice 𝒮 := { 0 , 1 , … , M } \mathcal{S}:=\{0,1,\dots,M\} with reflecting boundaries, in which the regime E t E_{t} selects the kernel of the step from X t − 1 X_{t-1} to X t X_{t} . The joint process ( X t , E t ) (X_{t},E_{t}) is then a finite-state Markov chain on 𝒮 × ℰ \mathcal{S}\times\mathcal{E} , ergodic under mild conditions [ 24 ] . Sections  3 and  4 use only the structure below and apply to any regime-switching process of this form, and Section  5 returns to the walk. 
+
+ 2.1. Regime-conditioned observations 
+
+ Each regime i i has a mean μ i ∈ ℝ \mu_{i}\in\mathbb{R} , and 
+
+ (1) 
+
+ Y t = μ E t + ξ t . Y_{t}=\mu_{E_{t}}+\xi_{t}. 
+
+ Assumption 2.1 (Autonomous regimes and sub-Gaussian residuals) . 
+
+ (i) 
+
+ The environment is autonomous: for every t ≥ 0 t\geq 0 and j ∈ ℰ j\in\mathcal{E} ,
+ ℙ ⁡ ( E t + 1 = j ∣ E 0 , … , E t , Y 1 , … , Y t ) = Q E t ​ j \mathbb{P}(E_{t+1}=j\mid E_{0},\ldots,E_{t},Y_{1},\ldots,Y_{t})=Q_{E_{t}j} . 
+
+ (ii) 
+
+ With ℋ t := σ ⁡ ( E 1 , … , E t , Y 1 , … , Y t − 1 ) \mathcal{H}_{t}:=\sigma(E_{1},\ldots,E_{t},Y_{1},\ldots,Y_{t-1}) , for every t ≥ 1 t\geq 1 and λ ∈ ℝ \lambda\in\mathbb{R} , 
+
+ 𝔼 [ ξ t ∣ ℋ t ] = 0 , 𝔼 [ e λ ​ ξ t ∣ ℋ t ] ≤ exp ( σ 2 ​ λ 2 2 ) a.s. \mathbb{E}[\xi_{t}\mid\mathcal{H}_{t}]=0,\qquad\mathbb{E}\!\left[e^{\lambda\xi_{t}}\mid\mathcal{H}_{t}\right]\leq\exp\!\left(\frac{\sigma^{2}\lambda^{2}}{2}\right)\quad\text{a.s.} 
+
+ Part (ii) makes ( ξ t ) (\xi_{t}) a conditionally σ 2 \sigma^{2} -sub-Gaussian martingale-difference sequence, so the residuals may depend on past observations and on the regime path so far. It holds when the residuals are independent given the regimes with a σ 2 \sigma^{2} -sub-Gaussian law depending only on the current regime, as in the observation models of Section  6 . The separation between regimes is 
+
+ (2) 
+
+ Δ := min i ≠ j ⁡ | μ i − μ j | > 0 . \Delta:=\min_{i\neq j}|\mu_{i}-\mu_{j}|>0. 
+
+ 2.2. Persistence and switches per resolution time 
+
+ Local persistence is measured by p min := min i ⁡ Q i ​ i p_{\min}:=\min_{i}Q_{ii} and, in stationarity, by the switch rate 
+
+ (3) 
+
+ s ¯ := ℙ π ​ ( E t + 1 ≠ E t ) = ∑ i ∈ ℰ π i ​ ( 1 − Q i ​ i ) . \bar{s}:=\mathbb{P}_{\pi}(E_{t+1}\neq E_{t})=\sum_{i\in\mathcal{E}}\pi_{i}(1-Q_{ii}). 
+
+ A stationary chain is regarded as defined for all t ∈ ℤ t\in\mathbb{Z} , which is possible by Kolmogorov’s extension theorem. This matters only for events that reach before time 0 0 , such as the age of the current regime exceeding t t . 
+
+ An average of m m residuals is sub-Gaussian with variance proxy σ 2 / m \sigma^{2}/m , so its standard deviation is at most σ / m \sigma/\sqrt{m} , which equals the separation Δ \Delta when m = σ 2 / Δ 2 m=\sigma^{2}/\Delta^{2} . We call σ 2 / Δ 2 \sigma^{2}/\Delta^{2} the resolution time and 
+
+ (4) 
+
+ κ := s ¯ ​ σ 2 Δ 2 \kappa:=\bar{s}\,\frac{\sigma^{2}}{\Delta^{2}} 
+
+ the expected number of switches per resolution time. 
+
+ 2.3. Window decoders 
+
+ Given a window length m ≥ 1 m\geq 1 , the window average and the nearest-mean decoder are 
+
+ (5) 
+
+ Y ¯ t , m := 1 m ​ ∑ s = t − m + 1 t Y s , E ^ t ∈ arg ⁡ min i ∈ ℰ ​ | Y ¯ t , m − μ i | , \bar{Y}_{t,m}:=\frac{1}{m}\sum_{s=t-m+1}^{t}Y_{s},\qquad\widehat{E}_{t}\in\arg\min_{i\in\mathcal{E}}|\bar{Y}_{t,m}-\mu_{i}|, 
+
+ with ties broken at random. For two regimes, labelled so that μ 1 < μ 2 \mu_{1}<\mu_{2} , we also use general linear statistics. Let 𝒯 \mathcal{T} be a finite set of times, w = ( w s ) s ∈ 𝒯 w=(w_{s})_{s\in\mathcal{T}} nonnegative weights with ∑ s w s = 1 \sum_{s}w_{s}=1 , and θ := ( μ 1 + μ 2 ) / 2 \theta:=(\mu_{1}+\mu_{2})/2 . The linear decoder with weights w w is 
+
+ (6) 
+
+ S t := ∑ s ∈ 𝒯 w s ​ Y s , E ^ t := { 2 , S t > θ , 1 , S t < θ , S_{t}:=\sum_{s\in\mathcal{T}}w_{s}Y_{s},\qquad\widehat{E}_{t}:=\begin{cases}2,&S_{t}>\theta,\\
+1,&S_{t}<\theta,\end{cases} 
+
+ with ties broken by a fair coin. It contains the trailing uniform window 𝒯 = { t − m + 1 , … , t } \mathcal{T}=\{t-m+1,\ldots,t\} , w s = 1 / m w_{s}=1/m , which is ( 5 ) for two regimes, exponential weights w t − j ∝ β j w_{t-j}\propto\beta^{j} , and, offline, the centred window 𝒯 = { t − h , … , t + h } \mathcal{T}=\{t-h,\ldots,t+h\} . 
+
+ The event that the window contains no switch is 
+
+ (7) 
+
+ NoSwitch t , m := { E t − m + 1 = ⋯ = E t } . \mathrm{NoSwitch}_{t,m}:=\{E_{t-m+1}=\cdots=E_{t}\}. 
+
+ Remark 2.2 (Known regime means) . 
+
+ Sections  3 – 5 treat μ \mu (and, for window design, σ \sigma and the switching probabilities) as known, which isolates the recovery mechanism. Section  3.3 shows that errors in the estimated switch rate cost the window rule little. How much of one trajectory is needed to estimate these quantities is a separate question, which we do not treat here. 
+
+ Table  1 lists the assumptions of each result. 
+
+ Table 1. Assumptions of the main results. Conditionally independent : given the regime path, the observations are independent with Y s ∼ F E s Y_{s}\sim F_{E_{s}} . Rare switches : the switching probabilities tend to zero with fixed ratios. 
+
+ Result 
+ Switching 
+ Observations 
+ Validity 
+
+ Proposition  3.1 
+ Markov 
+ sub-Gaussian residuals (Assumption  2.1 ) 
+ every m m 
+
+ Theorem  3.2 (i) 
+ stationary, two regimes 
+ conditionally independent, ordered 
+ every m m 
+
+ Theorem  3.2 (ii) 
+ Markov, two regimes 
+ conditionally independent, unordered 
+ every m m 
+
+ Corollary  3.3 (iii) 
+ Markov, two regimes 
+ as above, exponential moments 
+ rare switches 
+
+ Proposition  3.4 
+ symmetric Markov 
+ Assumption  2.1 , Gaussian for equality 
+ rare switches 
+
+ Proposition  3.5 
+ symmetric Markov 
+ Assumption  2.1 
+ rare switches 
+
+ Proposition  3.6 
+ symmetric Markov 
+ Assumption  2.1 
+ every m m 
+
+ Theorem  4.1 
+ stationary, Markov in (ii) 
+ conditionally independent 
+ every m m 
+
+ Proposition  4.2 
+ – 
+ finite variances, Gaussian for the expansion 
+ m → ∞ m\to\infty 
+
+ Corollary  4.3 (ii) 
+ Markov 
+ conditionally independent, exponential moments 
+ rare switches 
+
+ Propositions  5.1 ,  5.2 
+ Markov 
+ increments of the reflected walk 
+ every m m 
+
+ 3. Two Regimes: The Half-Window Law 
+
+ For two regimes, the error of a window decoder obeys a simple law that, under Markov switching, is asymptotically sharp at the optimal window. We begin with the usual bound. 
+
+ 3.1. A baseline bound 
+
+ By the Markov property, a window that starts in regime  i i contains no switch with probability Q i ​ i m − 1 ≥ p min m − 1 Q_{ii}^{\,m-1}\geq p_{\min}^{\,m-1} , so that under stationarity 
+
+ (8) 
+
+ ℙ ⁡ ( NoSwitch t , m c ) = 1 − ∑ i ∈ ℰ π i ​ Q i ​ i m − 1 , \mathbb{P}(\mathrm{NoSwitch}_{t,m}^{c})=1-\sum_{i\in\mathcal{E}}\pi_{i}Q_{ii}^{\,m-1}, 
+
+ which equals 1 − p m − 1 1-p^{m-1} for the symmetric two-state chain Q ⁡ ( p ) Q(p) . 
+
+ Proposition 3.1 (Baseline bound) . 
+
+ Under Assumption  2.1 , for every t ≥ m ≥ 1 t\geq m\geq 1 , 
+
+ (9) 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≤ 2 ​ exp ⁡ ( − m ​ Δ 2 8 ​ σ 2 ) + ℙ ⁡ ( NoSwitch t , m c ) ≤ 2 ​ exp ⁡ ( − m ​ Δ 2 8 ​ σ 2 ) + 1 − p min m − 1 . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq 2\exp\!\left(-\frac{m\Delta^{2}}{8\sigma^{2}}\right)+\mathbb{P}(\mathrm{NoSwitch}_{t,m}^{c})\leq 2\exp\!\left(-\frac{m\Delta^{2}}{8\sigma^{2}}\right)+1-p_{\min}^{\,m-1}. 
+
+ The bound holds for any number of regimes, and its proof, a Chernoff bound for the martingale of residuals, is in Appendix  A.1 . For two regimes only one tail of the residual sum leads to an error, and conditioning on the regime path as in Lemma  A.1 shows that the factor  2 2 can be dropped: 
+
+ (10) 
+
+ g 2 ​ ( m ) := exp ⁡ ( − m ​ Δ 2 8 ​ σ 2 ) + 1 − p min m − 1 . g_{2}(m):=\exp\!\left(-\frac{m\Delta^{2}}{8\sigma^{2}}\right)+1-p_{\min}^{\,m-1}. 
+
+ The first term bounds the error of a window without switches, and the second bounds the conditional error of a window that contains a switch by one. For two regimes, a switch averaged uniformly over its positions and both directions causes an error with probability one half. 
+
+ 3.2. The half-window law 
+
+ From now on in this section K = 2 K=2 , μ 1 < μ 2 \mu_{1}<\mu_{2} and θ := ( μ 1 + μ 2 ) / 2 \theta:=(\mu_{1}+\mu_{2})/2 . Write τ t := sup { k ≥ 1 : E t − k + 1 = ⋯ = E t } ∈ { 1 , 2 , … } ∪ { ∞ } \tau_{t}:=\sup\{k\geq 1:E_{t-k+1}=\cdots=E_{t}\}\in\{1,2,\ldots\}\cup\{\infty\} for the age of the current regime and Φ ¯ := 1 − Φ \bar{\Phi}:=1-\Phi for the standard normal tail. When the observations are independent given the regimes, the half-window effect holds with equality when averaged uniformly over the positions and directions of a switch, whatever the emission laws. 
+
+ Theorem 3.2 (Half-window law) . 
+
+ Let ( E t ) (E_{t}) be a stationary process on two regimes, with π i := ℙ ⁡ ( E t = i ) \pi_{i}:=\mathbb{P}(E_{t}=i) and switch rate s ¯ := ℙ ⁡ ( E t + 1 ≠ E t ) \bar{s}:=\mathbb{P}(E_{t+1}\neq E_{t}) . Suppose that, given the whole regime path, the observations are independent with Y s ∼ F E s Y_{s}\sim F_{E_{s}} , where F 1 F_{1} and F 2 F_{2} have means μ 1 < μ 2 \mu_{1}<\mu_{2} . For the trailing uniform window of length m ≤ t m\leq t , with ties broken by a fair coin, let P ( i ) ​ ( m ) P^{(i)}(m) be the error on a window that lies entirely in regime  i i , P ¯ ​ ( m ) := π 1 ​ P ( 1 ) ​ ( m ) + π 2 ​ P ( 2 ) ​ ( m ) \bar{P}(m):=\pi_{1}P^{(1)}(m)+\pi_{2}P^{(2)}(m) , and 
+
+ (11) 
+
+ A ​ ( m ) := P ¯ ​ ( m ) + s ¯ ​ m − 1 2 . A(m):=\bar{P}(m)+\bar{s}\,\frac{m-1}{2}. 
+
+ (i) 
+
+ If F 1 F_{1} is stochastically smaller than F 2 F_{2} , then ℙ ⁡ ( E ^ t ≠ E t ) ≤ A ⁡ ( m ) \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq A(m) . 
+
+ (ii) 
+
+ If ( E t ) (E_{t}) is a Markov chain with transition matrix Q Q , and λ := Q 11 + Q 22 − 1 \lambda:=Q_{11}+Q_{22}-1 , then 
+
+ (12) 
+
+ ℙ ⁡ ( E ^ t ≠ E t , E t − m + 1 ≠ E t ) = 1 2 ​ ℙ ​ ( E t − m + 1 ≠ E t ) = π 1 ​ π 2 ​ ( 1 − λ m − 1 ) , \mathbb{P}\bigl(\widehat{E}_{t}\neq E_{t},\ E_{t-m+1}\neq E_{t}\bigr)=\tfrac{1}{2}\,\mathbb{P}\bigl(E_{t-m+1}\neq E_{t}\bigr)=\pi_{1}\pi_{2}\bigl(1-\lambda^{m-1}\bigr), 
+
+ and consequently 
+
+ p min m − 1 ​ A ​ ( m ) ≤ ∑ i π i ​ Q i ​ i m − 1 ​ P ( i ) ​ ( m ) + π 1 ​ π 2 ​ ( 1 − λ m − 1 ) ≤ ℙ ⁡ ( E ^ t ≠ E t ) ≤ A ⁡ ( m ) , p_{\min}^{\,m-1}A(m)\leq\sum_{i}\pi_{i}Q_{ii}^{\,m-1}P^{(i)}(m)+\pi_{1}\pi_{2}\bigl(1-\lambda^{m-1}\bigr)\leq\mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq A(m), 
+
+ without any ordering of F 1 F_{1} and F 2 F_{2} . 
+
+ Proof. 
+
+ For 0 ≤ k ≤ m 0\leq k\leq m and i ∈ { 1 , 2 } i\in\{1,2\} , let ψ i ​ ( k ) \psi_{i}(k) be the error probability when regime  i i is current, k k of the m m observations come from regime  i i and m − k m-k from the other regime, so that ψ i ​ ( m ) = P ( i ) ​ ( m ) \psi_{i}(m)=P^{(i)}(m) . Two properties of ψ 1 \psi_{1} and ψ 2 \psi_{2} drive the proof. 
+
+ Monotonicity. Under the stochastic-ordering assumption of part (i), if regime 1 is current, the decoder errs with probability 𝔼 [ 𝟏 { S > m θ } + 1 2 𝟏 { S = m θ } ] \mathbb{E}[\mathbf{1}\{S>m\theta\}+\tfrac{1}{2}\mathbf{1}\{S=m\theta\}] , where S = ∑ s Y s S=\sum_{s}Y_{s} is stochastically increasing in the number of observations from F 2 F_{2} , and symmetrically for regime 2. Hence ψ 1 \psi_{1} and ψ 2 \psi_{2} are nonincreasing. 
+
+ Pairing. A window in which regime 1 is current with composition ( k , m − k ) (k,m-k) and a window in which regime 2 is current with composition ( m − k , k ) (m-k,k) contain the same laws, namely k k draws from F 1 F_{1} and m − k m-k from F 2 F_{2} . The sum S S has the same law in both, and the decoder errs on complementary events, so 
+
+ ψ 1 ​ ( k ) + ψ 2 ​ ( m − k ) = ℙ ⁡ ( S > m ​ θ ) + ℙ ⁡ ( S < m ​ θ ) + ℙ ⁡ ( S = m ​ θ ) = 1 , hence ∑ k = 1 m − 1 ( ψ 1 ​ ( k ) + ψ 2 ​ ( k ) ) = m − 1 . \psi_{1}(k)+\psi_{2}(m-k)=\mathbb{P}(S>m\theta)+\mathbb{P}(S<m\theta)+\mathbb{P}(S=m\theta)=1,\qquad\text{hence}\qquad\sum_{k=1}^{m-1}\bigl(\psi_{1}(k)+\psi_{2}(k)\bigr)=m-1. 
+
+ Upper bound. On { τ t ≥ m , E t = i } \{\tau_{t}\geq m,\ E_{t}=i\} the error is P ( i ) ​ ( m ) P^{(i)}(m) , and this event has probability at most π i \pi_{i} . On { τ t = k , E t = i } \{\tau_{t}=k,\ E_{t}=i\} with k < m k<m , at least k k observations come from regime  i i , so by monotonicity the conditional error is at most ψ i ​ ( k ) \psi_{i}(k) . This event requires a switch into regime  i i at time t − k + 1 t-k+1 , and by stationarity 
+
+ ℙ ⁡ ( E s − 1 = 2 , E s = 1 ) − ℙ ⁡ ( E s − 1 = 1 , E s = 2 ) = ℙ ⁡ ( E s = 1 ) − ℙ ⁡ ( E s − 1 = 1 ) = 0 , \mathbb{P}(E_{s-1}=2,\ E_{s}=1)-\mathbb{P}(E_{s-1}=1,\ E_{s}=2)=\mathbb{P}(E_{s}=1)-\mathbb{P}(E_{s-1}=1)=0, 
+
+ so a switch into either regime has probability s ¯ / 2 \bar{s}/2 at any time. Hence 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≤ ∑ i π i ​ P ( i ) ​ ( m ) + s ¯ 2 ​ ∑ k = 1 m − 1 ( ψ 1 ​ ( k ) + ψ 2 ​ ( k ) ) = A ⁡ ( m ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq\sum_{i}\pi_{i}P^{(i)}(m)+\frac{\bar{s}}{2}\sum_{k=1}^{m-1}\bigl(\psi_{1}(k)+\psi_{2}(k)\bigr)=A(m). 
+
+ Lower bound. A stationary two-state Markov chain is reversible, since π 1 ​ Q 12 = π 2 ​ Q 21 \pi_{1}Q_{12}=\pi_{2}Q_{21} . The observations are independent given the regime path, with laws that depend only on the current regime, so the window ( ( E s , Y s ) ) t − m < s ≤ t ((E_{s},Y_{s}))_{t-m<s\leq t} has the same law as its time reversal. The reversal preserves S S , and hence the decision, and exchanges E t − m + 1 E_{t-m+1} and E t E_{t} . Therefore 
+
+ ℙ ⁡ ( E ^ t ≠ E t , E t − m + 1 ≠ E t ) = ℙ ⁡ ( E ^ t ≠ E t − m + 1 , E t − m + 1 ≠ E t ) . \mathbb{P}\bigl(\widehat{E}_{t}\neq E_{t},\ E_{t-m+1}\neq E_{t}\bigr)=\mathbb{P}\bigl(\widehat{E}_{t}\neq E_{t-m+1},\ E_{t-m+1}\neq E_{t}\bigr). 
+
+ On { E t − m + 1 ≠ E t } \{E_{t-m+1}\neq E_{t}\} exactly one of the two events occurs, so both probabilities equal 1 2 ​ ℙ ​ ( E t − m + 1 ≠ E t ) = π 1 ​ ( Q m − 1 ) 12 = π 1 ​ π 2 ​ ( 1 − λ m − 1 ) \tfrac{1}{2}\mathbb{P}(E_{t-m+1}\neq E_{t})=\pi_{1}(Q^{m-1})_{12}=\pi_{1}\pi_{2}(1-\lambda^{m-1}) , which is ( 12 ). The window lies entirely in regime  i i with probability π i ​ Q i ​ i m − 1 \pi_{i}Q_{ii}^{m-1} , and its error is then P ( i ) ​ ( m ) P^{(i)}(m) , which gives the first inequality. For the second, the events 𝒜 k , i := { E t = i , τ t = k , E t − m + 1 = ⋯ = E t − k } \mathcal{A}_{k,i}:=\{E_{t}=i,\ \tau_{t}=k,\ E_{t-m+1}=\cdots=E_{t-k}\} , 1 ≤ k ≤ m − 1 1\leq k\leq m-1 , on which the window contains exactly one switch, are disjoint subsets of { E t − m + 1 ≠ E t } \{E_{t-m+1}\neq E_{t}\} , and with j ≠ i j\neq i 
+
+ ℙ ⁡ ( 𝒜 k , i ) = π j ​ Q j ​ j m − k − 1 ​ Q j ​ i ​ Q i ​ i k − 1 ≥ s ¯ 2 ​ p min m − 2 . \mathbb{P}(\mathcal{A}_{k,i})=\pi_{j}Q_{jj}^{m-k-1}Q_{ji}Q_{ii}^{k-1}\geq\frac{\bar{s}}{2}\,p_{\min}^{m-2}. 
+
+ Hence π 1 ​ π 2 ​ ( 1 − λ m − 1 ) ≥ 1 2 ​ ∑ k , i ℙ ⁡ ( 𝒜 k , i ) ≥ s ¯ 2 ​ ( m − 1 ) ​ p min m − 2 \pi_{1}\pi_{2}(1-\lambda^{m-1})\geq\tfrac{1}{2}\sum_{k,i}\mathbb{P}(\mathcal{A}_{k,i})\geq\tfrac{\bar{s}}{2}(m-1)p_{\min}^{m-2} , and π i ​ Q i ​ i m − 1 ≥ π i ​ p min m − 1 \pi_{i}Q_{ii}^{m-1}\geq\pi_{i}p_{\min}^{m-1} . 
+
+ Upper bound under Markov switching. Let N N be the number of switches in the window, so that E t − m + 1 ≠ E t E_{t-m+1}\neq E_{t} if and only if N N is odd, and 𝔼 ​ N = s ¯ ​ ( m − 1 ) \mathbb{E}N=\bar{s}(m-1) . Windows without switches contribute ∑ i π i ​ Q i ​ i m − 1 ​ P ( i ) ​ ( m ) ≤ P ¯ ​ ( m ) \sum_{i}\pi_{i}Q_{ii}^{\,m-1}P^{(i)}(m)\leq\bar{P}(m) . An error together with an odd number of switches has probability 1 2 ​ ℙ ​ ( N ​  odd ) \tfrac{1}{2}\mathbb{P}(N\text{ odd}) by ( 12 ), and an error together with a positive even number has probability at most ℙ ⁡ ( N ≥ 2 , N ​  even ) \mathbb{P}(N\geq 2,\ N\text{ even}) . Since N ≥ 1 N\geq 1 when N N is odd and N ≥ 2 N\geq 2 when N N is positive and even, 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≤ P ¯ ​ ( m ) + 1 2 ​ ℙ ​ ( N ​  odd ) + ℙ ⁡ ( N ≥ 2 , N ​  even ) ≤ P ¯ ​ ( m ) + 1 2 ​ 𝔼 ​ N = A ⁡ ( m ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq\bar{P}(m)+\tfrac{1}{2}\mathbb{P}(N\text{ odd})+\mathbb{P}(N\geq 2,\ N\text{ even})\leq\bar{P}(m)+\tfrac{1}{2}\mathbb{E}N=A(m). 
+
+ This uses neither monotonicity nor the pairing.
+∎ 
+
+ The law needs neither symmetric switching nor mirror-image noise. Under Markov switching it needs no ordering of the emission laws either, and part (i) needs no Markov property and holds for regimes whose sojourns are not geometric, such as bull and bear markets whose ending probabilities depend on their age [ 22 ] , which a hidden Markov filter misspecifies (Experiment I). Gaussian residuals with a common variance and ± 1 \pm 1 observations, for which P ( i ) ​ ( m ) P^{(i)}(m) is a binomial tail, satisfy the assumptions. The factor p min m − 1 ≥ 1 − ( 1 − p min ) ​ ( m − 1 ) p_{\min}^{m-1}\geq 1-(1-p_{\min})(m-1) is close to one near the optimum, because optimal windows are much shorter than a typical sojourn, and tends to one there as switches become rare, so A A is asymptotically exact at the optimum. 
+
+ The proof of (ii) uses only that reversing the window leaves the decision unchanged, so ( 12 ) holds for every such decoder, for example any function of the empirical distribution of the window. Given that the oldest and current regimes differ, such a statistic carries no information about which of the two is current. Part (ii) does not use the stochastic order, and part (i) uses it only to show that ψ 1 \psi_{1} and ψ 2 \psi_{2} are nonincreasing. Monotonicity also holds for Gaussian residuals with unequal standard deviations σ 1 ≠ σ 2 \sigma_{1}\neq\sigma_{2} , which are not ordered (Appendix  A.1 ), so the law holds with P ( i ) ​ ( m ) = Φ ¯ ​ ( m ​ Δ / ( 2 ​ σ i ) ) P^{(i)}(m)=\bar{\Phi}(\sqrt{m}\,\Delta/(2\sigma_{i})) . Away from the optimum the two sides of the law separate. The bound A A treats a window with several switches as if its last switch were the only one, while the lower bound of (ii) tends to π 1 ​ π 2 \pi_{1}\pi_{2} for long windows. For the symmetric chain, Corollary  A.4 gives bounds that remain informative at every window length (shaded band in Figure  1 ). 
+
+ 5 5 10 10 15 15 20 20 25 25 30 30 35 35 40 40 45 45 50 50 55 55 60 60 0 0 0.2 0.2 0.4 0.4 0.6 0.6 Window length m m Error probability bounds of Corollary  A.4 g 2 ​ ( m ) g_{2}(m) , Proposition  3.1 A ⁡ ( m ) A(m) , Theorem  3.2 exact error 
+ Figure 1 . Gaussian residuals, Δ = σ = 1 \Delta=\sigma=1 , p = 0.99 p=0.99 ( κ = 0.01 \kappa=0.01 ). The law A ⁡ ( m ) A(m) is minimized at m A = 14 m_{A}=14 (filled marker), the optimal window, and g 2 g_{2} at m = 22 m=22 . 
+
+ 3.3. The optimal window 
+
+ Corollary 3.3 (Window rule and sharp asymptotics) . 
+
+ Under the assumptions of Theorem  3.2 (ii), let P ⋆ := inf m ≥ 1 ℙ ⁡ ( E ^ t ≠ E t ) P^{\star}:=\inf_{m\geq 1}\mathbb{P}(\widehat{E}_{t}\neq E_{t}) , and let m A m_{A} minimize A A , which exists because A ⁡ ( m ) → ∞ A(m)\to\infty when s ¯ > 0 \bar{s}>0 . 
+
+ (i) 
+
+ The window m A m_{A} is near-optimal: if p min > 0 p_{\min}>0 , its error is at most p min − ( m − 1 ) p_{\min}^{-(m-1)} times the error of the window of length m m , for every m ≥ 1 m\geq 1 . In particular, if the infimum P ⋆ P^{\star} is attained at m ⋆ m^{\star} , the error of m A m_{A} is at most P ⋆ / p min m ⋆ − 1 P^{\star}/p_{\min}^{\,m^{\star}-1} . 
+
+ (ii) 
+
+ For Gaussian residuals with common variance σ 2 \sigma^{2} , the minimizer over real m > 0 m>0 of Φ ¯ ​ ( m ​ Δ / ( 2 ​ σ ) ) + s ¯ ​ m / 2 \bar{\Phi}(\sqrt{m}\,\Delta/(2\sigma))+\bar{s}\,m/2 is 
+
+ (13) 
+
+ m κ = 4 ​ σ 2 Δ 2 ​ z κ 2 , φ ⁡ ( z κ ) z κ = 4 ​ κ , m_{\kappa}=\frac{4\sigma^{2}}{\Delta^{2}}\,z_{\kappa}^{2},\qquad\frac{\varphi(z_{\kappa})}{z_{\kappa}}=4\kappa, 
+
+ with φ \varphi the standard normal density and κ = s ¯ ​ σ 2 / Δ 2 \kappa=\bar{s}\sigma^{2}/\Delta^{2} . 
+
+ (iii) 
+
+ Let 
+
+ I 1 := sup λ ≥ 0 { λ ​ θ − log ⁡ 𝔼 F 1 ​ e λ ​ Y } , I 2 := sup λ ≥ 0 { − λ ​ θ − log ⁡ 𝔼 F 2 ​ e − λ ​ Y } I_{1}:=\sup_{\lambda\geq 0}\bigl\{\lambda\theta-\log\mathbb{E}_{F_{1}}e^{\lambda Y}\bigr\},\qquad I_{2}:=\sup_{\lambda\geq 0}\bigl\{-\lambda\theta-\log\mathbb{E}_{F_{2}}e^{-\lambda Y}\bigr\} 
+
+ be the Chernoff exponents of P ( 1 ) P^{(1)} and P ( 2 ) P^{(2)} , and I := min ⁡ { I 1 , I 2 } I:=\min\{I_{1},I_{2}\} . Assume that F 1 F_{1} and F 2 F_{2} have finite exponential moments near zero and that θ \theta lies in the interior of the convex hull of the support of each, so that 0 < I < ∞ 0<I<\infty . Let the switching probabilities tend to zero with a fixed ratio and fixed emission laws. Then, for small enough switching probabilities, the infimum P ⋆ P^{\star} is attained at some m ⋆ m^{\star} , and 
+
+ P ⋆ = s ¯ ​ log ⁡ ( 1 / s ¯ ) 2 ​ I ​ ( 1 + o ⁡ ( 1 ) ) , m ⋆ , m A = log ⁡ ( 1 / s ¯ ) I ​ ( 1 + o ⁡ ( 1 ) ) . P^{\star}=\frac{\bar{s}\log(1/\bar{s})}{2I}\,(1+o(1)),\qquad m^{\star},\ m_{A}=\frac{\log(1/\bar{s})}{I}\,(1+o(1)). 
+
+ For Gaussian residuals with common variance, I = Δ 2 / ( 8 ​ σ 2 ) I=\Delta^{2}/(8\sigma^{2}) , so P ⋆ = 4 ​ κ ​ log ⁡ ( 1 / κ ) ​ ( 1 + o ⁡ ( 1 ) ) P^{\star}=4\kappa\log(1/\kappa)(1+o(1)) and m ⋆ , m A , m κ = ( 8 ​ σ 2 / Δ 2 ) ​ log ⁡ ( 1 / κ ) ​ ( 1 + o ⁡ ( 1 ) ) m^{\star},m_{A},m_{\kappa}=(8\sigma^{2}/\Delta^{2})\log(1/\kappa)(1+o(1)) . 
+
+ Measured in resolution times, the rule ( 13 ) depends only on κ \kappa , which explains the collapse of the optimal windows and errors in Figure  2 . Part (iii) is proved in Appendix  A.1 . Windows much longer than a sojourn are not optimal when switches are rare, since by Theorem  3.2 (ii) their error is at least π 1 ​ π 2 ​ ( 1 − λ m − 1 ) \pi_{1}\pi_{2}(1-\lambda^{m-1}) . Windows of length O ⁡ ( 1 / s ¯ ) O(1/\bar{s}) are compared by bounding their errors from below at once (Lemma  A.5 ). 
+
+ Choosing the window from data. The rule needs p p , Δ \Delta and σ \sigma , which in practice are estimated from a training trajectory with known regimes, as in [ 24 ] . Assume that the training trajectory visits both regimes and contains at least one switch. Estimating p p by p ^ := 1 − N / ( T − 1 ) \widehat{p}:=1-N/(T-1) , where N N is the number of switches in the training trajectory, and μ i \mu_{i} , σ \sigma by regime-wise sample means and the pooled residual standard deviation, gives the plug-in rule 
+
+ (14) 
+
+ m ^ := arg ⁡ min m ​ { Φ ¯ ​ ( m ​ ( μ ^ 2 − μ ^ 1 ) / ( 2 ​ σ ^ ) ) + ( 1 − p ^ ) ​ m − 1 2 } . \widehat{m}:=\arg\min_{m}\Bigl\{\bar{\Phi}\bigl(\sqrt{m}\,(\widehat{\mu}_{2}-\widehat{\mu}_{1})/(2\widehat{\sigma})\bigr)+(1-\widehat{p})\,\frac{m-1}{2}\Bigr\}. 
+
+ For the symmetric chain N N is binomial, so the relative error of 1 − p ^ 1-\widehat{p} is of order N − 1 / 2 N^{-1/2} as the expected number of switches T ​ s ¯ T\bar{s} grows, so its accuracy is set by the number of switches rather than by the trajectory length. The error curve is flat near its minimum, so a misestimated κ \kappa costs little. In Experiment I, using κ / 2 \kappa/2 or 2 ​ κ 2\kappa in the rule ( 13 ) raises the error by at most 10 % 10\% and 24 % 24\% when κ ≤ 0.03 \kappa\leq 0.03 . Underestimating κ \kappa lengthens the window and is the safer error. 
+
+ 3.4. Comparison with the Bayes filter 
+
+ As the switching probabilities tend to zero with a fixed ratio, the error of the Bayes filter is 
+
+ (15) 
+
+ P Bayes = s ¯ 2 ​ ( 1 KL ( F 2 ∥ F 1 ) + 1 KL ( F 1 ∥ F 2 ) ) ​ log ⁡ ( 1 / s ¯ ) ​ ( 1 + o ⁡ ( 1 ) ) , P_{\mathrm{Bayes}}=\frac{\bar{s}}{2}\Bigl(\frac{1}{\mathrm{KL}(F_{2}\,\|\,F_{1})}+\frac{1}{\mathrm{KL}(F_{1}\,\|\,F_{2})}\Bigr)\log(1/\bar{s})\,(1+o(1)), 
+
+ by the two-state case of Theorem 1 of Khasminskii and Zeitouni [ 18 ] , for mutually absolutely continuous emission laws whose log-likelihood ratio has a finite moment of order larger than two. Comparing with Corollary  3.3 (iii), the optimal uniform window loses the factor 
+
+ (16) 
+
+ P ⋆ P Bayes ⟶ 1 I ( 1 / KL ( F 2 ∥ F 1 ) + 1 / KL ( F 1 ∥ F 2 ) ) , \frac{P^{\star}}{P_{\mathrm{Bayes}}}\;\longrightarrow\;\frac{1}{I\,\bigl(1/\mathrm{KL}(F_{2}\,\|\,F_{1})+1/\mathrm{KL}(F_{1}\,\|\,F_{2})\bigr)}, 
+
+ which is at least one because the filter is optimal, and equals KL / ( 2 ​ I ) \mathrm{KL}/(2I) for mirror-image laws. For Gaussian residuals with common variance KL = Δ 2 / ( 2 ​ σ 2 ) \mathrm{KL}=\Delta^{2}/(2\sigma^{2}) and I = Δ 2 / ( 8 ​ σ 2 ) I=\Delta^{2}/(8\sigma^{2}) , so P Bayes = 2 ​ κ ​ log ⁡ ( 1 / κ ) ​ ( 1 + o ⁡ ( 1 ) ) P_{\mathrm{Bayes}}=2\kappa\log(1/\kappa)(1+o(1)) and uniform windows lose a factor two asymptotically. For ± 1 \pm 1 observations with mirror-image means ∓ Δ / 2 \mp\Delta/2 and q := ( 1 − Δ / 2 ) / 2 q:=(1-\Delta/2)/2 the factor is 
+
+ ( 1 − 2 ​ q ) ​ log ⁡ 1 − q q log ⁡ 1 4 ​ q ​ ( 1 − q ) , \frac{(1-2q)\log\frac{1-q}{q}}{\log\frac{1}{4q(1-q)}}, 
+
+ which is close to two for small Δ \Delta ( 1.94 1.94 at Δ = 0.8 \Delta=0.8 ) and decreases to one as Δ → 2 \Delta\to 2 . For Gaussian residuals the factor two comes from the shape of the window, as the next proposition shows. 
+
+ Proposition 3.4 (Window shape) . 
+
+ Let g : [ 0 , ∞ ) → [ 0 , ∞ ) g:[0,\infty)\to[0,\infty) be nonincreasing with ∫ g = 1 \int g=1 . Let u g u_{g} satisfy ∫ 0 u g g = 1 / 2 \int_{0}^{u_{g}}g=1/2 , and set 
+
+ c g := u g ​ ∫ 0 ∞ g 2 . c_{g}:=u_{g}\int_{0}^{\infty}g^{2}. 
+
+ For L ≥ 1 L\geq 1 , let P L := lim sup t → ∞ ℙ ⁡ ( E ^ t ≠ E t ) P_{L}:=\limsup_{t\to\infty}\mathbb{P}(\widehat{E}_{t}\neq E_{t}) be the error of the decoder with trailing weights w t − j ∝ g ⁡ ( j / L ) w_{t-j}\propto g(j/L) , 0 ≤ j < t 0\leq j<t , on the stationary symmetric chain under Assumption  2.1 . As p → 1 p\to 1 with Δ / σ \Delta/\sigma fixed, 
+
+ inf L ≥ 1 P L ≤ 8 ​ c g ​ κ ​ log ⁡ ( 1 / κ ) ​ ( 1 + o ⁡ ( 1 ) ) , \inf_{L\geq 1}P_{L}\leq 8c_{g}\,\kappa\log(1/\kappa)\,(1+o(1)), 
+
+ and for independent N ⁡ ( 0 , σ 2 ) N(0,\sigma^{2}) residuals the infimum over 1 ≤ L ≤ C / ( 1 − p ) 1\leq L\leq C/(1-p) , for any fixed C C , equals 8 ​ c g ​ κ ​ log ⁡ ( 1 / κ ) ​ ( 1 + o ⁡ ( 1 ) ) 8c_{g}\,\kappa\log(1/\kappa)\,(1+o(1)) . Moreover c g ≥ 1 / 4 c_{g}\geq 1/4 for every g g , uniform windows ( g = 𝟏 [ 0 , 1 ) g=\mathbf{1}_{[0,1)} ) have c g = 1 / 2 c_{g}=1/2 , and exponential weights ( g ⁡ ( u ) = e − u g(u)=e^{-u} ) have c g = 1 2 ​ log ⁡ 2 c_{g}=\tfrac{1}{2}\log 2 . 
+
+ The constant 8 ​ c g 8c_{g} is 4 4 for uniform windows and 4 ​ log ⁡ 2 4\log 2 for exponential weights, against 2 2 for the Bayes filter ( 15 ). Uniform windows therefore lose a factor 2 2 . Exponential weights lose at most a factor 2 ​ log ⁡ 2 ≈ 1.39 2\log 2\approx 1.39 , and exactly this factor among scales L L of order at most 1 / ( 1 − p ) 1/(1-p) , the mean sojourn time. Longer scales are not excluded by the proof, although we expect them to be worse. A switch is detected once the recent part of the window carries half of the weight, which takes u g ​ L u_{g}L steps, while the noise is controlled by ‖ w ‖ 2 ≈ v g / L \|w\|^{2}\approx v_{g}/L with v g := ∫ g 2 v_{g}:=\int g^{2} . Under uniform weights the older half of the window adds noise without helping to detect the switch, and exponential weights reduce this loss. The bound c g ≥ 1 / 4 c_{g}\geq 1/4 , from the Cauchy–Schwarz inequality, matches the Bayes rate but is attained by no fixed shape, since equality would require g g to vanish beyond u g u_{g} . The proposition holds for each fixed g g , and its o ⁡ ( 1 ) o(1) term depends on g g . Approaching 1 / 4 1/4 requires a shape that changes with κ \kappa . At practical κ \kappa the differences are smaller than the limits (Experiment I). 
+
+ Allowing the shape to depend on κ \kappa attains the Bayes rate in the limit. A recent block detects a switch once it carries half of the weight, and an older block spread thinly over a longer stretch adds little noise. The length of the older block balances that noise against the slowly growing margin after a switch. 
+
+ Proposition 3.5 (Two-block windows) . 
+
+ For the stationary symmetric chain under Assumption  2.1 , let ℓ := log ⁡ ( 1 / κ ) \ell:=\log(1/\kappa) , r := ( 4 ​ ℓ / π ) 1 / 4 r:=(4\ell/\pi)^{1/4} with π = 3.14 ​ … \pi=3.14\ldots , a := ⌈ 2 ​ ( 1 + 1 / r ) ​ ℓ ​ σ 2 / Δ 2 ⌉ a:=\lceil 2(1+1/r)\,\ell\,\sigma^{2}/\Delta^{2}\rceil and b := ⌈ r ​ a ⌉ b:=\lceil ra\rceil , and give the weight 1 / ( 2 ​ a ) 1/(2a) to each of the a a most recent observations and 1 / ( 2 ​ b ) 1/(2b) to each of the b b before them. For t ≥ a + b t\geq a+b , as p → 1 p\to 1 with Δ / σ \Delta/\sigma fixed, 
+
+ ℙ ( E ^ t ≠ E t ) ≤ 2 κ log ( 1 / κ ) ( 1 + 2 ( π 4 ​ log ⁡ ( 1 / κ ) ) 1 / 4 + O ( ( log ( 1 / κ ) ) − 1 / 2 ) ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq 2\kappa\log(1/\kappa)\Bigl(1+2\Bigl(\frac{\pi}{4\log(1/\kappa)}\Bigr)^{1/4}+O\bigl((\log(1/\kappa))^{-1/2}\bigr)\Bigr). 
+
+ For independent N ⁡ ( 0 , σ 2 ) N(0,\sigma^{2}) residuals this is the Bayes rate ( 15 ) to first order. 
+
+ The bound exceeds the leading term 2 ​ κ ​ log ⁡ ( 1 / κ ) 2\kappa\log(1/\kappa) of the Bayes error by a relative amount of order ( log ( 1 / κ ) ) − 1 / 4 (\log(1/\kappa))^{-1/4} . Since ( 15 ) gives the Bayes error only to first order, this is not a rate relative to the Bayes error itself, and it decays slowly, so the proposition describes the limit rather than practical switching rates. The proof in Appendix  A.1 also gives an explicit bound for every κ ∈ ( 0 , 1 ) \kappa\in(0,1) . 
+
+ When the decision can wait, the window can be centred on t t . A switch then causes an error only if it falls near the centre, and the switching cost drops from order m m to order m \sqrt{m} . 
+
+ Proposition 3.6 (Centred windows) . 
+
+ For the stationary symmetric chain under Assumption  2.1 and the centred uniform window { t − h , … , t + h } \{t-h,\ldots,t+h\} , m = 2 ​ h + 1 m=2h+1 , t > h t>h , 
+
+ ℙ ( E ^ t ≠ E t ) ≤ e − m Δ 2 / ( 8 σ 2 ) + 2 ( 1 − p ) ( 1 + σ Δ π ​ m 2 ) + ( 1 − p ) 2 ​ ( m − 1 ) 2 2 . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq e^{-m\Delta^{2}/(8\sigma^{2})}+2(1-p)\left(1+\frac{\sigma}{\Delta}\sqrt{\frac{\pi m}{2}}\right)+\frac{(1-p)^{2}(m-1)^{2}}{2}. 
+
+ With m m the smallest odd integer at least ( 8 ​ σ 2 / Δ 2 ) ​ log ⁡ ( 1 / κ ) (8\sigma^{2}/\Delta^{2})\log(1/\kappa) , the right-hand side is 4 ​ π ​ κ ​ log ⁡ ( 1 / κ ) ​ ( 1 + o ⁡ ( 1 ) ) 4\sqrt{\pi}\,\kappa\sqrt{\log(1/\kappa)}\,(1+o(1)) as p → 1 p\to 1 . 
+
+ Propositions  3.4 – 3.6 are proved in Appendix  A.1 . 
+
+ Remark 3.7 (Regret) . 
+
+ Window decoders are often used to act, as in moving-average trading rules. Suppose an agent chooses one of two actions from Y 1 , … , Y t − 1 Y_{1},\ldots,Y_{t-1} , action  i i is optimal in regime  i i , and the other action costs one unit more, as when holding an asset long or short whose price is an MMRW with drifts ∓ Δ / 2 \mp\Delta/2 . The action defines a decoder E ^ t − 1 \widehat{E}_{t-1} . For the symmetric chain with p > 1 / 2 p>1/2 , E t = E t − 1 E_{t}=E_{t-1} with probability p p independently of the past observations, so the expected per-step regret against an agent who knows E t E_{t} is 
+
+ ℙ ⁡ ( E ^ t − 1 ≠ E t ) = ( 1 − p ) + ( 2 ​ p − 1 ) ​ ℙ ​ ( E ^ t − 1 ≠ E t − 1 ) . \mathbb{P}(\widehat{E}_{t-1}\neq E_{t})=(1-p)+(2p-1)\,\mathbb{P}\bigl(\widehat{E}_{t-1}\neq E_{t-1}\bigr). 
+
+ The avoidable part of the regret is therefore proportional to the decoding error, and the factors of this section apply to it. For Gaussian residuals with common variance a moving-average rule has asymptotically twice the avoidable regret of an agent who acts on the Bayes filter, and an exponentially weighted rule at most 2 ​ log ⁡ 2 2\log 2 times as much. For an asymmetric chain the regret is affine in the two kinds of error separately rather than in their sum. 
+
+ 4. More Than Two Regimes: Switch Costs 
+
+ With K K regimes, a window that contains a switch can be assigned to a third regime. As the switch moves through the window, the mean of the window average travels from the old regime mean to the new one and crosses the decision regions of the regimes in between. Theorem  4.1 extends the half-window law by assigning a cost to each switch. 
+
+ 4.1. The switch-cost law 
+
+ As in Theorem  3.2 , the observations are independent given the regime path, with Y s ∼ F E s Y_{s}\sim F_{E_{s}} , and the decoder depends on the window only through the sum of its observations, with ties broken at random, as ( 5 ) does. For i ≠ j i\neq j and 1 ≤ k ≤ m − 1 1\leq k\leq m-1 , let e j ​ i ​ ( k ) e_{ji}(k) be its error when regime  i i is current, the k k most recent observations come from regime  i i and the other m − k m-k from regime  j j , and let χ i ​ j ​ ( k ) \chi_{ij}(k) be the probability that it returns neither i i nor j j for this composition of the window. The cost of a switch from j j to i i and the rate of such switches are 
+
+ c j ​ i ​ ( m ) := 1 m − 1 ​ ∑ k = 1 m − 1 e j ​ i ​ ( k ) , s ¯ j ​ i := ℙ ⁡ ( E s − 1 = j , E s = i ) , c_{ji}(m):=\frac{1}{m-1}\sum_{k=1}^{m-1}e_{ji}(k),\qquad\bar{s}_{ji}:=\mathbb{P}(E_{s-1}=j,\ E_{s}=i), 
+
+ so that s ¯ = ∑ i ≠ j s ¯ j ​ i \bar{s}=\sum_{i\neq j}\bar{s}_{ji} , and s ¯ j ​ i = π j ​ Q j ​ i \bar{s}_{ji}=\pi_{j}Q_{ji} for a Markov chain. With P ( i ) ​ ( m ) P^{(i)}(m) and P ¯ ​ ( m ) \bar{P}(m) as in Theorem  3.2 , let 
+
+ (17) 
+
+ A K ​ ( m ) := P ¯ ​ ( m ) + ( m − 1 ) ​ ∑ i ≠ j s ¯ j ​ i ​ c j ​ i ​ ( m ) . A_{K}(m):=\bar{P}(m)+(m-1)\sum_{i\neq j}\bar{s}_{ji}\,c_{ji}(m). 
+
+ For m = 1 m=1 the sums are empty, and we set c j ​ i ​ ( 1 ) := 0 c_{ji}(1):=0 and χ i ​ j ​ ( 1 ) := 0 \chi_{ij}(1):=0 , so that A K ​ ( 1 ) = P ¯ ​ ( 1 ) A_{K}(1)=\bar{P}(1) . 
+
+ Theorem 4.1 (Switch-cost law) . 
+
+ Let ( E t ) (E_{t}) be a stationary process on K K regimes, and let N t , m N_{t,m} be the number of switches in the trailing window of length m ≤ t m\leq t . 
+
+ (i) 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≤ A K ​ ( m ) + ℙ ⁡ ( N t , m ≥ 2 ) \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq A_{K}(m)+\mathbb{P}(N_{t,m}\geq 2) . 
+
+ (ii) 
+
+ If ( E t ) (E_{t}) is a Markov chain, then ℙ ⁡ ( E ^ t ≠ E t ) ≥ p min m − 1 ​ A K ​ ( m ) \mathbb{P}(\widehat{E}_{t}\neq E_{t})\geq p_{\min}^{\,m-1}A_{K}(m) and ℙ ⁡ ( N t , m ≥ 2 ) ≤ ( m − 1 2 ) ⁡ ( 1 − p min ) ​ s ¯ \mathbb{P}(N_{t,m}\geq 2)\leq\binom{m-1}{2}(1-p_{\min})\,\bar{s} . 
+
+ (iii) 
+
+ For m ≥ 2 m\geq 2 and i ≠ j i\neq j , c j ​ i ​ ( m ) + c i ​ j ​ ( m ) = 1 + χ i ​ j ​ ( m ) c_{ji}(m)+c_{ij}(m)=1+\chi_{ij}(m) , where χ i ​ j ​ ( m ) := 1 m − 1 ​ ∑ k = 1 m − 1 χ i ​ j ​ ( k ) \chi_{ij}(m):=\frac{1}{m-1}\sum_{k=1}^{m-1}\chi_{ij}(k) . Consequently, if s ¯ i ​ j = s ¯ j ​ i \bar{s}_{ij}=\bar{s}_{ji} for every pair, as for a reversible chain, 
+
+ A K ​ ( m ) = P ¯ ​ ( m ) + s ¯ ​ m − 1 2 + ( m − 1 ) ​ ∑ i < j s ¯ i ​ j ​ χ i ​ j ​ ( m ) . A_{K}(m)=\bar{P}(m)+\bar{s}\,\frac{m-1}{2}+(m-1)\sum_{i<j}\bar{s}_{ij}\,\chi_{ij}(m). 
+
+ Proof. 
+
+ (i) Split according to the number of switches in the window. If there is none and E t = i E_{t}=i , the error is P ( i ) ​ ( m ) P^{(i)}(m) , and this event has probability at most π i \pi_{i} . If there is exactly one, regime  j j occupies the first m − k m-k positions of the window and regime  i i the last k k , for some j ≠ i j\neq i and 1 ≤ k ≤ m − 1 1\leq k\leq m-1 . The error is then e j ​ i ​ ( k ) e_{ji}(k) , and the event requires a switch from j j to i i at time t − k + 1 t-k+1 , which has probability s ¯ j ​ i \bar{s}_{ji} by stationarity. Bounding the error by one when there are two or more switches, 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≤ ∑ i π i ​ P ( i ) ​ ( m ) + ∑ i ≠ j s ¯ j ​ i ​ ∑ k = 1 m − 1 e j ​ i ​ ( k ) + ℙ ⁡ ( N t , m ≥ 2 ) = A K ​ ( m ) + ℙ ⁡ ( N t , m ≥ 2 ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq\sum_{i}\pi_{i}P^{(i)}(m)+\sum_{i\neq j}\bar{s}_{ji}\sum_{k=1}^{m-1}e_{ji}(k)+\mathbb{P}(N_{t,m}\geq 2)=A_{K}(m)+\mathbb{P}(N_{t,m}\geq 2). 
+
+ (ii) For a Markov chain, the two kinds of windows of (i) have probabilities 
+
+ π i ​ Q i ​ i m − 1 ≥ π i ​ p min m − 1 and π j ​ Q j ​ j m − k − 1 ​ Q j ​ i ​ Q i ​ i k − 1 ≥ s ¯ j ​ i ​ p min m − 2 , \pi_{i}Q_{ii}^{m-1}\geq\pi_{i}\,p_{\min}^{m-1}\qquad\text{and}\qquad\pi_{j}Q_{jj}^{m-k-1}Q_{ji}Q_{ii}^{k-1}\geq\bar{s}_{ji}\,p_{\min}^{m-2}, 
+
+ and dropping the windows with two or more switches gives the lower bound. Given the path up to a transition, the transition is a switch with probability at most 1 − p min 1-p_{\min} . Two given transitions of the window are therefore both switches with probability at most s ¯ ​ ( 1 − p min ) \bar{s}(1-p_{\min}) , and there are ( m − 1 2 ) \binom{m-1}{2} pairs. 
+
+ (iii) A window with k k observations from regime  i i and m − k m-k from regime  j j gives the same law of the sum, and hence of the decoder’s output D D , whether i i is current after a switch from j j , or j j is current after a switch from i i at the mirrored position. The decoder errs in the first case if D ≠ i D\neq i and in the second if D ≠ j D\neq j , so 
+
+ e j ​ i ​ ( k ) + e i ​ j ​ ( m − k ) = ℙ ⁡ ( D ≠ i ) + ℙ ⁡ ( D ≠ j ) = 1 + χ i ​ j ​ ( k ) . e_{ji}(k)+e_{ij}(m-k)=\mathbb{P}(D\neq i)+\mathbb{P}(D\neq j)=1+\chi_{ij}(k). 
+
+ Summing over k k gives the identity. If s ¯ i ​ j = s ¯ j ​ i \bar{s}_{ij}=\bar{s}_{ji} , summing over pairs and using ∑ i < j s ¯ i ​ j = s ¯ / 2 \sum_{i<j}\bar{s}_{ij}=\bar{s}/2 gives the last formula.
+∎ 
+
+ For two regimes, χ 12 ≡ 0 \chi_{12}\equiv 0 and s ¯ 12 = s ¯ 21 = s ¯ / 2 \bar{s}_{12}=\bar{s}_{21}=\bar{s}/2 for every stationary process, so A 2 = A A_{2}=A and the half-window law is the case of a single pair of regimes. Theorem  3.2 (i) also removes the term ℙ ⁡ ( N t , m ≥ 2 ) \mathbb{P}(N_{t,m}\geq 2) , by monotonicity. With more regimes this argument fails, because the observations before the last switch may come from a regime farther away than the previous one. The term is of second order in s ¯ ​ m \bar{s}m when the switching probabilities are of comparable size. 
+
+ 4.2. Switch costs and the regime means 
+
+ Let μ 1 < ⋯ < μ K \mu_{1}<\cdots<\mu_{K} , let R i R_{i} be the decision region of regime  i i under ( 5 ), the interval around μ i \mu_{i} bounded by the midpoints between μ i \mu_{i} and its neighbours, and for i ≠ j i\neq j let h i ​ j h_{ij} be the distance from μ i \mu_{i} to the end point of R i R_{i} facing μ j \mu_{j} . 
+
+ Proposition 4.2 (Geometry of a switch) . 
+
+ Let the emission laws have means μ 1 < ⋯ < μ K \mu_{1}<\cdots<\mu_{K} and finite variances, and consider the decoder ( 5 ). As m → ∞ m\to\infty , for every pair i ≠ j i\neq j , 
+
+ c j ​ i ​ ( m ) → c j ​ i := 1 − h i ​ j | μ i − μ j | , χ i ​ j ​ ( m ) → 1 − h i ​ j + h j ​ i | μ i − μ j | . c_{ji}(m)\to c_{ji}:=1-\frac{h_{ij}}{|\mu_{i}-\mu_{j}|},\qquad\chi_{ij}(m)\to 1-\frac{h_{ij}+h_{ji}}{|\mu_{i}-\mu_{j}|}. 
+
+ Hence c j ​ i ≥ 1 / 2 c_{ji}\geq 1/2 , with equality if and only if no mean lies between μ i \mu_{i} and μ j \mu_{j} . For Gaussian residuals with common variance, 
+
+ ∑ k = 1 m − 1 e j ​ i ​ ( k ) = m ​ c j ​ i − 1 2 + ϵ m , \sum_{k=1}^{m-1}e_{ji}(k)=m\,c_{ji}-\tfrac{1}{2}+\epsilon_{m}, 
+
+ where ϵ m → 0 \epsilon_{m}\to 0 faster than any power of m m . 
+
+ The proof is in Appendix  A.2 . A switch between neighbouring regimes costs half a window, as with two regimes, and a switch over intermediate regimes costs more, since for a fraction 1 − ( h i ​ j + h j ​ i ) / | μ i − μ j | 1-(h_{ij}+h_{ji})/|\mu_{i}-\mu_{j}| of its positions the window average lies in their decision regions, where it is wrong for both the old and the new regime. With equally spaced means, a jump across d d gaps costs 1 − 1 / ( 2 ​ d ) 1-1/(2d) of a window. Weighting the costs by the switch rates gives the mean cost of a switch , 
+
+ c ¯ := 1 s ¯ ​ ∑ i ≠ j s ¯ j ​ i ​ c j ​ i ∈ [ 1 2 , 1 ) , \bar{c}:=\frac{1}{\bar{s}}\sum_{i\neq j}\bar{s}_{ji}\,c_{ji}\in\bigl[\tfrac{1}{2},1\bigr), 
+
+ and for Gaussian residuals the proposition gives A K ​ ( m ) = P ¯ ​ ( m ) + c ¯ ​ s ¯ ​ m − s ¯ / 2 + s ¯ ​ ϵ m ′ A_{K}(m)=\bar{P}(m)+\bar{c}\,\bar{s}\,m-\bar{s}/2+\bar{s}\,\epsilon^{\prime}_{m} , with ϵ m ′ → 0 \epsilon^{\prime}_{m}\to 0 faster than any power of m m . Up to the remainder s ¯ ​ ϵ m ′ \bar{s}\,\epsilon^{\prime}_{m} , which can depend on the individual rates s ¯ j ​ i \bar{s}_{ji} , the law depends on the switching only through π \pi , s ¯ \bar{s} and c ¯ \bar{c} . 
+
+ The cost depends on the direction of a switch when the gaps differ, since h i ​ j h_{ij} is measured on the side of arrival, so the error of a window can change when a non-reversible environment is reversed in time (Experiment II). The same argument applies to vector observations and the nearest-mean decoder, whose regions are Voronoi cells. Then c j ​ i c_{ji} is the fraction of the segment from μ j \mu_{j} to μ i \mu_{i} that lies outside the cell of μ i \mu_{i} , which equals 1 / 2 1/2 exactly when no other mean lies in the open ball with diameter [ μ j , μ i ] [\mu_{j},\mu_{i}] . 
+
+ 4.3. The optimal window and comparison with the Bayes filter 
+
+ Corollary 4.3 (Window rule for K K regimes) . 
+
+ Let ( E t ) (E_{t}) be a stationary Markov chain, let the observations be as in Proposition  4.2 , let P ⋆ P^{\star} and m ⋆ m^{\star} be as in Corollary  3.3 , and let m A K m_{A_{K}} minimize A K A_{K} . 
+
+ (i) 
+
+ If p min > 0 p_{\min}>0 and the infimum P ⋆ P^{\star} is attained at m ⋆ m^{\star} , the error of the window m A K m_{A_{K}} is at most P ⋆ / p min m ⋆ − 1 + ( m A K − 1 2 ) ⁡ ( 1 − p min ) ​ s ¯ P^{\star}/p_{\min}^{\,m^{\star}-1}+\binom{m_{A_{K}}-1}{2}(1-p_{\min})\,\bar{s} . 
+
+ (ii) 
+
+ Let Q = Id + ε ​ Γ Q=\mathrm{Id}+\varepsilon\Gamma for a fixed irreducible generator Γ \Gamma , and let the emission laws be fixed, with finite exponential moments near zero. Let I I be the smallest Chernoff exponent of the single-regime errors, over the regimes and the end points of their decision regions, and assume that every end point of R i R_{i} lies in the interior of the convex hull of the support of F i F_{i} , so that 0 < I < ∞ 0<I<\infty . As ε → 0 \varepsilon\to 0 , the infimum P ⋆ P^{\star} is eventually attained, and 
+
+ P ⋆ = c ¯ ​ s ¯ ​ log ⁡ ( 1 / s ¯ ) I ​ ( 1 + o ⁡ ( 1 ) ) , m ⋆ , m A K = log ⁡ ( 1 / s ¯ ) I ​ ( 1 + o ⁡ ( 1 ) ) . P^{\star}=\frac{\bar{c}\,\bar{s}\log(1/\bar{s})}{I}\,(1+o(1)),\qquad m^{\star},\ m_{A_{K}}=\frac{\log(1/\bar{s})}{I}\,(1+o(1)). 
+
+ For Gaussian residuals with common variance, I = Δ 2 / ( 8 ​ σ 2 ) I=\Delta^{2}/(8\sigma^{2}) , with Δ \Delta the smallest gap between the means as in ( 2 ), and P ⋆ = 8 ​ c ¯ ​ κ ​ log ⁡ ( 1 / κ ) ​ ( 1 + o ⁡ ( 1 ) ) P^{\star}=8\bar{c}\,\kappa\log(1/\kappa)\,(1+o(1)) . 
+
+ For two regimes c ¯ = 1 / 2 \bar{c}=1/2 , and the corollary reduces to Corollary  3.3 (iii). Its proof is in Appendix  A.2 . The stationary law π \pi and the mean cost c ¯ \bar{c} do not depend on ε \varepsilon , s ¯ \bar{s} and 1 − p min 1-p_{\min} are both proportional to ε \varepsilon , and the costs c j ​ i ​ ( m ) c_{ji}(m) depend only on m m and the emission laws, so their convergence in Proposition  4.2 is uniform in ε \varepsilon . This uniformity allows the proof to compare all windows of length O ⁡ ( 1 / ε ) O(1/\varepsilon) at once (Lemma  A.5 ), and Lemma  A.6 excludes longer windows. 
+
+ For the Bayes filter, Theorem 1 of Khasminskii and Zeitouni [ 18 ] covers any irreducible aperiodic chain with transition probabilities ε ​ Γ i ​ j \varepsilon\Gamma_{ij} , i ≠ j i\neq j , including chains that forbid some transitions, under the conditions on the emission laws stated after ( 15 ), which Gaussian residuals satisfy: 
+
+ (18) 
+
+ P Bayes = ∑ i ≠ j s ¯ j ​ i KL ( F i ∥ F j ) ​ log ⁡ ( 1 / s ¯ ) ​ ( 1 + o ⁡ ( 1 ) ) . P_{\mathrm{Bayes}}=\sum_{i\neq j}\frac{\bar{s}_{ji}}{\mathrm{KL}(F_{i}\,\|\,F_{j})}\,\log(1/\bar{s})\,(1+o(1)). 
+
+ Thus a switch from j j to i i costs the filter log ( 1 / s ¯ ) / KL ( F i ∥ F j ) \log(1/\bar{s})/\mathrm{KL}(F_{i}\,\|\,F_{j}) erroneous steps, against c j ​ i ​ log ⁡ ( 1 / s ¯ ) / I c_{ji}\log(1/\bar{s})/I for the optimal window. For Gaussian residuals with common variance and equally spaced consecutive means with gap Δ \Delta , a switch across d d gaps contributes 
+
+ ( 1 − 1 2 ​ d ) ​ 8 ​ σ 2 Δ 2 ​ log ⁡ ( 1 / s ¯ ) and 2 ​ σ 2 d 2 ​ Δ 2 ​ log ⁡ ( 1 / s ¯ ) \Bigl(1-\frac{1}{2d}\Bigr)\frac{8\sigma^{2}}{\Delta^{2}}\,\log(1/\bar{s})\qquad\text{and}\qquad\frac{2\sigma^{2}}{d^{2}\Delta^{2}}\,\log(1/\bar{s}) 
+
+ erroneous steps to the window and to the filter, a ratio of 2 ​ d ​ ( 2 ​ d − 1 ) 2d(2d-1) , which is two between neighbours, as for two regimes, and twelve for a jump over one regime. The overall ratio of P ⋆ P^{\star} to ( 18 ) is the average of these per-switch ratios weighted by the filter’s costs, so it depends on the mix of switches. After a large jump the window average passes through the decision regions of the intermediate regimes, whereas the filter detects the jump quickly. 
+
+ 5. Application: The Reflected Walk 
+
+ In the reflected MMRW itself, the conditional drift of an increment depends on the position, because near a wall a step towards the wall is blocked. We consider nearest-neighbour kernels with 
+
+ P x , x + 1 ( e ) = u e , P x , x − 1 ( e ) = d e ( 0 < x < M ) , P^{(e)}_{x,x+1}=u_{e},\qquad P^{(e)}_{x,x-1}=d_{e}\qquad(0<x<M), 
+
+ the remaining mass on staying put, and two kinds of walls. At holding walls a blocked step leaves the walk in place: P 0 , 1 ( e ) = u e P^{(e)}_{0,1}=u_{e} and P M , M − 1 ( e ) = d e P^{(e)}_{M,M-1}=d_{e} , with the remaining mass on staying put. At bouncing walls the walk always moves away: P 0 , 1 ( e ) = P M , M − 1 ( e ) = 1 P^{(e)}_{0,1}=P^{(e)}_{M,M-1}=1 . The regimes are indexed so that E t E_{t} governs the step from X t − 1 X_{t-1} to X t X_{t} , and the environment is autonomous: ℙ ( E t + 1 = j ∣ E 0 : t , X 0 : t ) = Q E t ​ j \mathbb{P}(E_{t+1}=j\mid E_{0:t},X_{0:t})=Q_{E_{t}j} . Write 
+
+ d ( x , e ) := 𝔼 [ Y t ∣ X t − 1 = x , E t = e ] , 𝒢 s := σ ( X 0 , … , X s − 1 , E 1 , … , E s ) , η s := Y s − d ( X s − 1 , E s ) , d(x,e):=\mathbb{E}[Y_{t}\mid X_{t-1}=x,\ E_{t}=e],\qquad\mathcal{G}_{s}:=\sigma(X_{0},\ldots,X_{s-1},E_{1},\ldots,E_{s}),\qquad\eta_{s}:=Y_{s}-d(X_{s-1},E_{s}), 
+
+ so that d ⁡ ( x , e ) = u e − d e = : μ e d(x,e)=u_{e}-d_{e}=:\mu_{e} in the interior and 𝔼 ⁡ [ η s ∣ 𝒢 s ] = 0 \mathbb{E}[\eta_{s}\mid\mathcal{G}_{s}]=0 , where η s \eta_{s} is 𝒢 s + 1 \mathcal{G}_{s+1} -measurable. 
+
+ 5.1. Raw increments 
+
+ Visits to a wall can reduce the accuracy of the decoder ( 5 ) applied to the raw increments. 
+
+ Proposition 5.1 (Raw increments) . 
+
+ Let H t , m H_{t,m} be the event that some step in the window starts at 0 0 or M M . For the decoder ( 5 ) applied to Y s = X s − X s − 1 Y_{s}=X_{s}-X_{s-1} with the interior drifts μ e \mu_{e} , for every t ≥ m ≥ 1 t\geq m\geq 1 , 
+
+ (19) 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≤ 2 ​ exp ⁡ ( − m ​ Δ 2 8 ) + ℙ ⁡ ( NoSwitch t , m c ) + ℙ ⁡ ( H t , m ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq 2\exp\!\left(-\frac{m\Delta^{2}}{8}\right)+\mathbb{P}(\mathrm{NoSwitch}_{t,m}^{c})+\mathbb{P}(H_{t,m}). 
+
+ The proof is that of Proposition  3.1 , with Hoeffding’s lemma in place of the sub-Gaussian assumption (Appendix  A.3 ). The boundary term cannot be avoided with raw increments. Since Y ¯ t , m = ( X t − X t − m ) / m \bar{Y}_{t,m}=(X_{t}-X_{t-m})/m and 0 ≤ X s ≤ M 0\leq X_{s}\leq M , | Y ¯ t , m | ≤ M / m |\bar{Y}_{t,m}|\leq M/m whatever the regimes, so long windows of raw increments cannot separate the drifts of a small lattice. In Experiment III the bound ( 19 ) never falls below 0.55 0.55 . 
+
+ 5.2. Position-aware decoding and the information clock 
+
+ We now restrict to K = 2 K=2 . The decoder can reduce this loss by using the position of the walk. Let Δ x := d ⁡ ( x , 2 ) − d ⁡ ( x , 1 ) \Delta_{x}:=d(x,2)-d(x,1) , assumed nonnegative for every x x and positive in the interior, let v x v_{x} be a sub-Gaussian variance proxy for Y t Y_{t} given X t − 1 = x X_{t-1}=x (a quarter of the squared length of its range), and define the per-step signal-to-noise ratio snr x := Δ x 2 / v x \mathrm{snr}_{x}:=\Delta_{x}^{2}/v_{x} , with snr x := 0 \mathrm{snr}_{x}:=0 when v x = 0 v_{x}=0 . The position-aware statistic weights and centres each increment according to its starting position, 
+
+ (20) 
+
+ V t := ∑ s = t − m + 1 t ω X s − 1 ​ ( Y s − d ⁡ ( X s − 1 , 1 ) + d ⁡ ( X s − 1 , 2 ) 2 ) , ω x := Δ x v x ​ ( ω x := 0 ​  if  ​ v x = 0 ) , V_{t}:=\sum_{s=t-m+1}^{t}\omega_{X_{s-1}}\Bigl(Y_{s}-\frac{d(X_{s-1},1)+d(X_{s-1},2)}{2}\Bigr),\qquad\omega_{x}:=\frac{\Delta_{x}}{v_{x}}\ (\omega_{x}:=0\text{ if }v_{x}=0), 
+
+ and the decoder chooses regime 2 if V t > 0 V_{t}>0 and regime 1 if V t < 0 V_{t}<0 , with ties broken by a fair coin. Steps that cannot distinguish the regimes receive no weight. Unlike the decoder on raw increments, this decoder requires the position-dependent drifts d ⁡ ( x , e ) d(x,e) and noise proxies v x v_{x} , but still neither the transition matrix nor the full law of the increments. The information the window carries is measured by the information clock 
+
+ ℐ t , m := ∑ s = t − m + 1 t snr X s − 1 , \mathcal{I}_{t,m}:=\sum_{s=t-m+1}^{t}\mathrm{snr}_{X_{s-1}}, 
+
+ which advances by snr x \mathrm{snr}_{x} for each step that starts at x x . 
+
+ Proposition 5.2 (Position-aware decoding) . 
+
+ For every t ≥ m ≥ 1 t\geq m\geq 1 and every ι > 0 \iota>0 , 
+
+ (21) 
+
+ ℙ ( E ^ t ≠ E t ) ≤ e − ι / 8 + ℙ ( ℐ t , m < ι ) + ℙ ( NoSwitch t , m c ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq e^{-\iota/8}+\mathbb{P}(\mathcal{I}_{t,m}<\iota)+\mathbb{P}(\mathrm{NoSwitch}_{t,m}^{c}). 
+
+ In particular, if snr x ≥ snr min > 0 \mathrm{snr}_{x}\geq\mathrm{snr}_{\min}>0 for every x x , then ℙ ( E ^ t ≠ E t ) ≤ e − m snr min / 8 + ℙ ( NoSwitch t , m c ) \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq e^{-m\,\mathrm{snr}_{\min}/8}+\mathbb{P}(\mathrm{NoSwitch}_{t,m}^{c}) . 
+
+ Proof. 
+
+ Fix the regime path E t − m + 1 = ⋯ = E t = 1 E_{t-m+1}=\cdots=E_{t}=1 , the case of regime 2 being symmetric. On this path each summand of V t V_{t} equals ω s ​ ( η s − Δ X s − 1 / 2 ) \omega_{s}(\eta_{s}-\Delta_{X_{s-1}}/2) , with ω s := ω X s − 1 \omega_{s}:=\omega_{X_{s-1}} measurable with respect to 𝒢 s \mathcal{G}_{s} . By Hoeffding’s lemma, with λ = 1 / 2 \lambda=1/2 , 
+
+ 𝔼 [ e λ ​ ω s ​ ( η s − Δ X s − 1 / 2 ) | 𝒢 s ] ≤ exp ( − snr X s − 1 4 + snr X s − 1 8 ) = e − snr X s − 1 / 8 . \mathbb{E}\bigl[e^{\lambda\omega_{s}(\eta_{s}-\Delta_{X_{s-1}}/2)}\bigm|\mathcal{G}_{s}\bigr]\leq\exp\Bigl(-\frac{\mathrm{snr}_{X_{s-1}}}{4}+\frac{\mathrm{snr}_{X_{s-1}}}{8}\Bigr)=e^{-\mathrm{snr}_{X_{s-1}}/8}. 
+
+ Since snr X s − 1 \mathrm{snr}_{X_{s-1}} is also 𝒢 s \mathcal{G}_{s} -measurable, conditioning successively as in Lemma  A.1 and using the autonomy of the environment shows that 
+
+ Z r := 𝟏 { E t − m + 1 : r = 1 } exp ( ∑ s = t − m + 1 r [ λ ω s ( η s − Δ X s − 1 2 ) + snr X s − 1 8 ] ) , t − m + 1 ≤ r ≤ t , Z_{r}:=\mathbf{1}\{E_{t-m+1:r}=1\}\exp\Bigl(\sum_{s=t-m+1}^{r}\Bigl[\lambda\omega_{s}\Bigl(\eta_{s}-\frac{\Delta_{X_{s-1}}}{2}\Bigr)+\frac{\mathrm{snr}_{X_{s-1}}}{8}\Bigr]\Bigr),\qquad t-m+1\leq r\leq t, 
+
+ satisfies 𝔼 [ Z r ] ≤ ℙ ( E t − m + 1 : r = 1 ) \mathbb{E}[Z_{r}]\leq\mathbb{P}(E_{t-m+1:r}=1) . On the event { E t − m + 1 : t = 1 , V t ≥ 0 , ℐ t , m ≥ ι } \{E_{t-m+1:t}=1,\ V_{t}\geq 0,\ \mathcal{I}_{t,m}\geq\iota\} we have Z t ≥ e ι / 8 Z_{t}\geq e^{\iota/8} , so this event has probability at most e − ι / 8 ℙ ( E t − m + 1 : t = 1 ) e^{-\iota/8}\mathbb{P}(E_{t-m+1:t}=1) . Summing over the two regimes and adding ℙ ⁡ ( ℐ t , m < ι ) \mathbb{P}(\mathcal{I}_{t,m}<\iota) and ℙ ⁡ ( NoSwitch t , m c ) \mathbb{P}(\mathrm{NoSwitch}_{t,m}^{c}) gives ( 21 ). For the second claim, take ι = m ​ snr min \iota=m\,\mathrm{snr}_{\min} .
+∎ 
+
+ We consider two boundary mechanisms. With holding walls and ± 1 \pm 1 attempted steps, u e = ( 1 + μ e ) / 2 = 1 − d e u_{e}=(1+\mu_{e})/2=1-d_{e} . In the interior Δ x = Δ \Delta_{x}=\Delta and v x = 1 v_{x}=1 . At 0 0 the increment is 0 0 or 1 1 , with Δ 0 = Δ / 2 \Delta_{0}=\Delta/2 and v 0 = 1 / 4 v_{0}=1/4 , and likewise at M M . Hence snr x = Δ 2 \mathrm{snr}_{x}=\Delta^{2} everywhere, and the walls change neither the signal-to-noise ratio of a step nor κ \kappa . For μ 1 = − μ 2 \mu_{1}=-\mu_{2} the summand of ( 20 ) is Δ ​ Y s \Delta Y_{s} in the interior and 2 ​ Δ ​ ( Y s ∓ 1 2 ) 2\Delta(Y_{s}\mp\tfrac{1}{2}) at 0 0 and M M , which in each case is Δ \Delta times the attempted step, so the decoder is the free-walk decoder applied to the attempted steps, in which a blocked step is visible as a zero increment. 
+
+ With bouncing walls the increment at a wall is the same under both regimes, snr 0 = snr M = 0 \mathrm{snr}_{0}=\mathrm{snr}_{M}=0 , and the clock advances only in the interior, so ℐ t , m \mathcal{I}_{t,m} is Δ 2 \Delta^{2} times the number of interior steps in the window. 
+
+ 6. Numerical Experiments 
+
+ The experiments test each result against exact computation where one is available. 1 1 
+ 1 
+
+ The code that generates every figure, table and number in this section is archived as version 1.0.0 [ 23 ] and maintained at https://github.com/arinapambukyan/sliding-window-regime-detection . The stationary error of the uniform window is computed exactly by a forward recursion over the regime and the composition of the window, and the boundary probabilities of the reflected walk exactly from the joint chain ( X t , E t ) (X_{t},E_{t}) . The stationary error of the Bayes filter for two regimes is approximated numerically. Its predicted log-odds is a Markov chain on a bounded interval, whose kernel we discretize on 3000 3000 cells. Doubling the number of cells changes the error by at most 0.006 % 0.006\% in every configuration. Simulations cover the decoders and switching laws without a closed form. 
+
+ Monte Carlo error and tuning. Each simulated error averages the error rates of R R independent stationary trajectories. Its standard error is the standard deviation of these rates divided by R \sqrt{R} , which accounts for the dependence within a trajectory, and ratios carry delta-method standard errors. Standard errors are given in parentheses or bounded once for a group of values. Tuning parameters, the effective length of exponential weights and the half-width of a centred window, are chosen by grid search on separate trajectories, and the errors are estimated on fresh ones. The uniform window is evaluated at the exact optimum or at the rules of Sections  3 and  4 , and needs no tuning. 
+
+ 6.1. Simulation models 
+
+ Unless stated otherwise the regime chain is the symmetric two-state chain 
+
+ (22) 
+
+ Q ⁡ ( p ) = ( p 1 − p 1 − p p ) , Q(p)=\begin{pmatrix}p&1-p\\
+1-p&p\end{pmatrix}, 
+
+ started in stationarity, so that s ¯ = 1 − p \bar{s}=1-p and κ = ( 1 − p ) ​ σ 2 / Δ 2 \kappa=(1-p)\sigma^{2}/\Delta^{2} . The regime means are μ 1 = − Δ / 2 \mu_{1}=-\Delta/2 and μ 2 = Δ / 2 \mu_{2}=\Delta/2 , and there are three observation models. 
+
+ (a) 
+
+ ± 1 \pm 1 observations. Y t ∈ { − 1 , + 1 } Y_{t}\in\{-1,+1\} , independent given the regimes, with ℙ ⁡ ( Y t = + 1 ∣ E t = i ) = ( 1 + μ i ) / 2 \mathbb{P}(Y_{t}=+1\mid E_{t}=i)=(1+\mu_{i})/2 . The residuals take values in an interval of length two, so σ = 1 \sigma=1 by Hoeffding’s lemma. 
+
+ (b) 
+
+ Gaussian residuals. Y t = μ E t + σ E t ​ Z t Y_{t}=\mu_{E_{t}}+\sigma_{E_{t}}Z_{t} with Z t Z_{t} independent standard normal, and σ 1 = σ 2 = σ \sigma_{1}=\sigma_{2}=\sigma unless stated otherwise. 
+
+ (c) 
+
+ The reflected walk. X t = min ⁡ { max ⁡ { X t − 1 + Z t , 0 } , M } X_{t}=\min\{\max\{X_{t-1}+Z_{t},0\},M\} , with attempted steps Z t ∈ { − 1 , + 1 } Z_{t}\in\{-1,+1\} drawn as in (a). This is the walk of Section  5 with u e = ( 1 + μ e ) / 2 u_{e}=(1+\mu_{e})/2 and holding walls. With bouncing walls the walk moves from 0 0 to 1 1 and from M M to M − 1 M-1 . 
+
+ Models (a) and (b) satisfy the assumptions of Theorems  3.2 and  4.1 , and with unequal noise levels the half-window law still holds (Section  3 ). 
+
+ 6.2. Experiment I: two regimes 
+
+ Gaussian residuals. We compute the exact error of the trailing uniform window for every window length in 28 28 symmetric configurations, with κ \kappa between 10 − 4 10^{-4} and 10 − 1 10^{-1} and four signal-to-noise ratios Δ / σ \Delta/\sigma , together with the numerically approximated error of the Bayes filter. The same grid is repeated for asymmetric chains with Q 21 = 3 ​ Q 12 Q_{21}=3\,Q_{12} and the same switch rate, and two further configurations have unequal noise levels. At Δ = σ = 1 \Delta=\sigma=1 and four values of κ \kappa , exponential weights, centred windows and the forward–backward smoother are simulated on 40 40 trajectories of length 250000 250000 , with tuning parameters chosen on 10 10 separate trajectories. All standard errors are at most 0.0003 0.0003 . 
+
+ Figure 2 . Experiment I, Gaussian residuals. Optimal error (left) and optimal window in resolution times (right) against κ \kappa , with one marker shape for each Δ / σ \Delta/\sigma . 
+
+ Measured in resolution times, the optimal window and its error are essentially functions of κ \kappa alone (Figure  2 ). At κ = 10 − 3 \kappa=10^{-3} the optimal error is between 0.0172 0.0172 and 0.0176 0.0176 for Δ / σ ≤ 1 \Delta/\sigma\leq 1 and 0.0158 0.0158 for Δ / σ = 2 \Delta/\sigma=2 , where windows are only a few observations long, and the optimal window is 28 28 – 29 29 resolution times for all four. Both bounds of the half-window law hold in every configuration, including asymmetric switching and unequal noise levels, and at the optimum the factor p min m − 1 p_{\min}^{m-1} between them is above 1 − 2.9 % 1-2.9\% whenever κ ≤ 10 − 3 \kappa\leq 10^{-3} . At equal κ ≤ 0.03 \kappa\leq 0.03 , asymmetric switching changes the optimal error by at most 3.2 % 3.2\% and the optimal window by at most 12 % 12\% . The minimizer m A m_{A} of the law is within 1.4 % 1.4\% of the optimal error for κ ≤ 0.03 \kappa\leq 0.03 , against 10 10 – 18 % 18\% for the minimizer of g 2 g_{2} . The asymptotics of Corollary  3.3 (iii) are approached slowly, as usual for log ⁡ ( 1 / κ ) \log(1/\kappa) rates. At κ = 10 − 4 \kappa=10^{-4} the optimal error is 0.66 0.66 – 0.72 0.72 times 4 ​ κ ​ log ⁡ ( 1 / κ ) 4\kappa\log(1/\kappa) , and the filter error is 0.94 0.94 times 2 ​ κ ​ log ⁡ ( 1 / κ ) 2\kappa\log(1/\kappa) . 
+
+ Figure 3 . Experiment I, Δ = σ = 1 \Delta=\sigma=1 . Left: best uniform window and best exponential weights relative to the Bayes filter. Right: offline decoding. 
+
+ Figure  3 compares window shapes. For κ \kappa between 10 − 3 10^{-3} and 0.03 0.03 , exponential weights are within 1.03 1.03 – 1.11 1.11 times the error of the Bayes filter (standard errors at most 0.01 0.01 ) and uniform windows within 1.15 1.15 – 1.38 1.38 times. Both ratios grow towards the limits 2 ​ log ⁡ 2 2\log 2 and 2 2 of Proposition  3.4 as κ \kappa decreases. Offline, the centred window reduces the error of the trailing window by a factor between 1.6 1.6 and 3.0 3.0 , and the Bayes smoother by a further factor between 1.3 1.3 and 2.0 2.0 . 
+
+ Non-Markov regimes. We test Theorem  3.2 (i) with Gaussian residuals, Δ = σ = 1 \Delta=\sigma=1 and sojourns of mean 100 100 drawn from three laws, namely geometric sojourns (the Markov case), regular sojourns, each a sum of four geometric variables, and bursty sojourns, each drawn from an equal mixture of geometric variables with means 10 10 and 190 190 . On 40 40 trajectories of length 250000 250000 we compare the uniform window, with the rule m A = 14 m_{A}=14 that depends only on the switch rate, the hidden Markov filter with the matching switch rate, and exponential weights tuned on separate trajectories with Markov regimes. 
+
+ Figure 4 . Experiment I, Δ = σ = 1 \Delta=\sigma=1 , with sojourns of mean 100 100 drawn from three laws. 
+
+ The bound holds for all three laws, up to simulation error (Figure  4 , standard errors at most 0.0007 0.0007 ), and is nearly attained for regular sojourns, for which a window rarely contains two switches. At m A m_{A} the uniform window errs 0.087 0.087 , 0.092 0.092 and 0.073 0.073 for geometric, regular and bursty sojourns, below A ⁡ ( m A ) = 0.096 A(m_{A})=0.096 in each case. For bursty sojourns the best window, 19 19 , is longer than m A m_{A} . The filter remains better by a factor between 1.18 1.18 and 1.28 1.28 (standard errors at most 0.002 0.002 ), but only the window keeps a guarantee without a model of the sojourns. 
+
+ Appendix  B shows the error as a function of the age of the current regime, which isolates the half-window effect, and repeats the analysis for ± 1 \pm 1 observations. 
+
+ 6.3. Experiment II: more than two regimes 
+
+ We compute the exact error of the uniform window for three regimes with means − 1 -1 , 0 0 and 1 1 and σ = 1 \sigma=1 , so that Δ = 1 \Delta=1 , by a backward recursion over the current regime and the composition of the window. Three chains have the stationary law ( 1 3 , 1 3 , 1 3 ) (\tfrac{1}{3},\tfrac{1}{3},\tfrac{1}{3}) and the same switch rate, namely a birth–death chain, which switches only between neighbours, a chain that switches to each of the other two regimes with equal probability, so that a third of the switches jump over the middle regime, and the cycle 1 → 2 → 3 → 1 1\to 2\to 3\to 1 , which is not reversible and has the same proportion of jumps. The mean cost of a switch is c ¯ = 1 / 2 \bar{c}=1/2 for the first chain and 7 / 12 7/12 for the other two. We take κ \kappa between 10 − 4 10^{-4} and 0.03 0.03 , and simulate the Bayes filter on 40 40 trajectories of length 250000 250000 . 
+
+ Figure 5 . Experiment II, means − 1 -1 , 0 0 , 1 1 and σ = 1 \sigma=1 . Left: error at κ = 0.01 \kappa=0.01 . Middle: cost of a switch (Proposition  4.2 ). Right: ratio of the optimal window error to the Bayes filter error, with the limits of Corollary  4.3 . 
+
+ Both bounds of the switch-cost law hold in all 18 18 configurations, and the costs are close to their limits at practical windows (Figure  5 ). At the optimal window they lie between 0.500 0.500 and 0.507 0.507 for switches between neighbours and between 0.755 0.755 and 0.771 0.771 for jumps, and the expansion of Proposition  4.2 is off by at most 1.1 ⋅ 10 − 3 1.1\cdot 10^{-3} at m = 40 m=40 . 
+
+ At κ = 0.01 \kappa=0.01 the optimal error is 0.095 0.095 with switches between neighbours and 0.107 0.107 with uniform switching, 13 % 13\% more at the same switch rate, whereas the two-regime law A ⁡ ( m ) A(m) , which depends on the chain only through s ¯ \bar{s} , is the same for both. Jumps raise the error, but the minimizers of A K A_{K} and of A A are within 0.5 % 0.5\% and 0.4 % 0.4\% of the optimal error in every configuration. At κ = 10 − 4 \kappa=10^{-4} the optimal error is 0.72 0.72 – 0.73 0.73 times 8 ​ c ¯ ​ κ ​ log ⁡ ( 1 / κ ) 8\bar{c}\,\kappa\log(1/\kappa) , as slow an approach as for two regimes. 
+
+ At κ = 10 − 3 \kappa=10^{-3} the window errs 0.0182 0.0182 with switches between neighbours and 0.0207 0.0207 with uniform switching, the filter 0.0133 0.0133 and 0.0111 0.0111 , so the ratio of the window error to the filter error rises from 1.37 1.37 to 1.87 1.87 , and to 2.14 2.14 for the cycle (standard errors at most 0.02 0.02 ), whose filter also knows which regime comes next. The simulated filter errors are 0.94 0.94 – 1.07 1.07 times the asymptotic formula ( 18 ) (standard errors at most 0.01 0.01 ), including the birth–death chain and the cycle, which forbid some transitions. With unequally spaced means − 1 -1 , 0 0 and 2 2 , reversing the direction of the cycle changes the optimal error at κ = 0.01 \kappa=0.01 from 0.0890 0.0890 to 0.0837 0.0837 , a factor of 1.063 1.063 , against the asymptotic factor 1.10 1.10 given by the mean costs. 
+
+ 6.4. Experiment III: the reflected walk 
+
+ We simulate model (c) with ( p , Δ ) = ( 0.97 , 1.2 ) (p,\Delta)=(0.97,1.2) on lattices of size M M between 20 20 and 160 160 , with holding and with bouncing walls, from the stationary law of ( X t , E t ) (X_{t},E_{t}) , on 60 60 trajectories of length 30000 30000 (standard errors at most 0.0017 0.0017 ), and compare the decoder on raw increments with the position-aware decoder ( 20 ). 
+
+ Figure 6 . Experiment III, ( p , Δ ) = ( 0.97 , 1.2 ) (p,\Delta)=(0.97,1.2) . Error with holding (left) and bouncing (middle) walls, and the probability that a window meets a wall (right). 
+
+ With raw increments and holding walls (Figure  6 ), at m = 5 m=5 the error is 0.147 0.147 for M = 160 M=160 and 0.288 0.288 for M = 20 M=20 , against 0.108 0.108 for the free walk, and the optimal windows, 13, 7, 7 and 7 for increasing M M , are longer than the 5 5 of the free walk. The walk spends between 9 % 9\% and 41 % 41\% of the time at a wall, and a window of length 5 5 meets one with probability between 0.13 0.13 and 0.58 0.58 . The error of the position-aware decoder equals that of the free walk to within 0.002 0.002 at every lattice size and window length, as Section  5 predicts. 
+
+ With bouncing walls, between 4 % 4\% ( M = 160 M=160 ) and 21 % 21\% ( M = 20 M=20 ) of the steps start at a wall and carry no information. The raw-increment decoder loses accuracy as with holding walls, with a best error of 0.276 0.276 for M = 20 M=20 . The best error of the position-aware decoder is 0.111 0.111 for M = 20 M=20 and 0.109 0.109 for M = 160 M=160 , against 0.108 0.108 . Thinning every window by the fraction of wall steps would predict 0.133 0.133 for M = 20 M=20 . The smaller loss is not explained by Proposition  5.2 , and we leave it open. 
+
+ 7. Discussion 
+
+ The results quantify the loss incurred by using a window decoder instead of the Bayes filter. A window uses only the regime means, and its length follows from the noise level and the switch rate. For two regimes the half-window bound holds for every stationary switching law, so it remains applicable when the sojourn distribution is unknown, as for bull and bear markets [ 22 ] . Under rare Markov switching and Gaussian noise with common variance, the comparison with the Bayes filter, which needs the full model, is sharp, and the uniform window loses asymptotically a factor two. 
+
+ The same comparison applies to agents that act on the decoded regime, since their avoidable regret is proportional to the decoding error (Remark  3.7 ). Linear recurrent memories perform well in partially observable reinforcement learning [ 30 ] . For two symmetric regimes with rare switches and Gaussian noise with common variance the results measure what such a memory gives up against the belief state, asymptotically at most a factor 2 ​ log ⁡ 2 2\log 2 for exponential weights, and Proposition  3.5 shows that a linear memory whose weights depend on the switch rate attains the Bayes error to first order. 
+
+ A single window cannot adapt to small and large switches at once. The simple filters of Khasminskii and Zeitouni [ 18 ] close this gap asymptotically with a coarse test followed by likelihood tests over windows whose lengths depend on the pair of regimes. For Gaussian residuals with a common variance these tests reduce to window sums. This suggests that a decoder that combines windows of several lengths, with no more information than the window rule, may attain the Bayes rate, and a non-asymptotic analysis of such a decoder is open. For two regimes a single linear decoder already attains it to first order (Proposition  3.5 ), with a bound that exceeds the leading term of the Bayes error by a relative amount of order ( log ( 1 / κ ) ) − 1 / 4 (\log(1/\kappa))^{-1/4} . We do not know whether a faster rate is possible. 
+
+ For two regimes, the lower bound in Theorem  3.2 relies on the Markov property, and Experiment I shows that this matters. Under bursty sojourns with the same switch rate, windows frequently contain several switches, the error is substantially smaller than A ⁡ ( m ) A(m) , and the optimal window is longer than m A m_{A} . Which features of the switching law, beyond the switch rate, determine the error? A sharp answer would require the joint distribution of the switches within a window. 
+
+ The window rule requires the regime means, the noise level and the switch rate. How long a single trajectory must be to estimate them, including from labels obtained in hindsight, is a separate question. Without labels, the means must be estimated by clustering, the expectation–maximization algorithm or spectral methods, and the learnability thresholds of [ 1 ] become relevant. 
+
+ When the regimes differ in diffusivity rather than in drift, as in single-particle tracking [ 25 ] , the decoder must be based on a feature such as the squared increments. For centred Gaussian increments with variances σ i 2 \sigma_{i}^{2} , the squared increments are scaled χ 1 2 \chi^{2}_{1} variables, which are stochastically ordered and have exponential moments near zero, so Theorem  3.2 and Corollary  3.3 (iii) apply to a uniform window of squared increments. For other increment laws these two properties must be checked. The margin bounds would require sub-exponential residuals, and how best to combine drift and diffusivity features is open. 
+
+ For the reflected walk with bouncing walls, the position-aware decoder loses much less than the fraction of uninformative wall steps suggests (Experiment III), and we cannot yet explain why. The distribution of the information clock would control one term of Proposition  5.2 , but it would not by itself explain the classification error. Finally, when the actions determine what is observed, as in regime-switching bandits [ 31 ] , exploration interacts with recovery, and the regret identity of Remark  3.7 no longer applies directly. 
+
+ References 
+
+ [1] 
+
+K. Abraham, E. Gassiat and Z. Naulet.
+
+ Fundamental limits for learning hidden Markov model parameters.
+
+ IEEE Transactions on Information Theory , 69(3):1777–1794, 2023.
+
+ [2] 
+
+A. Ang and A. Timmermann.
+
+ Regime changes and financial markets.
+
+ Annual Review of Financial Economics , 4:313–337, 2012.
+
+ [3] 
+
+S. Asmussen.
+
+ Applied Probability and Queues .
+
+ 2nd edition, Springer, 2003.
+
+ [4] 
+
+K. Azuma.
+
+ Weighted sums of certain dependent random variables.
+
+ Tôhoku Mathematical Journal , 19(3):357–367, 1967.
+
+ [5] 
+
+M. Basseville and I. V. Nikiforov.
+
+ Detection of Abrupt Changes: Theory and Application .
+
+ Prentice Hall, 1993.
+
+ [6] 
+
+T. Boot and A. Pick.
+
+ Optimal forecasts from Markov switching models.
+
+ Journal of Business & Economic Statistics , 36(4):628–642, 2018.
+
+ [7] 
+
+O. Cappé, E. Moulines and T. Rydén.
+
+ Inference in Hidden Markov Models .
+
+ Springer, 2005.
+
+ [8] 
+
+P. Chigansky.
+
+ On filtering of Markov chains in strong noise.
+
+ IEEE Transactions on Information Theory , 52(9):4267–4272, 2006.
+
+ [9] 
+
+S. P. M. Choi, D.-Y. Yeung and N. L. Zhang.
+
+ An environment model for nonstationary reinforcement learning.
+
+ In Advances in Neural Information Processing Systems 12 , pages 987–993, 2000.
+
+ [10] 
+
+M. Dai, Q. Zhang and Q. J. Zhu.
+
+ Trend following trading under a regime switching model.
+
+ SIAM Journal on Financial Mathematics , 1(1):780–810, 2010.
+
+ [11] 
+
+A. Dembo and O. Zeitouni.
+
+ Large Deviations Techniques and Applications .
+
+ 2nd edition, Springer, 1998.
+
+ [12] 
+
+B. Eichinger and C. Kirch.
+
+ A MOSUM procedure for the estimation of multiple random change points.
+
+ Bernoulli , 24(1):526–564, 2018.
+
+ [13] 
+
+P. Gajane, R. Ortner and P. Auer.
+
+ A sliding-window algorithm for Markov decision processes with arbitrarily changing rewards and transitions.
+
+ arXiv:1805.10066, 2018.
+
+ [14] 
+
+A. Garivier and E. Moulines.
+
+ On upper-confidence bound policies for switching bandit problems.
+
+ In Algorithmic Learning Theory , Lecture Notes in Computer Science 6925, pages 174–188. Springer, 2011.
+
+ [15] 
+
+E. Gassiat, I. Kaddouri and Z. Naulet.
+
+ Clustering risk in nonparametric hidden Markov and i.i.d. models.
+
+ The Annals of Statistics , 53(6):2409–2429, 2025.
+
+ doi:10.1214/ 25-AOS2546 .
+
+ [16] 
+
+J. D. Hamilton.
+
+ A new approach to the economic analysis of nonstationary time series and the business cycle.
+
+ Econometrica , 57(2):357–384, 1989.
+
+ [17] 
+
+M. Khammassi, V. Bordignon, V. Matta and A. H. Sayed.
+
+ Fundamental social learning scaling law for tracking hidden Markov models.
+
+ In Proceedings of the IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) , 2025. doi:10.1109/ ICASSP49660.2025.10888523 .
+
+ [18] 
+
+R. Khasminskii and O. Zeitouni.
+
+ Asymptotic filtering for finite state Markov chains.
+
+ Stochastic Processes and their Applications , 63(1):1–10, 1996.
+
+ [19] 
+
+C. Kirch and P. Klein.
+
+ Moving sum data segmentation for stochastic processes based on invariance.
+
+ Statistica Sinica , 33(2):873–892, 2023.
+
+ [20] 
+
+T. L. Lai.
+
+ Control charts based on weighted sums.
+
+ The Annals of Statistics , 2(1):134–147, 1974.
+
+ [21] 
+
+R. Langrock, R. King, J. Matthiopoulos, L. Thomas, D. Fortin and J. M. Morales.
+
+ Flexible and practical modeling of animal telemetry data: hidden Markov models and extensions.
+
+ Ecology , 93(11):2336–2342, 2012.
+
+ [22] 
+
+A. Lunde and A. Timmermann.
+
+ Duration dependence in stock prices: an analysis of bull and bear markets.
+
+ Journal of Business & Economic Statistics , 22(3):253–273, 2004.
+
+ [23] 
+
+A. Pambukyan and H. Nersisyan.
+
+ Sliding-window detection of hidden regimes: code, version 1.0.0.
+
+ Zenodo, 2026.
+
+ doi:10.5281/ zenodo.24532266 .
+
+ [24] 
+
+A. Pambukyan, A. K. J. Saudagar and S. Kumar.
+
+ Ergodicity and regime recoverability in finite Markov-modulated random walks.
+
+ Scientific Reports , 16:12376, 2026.
+
+ doi:10.1038/ s41598-026-45019-w .
+
+ [25] 
+
+F. Persson, M. Lindén, C. Unoson and J. Elf.
+
+ Extracting intracellular diffusive states and transition rates from single-molecule tracking data.
+
+ Nature Methods , 10(3):265–269, 2013.
+
+ [26] 
+
+N. U. Prabhu and Y. Zhu.
+
+ Markov-modulated queueing systems.
+
+ Queueing Systems , 5:215–246, 1989.
+
+ [27] 
+
+J. M. Schwier, R. R. Brooks and C. Griffin.
+
+ Methods to window data to differentiate between Markov models.
+
+ IEEE Transactions on Systems, Man, and Cybernetics, Part B (Cybernetics) , 41(3):650–663, 2011.
+
+ [28] 
+
+S. A. Sheikh and D. A. Bhat.
+
+ Pockets of predictability: a stochastic crowding model and finite-sample regime detection for the endogenous decay of trading anomalies.
+
+ Computational Mathematics and Modeling , 2026. doi:10.1007/ s10598-026-09751-2 .
+
+ [29] 
+
+L. Xie, G. V. Moustakides and Y. Xie.
+
+ Window-limited CUSUM for sequential change detection.
+
+ IEEE Transactions on Information Theory , 69(9):5990–6005, 2023.
+
+ [30] 
+
+Y. Zhao, O. Eberhard, M. Khammassi, A. H. Sayed and M. Muehlebach.
+
+ Why linear recurrent memory works in partially observable reinforcement learning.
+
+ In Proceedings of the 43rd International Conference on Machine Learning , PMLR 306, pages 161337–161372, 2026.
+
+ [31] 
+
+X. Zhou, Y. Xiong, N. Chen and X. Gao.
+
+ Regime switching bandits.
+
+ In Advances in Neural Information Processing Systems 34 , 2021.
+
+ Appendix A Proofs 
+
+ A.1. Proofs for Section  3 
+
+ Proof of Proposition  3.1 . 
+
+ Let S t , m := ∑ s = t − m + 1 t ξ s S_{t,m}:=\sum_{s=t-m+1}^{t}\xi_{s} . On NoSwitch t , m \mathrm{NoSwitch}_{t,m} , Y ¯ t , m − μ E t = S t , m / m \bar{Y}_{t,m}-\mu_{E_{t}}=S_{t,m}/m , and if | S t , m | < m ​ Δ / 2 |S_{t,m}|<m\Delta/2 , then μ E t \mu_{E_{t}} is the unique nearest mean, since for j ≠ E t j\neq E_{t} 
+
+ | Y ¯ t , m − μ j | ≥ | μ j − μ E t | − | S t , m | / m > Δ / 2 . |\bar{Y}_{t,m}-\mu_{j}|\geq|\mu_{j}-\mu_{E_{t}}|-|S_{t,m}|/m>\Delta/2. 
+
+ Hence 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≤ ℙ ⁡ ( | S t , m | ≥ m ​ Δ / 2 ) + ℙ ⁡ ( NoSwitch t , m c ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq\mathbb{P}\bigl(|S_{t,m}|\geq m\Delta/2\bigr)+\mathbb{P}(\mathrm{NoSwitch}_{t,m}^{c}). 
+
+ For s < t s<t , ξ s \xi_{s} is ℋ t \mathcal{H}_{t} -measurable, so conditioning successively on ℋ t , ℋ t − 1 , … \mathcal{H}_{t},\mathcal{H}_{t-1},\ldots and using Assumption  2.1 (ii) gives 𝔼 ⁡ [ e λ ​ S t , m ] ≤ e m ​ σ 2 ​ λ 2 / 2 \mathbb{E}[e^{\lambda S_{t,m}}]\leq e^{m\sigma^{2}\lambda^{2}/2} for every λ ∈ ℝ \lambda\in\mathbb{R} , the argument behind the Azuma–Hoeffding inequality [ 4 ] . The Chernoff bound on both tails gives ℙ ( | S t , m | ≥ m Δ / 2 ) ≤ 2 e − m Δ 2 / ( 8 σ 2 ) \mathbb{P}(|S_{t,m}|\geq m\Delta/2)\leq 2e^{-m\Delta^{2}/(8\sigma^{2})} , and ( 8 ) completes the proof.
+∎ 
+
+ The margin of a window. The proofs of Propositions  3.4 and  3.6 use a bound for general linear decoders under martingale-difference residuals. Let K = 2 K=2 , and consider the linear decoder ( 6 ) with weights w w on a finite index set 𝒯 \mathcal{T} , which may contain times after t t . The weight carried by the current regime and the resulting margin are 
+
+ (23) 
+
+ W t := ∑ s ∈ 𝒯 w s 𝟏 { E s = E t } , Δ 2 ( 2 W t − 1 ) . W_{t}:=\sum_{s\in\mathcal{T}}w_{s}\mathbf{1}\{E_{s}=E_{t}\},\qquad\frac{\Delta}{2}\,(2W_{t}-1). 
+
+ The margin is the distance from θ \theta to the conditional mean of S t S_{t} given the regimes, signed so that it is positive when the decoder is correct on average. 
+
+ Lemma A.1 (Moment generating function along a regime path) . 
+
+ Let Assumption  2.1 hold, let 1 ≤ a ≤ b 1\leq a\leq b , let e = ( e a , … , e b ) e=(e_{a},\ldots,e_{b}) be a regime path, and let c s ∈ ℝ c_{s}\in\mathbb{R} for s ∈ 𝒯 ⊂ { a , … , b } s\in\mathcal{T}\subset\{a,\ldots,b\} . Then 
+
+ 𝔼 [ 𝟏 { E a : b = e } exp ( ∑ s ∈ 𝒯 c s ξ s ) ] ≤ exp ( σ 2 2 ∑ s ∈ 𝒯 c s 2 ) ℙ ( E a : b = e ) . \mathbb{E}\Bigl[\mathbf{1}\{E_{a:b}=e\}\exp\Bigl(\sum_{s\in\mathcal{T}}c_{s}\xi_{s}\Bigr)\Bigr]\leq\exp\Bigl(\frac{\sigma^{2}}{2}\sum_{s\in\mathcal{T}}c_{s}^{2}\Bigr)\,\mathbb{P}(E_{a:b}=e). 
+
+ Proof. 
+
+ Put c s := 0 c_{s}:=0 for s ∉ 𝒯 s\notin\mathcal{T} and Z r := 𝟏 { E a : r = e a : r } exp ( ∑ s = a r c s ξ s ) Z_{r}:=\mathbf{1}\{E_{a:r}=e_{a:r}\}\exp(\sum_{s=a}^{r}c_{s}\xi_{s}) for a ≤ r ≤ b a\leq r\leq b . The variable Z r − 1 Z_{r-1} is measurable with respect to ℱ r − 1 := σ ⁡ ( E 1 , … , E r − 1 , Y 1 , … , Y r − 1 ) ⊂ ℋ r \mathcal{F}_{r-1}:=\sigma(E_{1},\ldots,E_{r-1},Y_{1},\ldots,Y_{r-1})\subset\mathcal{H}_{r} , and E r E_{r} is ℋ r \mathcal{H}_{r} -measurable. Assumption  2.1 (ii) and then (i) give 
+
+ 𝔼 [ Z r ] ≤ e σ 2 ​ c r 2 / 2 𝔼 [ Z r − 1 𝟏 { E r = e r } ] = e σ 2 ​ c r 2 / 2 Q e r − 1 ​ e r 𝔼 [ Z r − 1 ] , \mathbb{E}[Z_{r}]\leq e^{\sigma^{2}c_{r}^{2}/2}\,\mathbb{E}\bigl[Z_{r-1}\mathbf{1}\{E_{r}=e_{r}\}\bigr]=e^{\sigma^{2}c_{r}^{2}/2}\,Q_{e_{r-1}e_{r}}\,\mathbb{E}[Z_{r-1}], 
+
+ because 𝔼 [ 𝟏 { E r = e r } ∣ ℱ r − 1 ] = Q E r − 1 ​ e r \mathbb{E}[\mathbf{1}\{E_{r}=e_{r}\}\mid\mathcal{F}_{r-1}]=Q_{E_{r-1}e_{r}} and E r − 1 = e r − 1 E_{r-1}=e_{r-1} wherever Z r − 1 ≠ 0 Z_{r-1}\neq 0 . Since 𝔼 ⁡ [ Z a ] ≤ e σ 2 ​ c a 2 / 2 ​ ℙ ​ ( E a = e a ) \mathbb{E}[Z_{a}]\leq e^{\sigma^{2}c_{a}^{2}/2}\mathbb{P}(E_{a}=e_{a}) , induction gives the claim.
+∎ 
+
+ Theorem A.2 (Margin bound) . 
+
+ Under Assumption  2.1 , the linear decoder ( 6 ) satisfies, counting ties as errors, 
+
+ (24) 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≤ 𝔼 ⁡ [ exp ⁡ ( − Δ 2 ​ ( 2 ​ W t − 1 ) + 2 8 ​ σ 2 ​ ‖ w ‖ 2 ) ] , ‖ w ‖ 2 := ∑ s ∈ 𝒯 w s 2 . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq\mathbb{E}\!\left[\exp\!\left(-\frac{\Delta^{2}\,(2W_{t}-1)_{+}^{2}}{8\sigma^{2}\|w\|^{2}}\right)\right],\qquad\|w\|^{2}:=\sum_{s\in\mathcal{T}}w_{s}^{2}. 
+
+ Proof. 
+
+ Let [ a , b ] [a,b] be the smallest interval containing 𝒯 ∪ { t } \mathcal{T}\cup\{t\} and fix a regime path e e on it, with margin M ​ ( e ) = Δ 2 ​ ( 2 ​ W ​ ( e ) − 1 ) M(e)=\frac{\Delta}{2}(2W(e)-1) . Write ϵ := 1 \epsilon:=1 if e t = 1 e_{t}=1 and ϵ := − 1 \epsilon:=-1 if e t = 2 e_{t}=2 . Since μ e s − θ = ± Δ / 2 \mu_{e_{s}}-\theta=\pm\Delta/2 according to whether e s e_{s} is regime 2 or 1, on { E a : b = e } \{E_{a:b}=e\} the decoder errs if and only if ϵ ​ ∑ s ∈ 𝒯 w s ​ ξ s ≥ M ⁡ ( e ) \epsilon\sum_{s\in\mathcal{T}}w_{s}\xi_{s}\geq M(e) . For λ ≥ 0 \lambda\geq 0 , Markov’s inequality and Lemma  A.1 give 
+
+ ℙ ( E ^ t ≠ E t , E a : b = e ) ≤ e − λ ​ M ​ ( e ) + λ 2 ​ σ 2 ​ ‖ w ‖ 2 / 2 ℙ ( E a : b = e ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t},\ E_{a:b}=e)\leq e^{-\lambda M(e)+\lambda^{2}\sigma^{2}\|w\|^{2}/2}\,\mathbb{P}(E_{a:b}=e). 
+
+ Take λ = M ​ ( e ) + / ( σ 2 ​ ‖ w ‖ 2 ) \lambda=M(e)_{+}/(\sigma^{2}\|w\|^{2}) and sum over e e .
+∎ 
+
+ For the trailing uniform window, W t ≥ min ⁡ { τ t , m } / m W_{t}\geq\min\{\tau_{t},m\}/m , so the bound depends only on how long ago the last switch occurred. For a stationary two-state chain the age has a simple law. A switch into regime  i i at a given time has probability π j ​ Q j ​ i = π i ​ Q i ​ j = s ¯ / 2 \pi_{j}Q_{ji}=\pi_{i}Q_{ij}=\bar{s}/2 , j ≠ i j\neq i , so that 
+
+ (25) 
+
+ ℙ ⁡ ( τ t = k , E t = i ) = s ¯ 2 ​ Q i ​ i k − 1 , k ≥ 1 . \mathbb{P}(\tau_{t}=k,\ E_{t}=i)=\frac{\bar{s}}{2}\,Q_{ii}^{\,k-1},\qquad k\geq 1. 
+
+ Corollary A.3 (Half-window bound) . 
+
+ Under Assumption  2.1 , for a stationary two-state chain and the trailing uniform window of length m ≤ t m\leq t , 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) \displaystyle\mathbb{P}(\widehat{E}_{t}\neq E_{t}) 
+ ≤ ℙ ( τ t ≥ m ) e − m Δ 2 / ( 8 σ 2 ) + s ¯ 2 ∑ k = 1 m − 1 ( Q 11 k − 1 + Q 22 k − 1 ) exp ( − Δ 2 ​ ( 2 ​ k − m ) + 2 8 ​ σ 2 ​ m ) \displaystyle\leq\mathbb{P}(\tau_{t}\geq m)\,e^{-m\Delta^{2}/(8\sigma^{2})}+\frac{\bar{s}}{2}\sum_{k=1}^{m-1}\bigl(Q_{11}^{k-1}+Q_{22}^{k-1}\bigr)\exp\!\left(-\frac{\Delta^{2}\,(2k-m)_{+}^{2}}{8\sigma^{2}m}\right) 
+
+ (26) 
+
+ ≤ e − m Δ 2 / ( 8 σ 2 ) + s ¯ ( m 2 + 1 + σ Δ π ​ m 2 ) . \displaystyle\leq e^{-m\Delta^{2}/(8\sigma^{2})}+\bar{s}\left(\frac{m}{2}+1+\frac{\sigma}{\Delta}\sqrt{\frac{\pi m}{2}}\right). 
+
+ Proof. 
+
+ Insert W t ≥ min ⁡ { τ t , m } / m W_{t}\geq\min\{\tau_{t},m\}/m and ‖ w ‖ 2 = 1 / m \|w\|^{2}=1/m into ( 24 ) and use ( 25 ). For the second line, bound Q i ​ i k − 1 Q_{ii}^{k-1} by one. The ⌊ m / 2 ⌋ \lfloor m/2\rfloor terms with 2 ​ k ≤ m 2k\leq m are at most one, and the remaining terms, indexed by j = 2 ​ k − m ≥ 1 j=2k-m\geq 1 in steps of two, sum to at most 
+
+ 1 + 1 2 ∫ 0 ∞ e − x 2 Δ 2 / ( 8 σ 2 m ) d x = 1 + σ Δ π ​ m 2 . ∎ 1+\frac{1}{2}\int_{0}^{\infty}e^{-x^{2}\Delta^{2}/(8\sigma^{2}m)}\,dx=1+\frac{\sigma}{\Delta}\sqrt{\frac{\pi m}{2}}.\qed 
+
+ The switching term of g 2 g_{2} is 1 − p min m − 1 ≈ ( 1 − p min ) ​ m 1-p_{\min}^{m-1}\approx(1-p_{\min})\,m , whereas here it is about s ¯ ​ m / 2 \bar{s}\,m/2 . Under martingale-difference residuals, a switch thus causes an error essentially only when it lies in the most recent half of the window, which Figure  7 shows directly. Under independence, Theorem  3.2 makes the average cost of a switch exactly one half. 
+
+ Unequal noise levels. Gaussian residuals with standard deviations σ 1 ≠ σ 2 \sigma_{1}\neq\sigma_{2} are not stochastically ordered, but ψ 1 \psi_{1} and ψ 2 \psi_{2} are still nonincreasing, which is all the proof of Theorem  3.2 uses. With k k observations from the current regime 1, ψ 1 ​ ( k ) = Φ ¯ ​ ( f ⁡ ( k ) ) \psi_{1}(k)=\bar{\Phi}(f(k)) with f ⁡ ( k ) := Δ ⁡ ( k − m / 2 ) / ( k ​ σ 1 2 + ( m − k ) ​ σ 2 2 ) 1 / 2 f(k):=\Delta(k-m/2)/(k\sigma_{1}^{2}+(m-k)\sigma_{2}^{2})^{1/2} , whose derivative has the sign of k ⁡ ( σ 1 2 − σ 2 2 ) / 2 + m ⁡ ( σ 1 2 + 3 ​ σ 2 2 ) / 4 k(\sigma_{1}^{2}-\sigma_{2}^{2})/2+m(\sigma_{1}^{2}+3\sigma_{2}^{2})/4 . This is affine in k k and positive at k = 0 k=0 and k = m k=m , hence on [ 0 , m ] [0,m] , and symmetrically for ψ 2 \psi_{2} . 
+
+ Corollary A.4 (Sharper bounds for the symmetric chain) . 
+
+ In the setting of Theorem  3.2 (i), with F 1 F_{1} stochastically smaller than F 2 F_{2} , let ( E t ) (E_{t}) be the symmetric chain Q ⁡ ( p ) Q(p) and r := ⌈ m / 2 ⌉ − 1 r:=\lceil m/2\rceil-1 . Then 
+
+ (27) 
+
+ P ¯ ​ ( m ) + ( m − 1 ) ​ ( 1 − p ) ​ p m − 2 ​ ( 1 2 − P ¯ ​ ( m ) ) ≤ ℙ ⁡ ( E ^ t ≠ E t ) ≤ p m − 1 ​ P ¯ ​ ( m ) + 1 − p r + 𝟏 ​ { m ​  even } ​ 1 2 ​ ( 1 − p ) ​ p m / 2 − 1 . \bar{P}(m)+(m-1)(1-p)p^{m-2}\bigl(\tfrac{1}{2}-\bar{P}(m)\bigr)\leq\mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq p^{m-1}\bar{P}(m)+1-p^{r}+\mathbf{1}\{m\text{ even}\}\,\tfrac{1}{2}(1-p)p^{m/2-1}. 
+
+ The upper bound is at most the single-regime error plus the probability 1 − p r 1-p^{r} that the last switch lies in the more recent half of the window, with half weight for a switch exactly in the middle, and it never exceeds one. The lower bound is at least the single-regime error whenever P ¯ ​ ( m ) ≤ 1 2 \bar{P}(m)\leq\tfrac{1}{2} . 
+
+ Proof of Corollary  A.4 . 
+
+ For the symmetric chain, ℙ ⁡ ( τ t = k , E t = i ) = 1 2 ​ ( 1 − p ) ​ p k − 1 \mathbb{P}(\tau_{t}=k,E_{t}=i)=\tfrac{1}{2}(1-p)p^{k-1} for k ≥ 1 k\geq 1 , and ℙ ⁡ ( τ t ≥ m , E t = i ) = 1 2 ​ p m − 1 \mathbb{P}(\tau_{t}\geq m,E_{t}=i)=\tfrac{1}{2}p^{m-1} . The argument of Theorem  3.2 (i) therefore gives 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≤ p m − 1 ​ P ¯ ​ ( m ) + 1 − p 2 ​ ∑ k = 1 m − 1 p k − 1 ​ ( ψ 1 ​ ( k ) + ψ 2 ​ ( k ) ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq p^{m-1}\bar{P}(m)+\frac{1-p}{2}\sum_{k=1}^{m-1}p^{k-1}\bigl(\psi_{1}(k)+\psi_{2}(k)\bigr). 
+
+ For k < m / 2 k<m/2 , pairing gives ψ 2 ​ ( m − k ) = 1 − ψ 1 ​ ( k ) \psi_{2}(m-k)=1-\psi_{1}(k) , so 
+
+ p k − 1 ​ ψ 1 ​ ( k ) + p m − k − 1 ​ ψ 2 ​ ( m − k ) ≤ p k − 1 ​ ( ψ 1 ​ ( k ) + ψ 2 ​ ( m − k ) ) = p k − 1 , p^{k-1}\psi_{1}(k)+p^{m-k-1}\psi_{2}(m-k)\leq p^{k-1}\bigl(\psi_{1}(k)+\psi_{2}(m-k)\bigr)=p^{k-1}, 
+
+ and likewise with the regimes exchanged. For even m m the term k = m / 2 k=m/2 contributes p m / 2 − 1 ​ ( ψ 1 ​ ( m / 2 ) + ψ 2 ​ ( m / 2 ) ) = p m / 2 − 1 p^{m/2-1}\bigl(\psi_{1}(m/2)+\psi_{2}(m/2)\bigr)=p^{m/2-1} . Summing over the r r values k < m / 2 k<m/2 , 
+
+ 1 − p 2 ​ ∑ k = 1 m − 1 p k − 1 ​ ( ψ 1 ​ ( k ) + ψ 2 ​ ( k ) ) ≤ ( 1 − p ) ​ ∑ k = 1 r p k − 1 + 𝟏 ​ { m ​  even } ​ 1 − p 2 ​ p m / 2 − 1 , \frac{1-p}{2}\sum_{k=1}^{m-1}p^{k-1}\bigl(\psi_{1}(k)+\psi_{2}(k)\bigr)\leq(1-p)\sum_{k=1}^{r}p^{k-1}+\mathbf{1}\{m\text{ even}\}\,\frac{1-p}{2}\,p^{m/2-1}, 
+
+ which is the upper bound. For the lower bound, keep the events 𝒜 k , i \mathcal{A}_{k,i} of the proof of Theorem  3.2 (ii), which have probability 1 2 ​ ( 1 − p ) ​ p m − 2 \tfrac{1}{2}(1-p)p^{m-2} and error ψ i ​ ( k ) \psi_{i}(k) . On the rest of { τ t = k , E t = i } \{\tau_{t}=k,\ E_{t}=i\} , which has probability 1 2 ​ ( 1 − p ) ​ ( p k − 1 − p m − 2 ) \tfrac{1}{2}(1-p)(p^{k-1}-p^{m-2}) , the error is at least ψ i ​ ( m ) = P ( i ) ​ ( m ) \psi_{i}(m)=P^{(i)}(m) by monotonicity. Since ∑ k < m ( 1 − p ) ​ p k − 1 = 1 − p m − 1 \sum_{k<m}(1-p)p^{k-1}=1-p^{m-1} , 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≥ P ¯ ​ ( m ) − ( m − 1 ) ​ ( 1 − p ) ​ p m − 2 ​ P ¯ ​ ( m ) + ( 1 − p ) ​ p m − 2 2 ​ ∑ k = 1 m − 1 ( ψ 1 ​ ( k ) + ψ 2 ​ ( k ) ) , \mathbb{P}(\widehat{E}_{t}\neq E_{t})\geq\bar{P}(m)-(m-1)(1-p)p^{m-2}\bar{P}(m)+\frac{(1-p)p^{m-2}}{2}\sum_{k=1}^{m-1}\bigl(\psi_{1}(k)+\psi_{2}(k)\bigr), 
+
+ and the pairing identity gives the lower bound.
+∎ 
+
+ Comparing all windows. The sharp asymptotics of Corollary  3.3 , Proposition  3.4 and Corollary  4.3 rest on one lemma, which bounds the error of every competing window from below at once. What makes the comparison uniform is that the lower bound (iii) holds for every window length, with functions F F and r r that do not depend on the switching probabilities. 
+
+ Lemma A.5 (Comparing all windows) . 
+
+ Let s → 0 s\to 0 , write ℓ := log ⁡ ( 1 / s ) \ell:=\log(1/s) , and for each s s let P s ≥ 0 P_{s}\geq 0 be a function on a set ℳ s ⊂ [ 1 , C / s ] \mathcal{M}_{s}\subset[1,C/s] of window lengths, with C C fixed. Let a , b , I > 0 a,b,I>0 be constants and F , r F,r functions on [ 1 , ∞ ) [1,\infty) , not depending on s s , such that 
+
+ (i) 
+
+ for every δ > 0 \delta>0 there is c δ > 0 c_{\delta}>0 with F ⁡ ( m ) ≥ c δ ​ e − m ⁡ ( I + δ ) F(m)\geq c_{\delta}e^{-m(I+\delta)} for all m ≥ 1 m\geq 1 , 
+
+ (ii) 
+
+ r ≥ 0 r\geq 0 , and r ⁡ ( m ) → 1 r(m)\to 1 as m → ∞ m\to\infty , 
+
+ (iii) 
+
+ for all m ∈ ℳ s m\in\mathcal{M}_{s} , 
+
+ P s ​ ( m ) ≥ ( 1 − a ​ s ) m ​ [ F ⁡ ( m ) + b ​ s ​ ( m − 1 ) ​ r ​ ( m ) ] − ϵ s , P_{s}(m)\geq(1-as)^{m}\bigl[F(m)+b\,s\,(m-1)\,r(m)\bigr]-\epsilon_{s}, 
+
+ where ϵ s = o ⁡ ( s ​ ℓ ) \epsilon_{s}=o(s\ell) does not depend on m m . 
+
+ Then inf m ∈ ℳ s P s ​ ( m ) ≥ ( b ​ s ​ ℓ / I ) ​ ( 1 − o ⁡ ( 1 ) ) \inf_{m\in\mathcal{M}_{s}}P_{s}(m)\geq(bs\ell/I)(1-o(1)) . If moreover m s ∈ ℳ s m_{s}\in\mathcal{M}_{s} and P s ​ ( m s ) ≤ ( b ​ s ​ ℓ / I ) ​ ( 1 + o ⁡ ( 1 ) ) P_{s}(m_{s})\leq(bs\ell/I)(1+o(1)) , then m s = ( ℓ / I ) ​ ( 1 + o ⁡ ( 1 ) ) m_{s}=(\ell/I)(1+o(1)) . 
+
+ Proof. 
+
+ Fix η ∈ ( 0 , 1 / 2 ) \eta\in(0,1/2) , put δ := η ​ I / 2 \delta:=\eta I/2 , and let s s be small. We use ( 1 − a ​ s ) m ≥ 1 − a ​ s ​ m (1-as)^{m}\geq 1-asm and, for a ​ s ≤ 1 / 2 as\leq 1/2 , ( 1 − a ​ s ) m ≥ e − 2 ​ a ​ s ​ m (1-as)^{m}\geq e^{-2asm} . Split ℳ s \mathcal{M}_{s} into three ranges. 
+
+ (a) 
+
+ m ≤ ( 1 − η ) ​ ℓ / I m\leq(1-\eta)\ell/I . Then ( 1 − a ​ s ) m ≥ 1 − a ​ s ​ ℓ / I ≥ 1 / 2 (1-as)^{m}\geq 1-as\ell/I\geq 1/2 , and since ( 1 − η ) ​ ( 1 + η / 2 ) ≤ 1 − η / 2 (1-\eta)(1+\eta/2)\leq 1-\eta/2 , 
+
+ P s ​ ( m ) ≥ 1 2 ​ c δ ​ s ( 1 − η ) ​ ( 1 + η / 2 ) − ϵ s ≥ 1 2 ​ c δ ​ s 1 − η / 2 − ϵ s . P_{s}(m)\geq\tfrac{1}{2}c_{\delta}\,s^{(1-\eta)(1+\eta/2)}-\epsilon_{s}\geq\tfrac{1}{2}c_{\delta}\,s^{1-\eta/2}-\epsilon_{s}. 
+
+ (b) 
+
+ ( 1 − η ) ​ ℓ / I < m ≤ 1 / ( a ​ s ​ ℓ ) (1-\eta)\ell/I<m\leq 1/(as\ell) . Then ( 1 − a ​ s ) m ≥ 1 − 1 / ℓ (1-as)^{m}\geq 1-1/\ell . Since r r does not depend on s s and r ⁡ ( m ) → 1 r(m)\to 1 , r ≥ 1 − η r\geq 1-\eta on [ ( 1 − η ) ​ ℓ / I , ∞ ) [(1-\eta)\ell/I,\infty) for small s s , and 
+
+ P s ​ ( m ) ≥ ( 1 − 1 ℓ ) ​ ( 1 − η ) ​ b ​ s ​ ( m − 1 ) − ϵ s ≥ ( 1 − η ) 2 ​ b ​ s ​ ℓ I ​ ( 1 − o ⁡ ( 1 ) ) . P_{s}(m)\geq\Bigl(1-\frac{1}{\ell}\Bigr)(1-\eta)\,b\,s\,(m-1)-\epsilon_{s}\geq(1-\eta)^{2}\,\frac{bs\ell}{I}\,(1-o(1)). 
+
+ (c) 
+
+ 1 / ( a ​ s ​ ℓ ) < m ≤ C / s 1/(as\ell)<m\leq C/s . Then ( 1 − a ​ s ) m ≥ e − 2 ​ a ​ C (1-as)^{m}\geq e^{-2aC} and, for small s s , r ⁡ ( m ) ≥ 1 / 2 r(m)\geq 1/2 , so 
+
+ P s ​ ( m ) ≥ e − 2 ​ a ​ C ​ b 2 ​ ( 1 a ​ ℓ − s ) − ϵ s . P_{s}(m)\geq e^{-2aC}\,\frac{b}{2}\,\Bigl(\frac{1}{a\ell}-s\Bigr)-\epsilon_{s}. 
+
+ Each bound holds uniformly over its range, and the bounds in (a) and (c), divided by s ​ ℓ s\ell , tend to infinity. Hence inf ℳ s P s ≥ ( 1 − η ) 2 ​ ( b ​ s ​ ℓ / I ) ​ ( 1 − o ⁡ ( 1 ) ) \inf_{\mathcal{M}_{s}}P_{s}\geq(1-\eta)^{2}(bs\ell/I)(1-o(1)) , and η \eta is arbitrary. For the second claim, (a) and (c) show that m s m_{s} lies in range (b) for small s s , so m s > ( 1 − η ) ​ ℓ / I m_{s}>(1-\eta)\ell/I , and by (iii) 
+
+ ( 1 − 1 ℓ ) ​ r ​ ( m s ) ​ b ​ s ​ ( m s − 1 ) − ϵ s ≤ P s ​ ( m s ) ≤ b ​ s ​ ℓ I ​ ( 1 + o ⁡ ( 1 ) ) . \Bigl(1-\frac{1}{\ell}\Bigr)r(m_{s})\,b\,s\,(m_{s}-1)-\epsilon_{s}\leq P_{s}(m_{s})\leq\frac{bs\ell}{I}\,(1+o(1)). 
+
+ Since m s → ∞ m_{s}\to\infty , r ⁡ ( m s ) → 1 r(m_{s})\to 1 , so m s ≤ ( ℓ / I ) ​ ( 1 + o ⁡ ( 1 ) ) m_{s}\leq(\ell/I)(1+o(1)) , and η \eta is arbitrary.
+∎ 
+
+ Long windows. Lemma  A.5 compares windows of length at most C / s C/s . For two regimes, longer windows are excluded by the identity ( 12 ). For more regimes the chain need not be reversible, and a rotation of sojourns replaces the time reversal. 
+
+ Lemma A.6 (Long windows) . 
+
+ Let ( E t ) (E_{t}) be a stationary Markov chain with transition matrix Q Q , let the observations be independent given the regime path with Y s ∼ F E s Y_{s}\sim F_{E_{s}} , and apply the decoder ( 5 ) to the trailing window of length m ≤ t m\leq t . Let 
+
+ ρ := min { 1 , π b ​ Q c ​ a π a ​ Q a ​ b : a ≠ b , c ≠ a , Q a ​ b > 0 , Q c ​ a > 0 } . \rho:=\min\Bigl\{1,\ \frac{\pi_{b}Q_{ca}}{\pi_{a}Q_{ab}}\ :\ a\neq b,\ c\neq a,\ Q_{ab}>0,\ Q_{ca}>0\Bigr\}. 
+
+ Then 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≥ ρ 1 + ρ ​ ℙ ​ ( E t − m + 1 ≠ E t , Q E t ​ E t − m + 1 > 0 ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\geq\frac{\rho}{1+\rho}\,\mathbb{P}\bigl(E_{t-m+1}\neq E_{t},\ Q_{E_{t}E_{t-m+1}}>0\bigr). 
+
+ For two regimes ρ = 1 \rho=1 , and the bound reduces to the switching term 1 2 ​ ℙ ​ ( E t − m + 1 ≠ E t ) \tfrac{1}{2}\mathbb{P}(E_{t-m+1}\neq E_{t}) of Theorem  3.2 (ii). 
+
+ Proof. 
+
+ Given the regime path e e of the window, the window sum has a law that depends only on the composition n ⁡ ( e ) n(e) of the window, the number of its observations from each regime, so the decoder returns regime  r r with a probability g r ​ ( n ​ ( e ) ) g_{r}(n(e)) . Writing ℙ ⁡ ( n ) \mathbb{P}(n) and ℙ ⁡ ( n , r ) \mathbb{P}(n,r) for the probabilities that the window has composition n n , and in addition that E t = r E_{t}=r , 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) = ∑ n [ ℙ ⁡ ( n ) − ∑ r g r ​ ( n ) ​ ℙ ​ ( n , r ) ] ≥ ∑ n [ ℙ ⁡ ( n ) − max r ⁡ ℙ ⁡ ( n , r ) ] . \mathbb{P}(\widehat{E}_{t}\neq E_{t})=\sum_{n}\Bigl[\mathbb{P}(n)-\sum_{r}g_{r}(n)\,\mathbb{P}(n,r)\Bigr]\geq\sum_{n}\Bigl[\mathbb{P}(n)-\max_{r}\mathbb{P}(n,r)\Bigr]. 
+
+ Write a path as a sequence of sojourns in regimes r 1 , … , r J r_{1},\ldots,r_{J} with lengths ℓ 1 , … , ℓ J \ell_{1},\ldots,\ell_{J} , oldest first, so that 
+
+ ℙ ⁡ ( e ) = π r 1 ​ ∏ j = 1 J Q r j ​ r j ℓ j − 1 ​ ∏ j = 1 J − 1 Q r j ​ r j + 1 , \mathbb{P}(e)=\pi_{r_{1}}\prod_{j=1}^{J}Q_{r_{j}r_{j}}^{\ell_{j}-1}\prod_{j=1}^{J-1}Q_{r_{j}r_{j+1}}, 
+
+ and let B B be the set of paths with r J ≠ r 1 r_{J}\neq r_{1} and Q r J ​ r 1 > 0 Q_{r_{J}r_{1}}>0 . Moving the oldest sojourn to the end maps e ∈ B e\in B to the path e ′ e^{\prime} with sojourns ( r 2 , ℓ 2 ) , … , ( r J , ℓ J ) , ( r 1 , ℓ 1 ) (r_{2},\ell_{2}),\ldots,(r_{J},\ell_{J}),(r_{1},\ell_{1}) . The map is injective, e ′ e^{\prime} has the same composition as e e and current regime r 1 ≠ r J r_{1}\neq r_{J} , and 
+
+ ℙ ⁡ ( e ′ ) ℙ ⁡ ( e ) = π r 2 ​ Q r J ​ r 1 π r 1 ​ Q r 1 ​ r 2 ≥ ρ . \frac{\mathbb{P}(e^{\prime})}{\mathbb{P}(e)}=\frac{\pi_{r_{2}}Q_{r_{J}r_{1}}}{\pi_{r_{1}}Q_{r_{1}r_{2}}}\geq\rho. 
+
+ Fix n n and let r ⋆ r^{\star} maximize ℙ ⁡ ( n , r ) \mathbb{P}(n,r) . The map sends the paths of B B with composition n n and current regime r ⋆ r^{\star} to paths with composition n n and another current regime, so ℙ ⁡ ( n ) − ℙ ⁡ ( n , r ⋆ ) ≥ ρ ​ ℙ ​ ( B , n , r ⋆ ) \mathbb{P}(n)-\mathbb{P}(n,r^{\star})\geq\rho\,\mathbb{P}(B,n,r^{\star}) , and trivially ℙ ⁡ ( n ) − ℙ ⁡ ( n , r ⋆ ) ≥ ℙ ⁡ ( B , n ) − ℙ ⁡ ( B , n , r ⋆ ) \mathbb{P}(n)-\mathbb{P}(n,r^{\star})\geq\mathbb{P}(B,n)-\mathbb{P}(B,n,r^{\star}) . Multiplying the second inequality by ρ ≤ 1 \rho\leq 1 and adding gives ℙ ⁡ ( n ) − ℙ ⁡ ( n , r ⋆ ) ≥ ρ ​ ℙ ​ ( B , n ) / ( 1 + ρ ) \mathbb{P}(n)-\mathbb{P}(n,r^{\star})\geq\rho\,\mathbb{P}(B,n)/(1+\rho) , and summing over n n proves the bound. For two regimes r 2 = r J r_{2}=r_{J} on B B , so the ratio is π r 2 ​ Q r 2 ​ r 1 / ( π r 1 ​ Q r 1 ​ r 2 ) = 1 \pi_{r_{2}}Q_{r_{2}r_{1}}/(\pi_{r_{1}}Q_{r_{1}r_{2}})=1 , and ℙ ⁡ ( E t − m + 1 ≠ E t ) = 2 ​ π 1 ​ π 2 ​ ( 1 − λ m − 1 ) \mathbb{P}(E_{t-m+1}\neq E_{t})=2\pi_{1}\pi_{2}(1-\lambda^{m-1}) .
+∎ 
+
+ Proof of Corollary  3.3 . 
+
+ (i) Let p min > 0 p_{\min}>0 , and write P ⁡ ( m ) P(m) for the error of the window of length m m . For every m ≥ 1 m\geq 1 , the two bounds of Theorem  3.2 (ii) and the minimality of m A m_{A} give P ⁡ ( m A ) ≤ A ⁡ ( m A ) ≤ A ⁡ ( m ) ≤ P ⁡ ( m ) / p min m − 1 P(m_{A})\leq A(m_{A})\leq A(m)\leq P(m)/p_{\min}^{\,m-1} . If the infimum P ⋆ P^{\star} is attained at m ⋆ m^{\star} , taking m = m ⋆ m=m^{\star} gives the bound P ⋆ / p min m ⋆ − 1 P^{\star}/p_{\min}^{\,m^{\star}-1} . 
+
+ (ii) Setting the derivative to zero gives φ ⁡ ( z ) ​ Δ 2 / ( 4 ​ σ 2 ​ z ) = s ¯ \varphi(z)\Delta^{2}/(4\sigma^{2}z)=\bar{s} with z = m ​ Δ / ( 2 ​ σ ) z=\sqrt{m}\,\Delta/(2\sigma) . 
+
+ (iii) Write ε := 1 − p min \varepsilon:=1-p_{\min} , ℓ := log ⁡ ( 1 / s ¯ ) \ell:=\log(1/\bar{s}) , and P ⁡ ( m ) P(m) for the error of the window of length m m . Since the switching probabilities have a fixed ratio, π \pi and a := ε / s ¯ a:=\varepsilon/\bar{s} are constants, and a ≥ 1 a\geq 1 because s ¯ ≤ ε \bar{s}\leq\varepsilon . 
+
+ Long windows. For small ε \varepsilon , 0 ≤ λ = 1 − Q 12 − Q 21 ≤ 1 − ε 0\leq\lambda=1-Q_{12}-Q_{21}\leq 1-\varepsilon , so Theorem  3.2 (ii) gives P ⁡ ( m ) ≥ π 1 ​ π 2 ​ ( 1 − ( 1 − ε ) m − 1 ) ≥ π 1 ​ π 2 ​ ( 1 − e − 1 ) P(m)\geq\pi_{1}\pi_{2}\bigl(1-(1-\varepsilon)^{m-1}\bigr)\geq\pi_{1}\pi_{2}(1-e^{-1}) whenever m − 1 ≥ 1 / ε m-1\geq 1/\varepsilon . By the upper bound below, P ⋆ → 0 P^{\star}\to 0 , so for small s ¯ \bar{s} the optimum lies among the windows of length at most 2 / ε ≤ 2 / s ¯ 2/\varepsilon\leq 2/\bar{s} , and it suffices to apply Lemma  A.5 with s := s ¯ s:=\bar{s} to these windows. 
+
+ Single-regime errors. By Chernoff’s bound, P ( i ) ​ ( m ) ≤ e − m ​ I i P^{(i)}(m)\leq e^{-mI_{i}} . The lower bound in Cramér’s theorem [ 11 , Theorem 2.2.3] , applied to the open half-line beyond θ \theta , and the continuity of the rate function at θ \theta , an interior point of its domain, give lim inf m m − 1 ​ log ⁡ P ( i ) ​ ( m ) ≥ − I i \liminf_{m}m^{-1}\log P^{(i)}(m)\geq-I_{i} . Since P ( i ) ​ ( m ) > 0 P^{(i)}(m)>0 for every m m , for every δ > 0 \delta>0 there is c δ > 0 c_{\delta}>0 with P ( i ) ​ ( m ) ≥ c δ ​ e − m ⁡ ( I i + δ ) P^{(i)}(m)\geq c_{\delta}e^{-m(I_{i}+\delta)} for all m m . Hence, with π min := min i ⁡ π i \pi_{\min}:=\min_{i}\pi_{i} , 
+
+ π min ​ c δ ​ e − m ⁡ ( I + δ ) ≤ P ¯ ​ ( m ) ≤ e − m ​ I . \pi_{\min}\,c_{\delta}\,e^{-m(I+\delta)}\leq\bar{P}(m)\leq e^{-mI}. 
+
+ Upper bound. For m 0 := ⌈ ℓ / I ⌉ m_{0}:=\lceil\ell/I\rceil , which is at most 2 / ε 2/\varepsilon for small s ¯ \bar{s} , P ¯ ​ ( m 0 ) ≤ s ¯ \bar{P}(m_{0})\leq\bar{s} , so the upper bound of Theorem  3.2 (ii) gives 
+
+ P ⋆ ≤ P ⁡ ( m 0 ) ≤ A ⁡ ( m 0 ) ≤ s ¯ + s ¯ ​ ℓ 2 ​ I = s ¯ ​ ℓ 2 ​ I ​ ( 1 + o ⁡ ( 1 ) ) . P^{\star}\leq P(m_{0})\leq A(m_{0})\leq\bar{s}+\frac{\bar{s}\,\ell}{2I}=\frac{\bar{s}\,\ell}{2I}\,(1+o(1)). 
+
+ Lower bound. By Theorem  3.2 (ii), for every m m , 
+
+ P ⁡ ( m ) ≥ p min m − 1 ​ A ​ ( m ) ≥ ( 1 − a ​ s ¯ ) m ​ [ P ¯ ​ ( m ) + s ¯ 2 ​ ( m − 1 ) ] , P(m)\geq p_{\min}^{m-1}A(m)\geq(1-a\bar{s})^{m}\Bigl[\bar{P}(m)+\frac{\bar{s}}{2}\,(m-1)\Bigr], 
+
+ which is condition (iii) of the lemma with F := P ¯ F:=\bar{P} , b := 1 / 2 b:=1/2 , r ≡ 1 r\equiv 1 and ϵ s := 0 \epsilon_{s}:=0 . The lemma gives P ⋆ ≥ ( s ¯ ​ ℓ / ( 2 ​ I ) ) ​ ( 1 − o ⁡ ( 1 ) ) P^{\star}\geq(\bar{s}\ell/(2I))(1-o(1)) and, with the upper bound, m ⋆ = ( ℓ / I ) ​ ( 1 + o ⁡ ( 1 ) ) m^{\star}=(\ell/I)(1+o(1)) . The function A A satisfies the same condition and A ⁡ ( m A ) ≤ A ⁡ ( m 0 ) A(m_{A})\leq A(m_{0}) . Since A ⁡ ( m ) ≥ s ¯ ​ ( m − 1 ) / 2 A(m)\geq\bar{s}(m-1)/2 , also m A ≤ 1 + 2 ​ A ​ ( m 0 ) / s ¯ = O ⁡ ( ℓ ) m_{A}\leq 1+2A(m_{0})/\bar{s}=O(\ell) , and the lemma gives m A = ( ℓ / I ) ​ ( 1 + o ⁡ ( 1 ) ) m_{A}=(\ell/I)(1+o(1)) . 
+
+ Gaussian residuals. Here I i = ( θ − μ i ) 2 / ( 2 ​ σ 2 ) = Δ 2 / ( 8 ​ σ 2 ) I_{i}=(\theta-\mu_{i})^{2}/(2\sigma^{2})=\Delta^{2}/(8\sigma^{2}) , and both ℓ \ell and z κ 2 / 2 z_{\kappa}^{2}/2 equal log ⁡ ( 1 / κ ) ​ ( 1 + o ⁡ ( 1 ) ) \log(1/\kappa)(1+o(1)) .
+∎ 
+
+ Proof of Proposition  3.4 . 
+
+ By Cauchy–Schwarz, 1 4 = ( ∫ 0 u g g ) 2 ≤ u g ​ ∫ 0 u g g 2 ≤ c g \tfrac{1}{4}=(\int_{0}^{u_{g}}g)^{2}\leq u_{g}\int_{0}^{u_{g}}g^{2}\leq c_{g} . Let G ⁡ ( u ) := ∫ 0 u g G(u):=\int_{0}^{u}g and v g := ∫ g 2 v_{g}:=\int g^{2} , which is finite because g ≤ g ⁡ ( 0 ) g\leq g(0) . Since g g is nonincreasing and ∫ u g ∞ g = 1 / 2 \int_{u_{g}}^{\infty}g=1/2 , g g is positive on [ 0 , u g ] [0,u_{g}] and on a right neighbourhood of u g u_{g} . 
+
+ Weights. By stationarity and reversibility, E t , E t − 1 , … , E 1 E_{t},E_{t-1},\ldots,E_{1} are the first t t states of a stationary symmetric chain. Theorem  A.2 bounds the error at time t t , and for Gaussian residuals the formula used below gives it, as the expectation of a bounded continuous function of these states and of the weights g ⁡ ( j / L ) / ∑ k < t g ⁡ ( k / L ) g(j/L)/\sum_{k<t}g(k/L) , 0 ≤ j < t 0\leq j<t . These converge as t → ∞ t\to\infty , so by dominated convergence P L P_{L} obeys the same bound, and the same formula, with the weights 
+
+ w t − j ( L ) := g ⁡ ( j / L ) ∑ k ≥ 0 g ⁡ ( k / L ) , j ≥ 0 , w^{(L)}_{t-j}:=\frac{g(j/L)}{\sum_{k\geq 0}g(k/L)},\qquad j\geq 0, 
+
+ on a regime path extended to the infinite past. Write G L ​ ( x ) := ∑ 0 ≤ j < x w t − j ( L ) G_{L}(x):=\sum_{0\leq j<x}w^{(L)}_{t-j} . Since g g is nonincreasing, comparing sums with integrals gives L ≤ ∑ k ≥ 0 g ⁡ ( k / L ) ≤ L + g ⁡ ( 0 ) L\leq\sum_{k\geq 0}g(k/L)\leq L+g(0) and L ​ G ​ ( u ) ≤ ∑ 0 ≤ j < u ​ L g ⁡ ( j / L ) ≤ L ​ G ​ ( u ) + g ⁡ ( 0 ) LG(u)\leq\sum_{0\leq j<uL}g(j/L)\leq LG(u)+g(0) , and likewise for g 2 g^{2} . Hence, for all u ≥ 0 u\geq 0 and L ≥ 1 L\geq 1 , 
+
+ (28) 
+
+ | G L ​ ( u ​ L ) − G ⁡ ( u ) | ≤ g ⁡ ( 0 ) L , v g ( 1 + g ⁡ ( 0 ) / L ) 2 ≤ L ​ ‖ w ( L ) ‖ 2 ≤ v g + g ​ ( 0 ) 2 L . |G_{L}(uL)-G(u)|\leq\frac{g(0)}{L},\qquad\frac{v_{g}}{(1+g(0)/L)^{2}}\leq L\|w^{(L)}\|^{2}\leq v_{g}+\frac{g(0)^{2}}{L}. 
+
+ Upper bound. Since the τ t \tau_{t} most recent observations come from the current regime, W t ≥ G L ​ ( τ t ) W_{t}\geq G_{L}(\tau_{t}) . Fix δ ∈ ( 0 , 1 / 4 ) \delta\in(0,1/4) and let 
+
+ η := 2 ​ G ​ ( u g + δ ) − 1 > 0 , u ∞ := inf { u : 2 ​ G ​ ( u ) − 1 ≥ 1 − δ } . \eta:=2G(u_{g}+\delta)-1>0,\qquad u_{\infty}:=\inf\{u:2G(u)-1\geq 1-\delta\}. 
+
+ By ( 28 ), for L ≥ 4 ​ g ​ ( 0 ) / min ⁡ { η , δ } L\geq 4g(0)/\min\{\eta,\delta\} , 2 ​ G L ​ ( k ) − 1 ≥ η / 2 2G_{L}(k)-1\geq\eta/2 for k > ( u g + δ ) ​ L k>(u_{g}+\delta)L and 2 ​ G L ​ ( k ) − 1 ≥ 1 − 2 ​ δ 2G_{L}(k)-1\geq 1-2\delta for k > u ∞ ​ L k>u_{\infty}L . Split ( 24 ) according to τ t ≤ ( u g + δ ) ​ L \tau_{t}\leq(u_{g}+\delta)L , ( u g + δ ) ​ L < τ t ≤ u ∞ ​ L (u_{g}+\delta)L<\tau_{t}\leq u_{\infty}L and τ t > u ∞ ​ L \tau_{t}>u_{\infty}L , and use ℙ ⁡ ( τ t = k ) ≤ 1 − p \mathbb{P}(\tau_{t}=k)\leq 1-p for the symmetric chain. With α L := Δ 2 / ( 8 ​ σ 2 ​ ‖ w ( L ) ‖ 2 ) \alpha_{L}:=\Delta^{2}/(8\sigma^{2}\|w^{(L)}\|^{2}) , 
+
+ P L ≤ ( 1 − p ) ( u g + δ ) L + ( 1 − p ) u ∞ L e − η 2 α L / 4 + e − ( 1 − 2 ​ δ ) 2 ​ α L . P_{L}\leq(1-p)(u_{g}+\delta)L+(1-p)\,u_{\infty}L\,e^{-\eta^{2}\alpha_{L}/4}+e^{-(1-2\delta)^{2}\alpha_{L}}. 
+
+ Take L := 8 ​ ( 1 + δ ) 2 ​ ( 1 − 2 ​ δ ) − 2 ​ v g ​ ( σ 2 / Δ 2 ) ​ log ⁡ ( 1 / κ ) L:=8(1+\delta)^{2}(1-2\delta)^{-2}v_{g}(\sigma^{2}/\Delta^{2})\log(1/\kappa) . For small κ \kappa , L ​ ‖ w ( L ) ‖ 2 ≤ ( 1 + δ ) ​ v g L\|w^{(L)}\|^{2}\leq(1+\delta)v_{g} by ( 28 ), so ( 1 − 2 ​ δ ) 2 ​ α L ≥ ( 1 + δ ) ​ log ⁡ ( 1 / κ ) (1-2\delta)^{2}\alpha_{L}\geq(1+\delta)\log(1/\kappa) and α L ≥ log ⁡ ( 1 / κ ) \alpha_{L}\geq\log(1/\kappa) . The last two terms are then at most ( 1 − p ) ​ u ∞ ​ L ​ κ η 2 / 4 + κ 1 + δ = o ⁡ ( κ ​ log ⁡ ( 1 / κ ) ) (1-p)u_{\infty}L\,\kappa^{\eta^{2}/4}+\kappa^{1+\delta}=o(\kappa\log(1/\kappa)) , and the first is 8 ​ ( u g + δ ) ​ ( 1 + δ ) 2 ​ ( 1 − 2 ​ δ ) − 2 ​ v g ​ κ ​ log ⁡ ( 1 / κ ) 8(u_{g}+\delta)(1+\delta)^{2}(1-2\delta)^{-2}v_{g}\,\kappa\log(1/\kappa) . Let δ → 0 \delta\to 0 . 
+
+ Lower bound. Let the residuals be independent N ⁡ ( 0 , σ 2 ) N(0,\sigma^{2}) variables, independent of the regimes. Given the regime path, S t S_{t} is normal with variance σ 2 ​ ‖ w ‖ 2 \sigma^{2}\|w\|^{2} , and the decoder errs with probability Φ ¯ ​ ( Δ ⁡ ( 2 ​ W t − 1 ) / ( 2 ​ σ ​ ‖ w ‖ ) ) \bar{\Phi}\bigl(\Delta(2W_{t}-1)/(2\sigma\|w\|)\bigr) , which is at least Φ ¯ ​ ( Δ / ( 2 ​ σ ​ ‖ w ‖ ) ) \bar{\Phi}(\Delta/(2\sigma\|w\|)) on every path. Fix δ ∈ ( 0 , min ⁡ { 1 , u g } ) \delta\in(0,\min\{1,u_{g}\}) . Since g > 0 g>0 on [ 0 , u g ] [0,u_{g}] , η := 1 − 2 ​ G ​ ( u g − δ ) > 0 \eta:=1-2G(u_{g}-\delta)>0 . Choose c > u g c>u_{g} with 1 − G ⁡ ( c ) ≤ η / 8 1-G(c)\leq\eta/8 . By ( 28 ) there is L 0 ≥ ( 1 − δ ) ​ v g L_{0}\geq(1-\delta)v_{g} , depending on g g , δ \delta and Δ / σ \Delta/\sigma but not on p p , such that for every L ≥ L 0 L\geq L_{0} : 
+
+ (a) 
+
+ L ​ ‖ w ( L ) ‖ 2 ≥ ( 1 − δ ) ​ v g L\|w^{(L)}\|^{2}\geq(1-\delta)\,v_{g} , 
+
+ (b) 
+
+ g ⁡ ( 0 ) / L ≤ η / 8 g(0)/L\leq\eta/8 , so that G L ​ ( ( u g − δ ) ​ L ) ≤ G ⁡ ( u g − δ ) + η / 8 G_{L}\bigl((u_{g}-\delta)L\bigr)\leq G(u_{g}-\delta)+\eta/8 and 1 − G L ​ ( c ​ L ) ≤ η / 4 1-G_{L}(cL)\leq\eta/4 , 
+
+ (c) 
+
+ Φ ¯ ​ ( η ​ Δ / ( 8 ​ σ ​ ‖ w ( L ) ‖ ) ) ≤ δ \bar{\Phi}\bigl(\eta\Delta/(8\sigma\|w^{(L)}\|)\bigr)\leq\delta . 
+
+ Let L ≥ L 0 L\geq L_{0} and, for 1 ≤ k ≤ ( u g − δ ) ​ L 1\leq k\leq(u_{g}-\delta)L , let B k B_{k} be the event that τ t = k \tau_{t}=k and no other switch occurs in the last ⌈ c ​ L ⌉ \lceil cL\rceil steps. On B k B_{k} the current regime carries the weights at lags j < k j<k and at most those at lags j ≥ c ​ L j\geq cL , so by (b) 
+
+ 2 ​ W t − 1 ≤ 2 ​ ( G ⁡ ( u g − δ ) + η 8 + η 4 ) − 1 = − η 4 , 2W_{t}-1\leq 2\Bigl(G(u_{g}-\delta)+\frac{\eta}{8}+\frac{\eta}{4}\Bigr)-1=-\frac{\eta}{4}, 
+
+ and by (c) the error is at least 1 − δ 1-\delta . For the symmetric chain ℙ ⁡ ( B k ) ≥ ( 1 − p ) ​ p c ​ L \mathbb{P}(B_{k})\geq(1-p)p^{cL} , and the event that no switch occurs in the last ⌈ c ​ L ⌉ \lceil cL\rceil steps has probability at least p c ​ L p^{cL} . These events are disjoint, so by (a) 
+
+ (29) 
+
+ P L ≥ p c ​ L ​ [ ( 1 − δ ) ​ ( 1 − p ) ​ ( ( u g − δ ) ​ L − 1 ) + Φ ¯ ​ ( Δ 2 ​ σ ​ L ( 1 − δ ) ​ v g ) ] , L ≥ L 0 . P_{L}\geq p^{cL}\Bigl[(1-\delta)(1-p)\bigl((u_{g}-\delta)L-1\bigr)+\bar{\Phi}\Bigl(\frac{\Delta}{2\sigma}\sqrt{\frac{L}{(1-\delta)v_{g}}}\Bigr)\Bigr],\qquad L\geq L_{0}. 
+
+ For L < L 0 L<L_{0} , ‖ w ( L ) ‖ ≥ w t ( L ) ≥ g ⁡ ( 0 ) / ( g ⁡ ( 0 ) + L 0 ) \|w^{(L)}\|\geq w^{(L)}_{t}\geq g(0)/(g(0)+L_{0}) , so P L ≥ Φ ¯ ​ ( Δ ⁡ ( g ⁡ ( 0 ) + L 0 ) / ( 2 ​ σ ​ g ​ ( 0 ) ) ) P_{L}\geq\bar{\Phi}\bigl(\Delta(g(0)+L_{0})/(2\sigma g(0))\bigr) , a positive constant independent of p p . 
+
+ We apply Lemma  A.5 with s := 1 − p s:=1-p and the variable m := L / ( ( 1 − δ ) ​ v g ) m:=L/((1-\delta)v_{g}) , which ranges over ℳ s := { L / ( ( 1 − δ ) ​ v g ) : L 0 ≤ L ≤ C / ( 1 − p ) } ⊂ [ 1 , C ′ / s ] \mathcal{M}_{s}:=\{L/((1-\delta)v_{g}):L_{0}\leq L\leq C/(1-p)\}\subset[1,C^{\prime}/s] , C ′ := C / ( ( 1 − δ ) ​ v g ) C^{\prime}:=C/((1-\delta)v_{g}) . Put 
+
+ F ⁡ ( m ) := Φ ¯ ​ ( Δ ​ m 2 ​ σ ) , b := ( 1 − δ ) 2 ​ ( u g − δ ) ​ v g , r ≡ 1 , a := 2 ​ c ​ ( 1 − δ ) ​ v g , ϵ s := s . F(m):=\bar{\Phi}\Bigl(\frac{\Delta\sqrt{m}}{2\sigma}\Bigr),\qquad b:=(1-\delta)^{2}(u_{g}-\delta)v_{g},\qquad r\equiv 1,\qquad a:=2c(1-\delta)v_{g},\qquad\epsilon_{s}:=s. 
+
+ Since log ⁡ p ≥ − 2 ​ ( 1 − p ) \log p\geq-2(1-p) for p ≥ 1 / 2 p\geq 1/2 , p c ​ L ≥ e − a ​ s ​ m ≥ ( 1 − a ​ s ) m p^{cL}\geq e^{-asm}\geq(1-as)^{m} . The bracket in ( 29 ) is at least F ⁡ ( m ) + b ​ s ​ ( m − 1 ) − s F(m)+bs(m-1)-s , and the Mills-ratio bound Φ ¯ ​ ( x ) ≥ x ​ φ ​ ( x ) / ( 1 + x 2 ) \bar{\Phi}(x)\geq x\varphi(x)/(1+x^{2}) gives condition (i) of the lemma with I := Δ 2 / ( 8 ​ σ 2 ) I:=\Delta^{2}/(8\sigma^{2}) . Hence 
+
+ inf L 0 ≤ L ≤ C / ( 1 − p ) P L ≥ b ⁡ ( 1 − p ) ​ log ⁡ ( 1 / ( 1 − p ) ) I ​ ( 1 − o ⁡ ( 1 ) ) = 8 ​ ( 1 − δ ) 2 ​ ( u g − δ ) ​ v g ​ κ ​ log ⁡ ( 1 / κ ) ​ ( 1 − o ⁡ ( 1 ) ) , \inf_{L_{0}\leq L\leq C/(1-p)}P_{L}\geq\frac{b\,(1-p)\log(1/(1-p))}{I}\,(1-o(1))=8(1-\delta)^{2}(u_{g}-\delta)\,v_{g}\,\kappa\log(1/\kappa)\,(1-o(1)), 
+
+ since log ⁡ ( 1 / ( 1 − p ) ) = log ⁡ ( 1 / κ ) ​ ( 1 + o ⁡ ( 1 ) ) \log(1/(1-p))=\log(1/\kappa)(1+o(1)) for fixed Δ / σ \Delta/\sigma . With the constant bound for L < L 0 L<L_{0} , the same holds for the infimum over 1 ≤ L ≤ C / ( 1 − p ) 1\leq L\leq C/(1-p) , and letting δ → 0 \delta\to 0 gives the lower bound 8 ​ c g ​ κ ​ log ⁡ ( 1 / κ ) ​ ( 1 − o ⁡ ( 1 ) ) 8c_{g}\kappa\log(1/\kappa)(1-o(1)) , and the window of the upper bound has L = O ⁡ ( log ⁡ ( 1 / κ ) ) ≤ C / ( 1 − p ) L=O(\log(1/\kappa))\leq C/(1-p) . The values of c g c_{g} follow from u g = 1 / 2 u_{g}=1/2 , v g = 1 v_{g}=1 for uniform windows and u g = log ⁡ 2 u_{g}=\log 2 , v g = 1 / 2 v_{g}=1/2 for exponential weights.
+∎ 
+
+ Proof of Proposition  3.5 . 
+
+ Let n := a + b n:=a+b and α := Δ 2 / ( 8 ​ σ 2 ​ ‖ w ‖ 2 ) \alpha:=\Delta^{2}/(8\sigma^{2}\|w\|^{2}) . The τ t \tau_{t} most recent observations come from the current regime, so W t W_{t} is at least the weight of the τ t \tau_{t} most recent observations, which is k / ( 2 ​ a ) k/(2a) for τ t = k ≤ a \tau_{t}=k\leq a , 1 / 2 + j / ( 2 ​ b ) 1/2+j/(2b) for τ t = a + j \tau_{t}=a+j with 0 ≤ j ≤ b 0\leq j\leq b , and 1 1 for τ t ≥ n \tau_{t}\geq n . By Theorem  A.2 and ℙ ⁡ ( τ t = k ) ≤ 1 − p = s ¯ \mathbb{P}(\tau_{t}=k)\leq 1-p=\bar{s} , 
+
+ ℙ ( E ^ t ≠ E t ) ≤ s ¯ a + s ¯ ∑ j = 1 b e − α j 2 / b 2 + e − α ≤ s ¯ a + s ¯ b 2 π α + e − α , \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq\bar{s}\,a+\bar{s}\sum_{j=1}^{b}e^{-\alpha j^{2}/b^{2}}+e^{-\alpha}\leq\bar{s}\,a+\bar{s}\,\frac{b}{2}\sqrt{\frac{\pi}{\alpha}}+e^{-\alpha}, 
+
+ which holds for every κ ∈ ( 0 , 1 ) \kappa\in(0,1) . Since b ≥ r ​ a b\geq ra , ‖ w ‖ 2 = 1 / ( 4 ​ a ) + 1 / ( 4 ​ b ) ≤ ( 1 + 1 / r ) / ( 4 ​ a ) \|w\|^{2}=1/(4a)+1/(4b)\leq(1+1/r)/(4a) , so α ≥ Δ 2 ​ a / ( 2 ​ σ 2 ​ ( 1 + 1 / r ) ) ≥ ℓ \alpha\geq\Delta^{2}a/(2\sigma^{2}(1+1/r))\geq\ell and e − α ≤ κ e^{-\alpha}\leq\kappa . Moreover s ¯ ​ a ≤ 2 ​ κ ​ ℓ ​ ( 1 + 1 / r ) + s ¯ \bar{s}\,a\leq 2\kappa\ell(1+1/r)+\bar{s} and s ¯ ​ b ≤ r ​ s ¯ ​ a + s ¯ \bar{s}\,b\leq r\bar{s}\,a+\bar{s} , so 
+
+ ℙ ⁡ ( E ^ t ≠ E t ) ≤ 2 ​ κ ​ ℓ ​ [ 1 + 1 r + ( r + 1 ) ​ π 2 ​ ℓ ] + κ + s ¯ ​ ( 1 + ( r + 1 ) ​ π 2 ​ ℓ ) . \mathbb{P}(\widehat{E}_{t}\neq E_{t})\leq 2\kappa\ell\Bigl[1+\frac{1}{r}+(r+1)\frac{\sqrt{\pi}}{2\sqrt{\ell}}\Bigr]+\kappa+\bar{s}\Bigl(1+(r+1)\frac{\sqrt{\pi}}{2\sqrt{\ell}}\Bigr). 
+
+ With r = ( 4 ​ ℓ / π ) 1 / 4 r=(4\ell/\pi)^{1/4} , 1 / r + r ​ π / ( 2 ​ ℓ ) = 2 ​ ( π / ( 4 ​ ℓ ) ) 1 / 4 1/r+r\sqrt{\pi}/(2\sqrt{\ell})=2(\pi/(4\ell))^{1/4} , and since s ¯ = κ ​ Δ 2 / σ 2 \bar{s}=\kappa\Delta^{2}/\sigma^{2} with Δ / σ \Delta/\sigma fixed, the remaining terms are O ( κ ℓ ⋅ ℓ − 1 / 2 ) O(\kappa\ell\cdot\ell^{-1/2}) . For Gaussian residuals the filter is optimal, so its error ( 15 ) bounds that of any decoder from below.
+∎ 
+
+ Proof of Proposition  3.6 . 
+
+ For the symmetric chain the switch indicators are independent Bernoulli ( 1 − p ) (1-p) variables, so at least two switches occur in the window with probability at most ( m − 1 2 ) ​ ( 1 − p ) 2 ≤ ( 1 − p ) 2 ​ ( m − 1 ) 2 / 2 \binom{m-1}{2}(1-p)^{2}\leq(1-p)^{2}(m-1)^{2}/2 . If no switch occurs, Theorem  A.2 with W t = 1 W_{t}=1 bounds the error by e − m Δ 2 / ( 8 σ 2 ) e^{-m\Delta^{2}/(8\sigma^{2})} . With exactly one switch, at distance d ∈ { 0 , … , h − 1 } d\in\{0,\ldots,h-1\} from the centre on either side, the current regime occupies h + 1 + d h+1+d positions, so 2 ​ W t − 1 = ( 2 ​ d + 1 ) / m 2W_{t}-1=(2d+1)/m , and Theorem  A.2 bounds the conditional error by exp ( − ( 2 d + 1 ) 2 Δ 2 / ( 8 σ 2 m ) ) \exp(-(2d+1)^{2}\Delta^{2}/(8\sigma^{2}m)) . Each of the 2 ​ h 2h positions has probability at most 1 − p 1-p , and as in the proof of Corollary  A.3 , 
+
+ ∑ d = 0 h − 1 exp ( − ( 2 ​ d + 1 ) 2 ​ Δ 2 8 ​ σ 2 ​ m ) ≤ 1 + 1 2 ∫ 0 ∞ e − x 2 Δ 2 / ( 8 σ 2 m ) d x = 1 + σ Δ π ​ m 2 . \sum_{d=0}^{h-1}\exp\Bigl(-\frac{(2d+1)^{2}\Delta^{2}}{8\sigma^{2}m}\Bigr)\leq 1+\frac{1}{2}\int_{0}^{\infty}e^{-x^{2}\Delta^{2}/(8\sigma^{2}m)}\,dx=1+\frac{\sigma}{\Delta}\sqrt{\frac{\pi m}{2}}. 
+
+ This gives the middle term, and inserting the smallest odd m m at least ( 8 ​ σ 2 / Δ 2 ) ​ log ⁡ ( 1 / κ ) (8\sigma^{2}/\Delta^{2})\log(1/\kappa) gives the asymptotic form.
+∎ 
+
+ A.2. Proofs for Section  4 
+
+ Proof of Proposition  4.2 . 
+
+ Limits. With k k recent observations from regime  i i , the window average has mean ν ⁡ ( k / m ) \nu(k/m) , where ν ⁡ ( u ) := μ j + u ⁡ ( μ i − μ j ) \nu(u):=\mu_{j}+u(\mu_{i}-\mu_{j}) , and variance at most v / m v/m , where v v is the larger of the two variances. As u u increases from 0 0 to 1 1 , ν ⁡ ( u ) \nu(u) moves from μ j \mu_{j} to μ i \mu_{i} , and it lies in R i R_{i} exactly when u > c j ​ i u>c_{ji} , and in R j R_{j} exactly when u < h j ​ i / | μ i − μ j | u<h_{ji}/|\mu_{i}-\mu_{j}| . Fix η > 0 \eta>0 and let ϱ := min ⁡ { η ​ | μ i − μ j | , Δ / 2 } \varrho:=\min\{\eta|\mu_{i}-\mu_{j}|,\Delta/2\} . If | k / m − c j ​ i | ≥ η |k/m-c_{ji}|\geq\eta , the distance from ν ⁡ ( k / m ) \nu(k/m) to the boundary of R i R_{i} is at least ϱ \varrho , because the far end point of R i R_{i} lies beyond μ i \mu_{i} at distance at least Δ / 2 \Delta/2 . Chebyshev’s inequality then gives 
+
+ | e j ​ i ( k ) − 𝟏 { k / m < c j ​ i } | ≤ v m ​ ϱ 2 . \bigl|e_{ji}(k)-\mathbf{1}\{k/m<c_{ji}\}\bigr|\leq\frac{v}{m\varrho^{2}}. 
+
+ At most 2 ​ η ​ m + 1 2\eta m+1 values of k k satisfy | k / m − c j ​ i | < η |k/m-c_{ji}|<\eta , and the indicators average to c j ​ i + O ⁡ ( 1 / m ) c_{ji}+O(1/m) , so lim sup m | c j ​ i ​ ( m ) − c j ​ i | ≤ 2 ​ η \limsup_{m}|c_{ji}(m)-c_{ji}|\leq 2\eta . Since η \eta is arbitrary, c j ​ i ​ ( m ) → c j ​ i c_{ji}(m)\to c_{ji} . The same argument, applied to the event that the average lies outside R i ∪ R j R_{i}\cup R_{j} , gives the limit of χ i ​ j ​ ( m ) \chi_{ij}(m) . Finally, h i ​ j h_{ij} is half the distance from μ i \mu_{i} to its neighbour on the side of μ j \mu_{j} , so h i ​ j ≤ | μ i − μ j | / 2 h_{ij}\leq|\mu_{i}-\mu_{j}|/2 , with equality if and only if that neighbour is μ j \mu_{j} . 
+
+ Gaussian expansion. For Gaussian residuals, e j ​ i ​ ( k ) = g ​ ( k ) e_{ji}(k)=g(k) for the smooth function 
+
+ g ⁡ ( x ) := ∑ θ Φ ⁡ ( ± ( θ − ν ⁡ ( x / m ) ) ​ m σ ) , 0 ≤ x ≤ m , g(x):=\sum_{\theta}\Phi\Bigl(\pm\frac{(\theta-\nu(x/m))\sqrt{m}}{\sigma}\Bigr),\qquad 0\leq x\leq m, 
+
+ where the sum runs over the at most two end points θ \theta of R i R_{i} , with the sign that makes each term the probability of falling beyond θ \theta . The n n -th derivative of g g is ( | μ i − μ j | / ( σ ​ m ) ) n (|\mu_{i}-\mu_{j}|/(\sigma\sqrt{m}))^{n} times a derivative of φ \varphi , so 
+
+ ∫ 0 m | g ( n ) ( x ) | d x = O ( m − ( n − 1 ) / 2 ) . \int_{0}^{m}|g^{(n)}(x)|\,dx=O\bigl(m^{-(n-1)/2}\bigr). 
+
+ At x = 0 x=0 and x = m x=m the mean ν \nu is μ j \mu_{j} or μ i \mu_{i} , at distance at least Δ / 2 \Delta/2 from both end points, so every derivative of g g at these points, as well as 1 − g ⁡ ( 0 ) 1-g(0) and g ⁡ ( m ) g(m) , is exponentially small in m m . For n ≥ 1 n\geq 1 , the Euler–Maclaurin formula of order n n has a remainder bounded by a constant multiple of ∫ 0 m | g ( n ) ​ ( x ) | ​ 𝑑 x \int_{0}^{m}|g^{(n)}(x)|\,dx , so 
+
+ ∑ k = 1 m − 1 g ( k ) = ∫ 0 m g ( x ) d x − g ⁡ ( 0 ) + g ⁡ ( m ) 2 + O ( m − ( n − 1 ) / 2 ) = ∫ 0 m g ( x ) d x − 1 2 + O ( m − ( n − 1 ) / 2 ) . \sum_{k=1}^{m-1}g(k)=\int_{0}^{m}g(x)\,dx-\frac{g(0)+g(m)}{2}+O\bigl(m^{-(n-1)/2}\bigr)=\int_{0}^{m}g(x)\,dx-\frac{1}{2}+O\bigl(m^{-(n-1)/2}\bigr). 
+
+ Since n n is arbitrary, the error is O ⁡ ( m − r ) O(m^{-r}) for every r > 0 r>0 . Finally, the term of g g for the end point facing μ j \mu_{j} integrates to m ​ c j ​ i m\,c_{ji} up to an exponentially small term, by the identity 
+
+ ∫ − a b Φ ⁡ ( z ) ​ 𝑑 z = b + [ φ ⁡ ( b ) − b ​ Φ ¯ ​ ( b ) ] − [ φ ⁡ ( a ) − a ​ Φ ¯ ​ ( a ) ] , a , b > 0 , \int_{-a}^{b}\Phi(z)\,dz=b+\bigl[\varphi(b)-b\bar{\Phi}(b)\bigr]-\bigl[\varphi(a)-a\bar{\Phi}(a)\bigr],\qquad a,b>0, 
+
+ and the bounds 0 ≤ φ ⁡ ( x ) − x ​ Φ ¯ ​ ( x ) ≤ φ ⁡ ( x ) / x 2 0\leq\varphi(x)-x\bar{\Phi}(x)\leq\varphi(x)/x^{2} for x > 0 x>0 , while the term for the far end point is exponentially small.
+∎ 
+
+ Proof of Corollary  4.3 . 
+
+ (i) By Theorem  4.1 , the error of m A K m_{A_{K}} is at most A K ​ ( m A K ) + ( m A K − 1 2 ) ⁡ ( 1 − p min ) ​ s ¯ A_{K}(m_{A_{K}})+\binom{m_{A_{K}}-1}{2}(1-p_{\min})\bar{s} , and A K ​ ( m A K ) ≤ A K ​ ( m ⋆ ) ≤ P ⋆ / p min m ⋆ − 1 A_{K}(m_{A_{K}})\leq A_{K}(m^{\star})\leq P^{\star}/p_{\min}^{m^{\star}-1} . 
+
+ (ii) Since Q = Id + ε ​ Γ Q=\mathrm{Id}+\varepsilon\Gamma , the stationary law π \pi and the ratios s ¯ j ​ i / s ¯ = π j ​ Γ j ​ i / ∑ k ≠ l π k ​ Γ k ​ l \bar{s}_{ji}/\bar{s}=\pi_{j}\Gamma_{ji}/\sum_{k\neq l}\pi_{k}\Gamma_{kl} do not depend on ε \varepsilon , while s ¯ \bar{s} and 1 − p min = ε ​ max i ​ | Γ i ​ i | 1-p_{\min}=\varepsilon\max_{i}|\Gamma_{ii}| are proportional to ε \varepsilon . Write ℓ := log ⁡ ( 1 / s ¯ ) \ell:=\log(1/\bar{s}) , a := ( 1 − p min ) / s ¯ a:=(1-p_{\min})/\bar{s} , a constant, and P ⁡ ( m ) P(m) for the error of the window of length m m . Long windows. Let n 0 := ⌈ 1 / ε ⌉ n_{0}:=\lceil 1/\varepsilon\rceil . For n ≥ n 0 n\geq n_{0} , ( Q n ) j ​ i = ∑ k ( Q n − n 0 ) j ​ k ​ ( Q n 0 ) k ​ i ≥ min k ⁡ ( Q n 0 ) k ​ i (Q^{n})_{ji}=\sum_{k}(Q^{n-n_{0}})_{jk}(Q^{n_{0}})_{ki}\geq\min_{k}(Q^{n_{0}})_{ki} , and Q n 0 → e Γ Q^{n_{0}}\to e^{\Gamma} , whose entries are positive because Γ \Gamma is irreducible. The constant ρ \rho of Lemma  A.6 depends only on π \pi and Γ \Gamma , so for m − 1 ≥ n 0 m-1\geq n_{0} and small ε \varepsilon 
+
+ P ⁡ ( m ) ≥ ρ 1 + ρ ​ ∑ i ≠ j , Γ i ​ j > 0 π j ​ ( Q m − 1 ) j ​ i ≥ c P(m)\geq\frac{\rho}{1+\rho}\sum_{i\neq j,\ \Gamma_{ij}>0}\pi_{j}\,(Q^{m-1})_{ji}\geq c 
+
+ for a constant c > 0 c>0 . By the upper bound below, P ⋆ → 0 P^{\star}\to 0 , so for small ε \varepsilon the optimum lies among the windows of length at most 2 / ε 2/\varepsilon , which have length at most C ′ / s ¯ C^{\prime}/\bar{s} for a constant C ′ C^{\prime} . We apply Lemma  A.5 with s := s ¯ s:=\bar{s} to these windows. 
+
+ Single-regime errors. As in the proof of Corollary  3.3 , Chernoff’s bound and Cramér’s theorem give, for every δ > 0 \delta>0 , 
+
+ π min ​ c δ ​ e − m ⁡ ( I + δ ) ≤ P ¯ ​ ( m ) ≤ 2 ​ e − m ​ I , \pi_{\min}\,c_{\delta}\,e^{-m(I+\delta)}\leq\bar{P}(m)\leq 2e^{-mI}, 
+
+ with a factor two because each decision region has at most two end points. 
+
+ Costs. Let 
+
+ r ⁡ ( m ) := 1 c ¯ ​ s ¯ ​ ∑ i ≠ j s ¯ j ​ i ​ c j ​ i ​ ( m ) , so that A K ​ ( m ) = P ¯ ​ ( m ) + c ¯ ​ s ¯ ​ ( m − 1 ) ​ r ​ ( m ) . r(m):=\frac{1}{\bar{c}\,\bar{s}}\sum_{i\neq j}\bar{s}_{ji}\,c_{ji}(m),\qquad\text{so that}\qquad A_{K}(m)=\bar{P}(m)+\bar{c}\,\bar{s}\,(m-1)\,r(m). 
+
+ Each c j ​ i ​ ( m ) c_{ji}(m) depends only on m m and the emission laws, so r r does not depend on ε \varepsilon , and r ⁡ ( m ) → 1 r(m)\to 1 by Proposition  4.2 . This is the uniformity over window lengths that the lemma requires. 
+
+ Upper bound. For m 0 := ⌈ ℓ / I ⌉ m_{0}:=\lceil\ell/I\rceil , Theorem  4.1 (i) and (ii) give 
+
+ P ⋆ ≤ A K ​ ( m 0 ) + m 0 2 2 ​ ( 1 − p min ) ​ s ¯ ≤ 2 ​ s ¯ + c ¯ ​ s ¯ ​ ℓ I ​ r ​ ( m 0 ) + a 2 ​ s ¯ 2 ​ m 0 2 = c ¯ ​ s ¯ ​ ℓ I ​ ( 1 + o ⁡ ( 1 ) ) . P^{\star}\leq A_{K}(m_{0})+\frac{m_{0}^{2}}{2}\,(1-p_{\min})\,\bar{s}\leq 2\bar{s}+\frac{\bar{c}\,\bar{s}\,\ell}{I}\,r(m_{0})+\frac{a}{2}\,\bar{s}^{2}m_{0}^{2}=\frac{\bar{c}\,\bar{s}\,\ell}{I}\,(1+o(1)). 
+
+ Lower bound. By Theorem  4.1 (ii), for every m m , 
+
+ P ⁡ ( m ) ≥ p min m − 1 ​ A K ​ ( m ) ≥ ( 1 − a ​ s ¯ ) m ​ [ P ¯ ​ ( m ) + c ¯ ​ s ¯ ​ ( m − 1 ) ​ r ​ ( m ) ] , P(m)\geq p_{\min}^{m-1}A_{K}(m)\geq(1-a\bar{s})^{m}\bigl[\bar{P}(m)+\bar{c}\,\bar{s}\,(m-1)\,r(m)\bigr], 
+
+ which is condition (iii) of the lemma with F := P ¯ F:=\bar{P} , b := c ¯ b:=\bar{c} and ϵ s := 0 \epsilon_{s}:=0 . The lemma gives P ⋆ ≥ ( c ¯ ​ s ¯ ​ ℓ / I ) ​ ( 1 − o ⁡ ( 1 ) ) P^{\star}\geq(\bar{c}\bar{s}\ell/I)(1-o(1)) and m ⋆ = ( ℓ / I ) ​ ( 1 + o ⁡ ( 1 ) ) m^{\star}=(\ell/I)(1+o(1)) . The function A K A_{K} satisfies the same condition and A K ​ ( m A K ) ≤ A K ​ ( m 0 ) A_{K}(m_{A_{K}})\leq A_{K}(m_{0}) . Since r ≥ 1 / 2 r\geq 1/2 for large m m , A K ​ ( m ) ≥ c ¯ ​ s ¯ ​ ( m − 1 ) / 2 A_{K}(m)\geq\bar{c}\,\bar{s}(m-1)/2 there, so m A K = O ⁡ ( ℓ ) m_{A_{K}}=O(\ell) , and the lemma gives m A K = ( ℓ / I ) ​ ( 1 + o ⁡ ( 1 ) ) m_{A_{K}}=(\ell/I)(1+o(1)) . 
+
+ In the Gaussian case an end point at distance h h from μ i \mu_{i} has exponent h 2 / ( 2 ​ σ 2 ) h^{2}/(2\sigma^{2}) , and the smallest h h is Δ / 2 \Delta/2 .
+∎ 
+
+ A.3. Proof for Section  5 
+
+ Proof of Proposition  5.1 . 
+
+ Given 𝒢 s \mathcal{G}_{s} , Y s Y_{s} takes values in an interval of length at most two, so Hoeffding’s lemma gives 𝔼 ⁡ [ e λ ​ η s ∣ 𝒢 s ] ≤ e λ 2 / 2 \mathbb{E}[e^{\lambda\eta_{s}}\mid\mathcal{G}_{s}]\leq e^{\lambda^{2}/2} . The argument of the proof of Proposition  3.1 , with 𝒢 s \mathcal{G}_{s} in place of ℋ s \mathcal{H}_{s} and σ = 1 \sigma=1 , gives 
+
+ ℙ ( | ∑ s = t − m + 1 t η s | ≥ m ​ Δ 2 ) ≤ 2 e − m Δ 2 / 8 . \mathbb{P}\Bigl(\Bigl|\sum_{s=t-m+1}^{t}\eta_{s}\Bigr|\geq\frac{m\Delta}{2}\Bigr)\leq 2e^{-m\Delta^{2}/8}. 
+
+ On NoSwitch t , m ∩ H t , m c \mathrm{NoSwitch}_{t,m}\cap H_{t,m}^{c} , every step of the window starts in the interior under regime E t E_{t} , so Y ¯ t , m − μ E t = 1 m ​ ∑ s η s \bar{Y}_{t,m}-\mu_{E_{t}}=\frac{1}{m}\sum_{s}\eta_{s} , and the decoder errs only if | ∑ s η s | ≥ m ​ Δ / 2 |\sum_{s}\eta_{s}|\geq m\Delta/2 .
+∎ 
+
+ Appendix B Additional Experiments 
+
+ B.1. The half-window effect 
+
+ Figure 7 . Experiment I, Δ = σ = 1 \Delta=\sigma=1 , p = 0.999 p=0.999 . Error of the uniform window given the age of the current regime. Dashed: Φ ¯ ​ ( ( 2 ​ k − m ) / ( 2 ​ m ) ) \bar{\Phi}\bigl((2k-m)/(2\sqrt{m})\bigr) . 
+
+ Figure  7 isolates the half-window effect. For m = 32 m=32 , a window in which the current regime is younger than m / 2 m/2 is misclassified with probability 0.87 0.87 on average, and one in which it is older with probability 0.094 0.094 . 
+
+ B.2. ± 1 \pm 1 observations 
+
+ We compute the exact error over a sweep of 30 30 pairs ( p , Δ ) (p,\Delta) and check it by simulation ( 120 120 trajectories of length 30000 30000 ). The two agree to within 0.002 0.002 , or 2.8 2.8 standard errors, and the simulated optimum coincides with the exact one in 30 30 configurations. Here windows are short, with m ⋆ m^{\star} ranging from 1 1 to 17 17 , and the window of length one is optimal in 4 4 configurations. Every optimal window is odd. Ties explain this. 
+
+ Lemma B.1 (Even windows) . 
+
+ Under model (a) with ties broken by a fair coin, P ¯ ​ ( 2 ​ k ) = P ¯ ​ ( 2 ​ k − 1 ) \bar{P}(2k)=\bar{P}(2k-1) for every k ≥ 1 k\geq 1 . 
+
+ Proof. 
+
+ In a single-regime window each observation points to the wrong regime independently with probability q := ( 1 − Δ / 2 ) / 2 q:=(1-\Delta/2)/2 . Let W W be the number of wrong observations among the first 2 ​ k − 1 2k-1 . Then P ¯ ​ ( 2 ​ k − 1 ) = ℙ ⁡ ( W ≥ k ) \bar{P}(2k-1)=\mathbb{P}(W\geq k) , and 
+
+ P ¯ ​ ( 2 ​ k ) = ℙ ⁡ ( W ≥ k + 1 ) + ℙ ⁡ ( W = k ) ​ ( q + 1 − q 2 ) + ℙ ⁡ ( W = k − 1 ) ​ q 2 , \bar{P}(2k)=\mathbb{P}(W\geq k+1)+\mathbb{P}(W=k)\Bigl(q+\frac{1-q}{2}\Bigr)+\mathbb{P}(W=k-1)\,\frac{q}{2}, 
+
+ which differs from ℙ ⁡ ( W ≥ k ) \mathbb{P}(W\geq k) by [ q ​ ℙ ​ ( W = k − 1 ) − ( 1 − q ) ​ ℙ ​ ( W = k ) ] / 2 = 0 \bigl[q\,\mathbb{P}(W=k-1)-(1-q)\,\mathbb{P}(W=k)\bigr]/2=0 .
+∎ 
+
+ An even window therefore has the single-regime error of the preceding odd one and a larger chance of containing a switch. At Δ = 0.80 \Delta=0.80 a window of length two ties with probability 0.42 0.42 . The minimizer m A m_{A} of the half-window law is the optimal window in 18 18 of the 30 30 configurations, with a median excess error of 0.0 % 0.0\% and a maximum of 13.6 % 13.6\% , while the minimizer of g 2 g_{2} costs up to 73 % 73\% . Table  2 and Figure  8 show four configurations in detail. In them the bounds of Corollary  A.4 enclose the exact error in a band that is narrow near the optimum, exponential weights are within 1.010 1.010 – 1.041 1.041 times the filter error, and the uniform window within 1.10 1.10 – 1.20 1.20 . 
+
+ Table 2 . Experiment I, ± 1 \pm 1 observations. Optimal window m ⋆ m^{\star} , the minimizer m A m_{A} of the half-window law and their errors (exact), with exponential weights and the Bayes filter (simulated, standard errors in parentheses). 
+
+ p p 
+ Δ \Delta 
+ m ⋆ m^{\star} 
+ m A m_{A} 
+ error at m ⋆ m^{\star} 
+ error at m A m_{A} 
+ exponential 
+ Bayes filter 
+
+ 0.97 
+ 0.80 
+ 9 
+ 7 
+ 0.1823 
+ 0.1868 
+ 0.1676 (0.0004) 
+ 0.1660 (0.0004) 
+
+ 0.97 
+ 1.20 
+ 5 
+ 5 
+ 0.1076 
+ 0.1076 
+ 0.0967 (0.0003) 
+ 0.0955 (0.0003) 
+
+ 0.99 
+ 0.80 
+ 17 
+ 15 
+ 0.1066 
+ 0.1076 
+ 0.0948 (0.0004) 
+ 0.0918 (0.0005) 
+
+ 0.99 
+ 1.20 
+ 9 
+ 9 
+ 0.0561 
+ 0.0561 
+ 0.0488 (0.0002) 
+ 0.0469 (0.0002) 
+
+ Figure 8 . Experiment I, ± 1 \pm 1 observations. Error of the uniform window for windows up to three times the optimum. 
+
+ Arina Pambukyan 
+ American University of Armenia, Yerevan, Armenia 
+ Email address: arina_pambukyan26@alumni.aua.am 
+
+ Hayk Nersisyan 
+ American University of Armenia, Yerevan, Armenia 
+ Email address: hnersisyan@aua.am 
+
+ Experimental support, please
+ view the build logs 
+ for errors. Generated by
+
+ L
+ A 
+ T
+ E 
+
+ xml 
+
+ .
+
+ Instructions for reporting errors 
+ We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+ support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+ methods listed below: 
+
+ Click the "Report Issue" ( 
+
+ ) button, located in the page header. 
+
+ Tip: You can select the relevant text first, to include it in your report. 
+ Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+ may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+ should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+ all. 
+ Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions . 
+
+ We gratefully acknowledge support from our major funders ,
+ member institutions , ,
+ and all contributors.
+
+ About · 
+ Help · 
+ Contact · 
+ Subscribe · 
+ Copyright · 
+ Privacy · 
+ Accessibility · 
+ Operational Status (opens in new tab) 
+

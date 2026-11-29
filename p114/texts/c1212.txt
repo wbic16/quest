@@ -1,0 +1,32 @@
+# 1.2.1212 — The information clock
+
+Section 5's pair, filed as one
+concept under the split rule (the
+two propositions are used only
+together, in this single
+application). Proposition 5.1: a
+window of raw increments of the
+reflected walk carries an
+unavoidable boundary term — since
+the window average is (X_t −
+X_{t−m})/m and the walk is
+bounded, long raw windows cannot
+separate the drifts at all (in
+Experiment III the raw bound never
+falls below 0.55). Proposition
+5.2: a decoder that weights each
+increment by its starting position
+is governed by an information
+clock, which advances at each step
+by that step's signal-to-noise
+ratio; the window is measured in
+clock time, not step count. For ±1
+steps under holding boundaries
+every step carries the interior's
+SNR (a blocked step is observed as
+a zero increment); under bouncing
+boundaries the steps at a wall
+carry none. Experiment III: the
+position-aware decoder's best
+error is 0.111 (M = 20) against
+the raw decoder's 0.276.

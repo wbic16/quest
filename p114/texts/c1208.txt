@@ -1,0 +1,21 @@
+# 1.2.1208 — Bayes-rate window weights
+
+Proposition 3.5 (§3). Weights
+whose shape changes with κ — the
+two-block form of the paper's
+construction — attain the Bayes
+filter's rate in the limit: a
+single linear decoder, using no
+more than the regime means, loses
+no constant factor at all to first
+order. The bound exceeds the Bayes
+leading term by a relative amount
+of order (log(1/κ))^{-1/4};
+whether a faster rate is possible
+is stated open. For nearly
+noiseless ±1 steps the uniform
+window's own factor tends to one.
+Filed apart from 1.2.1207 under
+the split rule: the paper uses the
+two weight families apart, with
+different limits.

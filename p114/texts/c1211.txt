@@ -1,0 +1,26 @@
+# 1.2.1211 — The geometry of a switch
+
+Proposition 4.2 (§4).
+Asymptotically, a switch from μ_j
+to μ_i costs the window 1 −
+h_ij/|μ_i − μ_j|, where h_ij is
+the half-gap of μ_i on the side of
+μ_j — the distance from μ_i to the
+nearest decision boundary on that
+side. A switch between adjacent
+regimes costs exactly 1/2,
+recovering the half-window law's
+constant as geometry. For Gaussian
+noise with common variance and
+equally spaced means, a switch
+across d gaps costs the window
+2d(2d−1) times what it costs the
+Bayes filter: the window cannot
+adapt to small and large switches
+at once, where the filter detects
+a large jump faster. Experiment II
+prices the costs at the optimal
+window between 0.500 and 0.507
+(neighbours) and 0.755 and 0.771
+(jumps), against the limits 1/2
+and 3/4.

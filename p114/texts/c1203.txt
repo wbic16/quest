@@ -1,0 +1,19 @@
+# 1.2.1203 — κ: switches per resolution time
+
+The governing parameter (§2.2). An
+average of m residuals has
+standard deviation at most σ/√m,
+which equals the regime separation
+Δ at m = σ²/Δ² — the resolution
+time. With s̄ the stationary
+switch rate, κ := s̄σ²/Δ² is the
+expected number of switches per
+resolution time. Measured in
+resolution times, the optimal
+window and its error are functions
+of κ alone (the collapse of Figure
+2); κ is the dial every result of
+the paper is priced in — the
+window rule, the sharp
+asymptotics, and the experiments
+at κ = 10⁻³ to 0.03.

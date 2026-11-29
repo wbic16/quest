@@ -1,0 +1,97 @@
+{
+ "paper": "109",
+ "sample": "post-sample (sample closed 12/12 at Paper 036, verdict FALSE)",
+ "stratum": "cron",
+ "cluster_filed": "O extended",
+ "concepts_before": 1201,
+ "registry_before": 2654,
+ "registry_after": 2674,
+ "sealed": {
+  "ni": 0.0091,
+  "ni_interval_80": [
+   0.006,
+   0.013
+  ],
+  "new": 11,
+  "new_interval_80": [
+   7,
+   16
+  ],
+  "revised": 0,
+  "axis_prob": 0.04,
+  "links_internal": 11,
+  "links_cross": 3,
+  "questions_opened": 3
+ },
+ "headline": {
+  "actual_new": 11,
+  "actual_ni": 0.0091,
+  "ni_abs_error": 0.0,
+  "ni_interval_covered": true,
+  "new_signed_error": 0,
+  "new_abs_error": 0,
+  "new_interval_covered": true,
+  "revised_hit": true,
+  "axis_brier": 0.0016,
+  "links_in_error": 3,
+  "links_cross_error": -1
+ },
+ "sensitivity_coarser": {
+  "actual_new": 10,
+  "actual_ni": 0.0083,
+  "ni_abs_error": 0.0008,
+  "ni_interval_covered": true,
+  "new_signed_error": -1,
+  "new_abs_error": 1,
+  "new_interval_covered": true,
+  "revised_hit": true,
+  "axis_brier": 0.0016,
+  "links_note": "links not recomputed for the alternative filing; not scored"
+ },
+ "questions": {
+  "pred_opened": 3,
+  "actual_opened": 3,
+  "actual_closed": 0
+ },
+ "nulls": {
+  "N1": {
+   "ni": 0.05,
+   "ni_abs_error": 0.0409,
+   "new": 63.21,
+   "new_abs_error": 52.21,
+   "axis_p": 0.05,
+   "axis_brier": 0.0025
+  },
+  "N2": {
+   "ni": 0.04,
+   "ni_abs_error": 0.031,
+   "new": 12.53,
+   "new_abs_error": 1.53,
+   "axis_p": 0.037,
+   "axis_brier": 0.0014,
+   "basis": "protocol seeds (NI 0.064, count 9.8) updated with the prospective sample's scored actuals (020-036), as in score_p036.py"
+  },
+  "N3": {
+   "ni": 0.0466,
+   "ni_abs_error": 0.0375,
+   "new": 9.17,
+   "new_abs_error": 1.83,
+   "axis_p": 0.1667,
+   "axis_brier": 0.0278,
+   "basis": "same-cluster (O) past mean over the paired log: Papers 010, 012, 013, 018, 024, 026 (n=6)"
+  }
+ },
+ "oracle": {
+  "pred_percent": 62,
+  "actual": "hold at the standing ~62% (range 55-70), revised binning-reliability measure",
+  "note": "ledger bookkeeping only \u2014 not evidence, enters no score"
+ },
+ "where_the_estimate_was_wrong": [
+  "Links: foretold 11 internal / 3 cross-cluster, came 14 / 2 \u2014 the chain among the new concepts is denser than the skim read (the shape propositions bind to the rule and to each other at every joint), and one of the three guessed cross-cluster bridges did not land; the standing links shape in miniature.",
+  "Nothing else moved: new concepts foretold 11, came 11 exact; revision foretold 0, came 0; axis Brier 0.0016 on the sealed 0.04; questions exact at 3; NI error rounds to 0.0000 at four places (actual 11/1212 = 0.009076 against the sealed 0.0091) \u2014 recorded as filed, read as luck at n=1 on a point estimate carried to four places, not as a repaired instrument."
+ ],
+ "rolling10_ni_error": {
+  "before": 0.0114,
+  "after": 0.0085
+ }
+}

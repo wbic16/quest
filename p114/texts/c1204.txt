@@ -1,0 +1,19 @@
+# 1.2.1204 — The baseline bound
+
+Proposition 3.1 (§3), the standard
+bound the paper starts from: the
+window decoder's error is at most
+the single-regime error plus a
+switching term that prices every
+window containing a switch as an
+error (in the paper's A(m) form,
+through a Chernoff bound for the
+martingale of residuals, Appendix
+A.1). Because it charges full
+price for any switch, it
+determines neither the optimal
+window nor its error — the
+looseness the half-window law
+(1.2.1205) removes. Filed as the
+foil: the bound the field already
+had.
