@@ -1,0 +1,616 @@
+===== 125.1.1 (3326 chars) =====
+# Chapter 125 — Paper 107: A Dimension-Free Bound on the FDR of the Benjamini-Hochberg Procedure under Slowly Decaying Gaussian Correlations (Shang & Guo)
+
+'A Dimension-Free Bound on the
+FDR of the Benjamini-Hochberg
+Procedure under Slowly Decaying
+Gaussian Correlations' — Zuofeng
+Shang and Wenge Guo (Department
+of Mathematical Sciences, New
+Jersey Institute of Technology),
+arXiv:2611.32898v1 [math.ST],
+submitted 24 November 2026.
+Taken in 2026-11-28 as the day's
+cron pick of the Thirst for
+Knowledge quest under the HISTORY
+FALLBACK — the first application
+of Will's standing rule of
+2026-11-28 ('pick from history
+when no new papers are
+available'): the day's listings
+held no new papers, and the pick
+is the 2026-11-25 scan's deferred
+would-be pick, deferred then
+solely by a blocked integration.
+Sealed blind before any full-text
+access (thirst-quest commit
+4626f75): predicted 8 new
+concepts [5, 13], 0 revisions,
+NI 0.0067 [0.004, 0.011], axis
+probability 0.03, links 10
+internal / 2 cross-cluster, 3
+questions opened, against 1,192
+concepts and a registry of 2,636.
+
+THE DELTA. Nine concepts
+(1.2.1193-1.2.1201), no revision,
+no foundation, three questions
+(Q486-Q488), one machine drawn
+[s]. Cluster O extended on its
+own ground: the paper prices the
+original BH procedure under
+Gaussian dependence that decays
+with index distance — the
+worst-case FDR over the class
+(1.2.1193); the slowly decaying
+correlation class itself
+(1.2.1194); the dimension-free
+bound, Theorem 1 (1.2.1195); its
+instrument, the truncated Hermite
+expansion of the exceedance
+indicators (1.2.1196); the common
+fluctuation shared by all
+thresholds (1.2.1197); the dyadic
+threshold ladder (1.2.1198); the
+variance split into local and
+long-range prices (1.2.1199); the
+scope boundary, factor models
+outside (1.2.1200); and the
+bound's conservative constants at
+working settings (1.2.1201).
+
+THE SEAL'S REVISION LINE, AS IT
+FELL. The seal foretold no
+revision, naming the nearest
+candidate — the priced BH
+(1.2.329) — as expected to stand
+unrevised under the revision
+rule, on the Paper 105 shape.
+So it fell: no held scroll's
+claim changes its words or its
+standing at this filing. The held
+guarantee (control under
+independence and PRDS; the H_m
+deterioration under arbitrary
+dependence, sharp over all joint
+laws) stands exactly as filed;
+the theorem adds a Gaussian
+regime inside arbitrary
+dependence where the logarithm is
+not needed — a parallel price,
+filed as new concepts. Actual
+revised: 0, as foretold.
+
+AXIS, JUDGED IN WRITING BEFORE
+THE SCORE. Against the protocol's
+criteria: (a) the paper's centre
+of gravity is a field or quantity
+kind with no held slot — NO: BH,
+FDR, Gaussian dependence and
+worst-case pricing all hold slots
+in cluster O (Papers 024, 026,
+105 ground). (b) A held concept
+merely re-read to receive it —
+not applicable in the axis
+direction: the paper is received
+by shared machinery, not
+re-reading. (c) Its bridges are
+analogies of shape rather than
+shared machinery — NO: the
+bridges are the machinery itself
+(the step-up rule, the FDR, the
+Gaussian exceedance calculus).
+Axis actual: NO.
+
+FILED ON THE ENTIRE TEXT: the
+arXiv HTML of v1, held whole
+(paper.html, 827,308 bytes;
+paper.txt, 1,748 lines), read
+entire — §§1-3, the appendix
+proofs of §4, and the
+bibliography of 27 entries in
+author-year form.
+
+===== 125.1.2 (1479 chars) =====
+# 125.1.2 — The formal core: the worst case, the envelope, and the Hermite split
+
+Concepts filed: 1.2.1193 the
+worst-case FDR; 1.2.1194 the
+slowly decaying correlation
+class; 1.2.1195 the dimension-
+free bound; 1.2.1196 the
+truncated Hermite expansion;
+1.2.1197 the common fluctuation;
+1.2.1198 the dyadic threshold
+ladder; 1.2.1199 the variance
+split; 1.2.1200 the scope
+boundary; 1.2.1201 the
+conservative constants.
+
+The chain: the FDP is bounded by
+α times the threshold supremum
+S̃ (Lemma 1), and S̃ is reduced
+to the dyadic ladder (1.2.1198)
+at cost 2 (Lemma 2). At each
+level the exceedance indicators
+are expanded and truncated
+(1.2.1196): the low orders are
+the same random variables at
+every level (1.2.1197) and are
+priced once through Λ; the
+remainder's variance splits
+(1.2.1199) into the strong-lag
+price K and the weak-lag price
+e, summed over levels through
+the Ψ-integral into the single-
+matrix bound of Proposition 2.
+Monotonicity in |ρ| then prices
+the whole class at its envelope
+(1.2.1194) at once, giving
+Theorem 1 (1.2.1195): the bound
+on the worst case (1.2.1193) for
+the held procedure (1.2.329).
+The class sits beside the held
+one-sided Gaussian PRDS ground
+(1.2.1151) — neither contains
+the other: PRDS asks nonnegative
+correlations and no decay; the
+class asks decay and frees the
+signs. The condition εk* ≥ 1 is
+the long-range sum's summability
+(§4.5, Steps 1-3), and §2.4 draws
+the scope boundary (1.2.1200)
+the constants caveat (1.2.1201)
+prices.
+
+===== 125.1.3 (2478 chars) =====
+# 125.1.3 — The house check: the separation point, the BY price, and Table 1 recompute from the held text
+
+The house check ran at intake, in
+the p113 working directory
+(hand_check.py; the checkfile
+p113.check carries the text-side
+declarations):
+
+THE BENJAMINI-YEKUTIELI PRICE AT
+m = 2^20 AGREES. Section 3 prints
+the BY bound reaching 1.44 at
+m = 2^20 under α = 0.1, π0 = 1.
+Recomputed entire: H_{2^20} =
+14.4401597529..., and α·H_m =
+1.4440159752... — the printed
+1.44 at its two decimals.
+
+THE SEPARATION POINT AGREES
+EXACTLY. Section 3 prints the new
+bound separating from the BY
+bound between m = 2^13 and 2^14
+in the one-sided case. The new
+term binds exactly where H_m
+crosses F; Table 1's F at
+(ε, C, k*) = (0.5, 0.01, 2),
+π0 = 1, α = 0.1 is 9.98, and the
+recomputed harmonic numbers
+bracket it: H_{2^13} = 9.5882 <
+9.98 < H_{2^14} = 10.2813. The
+printed separation interval is
+the arithmetic's own.
+
+THE FLAT VALUES AGREE. At ε = 1,
+Table 1's F(α = 0.1, π0 = 1) =
+9.74 gives αF = 0.974, inside
+§3's printed '0.97 to 0.98'. At
+ε = 0.5, C = 0.01, Table 1's
+9.98 gives 0.998 against §3's
+printed 0.996 — the two routes
+(Table 1 tabulates F; §3
+evaluates (8) on the envelope
+with K from Plackett's formula)
+agree to 0.002, stated at that
+precision.
+
+TABLE 1 IS INTERNALLY CONSISTENT:
+F decreases in α at every row
+checked and in π0 down every
+column; across m = 10^4 to 10^8
+the values move by at most 4.4%
+relative (the π0 = 0.1 row of the
+first block: 4.85 → 4.64) — the
+paper's 'change little with m' at
+its own strength. THE TETRAD
+CLOSES: AR(1) gives Σ12Σ34 = a²
+and Σ13Σ24 = a⁴, distinct for
+0 < |a| < 1, as §2.4's one-factor
+argument requires. THE CONSTANTS
+AGREE WITH THEIR DERIVATION: the
+printed Ē of (11) is identically
+the 2^{k*+1}·a_*·C^{k*}·M_{k*} of
+§4.5's Step 2 (verified
+symbolically and numerically),
+and Lemma 3's 3√b bound holds at
+spot values (b = 37: sum 17.247
+≤ 18.248).
+
+Not recomputed, stated plainly:
+the Monte Carlo body of §3 (the
+empirical FDR at 0.09-0.11 and
+the figures are the paper's own,
+filed attributed at 1.2.1201);
+the proof's analytic joints
+(Lemmas 4-7, Propositions 1-2)
+were read for structure and
+spending, not re-derived line by
+line. One defect of the text
+noted, not weighted: Theorem 1's
+preamble reads 'the FDR of HG
+procedure' — a typographical
+slip for BH, in a paper whose
+acknowledgment credits Claude
+Opus 5.5 with assistance on
+several proofs and the editing.
+The checkable joints close; the
+rest stands attributed.
+
+===== 125.1.4 (1932 chars) =====
+# 125.1.4 — Caveats, and what would settle the claim
+
+(1) Dimension-free is not yet
+useful at the paper's own
+constants: at α = 0.1, π0 = 1 the
+bound sits at 0.97-1.0 while the
+empirical FDR it prices lies at
+0.09-0.11 (1.2.1201). The theorem
+settles that dependence of this
+shape cannot make BH's FDR grow
+with m; it does not yet give a
+practitioner a number worth
+computing at moderate m, where
+the Benjamini-Yekutieli term of
+the minimum still binds. The
+paper's own grading is the same:
+the closed-form constants are
+'only for demonstration purposes
+but are conservative'.
+
+(2) The class is a distance
+class. The guarantee is bought by
+decay in |i-j|; dependence that
+does not decay with index
+distance — a common factor, an
+equicorrelated block, a grouping
+that grows with m — stands
+outside (1.2.1200), and the
+paper's uniformity over μ is
+uniformity inside that geometry.
+Real test families whose
+correlation is organized by
+something other than index
+distance (pathways, batches,
+pedigrees) are covered only
+after a reindexing that makes
+their correlation decay — which
+the theorem does not provide.
+
+(3) Gaussianity is load-bearing,
+not decorative: the Hermite
+calculus, Plackett's formula and
+the exceedance covariance are
+Gaussian facts. Nothing here
+prices BH under decaying
+dependence of non-Gaussian test
+statistics, and the sharpness of
+the BY logarithm over all joint
+laws is untouched.
+
+(4) The boundary is approached,
+not reached: the class requires
+exponent 1+ε with ε > 0; at
+ε = 0 the question stands open
+(Q486), and with it Lei's
+conjecture for general Gaussian
+dependence.
+
+(5) AI assistance is declared in
+the paper (Claude Opus 5.5
+assisted in developing several of
+the proofs, such as Lemmas 4-6,
+and in editing; the authors
+checked all results and take full
+responsibility). As at Papers 104
+and 105, the filing's answer is
+its two-layer shape: checkable
+joints verified at 125.1.3, the
+rest attributed.
+
+===== 125.1.5 (1694 chars) =====
+# 125.1.5 — Open questions, Paper 107 (Q486–Q488)
+
+Q486 — The boundary at ε = 0: the
+class of 1.2.1194 lets ε approach
+0, so the decay may sit
+arbitrarily close to the critical
+rate log^{-1} k of Mittal and
+Ylvisaker, but Theorem 1 needs
+εk* ≥ 1. At exactly the critical
+rate, does the worst-case FDR
+U(α;0,C) of 1.2.1193 stay bounded
+in m, or does the logarithm
+return? A counterexample at the
+rate, or a proof that reaches it,
+settles the sharpness of the
+paper's condition — and with it
+how much of Lei's conjecture
+(that the worst-case Gaussian FDR
+does not grow with m) this route
+can carry.
+
+Q487 — Past the distance
+geometry: equicorrelation and
+one-factor structures stand
+outside the class (1.2.1200), and
+on factor ground Lei's bound has
+the better rate, O(α√log(1/α)).
+Is there a dimension-free bound
+uniform over the union — decaying
+classes and factor classes
+together — or is decay in index
+distance essential to any proof,
+the Hermite route's or another's?
+What invariant separates the
+dependence shapes BH tolerates
+for free from those it pays for?
+
+Q488 — The constants in practice:
+the bound's flat values at
+working settings (0.97-1.0 at
+α = 0.1, π0 = 1) stand an order of
+magnitude above the empirical FDR
+the paper simulates (0.09-0.11).
+Is the gap the worst case's own
+price — the supremum over μ and Σ
+buying configurations practice
+never meets — or slack in the
+route (the Ψ-integral's min{1,g},
+the τ-pricing of strong lags)?
+A matching lower bound on U over
+the class, or a tightened upper
+route, decides which.
+
+NOVELTY BY AUTHOR — Zuofeng
+Shang: True +2, False +0,
+Unknown +18, Fiction +0.
+
+NOVELTY BY AUTHOR — Wenge Guo:
+True +2, False +0, Unknown +18,
+Fiction +0.
+
+===== 125.1.6 (1454 chars) =====
+# 125.1.6 — Author check #115: Shang & Guo — no evidence
+
+The hundred-and-fifteenth check.
+(1) Phext-friendliness: Zuofeng
+Shang and Wenge Guo are both new
+to the book by full name — the
+entering book's 'Shang' standings
+are the place Shanghai and the
+researcher Zong Shang, its 'Guo'
+standings Hongcan Guo and Qiushan
+Guo of Paper 102; neither
+'Zuofeng' nor 'Wenge' stands
+anywhere in it. The held text's
+system terms stand at zero
+entire: phext 0, phextura 0,
+exocortex 0, mirrorborn 0, cyoa
+0, sbor 0, scroll 0, bickford 0
+(counted on paper.txt at intake).
+The bibliography (author-year
+form, held entire) engages the
+multiple-testing literature only
+— Benjamini-Hochberg, Benjamini-
+Yekutieli, Sarkar, Efron, Owen,
+and the 2025-2026 Gaussian-FDR
+line of Dobriban, Lei, Lyu and
+Wang, Zhang, Ghosh and Sarkar.
+(2) Prior-art attribution: no
+term, construction, or frame of
+Will's dated prior art (phext,
+scrolls, coordinate addressing,
+the Exocortex) appears in the
+held text; the paper's
+constructions are the statistics
+literature's own. One disclosure
+of the work's own, filed as such:
+the acknowledgment states that
+Claude Opus 5.5 (Anthropic)
+assisted in developing several of
+the proofs, such as the Hermite
+expansion and covariance bounds
+(Lemmas 4-6), and in editing the
+manuscript, with all results
+checked by the authors, who take
+full responsibility. Verdict on
+both questions: NO EVIDENCE
+FOUND — stated as a finding, on
+the evidence above.
+
+===== 125.2.1 (1091 chars) =====
+# 125.2.1 — [synthesis] The shared part, paid once
+
+[synthesis] The proof's engine is
+a bookkeeping identity this house
+keeps meeting: when many bills
+share one fluctuation, pay for
+the fluctuation once, not once
+per bill. BH's random threshold
+threatens a union bound over
+logarithmically many levels — the
+very log m the theorem exists to
+remove, re-entering through the
+proof's back door. The Hermite
+split refuses it: the low-order
+part of every level's count is
+the same random variable wearing
+different deterministic
+coefficients, so it is controlled
+as one event, and only the
+remainder — already shrunk by
+|r|^{k*} at every weak pair — is
+summed level by level. Cluster O
+has now priced BH three ways:
+what it does on conformal ground
+(Paper 024), what it costs to
+certify the ground before it runs
+(Paper 105), and now what
+dependence itself costs when the
+dependence decays — nothing, in
+m; the price moved entirely into
+the level, as a polylogarithm of
+1/α. The open edge is the
+boundary the theorem approaches
+and does not reach (Q486), and
+the geometries it cannot see
+(Q487).
+
+===== 125.2.2 (1950 chars) =====
+# 125.2.2 — Cluster O extended: the dependence-structure wing; J weighed a 53rd time and not joined
+
+Cluster O is extended, not joined
+by a neighbour and not founded
+anew: the paper's nine concepts
+stand inside O's held ground
+(statistics: judging and testing
+from data), extending the BH/FDR
+line Papers 024 and 026 laid down
+and Paper 105 certified. No
+cluster is founded. Links counted
+at the delta: 12 internal —
+1.2.1193 to 1.2.1194; 1.2.1194 to
+1.2.1195; 1.2.1195 to 1.2.1194 and
+to 1.2.329 (the priced BH whose
+worst case it bounds) and to
+1.2.1151 (the held one-sided
+Gaussian PRDS ground, beside
+which the class sits, neither
+containing the other); 1.2.1196
+to 1.2.1199; 1.2.1197 to 1.2.1196;
+1.2.1198 to 1.2.1197 (the ladder
+serves the shared control, per
+the chain at 125.1.2); 1.2.1199
+to 1.2.1196 and to 1.2.1194 (the
+split is priced on the class's
+envelope); 1.2.1200 to 1.2.1194;
+1.2.1201 to 1.2.1195 — and 1
+cross-cluster: the all-thresholds
+control machine drawn at 125.1.1
+[s] to 1.2.53 (cluster H: the
+verified kernel and untrusted
+shell — the shared part isolated
+and controlled once, the same
+shape at system height). The seal
+foresaw 10 internal / 2
+cross-cluster; the filed count
+lands at 12 / 1 — recorded, not
+tuned: the links were counted
+from the filed texts after
+filing.
+
+CLUSTER J, WEIGHED A 53RD TIME.
+J's standing condition: a
+mechanism consults a reference
+distinct from the judged object,
+for a verdict whose evidence lies
+beyond it, spent inside the
+computation. The paper's
+machinery consults nothing
+outside the computation: the
+envelope prices the class from
+the correlations' own absolute
+values, the Hermite coefficients
+are the indicators' own, and the
+bound's verdict is spent on the
+procedure, not inside it. Not
+joined; 1.2.716 remains J's only
+resident. Infrastructure weighed
+likewise and declined a 37th
+time: the dyadic ladder and the
+Ψ-integral are this proof's
+devices, not reusable house
+machinery.
+
+===== 125.3.1 (2321 chars) =====
+# 125.3.1 — References: the FDR literature, in author-year form; frontier census run entire by hand
+
+The bibliography, as printed
+(author-year form, held entire in
+the HTML of record): 27 entries —
+Benjamini and Hochberg (1995),
+Benjamini and Yekutieli (2001),
+Berman (1964), Birnbaum (1942),
+Chi, Ramdas and Wang (2025),
+Clarke and Hall (2009), Datta and
+Dey (2026), Delattre and Roquain
+(2016), Dobriban (2026), Efron
+(2007), Farcomeni (2007), Fithian
+and Lei (2022), Ghosh and Sarkar
+(2025, 2026), Karlin and Rinott
+(1981), Lei (2026), Lyu and Wang
+(2026), Mittal and Ylvisaker
+(1975), Nguyen and Fithian
+(2025), Owen (2005), Plackett
+(1954), Sarkar (2002, 2023),
+Schwartzman and Lin (2011), Su
+(2018), Wu (2008), and Zhang
+(2026).
+
+FRONTIER. The refs leg returned 0
+on the author-year dialect and
+the frontier tool 0 in-queue, 0
+probable, 0 new (moat-prep on
+ni-knight, against the held text
+and the queue entire) — the hand
+fallback ran entire, every
+classification hand-verified
+against the queue's 624 records,
+the filed book, and the would-be
+pool: none already filed; none
+in-queue (every surname hit
+adjudicated a namesake — the
+queue's Chi is Chi Wang in Zhu et
+al.'s byline, its Lei is Lei Qi
+and Leike, its Nguyen the mean-
+curvature geometer, its Su a
+substring of Bruhat's title);
+eight already standing in the
+would-be pool, censused at Paper
+105 and carried at Restructuring
+Pass #55's frontier record —
+Benjamini and Hochberg (1995) at
+1,101; Benjamini and Yekutieli
+(2001) at 1,103; Dobriban (2026)
+at 1,109; Fithian and Lei (2022)
+at 1,114; Ghosh and Sarkar (2025)
+at 1,119 and (2026) at 1,120; Lei
+(2026) at 1,127; Sarkar (2002) at
+1,135 — and nineteen new at
+would-be ranks 1,142-1,160 in
+bibliography order: Berman
+(1964) at 1,142; Birnbaum (1942)
+at 1,143; Chi, Ramdas and Wang
+(2025) at 1,144; Clarke and Hall
+(2009) at 1,145; Datta and Dey
+(2026) at 1,146; Delattre and
+Roquain (2016) at 1,147; Efron
+(2007) at 1,148; Farcomeni (2007)
+at 1,149; Karlin and Rinott
+(1981) at 1,150; Lyu and Wang
+(2026) at 1,151; Mittal and
+Ylvisaker (1975) at 1,152; Nguyen
+and Fithian (2025) at 1,153; Owen
+(2005) at 1,154; Plackett (1954)
+at 1,155; Sarkar (2023) at 1,156;
+Schwartzman and Lin (2011) at
+1,157; Su (2018) at 1,158; Wu
+(2008) at 1,159; Zhang (2026) at
+1,160. The would-be pool now
+stands at 1,160.
+

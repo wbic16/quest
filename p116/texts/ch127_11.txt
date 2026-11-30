@@ -1,0 +1,131 @@
+# Chapter 127 — Paper 111: Optimal recovery from moments and polynomial-time density estimation for Gaussian location mixtures (Tuan & Hiep)
+
+'Optimal recovery from moments and
+polynomial-time density estimation for
+Gaussian location mixtures' — Do Ngoc
+Tuan and Dao Quang Hiep,
+arXiv:2611.36890v1 [math.ST],
+submitted 27 November 2026. Taken in
+2026-11-30 as the day's cron pick of
+the Thirst for Knowledge quest from
+the live listings (Monday 30 November
+2026; the scan record stands at
+thirst-quest/scans/2026-11-30.md).
+Sealed blind before any full-text
+access (thirst-quest commit 5a5b808):
+predicted 11 new concepts [7, 16], 0
+revisions, NI 0.0090 [0.006, 0.013],
+axis probability 0.05, links 10
+internal / 3 cross-cluster, 3
+questions opened, against 1,214
+concepts and a registry of 2,676.
+Paper 111 because the Paper 110 slot
+is held by the blocked ePrint
+ingestion (Liu, Zhang & Ren), which
+re-slots to Paper 112 / Chapter 128 at
+this filing.
+
+THE DELTA. Seventeen concepts
+(1.2.1215-1.2.1231), no revision, no
+foundation, four questions
+(Q492-Q495), three machines drawn as
+stated. Cluster O extended on its
+mixture ground: the paper prices, from
+both sides, how much of a Gaussian
+mixing law finitely many moments can
+see, and what it costs to learn the
+mixture from samples. The tail-budget
+recovery problem (1.2.1215); the
+criticality barrier — Hermite
+truncation diverging uniformly for s>1
+(1.2.1216); the conformal taper
+(1.2.1217) and its rational form
+(1.2.1218); the sharp Mehler rate at
+base √(s/(s+2)) (1.2.1219); dimension-
+uniform recovery (1.2.1220); the one-
+dimensional exact order (1.2.1221);
+recovery from a noisier response
+(1.2.1222); thinned cells and the
+profile (1.2.1223); thinned tensor
+trains (1.2.1224); the anchored
+reduction (1.2.1225); the clipped pair
+test (1.2.1226); the weight-adaptive
+cover (1.2.1227); the constant leak
+variance v_* = 90 (1.2.1228); the
+polynomial learner, quasi-polynomial
+beaten to polynomial at an explicit
+exponent above 10¹¹ (1.2.1229); and
+the complements — posterior centroids
+with an observable certificate
+(1.2.1230), positive reconstruction
+and the visible cumulant order
+(1.2.1231).
+
+THE SEAL'S REVISION LINE, AS IT FELL.
+The seal foretold no revision: the
+paper prices a new model class (common
+spherical covariance, exponential tail
+budget) and a new learner beside the
+held machinery rather than changing a
+held claim's words or standing — the
+Paper 105/107/109 phantom shape,
+priced the same way. So it fell: no
+held scroll's claim changes at this
+filing. Actual revised: 0, as
+foretold.
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's centre of
+gravity is a field or quantity kind
+with no held slot — NO: Gaussian
+mixtures, the method of moments,
+Hermite analysis and minimax recovery
+are held ground, and cluster O holds
+the statistics of judging and
+estimating from data. (b) A held
+concept merely re-read to receive it —
+not applicable in the axis direction:
+the paper is received by shared
+machinery, not re-reading. (c) Its
+bridges are analogies of shape rather
+than shared machinery — NO: thinning,
+covering arguments and Hermite
+expansions are the machinery itself.
+Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the thinned tensor-train
+machine (one level per fresh batch;
+capped Jacobi diagonalization;
+threshold and capture); the cover-tier
+machine (train the pair test;
+references and neighbours; eligible
+references kept far apart; anchors
+averaged from held-out views); and the
+anchored rejection sampler (propose by
+cell mass from the anchor Gaussians;
+accept by the clipped taper evaluator;
+cap the trials). The real-number
+machine (Definition 5.1) is the work's
+stated model of computation, named
+here without a new entry — the frame
+the learner's costs are stated in.
+Machines [synthesis] is not used at
+this filing: no machine is inferred;
+the three drawn are the paper's own,
+stated.
+
+NOVELTY BY AUTHOR — Do Ngoc Tuan: True +2, False +0, Unknown +26, Fiction +0.
+NOVELTY BY AUTHOR — Dao Quang Hiep: True +2, False +0, Unknown +26, Fiction +0.
+
+FILED ON THE ENTIRE TEXT: the arXiv
+HTML of v1, held whole (paper.html,
+1,672,404 bytes; paper.txt, 5,809
+lines), read entire — §§1-13,
+Appendices A-B, and the bibliography
+of 46 entries. LEAN IS BANNED (Will,
+2026-11-29): no Lean re-proof leg runs
+at this filing; the registry is
+regenerated as data only.

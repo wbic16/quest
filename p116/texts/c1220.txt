@@ -1,0 +1,26 @@
+# 1.2.1220 — Dimension-uniform recovery
+
+Proposition 4.9 (§4.3), with
+Propositions 4.11 and 4.12 folded in.
+When d grows with N the Mehler
+coefficient count can overwhelm its
+tail bound; a different expansion — a
+quadratic correction keeping complex
+displacements inside the tail budget —
+gives a single polynomial
+reconstruction with E_{N,d}(s,B) ≤
+B·R^{−(N+1)} in every dimension, where
+R² = (√((2+v)²+4) − 2)/v > 1 at v =
+s/2. So O_s(log(B/ε)) moment degrees
+suffice uniformly in d; at s = 2 the
+base is 1/R ≃ 0.789 against the sharp
+1/√2, and the bound at N = 63 is below
+5.27×10⁻⁷ regardless of d. Proposition
+4.11 prices the proportional regime
+d/m → ρ > 0 as an envelope between q
+below and the better of R^{−1} and a
+one-parameter Mehler infimum above.
+Proposition 4.12's radial witnesses
+Δ^j g_v give a best base strictly
+below q in that regime — the sharp
+proportional base stands open (Q494).

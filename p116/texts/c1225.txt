@@ -1,0 +1,28 @@
+# 1.2.1225 — The anchored reduction
+
+Theorem 6.1 (§6), Proposition 6.3
+folded in. Given kept cells with mass
+estimates within η in total, and per-
+cell evaluators r̃_m with E|r̃_m −
+q_m(h̄)| ≤ η at h̄ an average of L
+independent Gaussians, the rejection
+sampler — propose a cell by mass,
+propose x = a_m + h̄, accept with
+probability [r̃_m]_{c_m}/c — has
+accepted law within 8η of F in total
+variation and acceptance probability
+at least (1−7η−6η²)/((1+η)c), where
+c_m = exp⁺(τD₁) prices the cell's near
+atoms. Both the taper degree A and log
+c_m are O_{v′}(R² + log(kK_m/η)).
+Proposition 6.3 folds in: over
+acceptance rules of rate ≥ 1/c from a
+fixed anchor proposal q, the least TV
+loss is exactly ∫(f − cq)₊, and exact
+sampling at positive acceptance is
+possible precisely when the anchors'
+convex hull contains every positive-
+weight mean — the cover (1.2.1227)
+must reach every component that
+matters, and this proposition is the
+price of its failing to.

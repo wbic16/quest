@@ -1,0 +1,221 @@
+===== 1.2.329 (1141 chars) =====
+Concept: The Benjamini-Hochberg procedure, priced
+The default tool the paper prices. BH at level q works on the
+grid t_k = qk/m: it finds the largest k such that at least k
+of the m p-values are at most t_k, and rejects exactly the
+units at or below that grid point. Its guarantee — the false
+discovery rate (1.3.284) held at or below q — is proved for
+independent p-values and for positively dependent ones (PRDS,
+1.3.285; Benjamini & Yekutieli), and under arbitrary dependence
+only a deflated modification at q / sum_{k<=m} 1/k is proved.
+For unweighted conformal p-values the guarantee is safe: those
+p-values are positively dependent (Bates et al.; Jin &
+Candès). The paper takes the procedure itself as an object
+with a priced guarantee, and asks the question Jin & Candès
+left open in print — whether the guarantee survives the
+weights of 1.2.328, which may break the positive dependence
+the proof stands on. Every later concept of this filing is a
+price on this one: the failure (1.2.330, 1.2.331), its
+mechanisms (1.2.334, 1.2.335), its size (1.2.336-1.2.340),
+and its repairs (1.2.341-1.2.343).
+Source: Paper 024. NEW in Paper 024.
+
+===== 1.2.487 (800 chars) =====
+Concept: the two-term tail expansion —
+Proposition 1.2 of Paper 035. For every
+fixed T > 0, pi_T(M) = T rho(M) +
+rho(M)/(4M) + o(rho(M)/M): the
+fixed-interval tail (1.2.486) is expanded to
+two terms, with an explicit signed remainder
+in the published form (stronger than the
+abstract's statement). The first term is
+the bulk price — T copies of the rate, one
+per unit of length. The second term is
+small, of relative order 1/(4M), and it is
+the load-bearing one: when two touching
+intervals are priced together, the first
+terms cancel and this second term is
+exactly what survives (1.2.490). The
+expansion is produced by the trace identity
+(1.2.488): its first term gives T rho(M),
+and its second — the tail integral of the
+Airy function — is rho(M)/(4M) itself.
+Source: Paper 035. NEW in Paper 035.
+
+===== 1.2.1122 (677 chars) =====
+Concept: monochromatic rectangle
+density — the currency the
+log-rank upper-bound field trades
+in. By the Nisan–Wigderson
+reduction (1995), if every Boolean
+matrix of real rank 1 ≤ r′ ≤ r
+contains a monochromatic
+combinatorial rectangle of uniform
+density at least 2^{−f(r′)} for a
+nondecreasing f, then
+D^cc(M) ≤ O((log2 r)^2 +
+Σ_k f(r/2^k)) over
+k = 0..⌊log2 r⌋ — one large
+rectangle at each rank scale,
+spent recursively by rank-halving.
+Every upper bound in the country
+is therefore stated twice: once
+as a density, once as the
+complexity the density buys
+(Proposition A.3 of Paper 103
+makes the conversion explicit,
+with constant 750). Source:
+Paper 103. NEW in Paper 103.
+
+===== 1.2.884 (3814 chars) =====
+# 1.2.884 — the adversarial filter
+
+A table constituted by what a
+model cannot see through. Before
+the paired examination (1.2.882)
+is final, the AFLite algorithm
+cleans it: BERT-Large is
+fine-tuned on 5,000 of the
+original examples, embeddings are
+computed for all the rest, and an
+ensemble of linear classifiers,
+trained on random subsets, marks
+every instance whose embeddings
+collectively indicate its label;
+the marked instances are
+discarded as annotation artifacts
+or trivialities. The train,
+development and test folds are
+themselves produced by the
+filter. Its delta is against the
+contamination audit (1.2.881).
+There, an examination audits its
+own key after the fact and
+certifies itself from the pattern
+of its scores; the examined and
+the table both stand already.
+Here the filter acts before any
+examined sits the table, and what
+it removes never becomes data at
+all: the dataset is defined as
+the residue of one model's
+predictability. The construction
+buys its difficulty honestly
+against that model — and binds
+the table to it: whatever
+artifacts that one model's
+embeddings cannot express survive
+by construction, invisible to the
+only instrument that was run.
+Whether the table's difficulty is
+a property of physical
+commonsense or of one model's
+blind spots is Q333. (Paper 074,
+Chapter 92.)
+
+REVISED at Paper 075 (Chapter
+93), 2026-11-25: the filter this
+scroll names from its PIQA
+instance is AfLite, and its
+founding filing is the
+WinoGrande paper (Sakaguchi et
+al., arXiv:1907.10641v2), which
+Chapter 93 files. The founding
+form generalizes the instance
+held here. The embeddings are a
+fine-tuned RoBERTa's — fine-tuned
+on 6,000 of the work's own
+instances, which are then
+discarded entire; the PIQA
+instance used BERT-Large on
+5,000. The ensemble is sixty-four
+linear classifiers on random
+partitions; each instance is
+scored by the fraction of the
+ensemble whose prediction matches
+its label; the top five hundred
+scoring at or above 0.75 are
+removed per phase, iterated until
+a phase removes fewer than five
+hundred. The founding also
+measures what the instance here
+could not: on the first principal
+component of the embeddings, the
+label separation falls from a KL
+divergence of 2.53 to 0.12 under
+AfLite, where random reduction
+reaches only 2.51 and lexical PMI
+filtering 2.42 — the bias it
+catches best is structural, a
+sentence's polarity pattern
+(1.2.895), which no word-level
+instrument can express. And the
+name stands here now: AfLite, the
+light form of adversarial
+filtering — light because it
+filters a finished pool where its
+parent algorithm generated and
+modified instances, and never
+retrains its embedder as it goes.
+The gap named below stands, and
+gains its founding form: the bias
+removed is one model's portrait,
+here RoBERTa's.
+
+REVISED at Paper 077 (Chapter 95),
+2026-11-25: the parent algorithm is
+now filed from its own founding
+work, standing between the two forms
+already held. As its inventors ran
+it (Appendix A of the founding
+work): at each iteration the dataset
+is re-split 80/20 into the
+discriminator's train and test
+portions; the discriminator is
+re-initialized from its pretrained
+checkpoint and finetuned; each
+context is assigned k generated
+negatives (k=9 for ActivityNet,
+k=5 for WikiHow); the multi-way
+training signal is subsampled to the
+four-way form the examination will
+use; and replacement runs until the
+discriminator's held-out accuracy
+converges, contexts that never
+converge keeping their generations
+unreplaced. The discriminator's
+hyperparameters are randomized per
+iteration (Appendix D), so no single
+discriminator's portrait governs the
+whole set. The gap the concept
+carries — whose portrait the removed
+bias is — stands, narrowed but not
+closed: the hand holding the brush
+is re-rolled at every pass, within
+the one model family.
+
+===== 1.2.336 (1308 chars) =====
+Concept: The excess bound — the failure, priced from above
+Theorem 6 of the paper, collected as the upper half of the
+rate at Theorem 15: in every configuration satisfying Jin &
+Candès's assumptions with weight ratio at most B and kappa =
+B/n <= 1, at every n, the relative excess obeys FDR/q - 1 <=
+kappa + 1.612 sqrt((1+kappa) x) + 2.7726 c x, where x =
+B-bar m/(nq) and c = 2 + (1+kappa) q/3; a slightly tighter
+form replaces the right side by kappa + J, J an explicit
+one-dimensional integral. The proof prices the reduction of
+1.2.333: at grid point t_k the relative error of the weighted
+empirical distribution is about sqrt(B-bar m/(n q k)), the
+first grid points dominate, and one-sided Bernstein tails
+summed over the grid and integrated give the constant 1.612 =
+sqrt(2) times the integral of min(1, 1/(e^{nu^2}-1)). Folded
+into this concept, as its stated limit: Proposition 7 — no
+bound proved through the reduction can carry a leading
+constant below (1 - 1/m)/sqrt(2 pi), tending to 1/sqrt(2 pi)
+= 0.399, shown by a heavy atom placed below every light score.
+The bound is what the deflated repair (1.2.342) spends, and
+its constant stands a factor of about thirty above the lower
+constant of 1.2.338 — a gap the paper prices honestly and
+leaves open (Q127).
+Source: Paper 024. NEW in Paper 024.
+

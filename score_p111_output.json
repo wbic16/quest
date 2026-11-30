@@ -1,0 +1,99 @@
+{
+ "paper": "111",
+ "sample": "post-sample (sample closed 12/12 at Paper 036, verdict FALSE)",
+ "stratum": "cron",
+ "cluster_filed": "O extended",
+ "concepts_before": 1214,
+ "registry_before": 2676,
+ "registry_after": 2702,
+ "sealed": {
+  "ni": 0.009,
+  "ni_interval_80": [
+   0.006,
+   0.013
+  ],
+  "new": 11,
+  "new_interval_80": [
+   7,
+   16
+  ],
+  "revised": 0,
+  "axis_prob": 0.05,
+  "links_internal": 10,
+  "links_cross": 3,
+  "questions_opened": 3
+ },
+ "headline": {
+  "actual_new": 17,
+  "actual_ni": 0.0138,
+  "ni_abs_error": 0.0048,
+  "ni_interval_covered": false,
+  "new_signed_error": 6,
+  "new_abs_error": 6,
+  "new_interval_covered": false,
+  "revised_hit": true,
+  "axis_brier": 0.0025,
+  "links_in_error": 7,
+  "links_cross_error": 0
+ },
+ "sensitivity_coarser": {
+  "actual_new": 15,
+  "actual_ni": 0.0122,
+  "ni_abs_error": 0.0032,
+  "ni_interval_covered": true,
+  "new_signed_error": 4,
+  "new_abs_error": 4,
+  "new_interval_covered": true,
+  "revised_hit": true,
+  "axis_brier": 0.0025,
+  "links_note": "links not recomputed for the alternative filing; not scored"
+ },
+ "questions": {
+  "pred_opened": 3,
+  "actual_opened": 4,
+  "actual_closed": 0
+ },
+ "nulls": {
+  "N1": {
+   "ni": 0.05,
+   "ni_abs_error": 0.0362,
+   "new": 63.89,
+   "new_abs_error": 46.89,
+   "axis_p": 0.05,
+   "axis_brier": 0.0025
+  },
+  "N2": {
+   "ni": 0.04,
+   "ni_abs_error": 0.0262,
+   "new": 12.53,
+   "new_abs_error": 4.47,
+   "axis_p": 0.037,
+   "axis_brier": 0.0014,
+   "basis": "protocol seeds (NI 0.064, count 9.8) updated with the prospective sample's scored actuals (020-036), as in score_p036.py"
+  },
+  "N3": {
+   "ni": 0.0466,
+   "ni_abs_error": 0.0328,
+   "new": 9.17,
+   "new_abs_error": 7.83,
+   "axis_p": 0.1667,
+   "axis_brier": 0.0278,
+   "basis": "same-cluster (O) past mean over the paired log: Papers 010, 012, 013, 018, 024, 026 (n=6)"
+  }
+ },
+ "oracle": {
+  "pred_percent": 62,
+  "actual": "hold at the standing ~62% (range 55-70), revised binning-reliability measure",
+  "note": "ledger bookkeeping only \u2014 not evidence, enters no score"
+ },
+ "where_the_estimate_was_wrong": [
+  "Concept count: foretold 11 [7,16], came 17 \u2014 the skim's largest post-sample count miss. The abstract names two results; the full text carries two papers' worth of load-bearing machinery (the recovery theory of \u00a7\u00a73-4 and the learner's chain of \u00a7\u00a75-10) plus an independent complements section (\u00a711) whose four results file as two concepts. The grain rule counts each load-bearing object of a stated result, and this paper states results at twice the density the abstract shows. Both intervals miss on the high side: NI 0.0138 against the sealed [0.006, 0.013], count 17 against [7, 16].",
+  "Links: internal foretold 10, came 17 \u2014 the standing direction (the chain among the new concepts is denser than the skim read; here the learner's chain binds nearly every concept to the next). Cross-cluster foretold 3, came 3 exact.",
+  "Questions: foretold 3, came 4 \u2014 the conclusion states three open questions and the exponent of Remark 9.2 is a fourth, named the main open problem in the same breath; the skim priced three.",
+  "What stood: revisions foretold 0, came 0; axis NO at Brier 0.0025 on the sealed 0.05; the Oracle hold as foretold (ledger bookkeeping only). The NI point error (0.0048) stays below all three nulls' NI errors on this paper \u2014 the count miss is a grain miss, not a distance miss: the paper sat exactly where the skim placed it (dense held mixture/moment ground) and simply held more than its abstract enumerated."
+ ],
+ "rolling10_ni_error": {
+  "before": 0.0085,
+  "after": 0.0073
+ }
+}

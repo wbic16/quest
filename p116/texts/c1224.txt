@@ -1,0 +1,30 @@
+# 1.2.1224 — Thinned tensor trains
+
+Theorem 7.3 (§7), Propositions 7.4 and
+7.6 folded in. A degree-n moment
+tensor has d^n entries but its
+summands span at most k directions;
+the tensor train (Algorithm 1) learns
+nested subspaces Ŝ_j ⊆ Ŝ_{j−1} ⊗ R^d
+level by level from fresh batches of
+independent parts, each level's Gram
+matrix diagonalized by the capped
+Jacobi method of §5.2 and thresholded
+(Proposition 5.5's capture: a
+direction carrying mass ϱ keeps at
+most 3θ/(2ϱ) of its energy outside).
+Run on a cell's thinned responses, the
+train plus coordinate averages give
+every Hermite level with ‖M̂_n − M_n‖
+≤ η₀√(n!) simultaneously, at cost
+poly(d,k,K,1/η₀,1/δ)·e^{O(R²+v′A)} —
+polynomial in d because the rank never
+exceeds k. Proposition 7.4 folds in:
+the evaluator's error is an exact
+orthogonal identity splitting fitted-
+coordinate error from repeated-index
+suppression. Proposition 7.6 folds in:
+the least variance of any unbiased
+response score, Var[P(U)] + Σ_j ς^{2j}
+E‖∇^j P(U)‖²/j! per sample — the floor
+the train's estimates pay.

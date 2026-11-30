@@ -1,0 +1,24 @@
+# 1.2.1221 — The one-dimensional exact order
+
+Theorem 4.10 (§4.4). On the line the
+prefactor closes: E_{N,1}(s,B) ≍_{s,B}
+m^{−1/2} q^m with m = N+1 and q =
+√(s/(s+2)), so the least sufficient m
+is [log(1/ε) − ½ log
+log(1/ε)]/log(1/q) + O_{s,B}(1). The
+attaining reconstruction is linear:
+each missing coefficient a_n, n = m+j,
+is replaced by c_{n,r}·a_r, where r is
+the last observed index of n's parity
+and c_{n,r} the product of the Hermite
+recurrence multipliers from n down to
+r+2 — parity extrapolation along the
+recurrence, controlled by the uniform
+bound ‖ψ_n′‖_∞ ≤ C(n+1)^{1/4} for ψ_n
+= e^{−y²/4} h_n. Whether the ratio
+√m·E_{N,1}(s,B)/q^m itself converges
+is conjectured by the paper and stands
+open (Q493); §12.3's dual calculation
+puts √m L_N/q^m in [0.465, 0.496] at s
+= B = 2 across five degrees, with the
+alternating-test bounds at 0.59–0.63.

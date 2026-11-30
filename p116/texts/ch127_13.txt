@@ -1,0 +1,74 @@
+# 127.1.3 — The house check: the paper's constants, recomputed
+
+The house check ran at intake, in the
+p116 working directory (hand_check.py;
+the checkfile p116.check carries the
+text-side declarations):
+
+THE RECOVERY BASE AGREES. q =
+√(s/(s+2)) at s = 2 is 1/√2 = 0.7071,
+inside Example 4.7's printed bracket
+for the 64th root of the error,
+[0.6661, 0.7294]. At s = 1/2, 1, 8 the
+base recomputes to 0.4472, 0.5774,
+0.8944.
+
+THE UNIFORM BASE AGREES. Proposition
+4.9's R at s = 2 (v = 1): R² = √13 − 2
+= 1.6056, R = 1.2671, 1/R = 0.7892
+against the printed ≃ 0.789; and
+B·R^{−64} at B = 2 is 5.261×10⁻⁷
+against the printed 'below 5.27×10⁻⁷
+regardless of d' at N = 63.
+
+THE LEAK VARIANCE AND THE TAPER DEGREE
+AGREE. v_* = (164+16)/2 = 90 exactly.
+The rational taper's p at v_* = 90 —
+the least odd integer with 2^p ≥
+8·90+1 = 721 — is 11, as printed.
+
+THE EXPONENT AGREES TO THE UNIT.
+Remark 9.2's chain at v_* = 90, p =
+11: J = 2¹²·(48·11·90 + 7) =
+194,670,592; lg(48·91) = lg(4368) =
+13; G = 2,530,717,696; C = 128G =
+323,931,865,088 — the printed C
+exactly, below 3.24×10¹¹ as printed.
+At the floor v′ = 8, p = 7: C =
+794,787,840 against the printed
+7.9×10⁸.
+
+THE MEHLER IDENTITY CLOSES. The
+diagonal identity Σ_α b^{|α|} h_α(y)²
+= (1−b²)^{−d/2} exp(b|y|²/(1+b)) at d
+= 1, b = 0.5, y = 0.7: the series sums
+to 1.359578 and the closed form gives
+1.359578 — agreement to better than
+10⁻⁹ at sixty terms.
+
+THE NOISY RATE AGREES. Corollary 4.8's
+γ = log(1+1/s)/(2 log(1+t/s)) at (s,
+t) = (2, 1) is exactly 1/2, as §1.3
+prints; at t = 2 it is 0.2925,
+consistent with the printed γ > 1/4
+for every s.
+
+THE PRINTED SPOT VALUES AGREE. Example
+3.2's leaks Φ(−√N) at N = 4, 8, 16, 32
+recompute to 0.0228, 0.00234,
+3.17×10⁻⁵, 7.71×10⁻⁹ against the
+printed 2.3×10⁻², 2.3×10⁻³, 3.2×10⁻⁵,
+7.7×10⁻⁹. Section 12.1's foreign-
+assignment probabilities at D = 4, 6,
+8, 10 recompute to 0.17139, 0.03682,
+0.00505, 0.00044 against the printed
+0.17139, 0.03682, 0.005049, 0.000437.
+
+Not recomputed, stated plainly: the
+Monte Carlo body of §12 and Appendix B
+(the experiments are the paper's own,
+filed attributed); the proofs were
+read entire for structure and
+spending, not re-derived line by line.
+The checkable joints close; the rest
+stands attributed.

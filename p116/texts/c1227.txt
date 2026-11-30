@@ -1,0 +1,24 @@
+# 1.2.1227 — The weight-adaptive cover
+
+Theorem 8.3 (§8.3), Algorithm 3. Run
+the tier machine (1.2.1226) at
+thresholds w = 2^{−u} for u = 0…U,
+failure budgets δ_c/(2(u+1)²), and
+union the anchors: at most k(U+1) of
+them. With probability at least 1−δ_c,
+every component with w_i ≥ 2^{−U}
+satisfies r_i² = min_a |μ_i − a|² ≤
+164 log(Q_c^{12}/w_i), Q_c = 2dk/δ_c;
+the sample and operation budgets are
+polynomial in d, k, 2^U, 1/δ_c. The
+radius depends on the weight — heavy
+components are located precisely,
+light ones coarsely, and coarsely is
+enough: a component far from every
+anchor is light at a Gaussian rate in
+its radius, w_i ≤ Q_c^{12}
+e^{−r_i²/164}. This dependence is the
+step that breaks the quasi-polynomial
+barrier (1.2.1229): a uniform radius
+reaching weight 2^{−U} forces R² ≳ U
+and a fitting batch polynomial in 2^U.

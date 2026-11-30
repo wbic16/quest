@@ -1,0 +1,64 @@
+# 127.1.4 — Caveats, and what would settle the claim
+
+(1) The exponent is the theorem's
+weakness, named by the paper itself.
+The learner is polynomial with fitting
+exponent C = 323,931,865,088 at v_* =
+90 (Remark 9.2) — a complexity
+classification, not a usable
+algorithm; at feasible degrees the
+paper's own experiments show EM far
+more accurate (Appendix B), and the
+baseline variant's pruning rule fails
+openly on the chain designs. Lowering
+C is the paper's stated main open
+problem (Q492).
+
+(2) The common spherical covariance is
+load-bearing. The joint polynomial
+bound in k rests on it: for arbitrary
+covariances the statistical-query
+lower bounds the paper cites make an
+exponent growing with k unavoidable.
+Nothing in the filing prices how the
+construction degrades as the
+covariance departs from spherical;
+Corollary 9.3 buys an unknown common
+scale, not a shape.
+
+(3) The proportional-dimension base is
+open. For d = o(N) the base is sharp
+(1.2.1219); uniformly in d the
+construction pays 1/R ≃ 0.789 at s = 2
+against 1/√2 (1.2.1220), and the
+radial witnesses show a better base
+exists without attaining it (Q494).
+
+(4) The one-dimensional constant is
+open. The exact order m^{−1/2} q^m is
+proved, but whether
+√m·E_{N,1}(s,B)/q^m converges is the
+paper's conjecture, not its theorem
+(Q493); the dual calculation of §12.3
+brackets the ratio, it does not close
+it.
+
+(5) The learner is improper. Its
+sampler is not a k-component mixture;
+a proper learner at joint polynomial
+cost is stated open (Q495). The
+complements' certificate (§11.2) is
+likewise a bound, running about four
+times the realized error in the
+paper's own experiments — it rules out
+failed partitions rather than pricing
+good ones tightly.
+
+(6) The numerics run at relaxed
+constants. Section 12's cover runs
+relax the group size m₀, train on
+fewer pairs, and keep references
+Algorithm 2 would abort on; they
+illustrate the mechanisms at small
+scale and are filed as such, not as
+verifications of the stated budgets.

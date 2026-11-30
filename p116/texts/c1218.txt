@@ -1,0 +1,21 @@
+# 1.2.1218 — The rational taper
+
+Proposition 4.4 (§4.1). A second
+conformal map, S(z) with S(z_0) = 1
+built from (1−ζ)^{−a} − (1−ζ)^{1−a} at
+a = 1 − 1/p, p the least odd integer
+with 2^p ≥ 8v′+1, gives rational
+weights Λ_n^{(p)} = 2^{−(p−1)n/2} Σ_j
+(an/2)_j/j! · w_p^j in [0,1], whose
+weighted sum satisfies |r_ν(h) −
+q_{ν,p}(h)| ≤ 2^{p+1} kK exp(R²/(2v′)
++ pτ²/2 − (A+1)/2^{p+1}). The
+quadratic term absorbs the linear term
+on the contour, improving the bound
+for large v′ at the price of a degree
+threshold of order n·2^p before level
+n is undamped. The learner of Theorem
+9.1 (1.2.1229) uses only this taper;
+§12.1 prices the two tapers against
+each other and against the hard cutoff
+on the same moments.

@@ -1,0 +1,54 @@
+# 127.1.5 — Open questions, Paper 111 (Q492–Q495)
+
+Q492 — The exponent: the polynomial
+learner's fitting exponent is C =
+323,931,865,088 at the constant leak
+variance v_* = 90 (Remark 9.2), the
+product of the taper degree A ≤ J·log₂
+H and the per-degree sampling cost of
+the tensor-train estimates. The paper
+names lowering C its main open
+problem. Which factor is compressible
+— the degree the rational taper needs
+at v_* = 90 (Figure 7 prices resolving
+a multi-component cell in the
+thousands of degrees), or the variance
+of the product estimates of each
+Hermite level — and what is the least
+exponent at which joint polynomial
+cost in (d, k, 1/ε) is attainable?
+
+Q493 — The one-dimensional limit: the
+paper conjectures that
+√m·E_{N,1}(s,B)/q^m converges as m =
+N+1 → ∞ (§13). Its dual calculation
+puts the ratio's Fourier-witness form
+in [0.465, 0.496] and the alternating-
+test form at 0.59–0.63 across the
+computed degrees. Does the limit
+exist, and what is its value as a
+function of (s, B)?
+
+Q494 — The sharp base in proportional
+dimension: for d/m → ρ > 0 the limsup
+of E_{N,d}^{1/m} is bounded by the
+better of R^{−1} and a Mehler infimum
+(Proposition 4.11), while radial
+witnesses attain a base strictly below
+q (Proposition 4.12) without matching
+the upper side. What is the sharp
+exponential base when dimension grows
+in proportion to degree?
+
+Q495 — A proper learner: the
+polynomial learner is improper — its
+output is a sampler, not a mixture of
+at most k Gaussians. Does a proper
+learner with at most k components
+exist at sample and arithmetic cost
+jointly polynomial in (d, k, 1/ε)
+without separation — or is
+improperness the price of the joint
+bound, as the fixed-k proper results
+(He–Cheng, reference [28]) suggest by
+their complementary shape?

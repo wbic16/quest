@@ -1,0 +1,24 @@
+# 1.2.1215 — The tail-budget recovery problem
+
+The paper's frame (arXiv:2611.36890v1,
+§§1.1, 4.2). The mixing law ν on R^d
+is held under an exponential tail
+budget of scale s: the class
+C_{s,d}(B) is the set of ν with ∫
+e^{|u|²/(2s)} dν(u) ≤ B. The
+information question is priced by
+E_{N,d}(s,B): the minimax total
+variation error of recovering the
+smoothed law ν*N(0,I_d) from the
+moments of ν through degree N — a pure
+approximation error, the best any
+reconstruction can do with infinitely
+many samples and only those moments.
+Everything in the paper's first half
+is a price of this quantity;
+everything in its second half is the
+cost of reaching it from samples.
+Filed beside Paper 012's instance-
+specific pricing (1.2.125): there the
+price is read at a signal, here at a
+budget.

@@ -1,0 +1,33 @@
+# 1.2.1231 — Positive reconstruction and the visible cumulant order
+
+Proposition 11.5 and Theorem 11.7
+(§§11.3–11.4), Corollary 11.6 folded
+in — the complements' second pair.
+From projected moments with ‖M̂_j −
+M_j(ν)‖_F ≤ η√(j!), j ≤ m, under the
+tail budget, a finite positive atomic
+π on the retained rank-r subspace is
+computable with W₁(ν,π) ≤ √D_P +
+C_{r,s,B}(m^{−1/2} + e^{2m}η) and the
+matching TV bound at e^{−c_s m} +
+e^{2m}η: at m = ⌊¼ log(1/η)⌋ the
+mixing law itself is recovered to
+logarithmic accuracy, the Gaussian-
+deconvolution form. Theorem 11.7 turns
+to an unknown common covariance Σ ≻ 0:
+the first-mode unfoldings of the joint
+cumulant tensors of orders 3…2k span
+exactly the mean span S = im Cov[U] —
+cumulants of order ≥ 3 ignore the
+Gaussian noise and live in tensor
+powers of S — and no smaller order
+suffices uniformly, the k-node
+Gaussian quadrature law being the
+witness (its first 2k−1 moments are a
+standard Gaussian's, its 2k-th
+cumulant −k!). The projector onto S is
+estimable to 2η/g from the stated
+sample count. Corollary 11.6 (a list
+for isolated components, by group
+frequencies and coordinatewise
+medians) folds in.

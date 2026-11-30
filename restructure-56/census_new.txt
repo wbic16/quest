@@ -1,0 +1,308 @@
+===== 1.2.1193 (837 chars) =====
+Concept: the worst-case FDR — the
+question this paper prices. For
+the class C_m(ε,C) of 1.2.1194,
+U(α;ε,C) = sup over m ≥ 1, over
+Σ in the class, and over all
+signal configurations μ in R^m,
+of FDR(α;m,μ,Σ) — the Benjamini-
+Hochberg false discovery rate
+taken at its worst over every
+dimension, every admissible
+correlation matrix, and every
+placement and strength of the
+signals. A bound on U that stays
+finite as m grows is a guarantee
+under unknown dependence of this
+shape; a bound that grows leaves
+open whether dependence itself
+can inflate BH without limit.
+Benjamini and Yekutieli's
+α π0 H_m grows like log m and is
+sharp over all joint laws, but
+the attaining laws are not
+Gaussian; whether the logarithm
+is genuinely needed on Gaussian
+ground is the open question the
+paper takes up. Source: Paper
+107, §2.1. NEW in Paper 107.
+
+===== 1.2.1194 (919 chars) =====
+Concept: the slowly decaying
+correlation class — the ground
+the bound stands on. The envelope
+ρ_{ε,C}(0) = 1 and ρ_{ε,C}(k) =
+min{1, C log^{-(1+ε)}(k+e)} for
+k ≥ 1; the class C_m(ε,C) holds
+the correlation matrices Σ with
+|Σ_ij| ≤ ρ_{ε,C}(|i-j|) for all
+i ≠ j: the correlation between
+two test statistics is bounded by
+the envelope at the distance
+between their indices. The signs
+are free — correlations may
+change sign arbitrarily — and no
+stationarity is required, though
+stationary dependence with
+|ρ(k)| ≤ ρ_{ε,C}(k) is the
+standing special case. Since
+ρ_{ε,C}(k) log k → 0, every
+sequence in the class satisfies
+Berman's condition; as ε → 0 the
+envelope approaches the critical
+rate log^{-1} k of Mittal and
+Ylvisaker (1975). The decay may
+be arbitrarily slow — barely
+faster than the inverse logarithm
+— and the class still admits the
+dimension-free bound of 1.2.1195.
+Source: Paper 107, §2.1. NEW in
+Paper 107.
+
+===== 1.2.1195 (1042 chars) =====
+Concept: the dimension-free
+bound — Paper 107's Theorem 1.
+For α in (0,1/2], π0 in [0,1],
+ε > 0, C > 0 and k* in S (the
+positive integers one-sided, the
+even integers two-sided), for
+every m, every μ, and every Σ in
+C_m(ε,C) (1.2.1194), for one- and
+two-sided p-values alike:
+FDR(α;m,μ,Σ) ≤ α·min{π0 H_m,
+F_{ε,C,m}(α;π0)}, where F is the
+paper's explicit functional of
+the envelope — the Ψ-integral of
+the strong-lag constant K, the
+low-order Hermite price Λ, and
+the summed weak-lag price E,
+balanced by an infimum over
+θ in (0,1). Moreover, if εk* ≥ 1,
+then sup over m ≥ 2 of F is at
+most A(ε,C,π0) +
+B(ε,C,π0)·log^{max{1,k*/2}}(1/α),
+with A and B printed in closed
+form: the factor over the nominal
+level does not depend on the
+number of hypotheses at all, and
+grows only polylogarithmically as
+the level shrinks — at ε ≥ 1/2
+the order is α log(1/α). The
+bound never exceeds the
+Benjamini-Yekutieli term it is
+minned against, and the procedure
+spends no knowledge of the
+correlations. Source: Paper 107,
+§2.2, Theorem 1. NEW in Paper 107.
+
+===== 1.2.1196 (1050 chars) =====
+Concept: the truncated Hermite
+expansion of the exceedance
+indicators — the paper's key
+instrument. The exceedance
+indicator 1{X > z} of a standard
+normal expands in the
+probabilists' Hermite polynomials
+with coefficients c_k(z) =
+φ(z)He_{k-1}(z)/k! (Lemma 4); the
+two-sided indicator keeps only
+the even orders. The expansion is
+truncated at a chosen order k*:
+the low orders k < k* are split
+off and priced apart (their total
+price is the paper's Λ), and the
+tail k ≥ k* is carried as the
+remainder Q_i(w) of each centered
+exceedance count. The truncation
+is what makes the proof's two
+regimes possible: the finitely
+many low orders are few enough to
+control exactly, and the tail's
+covariances carry the factor
+|r|^{k*}, small enough across the
+many weakly correlated pairs to
+sum without inflating in m
+(1.2.1199). The exceedance
+covariance itself is summed by
+the same series: R(r,z) =
+φ(z)² Σ_k He_{k-1}(z)² r^k / k!,
+with Plackett's integral as its
+closed form. Source: Paper 107,
+§§2.2, 4.2-4.3 (Lemmas 4-6,
+Proposition 1). NEW in Paper 107.
+
+===== 1.2.1197 (987 chars) =====
+Concept: the common fluctuation —
+why the thresholds do not each
+have to be paid for. BH's
+threshold is random, so the
+exceedance counts must be
+controlled at every threshold the
+procedure may use; priced level
+by level, a union bound over the
+logarithmically many levels would
+reintroduce the growth the paper
+is removing. The truncated
+Hermite split (1.2.1196) avoids
+the payment: the low-order terms
+of the centered count are, up to
+deterministic coefficients
+c_k(z_j), the same random
+variables H̄_k = m0^{-1} Σ He_k(ξ_i)
+at every dyadic level j. They are
+therefore controlled once — a
+single event B, priced by
+Markov's inequality at
+Λ/θ²(t-2π0)² — rather than once
+per level, and only the remainder
+is summed over the ladder, at the
+better of a Chebyshev and a
+first-moment bound per level.
+The main fluctuations of the
+exceedance indicators are common
+to all thresholds; that sharing
+is the proof's engine. Source:
+Paper 107, §§2.3, 4.4
+(Proposition 2, Step 2). NEW in
+Paper 107.
+
+===== 1.2.1198 (879 chars) =====
+Concept: the dyadic threshold
+ladder — the reduction that makes
+'all thresholds' a finite sum.
+The false discovery proportion is
+first bounded by α·S̃, where S̃ is
+the supremum of Ñ(u)/(mu) over
+u in [α/m, α] (Lemma 1). The
+ladder w_j = 2^{-j}α, j = 0..J-1
+with J = ⌈log2 m⌉, discretizes
+that range: every u lies in some
+[w_{j+1}, w_j], and monotonicity
+of Ñ gives S̃'s tail by the
+ladder's counts at the cost of a
+factor 2 (Lemma 2). The level sum
+is then priced by the elementary
+Lemma 3: for dyadic a_j and any
+b > 0, Σ_j min{a_j, b/a_j} ≤ 3√b —
+the small levels pay a_j, the
+large levels pay b/a_j, and the
+two geometric halves meet at √b.
+The ladder's length grows like
+log m, but nothing in the final
+bound is charged per level beyond
+this constant: the ladder is
+where the logarithm is spent and
+stopped. Source: Paper 107,
+§§2.3, 4.1, 4.4 (Lemmas 1-3).
+NEW in Paper 107.
+
+===== 1.2.1199 (1105 chars) =====
+Concept: the variance split —
+Proposition 1's two prices for
+one variance. The variance of the
+summed Hermite remainder at a
+level w is at most K_ρ·m0·w +
+e_{ρ,m}(z_w)·m0·m·w². The first
+term is local: the diagonal and
+the strongly or moderately
+correlated lags, each pair priced
+by (w/2)·τ(r,z) with τ built from
+the exceedance covariance R, and
+the lags summed into K_ρ — a
+constant of the envelope, not of
+m. The second term is long-range:
+the many weakly correlated pairs,
+each covariance carrying
+|r|^{k*} by the truncated tail
+(1.2.1196), summed over lags into
+G_{ρ,k*}(m) = Σ_l ρ(l)^{k*} and
+divided by m. On the envelope
+ρ_{ε,C} the long-range sum stays
+bounded in m exactly when
+εk* ≥ 1 — the theorem's condition
+is this summability, read off the
+variance: log^{-(1+ε)k*} is
+summable against the level count
+iff (1+ε)k* exceeds the ladder's
+own logarithmic growth. Both
+parts depend on the correlations
+only through their absolute
+values and increase with them, so
+the envelope prices every matrix
+in the class at once. Source:
+Paper 107, §§4.3, 4.5
+(Proposition 1, Steps 1-3).
+NEW in Paper 107.
+
+===== 1.2.1200 (1075 chars) =====
+Concept: the scope boundary —
+where the class of 1.2.1194 ends,
+priced by the paper itself (§2.4,
+Table 3). Covered: AR(1), whose
+correlations a^k decay
+geometrically; MA(q), zero past
+lag q; fractional Gaussian noise
+with H in (1/2,1), whose
+correlations ~ H(2H-1)k^{2H-2}
+are not summable — the class
+admits genuine long-range
+dependence; and independent
+blocks of bounded size, with
+arbitrary correlation inside a
+block. Not covered: equicorrelation
+at any fixed r > 0, whose lag-(m-1)
+correlation never decays; one-
+factor models with loadings
+bounded below, whose distant
+pairs keep correlation ≥ λ²; and
+blocks of growing size at fixed
+within-block correlation, which
+would force C → ∞. The boundary
+is structural, not technical:
+every one-factor correlation
+matrix satisfies the tetrad
+identity Σ12Σ34 = Σ13Σ24, while
+AR(1) gives a² ≠ a⁴ — so AR(1)
+is produced by no one-factor
+model, and the factor-model
+results of Lei (2026) and Lyu and
+Wang (2026) cover ground this
+theorem cannot reach, as it
+covers ground they cannot.
+Source: Paper 107, §2.4. NEW in
+Paper 107.
+
+===== 1.2.1201 (1012 chars) =====
+Concept: the conservative
+constants — the bound's stated
+looseness at working settings.
+Theorem 1's factor F is free of
+m, but at the paper's own
+simulated settings it is not yet
+a working price: at α = 0.1 and
+π0 = 1 (§3, envelope attained,
+20,000 replications) the bound
+separates from the Benjamini-
+Yekutieli bound between m = 2^13
+and 2^14 and then stays flat at
+0.97 to 0.98 (ε = 1) and at 0.996
+to the trivial 1 (ε = 0.5), while
+the empirical FDR of BH lies
+between 0.09 and 0.11 throughout
+and shows no growth in m. Table
+1's F values run from 27.79 down
+to 2.48 across its grid; the new
+term binds only where H_m crosses
+F, so at α = 0.01 (F ≈ 27.8) the
+crossover dimension is of order
+e^{27}. The paper says so itself:
+the closed-form constants A and B
+'are only for demonstration
+purposes but are conservative',
+and in practice F is to be
+computed numerically from (7).
+What the theorem settles is the
+shape — no growth in m — not yet
+the size. Source: Paper 107, §§2.2,
+3, Table 1. NEW in Paper 107.
+

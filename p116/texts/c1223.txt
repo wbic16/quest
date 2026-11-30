@@ -1,0 +1,27 @@
+# 1.2.1223 — Thinned cells and the profile
+
+Proposition 2.1 (§2.3), Lemma 2.2
+folded in. Each observation X is split
+into two views, X⁽¹⁾ = X+g and X⁽²⁾ =
+X−g with g ~ γ independent:
+conditional on the component, the
+views are independent, each N(μ_i, 2I)
+— sample splitting inside one
+observation, so the first view may
+select a cell without biasing the
+second's estimate. Cells are the
+Voronoi cells of an anchor list;
+component i's radius is r_i = min_m
+|μ_i − a_m|, its assignment
+probabilities π_i(m) obey π_i(m) ≤
+exp(−(|μ_i−a_m| − r_i)₊²/16), and the
+cell law ν_m = Σ_i ρ_i^m δ_{μ_i−a_m}
+carries a profile (K, R, v′): at most
+k atoms with ρ_l ≤ K
+exp(−(|δ_l|−R)₊²/(2v′)), v′ ≥ 8 the
+leak variance. The mixture is the
+mass-weighted sum of its cell laws, F
+= Σ_m P(m) F_m: learning F reduces to
+learning each cell. Lemma 2.2 (multi-
+thinning into J parts of variance Js²)
+folds in.

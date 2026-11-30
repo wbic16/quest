@@ -103,3 +103,33 @@ census → entering extraction on the FRESHLY staged before.phext →
 PREREGISTERED-SPLIT.md → drafting → integrate → build → paragraph
 rule → extraction → regen → final build → TLUF (EV-1) → phextura →
 mastery 102 → distillation.md.
+
+---
+
+# Re-base note — 2026-11-29 (the TLUF claim filing, p115)
+
+The TLUF claim filing of 2026-11-29 (two Unknown/attributed
+claims from a post on Will's timeline, filed under Will's
+ruling "TLUF + 2 unknowns"; record at
+~/workspace/thirst-quest/p115/distillation.md) took concepts
+**1.2.1213–1.2.1214** — the first two concept coordinates
+after Paper 109's 1.2.1212.
+
+The ePrint ingestion's staged concept base therefore
+re-bases: its concepts now run **from 1.2.1215** (was: from
+1.2.1213). Everything else in this slot is UNCHANGED:
+
+- Paper 110 / Chapter 127 — unchanged.
+- Questions from Q492 — unchanged.
+- Author check #117 — unchanged.
+- Mastery entry 102 — unchanged.
+
+Registry at the re-base: 2,676 entries (True 693 [455/238],
+False 2, Unknown 1,974 [1,785/98/89/2], Fiction 7); live
+research.phext sha256
+662e5a4209e558418400fcbbfa972d5d73e4a09c3c812ec998a93de0c017b5a3.
+The fetch block itself is unchanged: the PDF still has not
+landed at ~/workspace/thirst-quest/p112/paper.pdf, and the
+leg resumes the same way when it does — with fresh
+re-staging against the then-live book, per the standing note
+above.

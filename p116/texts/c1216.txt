@@ -1,0 +1,27 @@
+# 1.2.1216 — The criticality barrier
+
+Theorem 3.1 (§3). (a) A set holding
+mass p of one Gaussian holds at least
+Φ(Φ^{-1}(p) − D/σ) of a translate at
+distance D — the leak floor every
+selection rule obeys, exceeding the
+critical weight e^{−D²/2} when the
+selection variance is 2. (b) Hermite
+truncation has worst-case L¹(γ) error
+of exact order s^{N/2}/√N over the
+tail-budget class C_{s,d}(B): at s = 1
+uniform accuracy costs degree of order
+1/ε², and for s > 1 the worst-case
+error grows exponentially in the
+degree. The witness is two atoms, at 0
+and at √(sN), the far one weighted
+e^{−N/2}: a component whose squared
+Hermite coefficient at degree N is
+about s^N/√(2πN) while its mass
+vanishes. Uniform control of a
+component at distance D requires
+weight O(e^{−D²/2}) — the decay rate
+the paper calls critical. Example 3.2
+files the barrier at exact anchors,
+where the truncation error still
+explodes.

@@ -1,0 +1,24 @@
+# 1.2.1222 — Recovery from a noisier response
+
+Corollary 4.8 (§4.2). The observations
+are n draws from ν*g_t, t ≥ 1 known —
+noisier than the target f = ν*g_1.
+Estimating the coefficient of
+h_α(x/√(s+1)) by averaging a_t^{|α|}
+h_α(Y_i/√(s+t)) is unbiased, with a_t
+= √((s+t)/(s+1)); the expected TV
+error splits into an estimation term
+a_t^A √(M_t D_A/n), M_t =
+B(1+s/t)^{d/2}, D_A = (A+d choose d),
+and an approximation term B
+r^{A+1}·(the Mehler infimum) at r =
+√(s/(s+1)). Balanced at A = ⌊log n /
+log(1+t/s)⌋ the risk is O((1+log
+n)^{d/2} n^{−γ}) with γ =
+log(1+1/s)/(2 log(1+t/s)): γ = 1/2 at
+the target's own noise level t = 1,
+and γ > 1/4 at t = 2 for every s — the
+conditional responses of the learner's
+cells are of the t = 2 kind. A known
+linear signal space replaces d by its
+dimension throughout.

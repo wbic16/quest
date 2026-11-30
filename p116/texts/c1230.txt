@@ -1,0 +1,33 @@
+# 1.2.1230 — Posterior centroids and the observable certificate
+
+Propositions 11.1 and 11.2
+(§§11.1–11.2), Corollaries 11.3 and
+11.4 folded in — the complements'
+first pair, independent of the main
+line. For any partition c of a
+selection view into at most M cells,
+with cell centroids b_m = E[U | C=m]
+and dispersion V = Σ_m p_m E[|U−b_m|²
+| C=m], the centroid mixture H = Σ_m
+p_m γ_{b_m} satisfies d_TV(F,H) ≤
+φ(1)·V, and the constant φ(1) is sharp
+in every dimension; fitting weights
+and centroids from n fresh response
+views adds the stated sampling terms.
+Proposition 11.2 prices trust in such
+a fit: the certificate B̂ — built from
+a kernel value κ_λ, a vector h and a
+scalar ℓ on fresh response pairs —
+upper-bounds the fitted mixture's TV
+error at its population value B for
+every mixing law, simultaneously over
+a menu of candidate partitions, so
+selecting the smallest certified
+endpoint preserves the guarantee; in
+the paper's experiments the selected
+upper limits run about four times the
+realized error. Corollary 11.3
+(comparison within a fixed menu) and
+Corollary 11.4 (one Lloyd-style update
+from separated pilot seeds, with its
+dispersion bound) fold in.

@@ -1,0 +1,31 @@
+# 1.2.1219 — The sharp Mehler rate
+
+Theorem 4.5 (§4.2), the paper's
+information centre. With m = N+1 and q
+= √(s/(s+2)), c·min(1,B−1)·q^m/√(m+1)
+≤ E_{N,d}(s,B) ≤ B q^m · inf_{q²≤b<1}
+b^{−m/2}(1−b²)^{−d/4}; hence whenever
+d = o(N), E_{N,d}(s,B)^{1/(N+1)} →
+√(s/(s+2)), and for fixed d the least
+sufficient degree is asymptotic to 2
+log(1/ε)/log(1+2/s). Above: the
+Gaussian channel between a latent
+Gaussian of variance v = s/2 and its
+observation law of variance 1+v
+expands diagonally in the Hermite
+basis with coefficients q^{|α|} — the
+Mehler expansion — and the tail budget
+pays the L¹ cost of the tail exactly.
+Below: a derivative of the latent
+Gaussian, g_v^{(m)}, annihilates every
+measured polynomial, and two
+completions of it to probabilities
+share all moments through N while
+standing q^m apart. Corollary 4.6
+folds in: moments through degree 2k−1
+identify every law on at most k
+points, by a Vandermonde system.
+Example 4.7 folds in: at s = B = 2, m
+= 64, the root of the error is
+bracketed in [0.6661, 0.7294] around
+1/√2.

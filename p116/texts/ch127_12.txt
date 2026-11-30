@@ -1,0 +1,57 @@
+# 127.1.2 — The formal core: the recovery frontier and the learner's chain
+
+Concepts filed: 1.2.1215 the tail-
+budget recovery problem; 1.2.1216 the
+criticality barrier; 1.2.1217 the
+conformal taper; 1.2.1218 the rational
+taper; 1.2.1219 the sharp Mehler rate;
+1.2.1220 dimension-uniform recovery;
+1.2.1221 the one-dimensional exact
+order; 1.2.1222 recovery from a
+noisier response; 1.2.1223 thinned
+cells and the profile; 1.2.1224
+thinned tensor trains; 1.2.1225 the
+anchored reduction; 1.2.1226 the
+clipped pair test; 1.2.1227 the
+weight-adaptive cover; 1.2.1228 the
+constant leak variance; 1.2.1229 the
+polynomial learner; 1.2.1230 posterior
+centroids and the observable
+certificate; 1.2.1231 positive
+reconstruction and the visible
+cumulant order.
+
+The information chain: truncation is
+the naive reconstruction and the
+barrier (1.2.1216) is its exact
+failure — a far, light atom's Hermite
+energy grows as its mass vanishes. The
+taper (1.2.1217, 1.2.1218) is the
+repair at the level of summation; the
+Mehler rate (1.2.1219) is the frontier
+itself, the channel expansion paying
+the tail budget exactly, matched below
+by a moment-annihilating derivative;
+the uniform bound (1.2.1220) and the
+one-dimensional order (1.2.1221) price
+the frontier where the coefficient
+count or the prefactor bites; the
+noisy corollary (1.2.1222) carries it
+to responses noisier than the target.
+The computation chain: thinning
+(1.2.1223) makes cells whose profiles
+the taper can price; trains (1.2.1224)
+estimate the levels in low rank; the
+reduction (1.2.1225) assembles cell
+evaluators into a sampler; the pair
+test (1.2.1226) builds the cover
+(1.2.1227) whose radius follows the
+weight, and the composed leak
+(1.2.1228) is the single constant —
+v_* = 90 — on which the polynomial
+cost (1.2.1229) turns. The complements
+(1.2.1230, 1.2.1231) stand apart from
+both chains: degree-zero fits with
+certificates, and the mixing law and
+its span recovered from the same
+moments.

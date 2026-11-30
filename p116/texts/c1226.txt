@@ -1,0 +1,29 @@
+# 1.2.1226 — The clipped pair test
+
+Lemma 8.1 (§8.1), Lemma 8.2 folded in.
+The cover's instrument: a pairwise
+test on the whole mixture. Training
+pairs are thinned into parts whose
+differences carry the at most k²
+values of μ_i − μ_i′; a clipped tensor
+train at each dyadic scale S = 2^e S₀,
+S₀ = √(17n), captures their tensor
+powers. A fresh pair is declared far
+if its difference breaches the norm
+gate ρ_g = σ(√d + √(2n)), σ² =
+257/128, or if at some scale the
+complex statistic T_S = |Π_{Ŝ_n}
+W^{⊗n}|², W = (Y + iσG)/S, reaches
+4^{−n}/4 — the auxiliary imaginary
+Gaussian cancels all pairings within
+one tensor, so one low-noise
+difference serves every slot. Same-
+component pairs are declared far with
+probability at most (32k²E₀+1)e^{−n};
+pairs with |Δ| ≥ S₀ and weight product
+≥ ϱ are declared near with probability
+at most 5e^{−n}. Lemma 8.2 folds in:
+one tier at threshold w turns the test
+into anchors within (2+1/32)S₀ of
+every component of weight ≥ w, at
+polynomial cost in d, k, 1/w, 1/α.

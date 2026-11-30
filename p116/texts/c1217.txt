@@ -1,0 +1,26 @@
+# 1.2.1217 — The conformal taper
+
+Definition 4.1 and Theorem 4.2 (§4.1).
+Keep the Hermite levels Y_n(h) = ⟨M_n,
+He_n(h)⟩/n! — the quantities a learner
+can estimate — and replace
+truncation's sharp cutoff by weights:
+Λ_n = (1−w)^{n/2} Σ_i Γ(n/2+i)/(Γ(n/2)
+i!) w^i over i ≤ (A−n)/2, with w =
+v′/(v′+1), the probability that a
+negative-binomial variable of shape
+n/2 is at most (A−n)/2. The weights
+are the partial sums of the kernel's
+power series after the conformal
+change of variable s(z) =
+z/√(v′(1−z²)), which sends z_0 = √w to
+s = 1. Under a profile (K, R, v′) the
+tapered sum q_ν satisfies |r_ν(h) −
+q_ν(h)| ≤ 4(v′+1) kK exp((R+2v′τ)²/v′
+− (A+1)/(4(v′+1))) on the projection
+event |⟨δ_l, h⟩| ≤ τ|δ_l|. Where
+truncation diverges (1.2.1216), the
+taper converges: analyticity in the
+scale of the displacement, not in the
+spatial argument, is what a tail
+budget buys.

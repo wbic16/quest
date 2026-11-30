@@ -1,0 +1,48 @@
+# 1.2.1229 — The polynomial learner
+
+Theorems 9.1, 10.1 and 10.2 (§§9–10),
+the paper's computation centre (its
+Theorem B). For F = Σ_{i≤k} w_i N(μ_i,
+I_d) with arbitrary means and weights,
+an improper learner outputs a sampler
+within total variation ε of F with
+probability 1−δ, using
+poly(d,k,1/ε)·log(1/δ) samples and
+operations in the real-number model
+(Definition 5.1), and
+poly(d,k,1/ε,β)·log(1/δ) bit
+operations on inputs rounded to
+O(log(dk/ε)) fractional bits, β the
+largest encoding length of a reported
+coordinate. The best previous bound
+without separation was quasi-
+polynomial (Diakonikolas–Kane). The
+chain: the weight-adaptive cover
+(1.2.1227) and its constant leak
+variance (1.2.1228) feed per-cell
+tensor-train fits (1.2.1224) of the
+rational taper (1.2.1218), assembled
+by the anchored reduction (1.2.1225);
+components below the cutoff 2^{−U} are
+coupled away, U = O(log Q). The
+exponent is explicit and unoptimized:
+the fitting exponent C =
+128·J·lg(48(v_*+1)) at J =
+2^{p+1}(48pv_*+7), p = 11, v_* = 90 is
+C = 323,931,865,088 < 3.24×10¹¹, the
+training exponent below 70C (Remark
+9.2) — polynomial, and the paper's
+named main open problem is lowering it
+(Q492). Theorem 10.1's pointwise-
+median amplification and Theorem
+10.2's rounded-input Turing machine
+carry the confidence and the bit
+model. Corollary 9.3 folds in (unknown
+common spherical variance, by pilot
+bracketing of σ and holdout selection
+among candidate scales), with
+Proposition 9.4 (no absolute mesh
+covers all scales), Proposition 10.3
+(the Ω(ε^{−2} log(1/δ)) floor) and
+Corollary 10.4 (a calibrated noise
+unit).

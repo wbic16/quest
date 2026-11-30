@@ -1,0 +1,27 @@
+# 1.2.1228 — The constant leak variance
+
+Proposition 8.4 (§8.3). On the cover's
+event (1.2.1227), for every retained
+component i and every anchor a_m, with
+D = |μ_i − a_m|: w_i π_i(m) ≤ Q_c^{12}
+exp(−D²/180) — the cover's Gaussian
+rate in r_i composed with thinning's
+Gaussian rate in (D − r_i)₊, the two
+exponents merged by Cauchy–Schwarz at
+the split (164, 16). Consequently
+every positive-mass cell of the
+truncated mixture F_* has profile
+(Q_c^{12}/(ZP(m)), 0, v_*) with v_* =
+(164+16)/2 = 90 — a leak variance that
+does not depend on the cutoff U, the
+dimension, k, or δ_c. Because the
+rational taper's degree at fixed leak
+variance is linear in log(1/ε)
+(1.2.1218), the fitting batch is then
+polynomial in U rather than in 2^U,
+and Theorem 9.1's coupling closes.
+§12.2's small-scale run measures the
+slack: the largest observed w_i π_i(m)
+e^{D²/180} over 80 runs is 0.25,
+against a permitted prefactor Q_c^{12}
+≥ 2^{72}.

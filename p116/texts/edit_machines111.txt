@@ -1,0 +1,49 @@
+Paper 111's machines (Chapter 127):
+three machines drawn as stated. The
+thinned tensor-train machine — states:
+LEVEL OPEN (a fresh batch drawn, parts
+formed by thinning), GRAM FORMED (the
+symmetrized cross-products averaged),
+DIAGONALIZED (capped Jacobi run to its
+tolerance), CAPTURED (columns above
+threshold kept as the level's
+subspace; failure reported if the cap
+is reached or the rank exceeds κ) —
+its gap: the machine's cost is
+exponential in the taper degree it
+serves, through the variance of its
+product estimates (Proposition 7.6's
+floor), and a level whose Gram matrix
+misses the threshold keeps nothing.
+The cover-tier machine — states: TEST
+TRAINED (the clipped pair test fitted
+on fresh pairs at every scale), PANEL
+DRAWN (references and neighbours
+thinned into views), ELIGIBLE (a
+reference with at least m₀ near
+neighbours), KEPT (eligible, and far
+from every reference already kept),
+ANCHORED (the average of its near
+neighbours' held-out views returned) —
+its gap: at small degrees the test
+declares same-component pairs far at
+rates the theory's bound does not
+cover (§12.2: 71% at n = 2), and the
+tiers keep duplicates the learner must
+then price. The anchored rejection
+sampler — states: CELL PROPOSED (by
+estimated mass), POINT PROPOSED (an
+anchor Gaussian draw), EVALUATED (the
+clipped taper score formed from the
+auxiliary Gaussians), ACCEPTED or
+RESAMPLED (against the envelope c;
+trials capped, a standard Gaussian
+returned on exhaustion) — its gap: the
+acceptance floor is 1/(4c) on a
+successful fit, and a region of means
+the anchors miss is paid for exactly
+by Proposition 6.3's loss, not
+approximately. The real-number machine
+(Definition 5.1) is the work's stated
+model of computation, named in the
+delta without a new entry.

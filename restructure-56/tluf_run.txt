@@ -1,0 +1,26 @@
+TLUF leg — Restructuring Pass #56, run on ni-knight (100.93.140.59)
+by run_tluf56.sh, 2026-11-28, EE 1308. Evaluator version EV-1
+verified before the run: deployed binary sha256
+504faacbc637c1d69021de8d6fa88061e692cf3fd99a27ed45a0c653ce8a1e34
+(562,120 B, built 2026-11-24 17:18) and source-tree hash
+7774a1bb4147d37892c369edcdd7cada22e8341900cb11085a47bc3d7e232cf0
+computed on both the ni-knight build tree and the workspace tree —
+both matching the standoff register's EV-1 table — no re-run rule
+fired. Inputs hash-verified on the node before the solver ran.
+
+before-local OK 79d0c14d1063a573ad445888e264c1afa372f898e2a7795591c6df54e4d93950
+after-local OK 03227d39d4737e1b9a70ad5cbcc34f03e9a4407e755801d1c3786c612033e492
+before node copy OK 79d0c14d1063a573ad445888e264c1afa372f898e2a7795591c6df54e4d93950
+after node copy OK 03227d39d4737e1b9a70ad5cbcc34f03e9a4407e755801d1c3786c612033e492
+== check ==
+verdict: ACCURATE
+assumptions: none
+counts: {"total":2654,"by_status":{"True":691,"False":2,"Unknown":1954,"Fiction":7},"by_basis":{"stipulation":455,"verified":236,"attributed":1767,"open":97,"synthesis":88,"estimate":2,"refuted":2,"construction":7}}
+(solver's own line: "counts: True 691 (stipulation 455, verified 236); False 2 (refuted 2); Unknown 1954 (attributed 1767, open 97, synthesis 88, estimate 2); Fiction 7 (construction 7)")
+== preserve ==
+verdict: ACCURATE
+assumptions: none
+diff: {"added":0,"removed":0,"transitions":0,"unchanged":2654,"illegal":[],"silent_rewrites":[]}
+(solver's own line: "diff: 0 additions, 0 legal transitions, 2654 unchanged")
+before: 79d0c14d1063a573ad445888e264c1afa372f898e2a7795591c6df54e4d93950
+after: 03227d39d4737e1b9a70ad5cbcc34f03e9a4407e755801d1c3786c612033e492
