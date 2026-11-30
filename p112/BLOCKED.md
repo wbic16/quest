@@ -156,8 +156,8 @@ precedent:
 - Mastery entry **103** (was: 102).
 
 Registry at this re-slot, drawn from the live book after
-Paper 111: 2,702 entries (True 694 [454 stipulated / 238
-verified — 240 verified after this filing], False 2,
+Paper 111: 2,702 entries (True 694 [454 stipulated / 240
+verified], False 2,
 Unknown 1,999 [1,810 attributed / 98 open / 89 synthesis /
 2 estimate], Fiction 7); live research.phext sha256
 2f4bbb50d820cc7969676862956c7e4aa3146b6bade4c8ef4f378f59b28c244e.
