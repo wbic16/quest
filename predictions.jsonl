@@ -1661,3 +1661,75 @@
  "pred_oracle_direction": "hold \u2014 no gate moves on a True/Unknown filing inside held ground (ledger bookkeeping only, not evidence)",
  "expected_impact": "The book's mixture ground gains its recovery frontier: exactly how much of a Gaussian mixing law finitely many moments can see (exponential base sqrt(s/(s+2)) under a tail budget) and the first polynomial-cost learner without separation, replacing a quasi-polynomial held price."
 }
+
+{
+ "type": "score",
+ "for": "2611.36890",
+ "paper": "Paper 111 \u2014 Optimal recovery from moments and polynomial-time density estimation for Gaussian location mixtures (Tuan & Hiep)",
+ "date": "2026-11-30",
+ "scored_against_commits": [
+  "5a5b808"
+ ],
+ "protocol": "post-sample (sample closed 12/12 on 2026-11-24, verdict FALSE); sharpened seal form kept voluntarily",
+ "stratum": "cron \u2014 live listings (the day's new-submission batch, verified live at EE 1704)",
+ "concepts_before_sealed": 1214,
+ "concepts_before_absorption": 1214,
+ "drift_note": "Registry drift found first-hand at the entering extraction and recorded, not smoothed: the seal was taken against registry 2676 and the absorption ran at 2676 scrolls, but the live book (sha256 01d73e96\u2026) had been rebuilt after the p115 drawing without its \u00a74 lists being regenerated \u2014 its printed drawing (True 693 [455/238], Unknown 1,974 [1,785/98/89/2]) disagreed with its own scroll texts (extracted True 692 [454/238], Unknown 1,975 [1,788/97/88/2]) at Chapter 50's scrolls and concepts 1.2.458\u20131.2.464. Filing counts were drawn from the live bytes; the filing's \u00a74 regeneration restored internal consistency, and the drift surfaced downstream as the TLUF preserve's 14 violations and the phextura base-sync's 14 changed scrolls, all at those coordinates, none at this filing's.",
+ "pred_new": 11,
+ "actual_new": 17,
+ "new_error_actual_minus_pred": 6,
+ "new_interval_covered": false,
+ "new_miss_note": "Overshoot: 17 against 11 predicted, the 80% interval [7,16] missed by one above its top. The miss is grain, not distance: the skim priced a consolidation (recovery arc, learner arc, a complement or two) while the paper's own joints \u2014 two tapers spent apart, the leak variance spent apart from the cover, the complements splitting in two \u2014 each carried a concept under the filing rules. Sensitivity: folding the rational taper into the conformal and the two complement concepts into one gives 15 new, NI 0.0122 \u2014 scored both ways in score_p111_output.json; even the folded filing overshoots the point by 4.",
+ "pred_revised": 0,
+ "actual_revised": 0,
+ "revised_count_hit": true,
+ "revision_target": "The seal named no targets and predicted the held mixture/minimax/moment concepts would stand unrevised under the revision rule, on the Paper 105/107/109 phantom shape. Judged at 127.1.1: no held scroll's claim changed its words or standing; the paper's prices filed as parallel prices beside the held machinery. The phantom shape, priced correctly a third time.",
+ "pred_NI": 0.009,
+ "actual_NI": 0.0138,
+ "ni_abs_error": 0.0048,
+ "ni_interval_covered": false,
+ "ni_note": "Actual NI = 17/1231 = 0.013810 against the sealed point 0.0090 and interval [0.006, 0.013]: the actual stands above the interval's top by 0.0008. The sensitivity filing's NI (15/1229 = 0.012206, error 0.003206) is covered by both intervals \u2014 the grain choice, not the paper's distance from the book, is what the headline score pays for.",
+ "pred_axis_probability": 0.05,
+ "actual_axis": 0,
+ "axis_brier": 0.0025,
+ "axis_note": "Judged in writing at 127.1.1 against criteria (a)-(c) before scoring: (a) no \u2014 mixture models, moment problems, Hermite analysis and minimax recovery are densely held, cluster O holds the statistics of judging from data; (b) no \u2014 the objects are densities, moments and estimators in held kinds; (c) no \u2014 the bridges are the machinery itself (Mehler's formula, covering numbers, rejection sampling).",
+ "pred_links_internal": 10,
+ "actual_links_internal": 17,
+ "links_internal_error": 7,
+ "pred_links_cross_cluster": 3,
+ "actual_links_cross_cluster": 3,
+ "links_cross_error": 0,
+ "links_note": "Counted at the delta (127.2.2) from the filed texts after filing: the chain among the new concepts is denser than the skim read \u2014 each stage of the recovery-to-learner pipeline binds to the next at every joint, as at Paper 109 \u2014 while the cross-cluster split landed exactly (the conformal ground, the cumulant ground, the cluster J resident).",
+ "pred_questions_opened": 3,
+ "actual_questions_opened": 4,
+ "actual_questions_closed": 0,
+ "nulls": {
+  "N1": {
+   "ni_abs_error": 0.0362,
+   "new_abs_error": 46.89,
+   "axis_brier": 0.0025
+  },
+  "N2": {
+   "ni_abs_error": 0.0262,
+   "new_abs_error": 4.47,
+   "axis_brier": 0.0014
+  },
+  "N3": {
+   "ni_abs_error": 0.0328,
+   "new_abs_error": 7.83,
+   "axis_brier": 0.0278
+  }
+ },
+ "nulls_note": "By score_p111.py (score_p109.py's construction). On NI the skim (0.0048) beats all three nulls (N1 0.0362, N2 0.0262, N3 0.0328 \u2014 N3 the same-cluster O mean over the paired log's cluster-O papers, n=6); on counts the skim's 6 beats N1 (46.89) and N3 (7.83) but not N2 (4.47, the expanding mean of new counts over the 44 paired papers) \u2014 the null that prices grain by the book's own average filing size wins the count on a paper whose joints outnumber its arcs; on axis Brier the skim (0.0025) ties N1, loses to N2 (0.0014), beats N3 (0.0278).",
+ "rolling10_ni_error": {
+  "before": 0.0085,
+  "after": 0.0073
+ },
+ "cluster_filed": "O extended (no cluster founded; J weighed a 55th time and declined; infrastructure declined a 39th time)",
+ "registry_after": 2702,
+ "oracle_after": "hold at ~62% (55-70) \u2014 ledger bookkeeping only, no gate moves on a True/Unknown filing inside held ground",
+ "house_check": "hand_check.py recomputations at 127.1.3, all closing (the recovery base inside Example 4.7's bracket; 1/R = 0.7892 and B R^-64 = 5.261e-7; v_* = 90; taper degree p = 11; Remark 9.2's exponent C = 323931865088 to the unit; the Mehler identity; gamma(2,1) = 1/2; Example 3.2's leaks and \u00a712.1's probabilities to the printed digits); harness p116.check 25 declarations \u2014 first run 23 PASS / 2 FAIL (two present-phrases against the extraction's math spacing), phrases repaired to the held text's own words, re-run entire 25 PASS",
+ "split_exactness": "EXACT against p116/PREREGISTERED-SPLIT.md \u2014 the extraction's counts equal the pre-registered split on every line (registry 2702; True 694 [454/240]; Unknown 1999 [1810/98/89/2]; False 2; Fiction 7; concepts 1231; machines 384 [346/38])",
+ "tluf": "check ACCURATE / assumptions: none under EV-1; preserve NOT ACCURATE, 14 violations \u2014 all at the entering book's own drift coordinates (Chapter 50's scrolls, concepts 1.2.458\u20131.2.464), none at this filing's 26 additions; the mechanism recorded in the attestation appended to ~/workspace/tluf-solver/ATTESTATIONS.md",
+ "phextura": "GREEN against conversion-report-post116.json (validate_run_p116.txt: content_bad [], char accounting exact at 275,184, L1/L2 dangling 0, checksum ba729d68 recomputed equal); base-sync 0 added / 14 changed / 0 removed \u2014 the same entering-state drift coordinates; transaction 26 inserts / 29 replaces / 0 removes (the 29 includes the 14 drift scrolls); compared_diff 2 scrolls, both the Chapter 50 bibliography reclassification in the derived collections; 23 keys minted; NI from log 0.0162 (counts the drift replaces at half weight) against canonical 17/1231 = 0.0138"
+}
