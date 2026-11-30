@@ -133,3 +133,38 @@ landed at ~/workspace/thirst-quest/p112/paper.pdf, and the
 leg resumes the same way when it does — with fresh
 re-staging against the then-live book, per the standing note
 above.
+
+---
+
+# Re-slot note — 2026-11-30 (Paper 111, p116)
+
+Paper 111 (Tuan & Hiep, "Optimal recovery from moments and
+polynomial-time density estimation for Gaussian location
+mixtures", arXiv:2611.36890v1) filed on 2026-11-30 took the
+slot this ingestion held: Chapter 127, concepts
+1.2.1215–1.2.1231, questions Q492–Q495, author check #117,
+mastery entry 102 (record at
+~/workspace/thirst-quest/p116/distillation.md).
+
+This ingestion therefore re-slots, per the p113/p114
+precedent:
+
+- **Paper 112 / Chapter 128** (was: Paper 110 / Chapter 127).
+- Concepts **from 1.2.1232** (was: from 1.2.1215).
+- Questions **from Q496** (was: from Q492).
+- Author check **#118** (was: #117).
+- Mastery entry **103** (was: 102).
+
+Registry at this re-slot, drawn from the live book after
+Paper 111: 2,702 entries (True 694 [454 stipulated / 238
+verified — 240 verified after this filing], False 2,
+Unknown 1,999 [1,810 attributed / 98 open / 89 synthesis /
+2 estimate], Fiction 7); live research.phext sha256
+2f4bbb50d820cc7969676862956c7e4aa3146b6bade4c8ef4f378f59b28c244e.
+(Verify first-hand at resume, do not trust this note's
+figures.) The fetch block itself is unchanged: the PDF
+still has not landed at
+~/workspace/thirst-quest/p112/paper.pdf, and the leg
+resumes the same way when it does — the PDF fetched
+through the live browser, then the pipeline in the RESUME
+POINT above, re-staged against the then-live book.
