@@ -1733,3 +1733,46 @@
  "tluf": "check ACCURATE / assumptions: none under EV-1; preserve NOT ACCURATE, 14 violations \u2014 all at the entering book's own drift coordinates (Chapter 50's scrolls, concepts 1.2.458\u20131.2.464), none at this filing's 26 additions; the mechanism recorded in the attestation appended to ~/workspace/tluf-solver/ATTESTATIONS.md",
  "phextura": "GREEN against conversion-report-post116.json (validate_run_p116.txt: content_bad [], char accounting exact at 275,184, L1/L2 dangling 0, checksum ba729d68 recomputed equal); base-sync 0 added / 14 changed / 0 removed \u2014 the same entering-state drift coordinates; transaction 26 inserts / 29 replaces / 0 removes (the 29 includes the 14 drift scrolls); compared_diff 2 scrolls, both the Chapter 50 bibliography reclassification in the derived collections; 23 keys minted; NI from log 0.0162 (counts the drift replaces at half weight) against canonical 17/1231 = 0.0138"
 }
+{
+ "quest": "thirst-for-knowledge",
+ "phase": "BEFORE",
+ "paper": 113,
+ "date": "2026-12-01",
+ "protocol": "post-sample (sample closed 12/12 on 2026-11-24, verdict FALSE); sharpened seal form kept voluntarily",
+ "stratum": "cron",
+ "arxiv_id": "2611.40273",
+ "arxiv_version": "v1",
+ "title": "Uniform FDR consistency of the Benjamini-Hochberg procedure under Gaussian dependence",
+ "authors": [
+  "Zijian Wei"
+ ],
+ "primary_category": "math.ST",
+ "listing": "new listings for Tuesday, 1 December 2026 (1,723 total entries, 1,013 new submissions; verified live 06:44 CST EE ~1910); paper submitted 2026-11-30, in today's new-submission batch; abstract read via the arXiv abs page and the API this run",
+ "concepts_before": 1231,
+ "registry_before": 2702,
+ "pred_new": 8,
+ "pred_new_interval80": [
+  5,
+  12
+ ],
+ "pred_revised": 0,
+ "pred_revised_targets": [],
+ "pred_revised_reasoning": "The held BH/FDR concepts the paper neighbours (1.2.329 the priced Benjamini-Hochberg procedure; Paper 105's Gaussian-correlation certification concepts) are expected to stand unrevised under the revision rule: the paper prices BH's own uniform behaviour under Gaussian dependence beside the held machinery rather than changing a held claim's words or standing — the Paper 105/107/109/111 phantom shape, priced the same way a fourth time.",
+ "pred_NI": 0.0065,
+ "pred_NI_interval80": [
+  0.004,
+  0.01
+ ],
+ "pred_axis_probability": 0.04,
+ "pred_axis_reasoning": "Every object the abstract names is densely held ground (builder counts: Benjamini x42, false discovery x16, Gaussian x172) — BH, FDR, Simes, Gaussian factor models all have held slots in cluster O, and every bridge (maximal inequalities, exceedance counts) is shared machinery, not a shape analogy. Axis criteria (a)-(c) all fail on the abstract.",
+ "pred_links_internal": 7,
+ "pred_links_cross_cluster": 2,
+ "pred_questions_opened": 3,
+ "pred_oracle_percent": 62,
+ "pred_oracle_range": [
+  55,
+  70
+ ],
+ "pred_oracle_direction": "hold — no gate moves on a True/Unknown filing inside held ground (ledger bookkeeping only, not evidence)",
+ "expected_impact": "The book's BH/FDR line gains its uniformity frontier: Su's question answered — plain BH at lowered nominal level does force FDR to zero uniformly over dimension, covariance and signals at rate q log(1/q), and the sharp worst-case price under factor dependence is q sqrt(log(1/q))/sqrt(pi) (one-sided), exactly the ground Paper 105's certification filing circled without settling."
+}
