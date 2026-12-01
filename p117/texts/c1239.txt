@@ -1,0 +1,22 @@
+# 1.2.1239 — The scalar bound for the conditional tail ratio
+
+Proposition 4.2 of the paper
+(arXiv:2611.40273v1, §4.1). For a bivariate
+standard normal pair with correlation r,
+the conditional tail ratio D_r(y) — the
+factor by which conditioning on one
+coordinate inflates the other's tail at
+threshold scale u — satisfies the integral
+bound (4.7), whose central coefficient is
+u/√(2π) at r → 0, and the envelope
+D_r(y) ≤ 1/Q(|y|) (4.8), Q = Φ̄; also
+φ(y)D_r(y) ≤ 1/(√(1−r²)·√(2π)). The proof
+exchanges the coordinates in the bivariate
+density and completes a square against the
+Gaussian hazard. Filed alone under the
+instrument rule: this one scalar estimate
+is spent at every distinct joint of the
+factor-model proof — the radial shell,
+the central integral, and the rank
+arguments of Appendix S1 — not folded
+inside any one of them.

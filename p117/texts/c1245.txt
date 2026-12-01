@@ -1,0 +1,23 @@
+# 1.2.1245 — Prior-weighted BH under Gaussian nulls
+
+Theorem S8.1 of the paper's Appendix S8
+(arXiv:2611.40273v1). Prior weights
+w_i ≥ 0, Σw_i = m, fixed before seeing the
+statistics; run BH on P_i/w_i at the
+ordinary critical values (Genovese,
+Roeder & Wasserman 2006). Then Theorem
+3.1's bounds (1.2.1235) hold verbatim for
+the weighted procedure with
+u = (eq/m) Σ_{i∈I_0} c_i w_i, c_i = 1
+two-sided, 2 one-sided — at equal weights
+the sharper mixed-sidedness factor
+u = eq(n_2 + 2n_1)/m. The proof re-runs
+the maximal argument with per-coordinate
+tilts J_t normalized by A(b) = E(E−b)_+,
+E exponential — the first-crossing
+machine of 1.2.1233 with weights carried
+through it. Filed beside Paper 105's
+learned weighted FDR control: there the
+weights are learned and certified, here
+they are prior and the Gaussian price is
+exact.

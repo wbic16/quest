@@ -1,0 +1,22 @@
+# 1.2.1236 — The finite-count worst case W_{n,s}
+
+Appendix S2 of the paper
+(arXiv:2611.40273v1). With n true nulls
+(jointly centered Gaussian, unit variances)
+and s false nulls whose p-values are
+arbitrary functions of the nulls, W_{n,s}(q)
+is the supremum of BH's FDR. Theorem S2.1:
+W_{n,s} is of order a·H_{⌊min(s+1, 1/a)⌋}
+with a = nq/(n+s) — the logarithm of
+Theorem 3.1 is the harmonic sum truncated
+by the signal count: a positive FDP with
+at most s signals is at least 1/(s+1),
+which truncates the tail integral, and the
+matching lower bound is Su's adversary
+made finite-count (the smallest null
+p-value chooses how many signals to plant
+at zero). Theorem S2.2 gives the sharp
+coefficient as the dimension grows. At
+n = 1 the value is exact: (q/m)H_m. Filed
+as the finite form of 1.2.1235: the uniform
+bound's log factor, counted.

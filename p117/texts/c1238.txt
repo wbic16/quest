@@ -1,0 +1,21 @@
+# 1.2.1238 — The fixed-rank sharp rate: q log log(1/q)
+
+Theorem S3.1 of the paper's Appendix S3
+(arXiv:2611.40273v1). Restrict the
+true-null covariance to rank at most d,
+fixed, alternatives still arbitrary
+functions of the nulls. Then for d ≥ 2,
+W_d(q) / (q log log(1/q)) → (d−1)/2 as
+q ↓ 0; for d = 1 with exclusively
+two-sided tests, W_1(q) = q exactly at
+every level. The coefficient is geometric:
+null statistics are projections a_i^T G of
+one d-dimensional Gaussian; a cutoff on
+‖G‖ floors every null p-value, and the
+lower bound packs ~(u/log u)^{d−1}
+directions at tail scale u, whose log
+count is (d−1) log u. Filed between
+1.2.1235 and 1.2.1241: rank, not factor
+structure with independent residuals, is
+the constraint here, and it buys the rate
+down from q√(log) and q log to q log log.

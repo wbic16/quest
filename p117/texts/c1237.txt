@@ -1,0 +1,22 @@
+# 1.2.1237 — The decaying-correlation sharp limit
+
+Appendix S4 of the paper
+(arXiv:2611.40273v1). Inside Shang and
+Guo's class (Paper 107, 1.2.1193-1.2.1201):
+correlations decaying inverse-logarithmically
+in index distance, D_n(D, ε). Theorem
+S4.1: the finite-count worst case of
+1.2.1236 sharpens to a limit —
+W^{dec}_{n,s}(q) / (a H_{⌊L⌋}) → 1 as
+q ↓ 0, uniformly over n, s and sidedness,
+L = min{s+1, 1/a}; under the global null
+the Simes size is q(1 + o(1)) uniformly in
+dimension. Corollary S4.2 prices the
+approach: relative error ≤ Cu^{−1/3},
+u = log(1/a). Proposition S4.3 folds in:
+the combined bound min{π_0 q H_m, B(Cπ_0 q)}
+of 1.2.1235 is at most Shang and Guo's
+stated finite-sample bound throughout its
+range, strictly where B binds — the
+decay-free bound dominates the decay-class
+bound it was compared against.

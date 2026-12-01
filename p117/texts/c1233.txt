@@ -1,0 +1,26 @@
+# 1.2.1233 — The integrated exceedance count and the Gaussian maximal inequality
+
+The paper's engine (arXiv:2611.40273v1, §2).
+For two-sided null p-values P_i, the
+integrated exceedance count is
+M(s) = (1/(ms)) Σ_i (log(s/P_i))_+ — the
+empirical count F̂(t)/t integrated up to a
+variable scale s; each P_i uniform gives
+E M(s) = 1 at every fixed s (the statistic
+is the soft-threshold Fisher combination of
+Zhang et al. 2020, 2msM(s)). Theorem 2.1:
+for any m and any Gaussian correlation
+matrix, Pr{sup_{0<s≤1} M(s) ≥ h} ≤ min(1,
+1/h) — the whole continuum of scales at the
+fixed-scale cost, independent of m and Σ.
+The proof tilts Gaussian measure by
+H_b(g) = (e^b/m) Σ (Y_i(g) − b)_+ on
+symmetric convex sets: the no-previous-
+crossing event is such a set, the tilted
+mass is nonincreasing in b on it by
+Prékopa log-concavity, and the first
+crossing is charged once. Appendix S7's
+Lemma S7.1 folds in: the smoothing loses
+exactly a factor e pathwise (T/e ≤ L ≤ T,
+attained), and L is the supremum of all
+normalized convex scores of −log p.

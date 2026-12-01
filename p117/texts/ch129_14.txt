@@ -1,0 +1,55 @@
+# 129.1.4 — Caveats, and what would settle the claim
+
+(1) The logarithm's sharpness under
+fully Gaussian signals is open. Theorem
+3.1 allows arbitrary alternatives and
+pays q log(1/q); Theorem 4.1 restricts
+to factor models with independent
+residuals and pays q√(log(1/q)). A
+general Gaussian vector — sparse block
+models already force factor dimension
+≥ K for K independent blocks, §4's own
+example — sits between the two prices,
+and neither side is known to be sharp
+there (Q496).
+
+(2) The Simes constant e is a smoothing
+constant. Appendix S7 proves the factor
+e is attained pathwise by the smoothing
+step and explicitly not thereby shown
+sharp for the Gaussian rejection
+probability; Appendix S5 proves the
+unit constant on islands (planar,
+near-independence, PRDS neighbourhoods,
+spherical designs). The general
+two-sided unit-constant question is
+open (Q497).
+
+(3) The growing-factor frontier is a
+condition, not a boundary. Corollary
+4.4's d = o(u²) is what the random-
+direction argument spends; whether the
+constants survive at larger d, or fail,
+is not priced (Q498).
+
+(4) The paper discloses machine
+assistance and its own formalization.
+Its preparation used GPT-6.2 Astra
+(disclosed in the text, recorded at
+129.1.6) and its finite-scale maximal
+argument, Simes bounds and BH bounds
+were formalized in Lean during
+preparation — the paper's claim about
+itself, filed attributed. Under this
+house's LEAN ban no verification leg
+of ours touches that formalization,
+and the house check above is
+independent recomputation, not a
+reading of it.
+
+(5) Known variances are load-bearing.
+Every price is for Gaussian mean tests
+with known marginal variances; nothing
+in the filing prices estimated
+variances, and the weighted and group
+extensions inherit the same frame.

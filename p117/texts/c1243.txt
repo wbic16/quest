@@ -1,0 +1,27 @@
+# 1.2.1243 — Exact Simes control for two-sided Gaussian tests
+
+Appendix S5 of the paper
+(arXiv:2611.40273v1): where the unit
+constant Pr{S(P) ≤ q} ≤ q holds exactly,
+beyond Corollary 2.2's e. Theorem S5.1:
+regular planar directions (m tests on two
+Gaussian coordinates, correlations
+cos((i−j)π/m)) — strict control at every
+level for all large m, with an exact
+angular integral for the size. Theorem
+S5.2: at each fixed m ≥ 2 a Frobenius
+neighbourhood of independence on which
+every nonidentity Σ is strictly
+conservative at all levels, with
+F_Σ(q) = q − D_m(q)Σ_{i<j}E_{ij}² + O(‖E‖³).
+Proposition S5.3 and Corollary S5.4 price
+the upper endpoint q ↑ 1. Theorem S5.5:
+open neighbourhoods of folded-Gaussian
+PRDS models are exactly controlled at all
+levels; Corollary S5.6 draws fully dense
+non-PRDS examples from them. Theorem
+S5.7: dense spherical designs in fixed
+rank. Zhang (2026) is the cited low-level
+input. One appendix, one question, its
+results spent together; the general unit
+constant stays open (Q497).

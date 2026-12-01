@@ -1,0 +1,41 @@
+# 129.1.5 — Open questions, Paper 113 (Q496–Q498)
+
+Q496 — The sharp rate for a fully
+Gaussian vector: with arbitrary
+alternatives the worst FDR is of order
+q log(1/q) (Theorem 3.1, matched by the
+finite-count construction of Appendix
+S2); inside factor models with
+independent residuals it is
+q√(log(1/q)) with sharp constants
+(Theorem 4.1). For an unrestricted
+Gaussian mean vector — where §4's block
+example shows factor dimension can be
+forced to grow with the number of
+blocks — which rate is the truth, and
+can signals that are themselves
+Gaussian mean shifts approach the
+arbitrary-alternative logarithm?
+
+Q497 — The unit-constant two-sided
+Simes problem: is Pr{S(P) ≤ q} ≤ q true
+for every centered Gaussian vector with
+unit marginals and every dimension?
+Corollary 2.2 gives eq; Zhang (2026)
+gives the unit constant at fixed
+dimension and small levels, and
+Appendix S5 on its islands. A general
+affirmative answer would still leave
+Theorem 3.1's rate at q log(1/q) by
+Su's linking alone — the question is
+about the nulls themselves, not the
+FDR rate.
+
+Q498 — Factor dimension beyond slow
+growth: Corollary 4.4 keeps both sharp
+constants while d = o(u²),
+u ~ √(2 log(1/q)). At what growth of d
+do the constants of (4.4) first fail —
+or do they hold for every d, making the
+factor restriction itself irrelevant to
+the leading term?

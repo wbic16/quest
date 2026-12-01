@@ -1,0 +1,25 @@
+# 1.2.1235 — The uniform BH bound: FDR ≤ B(u)
+
+Theorem 3.1 of the paper
+(arXiv:2611.40273v1, §3). Suppose only the
+true-null statistics are jointly Gaussian
+(standardized, known variances); the
+nonnull p-values may have any joint law
+with them. With C = e (all true-null tests
+two-sided) or C = 2e (one-sided or mixed),
+u = Cπ_0 q: Pr{FDP ≥ x} ≤ min(1, u/x) for
+0 < x ≤ 1 (3.1), and integrating the tail,
+FDR ≤ B(u) with B(u) = u{1 + log(1/u)} for
+0 < u < 1, B(0) = 0, B(u) = 1 for u ≥ 1
+(3.2). In particular sup over m, Σ, θ of
+FDR tends to 0 as q ↓ 0 (3.3) — Su's
+question (1.2.1232) answered yes, at rate
+q log(1/q). The proof is Su's pathwise
+FDR-linking comparison fed by the Gaussian
+Simes bound (1.2.1234) in place of an
+assumed one. Combined with the harmonic
+bound the finite-m price is min{π_0 q H_m,
+B(Cπ_0 q)}. A constant multiple of q
+cannot hold uniformly: Lei's examples
+force at least q√(log(1/q)) growth, priced
+sharply at 1.2.1241.

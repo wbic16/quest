@@ -1,0 +1,22 @@
+# 1.2.1232 — Su's uniform consistency question
+
+The paper's frame (arXiv:2611.40273v1, §1).
+For Gaussian mean tests with known marginal
+variances, does lowering the nominal level q
+of the ordinary Benjamini-Hochberg procedure
+force its false discovery rate to zero
+uniformly over the dimension m, the mean
+vector θ and the correlation matrix Σ —
+lim_{q↓0} sup_m sup_θ sup_Σ FDR_{θ,Σ}(q) = 0
+(equation 1.1)? Su (2018, Definition 1.3 and
+p. 24) asked it. The fixed-m answer is the
+harmonic bound π_0 q H_m of Benjamini and
+Yekutieli, which need never fall below one
+when m grows as q falls; the question is
+whether the Gaussian model itself buys the
+uniformity the harmonic bound cannot. The
+supremum includes singular Σ, and signals
+and their dependence may change with q.
+Filed beside the held priced BH procedure
+(1.2.329): there the procedure, here the
+uniformity question it was asked.

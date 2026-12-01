@@ -1,0 +1,24 @@
+# 1.2.1240 — Admissible thresholds and the witness length
+
+The paper's §4.2 machinery
+(arXiv:2611.40273v1): why the two-sided
+factor constant is half the scalar bound's.
+Fix a null i with loading length
+0 < r < 3/5 and decompose its factor
+direction out of G. A rank threshold x_k
+is admissible (4.10) if the conditional
+mean exceedance count M_{z,w}(x_k) can
+sustain it — at least p(x_k)/(2q) at x_k
+itself, at most 3p(y)/q at every smaller
+threshold: BH's own failed larger ranks
+constrain where a near-maximal conditional
+ratio can be realized. The witness set
+W_r(w) collects the z where some admissible
+x nearly matches |z| ≈ rx; Lemma 4.3:
+E_w|W_r(w)| ≤ (1−r)u + O_d(√u), by a
+dyadic three-group argument (large
+loadings, small total loading, and the
+multi-factor transverse group, shifted
+along a signed basis direction). Height
+(4.11) times this length is the two-sided
+upper bound of 1.2.1241.

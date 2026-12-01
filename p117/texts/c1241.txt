@@ -1,0 +1,26 @@
+# 1.2.1241 — The sharp factor-model bounds
+
+Theorem 4.1 of the paper
+(arXiv:2611.40273v1, §4). The whole vector
+is a Gaussian factor model (4.1):
+T_i = θ_i + b_i^T G + √(1−‖b_i‖²) ε_i,
+d fixed, independent residuals, loadings
+of either sign, residual variances allowed
+zero. Then as q ↓ 0 the worst-case FDR
+over m, θ and loadings satisfies
+FDR_one ≤ π_0 q u_1/√(2π) + O_d(q) and
+FDR_two ≤ π_0 q u_2/(2√(2π)) + O_d(q√u_2),
+u_b = Q^{−1}(q/b); in particular
+B_{d,b}(q) / (q√(log(1/q))) → 1/(b√π) —
+q√(log(1/q))/√π one-sided, half that
+two-sided (4.4). Lei's (2026) one-factor
+sequences attain both constants; the
+theorem's work is the upper bound: no
+number of loading directions, with
+independent residuals, raises either
+leading coefficient. The one-sided side
+runs on the scalar bound (1.2.1239); the
+two-sided side needs the admissible-
+witness estimate (1.2.1240). This is the
+sharp price of the gap Theorem 3.1 left
+between q√(log) below and q log above.

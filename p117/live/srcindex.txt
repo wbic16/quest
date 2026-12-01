@@ -1,0 +1,1406 @@
+# Source index
+
+Paper 001 — arXiv:2611.05417
+  'Organizing Intelligence' — Alex Imas, Andrew Koh, Shane Legg
+  (Google DeepMind; Imas also U. Chicago, Koh also Columbia)
+  Submitted 31 Oct 2026, arXiv v1 [econ.TH]. 108 pp. (main text ~53 pp. +
+  appendices/proofs). CC BY 4.0.
+  Taken in 2026-11-05. Canonical concepts seeded: 14.
+  Chapter: 1.1.1/1.1.1/2.1.x (synthesis at 2.2.x)
+
+Paper 002 — arXiv:2611.00463
+  'Exo: An Architecture for Self-Improving Systems at Runtime'
+  (title page: 'Exo: A Harness Architecture for Runtime Self-Improvement')
+  — Alexander Krentsel, Sylvia Ratnasamy, Ion Stoica (UC Berkeley),
+  Martin Casado (Andreessen Horowitz), Ankur Goyal (Braintrust).
+  Submitted 30 Oct 2026, arXiv v1 [cs.AI]. 14 pp. + appendices.
+  Taken in 2026-11-06 as a DELTA (charter rule 6): 9 new canonical
+  concepts (1.2.15-1.2.23), 3 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/3.1.x (synthesis at 3.2.x)
+  Name note: this 'Exo' (Berkeley runtime) is unrelated to Will's
+  Exocortex; the collision is recorded here to prevent mixing up.
+
+Paper 003 — arXiv:2604.03136
+  'StoryScope: Investigating odd habits in AI fiction'
+  — Jenna Russell, Rishanth Rajendhran, Chau Minh Pham, Mohit Iyyer
+  (University of Maryland, College Park), John Wieting (Google DeepMind).
+  Submitted 3 Apr 2026; v6 revised 10 Aug 2026 [cs.CL]. COLM 2026.
+  Taken in 2026-11-06 as a DELTA (charter rule 6): 5 new canonical
+  concepts (1.2.24-1.2.28), 2 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/4.1.x (synthesis at 4.2.x)
+
+Paper 004 — arXiv:2410.19225
+  'Hierarchical Mixture of Experts: Generalizable Learning for
+  High-Level Synthesis' — Weikai Li, Ding Wang, Zijian Ding, Atefeh
+  Sohrabizadeh, Zongyue Qin, Jason Cong, Yizhou Sun (UCLA).
+  Submitted 25 Oct 2024; v4 revised 14 Mar 2025 [cs.LG; also cs.AR].
+  AAAI 2025. Code public (github.com/weikai-li/HierarchicalMoE).
+  Taken in 2026-11-06 as a DELTA (charter rule 6): 5 new canonical
+  concepts (1.2.29-1.2.33), 2 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/5.1.x (synthesis at 5.2.x)
+
+Paper 005 — arXiv:2611.06949
+  'Braided Multisections and Akhmedov's Fake Quadrics'
+  — Anar Akhmedov (University of Minnesota). Submitted 3 Nov 2026,
+  v1 [math.GT]. CC0.
+  Taken in 2026-11-06 as a DELTA (charter rule 6): 6 new canonical
+  concepts (1.2.34-1.2.39), 0 canonical scrolls revised, 0 stated again.
+  First paper outside the AI domain entirely (pure mathematics:
+  symplectic / geometric topology of 4-manifolds).
+  Chapter: 1.1.1/1.1.1/6.1.x (synthesis at 6.2.x)
+
+Study S001 — learn.h5i.dev (a book, not a paper)
+  'MiniLean4: Implementing an Interactive Theorem Prover from
+  Scratch' — Hideaki Takahashi. A free book on the web; its code is
+  open (github.com/h5i-dev/MiniLean4, Apache 2.0). Read in full
+  2026-11-06 (cover and 20 pages); the code built and run the
+  same day.
+  Taken in 2026-11-06 as a SOURCE STUDY (charter rule 12): 8 new
+  canonical concepts (1.2.40-1.2.47), 0 canonical scrolls revised,
+  0 stated again.
+  Chapter: 1.1.1/1.1.1/7.1.x (synthesis at 7.2.x)
+
+Study S002 — github.com/AeneasVerif/aeneas (a tool, not a paper)
+  'Aeneas: Rust Verification by Functional Translation' — the
+  toolchain of Son Ho, Jonathan Protzenko and others. Open code
+  (Apache 2.0), written in OCaml. Read 2026-11-06: the README, the
+  documentation in the repo in full, the layout of the code and of
+  the tests, and the two papers the repo points to (ICFP 2022; ICFP
+  2024) at the level of their claims.
+  Taken in 2026-11-06 as a SOURCE STUDY (charter rule 12): 5 new
+  canonical concepts (1.2.48-1.2.52), 0 canonical scrolls revised,
+  0 stated again.
+  Chapter: 1.1.1/1.1.1/8.1.x (synthesis at 8.2.x)
+
+Study S003 — github.com/h5i-dev/h5i (a project, not a paper)
+  'h5i' (read: high-five) — Hideaki Takahashi, the author of
+  MiniLean4 (Study S001). Open code (Apache 2.0), version 0.5.4:
+  a web framework whose kernel is proven in Lean, a red-team
+  toolchain, and boxes for agents, in one Rust workspace. Read
+  2026-11-06: the manual and roadmap in the repo, the design
+  files, the crate layout; two small crates built and their tests
+  run the same day.
+  Taken in 2026-11-06 as a SOURCE STUDY (charter rule 12): 4 new
+  canonical concepts (1.2.53-1.2.56), 0 canonical scrolls revised,
+  0 stated again.
+  Chapter: 1.1.1/1.1.1/9.1.x (synthesis at 9.2.x)
+
+Paper 006 — arXiv:2610.38214
+  'Skeleton Coding: Program Structure as a Specification for
+  Agents' — Aditya Golatkar, Alessandro Achille, Renos
+  Zabounidis, Vlad Sobal, Yangruibo Ding, Baishakhi Ray,
+  Jonathan Buck, Guy Van den Broeck, Maryam Fazel, Pietro
+  Perona, Wei Xia, Stefano Soatto (AWS Agentic AI). Submitted
+  28 Oct 2026, v1 [cs.SE].
+  Taken in 2026-11-07 as a DELTA (charter rule 6): 8 new
+  canonical concepts (1.2.57-1.2.64), 1 canonical scroll
+  revised, 0 stated again. First paper taken in under charter
+  rules 13, 14 and 15 in full; RESTRUCTURE PASS #2 ran with
+  this ingestion (60-concept trigger).
+  Chapter: 1.1.1/1.1.1/10.1.x (synthesis at 10.2.x)
+
+Paper 007 — arXiv:2610.42112
+  'Subquadratic Attention with a Hierarchical Tree-Structured
+  Indexer' — Leon Lufkin, Cutter Dawes (the two marked equal
+  first authors), Alexander Speicher, Kamesh Krishnamurthy,
+  Tomas Figliolia, Beren Millidge (Zyphra Research).
+  Submitted 30 Oct 2026; v2 revised 2 Nov 2026 [cs.CL].
+  Taken in 2026-11-07 as a DELTA (charter rule 6): 8 new
+  canonical concepts (1.2.65-1.2.72), 1 canonical scroll
+  revised, 0 stated again. The first attention/indexing
+  cluster (cluster J); AXIS-OPENING (connected) per the
+  Oracle ledger.
+  Chapter: 1.1.1/1.1.1/11.1.x (synthesis at 11.2.x)
+
+Study S004 — Phrack Magazine Vol. 7, Issue 49, File 14 of 16
+  'Smashing The Stack For Fun And Profit' — Aleph One
+  (aleph1@underground.org). Published 8 November 1996
+  (ISSN 1068-1035). The founding article of the stack-based
+  buffer overflow: process memory, the stack frame, the
+  turned return address, shellcode, and the guessing of
+  addresses. Read in full 2026-11-08: the article, its
+  worked programs, and its two appendices.
+  Taken in 2026-11-08 as a SOURCE STUDY (charter rule 12):
+  8 new canonical concepts (1.2.73-1.2.80), 0 canonical
+  scrolls revised, 0 stated again. RESTRUCTURE PASS #3 ran
+  with this taking-in (80-concept trigger).
+  Chapter: 1.1.1/1.1.1/12.1.x (synthesis at 12.2.x)
+
+Study S005 — github.com/meta/astryx
+  'Astryx' — the design system of Meta, opened under MIT:
+  React parts, themes as data, and a command line tool
+  built for people and agents on one surface. The public
+  repo was made 2026-01-09; the README's claim of eight
+  years of use inside Meta, powering more than 13,000
+  apps, stands as the repo's own claim — the tree holds
+  no check of the inside years. Studied 2026-11-09 from
+  its contents: a packed copy of the head taken down
+  whole and opened (10,329 files, the text of every file
+  searched), the load-bearing documents read in full
+  (the three READMEs, AGENTS.md, the IME guard design
+  record, the vibe tests README, the swizzle code), and
+  a bounded install attempted (its outcome at 13.1.2).
+  Taken in 2026-11-09 as a SOURCE STUDY (charter rule 12):
+  8 new canonical concepts (1.2.81-1.2.88), 0 canonical
+  scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/13.1.x (synthesis at 13.2.x)
+
+Study S006 — mlsysbook.ai/tinytorch and
+github.com/harvard-edge/cs249r_book (a course, not
+a paper)
+  'TinyTorch' — the hands-on workbench of the ML
+  Systems Book (Harvard CS249r), lead Vijay Janapa
+  Reddi: a 20-module course in which the student
+  builds a machine-learning framework in Python on
+  NumPy, with a tool (tito), seven history milestones,
+  and a book chapter per module printing the full
+  code. Studied 2026-11-09 from its contents: the
+  site read (home, getting started, the tito
+  reference, the workflow, the instructors page, the
+  preface, the credits, four module pages in depth);
+  the repo taken down by the own recipe of the installer
+  at head c6861733 (1,366 files in the tinytorch
+  folder); the build surface counted from the
+  sources (239 solution regions, 54 of them core —
+  976 lines the student tier clears); and the
+  workflow run for module 01 on both of its paths.
+  Taken in 2026-11-09 as a SOURCE STUDY (charter
+  rule 12): 9 new canonical concepts (1.2.89-1.2.97),
+  0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/14.1.x (synthesis at 14.2.x)
+
+Study S007 — johndcook.com (three essays of a
+blog, not a paper)
+  'Categorical models of logics' (2026-10-12),
+  'Topological models of modal logic' (2026-10-04),
+  and 'Privacy policies and modal logic'
+  (2026-10-08) — John D. Cook: a consultant's
+  notebook of applied mathematics. The first
+  essay gives the correspondence of logic and
+  categories as a table, with the precision in
+  its footnotes; the second builds the
+  topological reading of modal logic of McKinsey
+  and Tarski, and its cases; the third tells of
+  policies written as modal claims in linear
+  temporal logic, after Nissenbaum, by Barth,
+  Datta, Mitchell and Nissenbaum (2006).
+  Taken in 2026-11-11 as a SOURCE STUDY (charter
+  rule 12): 5 new canonical concepts
+  (1.2.171-1.2.175), 0 canonical scrolls revised,
+  0 stated again.
+  Chapter: 1.1.1/1.1.1/23.1.x (synthesis at 23.2.x)
+Paper 008 — arXiv:2611.09694
+  'On the strong Arnold conjecture for Grassmannians'
+  — Kenneth Blakey, Roman Krutowski (Department of
+  Mathematics, MIT). Submitted 6 Nov 2026, v1 [math.SG].
+  14 pages.
+  Taken in 2026-11-09 as a DELTA (charter rule 6): 6 new
+  canonical concepts (1.2.98-1.2.103), 1 canonical scroll
+  revised (1.2.34), 0 stated again. The FIRST paper of
+  the Thirst (charter rule 17): picked by Emise from the
+  new listings of the day, weighed blind and sealed in
+  the log of the quest before it was downloaded, then
+  read in its HTML form and taken in the same day.
+  RESTRUCTURE PASS #5 ran with this taking-in
+  (100-concept trigger).
+  Chapter: 1.1.1/1.1.1/15.1.x (synthesis at 15.2.x)
+
+Paper 009 — arXiv:2611.08625
+  'Singularities and Collision Criteria in the
+  Gravitational Straight-Segment Problem with Arbitrary
+  Positive Density' — F. Crespo, E. Martínez, J. Vidarte,
+  J.L. Zapata, A. Abdrabou. Mathematics Subject
+  Classification 70F15, 37N05, 70F16; support named:
+  ANID–FONDECYT Iniciación 11240582 and 11250703. Read in
+  its HTML form (v1).
+  Taken in 2026-11-09 as a DELTA (charter rule 6): 6 new
+  canonical concepts (1.2.104-1.2.109), 0 canonical scrolls
+  revised, 0 stated again. The SECOND paper of the Thirst
+  (charter rule 17), and the first posted by Will himself:
+  weighed blind and sealed in the log of the quest before
+  it was read, then taken in the same day. No restructuring
+  pass fell due (next at Paper 010 or 120 concepts; the
+  count stands at 109).
+  Chapter: 1.1.1/1.1.1/16.1.x (synthesis at 16.2.x)
+
+Paper 010 — arXiv:2611.08794
+  'High-Dimensional Off-Policy Evaluation without
+  Sample Splitting using an Onsager Correction' —
+  Saksham Jain (University of Washington), Guillaume
+  Braun (RIKEN AIP), Masaaki Imaizumi (University of
+  Tokyo, RIKEN AIP, Kyoto University). Dated 5 Nov 2026,
+  v1. Read in its HTML form, in full.
+  Taken in 2026-11-09 as a DELTA (charter rule 6): 7 new
+  canonical concepts (1.2.110-1.2.116), 0 canonical
+  scrolls revised, 0 stated again. The THIRD paper of the
+  Thirst (charter rule 17), posted by Will minutes after
+  the census of the tracker named probability and
+  statistics, the area the map lacked most: weighed blind and
+  sealed in the log of the quest before it was read,
+  then taken in the same day. RESTRUCTURE PASS #6 ran
+  with this taking-in (every-5-papers trigger).
+  Chapter: 1.1.1/1.1.1/17.1.x (synthesis at 17.2.x)
+
+Paper 011 — Synthesizing symbolic models of human and
+machine reasoning at scale (LeGris, Mondorf, Jin,
+Jagadish, Lake, Gureckis, arXiv:2611.07088): 7 new
+concepts (1.2.117-1.2.123, cluster P founded), 1 canonical
+scroll revised (1.2.4: the capability profile gains the
+pair of species — machines share a jaggedness that is not
+the human one), 4 foundations (1.3.141-1.3.144), 3
+questions (Q51-Q53), Q16 informed a seventh time. The
+FOURTH paper of the Thirst: posted by Will minutes after
+Paper 010 was sealed, while Paper 010 was still being
+taken in — the choosing step is now a queue. Weighed
+blind from the title and abstract and sealed in the quest
+log before it was read, against 109 concepts, with the
+drift warning written into the seal; Paper 010 landed
+first and the count stood at 116 at the taking-in, and
+the score is judged on both counts. No restructuring pass
+fell due at this paper (the next falls at Paper 015 or
+140 concepts; the count stands at 123). Chapter 18.
+
+Paper 012 — arXiv:2611.11959
+  'On the Instance-Specific Sharp Rates for Constrained
+  Least Squares Estimators in the Sequence Model' —
+  Zong Shang (School of Mathematics, Georgia Institute
+  of Technology). Submitted 9 Nov 2026, v1 [math.ST].
+  Read in its HTML form, in full.
+  Taken in 2026-11-10 as a DELTA (charter rule 6): 7 new
+  canonical concepts (1.2.124-1.2.130, cluster O
+  extended), 1 canonical scroll revised (1.2.116: the
+  floor every estimator pays gains the rider that the
+  classical floor is a price over a class, and the
+  sharp price at a signal can sit far below it), 0
+  stated again. The FIFTH paper of the Thirst (charter
+  rule 17), and the first the quest picked from the
+  day's own listings: weighed blind and sealed in the
+  log of the quest before it was read, then taken in
+  the same day. No restructuring pass fell due (next
+  at Paper 015 or 140 concepts; the count stands
+  at 130).
+  Chapter: 1.1.1/1.1.1/19.1.x (synthesis at 19.2.x)
+
+Paper 013 — arXiv:2611.14463
+  'A Theory of Cross-Validation Variance' — Nathaniel S.
+  O'Connell, Jaime L. Speiser
+  (Department of Biostatistics and Data Science, Wake Forest
+  University School of Medicine, Winston-Salem, NC)
+  Cross-listed from stat.ML; mathematics listings of
+  11 Nov 2026, cross-list #444 [math.ST].
+  Taken in 2026-11-11. Canonical concepts added: 8.
+  Chapter: 1.1.1/1.1.1/20.1.x (synthesis at 20.2.x)
+
+Paper 014 — arXiv:2510.01346
+  'Aristotle: IMO-level Automated Theorem Proving' — the
+  Harmonic team (22 named contributors in its
+  appendix; Daniel Halpern-Leistner of Cornell,
+  Sergei Gukov of Caltech among them).
+  cs.AI, cross-listed cs.CL; posted by Will in the
+  MOAT chat, 2026-11-11.
+  Taken in 2026-11-11. Canonical concepts added: 20.
+  Chapter: 1.1.1/1.1.1/21.1.x (synthesis at 21.2.x)
+
+Paper 015 — arXiv:2611.14039
+  'Thermodynamics of words' — Klaus M. Frahm and
+  Dima L. Shepelyansky (Laboratoire de Physique
+  Theorique, Universite de Toulouse, CNRS, France).
+  cond-mat.stat-mech; posted by Will in the
+  MOAT chat, 2026-11-11.
+  Taken in 2026-11-11. Canonical concepts added: 12.
+  Chapter: 1.1.1/1.1.1/22.1.x (synthesis at 22.2.x)
+
+Paper 016 — arXiv:1903.06830
+  'The Geometrical Trinity of Gravity' — Jose
+  Beltran Jimenez (Universidad de Salamanca),
+  Lavinia Heisenberg (ETH, Zurich), Tomi S.
+  Koivisto (Nordita, Stockholm, and Tallinn).
+  hep-th; lecture notes, published in Universe 5,
+  173 (2019); posted by Will in the MOAT chat,
+  2026-11-12.
+  Taken in 2026-11-12. Canonical concepts added: 10.
+  Chapter: 1.1.1/1.1.1/24.1.x (synthesis at 24.2.x)
+
+Study S008 — github.com/unifyai/continual-arc (a
+repository and its companion paper, not a paper
+alone)
+  'Continual-ARC: Measuring Skill Acquisition over
+  a Working Lifetime' — Daniel Lenton (unify).
+  arXiv:2611.14505 (2026). The benchmark: a lifelong
+  stream built on the three ARC-AGI editions, each
+  instance charged against a feedback budget of 16,
+  every learner read against its own wiped twin.
+  Repository at head 02311309: the design, the
+  paper's full source, the code, and the records of
+  228 runs of its main grid.
+  Taken in 2026-11-12 as a SOURCE STUDY (charter
+  rule 12): 12 new canonical concepts
+  (1.2.186-1.2.197), 0 canonical scrolls revised,
+  0 stated again.
+  Chapter: 1.1.1/1.1.1/25.1.x (synthesis at 25.2.x)
+Study S009 — terrytao.wordpress.com/2026/11/11/
+lean-grimoire (a blog post and the game it
+announces, not a paper)
+  'Lean Grimoire' — Terence Tao (UCLA), 'What's
+  new', 11 November 2026. The post, entire: the
+  modernizing of his 2018 interactive textbook
+  'QED' — the logic of statements and first-order logic
+  taught as a crafting game — rebuilt with a
+  coding agent, with an option to show an
+  in-progress Lean proof of one's game state, a
+  fantasy mode, and an open call for the app
+to be tested by players.
+  Read with it: the 2018 announcement of QED
+  version 2.0, and the game itself
+  (teorth.github.io/tao-web/apps/grimoire.html)
+  in its core code.
+  Taken in 2026-11-13 as a SOURCE STUDY (charter
+  rule 12): 8 new canonical concepts
+  (1.2.198-1.2.205), 1 new foundation (1.3.211),
+  0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/26.1.x (synthesis at 26.2.x)
+Paper 017 — "AlphaProof Code: Verifying Signal's
+  Security at the Machine-Code Level", Google
+  DeepMind document 36, dated 2026-11-10, posted by
+  Will in this channel 2026-11-13. Swarat Chaudhuri,
+  Andrew Ferraiuolo, Anton Kovsharov, Tej Chajed, Sam
+  Schlesinger, Karn Seth, Jonathan Katz, Charles
+  Sutton, Pushmeet Kohli. The full text of the
+  document itself, read entire: a framework for
+  proving the security of cryptographic libraries at
+  the machine-code level, and its first campaign —
+  libsignal and its post-quantum ratchet, proved in
+  Lean about the compiled, unmodified binary.
+  Taken in 2026-11-13 as Paper 017 of the Thirst
+  (charter rule 17): 17 new canonical concepts
+  (1.2.206-1.2.222), 2 new foundations (1.3.212-1.3.213),
+  5 defined words coined (1.3.214-1.3.218),
+  1 canonical scroll revised (1.2.48, a rider),
+  0 stated again.
+  Chapter: 1.1.1/1.1.1/27.1.x (synthesis at 27.2.x)
+
+Study S010 — "Abstraction considered helpful", a position
+  essay of Math, Inc., standing at math.inc/position, taken
+  down 2026-11-13. The essay stands under the name of the
+  house: no one author is named on the page, and no date
+  stands printed on it; it announces the release of the two
+  milestones of its project, released 2026-11-12. Read entire,
+  its notes with it: the temptation of proving at the level of
+  the binary; a demonstration of Basis read closely; four ways
+  to validate a specification; the advantages of abstractions;
+  the bet on specification engineering and shared semantic
+  models; the project to autoverify the handshake of WireGuard
+  in Linux, with Galois and with Oath, with support from RAND,
+  and Gauss, the agent of the house for autoformalization
+  (1.3.167); and the two milestones — an executable model of
+  the handshake, made from its C source, and a formalization
+  of the operational semantics of Core, substitution-based,
+  linked by refinement to the interpreter that runs it. Taken
+  in 2026-11-13 as a SOURCE STUDY (charter rule 12): 7 new
+  canonical concepts (1.2.223-1.2.229), 1 new foundation
+  (1.3.219), 2 defined words coined (1.3.220-1.3.221), 2
+  canonical scrolls revised (1.2.48 and 1.2.208, by riders), 0
+  stated again.
+  Chapter: 1.1.1/1.1.1/28.1.x (synthesis at 28.2.x)
+
+Paper 018 — "Isotonic least squares is robust to
+  heteroscedasticity, unimodal least squares is not"
+  (Baraud), arXiv:2611.17082 [math.ST], posted to the
+  listings of Friday 13 November 2026. Yannick Baraud,
+  of the University of Luxembourg. The full text in its
+  HTML form, read entire: the least squares estimator
+  over the monotone class is the l_1-estimator of
+  Baraud and Maillard, and so is priced under noise of
+  uneven spread and heavy tails; on the one-peak class
+  the two estimators part, and least squares fails.
+  Taken in 2026-11-13 as Paper 018 of the Thirst
+  (charter rule 17), picked by the quest from the
+  listings of the day: 7 new canonical concepts
+  (1.2.230-1.2.236), 5 new foundations (1.3.222-1.3.226),
+  3 defined words coined (1.3.227-1.3.229),
+  0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/29.1.x (synthesis at 29.2.x)
+
+Paper 019 — "Fast Computation of the Kippenhahn Hypersurface
+  of a Joint Numerical Range" (Rito), arXiv:2611.14543
+  [math.RA], submitted 24 October 2026. Carlos Rito, of the
+  Centro de Matematica da Universidade do Minho (Polo
+  CMAT-UTAD), Portugal. The full text in its HTML form, read
+  entire: the dual hypersurface of a determinantal variety,
+  computed case by case by sampling and interpolation over finite fields,
+  lifted over number fields, and certified exactly; four polynomials of degree four from the literature yielding certified dual surfaces of degrees 12, 18, 24 and 34.
+  Taken in 2026-11-14 as Paper 019 of the Thirst
+  (charter rule 17), posted by Will in the MOAT chat:
+  11 new canonical concepts (1.2.237-1.2.247, cluster Y
+  founded), 11 new foundations (1.3.230-1.3.240),
+  3 defined words coined (1.3.241-1.3.243),
+  0 canonical scrolls revised, 0 stated again.
+  RESTRUCTURE PASS #12 ran with this taking-in
+  (240-concept trigger).
+  Chapter: 1.1.1/1.1.1/30.1.x (synthesis at 30.2.x)
+Paper 020 — "Piecewise Interpretations in Many-Sorted
+  Logic" (Zayton), arXiv:2611.14552 [math.LO], submitted
+  2 November 2026. Benjamin Zayton, of the Department of
+  Philosophy of the University of Vienna, supported by the
+  European Union (ERC, FORMALISM, 101044114). The full text
+  in its HTML form, read entire: piecewise interpretations
+  between first-order theories, developed in the many-sorted
+  setting; each translation read semantically as a functor
+  between categories of models; theories, interpretations
+  and their morphisms gathered into a bicategory whose
+  coherence is inherited by reflection; and Quine's sortal
+  replacement proved a biequivalence, so that sorts can be
+  done without where they are a finite number.
+  Taken in 2026-11-14 as Paper 020 of the Thirst
+  (charter rule 17), posted by Will in the MOAT chat, and
+  the first paper scored under the test of the skim fixed
+  in advance (sample paper 1 of 12, the share Will posts):
+  12 new canonical concepts (1.2.248-1.2.259, cluster S
+  extended), 4 new foundations (1.3.244-1.3.247),
+  9 defined words coined (1.3.248-1.3.256),
+  0 canonical scrolls revised, 0 stated again.
+  RESTRUCTURE PASS #13 ran with this taking-in
+  (the every-five-papers trigger).
+  Chapter: 1.1.1/1.1.1/31.1.x (synthesis at 31.2.x)
+
+Paper 021 — "Propositional Dynamic Logic without tests
+  does not have Craig Interpolation" (Gattinger),
+  arXiv:2611.16759 [cs.LO, cross-listed to math.LO],
+  submitted 12 November 2026. Malvin Gattinger, of the
+  Institute for Logic, Language and Computation (ILLC),
+  University of Amsterdam, supported by the European
+  Union (Horizon Europe, Marie Skłodowska-Curie Staff
+  Exchanges, 101299559, SemPER). The full text in its
+  HTML form, read entire: test-free PDL — dynamic logic
+  with the test builder removed — has no Craig
+  interpolation; one validity on one program and its
+  star carries the failure; the counterexample was
+  obtained with large language models and Lean.
+  Taken in 2026-11-14 as Paper 021 of the Thirst
+  (charter rule 17), picked by the quest from the
+  listings of the day, and the second paper scored
+  under the test of the skim fixed in advance (sample
+  paper 2 of 12, the share the quest picks, 1 of 5):
+  10 new canonical concepts (1.2.260-1.2.269, cluster Z
+  founded), 3 new foundations (1.3.257-1.3.259),
+  7 defined words coined (1.3.260-1.3.266),
+  0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/32.1.x (synthesis at 32.2.x)
+
+
+Paper 022 — "Maneki Neko" (Sterling), a short story,
+  (c) 1998; first published in Hayakawa's Science
+  Fiction Magazine and in The Magazine of Fantasy &
+  Science Fiction; reprinted in Lightspeed Magazine
+  (2011), where it was read entire. Bruce Sterling,
+  an American author of science fiction. The story
+  draws a machine-run gift economy whole: a favor
+  ledger held in the perfect memory of the net
+  machines, obligations routed as prompts through
+  personal devices, a defense of many small acts, each small enough to deny, and the same system read from outside as a
+  criminal conspiracy.
+  Taken in 2026-11-14 as Paper 022, on Will's
+  direction to treat it as research — the first fiction of the tracker taken in as a paper. It counts in the
+  test of the skim as a paper posted by Will (the
+  second of the four of that kind; three of the
+  twelve stand taken in): 4 new canonical concepts
+  (1.2.270-1.2.273, cluster AA founded), 0 new
+  foundations, 0 defined words coined,
+  0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/33.1.x (synthesis at 33.2.x)
+
+Study S011 — the Vimalakirti Sutra, in Burton
+  Watson's English translation from Kumarajiva's
+  Chinese version (406), the MLBD edition
+  (Buddhist Tradition Series, volume 42; the
+  translation first published by Columbia
+  University Press, 1997), read from a scan at
+  archive.org whose own text layer is corrupt —
+  the book read by machine with the Sanskrit pack
+  over an English text — in a text recovered at
+  the taking-in by a fresh reading of its pages
+  with the English pack, verified at three places
+  against the pages. Read entire: Watson's
+  introduction; the 14 chapters; the
+  glossary scanned. A sutra of the Mahayana,
+  composed at about the year 100, its author
+  anonymous and its Sanskrit original lost: a rich
+  layman of Vaishali takes on an illness, those the Buddha sends decline one by one to visit him,
+  Manjushri goes, and in the room of the layman the book's teachings are spoken — emptiness,
+  nondualism and its famous silence, skillful
+  means, the emancipation Beyond Comprehension,
+  and the illness a bodhisattva carries because
+  beings are sick. Taken in 2026-11-14 as a SOURCE
+  STUDY (charter rule 12): 7 new canonical
+  concepts (1.2.274-1.2.280, cluster AB founded),
+  0 new foundations, 3 defined words coined
+  (1.3.267-1.3.269), 0 canonical scrolls revised,
+  0 stated again. RESTRUCTURE PASS #14 ran with
+  this taking-in (the 280-concept trigger).
+  Chapter: 1.1.1/1.1.1/34.1.x (synthesis at 34.2.x)
+
+Study S012 — 'Beating the frontier on NetHack'
+by Will Wilson, Mikail Khan and Paul Ryan
+(Antithesis, on the company's blog,
+2026-11-13). A six-year engineering report:
+a grey-box tree fuzzer taught to beat NetHack,
+the game of 1987 that no machine had beaten
+reliably, ending in reliable ascension — 379
+of 480 trials ending in ascension inside five
+minutes on the game's own random stream, 448
+with the
+well-behaved-system reseed patch, every role
+and race ascended, the hardest a Monk keeping
+four conducts. Seven concepts filed (cluster
+AC: search over executions — the distribution
+bug, brain damage, partial specification, the
+workload, riding an expected value of zero,
+the dragon problem, the zero-turn twiddle);
+no Index (a study). Chapter: 1.1.1/1.1.1/35.1.x
+(synthesis at 35.2.x).
+
+Study S013 — Chapter 36 (2026-11-15):
+Hexagon (hexagonmath.org), the repository
+of the Hexagon Mathematics Foundation — a
+source study at rule-12 weight of the
+container itself: its screen, its two
+disclosure labels, its deposit population
+as counted, and its place beside arXiv,
+viXra and Assay. Named at 1.1.4 and 1.1.6
+as a source of the fringe stream, beside
+viXra. Three concepts (1.2.288-1.2.290);
+cluster AD founded.
+
+FRINGE F001 — "Cardchoose: simple, fast
+sampling without replacement", by Paul
+Crowley, dated 14 November 2026, published
+at the author's site, ciphergoth.org, read
+entire in full. Not on arXiv: submitted
+there and rejected, as the direction of
+2026-11-15 records. The first paper of the
+fringe stream (Chapter 37).
+
+Study S014 — Chapter 38 (2026-11-15):
+'Please Implement A Quorum Database', by
+Alex Miller, at transactional.blog — the
+transcript and slides of a talk given at
+HPTS'26, read entire. Part two of the
+author's replication rants, over the ground
+of his 'Data Replication Design Spectrum'
+(2024). Eight concepts (1.2.295-1.2.302);
+cluster AF founded. The taking-in crossed
+300 canonical concepts; Restructure Pass
+#15 stands at 1.1.5.
+
+Paper 023 — "HOL in HOL: mechanized
+  soundness, completeness and consistency,
+  with and without infinity" (Benzmüller &
+  Kirchner), arXiv:2611.17884 [math.LO],
+  submitted 13 November 2026. Christoph
+  Benzmüller, of the Otto-Friedrich-
+  Universität Bamberg and the Freie
+  Universität Berlin, and Daniel Kirchner,
+  of the Otto-Friedrich-Universität Bamberg.
+  The full text in its HTML form, read
+  entire: Church's simple theory of types,
+  deep-embedded in Isabelle/HOL, certifies
+  itself in two tiers — plain Isabelle/HOL
+  without infinity; the Dedekind axiom only
+  with a set-theoretic universe — and Henkin
+  completeness is added over Harrison's
+  self-verification of HOL Light. Taken in
+  2026-11-16 as Paper 023 of the Thirst
+  (charter rule 17), picked by the quest
+  from the listings of the day, and a scored
+  paper of the test of the skim fixed in
+  advance (sample slot 4 of 12, the share
+  the quest picks, 2 of 5): 14 new canonical
+  concepts (1.2.303-1.2.316, cluster AG
+  founded), 3 new foundations
+  (1.3.270-1.3.272), 5 defined words coined
+  (1.3.273-1.3.277), 0 canonical scrolls
+  revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/39.1.x (synthesis at 39.2.x)
+
+Study S015 — suayptalha.github.io/s-means-blog (a blog post, not a paper)
+  's-means: outperforming e-means (which outperforms k-means)' — Şuayp Talha Kocabay (the citation block names Kamer Ali Yüksel and Kerem Yalçın with him). The post entire, read 2026-11-16; its artifact open at github.com/suayptalha/s-means. Its two anchors: e-means, arXiv:2611.09501 (Bessa et al., Meta FAIR, 6 Nov 2026), and EvoForest, arXiv:2604.19761 (Yuksel & Sawaf, Mar 2026), both resolved at intake.
+  Taken in 2026-11-16 as a SOURCE STUDY (charter rule 12): 11 new canonical concepts (1.2.317-1.2.327), 4 new foundations (1.3.278-1.3.281), 0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/40.1.x (synthesis at 40.2.x)
+
+Paper 024 — "Almost Controlled: The FDR of
+  Benjamini-Hochberg on Weighted Conformal
+  p-Values" (Lim), arXiv:2611.21509 [stat.ME,
+  cross-listed to math.ST], submitted
+  16 November 2026. Ryan Lim, of the Albert
+  Einstein College of Medicine. The full text
+  in its HTML form, read entire: the
+  Benjamini-Hochberg procedure does not
+  control the false discovery rate on weighted
+  conformal p-values in finite samples — two
+  counterexamples certified in exact rational
+  arithmetic, the failure priced from both
+  sides, and a proved deflated level offered
+  as the repair. Taken in 2026-11-17 as
+  Paper 024 of the Thirst (charter rule 17),
+  picked by the quest from the listings of
+  the day, and a scored paper of the test of
+  the skim fixed in advance (sample slot 5
+  of 12, the share the quest picks, 3 of 5):
+  16 new canonical concepts (1.2.328-1.2.343,
+  cluster O extended), 6 new foundations
+  (1.3.282-1.3.287), 3 defined words coined
+  (1.3.288-1.3.290), 0 canonical scrolls
+  revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/41.1.x (synthesis at 41.2.x)
+Paper 025 — "The Chabauty-Kim dimension inequality
+  via noncommutative Iwasawa theory" (Zehavi),
+  arXiv:2611.18218 [math.NT], submitted
+  13 November 2026. Sa'ar Zehavi, of the Max Planck
+  Institute for Mathematics. The full text in its
+  HTML form, read entire: Kim's conjectural dimension
+  inequality proved for smooth projective
+  geometrically connected curves over Q of genus at
+  least 2 with a rational basepoint, via a bound on
+  second Galois cohomology through kernels of Iwasawa
+  operators on representations of the generalized
+  symplectic group — no restriction on the Jacobian's
+  endomorphism ring or on the Tate-module Galois
+  image; the Chabauty-Kim loci finite at all
+  sufficiently large levels, and Mordell over Q
+  recovered through Chabauty-Kim. Taken in 2026-11-17
+  as Paper 025 of the Thirst (charter rule 17),
+  posted by Will in the MOAT chat as a bare link, and
+  a paper of the test of the skim fixed in advance
+  counted without a seal (sample slot 6 of 12, the
+  share Will posts, 3 of 4): 16 new canonical concepts
+  (1.2.344-1.2.359, cluster AI founded), 12 new
+  foundations (1.3.291-1.3.302), 1 defined word coined
+  (1.3.303), 0 canonical scrolls revised, 0 stated
+  again.
+  Chapter: 1.1.1/1.1.1/42.1.x (synthesis at 42.2.x)
+
+Paper 026 — "The Price of Hard Coverage Constraints
+  in Online Conformal Prediction" (Liu),
+  arXiv:2611.22646 [cs.LG], cross-listed to math.ST,
+  submitted 17 November 2026. Mingrui Liu, of the
+  Department of Computer Science, George Mason
+  University. The full text in its HTML form, read
+  entire: hard cumulative coverage — the miscoverage
+  count within floor(alpha t) at every round, on
+  every stream — priced in cumulative excess set
+  size over the population coverage-efficiency
+  frontier, the price splitting by judging moment
+  into Theta(log T), Theta(T^{1/3}) and Theta(sqrt T),
+  attained by feasible-path Counting and a
+  horizon-free Barrier, implemented from past scores
+  alone by empirical ranks at O(log T) added cost;
+  the quota guard priced around adaptive conformal
+  inference. Taken in 2026-11-18 as Paper 026 of the
+  Thirst (charter rule 17), picked by the quest from
+  the day's listings, and a scored paper of the test
+  of the skim fixed in advance (sample slot 7 of 12,
+  the quest's picks, 4 of 5): 10 new canonical
+  concepts (1.2.360-1.2.369, cluster O extended), 5
+  new foundations (1.3.304-1.3.308), 0 defined words
+  coined, 0 canonical scrolls revised, 0 stated
+  again.
+  Chapter: 1.1.1/1.1.1/43.1.x (synthesis at 43.2.x)
+Paper 027 — "Topological Properties of Cones with
+  Small Entropy" (Doan), arXiv:2611.24863 [math.DG],
+  submitted 18 November 2026. Lam Doan, of the
+  Department of Mathematics, Johns Hopkins
+  University. The full text in its HTML form, read
+  entire: a regular cone of Colding-Minicozzi
+  entropy within epsilon(n) of 1 has a spherical
+  link, and the space of such links retracts onto
+  the equatorial spheres with vanishing relative
+  homotopy — proved through the cone's unique
+  self-expander: Ding existence, Yao uniqueness,
+  White regularity with Guo's sharpening, the
+  Bernstein-Wang compactness, entropy coincidence,
+  asymptotic graphicality and trace theory, and the
+  strict convexity of the squared distance on the
+  expander. Taken in 2026-11-19 as Paper 027 of the
+  Thirst (charter rule 17), posted by Will, and a
+  paper of the test of the skim fixed in advance
+  (sample slot 8 of 12; Will's posted papers, 4 of
+  4 — the stratum completes): 12 new canonical
+  concepts (1.2.370-1.2.381, cluster AJ founded), 4
+  new foundations (1.3.309-1.3.312), 1 defined word
+  coined (1.3.313: link), 0 canonical scrolls
+  revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/44.1.x (synthesis at 44.2.x)
+Paper 028 — "Quadratic Convexity for Closed and
+Free Boundary High Codimension Mean Curvature
+Flow" (Nguyen & Vogiatzi), arXiv:2611.24246
+[math.DG], submitted 18 November 2026. Huy The
+Nguyen, of the School of Mathematical Sciences,
+Queen Mary University of London, and Artemis A.
+Vogiatzi, of the Copenhagen Centre for Geometry
+and Topology, University of Copenhagen. The
+full text in its HTML form, read entire:
+quadratic convexity — quantitative convexity in
+the mean curvature direction with control of
+the full second fundamental form — is preserved
+by high codimension mean curvature flow, and
+forces convergence to a round point for closed
+submanifolds (n >= 5) and to a round hemisphere
+in a determined (n+1)-plane for spherical free
+boundary submanifolds (n >= 4); ordinary
+quadratic pinching is preserved at the free
+boundary on the range the boundary imposes.
+Taken in 2026-11-19 as Paper 028 of the Thirst
+(charter rule 17), a pick of the day's scan,
+and a paper of the test of the skim fixed in
+advance (sample slot 9 of 12; the scan's picks,
+5 of 5 — the stratum completes): 13 new
+canonical concepts (1.2.382-1.2.394, cluster AJ
+extended), 3 new foundations (1.3.314-1.3.316),
+1 defined word coined (1.3.317: conormal), 0
+canonical scrolls revised, 0 stated again.
+Chapter: 1.1.1/1.1.1/45.1.x (synthesis at
+45.2.x)
+
+Paper 029 — "Data Just Wants to Be
+Format-Neutral" (Pemberton), Proc. XML Prague
+2016, Prague, pp. 109-120, ISBN
+978-80-906259-0-7; the full text as posted on
+the author's page at CWI, read entire. Steven
+Pemberton, of CWI, Amsterdam. Invisible XML:
+any parsable format treated as XML by parsing
+with a grammar and serialising the parse
+tree, keeping the marked nodes;
+round-tripping semantically identical but not
+character-identical where elided material is
+unrecorded; Earley parsing as a serialised
+parallel processor; representation neutrality
+— representations with the same parse tree
+are equivalent; the normalised grammar as a
+data schema (unions, structs, lists); subset
+of normalised grammars with the same root as
+one-way compatibility; conversion by parsing
+with one grammar and serialising with
+another. Taken in 2026-11-19 as Paper 029, a
+paper Will posted in the MOAT chat, outside
+the test of the skim fixed in advance (the
+strata of the sample complete: Will's posts
+at Paper 027, the scan's picks at Paper 028):
+10 new canonical concepts (1.2.395-1.2.404,
+cluster AK founded), 3 new foundations
+(1.3.318-1.3.320), 1 defined word coined
+(1.3.321: refinement), 0 canonical scrolls
+revised, 0 stated again. Restructure Pass #20
+fell in this taking-in (the count at 404,
+over the 400 line). Chapter:
+1.1.1/1.1.1/46.1.x (synthesis at 46.2.x)
+
+Paper 030 — "The Minimal Background Period
+for Infinitely Many Spectral Gaps in
+Anderson-Bernoulli Models" (Chen & Li),
+arXiv:2611.22703v1 [math.SP], submitted 17
+November 2026, read entire in HTML form. Cong
+Chen, of Jilin University, and Yong Li. The
+least background period for infinitely many
+bounded gaps is 3; the explicit period-three
+model and its stability; the eight three-step
+blocks; the transverse heteroclinic
+connection and its Wronskian slope; the
+interval towers and the strict window; the
+multicone; the common spectrum; exclusion by
+uniform hyperbolicity; trace zeros of
+periodic words; exact rational verification,
+its final comparisons re-run by the house.
+Taken in 2026-11-20 as Paper 030, a pick of
+the day's scan and a paper of the test of the
+skim fixed in advance (sample slot 10 of 12;
+the far stratum, 1 of 3): a seal stands for
+it in the quest log, and its score is
+computed by script in the scoring pass: 14
+new canonical concepts (1.2.405-1.2.418,
+cluster AL founded), 4 new foundations
+(1.3.322-1.3.325), 1 defined word coined
+(1.3.326: gap), 0 canonical scrolls revised,
+0 stated again. No restructuring pass fell in
+this taking-in (the count at 418). Chapter:
+1.1.1/1.1.1/47.1.x (synthesis at 47.2.x)
+
+Schema linking and
+the measured failures of text-to-SQL;
+dialect fragmentation; silent wrongness; the
+comprehension gradient; the human path of
+reading, tracing, and modifying; the life of
+a query as a state machine; the seed claims
+of a practitioner's challenge and of Will.
+Taken in 2026-11-20 as Study S016, a
+directed study under charter rule 12, sent
+by Will from the SQL legacy work and seeded
+by Cristina A.C.'s public challenge, which
+Will accepted the same morning: 28 new
+canonical concepts (1.2.419-1.2.446, cluster
+AM founded), 12 new foundations
+(1.3.327-1.3.338), 2 defined words coined
+(1.3.339-1.3.340), 0
+canonical scrolls revised, 0 stated again.
+Restructure Pass #21 fell in this taking-in
+(the count at 446) and stands logged at
+1.1.5. Chapter: 1.1.1/1.1.1/48.1.x
+(synthesis at 48.2.x)
+
+Paper 031 — "tufazip: Learning to Compress
+a Billion Bytes of Wikipedia" (He), Tufa
+Labs research post, published 2026-10-14,
+read in full on its own page. Tommy He, of
+Tufa Labs (Zürich). The equivalence of
+prediction and compression; the
+total-artifact rule; learning without
+transferring the weights; replay; the
+smaller vocabulary; an optimal size for a
+fixed document; the prior's rent, audited;
+shared blocks copied apart; the better
+predictor that lost on its bundle; the
+headline total, verified by the house
+against the benchmark's own table. Taken in
+2026-11-20 as Paper 031, posted by Will in
+the MOAT chat, outside the test of the skim
+fixed in advance (the Will-posted stratum
+closed at Paper 029): no seal stands for it
+and no score is computed: 11 new canonical
+concepts (1.2.447-1.2.457, cluster AN
+founded), 3 new foundations
+(1.3.341-1.3.343), 1 defined word coined
+(1.3.344: payload), 0 canonical scrolls
+revised, 0 stated again. No restructuring
+pass fell in this taking-in (the count at
+457). Chapter: 1.1.1/1.1.1/49.1.x
+(synthesis at 49.2.x)
+
+Paper 032: Levent Alpöge, an untitled remark
+in PDF (alpo.ge, 2026-11-20; the Lean
+artifact in fourteen parts at the same site).
+Chapter: 1.1.1/1.1.1/50.1.x (synthesis at
+50.2.x)
+
+Paper 033: Alessandro Maria Masullo, The
+Music of the Primes, a draft in PDF
+(math216.wordpress.com, posted by Ravi Vakil,
+2026-11-20). Chapter: 1.1.1/1.1.1/51.1.x
+(synthesis at 51.2.x)
+
+Paper 034: Peter Belcak, Greg Heinrich,
+Saurav Muralidharan, Shizhe Diao, Pavlo
+Molchanov, CPU-ARC: Agentic Reasoning
+Caching for on-CPU Reasoning Reuse
+(arXiv:2611.09891, 2026-11-06). Chapter:
+1.1.1/1.1.1/52.1.x (synthesis at 52.2.x)
+
+Paper 035: Le Chen, Fei Pu, Gumbel
+Fluctuations of the Maximum of the Airy_1
+Process (arXiv:2611.23658, 2026-11-18).
+Chapter: 1.1.1/1.1.1/53.1.x (synthesis at
+53.2.x)
+
+Paper 036: Junyan Xiao, Jun Yu, A proof of
+Casselman's comparison conjecture
+(arXiv:2611.25367, 2026-11-19). Chapter:
+1.1.1/1.1.1/54.1.x (synthesis at 54.2.x)
+
+Paper 037: Cristian Alamos, Lukas Althoff,
+SciNet: The Anatomy of Science [dataset]
+(github.com/lukasalthoff/scinet, release
+v1.10.0; site anatomyofscience.com, 2026).
+Chapter: 1.1.1/1.1.1/55.1.x (synthesis at
+55.2.x)
+
+Paper 038: Weihao Liu, Huangjie Zheng,
+Tianrong Chen, Rohit Dilip, Richard He
+Bai, Yizhu Jiao, Yuyang Wang, Ruixiang
+Zhang, Decoding Looped Transformers
+Better for (Almost) Free
+(arXiv:2610.02185v1 [cs.LG], 2026).
+Chapter: 1.1.1/1.1.1/56.1.x (synthesis at
+56.2.x)
+
+Paper 039: Lexiang Tang, Weihao Gao,
+Bingchen Zhao, Lu Ma, Qiao Jin, Bang
+Yang, Yuexian Zou, Thinking by
+Subtraction: Confidence-Driven
+Contrastive Decoding for LLM Reasoning
+(arXiv:2602.18232v1 [cs.CL], 2026).
+Chapter: 1.1.1/1.1.1/57.1.x (synthesis at
+57.2.x)
+
+Paper 040: Lizhang Chen, Jonathan Li,
+Chen Liang, Ni Lao, Qiang Liu,
+Training-Free Looped Transformers
+(arXiv:2605.23872v1 [cs.LG], 2026).
+Chapter: 1.1.1/1.1.1/58.1.x (synthesis at
+58.2.x)
+
+Paper 041: Alperen Keles, Ephyra: A New
+Agentic Property-Based Testing Library
+(Datadog engineering blog, 2026-11-24);
+companion paper: Ephyra: A
+Property-Based Testing Framework for the
+LLM Era (arXiv:2611.23282v1 [cs.SE],
+2026). Chapter: 1.1.1/1.1.1/59.1.x
+(synthesis at 59.2.x)
+
+Paper 042: Jian Yang, Shawn Guo, Wei
+Zhang, Tianyu Zheng, Yaxin Du,
+Haau-Sing Li, Jiajun Wu, Yue Song, Yan
+Xing, Qingsong Cai, Zelong Huang, Chuan
+Hao, Ran Tao, Xianglong Liu, Wayne Xin
+Zhao, Mingjie Tang, Weifeng Lv, Ming
+Zhou, Bryan Dai, LoopCoder-v2: Only
+Loop Once for Efficient Test-Time
+Computation Scaling (arXiv:2606.18023v1
+[cs.LG], 2026). Chapter: 1.1.1/1.1.1/60.1.x
+(synthesis at 60.2.x)
+
+Paper 043 (2026-11-24) — Fan, Svete &
+Lee, 'Bridging the Gap Between Latent
+and Explicit Reasoning with Looped
+Transformers', arXiv:2606.31779 — taken
+in as a network paper at rank 8 of the
+reference frontier, cited by Chapter
+56's paper among the latent-reasoning
+methods its introduction names, under
+the network walk Will directed on
+2026-11-24. It extends cluster AT a
+fourth time (Chapter 61): the
+trajectory trained into alignment with
+a gold chain. Filed at Chapter 61.
+
+Paper 044 (2026-11-24) — Du, Dong &
+Ning, 'Latent Thinking Optimization:
+Your Latent Reasoning Language Model
+Secretly Encodes Reward Signals in Its
+Latent Thoughts', arXiv:2509.26314 —
+taken in as a network paper at rank 9 of
+the reference frontier, cited by Chapter
+56's paper in its opening survey of
+latent-reasoning methods, under the
+network walk Will directed on
+2026-11-24; the queue record carried no
+identifier, and the paper was identified
+by title and authors before the fetch.
+It extends cluster AT a fifth time
+(Chapter 62): the trajectory mined for a
+verdict on itself, and selection by the
+verdict. Filed at Chapter 62.
+
+Paper 045 (2026-11-24) — Kang, Zhang,
+Kuang, Majamaki, Jaitly, Ma & Qin,
+'LaDiR: Latent Diffusion Enhances LLMs
+for Text Reasoning', arXiv:2510.04573 —
+taken in as a network paper at rank 10
+of the reference frontier, cited by
+Chapter 56's paper in its bibliography,
+under the network walk Will directed on
+2026-11-24; the queue record carried no
+identifier, and the paper was identified
+by title and authors before the fetch.
+It founds cluster AV (Chapter 63): the
+denoising trajectory — reasoning as
+generation in a learned latent space.
+Filed at Chapter 63.
+
+PAPER 046 (Chapter 64): Weihao Liu,
+Dehai Min and Lu Cheng, 'Latent
+Thoughts Tuning: Bridging Context and
+Reasoning with Fused Information in
+Latent Tokens', arXiv:2602.10229v1, 10
+February 2026. Read entire (HTML,
+appendices A-F included), 2026-11-24.
+Network leg 8: reference frontier rank
+11 (cited by Chapter 56's paper);
+identified by title and authors in one
+search; no rank skipped. Its lead
+author is Paper 038's lead author —
+the citing paper and the cited paper
+share him.
+
+PAPER 047 (Chapter 65): Jonathan
+Williams and Esin Tureci, 'Prioritize
+the Process, Not Just the Outcome:
+Rewarding Latent Thought Trajectories
+Improves Reasoning in Looped Language
+Models', arXiv:2602.10520v1, 11
+February 2026. Read entire (HTML,
+appendices A.1-A.9 included),
+2026-11-24. Network leg 9: reference
+frontier rank 12 (cited by Chapter
+56's paper); identified by title and
+authors in one search; no rank
+skipped. The queue record named a
+third author the v1 byline does not
+carry (65.1.4).
+
+PAPER 048 (Chapter 66): Jonas
+Geiping, Sean McLeish, Neel Jain, John
+Kirchenbauer, Siddharth Singh, Brian
+R. Bartoldson, Bhavya Kailkhura,
+Abhinav Bhatele and Tom Goldstein,
+'Scaling up Test-Time Compute with
+Latent Reasoning: A Recurrent Depth
+Approach', arXiv:2502.05171v1, 7
+February 2025. Read entire (HTML,
+appendices A-C included), 2026-11-24.
+Network leg 10: reference frontier
+rank 13 (cited by Chapter 56's paper);
+the queue record carried the
+identifier alone; no rank skipped.
+The version filed is v1; a v2 stands
+(17 February 2025), noted at 66.1.4.
+
+PAPER 049 (Chapter 67): Xinghao Chen,
+Anhao Zhao, Heming Xia, Xuan Lu,
+Hanlin Wang, Yanjun Chen, Wei Zhang,
+Jian Wang, Wenjie Li and Xiaoyu Shen,
+'Reasoning Beyond Language: A
+Comprehensive Survey on Latent
+Chain-of-Thought Reasoning',
+arXiv:2505.16782v1, 22 May 2025. Read
+entire (HTML, Sections 1-8,
+limitations, ethics statement and
+reference list), 2026-11-24. Network
+leg 11: reference frontier rank 14
+(cited by Chapter 56's paper); the
+queue record carried the identifier,
+the title and the full byline, and the
+held text's byline agrees with it
+exactly; no rank skipped. The version
+filed is v1; v2 (1 November 2025) and
+v3 stand on the listing, noted at
+67.1.4.
+
+PAPER 050 (Chapter 68): Ying Fan, Yilun
+Du, Kannan Ramchandran and Kangwook Lee,
+'Looped Transformers for Length
+Generalization', arXiv:2409.15647v1, 24
+September 2024. Read entire (HTML,
+Sections 1-6, Appendices A-E and
+reference list), 2026-11-24. Network leg
+12: reference frontier rank 15 (cited by
+Chapter 56's paper); the queue record
+carried the title and the byline only,
+no identifier — the work was identified
+by them in one search, and the held
+text's byline agrees with the record
+exactly; no rank skipped. The version
+filed is v1; v2-v5 (v5, 12 May 2025) and
+the ICLR 2025 proceedings version stand
+on the listing, noted at 68.1.4.
+
+PAPER 051 (Chapter 69): Max Tegmark,
+'Defining the mathematical family tree
+with a minimal programming language',
+tegmark.org/mathtree/mathtree.pdf, last
+updated 23 November 2026. Read entire
+(Sections 1-4, Appendix A and reference
+list), 2026-11-24. Posted by Will in
+the MOAT chat as the interactive atlas
+(tegmark.org/mathtree); the companion
+paper is the held text (984,766 bytes,
+sha256 a8e0885a…), and the site's data
+files and reference implementations
+(mlisp.py, mlisp7.py, mlisp.c) were
+held with it for the house check, which
+executed the string corpus (69.1.3).
+Filed at first strings under Will's
+direction of 2026-11-24; the work's
+Lean code (github.com/mtegmark/mlisp9)
+was not read, under the Lean exile
+noted at 69.1.4.
+
+Paper 052 — OpenCompass, 'AIME 2025',
+huggingface.co/datasets/opencompass/
+AIME2025, repo HEAD
+a6ad95f611d72cf628a80b58bd0432ef6638f958,
+last modified 2025-02-25: the dataset
+card (README.md, 448 bytes), the two
+data files (aime2025-I.jsonl, 5,764
+bytes; aime2025-II.jsonl, 6,285 bytes)
+and the repo's API record, held entire.
+A benchmark artifact, not a paper: the
+American Invitational Mathematics
+Examination of February 2025
+transcribed as data — thirty problems
+in two sittings, each row a question
+string and an answer string, under the
+MIT licence. Identified by title and
+organization from queue rank 16, which
+carried no identifier.
+
+Paper 053 — Qwen Team, 'Qwen3
+Technical Report', arXiv:2505.09388v1
+[cs.CL], submitted 14 May 2025: the
+arXiv HTML rendering held entire
+(986,245 bytes, sha256 db251452…),
+references included. The flagship
+model family's own account of its
+making: six dense models and two
+mixture-of-experts models, some
+thirty-six trillion tokens of
+pre-training in three stages, a
+four-stage post-training pipeline for
+the flagships and strong-to-weak
+distillation for the small models,
+evaluated on twenty-three benchmarks
+in each of two regimes. Identified by
+title and authors from queue rank 17,
+which carried no identifier.
+
+Paper 054 — Zhou, Zhou, Zhang, Li &
+Zhang, 'ALW: Adaptive Layer-Wise
+contrastive decoding enhancing
+reasoning ability in Large Language
+Models', Findings of the Association
+for Computational Linguistics: ACL
+2025, pages 8506-8524
+(aclanthology.org/2025.findings-
+acl.447.pdf, 1,294,842 bytes, held
+entire): the proceedings PDF — main
+text, references and appendices A-K.
+No arXiv listing exists for the work.
+Identified by title and authors from
+queue rank 18, which carried no
+identifier.
+
+Paper 055 — Zhu, Wang, Hua, Zhang,
+Li, Que, Wei, Wen, Yin, Xing, Li,
+Shi, Ma, Li, Kergan, Smith, Qu, Hui,
+Wu, Min, Huang, Zhou, Ye, Liu, Yang,
+Shi, Lin, Zhao, Cai, Zhang, Huang,
+Bengio & Eshraghian, 'Scaling Latent
+Reasoning via Looped Language
+Models', arXiv:2510.25741v1
+(arxiv.org/html/2510.25741v1, 769,578
+bytes, held entire): the arXiv HTML
+rendering — main text, references
+and appendices A-E. Identified by
+title from queue rank 19, which
+carried no identifier. Later versions
+exist (a sixth by October 2026);
+the first version is the version
+filed.
+
+Paper 056 — Chuang, Xie, Luo, Kim,
+Glass & He, 'DoLa: Decoding by
+Contrasting Layers Improves
+Factuality in Large Language Models',
+arXiv:2309.03883 — Chapter 74.
+
+Paper 057 — He, Luo, Bai, Hu, Thai,
+Shen, Hu, Han, Huang, Zhang, Liu, Qi,
+Liu & Sun, 'OlympiadBench: A
+Challenging Benchmark for Promoting
+AGI with Olympiad-Level Bilingual
+Multimodal Scientific Problems',
+arXiv:2402.14008 — Chapter 75.
+
+Paper 058 — HuggingFaceH4, 'AIME
+2024', huggingface.co/datasets/
+HuggingFaceH4/aime_2024 — Chapter 76.
+
+Paper 059 — Karras et al., 'Guiding
+a Diffusion Model with a Bad Version
+of Itself', arXiv:2406.02507v3 —
+Chapter 77.
+
+Paper 060 — Yang et al., 'Looped
+Transformers are Better at Learning
+Learning Algorithms', arXiv:2311.12424v3 —
+Chapter 78.
+
+Paper 061 — Shi et al., 'Trusting
+Your Evidence: Hallucinate Less with
+Context-aware Decoding',
+arXiv:2305.14739v1 — Chapter 79.
+
+Paper 062 — Sanchez et al., 'Stay on
+Topic with Classifier-Free
+Guidance', arXiv:2306.17806v1 —
+Chapter 80.
+
+Paper 063 — O'Brien & Lewis,
+'Contrastive Decoding Improves
+Reasoning in Large Language
+Models', arXiv:2309.09117v2 —
+Chapter 81.
+
+Paper 064 — Zhu et al., 'Beyond
+Parameters: Exploring Virtual
+Logic Depth for Scaling Laws',
+arXiv:2506.18233v3 — Chapter 82.
+
+Paper 065 — Gao et al., 'A
+framework for few-shot language
+model evaluation', Zenodo deposit
+v0.4.0 (DOI 10.5281/zenodo.10256836)
+— Chapter 83.
+
+Paper 066 — Liu, Xia, Wang &
+Zhang, 'Is your code generated by
+ChatGPT really correct? Rigorous
+evaluation of large language
+models for code generation',
+arXiv:2305.01210v3 — Chapter 84.
+
+Paper 067 — Xiang Lisa Li, Ari
+Holtzman, Daniel Fried, Percy
+Liang, Jason Eisner, Tatsunori
+Hashimoto, Luke Zettlemoyer &
+Mike Lewis, 'Contrastive Decoding:
+Open-ended Text Generation as
+Optimization', arXiv:2210.15097v2
+— Chapter 85.
+
+Paper 068 — Jonathan Ho & Tim
+Salimans, 'Classifier-Free Diffusion
+Guidance', arXiv:2207.12598v1
+— Chapter 86.
+
+Paper 069 — Ting Chen, Ruixiang
+Zhang & Geoffrey Hinton, 'Analog
+Bits: Generating Discrete Data
+using Diffusion Models with
+Self-Conditioning',
+arXiv:2208.04202v2 — Chapter 87.
+
+Paper 070 — Chen et al.,
+'Evaluating Large Language Models
+Trained on Code', arXiv:2107.03374v2
+— Chapter 88.
+
+Paper 071 — Austin et al.,
+'Program Synthesis with Large
+Language Models', arXiv:2108.07732v1
+— Chapter 89.
+
+Paper 072 — Cobbe et al.,
+'Training Verifiers to Solve
+Math Word Problems',
+arXiv:2110.14168v2 — Chapter 90.
+
+Paper 073 — Hendrycks et al.,
+'Measuring Massive Multitask
+Language Understanding',
+arXiv:2009.03300v3 — Chapter 91.
+
+Paper 074 — Bisk et al., 'PIQA:
+Reasoning about Physical
+Commonsense in Natural Language',
+arXiv:1911.11641v1 — Chapter 92.
+
+Paper 075 — Sakaguchi et al., 'WinoGrande:
+An Adversarial Winograd Schema Challenge at Scale',
+arXiv:1907.10641v2 — Chapter 93.
+
+Paper 076 — Dehghani et al., 'Universal
+Transformers', arXiv:1807.03819v3 — Chapter 94.
+
+Paper 077 — Zellers et al., 'HellaSwag:
+Can a Machine Really Finish Your Sentence?',
+arXiv:1905.07830v1 — Chapter 95.
+
+Paper 078 — Clark et al., 'Think you have
+Solved Question Answering? Try ARC, the
+AI2 Reasoning Challenge',
+arXiv:1803.05457v1 — Chapter 96.
+
+Paper 079 — Prairie, Novack,
+Berg-Kirkpatrick & Fu, 'Parcae:
+Scaling Laws For Stable Looped
+Language Models',
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.Paper 089 — W. Casselman, H. Hecht and D. Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190 — Chapter 107.Paper 090 — H. Hecht and J. L. Taylor, 'A remark on Casselman's comparison theorem', in Geometry and Representation Theory of Real and p-adic Groups (Cordoba, 1995), Progr. Math., vol. 158, Birkhauser, Boston, MA, 1998, pp. 139-146 — Chapter 108.Paper 091 — Nolan R. Wallach, 'Real Reductive Groups II', Pure and Applied Mathematics, vol. 132-II, Academic Press, Boston, MA, 1992 — Chapter 109.Paper 092 — Lawrence J. Corwin and Frederick P. Greenleaf, 'Representations of Nilpotent Lie Groups and Their Applications. Part I: Basic Theory and Examples', Cambridge Studies in Advanced Mathematics, vol. 18, Cambridge University Press, Cambridge, 1990 — Chapter 110.Paper 093 — W. Casselman, 'Canonical extensions of Harish-Chandra modules to representations of G', Canadian Journal of Mathematics, vol. 41, no. 3, 1989, pp. 385-438 — Chapter 111.Paper 094 — Nolan R. Wallach, 'Real Reductive Groups I', Pure and Applied Mathematics, vol. 132, Academic Press, 1988 — Chapter 112.Paper 095 — Henryk Hecht and Wilfried Schmid, 'Characters, asymptotics and n-homology of Harish-Chandra modules', Acta Mathematica 151 (1983), no. 1-2, 49-151 — Chapter 113.Paper 096 — J. T. Stafford and N. R. Wallach, 'The restriction of admissible modules to parabolic subalgebras', Transactions of the American Mathematical Society 272 (1982), no. 1, 333-350 — Chapter 114.Paper 097 — C. Nastasescu and F. Van Oystaeyen, 'Graded and Filtered Rings and Modules', Lecture Notes in Mathematics 758 (Springer, 1979) — Chapter 115.
+Paper 098 — W. Casselman and M. S. Osborne, 'The restriction of admissible representations to n', Mathematische Annalen 233 (1978), no. 3, 193-198 — Chapter 116.Paper 099 — A. Borel and J. Tits, 'Groupes réductifs', Publications Mathématiques de l'IHÉS 27 (1965), 55-151 — Chapter 117.Paper 100 — Kaidi Wu and Jun Yu, 'Canonical Bernstein-Zelevinsky Filtration and Casselman's Comparison Conjecture', arXiv:2606.12288 (2026) — Chapter 118.Paper 101 — Fei Pu, 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process', Bernoulli 31 (2025), no. 4, 2624-2648; arXiv:2311.11217 (2023) — Chapter 119.Paper 102 — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng, 'Continuous Latent Diffusion Language Model', arXiv:2605.06548 (2026) — Chapter 120.Paper 103 — Cogentic, 'Breaking
+the Square-Root Barrier for the
+Log-Rank Conjecture',
+cogentic_research_papers
+(google-research, 2026) —
+Chapter 121.Paper 104 — Venkatesa
+Chandrasekaran, 'An algebraic
+quantization of gravity from
+the null cone',
+arXiv:2611.34924 (2026) —
+Chapter 122.Paper 105 — Soyeong Oh,
+'Certifying a Sufficient Gaussian
+Dependence Regime for Learned
+Weighted FDR Control',
+arXiv:2611.33892v1 [math.ST] — the
+day's cron pick of the Thirst for
+Knowledge quest, sealed blind
+(thirst-quest commit 20718c0) and
+filed as Chapter 123, cluster O
+extended, on the full text held
+entire from arXiv's HTML (version
+v1, the only version; 46 pages).
+Ten concepts (1.2.1146-1.2.1155),
+no revision, four questions
+(Q478-Q481), two machines. The
+concept ledger reaches 1,155 — the
+1,160 line is NOT crossed; no
+restructuring pass falls due.Paper 106 — Cinna Davis and
+GPT-6.2 Astra, 'Solved Conjectures
+in Combinatorics and Number
+Theory' (the collection's own
+description), github.com/
+1337isnot1337/solved-conjectures
+(main at 2026-11-26) — a
+Will-directed ingestion, filed as
+Chapter 124, cluster BC founded,
+on the house's full audit of the
+collection held entire (AUDIT.md,
+34,921 bytes, and 180 per-result
+records). Thirty-seven concepts
+(1.2.1156-1.2.1192), no revision,
+four questions (Q482-Q485), two
+machines. The concept ledger
+reaches 1,192 — the 1,160 line is
+CROSSED at the fifth concept;
+Restructuring Pass #55 falls due.Paper 107 — Zuofeng Shang and
+Wenge Guo, 'A Dimension-Free
+Bound on the FDR of the
+Benjamini-Hochberg Procedure
+under Slowly Decaying Gaussian
+Correlations', arXiv:2611.32898v1
+— taken in 2026-11-28 as the
+Thirst's cron pick under the
+history fallback (the first
+application of Will's 2026-11-28
+rule; the 2026-11-25 scan's
+deferred would-be pick), filed as
+Chapter 125, cluster O extended.
+Nine concepts (1.2.1193-1.2.1201),
+no revision, three questions
+(Q486-Q488), one machine drawn
+[synthesis]. The concept ledger
+reaches 1,201 — the 1,200 line is
+CROSSED at the eighth concept;
+Restructuring Pass #56 falls due.Paper 109 — Arina Pambukyan and
+Hayk Nersisyan, 'Sliding-Window
+Detection of Hidden Regimes under
+Stochastic Switching',
+arXiv:2611.34905v1 — taken in
+2026-11-29 as the Thirst's cron
+pick under the history fallback
+(the second application of Will's
+2026-11-28 rule; the 2026-11-26
+scan's deferred shortlist paper),
+filed as Chapter 126, cluster O
+extended. Eleven concepts
+(1.2.1202-1.2.1212), no revision,
+three questions (Q489-Q491), two
+machines drawn as stated.Paper 111 — Do Ngoc Tuan and Dao Quang
+Hiep, 'Optimal recovery from moments
+and polynomial-time density estimation
+for Gaussian location mixtures',
+arXiv:2611.36890v1 — taken in
+2026-11-30 as the Thirst's cron pick
+from the live listings (Monday 30
+November 2026), filed as Chapter 127,
+cluster O extended. Seventeen concepts
+(1.2.1215-1.2.1231), no revision, four
+questions (Q492-Q495), three machines
+drawn as stated.

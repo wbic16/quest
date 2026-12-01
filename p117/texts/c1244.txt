@@ -1,0 +1,23 @@
+# 1.2.1244 — The one-null exact comparison: 5q/8 against 3q/4
+
+Proposition S6.1 of the paper's Appendix
+S6 (arXiv:2611.40273v1). With exactly one
+true null: if the alternatives are
+Gaussian mean shifts, the one-sided
+worst-case FDR is exactly (q/m)H_m for
+0 < q ≤ 1/2 — the harmonic value attained
+inside the Gaussian model. Two-sided with
+one Gaussian signal, the supremum D(q)
+satisfies 5q/8 − (1/2)Φ̄(t_{q/2} + 2t_q) ≤
+D(q) ≤ 5q/8, so D(q) ∼ 5q/8. Against it:
+with one two-sided Gaussian null and one
+unrestricted alternative (m = 2) the worst
+FDR is exactly 3q/4. The gap is the sign
+mechanism: conditional on the null's sign
+a Gaussian signal can favour one tail,
+while the opposite tail restricts its
+ability to follow the BH thresholds. Filed
+as the smallest case where 'alternatives
+arbitrary' (1.2.1235) and 'alternatives
+Gaussian' (1.2.1241) are priced apart to
+the constant.

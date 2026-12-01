@@ -1,0 +1,25 @@
+# 1.2.1234 — The global-null Gaussian Simes bound
+
+Corollary 2.2 of the paper
+(arXiv:2611.40273v1, §2.1). Under the
+global null, for centered jointly Gaussian
+statistics with standard normal marginals
+and two-sided p-values P_i = 2Φ̄(|Z_i|),
+the Simes rejection probability satisfies
+Pr{S(P) ≤ t} ≤ min(1, et), 0 < t < 1; for
+prespecified one-sided values the constant
+is 2e. A single boundary crossing at rank
+k forces M(et_k) ≥ 1/(et) by a deterministic
+comparison (2.4), and the maximal
+inequality (1.2.1233) prices the crossing.
+The factor e is the dilation constant:
+comparing at scale ct_k multiplies by
+(log c)/c, maximized at c = e — sharp for
+the smoothing step, as S7 shows; whether
+it is sharp for the Gaussian probability
+itself is the separate question filed at
+1.2.1243 and Q497. Filed beside Paper
+105's certification ground and Paper 107's
+decaying-correlation bound: there Simes
+control is assumed or class-bounded, here
+it is priced for every Gaussian Σ.
