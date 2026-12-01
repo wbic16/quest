@@ -168,3 +168,44 @@ still has not landed at
 resumes the same way when it does — the PDF fetched
 through the live browser, then the pipeline in the RESUME
 POINT above, re-staged against the then-live book.
+
+---
+
+# Re-slot note — 2026-12-01 (Paper 113, p117)
+
+Paper 113 (Wei, "Uniform FDR consistency of the
+Benjamini-Hochberg procedure under Gaussian dependence",
+arXiv:2611.40273v1) filed on 2026-12-01 took the slot this
+ingestion held: concepts 1.2.1232–1.2.1246, questions
+Q496–Q498, author check #118, mastery entry 103 (record at
+~/workspace/thirst-quest/p117/distillation.md).
+
+Because the builder numbers chapters sequentially, filing
+Paper 113 at Chapter 129 required spending this ingestion's
+reserved chapter number in the book itself: **Chapter 128
+now carries a single reservation scroll** for this paper
+(128.1.1 — the slot held, nothing filed), and Paper 113
+stands at Chapter 129.
+
+This ingestion therefore re-slots, per the p113/p114/p116
+precedent:
+
+- **Paper 114 / Chapter 130** (was: Paper 112 / Chapter 128).
+- Concepts **from 1.2.1247** (was: from 1.2.1232).
+- Questions **from Q499** (was: from Q496).
+- Author check **#119** (was: #118).
+- Mastery entry **104** (was: 103).
+
+Registry at this re-slot, drawn from the live book after
+Paper 113: 2,727 entries (True 696 [454 stipulated / 242
+verified], False 2, Unknown 2,022 [1,831 attributed / 99
+open / 90 synthesis / 2 estimate], Fiction 7); live
+research.phext sha256
+9d24cdc8215b43a08f77231c245b4f717d36c5a3f861b8ba435cd6bd1962ed21.
+(Verify first-hand at resume, do not trust this note's
+figures.) The fetch block itself is unchanged: the PDF
+still has not landed at
+~/workspace/thirst-quest/p112/paper.pdf, and the leg
+resumes the same way when it does — the PDF fetched
+through the live browser, then the pipeline in the RESUME
+POINT above, re-staged against the then-live book.
