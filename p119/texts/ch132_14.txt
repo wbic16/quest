@@ -1,0 +1,40 @@
+# 132.1.4 — Caveats, Paper 116
+
+COMPUTER-ASSISTED STEPS. The proofs use
+computer calculations only for conditions
+(A1) and (A2) for the two words, in Lemmas
+3.1 and 6.1 (Section 8): GAP 4.16.1,
+identifying the groups by its small-groups
+library, repeated independently in Python;
+the ancillary files (certificate_Gamma.g,
+certificate_G1.g, certificates.py) carry the
+computations and each runs in under a
+second. The house check at 132.1.3
+recomputes the paper's arithmetic by
+hand-script; it does not re-run the GAP
+certificates, and the filing's True standing
+covers the recomputations only.
+
+THE SEARCH'S LIMITS, AS STATED. The search
+of Remark 7.1 is bounded (groups of order at
+most 300, words of length at most 17, ten
+minutes per group), and the paper states
+plainly that its negative results do not
+show that further examples do not exist. The
+filing records the search as the paper
+states it (1.2.1274), limits included.
+
+THE UNDECIDED CASE. For G_1 the paper proves
+the construction and the relation gap and
+states it does not know which case of the
+alternative holds (Theorem 6.2); the filing
+files the undecidedness as the finding
+(1.2.1273), not as a leaning.
+
+PRIOR COUNTEREXAMPLES. Earlier
+counterexamples to the D(2) problem stand in
+the paper's references ([21], and [1]'s
+relation-gap presentations); the paper's
+claim is minimality and the covers family,
+not first existence, and the delta is filed
+on those terms.

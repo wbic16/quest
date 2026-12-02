@@ -1,0 +1,99 @@
+{
+ "paper": "116",
+ "sample": "post-sample (sample closed 12/12 at Paper 036, verdict FALSE)",
+ "stratum": "cron \u2014 listings pick",
+ "cluster_filed": "E extended",
+ "concepts_before": 1260,
+ "registry_before": 2750,
+ "registry_after": 2774,
+ "sealed": {
+  "ni": 0.0087,
+  "ni_interval_80": [
+   0.0055,
+   0.0118
+  ],
+  "new": 11,
+  "new_interval_80": [
+   7,
+   15
+  ],
+  "revised": 0,
+  "axis_prob": 0.06,
+  "links_internal": 7,
+  "links_cross": 4,
+  "questions_opened": 3
+ },
+ "headline": {
+  "actual_new": 14,
+  "actual_ni": 0.011,
+  "ni_abs_error": 0.0023,
+  "ni_interval_covered": true,
+  "new_signed_error": 3,
+  "new_abs_error": 3,
+  "new_interval_covered": true,
+  "revised_hit": true,
+  "axis_brier": 0.0036,
+  "links_in_error": 4,
+  "links_cross_error": 1
+ },
+ "sensitivity_coarser": {
+  "actual_new": 11,
+  "actual_ni": 0.0087,
+  "ni_abs_error": 0.0,
+  "ni_interval_covered": true,
+  "new_signed_error": 0,
+  "new_abs_error": 0,
+  "new_interval_covered": true,
+  "revised_hit": true,
+  "axis_brier": 0.0036,
+  "links_note": "links not recomputed for the alternative filing; not scored"
+ },
+ "questions": {
+  "pred_opened": 3,
+  "actual_opened": 3,
+  "actual_closed": 0
+ },
+ "nulls": {
+  "N1": {
+   "ni": 0.05,
+   "ni_abs_error": 0.039,
+   "new": 66.32,
+   "new_abs_error": 52.32,
+   "axis_p": 0.05,
+   "axis_brier": 0.0025
+  },
+  "N2": {
+   "ni": 0.04,
+   "ni_abs_error": 0.0291,
+   "new": 12.53,
+   "new_abs_error": 1.47,
+   "axis_p": 0.037,
+   "axis_brier": 0.0014,
+   "basis": "protocol seeds (NI 0.064, count 9.8) updated with the prospective sample's scored actuals (020-036), as in score_p036.py"
+  },
+  "N3": {
+   "ni": 0.0691,
+   "ni_abs_error": 0.0582,
+   "new": 6.0,
+   "new_abs_error": 8.0,
+   "axis_p": 0.0,
+   "axis_brier": 0.0,
+   "basis": "same-cluster (E) past mean over the paired log (n=1: Paper 008 only)"
+  }
+ },
+ "oracle": {
+  "pred_percent": 62,
+  "actual": "hold at the standing ~62% (range 55-70), revised binning-reliability measure",
+  "note": "ledger bookkeeping only \u2014 not evidence, enters no score"
+ },
+ "where_the_estimate_was_wrong": [
+  "Concept count: foretold 11 [7,15], came 14 \u2014 a count miss of +3, INSIDE the sealed interval this time, and the NI followed it in: actual 0.0110 against the sealed 0.0087 [0.0055, 0.0118], |NI error| 0.0023, interval covered. The skim priced the abstract's named objects (the complex, its group, the covers, the alternative); the filing counted the paper's spent joints at the grain rule \u2014 minimality as its own theorem-part, the relation gap as its own concept, the local-systems blindness (Proposition 5.4) and the persistence results (Section 5) as concepts the abstract compresses into single clauses, and the search (Remark 7.1) standing alone. The direction of the miss is the standing one (the filing out-counts the skim), but the wider interval the seal carried for a far-from-centre paper absorbed it.",
+  "Links: internal foretold 7, came 11 \u2014 the chain among the new concepts is denser than the skim read (the scheme binds Gamma, the gap, G_1 and the search; Howie binds the complex, the covers and persistence). Cross-cluster foretold 4, came 5 (cluster E's held ground: 1.2.39 aspherical, the Paper 005 and Paper 008 chapters, and the held CW/homology machinery).",
+  "Questions: foretold 3, came 3 exact \u2014 the paper's own closing questions (the undecided G_1, the further triples, the coverings with torsion) stand as plainly in Section 7 as the skim read them in the abstract's last sentences.",
+  "What stood: revisions foretold 0, came 0 (the seventh phantom-shape pricing in a row to land); axis NO at Brier 0.0036 on the sealed 0.06 \u2014 the seal's residual priced exactly the nuance the filing found (the D(2) problem itself had no held scroll, verified by census, while its field is held as cluster E); the Oracle hold as foretold (ledger bookkeeping only). The coarser sensitivity filing (11 new, NI 0.0087) lands on the sealed point estimate itself \u2014 the skim's count was the coarser grain's count, as in the three filings before."
+ ],
+ "rolling10_ni_error": {
+  "before": 0.0051,
+  "after": 0.0044
+ }
+}

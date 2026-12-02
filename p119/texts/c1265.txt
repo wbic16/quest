@@ -1,0 +1,20 @@
+# 1.2.1265 — the group Gamma — HNN extension of GL(2,3)
+
+The group the construction produces from
+(sigma_Gamma, k, n) = (u^2 h u^-1 h^-1 u^-1
+h u^2 h^-2 u^-1 h^-1 u^-1 h, 3, 2): the HNN
+extension of GL(2,3) — order (9-1)(9-3) = 48
+— whose stable letter t conjugates the
+central involution z = -I to the reflection
+x = diag(1,-1). Gamma is isomorphic to <h,t
+| S_Gamma, h^6>, where S_Gamma =
+sigma_Gamma(h, t h^3 t^-1) is a word of
+length 43 after free reduction (Lemma 3.1,
+Theorem 3.4). Gamma is virtually free, has
+torsion, is the normal closure of t, has H_1
+= Z, and rational Euler characteristic
+chi(Gamma) = 1/48 - 1/2 = -23/48, computed
+from its graph-of-groups form (one vertex
+group of order 48, one edge group of order
+2). It is the fundamental group of the
+six-cell complex (1.2.1262).

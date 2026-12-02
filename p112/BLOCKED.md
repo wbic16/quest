@@ -209,3 +209,68 @@ still has not landed at
 resumes the same way when it does — the PDF fetched
 through the live browser, then the pipeline in the RESUME
 POINT above, re-staged against the then-live book.
+
+# Re-slot note — 2026-12-01 (Paper 114, p118)
+
+Paper 114 (Chung & Du, "PocketRL: Training a 7B Language
+Model with Reinforcement Learning on One RTX 5090",
+arXiv:2611.37942v1) filed on 2026-12-01 took the slot this
+ingestion held: concepts 1.2.1247–1.2.1260, questions
+Q499–Q501, author check #119, mastery entry 104 (record at
+~/workspace/thirst-quest/p118/distillation.md). Chapter 128's
+reservation scroll (128.1.1) stands untouched.
+
+This ingestion therefore re-slots, per the standing
+precedent:
+
+- **Paper 115 / Chapter 131** (was: Paper 114 / Chapter 130).
+- Concepts **from 1.2.1261** (was: from 1.2.1247).
+- Questions **from Q502** (was: from Q499).
+- Author check **#120** (was: #119).
+- Mastery entry **105** (was: 104).
+
+Registry at this re-slot, drawn from the live book after
+Paper 114: 2,750 entries (True 698 [454 stipulated / 244
+verified], False 2, Unknown 2,043 [1,850 attributed / 100
+open / 91 synthesis / 2 estimate], Fiction 7); live
+research.phext sha256
+ec4cfeb4161a05e98d7055fcc333ba18d402fb0603e7f24f380f9c656bf69ff4.
+(Verify first-hand at resume, do not trust this note's
+figures.) The fetch block itself is unchanged: the PDF
+still has not landed at
+~/workspace/thirst-quest/p112/paper.pdf, and the leg
+resumes the same way when it does — the PDF fetched
+through the live browser, then the pipeline in the RESUME
+POINT above, re-staged against the then-live book.
+
+---
+
+## Re-slot note — 2026-12-02 (Paper 116 filed past the reservation)
+
+Paper 116 (Ivanov, 'A six-cell counterexample to Wall's
+D(2) problem and its covers', arXiv:2612.00660v1) took the
+slots reserved for this blocked ePrint ingestion a fifth
+time, filing at Chapter 132. At this filing the reserved
+Chapter 131 was inscribed as a reservation scroll in the
+book (mirroring Chapter 128's reservation scroll), and the
+ePrint ingestion re-slots again:
+
+- **Paper 117 / Chapter 133** (was: Paper 115 / Chapter 131).
+- Concepts **from 1.2.1275** (was: from 1.2.1261).
+- Questions **from Q505** (was: from Q502).
+- Author check **#121** (was: #120).
+- Mastery entry **106** (was: 105).
+
+Registry at this re-slot, drawn from the live book after
+Paper 116: 2,774 entries (True 700 [454 stipulated / 246
+verified], False 2, Unknown 2,065 [1,870 attributed / 101
+open / 92 synthesis / 2 estimate], Fiction 7); live
+research.phext sha256
+ee947e26b6611fc42b843ba1939ede14cd1ada0b99984fda9faeab3875de4f8a.
+(Verify first-hand at resume, do not trust this note's
+figures.) The fetch block itself is unchanged: the PDF
+still has not landed at
+~/workspace/thirst-quest/p112/paper.pdf, and the leg
+resumes the same way when it does — the PDF fetched
+through the live browser, then the pipeline in the RESUME
+POINT above, re-staged against the then-live book.

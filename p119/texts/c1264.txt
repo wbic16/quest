@@ -1,0 +1,21 @@
+# 1.2.1264 — the construction scheme (A1)-(A3) and Theorem B
+
+The paper's general construction. From a
+word sigma(h,u) and integers k >= 1, n >= 2,
+put m = kn, B = <h,u | sigma>, A = <h,u |
+sigma, u^n>, C = ker(B -> A). Assume (A1) A
+is finite and h has order m in A; (A2) h^m
+lies in the commutator subgroup [C,C]; (A3)
+the exponent sum of h in sigma is +-1. (A1)
+is checkable by coset enumeration, (A2) by
+computing a presentation of the finite-index
+subgroup C, (A3) is read off. Then, with x
+and y the images of u and h^k in A, the HNN
+extension G = <A, t | t y t^-1 = x> is
+isomorphic to <h,t | S, h^m>, where S =
+sigma(h, t h^k t^-1); the one-relator group
+<h,t | S> is torsion-free and locally
+indicable with aspherical presentation
+complex; G is the quotient of that group by
+the perfect normal closure of h^m; H_1(G) is
+Z and H_2(G) is 0 (Theorem 2.2 / Theorem B).

@@ -1,0 +1,46 @@
+# 132.1.3 — House check, Paper 116 (recomputations)
+
+House check (charter practice; hand_check.py
+in the pass directory; p119.check harness):
+the checkable arithmetic of the paper,
+recomputed from the held text. 21/21 PASS.
+
+The cell census: 1 + 2 + 2 + 1 = 6 cells, as
+Theorem A states. The Euler characteristic
+from the census: 1 - 2 + 2 - 1 = 0,
+consistent with the integral homology of a
+circle. Attaching one 2-cell raises it to 1,
+consistent with the stated contractible
+complex. The degree-48 cyclic covering has 6
+x 48 = 288 cells, as the 6d formula states.
+
+The group orders: |GL(2,3)| = (3^2 - 1)(3^2
+- 3) = 48, as stated; |SL(2,3)| = 24. The
+rational Euler characteristic: chi(Gamma) =
+1/48 - 1/2 = -23/48, as Theorem 4.5's proof
+states, and chi(Gamma(48)) = -23, an
+integer, as a degree-48 covering requires.
+
+The wedge numbers: Theorem 4.3's formulas at
+|A| = 48, n = 2, d = 48 give the free rank 1
++ 48/2 - 48/48 = 24 and the sphere count
+(48/2 - 1) x 48/48 = 23 — the printed wedge
+of 24 circles and 23 two-spheres.
+Consistency: the wedge's Euler
+characteristic 1 - 24 + 23 = 0 equals 48 x
+chi(X) = 0, as a covering's must; the pi_2
+free rank (|A|/n - 1)d/|A| = 23 equals the
+sphere count, as a wedge's must.
+
+The scheme's arithmetic: m = kn gives 3 x 2
+= 6 for Gamma (the relator h^6) and 5 x 2 =
+10 for G_1 (the relator h^10), as printed.
+The word sigma_Gamma as printed has length
+15 (matching the search's reported word
+length), h-exponent sum -1 (condition (A3),
++-1 as required) and u-exponent sum 0;
+substituting t h^3 t^-1 for u gives length
+47 before free reduction, consistent with
+the printed 43 after reduction, since
+reduction only shrinks. The second group's
+order stands as printed: |A_1| = 240.

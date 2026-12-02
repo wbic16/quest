@@ -1,0 +1,116 @@
+# 132.1.2 — Formal core, Paper 116
+
+THE COMPLEX (Theorem A). X has one 0-cell,
+two 1-cells, two 2-cells and one 3-cell. It
+has the integral homology of a circle,
+satisfies Wall's condition D(2), and is not
+homotopy equivalent to any 2-complex, finite
+or infinite. Attaching one 2-cell (along the
+loop representing t) gives a contractible
+complex. No 2-complex with fundamental group
+pi_1 X has trivial second homology (Theorem
+A(b), via Howie). Minimality (Theorem A(c)):
+every finite D(2) complex with at most five
+cells is homotopy equivalent to a finite
+2-complex.
+
+THE GROUP. Gamma = <GL(2,3), t | t z t^-1 =
+x>, the HNN extension of GL(2,3) (order 48)
+whose stable letter conjugates the central
+involution z = -I to the reflection x =
+diag(1,-1). With sigma_Gamma(h,u) = u^2 h
+u^-1 h^-1 u^-1 h u^2 h^-2 u^-1 h^-1 u^-1 h
+(length 15) and S_Gamma = sigma_Gamma(h, t
+h^3 t^-1) (length 43 after free reduction),
+Gamma is isomorphic to <h,t | S_Gamma, h^6>;
+the one-relator group <h,t | S_Gamma> is
+torsion-free with aspherical presentation
+complex, and the normal closure of h^6 in it
+is perfect. X is the plus construction of
+that presentation complex with respect to
+the normal closure (Theorem B(d)).
+
+THE SCHEME (Theorem B). Given a word
+sigma(h,u), integers k >= 1, n >= 2, m = kn,
+B = <h,u | sigma>, A = <h,u | sigma, u^n>, C
+= ker(B -> A): under (A1) A finite with h of
+order m in A, (A2) h^m in [C,C], (A3) the
+h-exponent sum of sigma is +-1, the HNN
+extension G = <A, t | t y t^-1 = x>
+satisfies G isomorphic to <h,t | S, h^m>
+isomorphic to G-hat / P with P perfect;
+G-hat is torsion-free and locally indicable
+with aspherical presentation complex; G is
+virtually free with torsion, the normal
+closure of t, H_1(G) = Z, H_2(G) = 0; the
+relation module of <h,t | S, h^m> is cyclic
+and G is not a one-relator group — a
+relation gap; and X, built by attaching a
+3-cell, is the plus construction of Y-hat
+with respect to P.
+
+THE OBSTRUCTION (Theorems 3.2, 3.4). Howie:
+in the fundamental group of an
+almost-acyclic 2-complex, every element of
+finite order lies in a finitely generated
+perfect subgroup (in the form of Theorem
+3.2). Gamma has torsion (the involution z)
+and no nontrivial finitely generated perfect
+subgroups, because GL(2,3) is soluble and
+the HNN edge groups have order two (Lemma
+3.3). Hence no 2-complex K, finite or
+infinite, has pi_1 K isomorphic to Gamma
+with H_2(K) = 0. Proposition 3.7 extends the
+obstruction to every soluble A with n a
+prime power.
+
+THE COVERS (Section 4). The cyclic covering
+X(d) has 6d cells, satisfies D(2), has the
+homology of a circle, and is not homotopy
+equivalent to a 2-complex, for every d >= 1;
+the groups Gamma(d) are pairwise
+non-isomorphic, with rational Euler
+characteristic chi(Gamma(d)) = -23d/48 from
+chi(Gamma) = 1/48 - 1/2. X(infinity) is
+acyclic, satisfies D(2), and is not a
+2-complex. Against this: for a torsion-free
+subgroup H of index d in G, H is free of
+rank 1 + d/n - d/|A| and X_H is a wedge of
+that many circles and (|A|/n - 1)d/|A|
+two-spheres (Theorem 4.3). For Gamma at d =
+48: a wedge of 24 circles and 23 two-spheres
+— while the cyclic covering of the same
+degree 48 is not a 2-complex at all
+(Theorems 4.5, A(e)).
+
+THE BLIND CRITERION (Proposition 5.4). For
+every subgroup H of finite index in Gamma,
+every field F and every finite-dimensional
+FH-module V, dim H_1(H;V) >= dim H_0(H;V).
+So the local-systems criterion of reference
+[21], which the earlier counterexamples
+spent, gives no obstruction for this group,
+for local systems of any finite rank, on all
+finite coverings.
+
+PERSISTENCE (Section 5). Lemma 5.1: a group
+having Gamma as a retract is not the
+fundamental group of an almost-acyclic
+2-complex. Theorem 5.2: for any aspherical
+2-complex Y, X_Gamma wedge Y satisfies D(2),
+has fundamental group Gamma * pi_1 Y, and is
+not homotopy equivalent to a 2-complex;
+Corollary 5.3 draws the families (the
+X_{Gamma,n}, the cyclic coverings at d >= 2,
+the wedges with circles), pairwise
+non-homotopy-equivalent.
+
+THE SECOND GROUP (Theorem C, Section 6).
+With sigma_1 of length 17, k = 5, n = 2: A
+is isomorphic to A_1, a group of order 240,
+G_1 is isomorphic to <h,t | S_1, h^10> with
+S_1 of length 63, and all of Theorem 2.2
+holds — but Howie's theorem gives no
+obstruction for G_1, and exactly one of the
+alternative's two cases holds, unknown
+which.

@@ -1,0 +1,27 @@
+Paper 116's machines (Chapter 132): two
+machines drawn as stated. The construction
+machine — states: DATA CHOSEN (a word sigma
+and integers k, n fixed; m = kn), CONDITIONS
+TESTED ((A1) by coset enumeration in the
+finite group A; (A2) by a presentation of
+the finite-index kernel C; (A3) read off the
+word), GROUP FORMED (the HNN extension G of
+A; the one-relator group above it
+torsion-free with aspherical presentation
+complex), PERFECT KERNEL KILLED (quotient by
+the perfect normal closure P; the 3-cell
+attached — the plus construction, yielding
+X) — its gap: the machine's output is a D(2)
+counterexample only when Howie's obstruction
+can see the group, which for the second
+product G_1 it cannot (132.1.4). The search
+machine of Remark 7.1 — states: CENSUS RUN
+(finite groups A with A^ab cyclic and H_2(A)
+= 0, of order at most 300), CANDIDATES
+TESTED (words sigma of length at most 17
+against (A1) and (A2) in GAP, ten minutes
+per group), PRODUCTS KEPT (two of five
+candidate groups yielded words) — its gap:
+the census is bounded by time and word
+length, and the paper states its negatives
+prove nothing.

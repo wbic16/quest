@@ -1,0 +1,23 @@
+# 1.2.1274 — the search of Remark 7.1
+
+How the two groups were found, as the paper
+states it: a GAP search over HNN extensions.
+For a finite group A with A^ab = Z/n and
+H_2(A) = 0 — both necessary, by Lemma 2.1(c)
+and the HNN Mayer-Vietoris sequence — run
+over elements h, x generating A with x of
+order n and h of order kn, and over words
+sigma with sigma(h,x) = 1 and exponent sums
+(+-1, 0), testing (A1) and (A2) in GAP. Run
+over all groups of order at most 300 with
+A^ab = Z/2 and H_2(A) = 0, words of length
+at most 17, ten minutes per group: five
+groups admit suitable h and x, and suitable
+words were found for exactly two — GL(2,3),
+with word length 15, and A_1 of Section 6,
+with word length 17. For a few small groups
+with A^ab cyclic of order 3, 4, 5, 7 or 9,
+words up to length 16 found nothing. The
+paper states the search is limited by time
+and its negative results do not show that
+further examples do not exist.

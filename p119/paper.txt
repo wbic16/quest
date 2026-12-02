@@ -1,0 +1,17227 @@
+A six-cell counterexample to Wall’s 𝐷(2) problemand its covers
+Skip to main content
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Contents
+Reading mode
+Colour theme
+Abstract.
+1
+Introduction
+2
+One-relator groups modulo perfect subgroups
+3
+The group
+Γ
+\Gamma
+4
+The module
+π
+2
+​
+(
+X
+)
+\pi_{2}(X)
+and coverings
+5
+Further examples, and local systems
+6
+The group
+G
+1
+G_{1}
+7
+Questions and a search
+8
+Computations
+References
+License: arXiv.org perpetual non-exclusive license
+arXiv:2612.00660v1 [math.AT] 01 Dec 2026
+A six-cell counterexample to Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem
+and its covers
+S. V. Ivanov
+Address:
+Department of Mathematics, University of Illinois, Urbana, IL 61801, U.S.A.
+Email address:
+ivanov@illinois.edu
+Abstract.
+We construct a CW complex
+X
+X
+with six cells that has the integral homology of a circle, satisfies Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+, and is not homotopy equivalent to any
+2
+2
+-complex, finite or infinite. Attaching one
+2
+2
+-cell to
+X
+X
+gives a contractible complex. The cyclic coverings of
+X
+X
+of finite degree have the integral homology of a circle and pairwise non-isomorphic fundamental groups, and each is a counterexample to Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem. In degree
+48
+48
+, however, another covering of
+X
+X
+is homotopy equivalent to a wedge of
+24
+24
+circles and
+23
+23
+two-spheres. No counterexample to Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem has fewer than six cells. The fundamental group of
+X
+X
+is an HNN extension of
+G
+​
+L
+​
+(
+2
+,
+3
+)
+GL(2,3)
+, and
+X
+X
+is the plus construction of the presentation complex of a torsion-free one-relator group with respect to a perfect normal subgroup. The proof uses a theorem of Howie on almost-acyclic
+2
+2
+-complexes to show that no
+2
+2
+-complex with this fundamental group has trivial second homology. The criterion with local systems that was used for the earlier counterexamples gives no obstruction for this group, for local systems of any finite rank and on all finite coverings. The obstruction of Howie’s theorem persists for amalgams of copies of this group and for the wedge of
+X
+X
+with any aspherical
+2
+2
+-complex. The construction is general, and for other groups it gives an alternative between a finite counterexample to Whitehead’s asphericity question and a six-cell counterexample to the
+D
+⁡
+(
+2
+)
+D(2)
+problem. For a second group, an HNN extension
+G
+1
+G_{1}
+of a group of order
+240
+240
+, Howie’s theorem gives no obstruction, and we do not know which case of the alternative holds.
+Key words and phrases:
+Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem, Whitehead asphericity question, homotopy type of
+2
+2
+-complexes, plus construction, one-relator group, HNN extension, almost-acyclic
+2
+2
+-complex, relation module, cyclic covering, rational Euler characteristic
+2020 Mathematics Subject Classification
+Primary 55P15, 57M07; Secondary 20C07, 20E06, 20E08, 20F05, 20J05, 57K20, 57M10
+1.
+Introduction
+A
+2
+2
+-complex
+is a connected CW complex of dimension at most two, finite or infinite. A connected CW complex
+W
+W
+of arbitrary dimension satisfies Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+if its universal covering
+W
+~
+\widetilde{W}
+has
+H
+i
+​
+(
+W
+~
+)
+=
+0
+H_{i}(\widetilde{W})=0
+for
+i
+≥
+3
+i\geq 3
+and
+H
+3
+​
+(
+W
+,
+M
+)
+=
+0
+H^{3}(W;M)=0
+for every
+ℤ
+​
+π
+1
+​
+W
+\mathbb{Z}\pi_{1}W
+-module
+M
+M
+[
+23
+]
+. Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem asks whether every finite complex that satisfies
+D
+⁡
+(
+2
+)
+D(2)
+is homotopy equivalent to a finite
+2
+2
+-complex
+[
+23
+,
+14
+]
+. Counterexamples were announced recently in
+[
+21
+]
+. Bartholdi, Bridson, Mikhailov and Nicholson gave a complex with six cells that is a counterexample conditionally on a result of
+[
+21
+]
+, and they noted that a counterexample has at least six cells
+[
+1
+]
+. In this paper we construct a counterexample with six cells by a different method, and we study its coverings. The proof does not depend on
+[
+21
+]
+, and the obstruction is of a different kind.
+For a connected CW complex
+X
+X
+with
+H
+1
+​
+(
+X
+)
+≅
+ℤ
+H_{1}(X)\cong\mathbb{Z}
+and for
+d
+≥
+1
+d\geq 1
+, we write
+X
+⁡
+(
+d
+)
+X(d)
+for the connected regular covering of
+X
+X
+that corresponds to the kernel of the homomorphism
+π
+1
+​
+X
+→
+H
+1
+​
+(
+X
+)
+≅
+ℤ
+→
+ℤ
+/
+d
+\pi_{1}X\to H_{1}(X)\cong\mathbb{Z}\to\mathbb{Z}/d
+, and
+X
+⁡
+(
+∞
+)
+X(\infty)
+for the covering that corresponds to the kernel of
+π
+1
+​
+X
+→
+H
+1
+​
+(
+X
+)
+\pi_{1}X\to H_{1}(X)
+. So
+X
+⁡
+(
+d
+)
+X(d)
+is the cyclic covering of degree
+d
+d
+, and
+X
+⁡
+(
+∞
+)
+X(\infty)
+is the infinite cyclic covering.
+Theorem A
+(Propositions
+2.7
+and
+4.4
+, Theorems
+3.4
+,
+4.3
+and
+4.5
+)
+.
+There is a connected CW complex
+X
+X
+with one
+0
+0
+-cell, two
+1
+1
+-cells, two
+2
+2
+-cells and one
+3
+3
+-cell that has the following properties.
+(a)
+The complex
+X
+X
+satisfies Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+and has the integral homology of a circle. Attaching one
+2
+2
+-cell to
+X
+X
+gives a contractible complex.
+(b)
+The complex
+X
+X
+is not homotopy equivalent to a
+2
+2
+-complex, finite or infinite. Moreover, no
+2
+2
+-complex whose fundamental group is isomorphic to
+π
+1
+​
+X
+\pi_{1}X
+has trivial second homology.
+(c)
+Every finite connected CW complex that satisfies
+D
+⁡
+(
+2
+)
+D(2)
+and has at most five cells is homotopy equivalent to a finite
+2
+2
+-complex.
+(d)
+For every
+d
+≥
+1
+d\geq 1
+, the cyclic covering
+X
+⁡
+(
+d
+)
+X(d)
+, which has
+6
+​
+d
+6d
+cells, satisfies
+D
+⁡
+(
+2
+)
+D(2)
+, has the integral homology of a circle, and is not homotopy equivalent to a
+2
+2
+-complex. The groups
+π
+1
+​
+X
+​
+(
+d
+)
+\pi_{1}X(d)
+,
+d
+≥
+1
+d\geq 1
+, are pairwise non-isomorphic, so the complexes
+X
+⁡
+(
+d
+)
+X(d)
+are pairwise not homotopy equivalent. The infinite cyclic covering
+X
+⁡
+(
+∞
+)
+X(\infty)
+is acyclic, satisfies
+D
+⁡
+(
+2
+)
+D(2)
+, and is not homotopy equivalent to a
+2
+2
+-complex.
+(e)
+Every finite covering of
+X
+X
+whose fundamental group is torsion-free is homotopy equivalent to a finite wedge of circles and
+2
+2
+-spheres. In particular,
+X
+X
+has two connected coverings of degree
+48
+48
+with opposite properties: the covering
+X
+⁡
+(
+48
+)
+X(48)
+is not homotopy equivalent to a
+2
+2
+-complex, and another covering is homotopy equivalent to a wedge of
+24
+24
+circles and
+23
+23
+spheres of dimension two.
+The complex
+X
+X
+is explicit. Let
+Γ
+=
+⟨
+G
+L
+(
+2
+,
+3
+)
+,
+t
+∣
+t
+z
+t
+−
+1
+=
+x
+⟩
+,
+z
+=
+−
+I
+,
+x
+=
+(
+1
+0
+0
+−
+1
+)
+,
+\Gamma=\langle GL(2,3),t\mid tzt^{-1}=x\rangle,\qquad z=-I,\quad x=\bigl(\begin{smallmatrix}1&0\\
+0&-1\end{smallmatrix}\bigr),
+be the HNN extension of
+G
+​
+L
+​
+(
+2
+,
+3
+)
+GL(2,3)
+with stable letter
+t
+t
+that conjugates the central involution
+z
+z
+to the reflection
+x
+x
+. This group has a free subgroup of finite index, it has torsion, it is the normal closure of
+t
+t
+, and
+H
+1
+​
+(
+Γ
+)
+≅
+ℤ
+H_{1}(\Gamma)\cong\mathbb{Z}
+. Let
+h
+h
+and
+u
+u
+be two letters, let
+σ
+Γ
+​
+(
+h
+,
+u
+)
+\sigma_{\Gamma}(h,u)
+be the following word in
+h
+h
+and
+u
+u
+, and let
+S
+Γ
+S_{\Gamma}
+be the word in
+h
+h
+and
+t
+t
+obtained from it by substituting
+t
+​
+h
+3
+​
+t
+−
+1
+th^{3}t^{-1}
+for
+u
+u
+:
+σ
+Γ
+​
+(
+h
+,
+u
+)
+:=
+u
+2
+​
+h
+​
+u
+−
+1
+​
+h
+−
+1
+​
+u
+−
+1
+​
+h
+​
+u
+2
+​
+h
+−
+2
+​
+u
+−
+1
+​
+h
+−
+1
+​
+u
+−
+1
+​
+h
+,
+S
+Γ
+:=
+σ
+Γ
+​
+(
+h
+,
+t
+​
+h
+3
+​
+t
+−
+1
+)
+,
+\sigma_{\Gamma}(h,u):=u^{2}hu^{-1}h^{-1}u^{-1}hu^{2}h^{-2}u^{-1}h^{-1}u^{-1}h,\qquad S_{\Gamma}:=\sigma_{\Gamma}(h,\,th^{3}t^{-1}),
+so that, after free reduction,
+S
+Γ
+S_{\Gamma}
+is a word of length
+43
+43
+in
+h
+h
+and
+t
+t
+; it is written out in Section
+3
+. Then
+Γ
+≅
+⟨
+h
+,
+t
+∣
+S
+Γ
+,
+h
+6
+⟩
+.
+\Gamma\cong\langle h,t\mid S_{\Gamma},\ h^{6}\rangle.
+The group
+⟨
+h
+,
+t
+∣
+S
+Γ
+⟩
+\langle h,t\mid S_{\Gamma}\rangle
+is a torsion-free one-relator group with an aspherical presentation complex, and the normal closure of
+h
+6
+h^{6}
+in this group is perfect. So the relation module of the presentation
+⟨
+h
+,
+t
+∣
+S
+Γ
+,
+h
+6
+⟩
+\langle h,t\mid S_{\Gamma},h^{6}\rangle
+is cyclic, generated by the image of
+S
+Γ
+S_{\Gamma}
+. The complex
+X
+=
+X
+Γ
+X=X_{\Gamma}
+of Theorem A is obtained from the presentation complex of
+⟨
+h
+,
+t
+∣
+S
+Γ
+,
+h
+6
+⟩
+\langle h,t\mid S_{\Gamma},h^{6}\rangle
+by attaching one
+3
+3
+-cell, and it is the plus construction of the presentation complex of
+⟨
+h
+,
+t
+∣
+S
+Γ
+⟩
+\langle h,t\mid S_{\Gamma}\rangle
+with respect to the normal closure of
+h
+6
+h^{6}
+; compare
+[
+19
+]
+. The
+2
+2
+-cell of Theorem A(a) is attached along a loop that represents
+t
+t
+. The second covering of degree
+48
+48
+in Theorem A(e) is the covering whose fundamental group is a free subgroup of index
+48
+48
+and rank
+24
+24
+of
+Γ
+\Gamma
+.
+The obstruction
+The proof of Theorem A(b) uses a theorem of Howie
+[
+10
+]
+: in the fundamental group of a
+2
+2
+-complex, finite or infinite, with trivial second homology and torsion-free first homology, every element of finite order lies in a finitely generated perfect subgroup. The group
+Γ
+\Gamma
+has torsion, and it has no nontrivial finitely generated perfect subgroups, because
+G
+​
+L
+​
+(
+2
+,
+3
+)
+GL(2,3)
+is soluble and the edge groups of the HNN extension have order two (Lemma
+3.3
+). Apart from this, the proof uses two standard computations with finitely presented groups: a coset enumeration, and the calculation of the abelianization of a subgroup of index
+48
+48
+in a one-relator group. Each takes less than a second.
+The obstruction of
+[
+21
+]
+, which is also used in
+[
+1
+]
+, needs a one-dimensional complex representation of the fundamental group that is nontrivial on an element of finite order. A group with abelianization
+ℤ
+\mathbb{Z}
+has no such representation. We show more in Proposition
+5.4
+: local systems of finite rank over arbitrary fields, on a finite
+2
+2
+-complex with fundamental group
+Γ
+\Gamma
+and Euler characteristic zero and on its finite coverings, cannot satisfy the hypotheses of a criterion of this kind. So such local systems do not distinguish
+Γ
+\Gamma
+from a group that has a presentation of deficiency one, and Howie’s theorem does.
+Whitehead’s question
+Whitehead asked in
+[
+24
+]
+whether every subcomplex of an aspherical
+2
+2
+-complex is aspherical. Howie showed in
+[
+12
+]
+that if the answer is negative, then there is a counterexample
+K
+⊂
+L
+K\subset L
+of one of two types. In type (a) the complex
+L
+L
+is finite and contractible, and
+K
+=
+L
+−
+e
+K=L-e
+for a
+2
+2
+-cell
+e
+e
+of
+L
+L
+. In type (b) the complex
+L
+L
+is the union of an infinite chain of finite non-aspherical subcomplexes with nullhomotopic inclusions.
+The complex
+X
+X
+of Theorem A is related to this question in the following way. Suppose that a
+2
+2
+-complex
+K
+K
+is homotopy equivalent to
+X
+X
+. Then, as for
+X
+X
+itself, attaching one
+2
+2
+-cell to
+K
+K
+gives a contractible
+2
+2
+-complex
+L
+L
+(Theorem
+2.2
+(e)), and
+K
+K
+is not aspherical, because its fundamental group
+Γ
+\Gamma
+has torsion. So a
+2
+2
+-dimensional model of
+X
+X
+would be a counterexample to Whitehead’s question, of type (a) if the model is finite, and Theorem A(b) says that
+X
+X
+has no such model. The construction of
+X
+X
+is general. For other groups it leads to an alternative, which we now describe, between Whitehead’s question and Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem.
+A counterexample of type (a) arises from every finitely presented group
+G
+G
+with the following properties:
+G
+G
+has torsion;
+G
+G
+is the normal closure of one element; and
+G
+G
+has a presentation of deficiency one, that is, a presentation with one more generator than relators. Indeed, such a group has
+H
+1
+​
+(
+G
+)
+≅
+ℤ
+H_{1}(G)\cong\mathbb{Z}
+. Let
+K
+K
+be the complex of the presentation, and let
+L
+L
+be obtained from
+K
+K
+by attaching a
+2
+2
+-cell along a loop that represents a normal generator. Then
+L
+L
+is simply connected and acyclic, so it is contractible, and
+K
+K
+is not aspherical, because its fundamental group has torsion. The first two properties are easy to arrange. The difficulty is the deficiency. We write
+def
+⁡
+(
+G
+)
+\defi(G)
+for the deficiency of
+G
+G
+, the maximum of the deficiencies of its finite presentations. A finite presentation
+F
+/
+R
+F/R
+of a group
+G
+G
+has a
+relation gap
+if
+R
+R
+is not the normal closure of
+d
+d
+elements of
+F
+F
+, where
+d
+d
+is the minimal number of generators of the relation module
+R
+ab
+R^{\mathrm{ab}}
+as a
+ℤ
+​
+G
+\mathbb{Z}G
+-module
+[
+9
+]
+.
+The construction
+Let
+h
+,
+u
+h,u
+be free generators of a free group, let
+σ
+=
+σ
+⁡
+(
+h
+,
+u
+)
+\sigma=\sigma(h,u)
+be a word, and let
+k
+≥
+1
+k\geq 1
+and
+n
+≥
+2
+n\geq 2
+be integers. Put
+m
+=
+k
+​
+n
+m=kn
+and
+B
+=
+⟨
+h
+,
+u
+∣
+σ
+⟩
+,
+A
+=
+⟨
+h
+,
+u
+∣
+σ
+,
+u
+n
+⟩
+,
+C
+=
+ker
+(
+B
+→
+A
+)
+.
+B=\langle h,u\mid\sigma\rangle,\qquad A=\langle h,u\mid\sigma,\ u^{n}\rangle,\qquad C=\ker(B\to A).
+We assume:
+(A1)
+the group
+A
+A
+is finite, and the image of
+h
+h
+in
+A
+A
+has order
+m
+m
+;
+(A2)
+the element
+h
+m
+h^{m}
+of
+B
+B
+lies in
+[
+C
+,
+C
+]
+[C,C]
+;
+(A3)
+the exponent sum of
+h
+h
+in
+σ
+\sigma
+is
+±
+1
+\pm 1
+.
+For given
+σ
+\sigma
+,
+k
+k
+and
+n
+n
+, condition (A1) can be verified by coset enumeration, and (A2) by computing a presentation of the subgroup
+C
+C
+of finite index in
+B
+B
+. Condition (A3) is read off from
+σ
+\sigma
+. In the presence of (A2), condition (A3) is equivalent to the triviality of the group
+⟨
+h
+,
+u
+∣
+σ
+,
+h
+k
+u
+−
+1
+⟩
+\langle h,u\mid\sigma,h^{k}u^{-1}\rangle
+, and under (A1)–(A3) the images
+x
+x
+and
+y
+y
+of
+u
+u
+and
+h
+k
+h^{k}
+in
+A
+A
+have order
+n
+n
+(Lemma
+2.1
+). Let
+G
+=
+⟨
+A
+,
+t
+∣
+t
+y
+t
+−
+1
+=
+x
+⟩
+G=\langle A,t\mid tyt^{-1}=x\rangle
+be the HNN extension of
+A
+A
+with stable letter
+t
+t
+, and let
+S
+=
+σ
+(
+h
+,
+t
+h
+k
+t
+−
+1
+)
+,
+G
+^
+=
+⟨
+h
+,
+t
+∣
+S
+⟩
+,
+P
+=
+⟨
+⟨
+h
+m
+⟩
+⟩
+≤
+G
+^
+.
+S=\sigma(h,\,th^{k}t^{-1}),\qquad\widehat{G}=\langle h,t\mid S\rangle,\qquad P=\langle\!\langle h^{m}\rangle\!\rangle\leq\widehat{G}.
+Theorem B
+(Theorem
+2.2
+)
+.
+Suppose that
+(A1)–(A3)
+hold. Then the following are true.
+(a)
+G
+≅
+⟨
+h
+,
+t
+∣
+S
+,
+h
+m
+⟩
+≅
+G
+^
+/
+P
+G\cong\langle h,t\mid S,\ h^{m}\rangle\cong\widehat{G}/P
+, and the group
+P
+P
+is perfect.
+(b)
+The one-relator group
+G
+^
+\widehat{G}
+is torsion-free and locally indicable, and its presentation complex
+Y
+^
+\widehat{Y}
+is aspherical. The group
+G
+G
+is virtually free, it has torsion, it is the normal closure of
+t
+t
+, and
+H
+1
+​
+(
+G
+)
+≅
+ℤ
+H_{1}(G)\cong\mathbb{Z}
+,
+H
+2
+​
+(
+G
+)
+=
+0
+H_{2}(G)=0
+.
+(c)
+The relation module of the presentation
+⟨
+h
+,
+t
+∣
+S
+,
+h
+m
+⟩
+\langle h,t\mid S,h^{m}\rangle
+is cyclic, generated by the image of
+S
+S
+. The group
+G
+G
+is not a one-relator group. So this presentation has a relation gap.
+(d)
+One can attach a
+3
+3
+-cell to the presentation complex of
+⟨
+h
+,
+t
+∣
+S
+,
+h
+m
+⟩
+\langle h,t\mid S,h^{m}\rangle
+so that the resulting complex
+X
+X
+, which has six cells, is the plus construction of
+Y
+^
+\widehat{Y}
+with respect to
+P
+P
+. The complex
+X
+X
+satisfies Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+,
+π
+1
+​
+X
+≅
+G
+\pi_{1}X\cong G
+,
+χ
+⁡
+(
+X
+)
+=
+0
+\chi(X)=0
+,
+π
+2
+​
+(
+X
+)
+≅
+H
+2
+​
+(
+P
+,
+ℤ
+)
+\pi_{2}(X)\cong H_{2}(P;\mathbb{Z})
+, and
+X
+X
+has the integral homology of a circle. Attaching a
+2
+2
+-cell to
+X
+X
+along a loop that represents
+t
+t
+gives a contractible complex.
+(e)
+Exactly one of the following two statements holds.
+(i)
+def
+⁡
+(
+G
+)
+=
+1
+\defi(G)=1
+. Then for every finite
+2
+2
+-complex
+K
+K
+with
+π
+1
+​
+K
+≅
+G
+\pi_{1}K\cong G
+and
+χ
+⁡
+(
+K
+)
+=
+0
+\chi(K)=0
+, the complex
+L
+L
+obtained from
+K
+K
+by attaching a
+2
+2
+-cell
+e
+e
+along a loop that represents
+t
+t
+is contractible, and
+K
+=
+L
+−
+e
+K=L-e
+is not aspherical. So there is a counterexample of type
+(a)
+to Whitehead’s question with fundamental group
+G
+G
+.
+(ii)
+def
+⁡
+(
+G
+)
+=
+0
+\defi(G)=0
+. Then
+X
+X
+is not homotopy equivalent to a finite
+2
+2
+-complex, so
+X
+X
+is a counterexample to Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem.
+In particular, if Whitehead’s question has a positive answer, then for every triple
+(
+σ
+,
+k
+,
+n
+)
+(\sigma,k,n)
+with (A1)–(A3) the group
+G
+G
+has deficiency zero and the complex
+X
+X
+is a counterexample to the
+D
+⁡
+(
+2
+)
+D(2)
+problem (Corollary
+2.3
+). For
+σ
+=
+σ
+Γ
+\sigma=\sigma_{\Gamma}
+,
+k
+=
+3
+k=3
+and
+n
+=
+2
+n=2
+, conditions (A1)–(A3) hold,
+A
+≅
+G
+​
+L
+​
+(
+2
+,
+3
+)
+A\cong GL(2,3)
+and
+G
+≅
+Γ
+G\cong\Gamma
+(Lemma
+3.1
+); this gives the complex
+X
+Γ
+X_{\Gamma}
+of Theorem A, and in this case statement (ii) holds.
+Further examples
+The argument that proves Theorem A(b) applies to every triple
+(
+σ
+,
+k
+,
+n
+)
+(\sigma,k,n)
+with (A1)–(A3) for which
+A
+A
+is soluble and
+n
+n
+is a prime power (Proposition
+3.7
+). It also applies to the amalgams
+Γ
+n
+\Gamma_{n}
+of
+n
+n
+copies of
+Γ
+\Gamma
+along
+⟨
+t
+⟩
+\langle t\rangle
+; they give complexes
+X
+Γ
+,
+n
+X_{\Gamma,n}
+with
+4
+​
+n
++
+2
+4n+2
+cells that satisfy
+D
+⁡
+(
+2
+)
+D(2)
+and are not homotopy equivalent to
+2
+2
+-complexes, and presentations of
+Γ
+n
+\Gamma_{n}
+with
+n
++
+1
+n+1
+generators and
+2
+​
+n
+2n
+relators that have relation gaps (Theorem
+3.6
+). For every aspherical
+2
+2
+-complex
+Y
+Y
+, the wedge
+X
+Γ
+∨
+Y
+X_{\Gamma}\vee Y
+satisfies
+D
+⁡
+(
+2
+)
+D(2)
+and is not homotopy equivalent to a
+2
+2
+-complex, and if
+Y
+Y
+is finite, then
+def
+⁡
+(
+Γ
+∗
+π
+1
+​
+Y
+)
+=
+def
+⁡
+(
+π
+1
+​
+Y
+)
+\defi(\Gamma*\pi_{1}Y)=\defi(\pi_{1}Y)
+(Theorem
+5.2
+). The complexes
+X
+Γ
+,
+n
+X_{\Gamma,n}
+, the cyclic coverings
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+with
+d
+≥
+2
+d\geq 2
+and the wedges of
+X
+Γ
+X_{\Gamma}
+with finite wedges of circles are infinitely many finite complexes that satisfy
+D
+⁡
+(
+2
+)
+D(2)
+, are not homotopy equivalent to
+2
+2
+-complexes, and are pairwise not homotopy equivalent (Corollary
+5.3
+). All the coverings
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+have the integral homology of a circle and Euler characteristic zero; they are distinguished by the rational Euler characteristic
+−
+23
+d
+/
+48
+-23d/48
+of
+π
+1
+​
+X
+Γ
+​
+(
+d
+)
+\pi_{1}X_{\Gamma}(d)
+(Theorem
+4.5
+(a)). Here
+X
+Γ
+​
+(
+1
+)
+=
+X
+Γ
+=
+X
+Γ
+,
+1
+X_{\Gamma}(1)=X_{\Gamma}=X_{\Gamma,1}
+.
+A second group
+The construction gives a second group, for which Howie’s theorem gives no obstruction. Let
+A
+1
+A_{1}
+be the group of order
+240
+240
+with the presentation
+A
+1
+=
+⟨
+a
+,
+b
+∣
+a
+−
+4
+b
+a
+b
+,
+b
+−
+2
+a
+2
+b
+2
+a
+−
+1
+b
+a
+−
+1
+b
+−
+1
+a
+⟩
+,
+A_{1}=\langle a,b\mid a^{-4}bab,\ b^{-2}a^{2}b^{2}a^{-1}ba^{-1}b^{-1}a\rangle,
+whose commutator subgroup is
+S
+​
+L
+​
+(
+2
+,
+5
+)
+SL(2,5)
+. Let
+y
+=
+(
+b
+2
+​
+a
+2
+)
+2
+y=(b^{2}a^{2})^{2}
+, the central involution of
+A
+1
+A_{1}
+, and
+x
+=
+a
+2
+​
+b
+​
+a
+−
+1
+x=a^{2}ba^{-1}
+, an involution outside the commutator subgroup, and let
+G
+1
+=
+⟨
+A
+1
+,
+t
+∣
+t
+y
+t
+−
+1
+=
+x
+⟩
+G_{1}=\langle A_{1},t\mid tyt^{-1}=x\rangle
+.
+Theorem C
+(Lemma
+6.1
+and Theorem
+6.2
+)
+.
+Let
+σ
+1
+=
+u
+2
+​
+h
+−
+1
+​
+u
+​
+h
+−
+1
+​
+u
+−
+1
+​
+h
+2
+​
+u
+−
+1
+​
+h
+​
+u
+−
+1
+​
+h
+​
+u
+−
+1
+​
+h
+​
+u
+​
+h
+−
+2
+,
+k
+=
+5
+,
+n
+=
+2
+.
+\sigma_{1}=u^{2}h^{-1}uh^{-1}u^{-1}h^{2}u^{-1}hu^{-1}hu^{-1}huh^{-2},\qquad k=5,\quad n=2.
+Then
+(A1)–(A3)
+hold,
+A
+≅
+A
+1
+A\cong A_{1}
+, and
+G
+≅
+G
+1
+G\cong G_{1}
+. So
+G
+1
+≅
+⟨
+h
+,
+t
+∣
+S
+1
+,
+h
+10
+⟩
+,
+S
+1
+=
+σ
+1
+(
+h
+,
+t
+h
+5
+t
+−
+1
+)
+,
+G_{1}\cong\langle h,t\mid S_{1},\ h^{10}\rangle,\qquad S_{1}=\sigma_{1}(h,th^{5}t^{-1}),
+where
+S
+1
+S_{1}
+is a word of length
+63
+63
+, and all statements of Theorem B hold for
+G
+1
+G_{1}
+. Every finitely generated subgroup of
+G
+1
+G_{1}
+with finite abelianization lies in a finitely generated perfect subgroup of
+G
+1
+G_{1}
+, and more generally the conclusion of Howie’s theorem holds for every finitely generated subgroup of
+G
+1
+G_{1}
+.
+We do not know which of the statements (i) and (ii) of Theorem B holds for
+G
+1
+G_{1}
+. The difference between the two groups is the position of the torsion: in
+G
+1
+G_{1}
+every finite subgroup lies in a finitely generated perfect subgroup, and
+Γ
+\Gamma
+has no nontrivial finitely generated perfect subgroups. The author’s paper
+[
+13
+]
+contains further results on
+G
+1
+G_{1}
+related to the question whether
+def
+⁡
+(
+G
+1
+)
+=
+1
+\defi(G_{1})=1
+, among them restrictions on presentations of
+G
+1
+G_{1}
+of deficiency one.
+Related work
+Two-generator presentations with a cyclic relation module that do not present one-relator groups were given recently in
+[
+1
+]
+: the presentations
+⟨
+x
+,
+t
+∣
+x
+p
+​
+q
+,
+[
+x
+p
+,
+t
+x
+q
+t
+−
+1
+]
+⟩
+\langle x,t\mid x^{pq},[x^{p},tx^{q}t^{-1}]\rangle
+with
+p
+,
+q
+≥
+2
+p,q\geq 2
+coprime. Presentations of this shape, with a relator
+x
+n
+x^{n}
+and a second relator involving
+t
+t
+, were proposed as candidates for a relation gap by Bridson and Tweedale
+[
+4
+]
+. The groups of
+[
+1
+]
+have abelianization
+ℤ
+⊕
+ℤ
+/
+p
+​
+q
+\mathbb{Z}\oplus\mathbb{Z}/pq
+, so they are not normal closures of one element and do not bear on Whitehead’s question. For the groups of Theorem B the abelianization is
+ℤ
+\mathbb{Z}
+, and the proof that
+G
+G
+is not a one-relator group needs only the theorem of Karrass, Magnus and Solitar on torsion in one-relator groups
+[
+16
+]
+.
+In
+[
+1
+]
+a complex with six cells, obtained from the presentation above by attaching one
+3
+3
+-cell, is shown to be a counterexample to the
+D
+⁡
+(
+2
+)
+D(2)
+problem, conditionally on
+[
+21
+, Corollary 2.3]
+. It is noted there, without proof, that six is the smallest possible number of cells of a counterexample; Proposition
+2.7
+contains a proof.
+The complex
+X
+Γ
+​
+(
+∞
+)
+X_{\Gamma}(\infty)
+of Theorem A(d) is an example of a countable complex that satisfies
+D
+⁡
+(
+2
+)
+D(2)
+and is not homotopy equivalent to a
+2
+2
+-complex.
+Conventions
+For a presentation
+⟨
+x
+1
+,
+…
+,
+x
+g
+∣
+r
+1
+,
+…
+,
+r
+ℓ
+⟩
+\langle x_{1},\dots,x_{g}\mid r_{1},\dots,r_{\ell}\rangle
+of a group
+G
+G
+with presentation complex
+Y
+Y
+, the cellular chain complex of the universal covering of
+Y
+Y
+is
+C
+2
+=
+(
+ℤ
+​
+G
+)
+ℓ
+→
+∂
+2
+C
+1
+=
+(
+ℤ
+​
+G
+)
+g
+→
+∂
+1
+C
+0
+=
+ℤ
+​
+G
+,
+C_{2}=(\mathbb{Z}G)^{\ell}\xrightarrow{\ \partial_{2}\ }C_{1}=(\mathbb{Z}G)^{g}\xrightarrow{\ \partial_{1}\ }C_{0}=\mathbb{Z}G,
+where
+C
+2
+C_{2}
+has a basis
+e
+r
+1
+,
+…
+,
+e
+r
+ℓ
+e_{r_{1}},\dots,e_{r_{\ell}}
+that corresponds to the relators. Modules are left modules. The sequence
+C
+2
+→
+C
+1
+→
+C
+0
+→
+ℤ
+→
+0
+C_{2}\to C_{1}\to C_{0}\to\mathbb{Z}\to 0
+is exact,
+ker
+∂
+2
+=
+π
+2
+(
+Y
+)
+\ker\partial_{2}=\pi_{2}(Y)
+, and
+im
+∂
+2
+=
+ker
+∂
+1
+\im\partial_{2}=\ker\partial_{1}
+is isomorphic to the relation module
+R
+ab
+R^{\mathrm{ab}}
+of the presentation, by an isomorphism that sends the class of
+r
+j
+r_{j}
+to
+∂
+2
+e
+r
+j
+\partial_{2}e_{r_{j}}
+[
+6
+, Chapter II, Proposition 5.4]
+. A
+finite free algebraic
+2
+2
+-complex
+over
+G
+G
+is an exact sequence
+F
+2
+→
+F
+1
+→
+F
+0
+→
+ℤ
+→
+0
+F_{2}\to F_{1}\to F_{0}\to\mathbb{Z}\to 0
+of finitely generated free
+ℤ
+​
+G
+\mathbb{Z}G
+-modules. A group is
+locally indicable
+if each of its nontrivial finitely generated subgroups maps onto
+ℤ
+\mathbb{Z}
+.
+Computations
+The computer calculations on which the proofs in this paper depend are the coset enumerations for (A1) and the calculations of the class of
+h
+m
+h^{m}
+in
+H
+1
+​
+(
+C
+)
+H_{1}(C)
+for (A2), for the words
+σ
+Γ
+\sigma_{\Gamma}
+and
+σ
+1
+\sigma_{1}
+. They were done with GAP
+[
+8
+]
+and repeated independently with a Python script. Section
+8
+describes the software and the ancillary files.
+Organization
+Section
+2
+contains the proof of Theorem B and the proof that a counterexample to the
+D
+⁡
+(
+2
+)
+D(2)
+problem has at least six cells. Section
+3
+treats the group
+Γ
+\Gamma
+and the amalgams
+Γ
+n
+\Gamma_{n}
+. In Section
+4
+we describe the module
+π
+2
+​
+(
+X
+)
+\pi_{2}(X)
+and the coverings of
+X
+X
+. Section
+5
+contains the wedges
+X
+Γ
+∨
+Y
+X_{\Gamma}\vee Y
+and the results on local systems. Section
+6
+treats the group
+G
+1
+G_{1}
+, and Section
+7
+contains questions and the results of a computer search for further examples.
+2.
+One-relator groups modulo perfect subgroups
+In this section
+σ
+\sigma
+,
+k
+k
+,
+n
+n
+,
+m
+=
+k
+​
+n
+m=kn
+, and the groups
+B
+B
+,
+A
+A
+,
+C
+C
+are as in the introduction.
+Lemma 2.1
+.
+Let
+ε
+h
+\varepsilon_{h}
+and
+ε
+u
+\varepsilon_{u}
+be the exponent sums of
+h
+h
+and
+u
+u
+in
+σ
+\sigma
+, and suppose that
+(A2)
+holds. Then the following are true.
+(a)
+ε
+u
+=
+0
+\varepsilon_{u}=0
+, and
+ε
+h
+\varepsilon_{h}
+divides
+m
+m
+.
+(b)
+The group
+⟨
+h
+,
+u
+∣
+σ
+,
+h
+k
+u
+−
+1
+⟩
+\langle h,u\mid\sigma,h^{k}u^{-1}\rangle
+is cyclic of order
+|
+ε
+h
+|
+|\varepsilon_{h}|
+. So it is trivial if and only if
+(A3)
+holds.
+(c)
+If
+(A1)
+and
+(A3)
+hold as well, then
+B
+ab
+≅
+ℤ
+B^{\mathrm{ab}}\cong\mathbb{Z}
+and
+A
+ab
+≅
+ℤ
+/
+n
+A^{\mathrm{ab}}\cong\mathbb{Z}/n
+, both generated by the image of
+u
+u
+, and the images of
+u
+u
+and
+h
+k
+h^{k}
+in
+A
+A
+have order
+n
+n
+.
+Proof.
+(a) Since
+C
+≤
+B
+C\leq B
+, condition (A2) gives
+h
+m
+∈
+[
+C
+,
+C
+]
+⊆
+[
+B
+,
+B
+]
+h^{m}\in[C,C]\subseteq[B,B]
+. The group
+B
+ab
+B^{\mathrm{ab}}
+is the quotient of
+ℤ
+2
+\mathbb{Z}^{2}
+by the subgroup generated by
+(
+ε
+h
+,
+ε
+u
+)
+(\varepsilon_{h},\varepsilon_{u})
+, where
+h
+h
+and
+u
+u
+map to
+(
+1
+,
+0
+)
+(1,0)
+and
+(
+0
+,
+1
+)
+(0,1)
+. So
+(
+m
+,
+0
+)
+=
+c
+⁡
+(
+ε
+h
+,
+ε
+u
+)
+(m,0)=c\,(\varepsilon_{h},\varepsilon_{u})
+for some integer
+c
+c
+. As
+m
+≠
+0
+m\neq 0
+, we have
+c
+≠
+0
+c\neq 0
+, hence
+ε
+u
+=
+0
+\varepsilon_{u}=0
+and
+ε
+h
+\varepsilon_{h}
+divides
+m
+m
+.
+(b) Eliminating
+u
+u
+by the relator
+h
+k
+​
+u
+−
+1
+h^{k}u^{-1}
+gives the presentation
+⟨
+h
+∣
+σ
+⁡
+(
+h
+,
+h
+k
+)
+⟩
+\langle h\mid\sigma(h,h^{k})\rangle
+. In the infinite cyclic group generated by
+h
+h
+, the word
+σ
+⁡
+(
+h
+,
+h
+k
+)
+\sigma(h,h^{k})
+is equal to
+h
+ε
+h
++
+k
+​
+ε
+u
+h^{\varepsilon_{h}+k\varepsilon_{u}}
+, which is
+h
+ε
+h
+h^{\varepsilon_{h}}
+by (a).
+(c) By (a) and (A3),
+(
+ε
+h
+,
+ε
+u
+)
+=
+(
+±
+1
+,
+0
+)
+(\varepsilon_{h},\varepsilon_{u})=(\pm 1,0)
+. So
+B
+ab
+≅
+ℤ
+B^{\mathrm{ab}}\cong\mathbb{Z}
+, generated by the image of
+u
+u
+, and
+A
+ab
+A^{\mathrm{ab}}
+, the quotient of
+B
+ab
+B^{\mathrm{ab}}
+by the image of
+u
+n
+u^{n}
+, is
+ℤ
+/
+n
+\mathbb{Z}/n
+. The image of
+u
+u
+in
+A
+A
+has order at most
+n
+n
+, because
+u
+n
+=
+1
+u^{n}=1
+in
+A
+A
+, and its image in
+A
+ab
+A^{\mathrm{ab}}
+has order
+n
+n
+; so it has order
+n
+n
+. By (A1), the image of
+h
+h
+in
+A
+A
+has order
+m
+=
+k
+​
+n
+m=kn
+, so the image of
+h
+k
+h^{k}
+has order
+n
+n
+.
+∎
+In general, (A2) alone gives
+A
+ab
+≅
+ℤ
+/
+n
+⊕
+ℤ
+/
+|
+ε
+h
+|
+A^{\mathrm{ab}}\cong\mathbb{Z}/n\oplus\mathbb{Z}/|\varepsilon_{h}|
+. In the rest of this section we assume (A1)–(A3), and
+x
+x
+,
+y
+y
+,
+G
+G
+,
+S
+S
+,
+G
+^
+\widehat{G}
+and
+P
+P
+are as in the introduction; by Lemma
+2.1
+(c), the elements
+x
+x
+and
+y
+y
+of
+A
+A
+have order
+n
+n
+. We write
+F
+F
+for the free group with basis
+h
+,
+t
+h,t
+, and
+R
+R
+for the kernel of the map
+F
+→
+G
+F\to G
+of Theorem
+2.2
+(a) below.
+Theorem 2.2
+.
+Suppose that
+(A1)–(A3)
+hold. Then the following are true.
+(a)
+The assignment
+h
+↦
+h
+h\mapsto h
+,
+t
+↦
+t
+t\mapsto t
+induces isomorphisms
+⟨
+h
+,
+t
+∣
+S
+,
+h
+m
+⟩
+≅
+G
+\langle h,t\mid S,h^{m}\rangle\cong G
+and
+G
+^
+/
+P
+≅
+G
+\widehat{G}/P\cong G
+. The group
+P
+P
+is perfect.
+(b)
+The exponent sums of
+(
+h
+,
+t
+)
+(h,t)
+in
+S
+S
+are
+(
+±
+1
+,
+0
+)
+(\pm 1,0)
+. The group
+G
+^
+\widehat{G}
+is torsion-free and locally indicable, its presentation complex
+Y
+^
+\widehat{Y}
+is aspherical,
+H
+1
+​
+(
+G
+^
+)
+≅
+ℤ
+H_{1}(\widehat{G})\cong\mathbb{Z}
+is generated by the image of
+t
+t
+, and
+H
+2
+​
+(
+G
+^
+)
+=
+0
+H_{2}(\widehat{G})=0
+. The group
+G
+G
+has a free subgroup of finite index, it contains the finite group
+A
+≠
+1
+A\neq 1
+, it is the normal closure of
+t
+t
+, and
+H
+1
+​
+(
+G
+)
+≅
+ℤ
+H_{1}(G)\cong\mathbb{Z}
+,
+H
+2
+​
+(
+G
+)
+=
+0
+H_{2}(G)=0
+.
+(c)
+The relation module
+R
+ab
+R^{\mathrm{ab}}
+is a cyclic
+ℤ
+​
+G
+\mathbb{Z}G
+-module, generated by the image of
+S
+S
+, and
+R
+R
+is not the normal closure of one element of
+F
+F
+. Moreover,
+G
+G
+is not a one-relator group with respect to any generating set. The group
+G
+G
+has a finite free algebraic
+2
+2
+-complex
+ℤ
+​
+G
+→
+(
+ℤ
+​
+G
+)
+2
+→
+ℤ
+​
+G
+→
+ℤ
+→
+0
+\mathbb{Z}G\to(\mathbb{Z}G)^{2}\to\mathbb{Z}G\to\mathbb{Z}\to 0
+.
+(d)
+Let
+Y
+Y
+be the presentation complex of
+⟨
+h
+,
+t
+∣
+S
+,
+h
+m
+⟩
+\langle h,t\mid S,h^{m}\rangle
+. There is
+ξ
+∈
+π
+2
+​
+(
+Y
+)
+\xi\in\pi_{2}(Y)
+whose coordinate at the
+2
+2
+-cell of
+h
+m
+h^{m}
+is
+1
+1
+. Let
+X
+=
+Y
+∪
+ξ
+e
+3
+X=Y\cup_{\xi}e^{3}
+. Then the inclusion
+Y
+^
+⊂
+X
+\widehat{Y}\subset X
+induces isomorphisms
+H
+∗
+​
+(
+Y
+^
+,
+M
+)
+→
+H
+∗
+​
+(
+X
+,
+M
+)
+H_{*}(\widehat{Y};M)\to H_{*}(X;M)
+and
+H
+∗
+​
+(
+X
+,
+M
+)
+→
+H
+∗
+​
+(
+Y
+^
+,
+M
+)
+H^{*}(X;M)\to H^{*}(\widehat{Y};M)
+for every
+ℤ
+​
+G
+\mathbb{Z}G
+-module
+M
+M
+; that is,
+X
+X
+is the plus construction of
+Y
+^
+\widehat{Y}
+with respect to
+P
+P
+. The complex
+X
+X
+satisfies Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+,
+π
+1
+​
+X
+≅
+G
+\pi_{1}X\cong G
+,
+χ
+⁡
+(
+X
+)
+=
+0
+\chi(X)=0
+,
+π
+2
+​
+(
+X
+)
+≅
+H
+2
+​
+(
+P
+,
+ℤ
+)
+\pi_{2}(X)\cong H_{2}(P;\mathbb{Z})
+, and
+X
+X
+has the integral homology of a circle. The complex
+X
+∪
+t
+e
+2
+X\cup_{t}e^{2}
+, obtained from
+X
+X
+by attaching a
+2
+2
+-cell along a loop that represents
+t
+t
+, is contractible.
+(e)
+The deficiency of
+G
+G
+is
+0
+0
+or
+1
+1
+. If
+def
+⁡
+(
+G
+)
+=
+1
+\defi(G)=1
+, then statement
+(i)
+of Theorem
+B
+holds. If
+def
+⁡
+(
+G
+)
+=
+0
+\defi(G)=0
+, then
+X
+X
+is not homotopy equivalent to a finite
+2
+2
+-complex. Every finite or infinite
+2
+2
+-complex
+K
+K
+that is homotopy equivalent to
+X
+X
+is not aspherical, and the complex obtained from
+K
+K
+by attaching a
+2
+2
+-cell along a loop that represents
+t
+t
+is contractible.
+Proof.
+(a) By Lemma
+2.1
+(c), the elements
+y
+y
+and
+x
+x
+of
+A
+A
+have the same order
+n
+n
+, so the HNN extension
+G
+G
+is defined, and
+G
+=
+⟨
+h
+,
+u
+,
+t
+∣
+σ
+,
+u
+n
+,
+t
+h
+k
+t
+−
+1
+u
+−
+1
+⟩
+.
+G=\langle h,u,t\mid\sigma,\ u^{n},\ th^{k}t^{-1}u^{-1}\rangle.
+The third relator expresses
+u
+u
+as the word
+t
+​
+h
+k
+​
+t
+−
+1
+th^{k}t^{-1}
+. Eliminating
+u
+u
+turns
+σ
+\sigma
+into
+S
+S
+and
+u
+n
+u^{n}
+into
+t
+​
+h
+m
+​
+t
+−
+1
+th^{m}t^{-1}
+, which has the same normal closure as
+h
+m
+h^{m}
+. This gives the two isomorphisms. In the same way,
+G
+^
+=
+⟨
+h
+,
+u
+,
+t
+∣
+σ
+,
+t
+h
+k
+t
+−
+1
+u
+−
+1
+⟩
+,
+\widehat{G}=\langle h,u,t\mid\sigma,\ th^{k}t^{-1}u^{-1}\rangle,
+so there is a homomorphism
+B
+→
+G
+^
+B\to\widehat{G}
+that sends
+h
+,
+u
+h,u
+to
+h
+,
+u
+=
+t
+​
+h
+k
+​
+t
+−
+1
+h,u=th^{k}t^{-1}
+, and
+P
+P
+is the normal closure of
+u
+n
+u^{n}
+in
+G
+^
+\widehat{G}
+. The subgroup
+C
+C
+is the normal closure of
+u
+n
+u^{n}
+in
+B
+B
+, so its image in
+G
+^
+\widehat{G}
+lies in
+P
+P
+. By (A2), the image of
+h
+m
+h^{m}
+lies in
+[
+P
+,
+P
+]
+[P,P]
+. This is a normal subgroup of
+G
+^
+\widehat{G}
+, so it contains
+u
+n
+=
+t
+​
+h
+m
+​
+t
+−
+1
+u^{n}=th^{m}t^{-1}
+, and therefore it contains
+P
+P
+. Hence
+P
+=
+[
+P
+,
+P
+]
+P=[P,P]
+.
+(b) The group
+G
+/
+⟨
+⟨
+t
+⟩
+⟩
+G/\langle\!\langle t\rangle\!\rangle
+is the quotient of
+A
+A
+by the relation
+y
+=
+x
+y=x
+, that is, the group
+⟨
+h
+,
+u
+∣
+σ
+,
+u
+n
+,
+h
+k
+u
+−
+1
+⟩
+\langle h,u\mid\sigma,u^{n},h^{k}u^{-1}\rangle
+. It is a quotient of the group
+⟨
+h
+,
+u
+∣
+σ
+,
+h
+k
+u
+−
+1
+⟩
+\langle h,u\mid\sigma,h^{k}u^{-1}\rangle
+, which is trivial by (A3) and Lemma
+2.1
+(b). So
+G
+G
+is the normal closure of
+t
+t
+, and
+H
+1
+​
+(
+G
+)
+H_{1}(G)
+is cyclic. It is infinite, because
+G
+G
+maps onto
+ℤ
+\mathbb{Z}
+by
+t
+↦
+1
+t\mapsto 1
+,
+A
+↦
+0
+A\mapsto 0
+. Since
+P
+P
+is perfect,
+H
+1
+​
+(
+G
+^
+)
+≅
+H
+1
+​
+(
+G
+)
+≅
+ℤ
+H_{1}(\widehat{G})\cong H_{1}(G)\cong\mathbb{Z}
+, generated by the image of
+t
+t
+. The exponent sum of
+t
+t
+in
+S
+S
+is zero, because the exponent sum of
+t
+t
+in
+t
+​
+h
+k
+​
+t
+−
+1
+th^{k}t^{-1}
+is zero. The exponent sum of
+h
+h
+in
+S
+S
+is
+ε
+h
++
+k
+​
+ε
+u
+\varepsilon_{h}+k\varepsilon_{u}
+, where
+ε
+h
+\varepsilon_{h}
+and
+ε
+u
+\varepsilon_{u}
+are the exponent sums of
+h
+h
+and
+u
+u
+in
+σ
+\sigma
+, and it is
+±
+1
+\pm 1
+by (A3) and Lemma
+2.1
+(a). In particular
+S
+S
+is not a proper power. Hence
+G
+^
+\widehat{G}
+is torsion-free
+[
+16
+]
+, the complex
+Y
+^
+\widehat{Y}
+is aspherical
+[
+17
+]
+, and
+G
+^
+\widehat{G}
+is locally indicable
+[
+5
+,
+11
+]
+. The group
+H
+2
+​
+(
+G
+^
+)
+=
+H
+2
+​
+(
+Y
+^
+)
+H_{2}(\widehat{G})=H_{2}(\widehat{Y})
+is free abelian of rank
+χ
+⁡
+(
+Y
+^
+)
+−
+1
++
+rk
+⁡
+H
+1
+​
+(
+Y
+^
+)
+=
+0
+\chi(\widehat{Y})-1+\operatorname{rk}H_{1}(\widehat{Y})=0
+.
+The group
+A
+A
+embeds in the HNN extension
+G
+G
+[
+18
+, Chapter IV, Theorem 2.1]
+, and
+A
+≠
+1
+A\neq 1
+because
+x
+x
+has order
+n
+≥
+2
+n\geq 2
+. The fundamental group of a finite graph of finite groups has a free subgroup of finite index
+[
+22
+, Chapter II, §2.6, Proposition 11]
+. Finally,
+G
+G
+has a finite free algebraic
+2
+2
+-complex
+ℤ
+​
+G
+→
+(
+ℤ
+​
+G
+)
+2
+→
+ℤ
+​
+G
+→
+ℤ
+→
+0
+\mathbb{Z}G\to(\mathbb{Z}G)^{2}\to\mathbb{Z}G\to\mathbb{Z}\to 0
+; this is proved in (c) below, by an argument that uses only (a). Applying
+ℤ
+⊗
+G
+−
+\mathbb{Z}\otimes_{G}-
+gives a complex
+ℤ
+→
+ℤ
+2
+→
+ℤ
+\mathbb{Z}\to\mathbb{Z}^{2}\to\mathbb{Z}
+of free abelian groups, whose first homology is
+H
+1
+​
+(
+G
+)
+≅
+ℤ
+H_{1}(G)\cong\mathbb{Z}
+and whose second homology maps onto
+H
+2
+​
+(
+G
+)
+H_{2}(G)
+. The map
+ℤ
+2
+→
+ℤ
+\mathbb{Z}^{2}\to\mathbb{Z}
+is zero, because it is induced by the boundary map
+(
+ℤ
+​
+G
+)
+2
+→
+ℤ
+​
+G
+(\mathbb{Z}G)^{2}\to\mathbb{Z}G
+of the free resolution; this map sends each basis element of
+(
+ℤ
+​
+G
+)
+2
+(\mathbb{Z}G)^{2}
+to an element
+g
+−
+1
+g-1
+with
+g
+∈
+G
+g\in G
+, and the augmentation of
+g
+−
+1
+g-1
+is zero. So the first homology of the complex is the quotient of
+ℤ
+2
+\mathbb{Z}^{2}
+by the image of
+ℤ
+\mathbb{Z}
+. Since this quotient is
+ℤ
+\mathbb{Z}
+, the image has rank one, so the map
+ℤ
+→
+ℤ
+2
+\mathbb{Z}\to\mathbb{Z}^{2}
+is injective, the second homology of the complex is zero, and
+H
+2
+​
+(
+G
+)
+=
+0
+H_{2}(G)=0
+.
+(c) Let
+R
+S
+R_{S}
+be the normal closure of
+S
+S
+in
+F
+F
+. By (a),
+R
+/
+R
+S
+≅
+P
+R/R_{S}\cong P
+is perfect. So
+R
+=
+R
+S
+​
+[
+R
+,
+R
+]
+R=R_{S}[R,R]
+, and the image of
+S
+S
+generates
+R
+ab
+R^{\mathrm{ab}}
+. The image of
+R
+R
+in
+F
+ab
+≅
+ℤ
+2
+F^{\mathrm{ab}}\cong\mathbb{Z}^{2}
+is the kernel of the map
+F
+ab
+→
+G
+ab
+F^{\mathrm{ab}}\to G^{\mathrm{ab}}
+. By (b),
+G
+ab
+G^{\mathrm{ab}}
+is infinite cyclic, generated by the image of
+t
+t
+, and the image of
+h
+h
+in it is trivial, because
+h
+h
+has finite order in
+G
+G
+; so this kernel is
+ℤ
+⁡
+(
+1
+,
+0
+)
+\mathbb{Z}(1,0)
+. Suppose that
+R
+R
+is the normal closure of one element
+q
+q
+. Then the image of
+R
+R
+in
+F
+ab
+F^{\mathrm{ab}}
+is generated by the exponent-sum vector of
+q
+q
+, so this vector is
+(
+±
+1
+,
+0
+)
+(\pm 1,0)
+, and
+q
+q
+is not a proper power. By the theorem of Karrass, Magnus and Solitar
+[
+16
+]
+, the group
+F
+/
+⟨
+⟨
+q
+⟩
+⟩
+F/\langle\!\langle q\rangle\!\rangle
+is torsion-free. But
+F
+/
+⟨
+⟨
+q
+⟩
+⟩
+=
+G
+F/\langle\!\langle q\rangle\!\rangle=G
+contains
+A
+A
+. So
+R
+R
+is not the normal closure of one element.
+Suppose that
+G
+G
+has a presentation with one relator
+q
+q
+and with
+g
+g
+generators. Since
+H
+1
+​
+(
+G
+)
+≅
+ℤ
+H_{1}(G)\cong\mathbb{Z}
+and
+G
+G
+is not cyclic, we have
+g
+=
+2
+g=2
+, and the exponent-sum vector of
+q
+q
+generates a subgroup of
+ℤ
+2
+\mathbb{Z}^{2}
+with quotient
+ℤ
+\mathbb{Z}
+; so it is primitive,
+q
+q
+is not a proper power, and
+G
+G
+is torsion-free. This is a contradiction.
+A map
+ℤ
+​
+G
+→
+C
+1
+=
+(
+ℤ
+​
+G
+)
+2
+\mathbb{Z}G\to C_{1}=(\mathbb{Z}G)^{2}
+onto
+im
+∂
+2
+≅
+R
+ab
+\im\partial_{2}\cong R^{\mathrm{ab}}
+gives the finite free algebraic
+2
+2
+-complex
+ℤ
+​
+G
+→
+(
+ℤ
+​
+G
+)
+2
+→
+ℤ
+​
+G
+→
+ℤ
+→
+0
+\mathbb{Z}G\to(\mathbb{Z}G)^{2}\to\mathbb{Z}G\to\mathbb{Z}\to 0
+. Its construction uses only the fact that the image of
+S
+S
+generates
+R
+ab
+R^{\mathrm{ab}}
+, and this fact was proved at the beginning of this proof using only (a); so it can be used in the proof of (b).
+(d) Let
+e
+S
+e_{S}
+and
+e
+m
+e_{m}
+be the basis elements of
+C
+2
+​
+(
+Y
+~
+)
+C_{2}(\widetilde{Y})
+that correspond to
+S
+S
+and
+h
+m
+h^{m}
+. By (c), there is
+λ
+∈
+ℤ
+​
+G
+\lambda\in\mathbb{Z}G
+with
+∂
+2
+e
+m
+=
+λ
+​
+∂
+2
+e
+S
+\partial_{2}e_{m}=\lambda\,\partial_{2}e_{S}
+. So
+ξ
+=
+e
+m
+−
+λ
+​
+e
+S
+\xi=e_{m}-\lambda e_{S}
+lies in
+ker
+∂
+2
+=
+π
+2
+(
+Y
+)
+\ker\partial_{2}=\pi_{2}(Y)
+. Let
+X
+~
+\widetilde{X}
+be the universal covering of
+X
+X
+, and let
+Y
+^
+P
+⊂
+X
+~
+\widehat{Y}_{P}\subset\widetilde{X}
+be the inverse image of
+Y
+^
+\widehat{Y}
+; since the kernel of
+π
+1
+​
+Y
+^
+→
+π
+1
+​
+X
+=
+G
+\pi_{1}\widehat{Y}\to\pi_{1}X=G
+is
+P
+P
+, it is the covering of
+Y
+^
+\widehat{Y}
+with fundamental group
+P
+P
+. The cells of
+X
+~
+\widetilde{X}
+that are not in
+Y
+^
+P
+\widehat{Y}_{P}
+are the lifts of
+e
+m
+e_{m}
+and of
+e
+3
+e^{3}
+, so the relative cellular chain complex of the pair
+(
+X
+~
+,
+Y
+^
+P
+)
+(\widetilde{X},\widehat{Y}_{P})
+is
+ℤ
+​
+G
+​
+e
+3
+→
+ℤ
+​
+G
+​
+e
+m
+\mathbb{Z}Ge^{3}\to\mathbb{Z}Ge_{m}
+. The boundary of a lift of
+e
+3
+e^{3}
+is the element
+ξ
+\xi
+of
+C
+2
+​
+(
+Y
+~
+)
+C_{2}(\widetilde{Y})
+, by the choice of the attaching map, so the boundary map of the relative complex sends
+e
+3
+e^{3}
+to the
+e
+m
+e_{m}
+-coordinate of
+ξ
+\xi
+, that is, to
+e
+m
+e_{m}
+. So this complex is contractible, and the relative homology and cohomology groups of
+(
+X
+,
+Y
+^
+)
+(X,\widehat{Y})
+with coefficients in any
+ℤ
+​
+G
+\mathbb{Z}G
+-module
+M
+M
+vanish. This gives the isomorphisms. Since the kernel of
+π
+1
+​
+Y
+^
+→
+π
+1
+​
+X
+\pi_{1}\widehat{Y}\to\pi_{1}X
+is the perfect group
+P
+P
+, these isomorphisms characterize
+X
+X
+as the plus construction of
+Y
+^
+\widehat{Y}
+with respect to
+P
+P
+.
+The complex
+Y
+^
+\widehat{Y}
+is
+2
+2
+-dimensional. So
+H
+3
+​
+(
+X
+~
+)
+=
+H
+3
+​
+(
+X
+,
+ℤ
+​
+G
+)
+≅
+H
+3
+​
+(
+Y
+^
+,
+ℤ
+​
+G
+)
+=
+0
+H_{3}(\widetilde{X})=H_{3}(X;\mathbb{Z}G)\cong H_{3}(\widehat{Y};\mathbb{Z}G)=0
+and
+H
+3
+​
+(
+X
+,
+M
+)
+≅
+H
+3
+​
+(
+Y
+^
+,
+M
+)
+=
+0
+H^{3}(X;M)\cong H^{3}(\widehat{Y};M)=0
+, and
+X
+X
+satisfies
+D
+⁡
+(
+2
+)
+D(2)
+. The group
+H
+2
+​
+(
+Y
+^
+,
+ℤ
+​
+G
+)
+H_{2}(\widehat{Y};\mathbb{Z}G)
+is the second homology group of the covering of
+Y
+^
+\widehat{Y}
+with fundamental group
+P
+P
+, and this covering is aspherical; so
+π
+2
+​
+(
+X
+)
+=
+H
+2
+​
+(
+X
+~
+)
+≅
+H
+2
+​
+(
+Y
+^
+,
+ℤ
+​
+G
+)
+=
+H
+2
+​
+(
+P
+,
+ℤ
+)
+\pi_{2}(X)=H_{2}(\widetilde{X})\cong H_{2}(\widehat{Y};\mathbb{Z}G)=H_{2}(P;\mathbb{Z})
+. The integral homology of
+X
+X
+is that of
+Y
+^
+\widehat{Y}
+, and by (b) this is the integral homology of a circle. The complex
+X
+X
+has one
+0
+0
+-cell, two
+1
+1
+-cells, two
+2
+2
+-cells and one
+3
+3
+-cell.
+By (b), the group
+G
+G
+is the normal closure of
+t
+t
+, so
+X
+∪
+t
+e
+2
+X\cup_{t}e^{2}
+is simply connected, and the image of
+t
+t
+generates
+H
+1
+​
+(
+X
+)
+≅
+ℤ
+H_{1}(X)\cong\mathbb{Z}
+. So the boundary homomorphism
+H
+2
+(
+X
+∪
+t
+e
+2
+,
+X
+)
+→
+H
+1
+(
+X
+)
+H_{2}(X\cup_{t}e^{2},X)\to H_{1}(X)
+is an isomorphism, and since
+H
+2
+​
+(
+X
+)
+=
+H
+3
+​
+(
+X
+)
+=
+0
+H_{2}(X)=H_{3}(X)=0
+, the complex
+X
+∪
+t
+e
+2
+X\cup_{t}e^{2}
+is acyclic. A simply connected acyclic CW complex is contractible.
+(e) The presentation
+⟨
+h
+,
+t
+∣
+S
+,
+h
+m
+⟩
+\langle h,t\mid S,h^{m}\rangle
+has deficiency zero, and the deficiency of a finite presentation of
+G
+G
+is at most the rank of
+H
+1
+​
+(
+G
+)
+H_{1}(G)
+, that is, at most
+1
+1
+. So
+def
+⁡
+(
+G
+)
+\defi(G)
+is
+0
+0
+or
+1
+1
+.
+Let
+K
+K
+be a finite
+2
+2
+-complex with
+π
+1
+​
+K
+≅
+G
+\pi_{1}K\cong G
+and
+χ
+⁡
+(
+K
+)
+=
+0
+\chi(K)=0
+; if
+def
+⁡
+(
+G
+)
+=
+1
+\defi(G)=1
+, the complex of a presentation of deficiency one is such a complex. Then
+H
+1
+​
+(
+K
+)
+≅
+ℤ
+H_{1}(K)\cong\mathbb{Z}
+, so
+H
+2
+​
+(
+K
+)
+H_{2}(K)
+has rank zero. It is a subgroup of the free abelian group of cellular
+2
+2
+-chains, hence
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(K)=0
+. Let
+L
+L
+be obtained from
+K
+K
+by attaching a
+2
+2
+-cell along a loop that represents
+t
+t
+. By (b),
+L
+L
+is simply connected. The attaching loop generates
+H
+1
+​
+(
+K
+)
+H_{1}(K)
+, so
+H
+1
+​
+(
+L
+)
+=
+0
+H_{1}(L)=0
+and
+H
+2
+​
+(
+L
+)
+≅
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(L)\cong H_{2}(K)=0
+. Thus
+L
+L
+is a simply connected acyclic
+2
+2
+-complex, and it is contractible. The fundamental group of a finite-dimensional aspherical complex is torsion-free, and
+G
+G
+has torsion; so
+K
+K
+is not aspherical.
+Suppose that
+X
+X
+is homotopy equivalent to a finite
+2
+2
+-complex
+K
+K
+. Then
+π
+1
+​
+K
+≅
+G
+\pi_{1}K\cong G
+and
+χ
+⁡
+(
+K
+)
+=
+0
+\chi(K)=0
+. Collapsing a maximal tree in the
+1
+1
+-skeleton of
+K
+K
+gives the complex of a presentation of
+G
+G
+of deficiency one. So
+def
+⁡
+(
+G
+)
+=
+1
+\defi(G)=1
+.
+Finally, let
+K
+K
+be a finite or infinite
+2
+2
+-complex that is homotopy equivalent to
+X
+X
+. Then
+π
+1
+​
+K
+≅
+G
+\pi_{1}K\cong G
+,
+H
+1
+​
+(
+K
+)
+≅
+ℤ
+H_{1}(K)\cong\mathbb{Z}
+and
+H
+2
+​
+(
+K
+)
+≅
+H
+2
+​
+(
+X
+)
+=
+0
+H_{2}(K)\cong H_{2}(X)=0
+. The argument of the second paragraph of the proof of (e) applies to
+K
+K
+: the complex obtained from
+K
+K
+by attaching a
+2
+2
+-cell along a loop that represents
+t
+t
+is a simply connected acyclic
+2
+2
+-complex, so it is contractible, and
+K
+K
+is not aspherical.
+∎
+Corollary 2.3
+.
+Suppose that every subcomplex of an aspherical
+2
+2
+-complex is aspherical. Then for every triple
+(
+σ
+,
+k
+,
+n
+)
+(\sigma,k,n)
+that satisfies
+(A1)–(A3)
+, the group
+G
+G
+has deficiency zero, and the complex
+X
+X
+with six cells is a counterexample to Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem.
+Proof.
+If
+def
+⁡
+(
+G
+)
+=
+1
+\defi(G)=1
+, then statement (i) of Theorem B gives a non-aspherical subcomplex of a contractible
+2
+2
+-complex, contrary to the assumption. Hence
+def
+⁡
+(
+G
+)
+=
+0
+\defi(G)=0
+by Theorem
+2.2
+(e), and
+X
+X
+is a counterexample to Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem by statement (ii) of Theorem B.
+∎
+Corollary 2.4
+.
+Let
+q
+∈
+R
+q\in R
+be an element whose image generates the
+ℤ
+​
+G
+\mathbb{Z}G
+-module
+R
+ab
+R^{\mathrm{ab}}
+, and let
+E
+q
+=
+⟨
+h
+,
+t
+∣
+q
+⟩
+E_{q}=\langle h,t\mid q\rangle
+. Then
+E
+q
+E_{q}
+is torsion-free and locally indicable, and the kernel of the natural map
+E
+q
+→
+G
+E_{q}\to G
+is a nontrivial perfect group that is not finitely generated.
+Proof.
+The map
+R
+ab
+→
+F
+ab
+R^{\mathrm{ab}}\to F^{\mathrm{ab}}
+induced by the inclusion is a homomorphism of
+ℤ
+​
+G
+\mathbb{Z}G
+-modules, where
+G
+G
+acts trivially on
+F
+ab
+F^{\mathrm{ab}}
+, and its image is
+ℤ
+⁡
+(
+1
+,
+0
+)
+\mathbb{Z}(1,0)
+. So the exponent-sum vector of
+q
+q
+is
+(
+±
+1
+,
+0
+)
+(\pm 1,0)
+, and
+q
+q
+is not a proper power. Hence
+E
+q
+E_{q}
+is torsion-free
+[
+16
+]
+and locally indicable
+[
+5
+,
+11
+]
+. Let
+R
+q
+R_{q}
+be the normal closure of
+q
+q
+in
+F
+F
+. Since the image of
+q
+q
+generates
+R
+ab
+R^{\mathrm{ab}}
+, we have
+R
+=
+R
+q
+​
+[
+R
+,
+R
+]
+R=R_{q}[R,R]
+, so the kernel
+R
+/
+R
+q
+R/R_{q}
+is perfect. It is not trivial, because
+E
+q
+E_{q}
+is torsion-free and
+G
+G
+is not. A nontrivial finitely generated subgroup of a locally indicable group maps onto
+ℤ
+\mathbb{Z}
+; so the kernel is not finitely generated.
+∎
+So no generator of the relation module of
+⟨
+h
+,
+t
+∣
+S
+,
+h
+m
+⟩
+\langle h,t\mid S,h^{m}\rangle
+lifts to a single relator that presents
+G
+G
+on the generators
+h
+,
+t
+h,t
+. By Theorem
+2.2
+(c), a presentation of
+G
+G
+of deficiency one, if there is one, has at least three generators.
+Remark 2.5
+.
+The pair
+Y
+^
+⊂
+Y
+^
+∪
+t
+e
+2
+\widehat{Y}\subset\widehat{Y}\cup_{t}e^{2}
+is consistent with a positive answer to Whitehead’s question: by Lemma
+2.1
+(b), (A3) and Theorem
+2.2
+(b), the complex
+Y
+^
+∪
+t
+e
+2
+\widehat{Y}\cup_{t}e^{2}
+is simply connected and acyclic, hence contractible, and
+Y
+^
+\widehat{Y}
+is aspherical. The group
+G
+G
+is obtained from the group
+G
+^
+\widehat{G}
+of this aspherical subcomplex by killing the perfect normal subgroup
+P
+P
+, and the question is whether the result is again the group of a subcomplex of a finite contractible
+2
+2
+-complex.
+Remark 2.6
+.
+The elements
+h
+k
+h^{k}
+and
+u
+u
+have infinite order in
+B
+B
+(Lemma
+4.1
+), so
+G
+^
+\widehat{G}
+is the HNN extension
+⟨
+B
+,
+t
+∣
+t
+h
+k
+t
+−
+1
+=
+u
+⟩
+\langle B,t\mid th^{k}t^{-1}=u\rangle
+of the one-relator group
+B
+B
+with infinite cyclic associated subgroups. Condition (A2) concerns only
+B
+B
+and its finite quotient
+A
+A
+: the group
+C
+ab
+=
+H
+1
+​
+(
+C
+)
+C^{\mathrm{ab}}=H_{1}(C)
+is a finitely generated
+ℤ
+​
+A
+\mathbb{Z}A
+-module, generated by the class of
+u
+n
+u^{n}
+, and (A2) says that the class of
+h
+m
+h^{m}
+in it is zero.
+Complexes with at most five cells
+The complex
+X
+X
+of Theorem
+2.2
+(d) has six cells. The six-cell lower bound for a counterexample to Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem was noted by Bartholdi, Bridson, Mikhailov and Nicholson after
+[
+1
+, Corollary B]
+. We give a short proof. Recall that for a complex
+W
+W
+of arbitrary dimension, condition
+D
+⁡
+(
+2
+)
+D(2)
+includes the vanishing of
+H
+i
+​
+(
+W
+~
+)
+H_{i}(\widetilde{W})
+for all
+i
+≥
+3
+i\geq 3
+.
+Proposition 2.7
+.
+Let
+W
+W
+be a finite connected CW complex that satisfies condition
+D
+⁡
+(
+2
+)
+D(2)
+and has at most five cells. Then
+W
+W
+is homotopy equivalent to a finite
+2
+2
+-complex.
+Proof.
+Collapsing a maximal tree of the
+1
+1
+-skeleton does not increase the number of cells, so we may assume that
+W
+W
+has one
+0
+0
+-cell. Let
+π
+=
+π
+1
+​
+W
+\pi=\pi_{1}W
+, let
+C
+∗
+C_{*}
+be the cellular chain complex of
+W
+~
+\widetilde{W}
+, a complex of free
+ℤ
+​
+π
+\mathbb{Z}\pi
+-modules, and let
+c
+i
+c_{i}
+be the number of
+i
+i
+-cells. We may assume that
+W
+W
+has a cell of dimension at least three. We use Whitehead’s theorem in the following form: a map between connected CW complexes that induces an isomorphism of fundamental groups and isomorphisms of the homology groups of the universal coverings is a homotopy equivalence. We also use a theorem of Kaplansky
+[
+15
+]
+: for every group
+π
+\pi
+and every
+j
+≥
+1
+j\geq 1
+, if
+α
+\alpha
+and
+β
+\beta
+are
+j
+×
+j
+j\times j
+matrices over
+ℂ
+​
+π
+\mathbb{C}\pi
+with
+α
+​
+β
+=
+1
+\alpha\beta=1
+, then
+β
+​
+α
+=
+1
+\beta\alpha=1
+. Kaplansky’s proof is a trace argument, and it applies to matrices over
+ℂ
+​
+π
+\mathbb{C}\pi
+as well as to
+ℂ
+​
+π
+\mathbb{C}\pi
+itself, with the trace of a matrix taken as the sum of the traces of its diagonal entries; for matrices see also Montgomery
+[
+20
+]
+. Here we need the case
+j
+=
+1
+j=1
+over
+ℤ
+​
+π
+⊂
+ℂ
+​
+π
+\mathbb{Z}\pi\subset\mathbb{C}\pi
+: if
+α
+​
+β
+=
+1
+\alpha\beta=1
+in
+ℤ
+​
+π
+\mathbb{Z}\pi
+, then
+β
+​
+α
+=
+1
+\beta\alpha=1
+. The general case is used in the proof of Theorem
+5.2
+. It follows that an isomorphism
+ℤ
+​
+π
+≅
+ℤ
+​
+π
+⊕
+Q
+\mathbb{Z}\pi\cong\mathbb{Z}\pi\oplus Q
+of
+ℤ
+​
+π
+\mathbb{Z}\pi
+-modules implies
+Q
+=
+0
+Q=0
+. Indeed, the restriction of the isomorphism
+ℤ
+​
+π
+⊕
+Q
+→
+ℤ
+​
+π
+\mathbb{Z}\pi\oplus Q\to\mathbb{Z}\pi
+to the first summand is right multiplication by some
+α
+\alpha
+, and it has a left inverse, which is right multiplication by some
+β
+\beta
+with
+α
+​
+β
+=
+1
+\alpha\beta=1
+; then
+β
+​
+α
+=
+1
+\beta\alpha=1
+, so the restriction is surjective.
+Let
+U
+=
+∂
+3
+(
+C
+3
+)
+U=\partial_{3}(C_{3})
+. Then
+U
+U
+is a direct summand of
+C
+2
+C_{2}
+. Indeed,
+∂
+3
+:
+C
+3
+→
+U
+\partial_{3}\colon C_{3}\to U
+is a cocycle with coefficients in
+U
+U
+, because
+∂
+3
+∂
+4
+=
+0
+\partial_{3}\partial_{4}=0
+. Since
+H
+3
+​
+(
+W
+,
+U
+)
+=
+0
+H^{3}(W;U)=0
+, there is a homomorphism
+ρ
+:
+C
+2
+→
+U
+\rho\colon C_{2}\to U
+with
+ρ
+∂
+3
+=
+∂
+3
+\rho\partial_{3}=\partial_{3}
+, and then
+ρ
+\rho
+is the identity on
+U
+U
+. Write
+C
+2
+=
+U
+⊕
+Q
+C_{2}=U\oplus Q
+. The map
+∂
+2
+\partial_{2}
+vanishes on
+U
+U
+, so
+H
+2
+(
+W
+~
+)
+≅
+ker
+(
+∂
+2
+|
+Q
+)
+H_{2}(\widetilde{W})\cong\ker(\partial_{2}|_{Q})
+.
+Suppose that
+π
+\pi
+is free. Then the kernel of
+∂
+1
+\partial_{1}
+is a projective
+ℤ
+​
+π
+\mathbb{Z}\pi
+-module, because the trivial module
+ℤ
+\mathbb{Z}
+has a free resolution of length one. The map
+∂
+2
+|
+Q
+\partial_{2}|_{Q}
+maps the projective module
+Q
+Q
+onto
+ker
+∂
+1
+\ker\partial_{1}
+, because
+H
+1
+​
+(
+W
+~
+)
+=
+0
+H_{1}(\widetilde{W})=0
+; so its kernel
+H
+2
+​
+(
+W
+~
+)
+H_{2}(\widetilde{W})
+is a direct summand of
+Q
+Q
+, and it is a finitely generated projective
+ℤ
+​
+π
+\mathbb{Z}\pi
+-module. Finitely generated projective modules over the integral group ring of a free group are free
+[
+2
+]
+. Choose loops that represent a basis of
+π
+\pi
+, and maps of
+2
+2
+-spheres that represent a
+ℤ
+​
+π
+\mathbb{Z}\pi
+-basis of
+π
+2
+​
+(
+W
+)
+≅
+H
+2
+​
+(
+W
+~
+)
+\pi_{2}(W)\cong H_{2}(\widetilde{W})
+. Together they give a map from a finite wedge of circles and
+2
+2
+-spheres to
+W
+W
+that induces isomorphisms of
+π
+1
+\pi_{1}
+and of the homology of the universal coverings, since
+H
+i
+​
+(
+W
+~
+)
+=
+0
+H_{i}(\widetilde{W})=0
+for
+i
+≥
+3
+i\geq 3
+. So
+W
+W
+is homotopy equivalent to a finite
+2
+2
+-complex.
+Suppose that
+π
+\pi
+is finite and cyclic. Then
+W
+W
+is homotopy equivalent to a finite
+2
+2
+-complex by Dyer’s theorem that finite cyclic groups have the
+D
+⁡
+(
+2
+)
+D(2)
+property
+[
+7
+]
+.
+Suppose finally that
+π
+\pi
+is neither free nor cyclic. Then
+c
+1
+≥
+2
+c_{1}\geq 2
+, because a group with one generator is cyclic, and
+c
+2
+≥
+1
+c_{2}\geq 1
+, because a group without relators is free. Since
+W
+W
+has one
+0
+0
+-cell and at most five cells,
+c
+1
+=
+2
+c_{1}=2
+,
+c
+2
+=
+1
+c_{2}=1
+, and
+W
+W
+has exactly one cell of dimension
+j
+≥
+3
+j\geq 3
+. The map
+∂
+j
+\partial_{j}
+is injective, because
+H
+j
+​
+(
+W
+~
+)
+=
+0
+H_{j}(\widetilde{W})=0
+, so
+C
+j
+−
+1
+≠
+0
+C_{j-1}\neq 0
+, and therefore
+j
+=
+3
+j=3
+. So
+∂
+3
+:
+C
+3
+=
+ℤ
+​
+π
+→
+U
+\partial_{3}\colon C_{3}=\mathbb{Z}\pi\to U
+is an isomorphism, and
+ℤ
+​
+π
+=
+C
+2
+≅
+ℤ
+​
+π
+⊕
+Q
+\mathbb{Z}\pi=C_{2}\cong\mathbb{Z}\pi\oplus Q
+. By Kaplansky’s theorem,
+Q
+=
+0
+Q=0
+. So
+U
+=
+C
+2
+U=C_{2}
+, and
+∂
+2
+=
+0
+\partial_{2}=0
+, because
+∂
+2
+∂
+3
+=
+0
+\partial_{2}\partial_{3}=0
+. The image of
+∂
+2
+\partial_{2}
+is the relation module
+N
+ab
+N^{\mathrm{ab}}
+of the presentation of
+π
+\pi
+given by the
+2
+2
+-skeleton, where
+N
+N
+is the kernel of the map from the free group of rank two onto
+π
+\pi
+. So
+N
+ab
+=
+0
+N^{\mathrm{ab}}=0
+. As
+N
+N
+is a free group,
+N
+=
+1
+N=1
+, and
+π
+\pi
+is free, a contradiction.
+∎
+3.
+The group
+Γ
+\Gamma
+Let
+A
+Γ
+=
+G
+​
+L
+​
+(
+2
+,
+3
+)
+A_{\Gamma}=GL(2,3)
+, a group of order
+48
+48
+, and let
+b
+=
+(
+0
+1
+−
+1
+1
+)
+,
+z
+=
+(
+−
+1
+0
+0
+−
+1
+)
+,
+x
+=
+(
+1
+0
+0
+−
+1
+)
+.
+b=\bigl(\begin{smallmatrix}0&1\\
+-1&1\end{smallmatrix}\bigr),\qquad z=\bigl(\begin{smallmatrix}-1&0\\
+0&-1\end{smallmatrix}\bigr),\qquad x=\bigl(\begin{smallmatrix}1&0\\
+0&-1\end{smallmatrix}\bigr).
+The element
+b
+b
+has order
+6
+6
+, and
+b
+3
+=
+z
+b^{3}=z
+is the central involution of
+A
+Γ
+A_{\Gamma}
+; the element
+z
+z
+lies in the commutator subgroup
+S
+​
+L
+​
+(
+2
+,
+3
+)
+SL(2,3)
+. The element
+x
+x
+has order two and determinant
+−
+1
+-1
+. Let
+Γ
+=
+⟨
+A
+Γ
+,
+t
+∣
+t
+z
+t
+−
+1
+=
+x
+⟩
+.
+\Gamma=\langle A_{\Gamma},t\mid tzt^{-1}=x\rangle.
+Let
+σ
+Γ
+=
+u
+2
+​
+h
+​
+u
+−
+1
+​
+h
+−
+1
+​
+u
+−
+1
+​
+h
+​
+u
+2
+​
+h
+−
+2
+​
+u
+−
+1
+​
+h
+−
+1
+​
+u
+−
+1
+​
+h
+\sigma_{\Gamma}=u^{2}hu^{-1}h^{-1}u^{-1}hu^{2}h^{-2}u^{-1}h^{-1}u^{-1}h
+be the word of the introduction. It has length
+15
+15
+, and its exponent sums in
+(
+h
+,
+u
+)
+(h,u)
+are
+(
+−
+1
+,
+0
+)
+(-1,0)
+.
+Lemma 3.1
+.
+For
+σ
+=
+σ
+Γ
+\sigma=\sigma_{\Gamma}
+,
+k
+=
+3
+k=3
+and
+n
+=
+2
+n=2
+:
+(a)
+The group
+⟨
+h
+,
+u
+∣
+σ
+,
+u
+2
+⟩
+\langle h,u\mid\sigma,u^{2}\rangle
+has order
+48
+48
+. The assignment
+h
+↦
+b
+h\mapsto b
+,
+u
+↦
+x
+u\mapsto x
+defines an isomorphism of this group onto
+G
+​
+L
+​
+(
+2
+,
+3
+)
+GL(2,3)
+; this isomorphism maps
+h
+3
+h^{3}
+to
+z
+z
+, so the element
+y
+y
+of Section
+2
+is
+z
+z
+.
+(b)
+Let
+C
+C
+be the kernel of the map
+⟨
+h
+,
+u
+∣
+σ
+⟩
+→
+G
+L
+(
+2
+,
+3
+)
+\langle h,u\mid\sigma\rangle\to GL(2,3)
+of
+(a)
+. Then
+C
+ab
+C^{\mathrm{ab}}
+is free abelian of rank
+17
+17
+, and
+h
+6
+∈
+[
+C
+,
+C
+]
+h^{6}\in[C,C]
+.
+The exponent sum of
+h
+h
+in
+σ
+Γ
+\sigma_{\Gamma}
+is
+−
+1
+-1
+. So
+(A1)–(A3)
+hold, and the group
+G
+G
+of Section
+2
+is isomorphic to
+Γ
+\Gamma
+.
+Proof.
+Statement (a) is a coset enumeration; one checks in addition that
+σ
+⁡
+(
+b
+,
+x
+)
+=
+1
+\sigma(b,x)=1
+and that
+b
+b
+and
+x
+x
+generate
+G
+​
+L
+​
+(
+2
+,
+3
+)
+GL(2,3)
+. For (b), a Reidemeister–Schreier presentation of
+C
+C
+gives
+C
+ab
+C^{\mathrm{ab}}
+and the image of
+h
+6
+h^{6}
+in it; as controls, the images of
+u
+2
+u^{2}
+and of
+(
+h
+​
+u
+)
+8
+(hu)^{8}
+in
+C
+ab
+C^{\mathrm{ab}}
+are not zero. These computations were done with GAP; see Section
+8
+. Statement (b) was also verified independently with Fox derivatives:
+C
+ab
+C^{\mathrm{ab}}
+is the first homology group of the complex
+ℤ
+​
+A
+Γ
+→
+(
+ℤ
+​
+A
+Γ
+)
+2
+→
+ℤ
+​
+A
+Γ
+\mathbb{Z}A_{\Gamma}\to(\mathbb{Z}A_{\Gamma})^{2}\to\mathbb{Z}A_{\Gamma}
+obtained from the chain complex of the universal covering of the presentation complex of
+⟨
+h
+,
+u
+∣
+σ
+⟩
+\langle h,u\mid\sigma\rangle
+, and the class of
+h
+6
+h^{6}
+is computed with integral matrices.
+The statement
+h
+6
+∈
+[
+C
+,
+C
+]
+h^{6}\in[C,C]
+in (b) can also be checked by hand. Let
+Y
+C
+Y_{C}
+be the covering of the presentation complex of
+⟨
+h
+,
+u
+∣
+σ
+Γ
+⟩
+\langle h,u\mid\sigma_{\Gamma}\rangle
+with fundamental group
+C
+C
+, and identify
+A
+=
+A
+Γ
+A=A_{\Gamma}
+with its group of covering transformations. The cellular chain complex of
+Y
+C
+Y_{C}
+is
+ℤ
+​
+A
+​
+e
+σ
+→
+∂
+2
+ℤ
+​
+A
+​
+e
+h
+⊕
+ℤ
+​
+A
+​
+e
+u
+→
+∂
+1
+ℤ
+​
+A
+,
+\mathbb{Z}A\,e_{\sigma}\xrightarrow{\ \partial_{2}\ }\mathbb{Z}A\,e_{h}\oplus\mathbb{Z}A\,e_{u}\xrightarrow{\ \partial_{1}\ }\mathbb{Z}A,
+a complex of left
+ℤ
+​
+A
+\mathbb{Z}A
+-modules, where
+e
+h
+e_{h}
+,
+e
+u
+e_{u}
+and
+e
+σ
+e_{\sigma}
+are the lifts of the cells that start at a fixed vertex, and
+∂
+2
+e
+σ
+=
+(
+∂
+σ
+Γ
+/
+∂
+h
+)
+​
+e
+h
++
+(
+∂
+σ
+Γ
+/
+∂
+u
+)
+​
+e
+u
+\partial_{2}e_{\sigma}=(\partial\sigma_{\Gamma}/\partial h)\,e_{h}+(\partial\sigma_{\Gamma}/\partial u)\,e_{u}
+. Here
+∂
+/
+∂
+h
+\partial/\partial h
+and
+∂
+/
+∂
+u
+\partial/\partial u
+are the Fox derivatives, defined by
+∂
+(
+v
+​
+w
+)
+=
+∂
+v
++
+v
+​
+∂
+w
+\partial(vw)=\partial v+v\,\partial w
+, and they are mapped to
+ℤ
+​
+A
+\mathbb{Z}A
+. Let
+c
+=
+1
+−
+h
+​
+u
+​
+h
+−
+1
+​
+u
+​
+h
+​
+(
+1
++
+u
+)
+−
+u
+​
+h
+−
+1
+​
+u
+−
+h
+2
+​
+u
+−
+u
+​
+h
+​
+u
+​
+h
+2
+−
+(
+h
++
+1
+)
+​
+u
+​
+h
+−
+2
+∈
+ℤ
+​
+A
+,
+c=1-huh^{-1}uh(1+u)-uh^{-1}u-h^{2}u-uhuh^{2}-(h+1)uh^{-2}\in\mathbb{Z}A,
+where words in
+h
+,
+u
+h,u
+stand for their images
+b
+,
+x
+b,x
+in
+A
+A
+. A direct computation in
+ℤ
+​
+A
+\mathbb{Z}A
+gives
+∂
+2
+(
+c
+​
+e
+σ
+)
+=
+(
+1
++
+h
++
+h
+2
++
+h
+3
++
+h
+4
++
+h
+5
+)
+​
+e
+h
+.
+\partial_{2}(c\,e_{\sigma})=(1+h+h^{2}+h^{3}+h^{4}+h^{5})\,e_{h}.
+The right side is the lift of the loop
+h
+6
+h^{6}
+that starts at the fixed vertex. So this lift is a boundary, its class in
+H
+1
+​
+(
+Y
+C
+)
+=
+C
+ab
+H_{1}(Y_{C})=C^{\mathrm{ab}}
+is zero, and
+h
+6
+∈
+[
+C
+,
+C
+]
+h^{6}\in[C,C]
+.
+The image of
+h
+h
+in
+A
+A
+has order
+6
+=
+k
+​
+n
+6=kn
+. By Lemma
+2.1
+(b), the group
+⟨
+h
+,
+u
+∣
+σ
+,
+h
+3
+u
+−
+1
+⟩
+\langle h,u\mid\sigma,h^{3}u^{-1}\rangle
+is trivial; this was also confirmed by coset enumeration.
+∎
+The word
+S
+Γ
+=
+σ
+Γ
+​
+(
+h
+,
+t
+​
+h
+3
+​
+t
+−
+1
+)
+S_{\Gamma}=\sigma_{\Gamma}(h,th^{3}t^{-1})
+is, after free reduction,
+S
+Γ
+=
+t
+​
+h
+6
+​
+t
+−
+1
+​
+h
+​
+t
+​
+h
+−
+3
+​
+t
+−
+1
+​
+h
+−
+1
+​
+t
+​
+h
+−
+3
+​
+t
+−
+1
+​
+h
+​
+t
+​
+h
+6
+​
+t
+−
+1
+​
+h
+−
+2
+​
+t
+​
+h
+−
+3
+​
+t
+−
+1
+​
+h
+−
+1
+​
+t
+​
+h
+−
+3
+​
+t
+−
+1
+​
+h
+,
+S_{\Gamma}=th^{6}t^{-1}h\,th^{-3}t^{-1}h^{-1}th^{-3}t^{-1}h\,th^{6}t^{-1}h^{-2}th^{-3}t^{-1}h^{-1}th^{-3}t^{-1}h,
+a word of length
+43
+43
+with exponent sums
+(
+−
+1
+,
+0
+)
+(-1,0)
+.
+We now show that
+Γ
+\Gamma
+has deficiency zero. A
+2
+2
+-complex
+K
+K
+is
+almost-acyclic
+if
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(K)=0
+and
+H
+1
+​
+(
+K
+)
+H_{1}(K)
+is torsion-free.
+Theorem 3.2
+(Howie
+[
+10
+, Theorem 2]
+)
+.
+Let
+K
+K
+be an almost-acyclic
+2
+2
+-complex, and let
+H
+H
+be a finitely generated subgroup of
+π
+1
+​
+K
+\pi_{1}K
+. Then there is a finitely generated subgroup
+H
+′
+H^{\prime}
+of
+π
+1
+​
+K
+\pi_{1}K
+that contains
+H
+H
+, such that
+H
+′
+ab
+H^{\prime\mathrm{ab}}
+is free abelian, and the map
+H
+ab
+→
+H
+′
+ab
+H^{\mathrm{ab}}\to H^{\prime\mathrm{ab}}
+induced by the inclusion has finite cokernel. In particular, if
+H
+ab
+H^{\mathrm{ab}}
+is finite, then
+H
+′
+H^{\prime}
+is perfect.
+Lemma 3.3
+.
+The group
+Γ
+\Gamma
+has no nontrivial finitely generated perfect subgroups.
+Proof.
+Let
+H
+H
+be a nontrivial finitely generated perfect subgroup of
+Γ
+\Gamma
+, and consider its action on the Bass–Serre tree
+T
+T
+of the HNN extension. The vertex stabilizers of
+T
+T
+in
+Γ
+\Gamma
+are the conjugates of
+A
+Γ
+A_{\Gamma}
+, and the edge stabilizers are the conjugates of
+⟨
+x
+⟩
+\langle x\rangle
+and have order two. The group
+A
+Γ
+A_{\Gamma}
+is soluble, so every nontrivial subgroup of a conjugate of
+A
+Γ
+A_{\Gamma}
+has nontrivial abelianization.
+Since
+H
+H
+is finitely generated, there is an
+H
+H
+-invariant subtree of
+T
+T
+with finite quotient graph, and
+H
+H
+is the fundamental group of a finite graph of groups whose vertex groups are subgroups of conjugates of
+A
+Γ
+A_{\Gamma}
+and whose edge groups have order at most two
+[
+22
+, Chapter I, §5.4]
+. Indeed, let
+v
+v
+be a vertex of
+T
+T
+and let
+s
+1
+,
+…
+,
+s
+q
+s_{1},\dots,s_{q}
+generate
+H
+H
+; the union
+T
+0
+T_{0}
+of the geodesics from
+v
+v
+to the vertices
+s
+i
+​
+v
+s_{i}v
+is a finite subtree, the union
+T
+′
+T^{\prime}
+of the translates
+g
+​
+T
+0
+gT_{0}
+,
+g
+∈
+H
+g\in H
+, is connected because the
+s
+i
+s_{i}
+generate
+H
+H
+, and
+T
+′
+T^{\prime}
+is an
+H
+H
+-invariant subtree whose quotient graph is the finite image of
+T
+0
+T_{0}
+. The group
+H
+H
+maps onto the fundamental group of the underlying graph, and this group is free. As
+H
+H
+is perfect, the graph is a tree. An edge that has an endpoint with trivial vertex group has trivial edge group, and contracting such an edge of a tree of groups does not change the fundamental group. Contracting these edges one at a time, we obtain a tree of groups in which every vertex group
+H
+v
+H_{v}
+is nontrivial, with
+r
+r
+vertices and
+r
+−
+1
+r-1
+edges and with fundamental group
+H
+H
+; here
+r
+≥
+1
+r\geq 1
+, because
+H
+≠
+1
+H\neq 1
+. The Mayer–Vietoris sequence of a tree of groups
+[
+6
+, Chapter VII, §9]
+gives an exact sequence
+⨁
+e
+H
+1
+​
+(
+H
+e
+)
+⟶
+⨁
+v
+H
+1
+​
+(
+H
+v
+)
+⟶
+H
+1
+​
+(
+H
+)
+⟶
+0
+.
+\bigoplus_{e}H_{1}(H_{e})\longrightarrow\bigoplus_{v}H_{1}(H_{v})\longrightarrow H_{1}(H)\longrightarrow 0.
+Here
+|
+H
+1
+​
+(
+H
+v
+)
+|
+≥
+2
+|H_{1}(H_{v})|\geq 2
+for each of the
+r
+r
+vertices and
+|
+H
+1
+​
+(
+H
+e
+)
+|
+≤
+2
+|H_{1}(H_{e})|\leq 2
+for each of the
+r
+−
+1
+r-1
+edges. So
+|
+H
+1
+​
+(
+H
+)
+|
+≥
+2
+|H_{1}(H)|\geq 2
+, which contradicts the assumption that
+H
+H
+is perfect.
+∎
+Theorem 3.4
+.
+(a)
+Γ
+≅
+⟨
+h
+,
+t
+∣
+S
+Γ
+,
+h
+6
+⟩
+\Gamma\cong\langle h,t\mid S_{\Gamma},h^{6}\rangle
+, and all statements of Theorem
+2.2
+hold for
+G
+=
+Γ
+G=\Gamma
+,
+S
+=
+S
+Γ
+S=S_{\Gamma}
+and
+m
+=
+6
+m=6
+. In particular, the relation module of this presentation is cyclic, and the presentation has a relation gap.
+(b)
+There is no
+2
+2
+-complex
+K
+K
+, finite or infinite, with
+π
+1
+​
+K
+≅
+Γ
+\pi_{1}K\cong\Gamma
+and
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(K)=0
+. So
+def
+⁡
+(
+Γ
+)
+=
+0
+\defi(\Gamma)=0
+.
+(c)
+The complex
+X
+Γ
+X_{\Gamma}
+of Theorem
+2.2
+(d)
+, which has six cells and is the plus construction of the presentation complex of the torsion-free one-relator group
+⟨
+h
+,
+t
+∣
+S
+Γ
+⟩
+\langle h,t\mid S_{\Gamma}\rangle
+with respect to the perfect normal subgroup
+⟨
+⟨
+h
+6
+⟩
+⟩
+\langle\!\langle h^{6}\rangle\!\rangle
+, satisfies Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+and is not homotopy equivalent to a
+2
+2
+-complex, finite or infinite. The complex obtained from
+X
+Γ
+X_{\Gamma}
+by attaching a
+2
+2
+-cell along a loop that represents
+t
+t
+is contractible.
+Proof.
+(a) This follows from Lemma
+3.1
+and Theorem
+2.2
+.
+(b) Suppose that
+K
+K
+is such a complex. Then
+H
+1
+​
+(
+K
+)
+≅
+H
+1
+​
+(
+Γ
+)
+≅
+ℤ
+H_{1}(K)\cong H_{1}(\Gamma)\cong\mathbb{Z}
+is torsion-free, so
+K
+K
+is almost-acyclic. By Theorem
+3.2
+, the subgroup
+⟨
+z
+⟩
+\langle z\rangle
+of order two lies in a finitely generated perfect subgroup of
+Γ
+\Gamma
+, which is not trivial. This contradicts Lemma
+3.3
+. The complex of a presentation of
+Γ
+\Gamma
+of deficiency one would be a finite
+2
+2
+-complex with Euler characteristic zero and first homology
+ℤ
+\mathbb{Z}
+, so its second homology would be trivial. Hence
+def
+⁡
+(
+Γ
+)
+≤
+0
+\defi(\Gamma)\leq 0
+, and
+def
+⁡
+(
+Γ
+)
+=
+0
+\defi(\Gamma)=0
+by Theorem
+2.2
+(e).
+(c) By Theorem
+2.2
+(d), the complex
+X
+Γ
+X_{\Gamma}
+satisfies
+D
+⁡
+(
+2
+)
+D(2)
+, its second homology group is trivial, and it becomes contractible when a
+2
+2
+-cell is attached along a loop that represents
+t
+t
+. A
+2
+2
+-complex that is homotopy equivalent to
+X
+Γ
+X_{\Gamma}
+would have fundamental group
+Γ
+\Gamma
+and trivial second homology, which is impossible by (b).
+∎
+Remark 3.5
+.
+The generators
+h
+,
+t
+h,t
+of the presentation in Theorem
+3.4
+(a) are the elements
+b
+,
+t
+b,t
+of
+Γ
+\Gamma
+. By Theorem
+4.3
+below,
+Γ
+\Gamma
+has a free subgroup of index
+48
+48
+and rank
+24
+24
+.
+An infinite family
+For
+n
+≥
+1
+n\geq 1
+let
+Γ
+n
+\Gamma_{n}
+be the quotient of the free product of
+n
+n
+copies
+Γ
+(
+1
+)
+,
+…
+,
+Γ
+(
+n
+)
+\Gamma^{(1)},\dots,\Gamma^{(n)}
+of
+Γ
+\Gamma
+by the relations that identify the elements
+t
+t
+of all the copies. So
+Γ
+1
+=
+Γ
+\Gamma_{1}=\Gamma
+, and by Theorem
+3.4
+(a),
+Γ
+n
+=
+⟨
+h
+1
+,
+…
+,
+h
+n
+,
+t
+|
+S
+Γ
+(
+h
+i
+,
+t
+)
+,
+h
+i
+6
+(
+1
+≤
+i
+≤
+n
+)
+⟩
+.
+\Gamma_{n}=\bigl\langle h_{1},\dots,h_{n},t\bigm|S_{\Gamma}(h_{i},t),\ h_{i}^{6}\ (1\leq i\leq n)\bigr\rangle.
+This presentation has
+n
++
+1
+n+1
+generators and
+2
+​
+n
+2n
+relators.
+Theorem 3.6
+.
+Let
+n
+≥
+1
+n\geq 1
+. Then the following are true.
+(a)
+The groups
+Γ
+n
+\Gamma_{n}
+,
+n
+≥
+1
+n\geq 1
+, are pairwise non-isomorphic. Each of them has torsion,
+H
+1
+​
+(
+Γ
+n
+)
+≅
+ℤ
+H_{1}(\Gamma_{n})\cong\mathbb{Z}
+, and
+Γ
+n
+\Gamma_{n}
+is the normal closure of
+t
+t
+. There is no
+2
+2
+-complex
+K
+K
+, finite or infinite, with
+π
+1
+​
+K
+≅
+Γ
+n
+\pi_{1}K\cong\Gamma_{n}
+and
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(K)=0
+; in particular
+def
+⁡
+(
+Γ
+n
+)
+≤
+0
+\defi(\Gamma_{n})\leq 0
+.
+(b)
+The relation module of the presentation above is generated by the images of the
+n
+n
+relators
+S
+Γ
+​
+(
+h
+i
+,
+t
+)
+S_{\Gamma}(h_{i},t)
+, but the kernel of the presentation is not the normal closure of
+n
+n
+elements. So the presentation has a relation gap.
+(c)
+One can attach
+n
+n
+cells of dimension three to the presentation complex so that the resulting complex
+X
+Γ
+,
+n
+X_{\Gamma,n}
+, which has
+4
+​
+n
++
+2
+4n+2
+cells, is the plus construction of the aspherical presentation complex of the amalgam of
+n
+n
+copies of the one-relator group
+G
+^
+Γ
+=
+⟨
+h
+,
+t
+∣
+S
+Γ
+⟩
+\widehat{G}_{\Gamma}=\langle h,t\mid S_{\Gamma}\rangle
+along
+⟨
+t
+⟩
+\langle t\rangle
+, that is, of
+Γ
+^
+n
+=
+⟨
+h
+1
+,
+…
+,
+h
+n
+,
+t
+∣
+S
+Γ
+(
+h
+i
+,
+t
+)
+⟩
+\widehat{\Gamma}_{n}=\langle h_{1},\dots,h_{n},t\mid S_{\Gamma}(h_{i},t)\rangle
+with respect to the normal closure of the elements
+h
+i
+6
+h_{i}^{6}
+. The complex
+X
+Γ
+,
+n
+X_{\Gamma,n}
+satisfies Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+, has Euler characteristic zero and the integral homology of a circle, and is not homotopy equivalent to a
+2
+2
+-complex, finite or infinite.
+Proof.
+The group
+Γ
+n
+\Gamma_{n}
+is the fundamental group of a tree of groups with one vertex group
+⟨
+t
+⟩
+\langle t\rangle
+, the groups
+Γ
+(
+i
+)
+\Gamma^{(i)}
+as the other vertex groups, and edge groups
+⟨
+t
+⟩
+\langle t\rangle
+; since
+t
+t
+has infinite order in
+Γ
+\Gamma
+, the groups
+Γ
+(
+i
+)
+\Gamma^{(i)}
+embed in
+Γ
+n
+\Gamma_{n}
+[
+22
+, Chapter I, §4]
+. Similarly
+Γ
+^
+n
+\widehat{\Gamma}_{n}
+is the amalgam of
+n
+n
+copies of the torsion-free one-relator group
+G
+^
+Γ
+=
+⟨
+h
+,
+t
+∣
+S
+Γ
+⟩
+\widehat{G}_{\Gamma}=\langle h,t\mid S_{\Gamma}\rangle
+along
+⟨
+t
+⟩
+\langle t\rangle
+, and
+t
+t
+has infinite order in
+G
+^
+Γ
+\widehat{G}_{\Gamma}
+because its image generates
+H
+1
+​
+(
+G
+^
+Γ
+)
+≅
+ℤ
+H_{1}(\widehat{G}_{\Gamma})\cong\mathbb{Z}
+.
+(a) A finite subgroup of
+Γ
+n
+\Gamma_{n}
+fixes a vertex of the Bass–Serre tree
+[
+22
+, Chapter I, §6]
+, so it is conjugate into some
+Γ
+(
+i
+)
+\Gamma^{(i)}
+, and hence into the copy
+A
+(
+i
+)
+A^{(i)}
+of
+G
+​
+L
+​
+(
+2
+,
+3
+)
+GL(2,3)
+in it. The edge groups of the tree are infinite cyclic, so a nontrivial finite subgroup fixes exactly one vertex, and
+A
+(
+i
+)
+A^{(i)}
+is not conjugate into
+A
+(
+j
+)
+A^{(j)}
+for
+i
+≠
+j
+i\neq j
+. So
+Γ
+n
+\Gamma_{n}
+has exactly
+n
+n
+conjugacy classes of maximal finite subgroups. In
+H
+1
+​
+(
+Γ
+n
+)
+H_{1}(\Gamma_{n})
+the images of the
+h
+i
+h_{i}
+are trivial, by Theorem
+2.2
+(b) for
+Γ
+\Gamma
+, so
+H
+1
+​
+(
+Γ
+n
+)
+≅
+ℤ
+H_{1}(\Gamma_{n})\cong\mathbb{Z}
+, generated by
+t
+t
+. The quotient
+Γ
+n
+/
+⟨
+⟨
+t
+⟩
+⟩
+\Gamma_{n}/\langle\!\langle t\rangle\!\rangle
+is generated by the images of the groups
+Γ
+(
+i
+)
+/
+⟨
+⟨
+t
+⟩
+⟩
+\Gamma^{(i)}/\langle\!\langle t\rangle\!\rangle
+, which are trivial.
+Suppose that
+K
+K
+is a connected
+2
+2
+-complex, finite or infinite, with
+π
+1
+​
+K
+≅
+Γ
+n
+\pi_{1}K\cong\Gamma_{n}
+and
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(K)=0
+. Then
+K
+K
+is almost-acyclic. By Theorem
+3.2
+, the central involution
+z
+z
+of
+A
+(
+1
+)
+A^{(1)}
+lies in a finitely generated perfect subgroup
+Π
+\Pi
+of
+Γ
+n
+\Gamma_{n}
+. Killing the groups
+A
+(
+i
+)
+A^{(i)}
+,
+i
+≥
+2
+i\geq 2
+, defines a retraction
+r
+:
+Γ
+n
+→
+Γ
+(
+1
+)
+r\colon\Gamma_{n}\to\Gamma^{(1)}
+, and
+r
+⁡
+(
+Π
+)
+r(\Pi)
+is a finitely generated perfect subgroup of
+Γ
+(
+1
+)
+≅
+Γ
+\Gamma^{(1)}\cong\Gamma
+that contains
+z
+z
+. This contradicts Lemma
+3.3
+. So there is no such complex
+K
+K
+. A presentation of
+Γ
+n
+\Gamma_{n}
+of deficiency one would give a finite
+2
+2
+-complex with Euler characteristic zero and first homology
+ℤ
+\mathbb{Z}
+, so with trivial second homology. Hence
+def
+⁡
+(
+Γ
+n
+)
+≤
+0
+\defi(\Gamma_{n})\leq 0
+.
+(b) Let
+R
+R
+be the kernel of the map from the free group onto
+Γ
+n
+\Gamma_{n}
+, and let
+R
+S
+R_{S}
+be the normal closure of the relators
+S
+Γ
+​
+(
+h
+i
+,
+t
+)
+S_{\Gamma}(h_{i},t)
+. Then
+R
+/
+R
+S
+R/R_{S}
+is the normal closure
+P
+n
+P_{n}
+of the elements
+h
+i
+6
+h_{i}^{6}
+in
+Γ
+^
+n
+\widehat{\Gamma}_{n}
+. It is generated by conjugates of the images of the normal closures of
+h
+i
+6
+h_{i}^{6}
+in the copies of
+G
+^
+Γ
+\widehat{G}_{\Gamma}
+, and these normal closures are perfect by Theorem
+3.4
+(a). So
+P
+n
+P_{n}
+is perfect,
+R
+=
+R
+S
+​
+[
+R
+,
+R
+]
+R=R_{S}[R,R]
+, and the images of the relators
+S
+Γ
+​
+(
+h
+i
+,
+t
+)
+S_{\Gamma}(h_{i},t)
+generate the relation module. If
+R
+R
+were the normal closure of
+n
+n
+elements, then
+Γ
+n
+\Gamma_{n}
+would have a presentation of deficiency one, which is impossible by (a).
+(c) The presentation complex of
+Γ
+^
+n
+\widehat{\Gamma}_{n}
+is the union of
+n
+n
+copies of the aspherical presentation complex of
+G
+^
+Γ
+\widehat{G}_{\Gamma}
+along the circle
+t
+t
+, which is
+π
+1
+\pi_{1}
+-injective in each copy. Its universal covering is a tree-like union of contractible complexes along contractible subcomplexes, so it is contractible. Now the proof of Theorem
+2.2
+(d) applies. By (b), for each
+i
+i
+the boundary of the
+2
+2
+-cell
+e
+i
+e_{i}
+of
+h
+i
+6
+h_{i}^{6}
+in the universal covering is a combination
+∑
+j
+λ
+i
+​
+j
+​
+∂
+2
+e
+S
+,
+j
+\sum_{j}\lambda_{ij}\,\partial_{2}e_{S,j}
+of the boundaries of the
+2
+2
+-cells
+e
+S
+,
+j
+e_{S,j}
+of the relators
+S
+Γ
+​
+(
+h
+j
+,
+t
+)
+S_{\Gamma}(h_{j},t)
+, and we attach
+3
+3
+-cells along the elements
+ξ
+i
+=
+e
+i
+−
+∑
+j
+λ
+i
+​
+j
+​
+e
+S
+,
+j
+\xi_{i}=e_{i}-\sum_{j}\lambda_{ij}e_{S,j}
+of
+π
+2
+\pi_{2}
+. The relative cellular chain complex of the universal coverings is
+(
+ℤ
+​
+Γ
+n
+)
+n
+→
+(
+ℤ
+​
+Γ
+n
+)
+n
+(\mathbb{Z}\Gamma_{n})^{n}\to(\mathbb{Z}\Gamma_{n})^{n}
+with the identity map. So
+X
+Γ
+,
+n
+X_{\Gamma,n}
+is the plus construction, and it satisfies
+D
+⁡
+(
+2
+)
+D(2)
+. It has
+1
++
+(
+n
++
+1
+)
++
+2
+​
+n
++
+n
+=
+4
+​
+n
++
+2
+1+(n+1)+2n+n=4n+2
+cells and Euler characteristic
+1
+−
+(
+n
++
+1
+)
++
+2
+​
+n
+−
+n
+=
+0
+1-(n+1)+2n-n=0
+. Its integral homology is that of the presentation complex of
+Γ
+^
+n
+\widehat{\Gamma}_{n}
+. This
+2
+2
+-complex has Euler characteristic zero, and its first homology group is
+H
+1
+​
+(
+Γ
+^
+n
+)
+≅
+H
+1
+​
+(
+Γ
+n
+)
+≅
+ℤ
+H_{1}(\widehat{\Gamma}_{n})\cong H_{1}(\Gamma_{n})\cong\mathbb{Z}
+, because
+P
+n
+P_{n}
+is perfect; so its second homology group is trivial. Hence a
+2
+2
+-complex
+K
+K
+that is homotopy equivalent to
+X
+Γ
+,
+n
+X_{\Gamma,n}
+would have
+π
+1
+​
+K
+≅
+Γ
+n
+\pi_{1}K\cong\Gamma_{n}
+and
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(K)=0
+, which is impossible by (a).
+∎
+So the complexes
+X
+Γ
+,
+n
+X_{\Gamma,n}
+are counterexamples to Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem with pairwise non-isomorphic fundamental groups, and each of them is the plus construction of a finite aspherical
+2
+2
+-complex.
+Soluble groups
+A
+A
+The proof that
+def
+⁡
+(
+Γ
+)
+=
+0
+\defi(\Gamma)=0
+uses only two properties of the triple
+(
+σ
+Γ
+,
+3
+,
+2
+)
+(\sigma_{\Gamma},3,2)
+: the group
+A
+A
+is soluble, and
+n
+=
+2
+n=2
+. The second property can be weakened.
+Proposition 3.7
+.
+Let
+(
+σ
+,
+k
+,
+n
+)
+(\sigma,k,n)
+satisfy
+(A1)–(A3)
+, and suppose that
+A
+A
+is soluble and
+n
+n
+is a power of a prime
+p
+p
+. Then the following are true.
+(a)
+The group
+G
+G
+has no nontrivial finitely generated perfect subgroups.
+(b)
+There is no
+2
+2
+-complex
+K
+K
+, finite or infinite, with
+π
+1
+​
+K
+≅
+G
+\pi_{1}K\cong G
+and
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(K)=0
+. So
+def
+⁡
+(
+G
+)
+=
+0
+\defi(G)=0
+, and the complex
+X
+X
+with six cells is not homotopy equivalent to a
+2
+2
+-complex, finite or infinite.
+Proof.
+(a) Let
+H
+H
+be a nontrivial finitely generated perfect subgroup of
+G
+G
+. The reduction in the proof of Lemma
+3.3
+, up to the Mayer–Vietoris sequence, uses only that
+A
+A
+is soluble. As there,
+H
+H
+is the fundamental group of a tree of groups with
+r
+≥
+1
+r\geq 1
+vertices and
+r
+−
+1
+r-1
+edges; in this tree of groups every vertex group
+H
+v
+H_{v}
+is a nontrivial subgroup of a conjugate of
+A
+A
+, and every edge group
+H
+e
+H_{e}
+is a subgroup of a conjugate of the cyclic group
+⟨
+x
+⟩
+\langle x\rangle
+of order
+n
+n
+. The Mayer–Vietoris sequence shows that the map
+⨁
+e
+H
+1
+​
+(
+H
+e
+)
+⟶
+⨁
+v
+H
+1
+​
+(
+H
+v
+)
+\bigoplus_{e}H_{1}(H_{e})\longrightarrow\bigoplus_{v}H_{1}(H_{v})
+is surjective, because
+H
+1
+​
+(
+H
+)
+=
+0
+H_{1}(H)=0
+. Its source is a finite abelian
+p
+p
+-group, so each group
+H
+1
+​
+(
+H
+v
+)
+H_{1}(H_{v})
+is a
+p
+p
+-group. It is not trivial, because
+H
+v
+H_{v}
+is a nontrivial soluble group. Tensoring with the field
+𝔽
+p
+\mathbb{F}_{p}
+preserves surjectivity. Each
+H
+1
+​
+(
+H
+e
+)
+⊗
+𝔽
+p
+H_{1}(H_{e})\otimes\mathbb{F}_{p}
+has dimension at most one, because
+H
+e
+H_{e}
+is cyclic, and each
+H
+1
+​
+(
+H
+v
+)
+⊗
+𝔽
+p
+H_{1}(H_{v})\otimes\mathbb{F}_{p}
+has dimension at least one. So
+r
+≤
+r
+−
+1
+r\leq r-1
+, a contradiction.
+(b) Let
+K
+K
+be such a complex. Then
+H
+1
+​
+(
+K
+)
+≅
+H
+1
+​
+(
+G
+)
+≅
+ℤ
+H_{1}(K)\cong H_{1}(G)\cong\mathbb{Z}
+, so
+K
+K
+is almost-acyclic. By Theorem
+3.2
+, the subgroup
+⟨
+x
+⟩
+\langle x\rangle
+lies in a finitely generated perfect subgroup of
+G
+G
+, which is not trivial. This contradicts (a). The rest follows as in the proof of Theorem
+3.4
+(b),(c).
+∎
+For
+Γ
+\Gamma
+, statement (a) is Lemma
+3.3
+, whose proof counts orders instead of dimensions; that proof applies to every soluble
+A
+A
+with
+n
+=
+2
+n=2
+.
+4.
+The module
+π
+2
+​
+(
+X
+)
+\pi_{2}(X)
+and coverings
+In this section
+σ
+\sigma
+,
+k
+k
+,
+n
+n
+,
+m
+=
+k
+​
+n
+m=kn
+, the groups
+B
+B
+,
+A
+A
+,
+C
+C
+,
+G
+G
+,
+G
+^
+\widehat{G}
+,
+P
+P
+, and the complex
+X
+X
+are as in Section
+2
+, and we assume (A1)–(A3).
+Lemma 4.1
+.
+The word
+σ
+\sigma
+is not a proper power,
+B
+B
+is torsion-free, and the presentation complex of
+B
+B
+is aspherical. The elements
+h
+k
+h^{k}
+and
+u
+u
+of
+B
+B
+have infinite order, and
+G
+^
+\widehat{G}
+is the HNN extension
+⟨
+B
+,
+t
+∣
+t
+h
+k
+t
+−
+1
+=
+u
+⟩
+\langle B,t\mid th^{k}t^{-1}=u\rangle
+. The intersection of
+P
+P
+with
+B
+B
+is
+C
+C
+.
+Proof.
+By (A3) and Lemma
+2.1
+(a), the exponent sums of
+h
+h
+and
+u
+u
+in
+σ
+\sigma
+are
+±
+1
+\pm 1
+and
+0
+0
+. So
+σ
+\sigma
+is not a proper power. Hence
+B
+B
+is torsion-free
+[
+16
+]
+and its presentation complex is aspherical
+[
+17
+]
+. The images of
+h
+k
+h^{k}
+and
+u
+u
+in
+A
+A
+are
+y
+y
+and
+x
+x
+, which are not trivial; so
+h
+k
+h^{k}
+and
+u
+u
+are nontrivial elements of the torsion-free group
+B
+B
+, and they have infinite order. The presentation of
+G
+^
+\widehat{G}
+in the proof of Theorem
+2.2
+(a) shows that
+G
+^
+\widehat{G}
+is this HNN extension. The map
+B
+→
+G
+^
+→
+G
+B\to\widehat{G}\to G
+is the composition of
+B
+→
+A
+B\to A
+with the embedding of
+A
+A
+in
+G
+G
+, so its kernel
+P
+∩
+B
+P\cap B
+is
+C
+C
+.
+∎
+Let
+C
+x
+=
+⟨
+x
+⟩
+≤
+A
+C_{x}=\langle x\rangle\leq A
+, a group of order
+n
+n
+. Let
+M
+=
+H
+1
+​
+(
+C
+,
+ℤ
+)
+M=H_{1}(C;\mathbb{Z})
+and
+M
+2
+=
+H
+2
+​
+(
+C
+,
+ℤ
+)
+M_{2}=H_{2}(C;\mathbb{Z})
+. The group
+B
+B
+acts on
+M
+M
+and
+M
+2
+M_{2}
+by conjugation, and since
+C
+C
+acts trivially, these are
+ℤ
+​
+A
+\mathbb{Z}A
+-modules. Define
+θ
+:
+ℤ
+⁡
+[
+A
+/
+C
+x
+]
+⟶
+M
+,
+a
+​
+C
+x
+⟼
+a
+⋅
+[
+u
+n
+]
+,
+J
+=
+ker
+⁡
+θ
+.
+\theta\colon\mathbb{Z}[A/C_{x}]\longrightarrow M,\qquad aC_{x}\longmapsto a\cdot[u^{n}],\qquad J=\ker\theta.
+This is well defined, because
+u
+u
+commutes with
+u
+n
+u^{n}
+, so
+x
+x
+fixes the class
+[
+u
+n
+]
+[u^{n}]
+. It is surjective, because
+C
+C
+is the normal closure of
+u
+n
+u^{n}
+in
+B
+B
+. Let
+r
+r
+be the rank of
+M
+M
+.
+Theorem 4.2
+.
+(a)
+The groups
+M
+2
+M_{2}
+and
+J
+J
+are free abelian of ranks
+r
+−
+1
+r-1
+and
+|
+A
+|
+/
+n
+−
+r
+|A|/n-r
+.
+(b)
+There is an exact sequence of
+ℤ
+​
+G
+\mathbb{Z}G
+-modules
+0
+⟶
+ℤ
+​
+G
+⊗
+ℤ
+​
+A
+M
+2
+⟶
+π
+2
+​
+(
+X
+)
+⟶
+ℤ
+​
+G
+⊗
+ℤ
+​
+A
+J
+⟶
+0
+.
+0\longrightarrow\mathbb{Z}G\otimes_{\mathbb{Z}A}M_{2}\longrightarrow\pi_{2}(X)\longrightarrow\mathbb{Z}G\otimes_{\mathbb{Z}A}J\longrightarrow 0.
+(c)
+Let
+e
+x
+=
+1
+n
+​
+∑
+c
+∈
+C
+x
+c
+e_{x}=\frac{1}{n}\sum_{c\in C_{x}}c
+and
+e
+A
+=
+1
+|
+A
+|
+​
+∑
+a
+∈
+A
+a
+e_{A}=\frac{1}{|A|}\sum_{a\in A}a
+, and let
+e
+=
+e
+x
+−
+e
+A
+∈
+ℚ
+​
+A
+e=e_{x}-e_{A}\in\mathbb{Q}A
+. Then
+e
+e
+is an idempotent, and
+π
+2
+​
+(
+X
+)
+⊗
+ℚ
+≅
+ℚ
+​
+G
+​
+e
+\pi_{2}(X)\otimes\mathbb{Q}\cong\mathbb{Q}G\,e
+as
+ℚ
+​
+G
+\mathbb{Q}G
+-modules.
+Proof.
+(a) The covering of the presentation complex of
+B
+B
+with fundamental group
+C
+C
+is a finite aspherical
+2
+2
+-complex with Euler characteristic
+|
+A
+|
+⋅
+0
+=
+0
+|A|\cdot 0=0
+. So
+1
+−
+r
++
+rk
+⁡
+M
+2
+=
+0
+1-r+\operatorname{rk}M_{2}=0
+, and
+M
+2
+M_{2}
+is free abelian, being the second homology group of a
+2
+2
+-complex. The group
+J
+J
+is a subgroup of the free abelian group
+ℤ
+⁡
+[
+A
+/
+C
+x
+]
+\mathbb{Z}[A/C_{x}]
+of rank
+|
+A
+|
+/
+n
+|A|/n
+, and
+θ
+\theta
+is surjective.
+(b) The group
+P
+P
+acts on the Bass–Serre tree
+T
+^
+\widehat{T}
+of the HNN extension
+G
+^
+=
+⟨
+B
+,
+t
+∣
+t
+h
+k
+t
+−
+1
+=
+u
+⟩
+\widehat{G}=\langle B,t\mid th^{k}t^{-1}=u\rangle
+. By Lemma
+4.1
+, the stabilizers in
+P
+P
+of the vertices are the conjugates of
+C
+C
+, and the stabilizers of the edges are the conjugates of
+⟨
+u
+n
+⟩
+\langle u^{n}\rangle
+. Since
+G
+^
+/
+P
+≅
+G
+\widehat{G}/P\cong G
+, the quotient graph
+P
+\
+T
+^
+P\backslash\widehat{T}
+has vertex set
+G
+/
+A
+G/A
+and edge set
+G
+/
+C
+x
+G/C_{x}
+, with the incidence of the Bass–Serre tree
+T
+T
+of the HNN extension
+G
+=
+⟨
+A
+,
+t
+∣
+t
+y
+t
+−
+1
+=
+x
+⟩
+G=\langle A,t\mid tyt^{-1}=x\rangle
+; so it is the tree
+T
+T
+. The Mayer–Vietoris sequence of this tree of groups
+[
+6
+, Chapter VII, §9]
+is a sequence of
+ℤ
+​
+G
+\mathbb{Z}G
+-modules, because
+P
+P
+is normal in
+G
+^
+\widehat{G}
+and acts trivially on its own homology, and it gives
+0
+⟶
+⨁
+v
+H
+2
+​
+(
+P
+v
+)
+⟶
+H
+2
+​
+(
+P
+)
+⟶
+⨁
+e
+H
+1
+​
+(
+P
+e
+)
+→
+𝑑
+⨁
+v
+H
+1
+​
+(
+P
+v
+)
+⟶
+H
+1
+​
+(
+P
+)
+=
+0
+,
+0\longrightarrow\bigoplus_{v}H_{2}(P_{v})\longrightarrow H_{2}(P)\longrightarrow\bigoplus_{e}H_{1}(P_{e})\xrightarrow{\ d\ }\bigoplus_{v}H_{1}(P_{v})\longrightarrow H_{1}(P)=0,
+where the sequence starts with
+0
+0
+because
+H
+2
+​
+(
+P
+e
+)
+=
+0
+H_{2}(P_{e})=0
+for the infinite cyclic edge groups
+P
+e
+P_{e}
+, and
+H
+1
+​
+(
+P
+)
+=
+0
+H_{1}(P)=0
+by Theorem
+2.2
+(a). Here
+⨁
+v
+H
+2
+​
+(
+P
+v
+)
+≅
+ℤ
+​
+G
+⊗
+ℤ
+​
+A
+M
+2
+\bigoplus_{v}H_{2}(P_{v})\cong\mathbb{Z}G\otimes_{\mathbb{Z}A}M_{2}
+,
+⨁
+v
+H
+1
+​
+(
+P
+v
+)
+≅
+ℤ
+​
+G
+⊗
+ℤ
+​
+A
+M
+\bigoplus_{v}H_{1}(P_{v})\cong\mathbb{Z}G\otimes_{\mathbb{Z}A}M
+and
+⨁
+e
+H
+1
+​
+(
+P
+e
+)
+≅
+ℤ
+⁡
+[
+G
+/
+C
+x
+]
+=
+ℤ
+​
+G
+⊗
+ℤ
+​
+A
+ℤ
+⁡
+[
+A
+/
+C
+x
+]
+\bigoplus_{e}H_{1}(P_{e})\cong\mathbb{Z}[G/C_{x}]=\mathbb{Z}G\otimes_{\mathbb{Z}A}\mathbb{Z}[A/C_{x}]
+. The edge with stabilizer
+⟨
+u
+⟩
+=
+t
+⁡
+⟨
+h
+k
+⟩
+​
+t
+−
+1
+\langle u\rangle=t\langle h^{k}\rangle t^{-1}
+joins the vertices with stabilizers
+B
+B
+and
+t
+​
+B
+​
+t
+−
+1
+tBt^{-1}
+. Its group in
+P
+P
+is generated by
+u
+n
+=
+t
+​
+h
+m
+​
+t
+−
+1
+u^{n}=th^{m}t^{-1}
+, which maps to
+[
+u
+n
+]
+[u^{n}]
+in
+H
+1
+​
+(
+C
+)
+H_{1}(C)
+and to the class of
+t
+​
+h
+m
+​
+t
+−
+1
+th^{m}t^{-1}
+in
+H
+1
+​
+(
+t
+​
+C
+​
+t
+−
+1
+)
+H_{1}(tCt^{-1})
+; this class is zero by (A2). So
+d
+=
+ℤ
+​
+G
+⊗
+ℤ
+​
+A
+θ
+d=\mathbb{Z}G\otimes_{\mathbb{Z}A}\theta
+, up to signs. The functor
+ℤ
+G
+⊗
+ℤ
+​
+A
+−
+\mathbb{Z}G\otimes_{\mathbb{Z}A}-
+is exact, so
+ker
+⁡
+d
+≅
+ℤ
+​
+G
+⊗
+ℤ
+​
+A
+J
+\ker d\cong\mathbb{Z}G\otimes_{\mathbb{Z}A}J
+. Finally
+π
+2
+​
+(
+X
+)
+≅
+H
+2
+​
+(
+P
+,
+ℤ
+)
+\pi_{2}(X)\cong H_{2}(P;\mathbb{Z})
+by Theorem
+2.2
+(d).
+(c) The ring
+ℚ
+​
+A
+\mathbb{Q}A
+is semisimple. The rational chain complex of the covering of the presentation complex of
+B
+B
+with fundamental group
+C
+C
+is
+ℚ
+​
+A
+→
+(
+ℚ
+​
+A
+)
+2
+→
+ℚ
+​
+A
+\mathbb{Q}A\to(\mathbb{Q}A)^{2}\to\mathbb{Q}A
+, and its homology modules are
+ℚ
+\mathbb{Q}
+,
+M
+⊗
+ℚ
+M\otimes\mathbb{Q}
+and
+M
+2
+⊗
+ℚ
+M_{2}\otimes\mathbb{Q}
+. Every finitely generated
+ℚ
+​
+A
+\mathbb{Q}A
+-module is projective, so every short exact sequence of such modules splits, and the alternating sums of the chain modules and of the homology modules of this complex are equal in the Grothendieck group of
+ℚ
+​
+A
+\mathbb{Q}A
+. The alternating sum of the chain modules is
+ℚ
+​
+A
+−
+2
+​
+ℚ
+​
+A
++
+ℚ
+​
+A
+=
+0
+\mathbb{Q}A-2\,\mathbb{Q}A+\mathbb{Q}A=0
+. Since finitely generated
+ℚ
+​
+A
+\mathbb{Q}A
+-modules with the same class in the Grothendieck group are isomorphic (Krull–Schmidt), we get
+M
+⊗
+ℚ
+≅
+(
+M
+2
+⊗
+ℚ
+)
+⊕
+ℚ
+M\otimes\mathbb{Q}\cong(M_{2}\otimes\mathbb{Q})\oplus\mathbb{Q}
+. Also
+ℚ
+⁡
+[
+A
+/
+C
+x
+]
+≅
+(
+J
+⊗
+ℚ
+)
+⊕
+(
+M
+⊗
+ℚ
+)
+\mathbb{Q}[A/C_{x}]\cong(J\otimes\mathbb{Q})\oplus(M\otimes\mathbb{Q})
+, because the sequence
+0
+→
+J
+⊗
+ℚ
+→
+ℚ
+⁡
+[
+A
+/
+C
+x
+]
+→
+M
+⊗
+ℚ
+→
+0
+0\to J\otimes\mathbb{Q}\to\mathbb{Q}[A/C_{x}]\to M\otimes\mathbb{Q}\to 0
+splits. Canceling the trivial module
+ℚ
+\mathbb{Q}
+, again by Krull–Schmidt, we get
+(
+M
+2
+⊗
+ℚ
+)
+⊕
+(
+J
+⊗
+ℚ
+)
+≅
+W
+(M_{2}\otimes\mathbb{Q})\oplus(J\otimes\mathbb{Q})\cong W
+, where
+W
+W
+is the kernel of the augmentation
+ℚ
+⁡
+[
+A
+/
+C
+x
+]
+→
+ℚ
+\mathbb{Q}[A/C_{x}]\to\mathbb{Q}
+. The rationalized sequence of (b) splits, because its last term is induced from a projective
+ℚ
+​
+A
+\mathbb{Q}A
+-module. So
+π
+2
+​
+(
+X
+)
+⊗
+ℚ
+≅
+ℚ
+​
+G
+⊗
+ℚ
+​
+A
+W
+\pi_{2}(X)\otimes\mathbb{Q}\cong\mathbb{Q}G\otimes_{\mathbb{Q}A}W
+. We have
+e
+x
+​
+e
+A
+=
+e
+A
+​
+e
+x
+=
+e
+A
+e_{x}e_{A}=e_{A}e_{x}=e_{A}
+, so
+e
+e
+is an idempotent,
+ℚ
+⁡
+[
+A
+/
+C
+x
+]
+≅
+ℚ
+​
+A
+​
+e
+x
+=
+ℚ
+​
+A
+​
+e
+⊕
+ℚ
+​
+A
+​
+e
+A
+\mathbb{Q}[A/C_{x}]\cong\mathbb{Q}Ae_{x}=\mathbb{Q}Ae\oplus\mathbb{Q}Ae_{A}
+, and
+ℚ
+​
+A
+​
+e
+≅
+W
+\mathbb{Q}Ae\cong W
+. Hence
+ℚ
+​
+G
+⊗
+ℚ
+​
+A
+W
+≅
+ℚ
+​
+G
+​
+e
+\mathbb{Q}G\otimes_{\mathbb{Q}A}W\cong\mathbb{Q}Ge
+.
+∎
+For
+Γ
+\Gamma
+we have
+|
+A
+|
+/
+n
+=
+24
+|A|/n=24
+and
+r
+=
+17
+r=17
+, so the ranks of
+M
+2
+M_{2}
+and
+J
+J
+are
+16
+16
+and
+7
+7
+.
+Theorem 4.3
+.
+Let
+H
+H
+be a torsion-free subgroup of
+G
+G
+of finite index
+d
+d
+, and let
+X
+H
+X_{H}
+be the covering of
+X
+X
+with fundamental group
+H
+H
+. Then
+|
+A
+|
+|A|
+divides
+d
+d
+,
+H
+H
+is free of rank
+1
++
+d
+/
+n
+−
+d
+/
+|
+A
+|
+1+d/n-d/|A|
+, the
+ℤ
+​
+H
+\mathbb{Z}H
+-module
+π
+2
+​
+(
+X
+H
+)
+\pi_{2}(X_{H})
+is free of rank
+(
+|
+A
+|
+/
+n
+−
+1
+)
+​
+d
+/
+|
+A
+|
+(|A|/n-1)\,d/|A|
+, and
+X
+H
+≃
+⋁
+1
++
+d
+/
+n
+−
+d
+/
+|
+A
+|
+S
+1
+∨
+⋁
+(
+|
+A
+|
+/
+n
+−
+1
+)
+​
+d
+/
+|
+A
+|
+S
+2
+.
+X_{H}\simeq\bigvee^{1+d/n-d/|A|}S^{1}\ \vee\ \bigvee^{(|A|/n-1)d/|A|}S^{2}.
+Such subgroups
+H
+H
+exist, with
+d
+=
+|
+A
+|
+d=|A|
+. The universal covering
+X
+~
+\widetilde{X}
+is homotopy equivalent to a wedge of countably many
+2
+2
+-spheres; there are infinitely many of them unless
+|
+A
+|
+=
+n
+|A|=n
+, in which case
+X
+~
+\widetilde{X}
+is contractible.
+Proof.
+We first construct
+H
+H
+with
+d
+=
+|
+A
+|
+d=|A|
+. Let
+A
+A
+act on itself by left multiplication. In this regular action the elements
+y
+y
+and
+x
+x
+, which have the same order
+n
+n
+, both act as products of
+|
+A
+|
+/
+n
+|A|/n
+disjoint cycles of length
+n
+n
+. So there is a permutation
+τ
+\tau
+of
+A
+A
+with
+τ
+​
+y
+​
+τ
+−
+1
+=
+x
+\tau y\tau^{-1}=x
+as permutations, and the regular action of
+A
+A
+together with
+t
+↦
+τ
+t\mapsto\tau
+defines an action of
+G
+G
+on the set
+A
+A
+. It is transitive. Let
+H
+H
+be the stabilizer of a point; it has index
+|
+A
+|
+|A|
+. Every conjugate
+g
+​
+A
+​
+g
+−
+1
+gAg^{-1}
+acts freely, so
+H
+∩
+g
+​
+A
+​
+g
+−
+1
+=
+1
+H\cap gAg^{-1}=1
+. Every finite subgroup of
+G
+G
+is conjugate into
+A
+A
+[
+22
+, Chapter I, §6]
+, so
+H
+H
+is torsion-free.
+Now let
+H
+H
+be any torsion-free subgroup of index
+d
+d
+. The subgroup
+H
+H
+meets every conjugate of
+A
+A
+trivially. So
+A
+A
+acts freely on
+G
+/
+H
+G/H
+, and
+|
+A
+|
+|A|
+divides
+d
+d
+. The group
+H
+H
+acts freely on the Bass–Serre tree
+T
+T
+of
+G
+G
+, so it is free
+[
+22
+, Chapter I, §3.3]
+, and the quotient graph has
+d
+/
+|
+A
+|
+d/|A|
+vertices and
+d
+/
+n
+d/n
+edges; this gives the rank of
+H
+H
+.
+For a
+ℤ
+​
+A
+\mathbb{Z}A
+-module
+D
+D
+that is free abelian of finite rank, the double coset formula gives
+ℤ
+​
+G
+⊗
+ℤ
+​
+A
+D
+≅
+⨁
+ℤ
+​
+H
+⊗
+ℤ
+D
+\mathbb{Z}G\otimes_{\mathbb{Z}A}D\cong\bigoplus\mathbb{Z}H\otimes_{\mathbb{Z}}D
+as
+ℤ
+​
+H
+\mathbb{Z}H
+-modules, where the sum is over the
+d
+/
+|
+A
+|
+d/|A|
+double cosets
+H
+​
+g
+​
+A
+HgA
+; here we use that
+H
+∩
+g
+​
+A
+​
+g
+−
+1
+=
+1
+H\cap gAg^{-1}=1
+. Applying this to
+D
+=
+M
+2
+D=M_{2}
+and
+D
+=
+J
+D=J
+in Theorem
+4.2
+(b), we obtain an exact sequence of
+ℤ
+​
+H
+\mathbb{Z}H
+-modules
+0
+→
+(
+ℤ
+​
+H
+)
+(
+r
+−
+1
+)
+​
+d
+/
+|
+A
+|
+→
+π
+2
+​
+(
+X
+H
+)
+→
+(
+ℤ
+​
+H
+)
+(
+|
+A
+|
+/
+n
+−
+r
+)
+​
+d
+/
+|
+A
+|
+→
+0
+.
+0\to(\mathbb{Z}H)^{(r-1)d/|A|}\to\pi_{2}(X_{H})\to(\mathbb{Z}H)^{(|A|/n-r)d/|A|}\to 0.
+It splits, because the last module is free. So
+π
+2
+​
+(
+X
+H
+)
+\pi_{2}(X_{H})
+is free of the stated rank.
+Choose loops that represent a basis of
+H
+H
+, and maps of
+2
+2
+-spheres that represent a
+ℤ
+​
+H
+\mathbb{Z}H
+-basis of
+π
+2
+​
+(
+X
+H
+)
+\pi_{2}(X_{H})
+. Together they give a map from the wedge to
+X
+H
+X_{H}
+that induces isomorphisms of
+π
+1
+\pi_{1}
+and
+π
+2
+\pi_{2}
+. The homology of the universal covering of
+X
+H
+X_{H}
+vanishes in degrees at least three, because
+X
+X
+satisfies
+D
+⁡
+(
+2
+)
+D(2)
+and has dimension three. So the lift of the map to universal coverings induces isomorphisms on homology, and it is a homotopy equivalence of simply connected complexes. By Whitehead’s theorem, the map is a homotopy equivalence. The same argument with the trivial group shows that
+X
+~
+\widetilde{X}
+is homotopy equivalent to a wedge of
+2
+2
+-spheres, since
+π
+2
+​
+(
+X
+~
+)
+=
+H
+2
+​
+(
+X
+~
+)
+\pi_{2}(\widetilde{X})=H_{2}(\widetilde{X})
+is free abelian by Theorem
+4.2
+(a),(b). The ranks of
+M
+2
+M_{2}
+and
+J
+J
+are
+r
+−
+1
+r-1
+and
+|
+A
+|
+/
+n
+−
+r
+|A|/n-r
+, which are nonnegative and add up to
+|
+A
+|
+/
+n
+−
+1
+|A|/n-1
+. If
+|
+A
+|
+>
+n
+|A|>n
+, then
+M
+2
+M_{2}
+or
+J
+J
+is nonzero, and for a nonzero
+ℤ
+​
+A
+\mathbb{Z}A
+-module
+D
+D
+that is free abelian of finite rank the group
+ℤ
+​
+G
+⊗
+ℤ
+​
+A
+D
+\mathbb{Z}G\otimes_{\mathbb{Z}A}D
+is free abelian of infinite rank, because
+A
+A
+has infinite index in
+G
+G
+; so
+π
+2
+​
+(
+X
+~
+)
+\pi_{2}(\widetilde{X})
+has infinite rank. If
+|
+A
+|
+=
+n
+|A|=n
+, then
+r
+=
+1
+r=1
+, so
+M
+2
+=
+J
+=
+0
+M_{2}=J=0
+and
+π
+2
+​
+(
+X
+~
+)
+=
+0
+\pi_{2}(\widetilde{X})=0
+, and
+X
+~
+\widetilde{X}
+is contractible.
+∎
+For
+Γ
+\Gamma
+and its free subgroup of index
+48
+48
+we obtain a wedge of
+24
+24
+circles and
+23
+23
+spheres. In particular, the complex
+X
+Γ
+X_{\Gamma}
+, which is not homotopy equivalent to a
+2
+2
+-complex, has a finite covering that is.
+Cyclic coverings
+Let
+ε
+:
+G
+→
+ℤ
+\varepsilon\colon G\to\mathbb{Z}
+be the homomorphism with
+ε
+⁡
+(
+t
+)
+=
+1
+\varepsilon(t)=1
+and
+ε
+⁡
+(
+A
+)
+=
+0
+\varepsilon(A)=0
+. For
+d
+≥
+1
+d\geq 1
+let
+G
+⁡
+(
+d
+)
+=
+ε
+−
+1
+​
+(
+d
+​
+ℤ
+)
+G(d)=\varepsilon^{-1}(d\mathbb{Z})
+, a normal subgroup of index
+d
+d
+, and let
+G
+⁡
+(
+∞
+)
+=
+ker
+⁡
+ε
+G(\infty)=\ker\varepsilon
+, the normal closure of
+A
+A
+. As in the introduction,
+X
+⁡
+(
+d
+)
+X(d)
+and
+X
+⁡
+(
+∞
+)
+X(\infty)
+are the coverings of
+X
+X
+with fundamental groups
+G
+⁡
+(
+d
+)
+G(d)
+and
+G
+⁡
+(
+∞
+)
+G(\infty)
+. The complex
+X
+⁡
+(
+d
+)
+X(d)
+is finite and has
+6
+​
+d
+6d
+cells, and
+X
+⁡
+(
+∞
+)
+X(\infty)
+is countable.
+Proposition 4.4
+.
+(a)
+The complex
+X
+⁡
+(
+∞
+)
+X(\infty)
+is acyclic, and for every
+d
+≥
+1
+d\geq 1
+the complex
+X
+⁡
+(
+d
+)
+X(d)
+has the integral homology of a circle. So
+G
+⁡
+(
+∞
+)
+G(\infty)
+is perfect and
+H
+2
+​
+(
+G
+​
+(
+∞
+)
+)
+=
+0
+H_{2}(G(\infty))=0
+, and
+H
+1
+​
+(
+G
+​
+(
+d
+)
+)
+≅
+ℤ
+H_{1}(G(d))\cong\mathbb{Z}
+and
+H
+2
+​
+(
+G
+​
+(
+d
+)
+)
+=
+0
+H_{2}(G(d))=0
+.
+(b)
+For every
+d
+≥
+1
+d\geq 1
+the complexes
+X
+⁡
+(
+d
+)
+X(d)
+and
+X
+⁡
+(
+∞
+)
+X(\infty)
+satisfy Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+.
+Proof.
+(a) Let
+Λ
+=
+ℤ
+⁡
+[
+s
+,
+s
+−
+1
+]
+\Lambda=\mathbb{Z}[s,s^{-1}]
+, a
+ℤ
+​
+G
+\mathbb{Z}G
+-module on which
+g
+∈
+G
+g\in G
+acts as multiplication by
+s
+ε
+⁡
+(
+g
+)
+s^{\varepsilon(g)}
+, and let
+Λ
+d
+=
+Λ
+/
+(
+s
+d
+−
+1
+)
+\Lambda_{d}=\Lambda/(s^{d}-1)
+. Then
+H
+∗
+​
+(
+X
+⁡
+(
+∞
+)
+)
+≅
+H
+∗
+​
+(
+X
+,
+Λ
+)
+H_{*}(X(\infty))\cong H_{*}(X;\Lambda)
+and
+H
+∗
+​
+(
+X
+⁡
+(
+d
+)
+)
+≅
+H
+∗
+​
+(
+X
+,
+Λ
+d
+)
+H_{*}(X(d))\cong H_{*}(X;\Lambda_{d})
+. By Theorem
+2.2
+(d), these groups are isomorphic to
+H
+∗
+​
+(
+Y
+^
+,
+Λ
+)
+H_{*}(\widehat{Y};\Lambda)
+and
+H
+∗
+​
+(
+Y
+^
+,
+Λ
+d
+)
+H_{*}(\widehat{Y};\Lambda_{d})
+, where
+G
+^
+\widehat{G}
+acts through
+G
+^
+→
+G
+\widehat{G}\to G
+. The chain complex of
+Y
+^
+\widehat{Y}
+with coefficients in
+Λ
+\Lambda
+is
+Λ
+→
+∂
+2
+Λ
+2
+→
+∂
+1
+Λ
+,
+\Lambda\xrightarrow{\ \partial_{2}\ }\Lambda^{2}\xrightarrow{\ \partial_{1}\ }\Lambda,
+where
+∂
+1
+\partial_{1}
+sends the basis elements of the
+1
+1
+-cells
+h
+h
+and
+t
+t
+to
+0
+0
+and
+s
+−
+1
+s-1
+, and
+∂
+2
+\partial_{2}
+sends the basis element of the
+2
+2
+-cell to the images of the Fox derivatives of
+S
+S
+under the ring homomorphism
+φ
+:
+ℤ
+​
+F
+→
+Λ
+\varphi\colon\mathbb{Z}F\to\Lambda
+with
+φ
+⁡
+(
+h
+)
+=
+1
+\varphi(h)=1
+,
+φ
+⁡
+(
+t
+)
+=
+s
+\varphi(t)=s
+. Let
+w
+=
+t
+​
+h
+k
+​
+t
+−
+1
+w=th^{k}t^{-1}
+, so that
+S
+=
+σ
+⁡
+(
+h
+,
+w
+)
+S=\sigma(h,w)
+and
+φ
+⁡
+(
+w
+)
+=
+1
+\varphi(w)=1
+. Then
+φ
+⁡
+(
+∂
+w
+/
+∂
+h
+)
+=
+φ
+⁡
+(
+t
+⁡
+(
+1
++
+h
++
+⋯
++
+h
+k
+−
+1
+)
+)
+=
+k
+​
+s
+\varphi(\partial w/\partial h)=\varphi(t(1+h+\dots+h^{k-1}))=ks
+and
+φ
+⁡
+(
+∂
+w
+/
+∂
+t
+)
+=
+φ
+⁡
+(
+1
+−
+w
+)
+=
+0
+\varphi(\partial w/\partial t)=\varphi(1-w)=0
+. By the chain rule for Fox derivatives,
+φ
+⁡
+(
+∂
+S
+∂
+h
+)
+=
+ε
+h
++
+ε
+u
+​
+k
+​
+s
+,
+φ
+⁡
+(
+∂
+S
+∂
+t
+)
+=
+ε
+u
+⋅
+0
+=
+0
+,
+\varphi\Bigl(\frac{\partial S}{\partial h}\Bigr)=\varepsilon_{h}+\varepsilon_{u}\,ks,\qquad\varphi\Bigl(\frac{\partial S}{\partial t}\Bigr)=\varepsilon_{u}\cdot 0=0,
+where
+ε
+h
+\varepsilon_{h}
+and
+ε
+u
+\varepsilon_{u}
+are the exponent sums of
+h
+h
+and
+u
+u
+in
+σ
+\sigma
+. By (A3) and Lemma
+2.1
+(a),
+ε
+h
+=
+±
+1
+\varepsilon_{h}=\pm 1
+and
+ε
+u
+=
+0
+\varepsilon_{u}=0
+. So
+∂
+2
+\partial_{2}
+maps
+Λ
+\Lambda
+isomorphically onto the summand of the
+1
+1
+-cell
+h
+h
+. Since
+s
+−
+1
+s-1
+is not a zero divisor in
+Λ
+\Lambda
+, the kernel of
+∂
+1
+\partial_{1}
+is this summand. Hence the complex has homology
+ℤ
+\mathbb{Z}
+in degree
+0
+0
+and zero homology in degrees
+1
+1
+and
+2
+2
+. With coefficients in
+Λ
+d
+\Lambda_{d}
+, the map
+∂
+2
+\partial_{2}
+is again an isomorphism onto the summand of
+h
+h
+, and the kernel of
+∂
+1
+\partial_{1}
+is the sum of this summand and of the multiples of
+1
++
+s
++
+⋯
++
+s
+d
+−
+1
+1+s+\dots+s^{d-1}
+in the summand of
+t
+t
+. So the homology is
+ℤ
+\mathbb{Z}
+in degrees
+0
+0
+and
+1
+1
+and zero in degree
+2
+2
+. The groups
+H
+1
+​
+(
+G
+​
+(
+∞
+)
+)
+H_{1}(G(\infty))
+and
+H
+1
+​
+(
+G
+​
+(
+d
+)
+)
+H_{1}(G(d))
+are the first homology groups of the coverings, and the second homology groups of the coverings map onto
+H
+2
+​
+(
+G
+​
+(
+∞
+)
+)
+H_{2}(G(\infty))
+and
+H
+2
+​
+(
+G
+​
+(
+d
+)
+)
+H_{2}(G(d))
+by Hopf’s theorem.
+(b) The universal covering of
+X
+⁡
+(
+d
+)
+X(d)
+and of
+X
+⁡
+(
+∞
+)
+X(\infty)
+is
+X
+~
+\widetilde{X}
+, so
+H
+i
+H_{i}
+of it vanishes for
+i
+≥
+3
+i\geq 3
+. Let
+Q
+Q
+be
+G
+⁡
+(
+d
+)
+G(d)
+or
+G
+⁡
+(
+∞
+)
+G(\infty)
+, and let
+V
+V
+be a
+ℤ
+​
+Q
+\mathbb{Z}Q
+-module. By Shapiro’s lemma for cellular cochains,
+H
+3
+​
+(
+X
+​
+(
+d
+)
+,
+V
+)
+H^{3}(X(d);V)
+or
+H
+3
+​
+(
+X
+​
+(
+∞
+)
+,
+V
+)
+H^{3}(X(\infty);V)
+is isomorphic to
+H
+3
+​
+(
+X
+,
+Hom
+ℤ
+​
+Q
+⁡
+(
+ℤ
+​
+G
+,
+V
+)
+)
+H^{3}(X;\operatorname{Hom}_{\mathbb{Z}Q}(\mathbb{Z}G,V))
+, which is zero because
+X
+X
+satisfies
+D
+⁡
+(
+2
+)
+D(2)
+.
+∎
+So
+G
+^
+\widehat{G}
+has trivial Alexander polynomial, and the plus construction transfers this to
+X
+X
+. For
+Γ
+\Gamma
+we write
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+,
+Γ
+⁡
+(
+∞
+)
+\Gamma(\infty)
+,
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+and
+X
+Γ
+​
+(
+∞
+)
+X_{\Gamma}(\infty)
+. The group
+Γ
+⁡
+(
+∞
+)
+\Gamma(\infty)
+is the fundamental group of a bi-infinite line of groups: it is the iterated amalgam
+⋯
+∗
+ℤ
+/
+2
+A
+−
+1
+∗
+ℤ
+/
+2
+A
+0
+∗
+ℤ
+/
+2
+A
+1
+∗
+ℤ
+/
+2
+⋯
+\cdots*_{\mathbb{Z}/2}A_{-1}*_{\mathbb{Z}/2}A_{0}*_{\mathbb{Z}/2}A_{1}*_{\mathbb{Z}/2}\cdots
+of the copies
+A
+i
+=
+t
+i
+​
+A
+Γ
+​
+t
+−
+i
+A_{i}=t^{i}A_{\Gamma}t^{-i}
+of
+G
+​
+L
+​
+(
+2
+,
+3
+)
+GL(2,3)
+; in this amalgam the reflection
+t
+i
+​
+x
+​
+t
+−
+i
+t^{i}xt^{-i}
+of
+A
+i
+A_{i}
+is identified with the central involution
+t
+i
++
+1
+​
+z
+​
+t
+−
+(
+i
++
+1
+)
+t^{i+1}zt^{-(i+1)}
+of
+A
+i
++
+1
+A_{i+1}
+.
+Theorem 4.5
+.
+(a)
+The group
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+has rational Euler characteristic
+χ
+(
+Γ
+(
+d
+)
+)
+=
+−
+23
+d
+/
+48
+\chi(\Gamma(d))=-23d/48
+. In particular, the groups
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+,
+d
+≥
+1
+d\geq 1
+, are pairwise non-isomorphic, and for
+d
+≥
+2
+d\geq 2
+the group
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+is not isomorphic to any of the groups
+Γ
+n
+\Gamma_{n}
+of Theorem
+3.6
+. For every
+d
+≥
+1
+d\geq 1
+, the complex
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+, which has
+6
+​
+d
+6d
+cells, satisfies Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+and is not homotopy equivalent to a
+2
+2
+-complex, finite or infinite.
+(b)
+There is no
+2
+2
+-complex
+K
+K
+, finite or infinite, with
+π
+1
+​
+K
+≅
+Γ
+⁡
+(
+∞
+)
+\pi_{1}K\cong\Gamma(\infty)
+and
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(K)=0
+. In particular,
+X
+Γ
+​
+(
+∞
+)
+X_{\Gamma}(\infty)
+is an acyclic countable complex that satisfies
+D
+⁡
+(
+2
+)
+D(2)
+and is not homotopy equivalent to a
+2
+2
+-complex, and
+Γ
+⁡
+(
+∞
+)
+\Gamma(\infty)
+is a countable group with
+H
+1
+​
+(
+Γ
+⁡
+(
+∞
+)
+)
+=
+H
+2
+​
+(
+Γ
+⁡
+(
+∞
+)
+)
+=
+0
+H_{1}(\Gamma(\infty))=H_{2}(\Gamma(\infty))=0
+that is not the fundamental group of an acyclic
+2
+2
+-complex.
+(c)
+The coverings
+X
+Γ
+​
+(
+48
+)
+X_{\Gamma}(48)
+and
+X
+H
+X_{H}
+, where
+H
+H
+is a free subgroup of index
+48
+48
+in
+Γ
+\Gamma
+, both have degree
+48
+48
+over
+X
+Γ
+X_{\Gamma}
+. The first is not homotopy equivalent to a
+2
+2
+-complex, and the second is homotopy equivalent to
+⋁
+24
+S
+1
+∨
+⋁
+23
+S
+2
+\bigvee^{24}S^{1}\vee\bigvee^{23}S^{2}
+.
+Proof.
+(a) The group
+Γ
+\Gamma
+is the fundamental group of a graph of finite groups with one vertex group of order
+48
+48
+and one edge group of order
+2
+2
+, so its rational Euler characteristic is
+χ
+(
+Γ
+)
+=
+1
+/
+48
+−
+1
+/
+2
+=
+−
+23
+/
+48
+\chi(\Gamma)=1/48-1/2=-23/48
+[
+6
+, Chapter IX, §7]
+. Hence
+χ
+(
+Γ
+(
+d
+)
+)
+=
+−
+23
+d
+/
+48
+\chi(\Gamma(d))=-23d/48
+, and the groups
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+are pairwise non-isomorphic.
+The maximal finite subgroups of
+Γ
+\Gamma
+are the conjugates of
+A
+Γ
+A_{\Gamma}
+, and the normalizer of
+A
+Γ
+A_{\Gamma}
+is
+A
+Γ
+A_{\Gamma}
+, because
+A
+Γ
+A_{\Gamma}
+fixes exactly one vertex of the Bass–Serre tree. All of them lie in
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+, and their conjugacy classes in
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+correspond to the double cosets
+Γ
+⁡
+(
+d
+)
+\
+Γ
+/
+A
+Γ
+\Gamma(d)\backslash\Gamma/A_{\Gamma}
+, that is, to
+ℤ
+/
+d
+\mathbb{Z}/d
+via
+ε
+\varepsilon
+. So for
+d
+≥
+2
+d\geq 2
+the subgroups
+A
+Γ
+A_{\Gamma}
+and
+t
+​
+A
+Γ
+​
+t
+−
+1
+tA_{\Gamma}t^{-1}
+are maximal finite subgroups of
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+that are not conjugate in
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+, and their intersection contains
+x
+≠
+1
+x\neq 1
+. In
+Γ
+n
+\Gamma_{n}
+this does not happen. Indeed, let
+F
+F
+and
+F
+′
+F^{\prime}
+be maximal finite subgroups of
+Γ
+n
+\Gamma_{n}
+with
+F
+∩
+F
+′
+≠
+1
+F\cap F^{\prime}\neq 1
+. The finite group
+F
+∩
+F
+′
+F\cap F^{\prime}
+fixes exactly one vertex of the Bass–Serre tree of the tree of groups that defines
+Γ
+n
+\Gamma_{n}
+, because the edge groups are infinite cyclic. So
+F
+F
+and
+F
+′
+F^{\prime}
+lie in the same conjugate of some
+Γ
+(
+i
+)
+\Gamma^{(i)}
+, and in it they are conjugate, because all maximal finite subgroups of
+Γ
+\Gamma
+are conjugate. Hence
+Γ
+⁡
+(
+d
+)
+≇
+Γ
+n
+\Gamma(d)\not\cong\Gamma_{n}
+for
+d
+≥
+2
+d\geq 2
+.
+By Proposition
+4.4
+(b),
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+satisfies
+D
+⁡
+(
+2
+)
+D(2)
+. Suppose that it is homotopy equivalent to a
+2
+2
+-complex
+K
+K
+. By Proposition
+4.4
+(a),
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(K)=0
+and
+H
+1
+​
+(
+K
+)
+≅
+ℤ
+H_{1}(K)\cong\mathbb{Z}
+, so
+K
+K
+is almost-acyclic. The group
+π
+1
+​
+K
+≅
+Γ
+⁡
+(
+d
+)
+\pi_{1}K\cong\Gamma(d)
+contains
+A
+Γ
+A_{\Gamma}
+, because
+ε
+⁡
+(
+A
+Γ
+)
+=
+0
+\varepsilon(A_{\Gamma})=0
+. By Theorem
+3.2
+, the subgroup
+⟨
+z
+⟩
+\langle z\rangle
+lies in a finitely generated perfect subgroup of
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+, which is not trivial. This contradicts Lemma
+3.3
+.
+(b) Let
+K
+K
+be such a complex. By Proposition
+4.4
+(a),
+H
+1
+​
+(
+K
+)
+≅
+H
+1
+​
+(
+Γ
+⁡
+(
+∞
+)
+)
+=
+0
+H_{1}(K)\cong H_{1}(\Gamma(\infty))=0
+, so
+K
+K
+is almost-acyclic, and we obtain the same contradiction as in (a). The other statements follow from Proposition
+4.4
+.
+(c) This follows from (a) and Theorem
+4.3
+.
+∎
+By the same proof, for every triple as in Proposition
+3.7
+the complexes
+X
+⁡
+(
+d
+)
+X(d)
+are not homotopy equivalent to
+2
+2
+-complexes, and there is no
+2
+2
+-complex
+K
+K
+with
+π
+1
+​
+K
+≅
+G
+⁡
+(
+∞
+)
+\pi_{1}K\cong G(\infty)
+and
+H
+2
+​
+(
+K
+)
+=
+0
+H_{2}(K)=0
+.
+The next proposition describes the finite coverings of
+X
+X
+whose fundamental groups have first Betti number one. As before,
+C
+x
+=
+⟨
+x
+⟩
+≤
+A
+C_{x}=\langle x\rangle\leq A
+, and let
+C
+y
+=
+⟨
+y
+⟩
+≤
+A
+C_{y}=\langle y\rangle\leq A
+.
+Proposition 4.6
+.
+Let
+H
+H
+be a subgroup of finite index in
+G
+G
+, and let
+b
+1
+​
+(
+H
+)
+b_{1}(H)
+be the rank of
+H
+1
+​
+(
+H
+)
+H_{1}(H)
+. For
+g
+∈
+G
+g\in G
+let
+A
+g
+=
+A
+∩
+g
+−
+1
+​
+H
+​
+g
+A_{g}=A\cap g^{-1}Hg
+. Then the following are true.
+(a)
+b
+1
+​
+(
+H
+)
+≥
+1
+b_{1}(H)\geq 1
+, with equality if and only if
+A
+g
+​
+C
+x
+=
+A
+A_{g}C_{x}=A
+and
+A
+g
+​
+C
+y
+=
+A
+A_{g}C_{y}=A
+for every
+g
+∈
+G
+g\in G
+.
+(b)
+Suppose that
+n
+=
+2
+n=2
+and
+y
+∈
+[
+A
+,
+A
+]
+y\in[A,A]
+. If
+b
+1
+​
+(
+H
+)
+=
+1
+b_{1}(H)=1
+, then
+H
+⊇
+G
+⁡
+(
+∞
+)
+H\supseteq G(\infty)
+, so
+H
+=
+G
+⁡
+(
+d
+)
+H=G(d)
+with
+d
+=
+[
+G
+:
+H
+]
+d=[G:H]
+, and the covering of
+X
+X
+with fundamental group
+H
+H
+is
+X
+⁡
+(
+d
+)
+X(d)
+.
+Proof.
+(a) Let
+T
+T
+be the Bass–Serre tree of
+G
+G
+, with vertex set
+G
+/
+A
+G/A
+and edge set
+G
+/
+C
+x
+G/C_{x}
+, where the edge
+g
+​
+C
+x
+gC_{x}
+has origin
+g
+​
+A
+gA
+and terminus
+g
+​
+t
+​
+A
+gtA
+. The group
+H
+H
+acts on
+T
+T
+with finite quotient graph
+H
+\
+T
+H\backslash T
+, and
+H
+H
+is the fundamental group of a graph of finite groups with underlying graph
+H
+\
+T
+H\backslash T
+. By the Mayer–Vietoris sequence with rational coefficients,
+b
+1
+​
+(
+H
+)
+b_{1}(H)
+is the first Betti number
+E
+−
+V
++
+1
+E-V+1
+of
+H
+\
+T
+H\backslash T
+, where
+V
+V
+and
+E
+E
+are the numbers of vertices and edges.
+The
+H
+H
+-orbits of edges with origin in the orbit of the vertex
+g
+​
+A
+gA
+correspond to the orbits of the stabilizer
+H
+∩
+g
+​
+A
+​
+g
+−
+1
+=
+g
+​
+A
+g
+​
+g
+−
+1
+H\cap gAg^{-1}=gA_{g}g^{-1}
+on the edges
+g
+​
+a
+​
+C
+x
+gaC_{x}
+,
+a
+∈
+A
+a\in A
+, that is, to the double cosets
+A
+g
+\
+A
+/
+C
+x
+A_{g}\backslash A/C_{x}
+. Every edge has exactly one origin, so
+E
+=
+∑
+|
+A
+g
+\
+A
+/
+C
+x
+|
+E=\sum|A_{g}\backslash A/C_{x}|
+, where
+g
+g
+runs over representatives of the vertex orbits. These numbers do not depend on the choice of the representatives: if
+g
+′
+=
+η
+​
+g
+​
+a
+g^{\prime}=\eta ga
+with
+η
+∈
+H
+\eta\in H
+and
+a
+∈
+A
+a\in A
+, then
+A
+g
+′
+=
+a
+−
+1
+​
+A
+g
+​
+a
+A_{g^{\prime}}=a^{-1}A_{g}a
+, and left multiplication by
+a
+−
+1
+a^{-1}
+is a bijection from
+A
+g
+\
+A
+/
+C
+x
+A_{g}\backslash A/C_{x}
+onto
+A
+g
+′
+\
+A
+/
+C
+x
+A_{g^{\prime}}\backslash A/C_{x}
+, and similarly for
+C
+y
+C_{y}
+in place of
+C
+x
+C_{x}
+. Each term is at least one, so
+E
+≥
+V
+E\geq V
+, with equality if and only if
+A
+g
+​
+C
+x
+=
+A
+A_{g}C_{x}=A
+for all
+g
+g
+. The edges with terminus
+g
+​
+A
+gA
+are the edges
+g
+​
+a
+​
+t
+−
+1
+​
+C
+x
+gat^{-1}C_{x}
+,
+a
+∈
+A
+a\in A
+, and the stabilizer of
+g
+​
+a
+​
+t
+−
+1
+​
+C
+x
+gat^{-1}C_{x}
+in
+g
+​
+A
+​
+g
+−
+1
+gAg^{-1}
+is
+g
+​
+a
+​
+C
+y
+​
+a
+−
+1
+​
+g
+−
+1
+gaC_{y}a^{-1}g^{-1}
+, because
+t
+−
+1
+​
+C
+x
+​
+t
+=
+C
+y
+t^{-1}C_{x}t=C_{y}
+. Counting edges by their termini gives
+E
+=
+∑
+|
+A
+g
+\
+A
+/
+C
+y
+|
+E=\sum|A_{g}\backslash A/C_{y}|
+in the same way, so
+E
+≥
+V
+E\geq V
+, with equality if and only if
+A
+g
+​
+C
+y
+=
+A
+A_{g}C_{y}=A
+for all
+g
+g
+. Since
+b
+1
+​
+(
+H
+)
+=
+E
+−
+V
++
+1
+b_{1}(H)=E-V+1
+, each of the two conditions in (a) is equivalent to
+b
+1
+​
+(
+H
+)
+=
+1
+b_{1}(H)=1
+. This proves (a).
+(b) By Lemma
+2.1
+(c),
+A
+ab
+≅
+ℤ
+/
+2
+A^{\mathrm{ab}}\cong\mathbb{Z}/2
+, so
+[
+A
+,
+A
+]
+[A,A]
+is the only subgroup of index two in
+A
+A
+. Let
+g
+∈
+G
+g\in G
+. If
+A
+g
+≠
+A
+A_{g}\neq A
+, then
+A
+g
+​
+C
+x
+=
+A
+A_{g}C_{x}=A
+and
+|
+C
+x
+|
+=
+2
+|C_{x}|=2
+show that
+A
+g
+A_{g}
+has index two, so
+A
+g
+=
+[
+A
+,
+A
+]
+A_{g}=[A,A]
+. But then
+A
+g
+​
+C
+y
+=
+[
+A
+,
+A
+]
+≠
+A
+A_{g}C_{y}=[A,A]\neq A
+, because
+y
+∈
+[
+A
+,
+A
+]
+y\in[A,A]
+; this contradicts (a). So
+A
+g
+=
+A
+A_{g}=A
+for all
+g
+g
+, that is,
+H
+H
+contains every conjugate of
+A
+A
+, and so it contains their normal closure
+G
+⁡
+(
+∞
+)
+G(\infty)
+. Hence
+H
+=
+ε
+−
+1
+​
+(
+ε
+⁡
+(
+H
+)
+)
+=
+G
+⁡
+(
+d
+)
+H=\varepsilon^{-1}(\varepsilon(H))=G(d)
+.
+∎
+Remark 4.7
+.
+The hypotheses of Proposition
+4.6
+(b) hold for
+Γ
+\Gamma
+. Let
+H
+H
+be a subgroup of finite index in
+Γ
+\Gamma
+, and let
+X
+H
+X_{H}
+be the covering of
+X
+Γ
+X_{\Gamma}
+with fundamental group
+H
+H
+. By Theorem
+2.2
+(d),
+H
+i
+​
+(
+X
+H
+)
+≅
+H
+i
+​
+(
+Y
+^
+,
+ℤ
+⁡
+[
+Γ
+/
+H
+]
+)
+H_{i}(X_{H})\cong H_{i}(\widehat{Y};\mathbb{Z}[\Gamma/H])
+for all
+i
+i
+. So
+H
+3
+​
+(
+X
+H
+)
+=
+0
+H_{3}(X_{H})=0
+, and since
+χ
+⁡
+(
+X
+H
+)
+=
+0
+\chi(X_{H})=0
+, the rank of
+H
+2
+​
+(
+X
+H
+)
+H_{2}(X_{H})
+is
+b
+1
+​
+(
+H
+)
+−
+1
+b_{1}(H)-1
+. Hence a
+2
+2
+-complex that is homotopy equivalent to
+X
+H
+X_{H}
+is almost-acyclic only if
+b
+1
+​
+(
+H
+)
+=
+1
+b_{1}(H)=1
+, and by Proposition
+4.6
+(b) this holds only for the cyclic coverings
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+. The proof of Theorem
+4.5
+(a) gives a little more. Suppose that
+H
+H
+contains a subgroup
+H
+′
+H^{\prime}
+of finite or infinite index that has a nontrivial element of finite order, such that
+H
+2
+​
+(
+X
+H
+′
+)
+=
+0
+H_{2}(X_{H^{\prime}})=0
+and the abelianization of
+H
+′
+H^{\prime}
+is torsion-free. Then
+X
+H
+X_{H}
+is not homotopy equivalent to a
+2
+2
+-complex. Indeed, the covering with fundamental group
+H
+′
+H^{\prime}
+of such a
+2
+2
+-complex would be almost-acyclic, and by Theorem
+3.2
+the group
+H
+′
+H^{\prime}
+would contain a nontrivial finitely generated perfect subgroup, contrary to Lemma
+3.3
+. By Theorem
+4.3
+, the finite coverings of
+X
+Γ
+X_{\Gamma}
+with torsion-free fundamental groups are homotopy equivalent to finite
+2
+2
+-complexes. We do not know whether there are other finite coverings of
+X
+Γ
+X_{\Gamma}
+with this property; see Section
+7
+.
+5.
+Further examples, and local systems
+Wedges with aspherical complexes
+The obstruction of Theorem
+3.4
+(b) passes to every group that retracts onto
+Γ
+\Gamma
+.
+Lemma 5.1
+.
+Let
+N
+N
+be a group that contains
+Γ
+\Gamma
+as a subgroup, and suppose that there is a homomorphism
+r
+:
+N
+→
+Γ
+r\colon N\to\Gamma
+whose restriction to
+Γ
+\Gamma
+is the identity. Then
+N
+N
+is not the fundamental group of an almost-acyclic
+2
+2
+-complex.
+Proof.
+Suppose that
+K
+K
+is an almost-acyclic
+2
+2
+-complex with
+π
+1
+​
+K
+≅
+N
+\pi_{1}K\cong N
+. By Theorem
+3.2
+, the subgroup
+⟨
+z
+⟩
+\langle z\rangle
+of order two of
+Γ
+≤
+N
+\Gamma\leq N
+lies in a finitely generated perfect subgroup
+Π
+\Pi
+of
+N
+N
+. Then
+r
+⁡
+(
+Π
+)
+r(\Pi)
+is a finitely generated perfect subgroup of
+Γ
+\Gamma
+that contains
+r
+⁡
+(
+z
+)
+=
+z
+≠
+1
+r(z)=z\neq 1
+. This contradicts Lemma
+3.3
+.
+∎
+For a finitely presented group
+H
+H
+we write
+χ
+min
+​
+(
+H
+)
+\chi_{\min}(H)
+for the minimum of the Euler characteristics
+χ
+⁡
+(
+F
+)
+\chi(F)
+of the finite
+2
+2
+-complexes
+F
+F
+with
+π
+1
+​
+F
+≅
+H
+\pi_{1}F\cong H
+. Collapsing a maximal tree in the
+1
+1
+-skeleton shows that
+def
+⁡
+(
+H
+)
+=
+1
+−
+χ
+min
+​
+(
+H
+)
+\defi(H)=1-\chi_{\min}(H)
+.
+Theorem 5.2
+.
+Let
+Y
+Y
+be an aspherical
+2
+2
+-complex, finite or infinite, and let
+Q
+=
+π
+1
+​
+Y
+Q=\pi_{1}Y
+. Then the following are true.
+(a)
+The complex
+X
+Γ
+∨
+Y
+X_{\Gamma}\vee Y
+satisfies Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+, its fundamental group is
+Γ
+∗
+Q
+\Gamma*Q
+, and it is not homotopy equivalent to a
+2
+2
+-complex, finite or infinite.
+(b)
+Suppose that
+Y
+Y
+is finite. Then
+X
+Γ
+∨
+Y
+X_{\Gamma}\vee Y
+is a finite complex with Euler characteristic
+χ
+⁡
+(
+Y
+)
+−
+1
+\chi(Y)-1
+, and every finite
+2
+2
+-complex
+F
+F
+with
+π
+1
+​
+F
+≅
+Γ
+∗
+Q
+\pi_{1}F\cong\Gamma*Q
+has
+χ
+⁡
+(
+F
+)
+≥
+χ
+⁡
+(
+Y
+)
+\chi(F)\geq\chi(Y)
+. Consequently
+χ
+min
+​
+(
+Γ
+∗
+Q
+)
+=
+χ
+min
+​
+(
+Q
+)
+=
+χ
+⁡
+(
+Y
+)
+\chi_{\min}(\Gamma*Q)=\chi_{\min}(Q)=\chi(Y)
+and
+def
+⁡
+(
+Γ
+∗
+Q
+)
+=
+def
+⁡
+(
+Q
+)
+=
+1
+−
+χ
+⁡
+(
+Y
+)
+.
+\defi(\Gamma*Q)=\defi(Q)=1-\chi(Y).
+In (b), the homology of
+Γ
+∗
+Q
+\Gamma*Q
+gives only the bound
+χ
+⁡
+(
+F
+)
+≥
+χ
+⁡
+(
+Y
+)
+−
+1
+\chi(F)\geq\chi(Y)-1
+, which is the Euler characteristic of
+X
+Γ
+∨
+Y
+X_{\Gamma}\vee Y
+.
+Proof.
+We take the wedge at
+0
+0
+-cells. Let
+N
+N
+be the kernel of the homomorphism
+Γ
+∗
+Q
+→
+Q
+\Gamma*Q\to Q
+that is the identity on
+Q
+Q
+and trivial on
+Γ
+\Gamma
+. Then
+Γ
+≤
+N
+\Gamma\leq N
+, and the restriction to
+N
+N
+of the homomorphism
+Γ
+∗
+Q
+→
+Γ
+\Gamma*Q\to\Gamma
+that is the identity on
+Γ
+\Gamma
+and trivial on
+Q
+Q
+is a homomorphism
+r
+:
+N
+→
+Γ
+r\colon N\to\Gamma
+as in Lemma
+5.1
+. So
+N
+N
+is not the fundamental group of an almost-acyclic
+2
+2
+-complex.
+(a) The universal covering of
+X
+Γ
+∨
+Y
+X_{\Gamma}\vee Y
+is a tree-like union of copies of the universal coverings of
+X
+Γ
+X_{\Gamma}
+and of
+Y
+Y
+, in which any two copies meet in at most one point. So its homology in each positive degree is the direct sum of the homology groups of these copies, and it vanishes in degrees at least three, because
+X
+Γ
+X_{\Gamma}
+satisfies
+D
+⁡
+(
+2
+)
+D(2)
+and
+Y
+Y
+has dimension at most two. For a coefficient system
+M
+M
+, the Mayer–Vietoris sequence of the wedge gives
+H
+3
+​
+(
+X
+Γ
+∨
+Y
+,
+M
+)
+≅
+H
+3
+​
+(
+X
+Γ
+,
+M
+)
+⊕
+H
+3
+​
+(
+Y
+,
+M
+)
+=
+0
+H^{3}(X_{\Gamma}\vee Y;M)\cong H^{3}(X_{\Gamma};M)\oplus H^{3}(Y;M)=0
+. So
+X
+Γ
+∨
+Y
+X_{\Gamma}\vee Y
+satisfies
+D
+⁡
+(
+2
+)
+D(2)
+.
+The covering of
+X
+Γ
+∨
+Y
+X_{\Gamma}\vee Y
+with fundamental group
+N
+N
+is obtained from the universal covering
+Y
+~
+\widetilde{Y}
+of
+Y
+Y
+by attaching a copy of
+X
+Γ
+X_{\Gamma}
+at each point of
+Y
+~
+\widetilde{Y}
+that lies over the wedge point. Since
+Y
+Y
+is aspherical,
+Y
+~
+\widetilde{Y}
+is contractible, so this covering is homotopy equivalent to a wedge of copies of
+X
+Γ
+X_{\Gamma}
+. By Theorem
+2.2
+(d), its second homology group is trivial and its first homology group is free abelian. Suppose that a
+2
+2
+-complex
+K
+K
+is homotopy equivalent to
+X
+Γ
+∨
+Y
+X_{\Gamma}\vee Y
+. Then the covering of
+K
+K
+with fundamental group
+N
+N
+is homotopy equivalent to the covering just described, so it is an almost-acyclic
+2
+2
+-complex with fundamental group
+N
+N
+. This is impossible.
+(b) Since
+χ
+⁡
+(
+X
+Γ
+)
+=
+0
+\chi(X_{\Gamma})=0
+, we have
+χ
+⁡
+(
+X
+Γ
+∨
+Y
+)
+=
+χ
+⁡
+(
+Y
+)
+−
+1
+\chi(X_{\Gamma}\vee Y)=\chi(Y)-1
+. Let
+F
+F
+be a finite
+2
+2
+-complex with
+π
+1
+​
+F
+≅
+Γ
+∗
+Q
+\pi_{1}F\cong\Gamma*Q
+. By Hopf’s theorem,
+H
+2
+​
+(
+F
+)
+H_{2}(F)
+maps onto
+H
+2
+​
+(
+Γ
+∗
+Q
+)
+≅
+H
+2
+​
+(
+Γ
+)
+⊕
+H
+2
+​
+(
+Q
+)
+H_{2}(\Gamma*Q)\cong H_{2}(\Gamma)\oplus H_{2}(Q)
+, and
+H
+2
+​
+(
+Γ
+)
+=
+0
+H_{2}(\Gamma)=0
+by Theorem
+2.2
+(b). So
+b
+2
+​
+(
+F
+)
+≥
+b
+2
+​
+(
+Q
+)
+b_{2}(F)\geq b_{2}(Q)
+, and
+b
+1
+​
+(
+F
+)
+=
+1
++
+b
+1
+​
+(
+Q
+)
+b_{1}(F)=1+b_{1}(Q)
+. Since
+Y
+Y
+is aspherical,
+b
+i
+​
+(
+Y
+)
+=
+b
+i
+​
+(
+Q
+)
+b_{i}(Y)=b_{i}(Q)
+, and therefore
+χ
+⁡
+(
+F
+)
+=
+1
+−
+b
+1
+​
+(
+F
+)
++
+b
+2
+​
+(
+F
+)
+≥
+1
+−
+1
+−
+b
+1
+​
+(
+Q
+)
++
+b
+2
+​
+(
+Q
+)
+=
+χ
+⁡
+(
+Y
+)
+−
+1
+.
+\chi(F)=1-b_{1}(F)+b_{2}(F)\geq 1-1-b_{1}(Q)+b_{2}(Q)=\chi(Y)-1.
+Suppose that
+χ
+⁡
+(
+F
+)
+=
+χ
+⁡
+(
+Y
+)
+−
+1
+\chi(F)=\chi(Y)-1
+. Let
+L
+L
+be obtained from
+F
+F
+by attaching a
+2
+2
+-cell along a loop that represents the element
+t
+t
+of
+Γ
+\Gamma
+. Since
+Γ
+\Gamma
+is the normal closure of
+t
+t
+, we have
+π
+1
+​
+L
+≅
+Q
+\pi_{1}L\cong Q
+, and
+χ
+⁡
+(
+L
+)
+=
+χ
+⁡
+(
+Y
+)
+\chi(L)=\chi(Y)
+. The cellular chain complexes of the universal coverings of
+L
+L
+and of
+Y
+Y
+give exact sequences of
+ℤ
+​
+Q
+\mathbb{Z}Q
+-modules
+0
+→
+π
+2
+​
+(
+L
+)
+→
+C
+2
+​
+(
+L
+~
+)
+→
+C
+1
+​
+(
+L
+~
+)
+→
+C
+0
+​
+(
+L
+~
+)
+→
+ℤ
+→
+0
+,
+\displaystyle 0\to\pi_{2}(L)\to C_{2}(\widetilde{L})\to C_{1}(\widetilde{L})\to C_{0}(\widetilde{L})\to\mathbb{Z}\to 0,
+0
+→
+C
+2
+​
+(
+Y
+~
+)
+→
+C
+1
+​
+(
+Y
+~
+)
+→
+C
+0
+​
+(
+Y
+~
+)
+→
+ℤ
+→
+0
+,
+\displaystyle 0\to C_{2}(\widetilde{Y})\to C_{1}(\widetilde{Y})\to C_{0}(\widetilde{Y})\to\mathbb{Z}\to 0,
+in which the modules
+C
+i
+C_{i}
+are free of finite rank. By Schanuel’s lemma,
+π
+2
+​
+(
+L
+)
+⊕
+(
+ℤ
+​
+Q
+)
+j
+≅
+(
+ℤ
+​
+Q
+)
+j
++
+χ
+⁡
+(
+L
+)
+−
+χ
+⁡
+(
+Y
+)
+=
+(
+ℤ
+​
+Q
+)
+j
+\pi_{2}(L)\oplus(\mathbb{Z}Q)^{j}\cong(\mathbb{Z}Q)^{j+\chi(L)-\chi(Y)}=(\mathbb{Z}Q)^{j}
+for some
+j
+j
+. Tensoring with
+ℂ
+\mathbb{C}
+gives
+(
+ℂ
+⊗
+π
+2
+​
+(
+L
+)
+)
+⊕
+(
+ℂ
+​
+Q
+)
+j
+≅
+(
+ℂ
+​
+Q
+)
+j
+(\mathbb{C}\otimes\pi_{2}(L))\oplus(\mathbb{C}Q)^{j}\cong(\mathbb{C}Q)^{j}
+. The ring of
+j
+×
+j
+j\times j
+matrices over
+ℂ
+​
+Q
+\mathbb{C}Q
+is directly finite, by Kaplansky’s theorem in the form stated in the proof of Proposition
+2.7
+, and therefore
+ℂ
+⊗
+π
+2
+​
+(
+L
+)
+=
+0
+\mathbb{C}\otimes\pi_{2}(L)=0
+. The group
+π
+2
+​
+(
+L
+)
+\pi_{2}(L)
+is free abelian, because it is a subgroup of
+C
+2
+​
+(
+L
+~
+)
+C_{2}(\widetilde{L})
+; hence
+π
+2
+​
+(
+L
+)
+=
+0
+\pi_{2}(L)=0
+, and
+L
+~
+\widetilde{L}
+is contractible. Let
+F
+N
+F_{N}
+be the inverse image of
+F
+F
+in
+L
+~
+\widetilde{L}
+. It is connected, and it is the covering of
+F
+F
+with fundamental group
+N
+N
+, because the homomorphism
+π
+1
+​
+F
+→
+π
+1
+​
+L
+\pi_{1}F\to\pi_{1}L
+is the surjective homomorphism
+Γ
+∗
+Q
+→
+Q
+\Gamma*Q\to Q
+above. The complex
+F
+N
+F_{N}
+is a connected subcomplex of the contractible
+2
+2
+-complex
+L
+~
+\widetilde{L}
+. So
+H
+2
+​
+(
+F
+N
+)
+=
+0
+H_{2}(F_{N})=0
+, because the cellular
+2
+2
+-cycles of
+F
+N
+F_{N}
+are
+2
+2
+-cycles of
+L
+~
+\widetilde{L}
+, and
+H
+1
+​
+(
+F
+N
+)
+≅
+H
+2
+​
+(
+L
+~
+,
+F
+N
+)
+H_{1}(F_{N})\cong H_{2}(\widetilde{L},F_{N})
+is torsion-free, because it is the group of relative
+2
+2
+-cycles of a pair of dimension two. Thus
+F
+N
+F_{N}
+is an almost-acyclic
+2
+2
+-complex with fundamental group
+N
+N
+, which is impossible. Hence
+χ
+⁡
+(
+F
+)
+≥
+χ
+⁡
+(
+Y
+)
+\chi(F)\geq\chi(Y)
+.
+The wedge of
+Y
+Y
+and the presentation complex of
+⟨
+h
+,
+t
+∣
+S
+Γ
+,
+h
+6
+⟩
+\langle h,t\mid S_{\Gamma},h^{6}\rangle
+is a finite
+2
+2
+-complex with fundamental group
+Γ
+∗
+Q
+\Gamma*Q
+and Euler characteristic
+χ
+⁡
+(
+Y
+)
+\chi(Y)
+. So
+χ
+min
+​
+(
+Γ
+∗
+Q
+)
+=
+χ
+⁡
+(
+Y
+)
+\chi_{\min}(\Gamma*Q)=\chi(Y)
+. By Hopf’s theorem again, every finite
+2
+2
+-complex
+F
+′
+F^{\prime}
+with
+π
+1
+​
+F
+′
+≅
+Q
+\pi_{1}F^{\prime}\cong Q
+has
+χ
+⁡
+(
+F
+′
+)
+≥
+1
+−
+b
+1
+​
+(
+Q
+)
++
+b
+2
+​
+(
+Q
+)
+=
+χ
+⁡
+(
+Y
+)
+\chi(F^{\prime})\geq 1-b_{1}(Q)+b_{2}(Q)=\chi(Y)
+, so
+χ
+min
+​
+(
+Q
+)
+=
+χ
+​
+(
+Y
+)
+\chi_{\min}(Q)=\chi(Y)
+.
+∎
+Examples of finite aspherical
+2
+2
+-complexes are finite graphs, closed surfaces other than the sphere and the projective plane, and the presentation complexes of one-relator groups whose relator is a nontrivial cyclically reduced word that is not a proper power
+[
+17
+]
+.
+Corollary 5.3
+.
+The complexes
+X
+Γ
+,
+n
+X_{\Gamma,n}
+with
+n
+≥
+1
+n\geq 1
+, the cyclic coverings
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+with
+d
+≥
+2
+d\geq 2
+, and the wedges
+X
+Γ
+∨
+⋁
+j
+S
+1
+X_{\Gamma}\vee\bigvee^{j}S^{1}
+with
+j
+≥
+1
+j\geq 1
+are finite complexes that satisfy Wall’s condition
+D
+⁡
+(
+2
+)
+D(2)
+and are not homotopy equivalent to
+2
+2
+-complexes, finite or infinite. Their fundamental groups are pairwise non-isomorphic, so these complexes are pairwise not homotopy equivalent. The complexes
+X
+Γ
+,
+n
+X_{\Gamma,n}
+and
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+have the integral homology of a circle, and each of them is the plus construction of a finite aspherical
+2
+2
+-complex.
+Proof.
+The first statement is contained in Theorems
+3.6
+,
+4.5
+and
+5.2
+. The groups
+Γ
+n
+\Gamma_{n}
+and
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+are pairwise non-isomorphic by Theorems
+3.6
+(a) and
+4.5
+(a), and they have abelianization
+ℤ
+\mathbb{Z}
+, while the abelianization of the fundamental group of
+X
+Γ
+∨
+⋁
+j
+S
+1
+X_{\Gamma}\vee\bigvee^{j}S^{1}
+is
+ℤ
+j
++
+1
+\mathbb{Z}^{j+1}
+. The complex
+X
+Γ
+,
+n
+X_{\Gamma,n}
+has the integral homology of the presentation complex of
+Γ
+^
+n
+\widehat{\Gamma}_{n}
+, that is, of a circle, and
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+has the integral homology of a circle by Proposition
+4.4
+(a). The inverse image of
+Y
+^
+\widehat{Y}
+in
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+is a finite aspherical
+2
+2
+-complex, and the proof of Theorem
+2.2
+(d) applies to this pair; so
+X
+Γ
+​
+(
+d
+)
+X_{\Gamma}(d)
+is the plus construction of this complex with respect to
+P
+P
+.
+∎
+Local systems
+Let
+𝔽
+\mathbb{F}
+be a field. For a group
+H
+H
+and an
+𝔽
+​
+H
+\mathbb{F}H
+-module
+V
+V
+of finite dimension over
+𝔽
+\mathbb{F}
+, we write
+H
+i
+​
+(
+H
+,
+V
+)
+H_{i}(H;V)
+for the homology of
+H
+H
+with coefficients in
+V
+V
+; these are vector spaces over
+𝔽
+\mathbb{F}
+of finite dimension if
+H
+H
+is finitely presented and
+i
+≤
+2
+i\leq 2
+.
+Proposition 5.4
+.
+Let
+H
+H
+be a subgroup of finite index in
+Γ
+\Gamma
+, let
+𝔽
+\mathbb{F}
+be a field, and let
+V
+V
+be an
+𝔽
+​
+H
+\mathbb{F}H
+-module of finite dimension over
+𝔽
+\mathbb{F}
+. Then
+dim
+𝔽
+H
+1
+​
+(
+H
+,
+V
+)
+≥
+dim
+𝔽
+H
+0
+​
+(
+H
+,
+V
+)
+.
+\dim_{\mathbb{F}}H_{1}(H;V)\geq\dim_{\mathbb{F}}H_{0}(H;V).
+If equality holds and
+V
+≠
+0
+V\neq 0
+, then
+H
+H
+contains
+Γ
+⁡
+(
+∞
+)
+\Gamma(\infty)
+, the group
+Γ
+⁡
+(
+∞
+)
+\Gamma(\infty)
+acts trivially on
+V
+V
+, and every subgroup of
+H
+H
+with finite abelianization acts trivially on
+V
+V
+.
+Proof.
+First let
+H
+=
+Γ
+H=\Gamma
+. Write
+A
+=
+A
+Γ
+A=A_{\Gamma}
+and
+C
+x
+=
+⟨
+x
+⟩
+C_{x}=\langle x\rangle
+. The cellular chain complex of the Bass–Serre tree of the HNN extension is an exact sequence
+0
+→
+ℤ
+⁡
+[
+Γ
+/
+C
+x
+]
+→
+ℤ
+⁡
+[
+Γ
+/
+A
+]
+→
+ℤ
+→
+0
+0\to\mathbb{Z}[\Gamma/C_{x}]\to\mathbb{Z}[\Gamma/A]\to\mathbb{Z}\to 0
+of
+ℤ
+​
+Γ
+\mathbb{Z}\Gamma
+-modules. We tensor it with
+V
+V
+over
+ℤ
+\mathbb{Z}
+. By Shapiro’s lemma
+[
+6
+, Chapter III, §§5–6]
+, the long exact homology sequence of
+Γ
+\Gamma
+with coefficients in the resulting short exact sequence ends with
+H
+1
+​
+(
+C
+x
+,
+V
+)
+→
+α
+1
+H
+1
+​
+(
+A
+,
+V
+)
+→
+H
+1
+​
+(
+Γ
+,
+V
+)
+→
+H
+0
+​
+(
+C
+x
+,
+V
+)
+→
+α
+0
+H
+0
+​
+(
+A
+,
+V
+)
+→
+H
+0
+​
+(
+Γ
+,
+V
+)
+→
+0
+.
+H_{1}(C_{x};V)\xrightarrow{\ \alpha_{1}\ }H_{1}(A;V)\to H_{1}(\Gamma;V)\to H_{0}(C_{x};V)\xrightarrow{\ \alpha_{0}\ }H_{0}(A;V)\to H_{0}(\Gamma;V)\to 0.
+So
+dim
+H
+1
+​
+(
+Γ
+,
+V
+)
+−
+dim
+H
+0
+​
+(
+Γ
+,
+V
+)
+=
+(
+dim
+H
+1
+​
+(
+A
+,
+V
+)
+−
+rk
+⁡
+α
+1
+)
++
+(
+dim
+H
+0
+​
+(
+C
+x
+,
+V
+)
+−
+dim
+H
+0
+​
+(
+A
+,
+V
+)
+)
+.
+\dim H_{1}(\Gamma;V)-\dim H_{0}(\Gamma;V)=\bigl(\dim H_{1}(A;V)-\operatorname{rk}\alpha_{1}\bigr)+\bigl(\dim H_{0}(C_{x};V)-\dim H_{0}(A;V)\bigr).
+The first term on the right is nonnegative. Let
+I
+A
+I_{A}
+be the augmentation ideal of
+𝔽
+​
+A
+\mathbb{F}A
+. Then
+H
+0
+​
+(
+A
+,
+V
+)
+=
+V
+/
+I
+A
+​
+V
+H_{0}(A;V)=V/I_{A}V
+, and
+H
+0
+​
+(
+C
+x
+,
+V
+)
+=
+V
+/
+(
+x
+−
+1
+)
+​
+V
+H_{0}(C_{x};V)=V/(x-1)V
+has the same dimension as
+V
+/
+(
+z
+−
+1
+)
+​
+V
+V/(z-1)V
+, because
+x
+=
+t
+​
+z
+​
+t
+−
+1
+x=tzt^{-1}
+. Since
+(
+z
+−
+1
+)
+​
+V
+⊆
+I
+A
+​
+V
+(z-1)V\subseteq I_{A}V
+, the second term is nonnegative as well. This proves the inequality.
+Suppose that equality holds. Then
+I
+A
+​
+V
+=
+(
+z
+−
+1
+)
+​
+V
+I_{A}V=(z-1)V
+. We show that
+A
+A
+acts trivially on
+V
+V
+. Suppose first that the characteristic of
+𝔽
+\mathbb{F}
+is not
+2
+2
+. Then
+V
+=
+V
++
+⊕
+V
+−
+V=V_{+}\oplus V_{-}
+, where
+z
+z
+acts as
+±
+1
+\pm 1
+on
+V
+±
+V_{\pm}
+; these are
+A
+A
+-submodules, because
+z
+z
+is central in
+A
+A
+, and
+(
+z
+−
+1
+)
+​
+V
+=
+V
+−
+(z-1)V=V_{-}
+. So
+A
+A
+acts trivially on
+V
+/
+V
+−
+≅
+V
++
+V/V_{-}\cong V_{+}
+. The element
+x
+=
+t
+​
+z
+​
+t
+−
+1
+x=tzt^{-1}
+acts on
+V
+V
+by a transformation that is conjugate to that of
+z
+z
+, so the
+(
+−
+1
+)
+(-1)
+-eigenspace of
+x
+x
+has dimension
+dim
+V
+−
+\dim V_{-}
+. Since
+x
+x
+acts trivially on
+V
++
+V_{+}
+, this eigenspace lies in
+V
+−
+V_{-}
+, and therefore
+x
+x
+acts as
+−
+1
+-1
+on
+V
+−
+V_{-}
+. Hence
+x
+​
+z
+xz
+acts trivially on
+V
+−
+V_{-}
+and on
+V
++
+V_{+}
+. The group
+Γ
+/
+⟨
+⟨
+t
+⟩
+⟩
+\Gamma/\langle\!\langle t\rangle\!\rangle
+is the quotient of
+A
+A
+by the normal closure of
+x
+​
+z
+xz
+, and it is trivial by Theorem
+2.2
+(b); so
+A
+A
+is the normal closure of
+x
+​
+z
+xz
+, and
+A
+A
+acts trivially on
+V
+V
+.
+Suppose that the characteristic of
+𝔽
+\mathbb{F}
+is
+2
+2
+. Then
+(
+z
+−
+1
+)
+2
+=
+0
+(z-1)^{2}=0
+in
+𝔽
+​
+A
+\mathbb{F}A
+. The group
+A
+A
+acts trivially on
+V
+/
+(
+z
+−
+1
+)
+​
+V
+V/(z-1)V
+, and multiplication by
+z
+−
+1
+z-1
+induces a surjective homomorphism of
+𝔽
+​
+A
+\mathbb{F}A
+-modules from
+V
+/
+(
+z
+−
+1
+)
+​
+V
+V/(z-1)V
+onto
+(
+z
+−
+1
+)
+​
+V
+(z-1)V
+, because
+z
+z
+is central; so
+A
+A
+acts trivially on
+(
+z
+−
+1
+)
+​
+V
+(z-1)V
+as well. Hence every
+g
+∈
+A
+g\in A
+satisfies
+(
+g
+−
+1
+)
+2
+=
+0
+(g-1)^{2}=0
+on
+V
+V
+, so
+g
+2
+g^{2}
+acts trivially, and the image of
+A
+A
+in the group of linear transformations of
+V
+V
+is an abelian group of exponent at most two. So the commutator subgroup
+S
+​
+L
+​
+(
+2
+,
+3
+)
+SL(2,3)
+of
+A
+A
+acts trivially on
+V
+V
+. Since
+z
+∈
+S
+​
+L
+​
+(
+2
+,
+3
+)
+z\in SL(2,3)
+, we get
+(
+z
+−
+1
+)
+​
+V
+=
+0
+(z-1)V=0
+and
+I
+A
+​
+V
+=
+0
+I_{A}V=0
+.
+In both cases
+A
+A
+acts trivially on
+V
+V
+. Then so does the normal closure
+Γ
+⁡
+(
+∞
+)
+\Gamma(\infty)
+of
+A
+A
+in
+Γ
+\Gamma
+. A subgroup of
+Γ
+\Gamma
+with finite abelianization has trivial image under
+ε
+:
+Γ
+→
+ℤ
+\varepsilon\colon\Gamma\to\mathbb{Z}
+, so it lies in
+Γ
+⁡
+(
+∞
+)
+\Gamma(\infty)
+. This proves the proposition for
+H
+=
+Γ
+H=\Gamma
+.
+Now let
+H
+H
+be a subgroup of finite index, and let
+W
+=
+𝔽
+​
+Γ
+⊗
+𝔽
+​
+H
+V
+W=\mathbb{F}\Gamma\otimes_{\mathbb{F}H}V
+, a
+𝔽
+​
+Γ
+\mathbb{F}\Gamma
+-module of finite dimension. By Shapiro’s lemma,
+H
+i
+​
+(
+H
+,
+V
+)
+≅
+H
+i
+​
+(
+Γ
+,
+W
+)
+H_{i}(H;V)\cong H_{i}(\Gamma;W)
+for all
+i
+i
+. So the inequality holds for
+H
+H
+and
+V
+V
+. Suppose that equality holds and that
+V
+≠
+0
+V\neq 0
+. By the case that was treated above,
+Γ
+⁡
+(
+∞
+)
+\Gamma(\infty)
+, and so
+A
+A
+, acts trivially on
+W
+W
+. The module
+W
+W
+is the direct sum of the subspaces
+g
+⊗
+V
+g\otimes V
+, where
+g
+g
+runs over representatives of the cosets
+g
+​
+H
+gH
+. Let
+g
+∈
+Γ
+g\in\Gamma
+,
+a
+∈
+A
+a\in A
+and
+v
+∈
+V
+v\in V
+with
+v
+≠
+0
+v\neq 0
+. Then
+a
+​
+g
+⊗
+v
+=
+g
+⊗
+v
+≠
+0
+ag\otimes v=g\otimes v\neq 0
+, so
+a
+​
+g
+​
+H
+=
+g
+​
+H
+agH=gH
+; that is,
+g
+−
+1
+​
+a
+​
+g
+∈
+H
+g^{-1}ag\in H
+, and
+g
+⊗
+(
+g
+−
+1
+​
+a
+​
+g
+)
+​
+v
+=
+g
+⊗
+v
+g\otimes(g^{-1}ag)v=g\otimes v
+. Hence every conjugate of
+A
+A
+lies in
+H
+H
+and acts trivially on
+V
+V
+. These conjugates generate
+Γ
+⁡
+(
+∞
+)
+\Gamma(\infty)
+, and a subgroup of
+H
+H
+with finite abelianization lies in
+Γ
+⁡
+(
+∞
+)
+\Gamma(\infty)
+.
+∎
+A subgroup
+H
+H
+of finite index that contains
+Γ
+⁡
+(
+∞
+)
+=
+ker
+⁡
+ε
+\Gamma(\infty)=\ker\varepsilon
+is equal to
+ε
+−
+1
+​
+(
+ε
+​
+(
+H
+)
+)
+\varepsilon^{-1}(\varepsilon(H))
+, so it is one of the groups
+Γ
+⁡
+(
+d
+)
+\Gamma(d)
+.
+We now explain what Proposition
+5.4
+says about finite
+2
+2
+-complexes. Let
+Y
+Y
+be a finite
+2
+2
+-complex with
+π
+1
+​
+Y
+≅
+Γ
+\pi_{1}Y\cong\Gamma
+and
+χ
+⁡
+(
+Y
+)
+=
+0
+\chi(Y)=0
+; by Theorem
+3.4
+(b) there is no such complex, and the question is which methods show this. Let
+Y
+H
+Y_{H}
+be the covering of
+Y
+Y
+with fundamental group
+H
+H
+of finite index, and let
+V
+V
+be an
+𝔽
+​
+H
+\mathbb{F}H
+-module of finite dimension, regarded as a local system on
+Y
+H
+Y_{H}
+. Then
+χ
+⁡
+(
+Y
+H
+)
+=
+0
+\chi(Y_{H})=0
+, and
+H
+i
+​
+(
+Y
+H
+,
+V
+)
+≅
+H
+i
+​
+(
+H
+,
+V
+)
+H_{i}(Y_{H};V)\cong H_{i}(H;V)
+for
+i
+≤
+1
+i\leq 1
+. So
+dim
+𝔽
+H
+2
+​
+(
+Y
+H
+,
+V
+)
+=
+dim
+𝔽
+H
+1
+​
+(
+H
+,
+V
+)
+−
+dim
+𝔽
+H
+0
+​
+(
+H
+,
+V
+)
+.
+\dim_{\mathbb{F}}H_{2}(Y_{H};V)=\dim_{\mathbb{F}}H_{1}(H;V)-\dim_{\mathbb{F}}H_{0}(H;V).
+The obstruction of
+[
+21
+]
+is the following theorem
+[
+21
+, Theorem 2.2]
+: if
+ℒ
+\mathcal{L}
+is a complex local system of rank one on a finite connected complex
+Y
+′
+Y^{\prime}
+of dimension at most two, and
+H
+2
+​
+(
+Y
+′
+,
+ℒ
+)
+=
+0
+H_{2}(Y^{\prime};\mathcal{L})=0
+, then there is no map
+f
+:
+F
+→
+Y
+′
+f\colon F\to Y^{\prime}
+from a finite connected simplicial complex
+F
+F
+with
+b
+1
+​
+(
+F
+)
+=
+0
+b_{1}(F)=0
+such that
+f
+∗
+​
+ℒ
+f^{*}\mathcal{L}
+has nontrivial monodromy. The image of
+π
+1
+​
+F
+\pi_{1}F
+in
+π
+1
+​
+Y
+′
+\pi_{1}Y^{\prime}
+is a subgroup with finite abelianization. By Proposition
+5.4
+, if
+Y
+′
+=
+Y
+H
+Y^{\prime}=Y_{H}
+and
+H
+2
+​
+(
+Y
+H
+,
+V
+)
+=
+0
+H_{2}(Y_{H};V)=0
+for a nonzero module
+V
+V
+of finite dimension over a field, then this image acts trivially on
+V
+V
+, so the monodromy of
+f
+∗
+​
+V
+f^{*}V
+is trivial, and
+H
+0
+​
+(
+F
+,
+f
+∗
+​
+V
+)
+≅
+V
+≠
+0
+H_{0}(F;f^{*}V)\cong V\neq 0
+. So the hypotheses of this theorem, and of any criterion of the same form for local systems of finite rank over a field, are never satisfied for a complex
+Y
+Y
+as above or for its finite coverings. In this sense finite-dimensional local systems do not distinguish
+Γ
+\Gamma
+from a group that has a presentation of deficiency one. The obstruction of Theorem
+3.4
+(b) is of a different nature: it uses the finitely generated subgroups of
+Γ
+\Gamma
+, and not its linear representations.
+6.
+The group
+G
+1
+G_{1}
+Let
+A
+1
+=
+⟨
+a
+,
+b
+∣
+r
+1
+,
+r
+2
+⟩
+A_{1}=\langle a,b\mid r_{1},r_{2}\rangle
+with
+r
+1
+=
+a
+−
+4
+​
+b
+​
+a
+​
+b
+r_{1}=a^{-4}bab
+and
+r
+2
+=
+b
+−
+2
+​
+a
+2
+​
+b
+2
+​
+a
+−
+1
+​
+b
+​
+a
+−
+1
+​
+b
+−
+1
+​
+a
+r_{2}=b^{-2}a^{2}b^{2}a^{-1}ba^{-1}b^{-1}a
+. This group has order
+240
+240
+; it is the group with number
+90
+90
+among the groups of order
+240
+240
+in the library of small groups of GAP. Its commutator subgroup
+A
+1
+′
+A_{1}^{\prime}
+has index two and is isomorphic to
+S
+​
+L
+​
+(
+2
+,
+5
+)
+SL(2,5)
+, which is perfect. Let
+y
+=
+(
+b
+2
+a
+2
+)
+2
+,
+x
+=
+a
+2
+b
+a
+−
+1
+,
+G
+1
+=
+⟨
+A
+1
+,
+t
+∣
+t
+y
+t
+−
+1
+=
+x
+⟩
+.
+y=(b^{2}a^{2})^{2},\qquad x=a^{2}ba^{-1},\qquad G_{1}=\langle A_{1},t\mid tyt^{-1}=x\rangle.
+The element
+y
+y
+is the central involution of
+A
+1
+A_{1}
+and lies in
+A
+1
+′
+A_{1}^{\prime}
+, and
+x
+x
+is an involution outside
+A
+1
+′
+A_{1}^{\prime}
+. Let
+σ
+1
+\sigma_{1}
+be the word of Theorem C. It has length
+17
+17
+, and its exponent sums in
+(
+h
+,
+u
+)
+(h,u)
+are
+(
+1
+,
+0
+)
+(1,0)
+.
+Lemma 6.1
+.
+For
+σ
+=
+σ
+1
+\sigma=\sigma_{1}
+,
+k
+=
+5
+k=5
+and
+n
+=
+2
+n=2
+:
+(a)
+The group
+⟨
+h
+,
+u
+∣
+σ
+,
+u
+2
+⟩
+\langle h,u\mid\sigma,u^{2}\rangle
+has order
+240
+240
+. The assignment
+h
+↦
+b
+−
+1
+​
+x
+h\mapsto b^{-1}x
+,
+u
+↦
+x
+u\mapsto x
+defines an isomorphism of this group onto
+A
+1
+A_{1}
+; this isomorphism maps
+h
+5
+h^{5}
+to
+y
+y
+.
+(b)
+Let
+C
+C
+be the kernel of the map
+⟨
+h
+,
+u
+∣
+σ
+⟩
+→
+A
+1
+\langle h,u\mid\sigma\rangle\to A_{1}
+of
+(a)
+. Then
+C
+ab
+C^{\mathrm{ab}}
+is free abelian of rank
+34
+34
+, and
+h
+10
+∈
+[
+C
+,
+C
+]
+h^{10}\in[C,C]
+.
+The exponent sum of
+h
+h
+in
+σ
+1
+\sigma_{1}
+is
+1
+1
+. So
+(A1)–(A3)
+hold, and the group
+G
+G
+of Section
+2
+is isomorphic to
+G
+1
+G_{1}
+.
+Proof.
+The computations are of the same kind as in Lemma
+3.1
+. They were carried out with GAP for the word
+s
+⁡
+(
+g
+,
+u
+)
+=
+g
+−
+2
+​
+u
+−
+1
+​
+g
+​
+u
+​
+g
+4
+​
+u
+​
+g
+−
+1
+​
+u
+−
+1
+​
+g
+−
+1
+​
+u
+s(g,u)=g^{-2}u^{-1}g\,u\,g^{4}u\,g^{-1}u^{-1}g^{-1}u
+of length
+14
+14
+in the generators
+g
+=
+h
+​
+u
+−
+1
+g=hu^{-1}
+and
+u
+u
+, with
+g
+↦
+b
+−
+1
+g\mapsto b^{-1}
+. The word
+σ
+1
+​
+(
+h
+,
+u
+)
+\sigma_{1}(h,u)
+is obtained from
+s
+⁡
+(
+h
+​
+u
+−
+1
+,
+u
+)
+s(hu^{-1},u)
+by free reduction and a cyclic permutation, so the groups in (a) and (b) are the same for
+s
+s
+and for
+σ
+1
+\sigma_{1}
+. Statement (b) was also verified independently with Fox derivatives. The image of
+h
+h
+in
+A
+1
+A_{1}
+has order
+10
+=
+k
+​
+n
+10=kn
+.
+∎
+The word
+S
+1
+=
+σ
+1
+​
+(
+h
+,
+t
+​
+h
+5
+​
+t
+−
+1
+)
+S_{1}=\sigma_{1}(h,th^{5}t^{-1})
+is, after free reduction,
+S
+1
+=
+t
+​
+h
+10
+​
+t
+−
+1
+​
+h
+−
+1
+​
+t
+​
+h
+5
+​
+t
+−
+1
+​
+h
+−
+1
+​
+t
+​
+h
+−
+5
+​
+t
+−
+1
+​
+h
+2
+​
+t
+​
+h
+−
+5
+​
+t
+−
+1
+​
+h
+​
+t
+​
+h
+−
+5
+​
+t
+−
+1
+​
+h
+​
+t
+​
+h
+−
+5
+​
+t
+−
+1
+​
+h
+​
+t
+​
+h
+5
+​
+t
+−
+1
+​
+h
+−
+2
+,
+S_{1}=th^{10}t^{-1}h^{-1}th^{5}t^{-1}h^{-1}th^{-5}t^{-1}h^{2}th^{-5}t^{-1}h\,th^{-5}t^{-1}h\,th^{-5}t^{-1}h\,th^{5}t^{-1}h^{-2},
+a word of length
+63
+63
+with exponent sums
+(
+1
+,
+0
+)
+(1,0)
+.
+Theorem 6.2
+.
+(a)
+G
+1
+≅
+⟨
+h
+,
+t
+∣
+S
+1
+,
+h
+10
+⟩
+G_{1}\cong\langle h,t\mid S_{1},h^{10}\rangle
+, and all statements of Theorem
+2.2
+hold for
+G
+=
+G
+1
+G=G_{1}
+,
+S
+=
+S
+1
+S=S_{1}
+and
+m
+=
+10
+m=10
+. In particular, the relation module of this presentation is cyclic, the presentation has a relation gap, and exactly one of the statements
+(i)
+and
+(ii)
+of Theorem
+B
+holds for
+G
+1
+G_{1}
+.
+(b)
+Let
+ε
+:
+G
+1
+→
+ℤ
+\varepsilon\colon G_{1}\to\mathbb{Z}
+be the homomorphism with
+ε
+⁡
+(
+t
+)
+=
+1
+\varepsilon(t)=1
+and
+ε
+⁡
+(
+A
+1
+)
+=
+0
+\varepsilon(A_{1})=0
+, and let
+Δ
+\Delta
+be a finitely generated subgroup of
+G
+1
+G_{1}
+. If
+ε
+⁡
+(
+Δ
+)
+=
+0
+\varepsilon(\Delta)=0
+, in particular if
+Δ
+ab
+\Delta^{\mathrm{ab}}
+is finite, then
+Δ
+\Delta
+lies in a finitely generated perfect subgroup of
+ker
+⁡
+ε
+\ker\varepsilon
+. If
+ε
+⁡
+(
+Δ
+)
+≠
+0
+\varepsilon(\Delta)\neq 0
+, then
+Δ
+\Delta
+lies in a finitely generated subgroup
+H
+H
+of
+G
+1
+G_{1}
+such that
+H
+ab
+≅
+ℤ
+H^{\mathrm{ab}}\cong\mathbb{Z}
+and the map
+Δ
+ab
+→
+H
+ab
+\Delta^{\mathrm{ab}}\to H^{\mathrm{ab}}
+is surjective. In particular, the conclusion of Theorem
+3.2
+holds for every finitely generated subgroup of
+G
+1
+G_{1}
+.
+Proof.
+(a) This follows from Lemma
+6.1
+and Theorem
+2.2
+.
+(b) The kernel of
+ε
+\varepsilon
+is the normal closure of
+A
+1
+A_{1}
+, and it is generated by the subgroups
+A
+(
+i
+)
+=
+t
+i
+​
+A
+1
+​
+t
+−
+i
+A^{(i)}=t^{i}A_{1}t^{-i}
+,
+i
+∈
+ℤ
+i\in\mathbb{Z}
+. We first show that every finite subset of
+ker
+⁡
+ε
+\ker\varepsilon
+lies in a finitely generated perfect subgroup. There is
+r
+r
+such that the subset lies in the subgroup generated by the
+A
+(
+i
+)
+A^{(i)}
+with
+|
+i
+|
+≤
+r
+|i|\leq r
+. Let
+Π
+\Pi
+be the subgroup generated by these
+A
+(
+i
+)
+A^{(i)}
+and by the commutator subgroup of
+A
+(
+r
++
+1
+)
+A^{(r+1)}
+. It is finitely generated. The group
+A
+(
+i
+)
+A^{(i)}
+is generated by its perfect commutator subgroup and by the element
+t
+i
+​
+x
+​
+t
+−
+i
+=
+t
+i
++
+1
+​
+y
+​
+t
+−
+(
+i
++
+1
+)
+t^{i}xt^{-i}=t^{i+1}yt^{-(i+1)}
+, which lies in the perfect commutator subgroup of
+A
+(
+i
++
+1
+)
+A^{(i+1)}
+. So
+Π
+\Pi
+is generated by perfect subgroups, and it is perfect.
+If
+Δ
+ab
+\Delta^{\mathrm{ab}}
+is finite, then
+ε
+⁡
+(
+Δ
+)
+\varepsilon(\Delta)
+is finite, hence trivial. If
+ε
+⁡
+(
+Δ
+)
+=
+0
+\varepsilon(\Delta)=0
+, apply the statement just proved to a finite generating set of
+Δ
+\Delta
+. Suppose that
+ε
+⁡
+(
+Δ
+)
+=
+d
+​
+ℤ
+\varepsilon(\Delta)=d\,\mathbb{Z}
+with
+d
+>
+0
+d>0
+. Choose
+w
+∈
+Δ
+w\in\Delta
+with
+ε
+⁡
+(
+w
+)
+=
+d
+\varepsilon(w)=d
+, let
+w
+1
+,
+…
+,
+w
+q
+w_{1},\dots,w_{q}
+generate
+Δ
+\Delta
+, and let
+ε
+⁡
+(
+w
+i
+)
+=
+d
+​
+c
+i
+\varepsilon(w_{i})=dc_{i}
+with integers
+c
+i
+c_{i}
+. The elements
+w
+i
+​
+w
+−
+c
+i
+w_{i}w^{-c_{i}}
+lie in a finitely generated perfect subgroup
+Π
+\Pi
+of
+ker
+⁡
+ε
+\ker\varepsilon
+. Let
+H
+H
+be the subgroup generated by
+Π
+\Pi
+and
+w
+w
+. Then
+Δ
+⊆
+H
+\Delta\subseteq H
+. Since
+Π
+\Pi
+is perfect,
+H
+ab
+H^{\mathrm{ab}}
+is generated by the image of
+w
+w
+, and this image has infinite order because
+ε
+⁡
+(
+w
+)
+≠
+0
+\varepsilon(w)\neq 0
+; so
+H
+ab
+≅
+ℤ
+H^{\mathrm{ab}}\cong\mathbb{Z}
+is free abelian. The map
+Δ
+ab
+→
+H
+ab
+\Delta^{\mathrm{ab}}\to H^{\mathrm{ab}}
+is surjective, because
+w
+∈
+Δ
+w\in\Delta
+; in particular it has finite cokernel. This is the conclusion of Theorem
+3.2
+; if
+ε
+⁡
+(
+Δ
+)
+=
+0
+\varepsilon(\Delta)=0
+, the perfect subgroup
+Π
+\Pi
+plays the role of
+H
+′
+H^{\prime}
+.
+∎
+So the argument that shows that
+def
+⁡
+(
+Γ
+)
+=
+0
+\defi(\Gamma)=0
+does not apply to
+G
+1
+G_{1}
+; compare Lemma
+3.3
+. We do not know whether
+def
+⁡
+(
+G
+1
+)
+\defi(G_{1})
+is
+0
+0
+or
+1
+1
+. By Theorem
+6.2
+(a), the first case gives a counterexample with six cells to Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem, and the second gives a finite counterexample to Whitehead’s question.
+The results of Section
+4
+apply to
+G
+1
+G_{1}
+and to the complex
+X
+X
+of Theorem
+6.2
+. Here
+|
+A
+|
+/
+n
+=
+120
+|A|/n=120
+and the rank of
+H
+1
+​
+(
+C
+)
+H_{1}(C)
+is
+34
+34
+, so the ranks of the groups
+M
+2
+M_{2}
+and
+J
+J
+of Theorem
+4.2
+are
+33
+33
+and
+86
+86
+. By Theorem
+4.3
+, the group
+G
+1
+G_{1}
+has a free subgroup of index
+240
+240
+and rank
+120
+120
+, and the corresponding covering of
+X
+X
+is homotopy equivalent to a wedge of
+120
+120
+circles and
+119
+119
+spheres of dimension two.
+The finite coverings do not decide between the statements (i) and (ii) by Howie’s theorem. Indeed, the hypotheses of Proposition
+4.6
+(b) hold for
+G
+1
+G_{1}
+. Suppose that
+K
+K
+is a finite
+2
+2
+-complex with
+π
+1
+​
+K
+≅
+G
+1
+\pi_{1}K\cong G_{1}
+and
+χ
+⁡
+(
+K
+)
+=
+0
+\chi(K)=0
+, and let
+K
+H
+K_{H}
+be its covering with fundamental group
+H
+H
+of finite index
+d
+d
+. Then
+χ
+⁡
+(
+K
+H
+)
+=
+0
+\chi(K_{H})=0
+, so the rank of
+H
+2
+​
+(
+K
+H
+)
+H_{2}(K_{H})
+is
+b
+1
+​
+(
+H
+)
+−
+1
+b_{1}(H)-1
+. Howie’s theorem applies to
+K
+H
+K_{H}
+only if
+H
+2
+​
+(
+K
+H
+)
+=
+0
+H_{2}(K_{H})=0
+, that is, only if
+b
+1
+​
+(
+H
+)
+=
+1
+b_{1}(H)=1
+, and then
+H
+=
+G
+1
+​
+(
+d
+)
+H=G_{1}(d)
+by Proposition
+4.6
+(b). By Theorem
+6.2
+(b), every finite subgroup of
+G
+1
+G_{1}
+lies in a finitely generated perfect subgroup of
+G
+1
+​
+(
+∞
+)
+⊆
+G
+1
+​
+(
+d
+)
+G_{1}(\infty)\subseteq G_{1}(d)
+. So the argument of Theorem
+4.5
+gives no information on
+def
+⁡
+(
+G
+1
+)
+\defi(G_{1})
+from any finite covering.
+7.
+Questions and a search
+Remark 7.1
+(A search)
+.
+The examples
+Γ
+\Gamma
+and
+G
+1
+G_{1}
+were found in different ways:
+Γ
+\Gamma
+in a search among HNN extensions of small soluble groups, and
+G
+1
+G_{1}
+in a search among HNN extensions of finite groups whose torsion lies in perfect subgroups. Theorem B suggests a direct search. For a finite group
+A
+A
+with
+A
+ab
+≅
+ℤ
+/
+n
+A^{\mathrm{ab}}\cong\mathbb{Z}/n
+and
+H
+2
+​
+(
+A
+)
+=
+0
+H_{2}(A)=0
+, one runs over elements
+h
+h
+and
+x
+x
+of
+A
+A
+with
+⟨
+h
+,
+x
+⟩
+=
+A
+\langle h,x\rangle=A
+, such that
+x
+x
+has order
+n
+n
+and
+h
+h
+has order
+k
+​
+n
+kn
+for some
+k
+≥
+1
+k\geq 1
+, and over words
+σ
+\sigma
+with
+σ
+⁡
+(
+h
+,
+x
+)
+=
+1
+\sigma(h,x)=1
+whose exponent sums in
+(
+h
+,
+u
+)
+(h,u)
+are
+(
+±
+1
+,
+0
+)
+(\pm 1,0)
+, and one tests (A1) and (A2) with GAP. The two conditions on
+A
+A
+are necessary. The condition
+A
+ab
+≅
+ℤ
+/
+n
+A^{\mathrm{ab}}\cong\mathbb{Z}/n
+holds by Lemma
+2.1
+(c). The Mayer–Vietoris sequence of the HNN extension gives an exact sequence
+H
+2
+​
+(
+C
+x
+)
+→
+H
+2
+​
+(
+A
+)
+→
+H
+2
+​
+(
+G
+)
+H_{2}(C_{x})\to H_{2}(A)\to H_{2}(G)
+, and
+H
+2
+​
+(
+C
+x
+)
+=
+0
+H_{2}(C_{x})=0
+for the cyclic group
+C
+x
+=
+⟨
+x
+⟩
+C_{x}=\langle x\rangle
+; so
+H
+2
+​
+(
+A
+)
+H_{2}(A)
+embeds in
+H
+2
+​
+(
+G
+)
+H_{2}(G)
+, which is zero by Theorem
+2.2
+(b). We ran this search over all groups
+A
+A
+of order at most
+300
+300
+with
+A
+ab
+≅
+ℤ
+/
+2
+A^{\mathrm{ab}}\cong\mathbb{Z}/2
+and
+H
+2
+​
+(
+A
+)
+=
+0
+H_{2}(A)=0
+, for words
+σ
+\sigma
+of length at most
+17
+17
+, with a time limit of ten minutes for each group; there are five such groups that admit suitable
+h
+h
+and
+x
+x
+. The search found suitable words
+σ
+\sigma
+for exactly two of these five groups,
+G
+​
+L
+​
+(
+2
+,
+3
+)
+GL(2,3)
+and the group
+A
+1
+A_{1}
+of Section
+6
+, with words of lengths
+15
+15
+and
+17
+17
+; these are the triples
+(
+σ
+Γ
+,
+3
+,
+2
+)
+(\sigma_{\Gamma},3,2)
+and
+(
+σ
+1
+,
+5
+,
+2
+)
+(\sigma_{1},5,2)
+, up to cyclic permutation and inversion of
+σ
+\sigma
+and automorphisms of
+A
+A
+. For a few small groups
+A
+A
+with
+A
+ab
+A^{\mathrm{ab}}
+cyclic of order
+3
+3
+,
+4
+4
+,
+5
+5
+,
+7
+7
+or
+9
+9
+the search, with words of length up to
+16
+16
+, found nothing.
+The search is limited by time, and its negative results do not show that further examples do not exist.
+We conclude with some questions.
+(1)
+Does
+G
+1
+G_{1}
+have a presentation of deficiency one? Is the complex
+X
+X
+of Theorem
+6.2
+homotopy equivalent to a finite
+2
+2
+-complex? By Theorem
+2.2
+(e), a positive answer to the second question gives a positive answer to the first; we do not know whether the converse holds.
+(2)
+Are there infinitely many triples
+(
+σ
+,
+k
+,
+n
+)
+(\sigma,k,n)
+that satisfy (A1)–(A3), with pairwise non-isomorphic groups
+G
+G
+? Are there such triples with
+n
+≥
+3
+n\geq 3
+?
+(3)
+Is there a triple
+(
+σ
+,
+k
+,
+n
+)
+(\sigma,k,n)
+that satisfies (A1)–(A3), for which
+G
+G
+has a presentation of deficiency one? By Theorem B, this would give a finite counterexample to Whitehead’s question.
+(4)
+For which triples
+(
+σ
+,
+k
+,
+n
+)
+(\sigma,k,n)
+does the obstruction of Theorem
+3.4
+(b) apply, that is, for which of them is there an element of finite order in
+G
+G
+that lies in no finitely generated perfect subgroup? By Proposition
+3.7
+, this holds for every nontrivial element of
+A
+A
+if
+A
+A
+is soluble and
+n
+n
+is a prime power. If
+A
+A
+is not soluble, then
+A
+A
+itself contains a nontrivial perfect subgroup.
+(5)
+Which finite coverings of
+X
+Γ
+X_{\Gamma}
+are homotopy equivalent to
+2
+2
+-complexes? By Theorems
+4.3
+and
+4.5
+, the coverings with torsion-free fundamental groups are, and the cyclic coverings are not. Is there a subgroup
+H
+H
+of finite index in
+Γ
+\Gamma
+that has torsion, such that the covering of
+X
+Γ
+X_{\Gamma}
+with fundamental group
+H
+H
+is homotopy equivalent to a
+2
+2
+-complex? See Remark
+4.7
+.
+8.
+Computations
+The proofs use computer calculations only for conditions (A1) and (A2) for the words
+σ
+Γ
+\sigma_{\Gamma}
+and
+σ
+1
+\sigma_{1}
+, in Lemmas
+3.1
+and
+6.1
+. They were done with GAP 4.16.1
+[
+8
+]
+, which identifies the groups
+A
+Γ
+A_{\Gamma}
+and
+A
+1
+A_{1}
+by its library of small groups
+[
+3
+]
+, and they were repeated independently in Python. The following files are available as ancillary files on arXiv, with a README file that explains how to run them.
+•
+certificate_Gamma.g
+and
+certificate_G1.g
+(GAP): Lemmas
+3.1
+and
+6.1
+, that is, conditions (A1) and (A2), with the control computations mentioned in the proof of Lemma
+3.1
+; they also check Lemma
+2.1
+(b) for both words by coset enumeration, the relation between the words
+s
+s
+and
+σ
+1
+\sigma_{1}
+in the proof of Lemma
+6.1
+, and the words
+S
+Γ
+S_{\Gamma}
+and
+S
+1
+S_{1}
+displayed after Lemmas
+3.1
+and
+6.1
+. Each file runs in less than a second.
+•
+certificates.py
+(Python 3.10 or later, with no other packages): an independent check of (A1) and (A2) for both words. The script enumerates the cosets of the trivial subgroup in
+A
+A
+, checks that
+A
+A
+is the named group, computes
+H
+1
+​
+(
+C
+)
+H_{1}(C)
+from the chain complex of the covering of the presentation complex of
+B
+B
+with fundamental group
+C
+C
+, and verifies (A2) by an explicit integral
+2
+2
+-chain on this covering whose boundary is the lift of the loop
+h
+m
+h^{m}
+. It runs in less than a second.
+The search of Remark
+7.1
+was done with GAP. It is not used in the proofs, and its programs are not included in the ancillary files.
+Acknowledgment
+The preparation of this paper involved substantial help from conversations with AI models of Anthropic (Claude) and OpenAI (ChatGPT). The models were used for writing the Python and GAP code for the computations, which is available as ancillary files with the arXiv version of this paper, for running the Python computations, for drafting and verifying proofs, checking references and typesetting, and they suggested many improvements and corrections to arguments and statements. The author ran the GAP computations, reran the Python computations, verified all proofs in the paper, reviewed and edited the manuscript, and takes full responsibility for its content.
+References
+[1]
+L. Bartholdi, M. R. Bridson, R. Mikhailov and J. Nicholson,
+Two-generator presentations with a relation gap
+, preprint, arXiv:2610.23637, 2026.
+[2]
+H. Bass,
+Projective modules over free groups are free
+, J. Algebra
+1
+(1964), 367–373.
+[3]
+H. U. Besche, B. Eick and E. O’Brien,
+SmallGrp – The GAP Small Groups Library
+, a GAP package, Version 1.7.0, 2026,
+https://gap-packages.github.io/smallgrp/
+.
+[4]
+M. R. Bridson and M. Tweedale,
+Deficiency and abelianized deficiency of some virtually free groups
+, Math. Proc. Cambridge Philos. Soc.
+143
+(2007), 257–264.
+[5]
+S. D. Brodskiĭ,
+Equations over groups, and groups with one defining relation
+, Sibirsk. Mat. Zh.
+25
+(1984), 84–103.
+[6]
+K. S. Brown,
+Cohomology of Groups
+, Graduate Texts in Mathematics
+87
+, Springer, 1982.
+[7]
+M. N. Dyer,
+On the
+2
+2
+-realizability of
+2
+2
+-types
+, Trans. Amer. Math. Soc.
+204
+(1975), 229–243.
+[8]
+The GAP Group,
+GAP – Groups, Algorithms, and Programming
+, Version 4.16.1; 2026,
+https://www.gap-system.org
+.
+[9]
+J. Harlander,
+On the relation gap and relation lifting problem
+, in: Groups St Andrews 2013, London Math. Soc. Lecture Note Ser.
+422
+, Cambridge Univ. Press, 2015, 278–285.
+[10]
+J. Howie,
+On the fundamental group of an almost-acyclic
+2
+2
+-complex
+, Proc. Edinburgh Math. Soc. (2)
+24
+(1981), 119–122.
+[11]
+J. Howie,
+On locally indicable groups
+, Math. Z.
+180
+(1982), 445–461.
+[12]
+J. Howie,
+Some remarks on a problem of J. H. C. Whitehead
+, Topology
+22
+(1983), 475–485.
+[13]
+S. V. Ivanov,
+A candidate for a finite counterexample to Whitehead’s asphericity question
+, preprint, 2026.
+[14]
+F. E. A. Johnson,
+Stable Modules and the
+D
+⁡
+(
+2
+)
+D(2)
+-Problem
+, London Math. Soc. Lecture Note Ser.
+301
+, Cambridge Univ. Press, 2003.
+[15]
+I. Kaplansky,
+Fields and Rings
+, Univ. of Chicago Press, 1969.
+[16]
+A. Karrass, W. Magnus and D. Solitar,
+Elements of finite order in groups with a single defining relation
+, Comm. Pure Appl. Math.
+13
+(1960), 57–66.
+[17]
+R. C. Lyndon,
+Cohomology theory of groups with a single defining relation
+, Ann. of Math. (2)
+52
+(1950), 650–665.
+[18]
+R. C. Lyndon and P. E. Schupp,
+Combinatorial Group Theory
+, Ergebnisse der Mathematik und ihrer Grenzgebiete
+89
+, Springer, 1977.
+[19]
+W. H. Mannan,
+Quillen’s plus construction and the
+D
+⁡
+(
+2
+)
+D(2)
+problem
+, Algebr. Geom. Topol.
+9
+(2009), 1399–1411.
+[20]
+M. S. Montgomery,
+Left and right inverses in group algebras
+, Bull. Amer. Math. Soc.
+75
+(1969), 539–540.
+[21]
+OpenAI,
+A counterexample to Wall’s
+D
+⁡
+(
+2
+)
+D(2)
+problem
+, preprint, October 6, 2026.
+[22]
+J.-P. Serre,
+Trees
+, Springer, 1980.
+[23]
+C. T. C. Wall,
+Finiteness conditions for CW-complexes
+, Ann. of Math. (2)
+81
+(1965), 56–69.
+[24]
+J. H. C. Whitehead,
+On adding relations to homotopy groups
+, Ann. of Math. (2)
+42
+(1941), 409–428.
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+Click the "Report Issue"
+(
+)
+button, located in the page header.
+Tip:
+You can select the relevant text first, to include it in your report.
+Our team has already identified
+the following issues
+. We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a
+list of packages that need conversion
+, and welcome
+developer contributions
+.
+We gratefully acknowledge support from our
+major funders
+,
+member institutions
+,
+,
+and all contributors.
+About
+·
+Help
+·
+Contact
+·
+Subscribe
+·
+Copyright
+·
+Privacy
+·
+Accessibility
+·
+Operational Status
+(opens in new tab)
