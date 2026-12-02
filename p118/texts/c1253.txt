@@ -1,0 +1,24 @@
+# 1.2.1253 — The quantized rounding remainder: half a byte that keeps small updates alive
+
+Section 2.2, Eq. 7. A BF16 weight w_t
+updated by a small Delta w_t can round
+back to itself, losing the update; the
+standard cure is an FP32 master copy.
+PocketRL instead stores the rounding
+difference as a signed four-bit count
+n_t, each count one sixteenth of h(w_t),
+the gap between adjacent BF16 numbers at
+the weight's magnitude. Each step adds
+the saved difference and the new update
+in FP32, rounds the sum to BF16, and
+stochastically rounds the leftover —
+expressed in units of h(w_{t+1})/16 —
+back into the count. Total storage 2.5
+bytes per weight. The ablation prices
+it: removing the four-bit remainder
+drops MATH-500 avg@8 from 69.05% to
+60.9% at step 500, while four bits,
+eight bits and FP32 master weights
+perform alike. Filed as the paper's
+second device: error feedback, quantized
+to half a byte.

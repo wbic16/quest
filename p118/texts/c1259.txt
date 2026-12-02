@@ -1,0 +1,22 @@
+# 1.2.1259 — Activation concentration and the retention correlation
+
+Appendix E.1, measured on
+Qwen2.5-Math-1.5B. The leading 128
+activation directions capture 67.7% of
+the activations' squared norm, where a
+random subspace of the same dimension is
+expected to capture 7.3% — the
+concentration ActGRA's basis fit spends.
+Across 42 weight matrices the activation
+retention ratio and the gradient
+retention ratio correlate at Pearson
+0.94, the empirical form of the
+isotropic identity (1.2.1250). ActGRA's
+per-matrix gradient retention varies far
+more than the random basis's (standard
+deviation 18.6 against 2.4 percentage
+points) while its mean stands at 45.5%
+against 7.3%. Filed as the paper's
+measured ground: activations
+concentrate, and what captures them
+captures the gradient with them.

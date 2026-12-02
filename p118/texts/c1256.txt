@@ -1,0 +1,18 @@
+# 1.2.1256 — The PocketRL memory budget: 113 GiB to 18 GiB
+
+Table 1, on Qwen2.5-Math-7B. Standard
+dense RLVR training's persistent memory:
+inference weights 14.19 GiB, training
+weights 14.19 GiB, FP32 master weights
+28.37 GiB, optimizer state 56.74 GiB —
+113 GiB in total. PocketRL: shared
+weights 14.19 GiB, rounding remainder
+3.04 GiB, optimizer state 0.61 GiB — 18
+GiB in total, a reduction of 84%. The
+house check recomputes the columns at
+113.49 and 17.84 GiB (a reduction of
+84.28%). Filed as the paper's headline
+quantity: the optimizer state, several
+times the weights under Adam, is where
+the memory went, and it is what the
+projection removes.

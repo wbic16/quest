@@ -1,0 +1,65 @@
+# 130.3.1 — References (36) and the frontier
+
+The paper's 36 references, censused
+entire (moat-prep refs on the held text;
+frontier diffed against the queue and
+the book, the probable tier hand-
+verified entire).
+
+FILED (1): He et al., OlympiadBench
+(reference [35]) — Paper 057, held via
+queue rank 21.
+
+PROBABLE, ADJUDICATED NOT THE FILED WORK
+(1): the Qwen3.8-27B model card
+(reference [19]) matched queue rank 17's
+record by surname and year, but rank
+17's record is the Qwen3 Technical
+Report, filed as Paper 053 — a different
+artifact from the model card. The card
+is counted new below.
+
+IN QUEUE (0): no other entry stands in
+the reference queue as itself; the
+tool's remaining matches are the
+adjudicated probable above.
+
+NEW AT WOULD-BE RANKS 1,253-1,287 (35):
+DeepSeek-R1 (Guo et al. 2025);
+DeepSeekMath / GRPO (Shao et al. 2024);
+Liu et al., Understanding R1-Zero-Like
+Training (Dr. GRPO); SimpleRL-Zoo (Zeng
+et al. 2025); LoGRA (Zhang et al. 2026)
+— the paper's closest work; LoRA (Hu et
+al. 2022); GaLore (Zhao et al. 2024);
+Flora (Hao et al. 2024); Adam (Kingma &
+Ba 2015); Halko, Martinsson & Tropp
+(2011), the range finder ActGRA spends;
+Zamirai et al. (2020), BF16 training;
+Micikevicius et al. (2018), mixed
+precision; Gupta et al. (2015),
+stochastic rounding; Oat (Liu et al.
+2024); HybridFlow / verl (Sheng et al.
+2025); OpenRLHF (Hu et al. 2025); TRL
+(von Werra et al. 2020); Qwen2.5-Math
+Technical Report (Yang et al. 2024); the
+Qwen3.8-27B model card (adjudicated
+above); Hendrycks et al. (2021), the
+MATH dataset; ExGRPO (Zhan et al. 2026);
+RePO (Li et al. 2025); PRIME (Cui et al.
+2026); GPG (Chu et al. 2026); DAPO (Yu
+et al. 2025); Thinker (Chung, Du & Fu
+2025) — the authors' own prior work;
+QLoRA (Dettmers et al. 2023); CompAct
+(Shamshoum et al. 2025); Paischer et al.
+(2025), explained-variance adaptation;
+PRAC (Li, Zhang & Fang 2026); FlashOptim
+(Gonzalez Ortiz et al. 2026); Bonin
+(2026), error diffusion for binary
+weights; Lightman et al. (2024), Let's
+Verify Step by Step; Lewkowycz et al.
+(2022), Minerva; Kwon et al. (2023),
+PagedAttention / vLLM.
+
+The frontier pool stands at 1,287 (1,252
+entering + 35 new).

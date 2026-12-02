@@ -1,0 +1,17 @@
+# 1.2.1250 — The isotropic retention identity
+
+Proposition 3 (Appendix A.2). If the
+output gradients have an isotropic
+conditional second moment across tokens,
+E[Gamma Gamma^T | X, Q] = sigma^2 I_N,
+then the gradient's expected retained
+fraction equals the activations'
+captured fraction exactly: E[||G||_F^2
+rho(Q) | X, Q] / E[||G||_F^2 | X, Q] =
+||XQ||_F^2 / ||X||_F^2. Filed apart from
+the fitted-basis bound (1.2.1249): a
+different instrument — an identity, not
+a bound — under its own stated
+assumption, spent in its own appendix as
+the explanation of why fitting the basis
+to the activations alone suffices.

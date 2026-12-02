@@ -1,0 +1,20 @@
+# 1.2.1255 — Shared training and inference weights
+
+PocketRL trains and serves the same BF16
+weights (Sections 1-2, Figure 3).
+Standard RLVR training keeps three
+copies priced in Table 1: a 16-bit
+inference copy, 16-bit training weights,
+and a 32-bit master copy that keeps
+small updates from rounding away. With
+the rounding remainder carrying the lost
+precision (1.2.1253), the master copy is
+deleted, and because inference already
+runs at 16 bits, the training weights
+are the inference weights — no separate
+copy is kept and no synchronization step
+stands between training and generation.
+Filed as the budget's structural half:
+the 84% reduction is ActGRA's
+compression plus this deletion of
+copies.

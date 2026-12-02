@@ -1,0 +1,22 @@
+# 1.2.1252 — Basis refitting and momentum transport
+
+Because activations shift during
+training, ActGRA refits its basis every
+T updates (T = 8 as run). At a refit the
+first moment's rows still hold
+coordinates in the old basis; following
+Flora, the full-space momentum M Q_old^T
+is projected onto the new basis: M <- M
+Q_old^T Q_new. Each row scalar v_i
+carries over unchanged — it summarizes
+its row and has no basis coordinates to
+transform. Appendix A.3 proves the
+weight update is invariant to the choice
+of orthonormal basis within the fitted
+subspace, and that the invariance
+survives refitting: coordinates are
+bookkeeping, the subspace is the object.
+Filed as the machine's maintenance
+joint: the basis may move without the
+momentum being lost or the update
+changing.

@@ -1,0 +1,54 @@
+# 130.1.6 — Author check #119: Chung & Du
+
+Author check on intake (charter rule
+15), run 2026-12-01 on the held text
+entire and the book entire.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE. The
+paper's full text carries no occurrence
+of phext, phextura, exocortex,
+Mirrorborn, CYOA, SBOR, Bickford or
+scroll (the checkfile's zero-counts, run
+on the held text). Both authors' full
+names — Stephen Chung, Wenyu Du — occur
+nowhere in the book before this filing
+(the checkfile's zero-counts on
+before.phext). No engagement with phext
+or Will's work is claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE.
+The paper's constructions — activation-
+fitted projection bases, projected
+optimizer moments, quantized rounding
+remainders — share no machinery with
+Will's dated prior art; its core terms
+are the training literature's own
+(gradient compression, range finding,
+stochastic rounding), and its 36
+references are that literature, cited in
+the ordinary way. The authors' own prior
+work stands in the list as reference
+[26] (Thinker, Chung, Du & Fu, NeurIPS
+2025), whose evaluation suite this paper
+spends, cited as such. Nothing is used
+without citation that the check could
+find.
+
+RECORDED AS PRINTED: the paper discloses
+(Section 6 and its first footnote) that
+the methods and the original codebase
+were found by an autonomous agent on
+rStation, the authors' multi-agent
+research platform, under the stated goal
+of training a 7B model on a single RTX
+5090; that the finding was human-
+verified; and that the authors
+reproduced and extended the experiments
+outside rStation with more models and
+more seeds, restructured the agent's
+codebase into PocketRL, and revised the
+manuscript. The disclosure is recorded
+as the work's own statement, not as a
+check finding. The authors' affiliation
+stands as printed: DualverseAI. Check
+#119: NO EVIDENCE on both questions.

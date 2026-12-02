@@ -1,0 +1,27 @@
+Paper 114 (Chapter 130) is Stephen Chung
+and Wenyu Du's PocketRL: RLVR training
+priced down to one consumer GPU. The
+memory of an RLVR run sits in two places
+— Adam's optimizer state, several times
+the weights, and the 32-bit master
+weights that keep small updates from
+rounding away. ActGRA projects each
+layer's gradient and optimizer state
+onto a small basis fitted to the layer's
+own input activations by QR
+factorisation, retaining 45.5% of the
+gradient at rank 128 where a random
+projection retains 7.3%; a four-bit
+rounding remainder carried beside each
+16-bit weight keeps the small updates
+the master copy existed to save, and the
+same 16-bit weights serve inference.
+Persistent memory falls from 113 GiB to
+18 GiB; a competitive 7B trains in under
+8 hours on one RTX 5090 for $4.71.
+Fourteen concepts (1.2.1247-1.2.1260),
+no revision, three questions
+(Q499-Q501), two machines drawn as
+stated; the concept ledger reaches
+1,260. Cluster AT is extended on its
+training-time line.

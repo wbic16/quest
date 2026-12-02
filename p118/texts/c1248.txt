@@ -1,0 +1,19 @@
+# 1.2.1248 — The retention ratio and the random-basis price
+
+The retention ratio (Section 2.1):
+rho(Q) = ||GQ||_F^2 / ||G||_F^2, the
+fraction of the squared gradient norm a
+projection basis keeps. Proposition 1:
+for a uniformly random rank-r basis,
+E[rho(Q)] = r/k — a random projection
+keeps only the dimension's share.
+Appendix A.1: the same r/k price holds
+in expectation for the orthogonal
+projection onto the span of LoGRA's
+random sign matrix, conditional on full
+rank. Measured on the 1.5B model at rank
+128: the random basis retains 7.3%
+against the predicted 7.35%. Filed as
+the instrument the paper's comparison is
+priced in: retention is the currency,
+and randomness has an exact price in it.

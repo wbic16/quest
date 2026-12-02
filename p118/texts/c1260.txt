@@ -1,0 +1,20 @@
+# 1.2.1260 — Low-rank restriction as a regularizer (the paper's stated hypothesis)
+
+Section 3.2. At both scales the dense
+run finishes below the compressed run it
+should dominate: six-set means of 30.3%
+(Dense) against 32.9% (ActGRA) at 1.5B,
+and 40.1% against 43.0% at 7B, the dense
+7B run itself needing two H100s. The
+paper's stated hypothesis: restricting
+each update to a low-rank subspace
+reduces fitting to noise in the sampled
+rewards and so helps generalization; it
+notes similar gains from low-rank
+gradient projection in prior work. Filed
+attributed as a hypothesis: the effect
+is measured at both scales, the
+mechanism is asserted, not isolated — no
+run in the paper separates the subspace
+restriction from the optimizer and basis
+that carry it.

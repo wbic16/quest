@@ -1,0 +1,19 @@
+# 1.2.1251 — Compressed-space Adam: the projected moments and the lifted update
+
+ActGRA's optimizer (Section 2.1, Eqs.
+4-5). The first moment is an exponential
+moving average of the projected gradient
+S in place of the full gradient. The
+second moment follows LoGRA's RowAdam:
+one scalar v_i per row, the row mean of
+S_ij^2. The bias-corrected moments form
+U with rows rescaled by 1/(sqrt(v_i) +
+eps), and the step is lifted back by Q^T
+and applied with scale c = sqrt(k/r),
+compensating the projection from k
+dimensions to r: W <- W - eta c U Q^T.
+Storage per matrix is dr + d + kr
+scalars against standard Adam's 2dk.
+Filed as the optimizer the projection
+feeds: Adam itself, run inside the
+compressed coordinates.

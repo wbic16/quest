@@ -1,0 +1,64 @@
+# 130.1.2 — Formal core: the projection, the retention bounds, the compressed optimizer, the remainder
+
+THE GRADIENT'S SHAPE. For a linear layer
+W in R^{d x k}, G = sum_t g_t x_t^T (Eq.
+1): every row of the gradient is a
+weighted sum of the layer's input
+activations, so the gradient lives near
+the activations' span. The projected
+gradient S = GQ = sum_t g_t (Q^T x_t)^T
+(Eq. 2) is formed in the backward pass
+from projected activations; G itself is
+never formed.
+
+FITTING THE BASIS. Z = (1/sqrt(N)) Omega
+X_fit with Omega Gaussian; Z^T = QR (Eq.
+3) — the randomized range finder of
+Halko, Martinsson and Tropp spent on the
+layer's own activations, the QR
+factorisation extracting the orthonormal
+basis from the random mixtures.
+
+RETENTION. rho(Q) =
+||GQ||_F^2/||G||_F^2. Proposition 1: a
+uniform random basis retains r/k in
+expectation. Proposition 2: the fitted
+basis retains at least 1 - (||Gamma||_op
+^2/||G||_F^2)((r-1)/(r-q-1)) sum_{j>q}
+sigma_j(X)^2 in expectation, and
+everything when rank(X) <= r.
+Proposition 3 (Appendix A.2): under
+isotropic output-gradient second
+moments, expected gradient retention
+equals activation capture exactly.
+
+THE OPTIMIZER. M <- beta_1 M +
+(1-beta_1) S; v_i <- beta_2 v_i +
+(1-beta_2)(1/r) sum_j S_ij^2 (Eq. 4);
+U_i = M-hat_i/(sqrt(v-hat_i)+eps); W <-
+W - eta c U Q^T with c = sqrt(k/r) (Eq.
+5). Refit every T updates with M <- M
+Q_old^T Q_new (Eq. 6); Appendix A.3: the
+update is invariant to the basis within
+the fitted subspace, across refits.
+
+THE REMAINDER. u_t = w_t + (n_t/16)
+h(w_t) + Delta w_t; w_{t+1} =
+round_BF16(u_t); n_{t+1} = sround(16
+(u_t - w_{t+1}) / h(w_{t+1})) (Eq. 7), n
+a signed four-bit count, h(w) the BF16
+gap at w's magnitude. At 1.5B the factor
+16 becomes 254 with clipping to [-127,
+127] (Eqs. 9-10 of Appendix C.1).
+
+AS RUN. Dr. GRPO; rank 128 on attention
+and MLP weights; refit every 8 updates;
+beta_1 = 0.9, beta_2 = 0.95, eps = 1e-8;
+learning rate 1e-6 constant; 16 prompts
+x 8 responses; context 4,096, responses
+to 3,000 tokens; 700/500/100 updates at
+1.5B/7B/27B; three seeds; training data
+8,552 level 3-5 MATH problems less the
+held-out sets; evaluation avg@8 at
+temperature 1 on six mathematics test
+sets, 1,547 questions.

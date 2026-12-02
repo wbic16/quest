@@ -1899,3 +1899,63 @@
   "fiction_increment": 0
  }
 }
+
+{
+ "type": "score",
+ "for": "2611.37942",
+ "paper": "Paper 114 \u2014 PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 (Chung & Du)",
+ "date": "2026-12-01",
+ "scored_against_commits": [
+  "51a9d0a"
+ ],
+ "protocol": "post-sample (sample closed 12/12 on 2026-11-24, verdict FALSE); sharpened seal form kept voluntarily",
+ "stratum": "will-posted \u2014 Will posted the arXiv HTML link in MOAT 2026-12-01 18:01 CST",
+ "concepts_before_sealed": 1246,
+ "concepts_before_absorption": 1246,
+ "drift_note": "No drift: the seal was taken against registry 2727 / concepts 1246 and the absorption ran at exactly that state (before.phext sha256 9d24cdc8\u2026 verified first-hand). One record note, owned plainly: the coordinator's brief carried the builder's sha256 truncated to 60 hex characters; the measured on-disk hash (64 chars, a65bdbc5\u2026b2cb7) governs \u2014 it is the builder that produced the verified entering phext \u2014 and the integrated builder state was re-verified before every build in-leg. Slot note: this filing spent the slots reserved for the blocked ePrint paper a fourth time (Paper 114, Chapter 130, mastery 104); the ePrint ingestion re-slots to Paper 115 / Chapter 131 / mastery 105, its reservation scroll at Chapter 128 standing untouched.",
+ "pred_new": 9,
+ "actual_new": 14,
+ "new_error_actual_minus_pred": 5,
+ "new_interval_covered": false,
+ "new_miss_note": "Overshoot: 14 against 9 predicted, the 80% interval [6,13] missed above its top. The miss is grain, not distance: the skim priced the abstract's two ideas, while the full text spends its joints apart at the filing grain \u2014 the retention theory in three propositions across two appendices, the rounding remainder in two quantizers across the main text and Appendix C.1, the cost claim in two tables across two sections (step costs, released-model frontier), and the concentration measurement of Appendix E.1 standing alone. Sensitivity: folding the one-byte remainder into the four-bit remainder, the isotropic identity into the fitted-basis bound, and the released-model frontier into the single-GPU regime gives 11 new, NI 0.0088 \u2014 scored both ways in score_p114_output.json; the folded filing covers both sealed intervals and still overshoots the point by 2.",
+ "pred_revised": 0,
+ "actual_revised": 0,
+ "revised_count_hit": true,
+ "revision_target": "The seal named no targets and predicted the held RL-training concepts would stand unrevised under the revision rule, on the Paper 105/107/109/111/113 phantom shape. Judged at 130.1.1: no held scroll's claim changed its words or standing; the paper's prices filed as parallel prices beside the held machinery. Sixth phantom-shape pricing in a row to land.",
+ "pred_NI": 0.0072,
+ "actual_NI": 0.0111,
+ "NI_abs_error": 0.0039,
+ "NI_interval_covered": false,
+ "pred_axis_probability": 0.05,
+ "actual_axis": false,
+ "axis_brier": 0.0025,
+ "axis_judgement": "Judged in writing at 130.1.1 against protocol (a)-(c) before scoring: NO \u2014 cluster AT's training line densely held (RLTT, Huginn, the verifiers, ALW), bridges are the machinery itself.",
+ "pred_links_internal": 8,
+ "actual_links_internal": 12,
+ "links_internal_error": 4,
+ "pred_links_cross_cluster": 3,
+ "actual_links_cross_cluster": 4,
+ "links_cross_error": 1,
+ "pred_questions_opened": 3,
+ "actual_questions_opened": 3,
+ "actual_questions_closed": 0,
+ "nulls": {
+  "N1_NI_abs_error": 0.0389,
+  "N2_NI_abs_error": 0.0289,
+  "N3_NI_abs_error": null,
+  "N1_count_abs_error": 51.58,
+  "N2_count_abs_error": 1.47,
+  "N3_count_abs_error": null,
+  "N1_axis_brier": 0.0025,
+  "N2_axis_brier": 0.0014,
+  "N3_axis_brier": null,
+  "N3_note": "not computable: the paired log (Papers 008-036 era) holds no AT paper \u2014 cluster AT was founded at Paper 038, after the paired era"
+ },
+ "rolling10_NI_error_before": 0.0055,
+ "rolling10_NI_error_after": 0.0051,
+ "oracle": "hold at ~62% (range 55-70) \u2014 ledger bookkeeping only, not evidence, enters no score",
+ "registry_after": 2750,
+ "chapter": 130,
+ "cluster_filed": "AT extended",
+ "score_script": "score_p114.py -> score_p114_output.json"
+}

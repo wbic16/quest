@@ -1,0 +1,22 @@
+# 1.2.1249 — The fitted-basis retention bound
+
+Proposition 2 (Section 2.1, proved in
+Appendix A.1). With G = Gamma^T X,
+sigma_j(X) the activations' singular
+values and q counting the leading
+activation directions used for
+comparison, ActGRA's fitted basis
+satisfies E[rho(Q)] >= 1 -
+(||Gamma||_op^2 / ||G||_F^2) *
+((r-1)/(r-q-1)) * sum_{j>q}
+sigma_j(X)^2. If rank(X) <= r, then
+rho(Q) = 1 almost surely. The bound is
+spent as the paper's warrant that a
+basis fitted to the activations retains
+what the activations concentrate: the
+loss is priced by the activations' own
+tail, discounted by how little weight
+the output gradients put on the missed
+directions. Measured: 45.5% retained at
+rank 128, where the random basis keeps
+7.3%.

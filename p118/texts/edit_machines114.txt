@@ -1,0 +1,35 @@
+Paper 114's machines (Chapter 130): two
+machines drawn as stated. The ActGRA
+update machine — states: BASIS FITTED (Q
+extracted by QR from random mixtures of
+the layer's sampled activations; refit
+every T = 8 updates, the first moment
+transported by M Q_old^T Q_new),
+GRADIENT PROJECTED (S formed in the
+backward pass from the projected
+activations, the full gradient never
+materialized), MOMENTS RUN (the
+projected first moment's EMA and the
+row-scalar second moment updated in the
+compressed space), UPDATE LIFTED (U
+rescaled row-wise and lifted by Q^T at
+scale sqrt(k/r), applied to the shared
+BF16 weights) — its gap: the basis is
+fitted to the current batch's
+activations, so its retention is a
+property of the batch's concentration,
+which varies by matrix (the 18.6-point
+spread at 1.2.1259). The rounding-
+remainder machine — states: UPDATE
+OFFERED (the saved count's value and the
+new update added in FP32), WEIGHT
+ROUNDED (the sum rounded to BF16),
+LEFTOVER KEPT (the new difference
+stochastically rounded into the four-bit
+count, in units of the new weight's BF16
+gap over 16) — its gap: the count
+saturates at 8 units of the gap, so a
+single update larger than half a BF16
+gap leaves a remainder the count cannot
+hold entire, priced only by the
+ablation's aggregate.

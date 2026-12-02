@@ -1,0 +1,5 @@
+PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090
+Stephen Chung, Wenyu Du
+arXiv:2611.37942v1 [cs.LG], submitted 27 Nov 2026
+
+Abstract: RLVR's memory cost is the bottleneck. PocketRL: low-cost memory-efficient RLVR codebase; trains 7B on one RTX 5090, 27B on four, no CPU offloading. Two ideas: (1) ActGRA — project each layer's gradient and optimizer state onto a small basis fitted to the layer's input activations by QR factorisation; retains far more gradient than random projections of prior work. (2) Train on 16-bit weights with half an extra byte per weight carrying the rounding error, preventing small updates being lost; same 16-bit weights used for inference. Together: 84% memory reduction for 7B training; competitive 7B trained in <8 hours on one RTX 5090 for $4.71 (<9% of comparable cost); 27B step cost reduced >77%. Code open-sourced.

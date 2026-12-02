@@ -1,0 +1,680 @@
+
+===== 90.1.2 =====
+# 90.1.2 — State machines
+
+M1, the verifier-training machine:
+the work's Section 4 and Appendix
+E. FINETUNE the generator on the
+worked examination's training
+split for two epochs; SAMPLE one
+hundred completions per training
+problem; LABEL each by whether
+its final answer matches the
+key's; TRAIN the verifier one
+epoch on the joint objective —
+the judge's loss and the
+language-model loss together.
+NAMED GAPS: the labels judge only
+the final answer, so flawed
+reasoning with a right answer
+trains as correct (1.2.872); and
+no state regenerates the training
+solutions as the verifier
+improves — the judge is trained
+once, on a fixed generator's
+output.
+M2, the rank-and-select machine:
+the work's Sections 4 and 5.
+SAMPLE one hundred completions
+of the problem at temperature
+0.7; SCORE each with the
+verifier; RETURN the completion
+the judge ranks first — or, in
+the voting variant, the final
+answer the top-ranked solutions
+agree on. NAMED GAPS: no state
+bounds the search — past roughly
+four hundred completions the
+output worsens as adversarial
+solutions fool the judge, and the
+machine cannot tell it has
+crossed; and the verdict is spent
+only after every candidate is
+finished — no state prunes a
+partial solution, though the
+judge can read one (1.2.871).
+M3, the calculator-override
+machine: the work's Section 4 and
+Appendix C. WATCH the generator's
+output for a <<...>> annotation;
+at the equals sign, OVERRIDE the
+tokens that follow with the
+evaluated result; CONTINUE
+sampling. NAMED GAPS: the
+annotation habit is learned from
+imperfect annotations, so lines
+that could be computed are
+silently generated instead; and
+the original instrument carried
+disclosed bugs, so every score it
+produced is a slight
+underestimate (90.1.4).
+===== 90.1.3 =====
+# 90.1.3 — The house check
+
+Seven declarations ran under the
+harness, and seven pass — one
+shape only: the pre-processor's
+tables arm kept the work's single
+table (Appendix B's
+hyperparameters) at twenty-three
+rows by one column with every
+cell empty on this dialect, so
+the table stands at its shape and
+the numerics ran as named hand
+work against the held text;
+twenty-three further checks were
+worked by hand (verify_tables.py),
+and all twenty-three pass — one
+of them the check working as
+designed against the work's own
+pages, carried at 90.1.4: the
+work's headline claims stand in
+its figures, with no number in
+the text to recompute.
+
+The counting closes entire. The
+examination's split is 7,500 and
+1,000 — 8,500, the printed total.
+The bibliography counts to
+twenty-nine references. The
+related-dataset census the work
+prints stands as printed:
+Dolphin18K at 18K problems,
+AQuA-RAT at 100K, Ape210K at
+210K, ASDiv at 2.3K, and MathQA
+carrying some thirty percent
+inconsistencies in its options.
+The size sweep closes: the
+work's smallest training set, 175
+problems against a 6B model, is
+the 29.2-fold the text calls
+approximately thirty times
+smaller than the full set. The
+no-reasoning ablation closes:
+training without solution steps
+costs 15.4 points, 20.6 down to
+5.2, and the fallen share is the
+quarter the text claims (5.2 of
+20.6 is 0.2524). The error census
+closes, and tightens as it
+closes: Appendix A bounds
+breaking errors below two percent
+of problems, and the body text
+stands inside its own bound, at
+1.7 percent of problems still
+producing disagreements. The
+learning-rate table closes: the
+four base rates fall strictly
+with size — 1.6, 1.2 and 1.0 in
+units of 10^-5 for the 3B, 6B and
+12B models, 6.0 x 10^-6 at 175B —
+and the fifth 1.0 x 10^-5 in the
+table is the verifier's own rate,
+not a fifth model's. The recipe
+closes across the work: two
+epochs for the generator and one
+for the verifier, twenty percent
+dropout, one hundred completions
+a problem, the batch-size factor
+of four between finetuning and
+verification — each stated in the
+body and again in the appendix,
+and agreeing. Figure 8(c)'s three
+hundred completions stand against
+the headline hundred, and the
+exception is declared in the note
+to Table 1 itself. And the
+designed negative stands as the
+check's sharpest finding: the
+body text's percentages are
+exactly four — 20.6 and 5.2, the
+ablation pair; 20, the dropout;
+30, the related-dataset census —
+and the claim the work is known
+by, that a judged 6B matches a
+finetuned 175B, exists only as
+two curves in Figure 5. The work
+prints its evidence as figures
+and its numbers as ablations; the
+check can recompute everything
+the work numbers, and the work
+numbers almost nothing it is
+cited for.
+===== 90.1.4 =====
+# 90.1.4 — Caveats
+
+The work's most-quoted claim has
+no number. That a 6B generator
+under verification performs
+comparably to a finetuned 175B
+generator is stated in the
+abstract and the introduction,
+and drawn in Figure 5 — and no
+solve rate for any model stands
+in the work's text at all: the
+body's only percentages are an
+ablation pair, a dropout rate
+and a related-dataset census
+(90.1.3). The comparison is
+therefore filed attributed, not
+verified: there is nothing
+printed to recompute, and the
+curves cannot be re-run from
+this desk.
+
+The largest model's curve is a
+single run. Figure 5's caption
+states that the 175B verification
+result was run once, where the
+other sizes are means over three
+runs with standard deviations —
+the comparison the work is known
+by rests, at its top end, on one
+draw.
+
+The scaling claim is self-labelled
+naive. The work fits its
+training-set sweep log-linearly
+and extrapolates to a model of
+10^16 parameters for eighty
+percent solve rates, calling the
+extrapolation naive in its own
+sentence; it is filed as the
+work's hedge, not its finding.
+
+Every number in the work ran on
+a buggy calculator. Appendix C
+discloses that the calculator
+used in all experiments
+mis-scored solutions using
+certain functions, that the
+discrepancy is under one percent,
+and that fixing it improves
+verification by about one percent
+on the full set. The filed scores
+are the buggy instrument's
+scores, and the direction of the
+error is known: they are slight
+underestimates.
+
+The judge's labels bless false
+positives by construction.
+Training labels come from final
+answers alone (1.2.872), so the
+verifier's education includes
+flawed reasoning with lucky
+answers — a defect the work names
+itself, in its own appendix, as
+exactly what a verifier should
+not learn from.
+
+The budget is not uniform. The
+headline sampling budget is one
+hundred completions, but Figure
+8(c)'s coverage curves were drawn
+at three hundred — declared in
+the note to Table 1, and easy to
+miss when the curves are read
+against the headline procedure.
+===== 90.1.5 =====
+# 90.1.5 — Open questions, novelty
+
+Q323, THE UNSPENT VALUE QUESTION.
+The token-level judge (1.2.871)
+is trained to read a verdict
+after every token, but the work
+spends only the finished
+solution's final score. A search
+that pruned or steered partial
+solutions by the running verdict
+would spend verdicts inside the
+generation — the form the
+boundary at 90.2.2 waits for, in
+this family's own instrument.
+Does any work spend it so; and if
+the spending moved inside, would
+a judge trained on finished
+solutions' labels still price
+partial ones?
+
+Q324, THE LABEL QUESTION. The
+judge's labels see only the final
+answer (1.2.872), and the work's
+own plots show it punishing sound
+reasoning and blessing flawed
+reasoning that lands right. How
+much of the verifier's measured
+power is judgment of reasoning,
+and how much is recognition of
+plausible answers? A work
+labeling the reasoning itself —
+process labels, step by step —
+would price the difference; no
+filed work does.
+
+Q325, THE FOOLING QUESTION. The
+ranked selection (1.2.870)
+improves to roughly four hundred
+candidates and then falls — search
+finds the solutions that fool the
+judge. Is the ceiling a property
+of this judge (its size, its
+training set) or of judged search
+itself? And does the book's one
+resident judge, whose verdict is
+spent as reward across a whole
+reinforcement run, face the same
+ceiling at training scale, where
+the search never stops?
+
+Q326, THE COVERAGE QUESTION. The
+generator's breadth collapses as
+its accuracy grows (1.2.873), and
+the work repairs both with
+dropout. Is the trade a law of
+finetuning — accuracy bought with
+coverage — or an artifact of this
+recipe? The country's other
+samplers buy breadth back at test
+time with budget; whether breadth
+can be kept in the weights rather
+than re-bought per problem is
+open.
+
+NOVELTY BY AUTHOR — Karl Cobbe:
+True +1 (the house check, 90.1.3),
+False +0, Unknown +11 (the seven
+concepts 1.2.868-1.2.874, and
+Q323-Q326), Fiction +0.
+NOVELTY BY AUTHOR — Vineet
+Kosaraju: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Mohammad
+Bavarian: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Mark Chen:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Heewoo Jun:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Lukasz Kaiser:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Matthias
+Plappert: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Jerry Tworek:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Jacob Hilton:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Reiichiro
+Nakano: True +1, False +0, Unknown
++11, Fiction +0.
+NOVELTY BY AUTHOR — Christopher
+Hesse: True +1, False +0, Unknown
++11, Fiction +0.
+NOVELTY BY AUTHOR — John Schulman:
+True +1, False +0, Unknown +11,
+Fiction +0.
+Five of the twelve authors are
+new to the book; seven return
+from Paper 070 (Chapter 88), and
+their vectors are drawn at 1.5.6
+(90.1.6).
+===== 90.1.6 =====
+# 90.1.6 — Author check #80
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held paper text was scanned
+entire — 42,677 characters: no
+occurrence of phext, Phext,
+scrollspace, Mirrorborn,
+Exocortex, wbic16 or Bickford,
+and 'scroll' and 'coordinate'
+zero times each. (2) The built
+tracker was scanned for all
+twelve names: five occur zero
+times — Karl Cobbe, Vineet
+Kosaraju, Jacob Hilton, Reiichiro
+Nakano and John Schulman stand
+nowhere in the book before this
+chapter. Seven occur, and every
+occurrence is a standing of Paper
+070: Mohammad Bavarian, Mark
+Chen, Heewoo Jun, Lukasz Kaiser,
+Matthias Plappert, Jerry Tworek
+and Christopher Hesse are
+co-authors of Paper 070 (Chapter
+88), checked in full there as
+check #78; 'Kaiser' occurs once
+more, as a surname in another
+work's byline, which is not the
+man. The seven returning were
+checked again in full at this
+filing, on this work; their
+vectors are drawn in this
+chapter's researchers entry,
+their Paper 070 balances drawn
+first on the standing basis and
+this filing's increments carried
+whole. (3) The Twitter archive
+(export of 2026-11-21) was
+searched entire, as data: Jerry
+Tworek occurs once, as a
+mentioned account in another
+user's tweet — a metadata entry,
+not a post of his; John Schulman
+occurs twice, both times the
+same quoted tweet about a
+company's funding round, carried
+twice in the export. Neither
+touches phext or Will's work.
+(4) The open web was searched
+twice — the authors with the
+work, and the authors with phext,
+Bickford and Exocortex: the first
+surfaces the paper, its arXiv
+record, the laboratory's own
+announcement and independent
+reviews of it; the second ties
+no author to phext, and its one
+'Bickford' hit is a different man
+entire, a proof theorist, not
+Will. No tie to phext or to Will
+found for any of the twelve; no
+use of Will's work without naming
+found.
+===== 90.2.1 =====
+# 90.2.1 — Synthesis: the key that teaches a judge
+
+[synthesis] The work's move is to
+split the solver in two and train
+the second half to judge the
+first. Generation had been priced
+by counting (1.2.855): draw many,
+and an oracle's pick among them
+is worth orders of magnitude.
+This work asks what the oracle
+costs to approximate, and answers
+with a training run: sample the
+solver against a table whose key
+is worked (1.2.868), label the
+samples by their answers alone
+(1.2.872), and fit a judge to the
+labels (1.2.869). The selection
+that spends the judge (1.2.870)
+then cashes a real share of the
+counted oracle's value — a small
+generator judged well stands
+where a giant guessing once
+stands — and the work is honest
+about the exchange rate's limit:
+search past a few hundred
+candidates and the judge, not the
+solver, becomes the binding
+constraint, its error surface
+mined by the very search it
+guides.
+
+Read against the book, the
+chapter is the examination
+country growing an organ it did
+not have. The country's tables
+had keys and graders; this one
+trains a grader into a model and
+hands it to the solver at test
+time, so the examination's
+standard leaves the examination
+and rides along with the examined.
+It is also the book's clearest
+early statement that judgment is
+cheaper than generation — that a
+model too small to solve a
+problem reliably can still be
+taught to know a solution when it
+sees one, and that the knowing,
+spent on selection, is worth more
+than the solving it replaces. The
+costs are filed with it: the
+judge learns from labels that
+bless lucky reasoning, the
+generator's breadth is spent by
+the training that sharpens it
+(1.2.873), and the judge's finest
+instrument — a verdict at every
+token (1.2.871) — is built,
+measured, and left unspent, the
+chapter's loose thread carried as
+Q323.
+===== 90.2.2 =====
+# 90.2.2 — Cluster placement
+
+AY EXTENDED — the cluster's
+eighth paper. The extension is
+made on the country's own
+definition, as the seven before
+it were: a fixed table of
+problems and verdicts, published
+as data and judging every work
+that reports against it. This
+work's deliverable is exactly
+such an artifact, with a key of a
+new kind: GSM8K's verdicts are
+worked solutions (1.2.868), the
+reasoning published with the
+answers. The work built on the
+table files here entire, judge
+included, on the country's own
+precedent: the grader of Chapter
+83 and the audits of Chapter 84
+are residents of the country
+whose table they serve, and this
+verifier is trained from this
+table's labels, validated on this
+table's test split, and worthless
+without it. What the eighth
+resident adds is the country's
+first judge that is a model: the
+trained verifier (1.2.869), the
+ranked selection that spends it
+(1.2.870), the token-level judge
+(1.2.871), the answer-only label
+it was trained on (1.2.872), the
+coverage collapse its generator
+suffers (1.2.873) and the
+calculator annotation inside its
+key (1.2.874). The infrastructure
+founding deferred at Chapter 83
+and declined at Chapters 84, 88
+and 89 was reweighed under its
+restated condition — a work whose
+center of mass is apparatus
+itself, no table of its own — and
+declined a fifth time: this work
+has a table, and its apparatus is
+the table's instrument; the
+condition is not met.
+
+Cluster J was weighed a
+nineteenth time, at length, and
+not joined. The work holds three
+spendings of verdicts, and each
+misses the standing condition —
+a mechanism consulting a
+reference distinct from the
+judged object, for a verdict
+whose evidence lies beyond it,
+spent inside the judged
+computation (62.2.2, 68.2.2) — at
+a different clause. The training
+labels consult the key entire,
+evidence beyond the judged object
+entire, but they are spent on the
+judge's own training, one stage
+up and one run earlier: Chapter
+88's teacher form, at the second
+remove — they build the
+instrument that will judge; they
+judge nothing. The ranked
+selection is the nearest miss the
+book has filed: the verdict is
+spent inside the test-time
+episode, on the very problem
+under judgment, deciding what the
+procedure returns — but each
+judged computation, a single
+completion's generation, runs
+entire before any verdict on it
+exists, and no verdict enters any
+generation. Under Chapter 84's
+narrowing the locus carries the
+boundary, and selection among
+finished candidates is the
+evaluation's computation, not the
+judged one — Chapter 84's oracle
+with a learned judge in the
+oracle's chair. One clause more
+has thinned: at the moment of
+judgment the trained verifier
+consults no reference at all —
+the key survives in it as
+weights, so the reference is
+present in the judge's person and
+absent from its evidence; the
+distinctness the condition asks
+for is met by the judge's
+separateness from the generator
+and missed by its reading, which
+is the judged object alone. And
+the token-level judge is the
+weighing's sharpest edge: a
+verdict read after every token of
+the judged object, the only
+verdict-form in the book that
+runs along the judged
+computation's own length — and it
+is never spent. It guides
+nothing, prunes nothing, stops
+nothing; the selection reads only
+the finished solution's standing.
+A verdict computed inside the run
+and spent after it is a verdict
+spent after it. The weighing
+testifies on Q288 as narrowed at
+Chapter 84: the boundary holds at
+the locus even when the judge is
+learned, the episode is single,
+and the verdict's form runs the
+judged object's full length — and
+it names the crossing's exact
+shape, carried as Q323: spend the
+running verdict inside a
+generation, and this family's own
+instrument joins on the spot.
+1.2.716 remains cluster J's only
+resident.
+
+The rest of the map, briefly. O,
+the pricing of judges: held apart
+— this work builds a judge and
+spends it; pricing judges is an
+act performed on works like this
+one, not by them. AT: no
+trajectory is travelled, recurred
+or contrasted; sampling is
+repeated trial under a verdict,
+not a path. AV: nothing is
+denoised and nothing steered. AX:
+weighed and held apart — the
+calculator annotations are
+strings that run, but they are
+the generator's prosthesis inside
+natural-language solutions,
+scaffolding for arithmetic; the
+work's mathematics is word
+problems in prose, not
+mathematics presented as strings.
+AZ: no family reports itself; one
+laboratory's models are examined
+and judged, not chronicled.
+===== 90.3.1 =====
+# 90.3.1 — References
+
+Karl Cobbe, Vineet Kosaraju,
+Mohammad Bavarian, Mark Chen,
+Heewoo Jun, Lukasz Kaiser,
+Matthias Plappert, Jerry Tworek,
+Jacob Hilton, Reiichiro Nakano,
+Christopher Hesse & John
+Schulman, 'Training Verifiers to
+Solve Math Word Problems',
+arXiv:2110.14168v2 (submitted
+2021-10-27; v2 revised
+2021-11-18) — the version of
+record, being the record's latest
+— read entire: the arXiv HTML
+(127,021 bytes, sha256
+3a5b3ca33cf8813e73609e7503a23f5e
+dc0628b5aa9398b8fd0024787ec5a7b3),
+its extracted text the held paper
+text (42,677 characters, sha256
+f7467708229a4878b12a03f2988dbec1
+8b0422be7a5a28cfb081ea05e96b7152),
+its one table extracted by the
+pre-processor's own tables arm,
+the arm's cells empty on this
+dialect, read against the held
+text where the numbers are spent
+(90.1.3). The queue record: rank
+36 of the reference frontier,
+cited by Chapter 56's paper in
+its bibliography — the book's
+account of that bibliography
+(56.3.1) already names this work
+at this rank; the record's fields
+carried the title, the byline and
+the year before this pass, and
+stand completed at the marking
+with the version of record.
+Imports: none the book holds as
+filed works — the work stands on
+its laboratory's own model
+family, which the book holds
+only as the examined of Chapters
+88 and 89, and its examination's
+neighbours in the book are the
+tables of Chapters 70, 75, 76, 88
+and 89, none of which it cites.
+The filing's frontier: the work's
+twenty-nine references classified
+entire by the named fallback
+after the pre-processor's
+references leg returned none —
+the bibliography is unnumbered,
+author–year — none in-queue, no
+probable (one surname collision,
+Hendrycks, hand-checked entire
+and rejected: the reference is
+that author's MATH dataset, the
+queue's rank 37 his MMLU paper,
+and the two works share nothing
+but the surname), and twenty-nine
+new, would-be ranks 625 and
+onward; the walk's connection to
+this work remains inbound, from
+Chapter 56.

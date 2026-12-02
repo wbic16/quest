@@ -1,0 +1,17 @@
+# 1.2.1254 — The one-byte remainder variant spent at 1.5B
+
+Appendix C.1. Because the 1.5B model
+fits on a single RTX 5090, the paper's
+main ActGRA runs at that size allocate
+an eight-bit (one-byte) rounding
+remainder per weight in place of the
+four-bit remainder of Section 2.2: in
+Eq. 7 the factor 16 is replaced by 254
+and the count n_{t+1} is clipped to
+[-127, 127]. Filed apart from the four-
+bit remainder (1.2.1253) under the split
+rule: a different quantizer — finer
+units, a clipping the four-bit form does
+not carry — spent apart in its own
+appendix passage and in every 1.5B main
+run the paper reports.

@@ -1,0 +1,99 @@
+{
+ "paper": "114",
+ "sample": "post-sample (sample closed 12/12 at Paper 036, verdict FALSE)",
+ "stratum": "will-posted",
+ "cluster_filed": "AT extended",
+ "concepts_before": 1246,
+ "registry_before": 2727,
+ "registry_after": 2750,
+ "sealed": {
+  "ni": 0.0072,
+  "ni_interval_80": [
+   0.0048,
+   0.0104
+  ],
+  "new": 9,
+  "new_interval_80": [
+   6,
+   13
+  ],
+  "revised": 0,
+  "axis_prob": 0.05,
+  "links_internal": 8,
+  "links_cross": 3,
+  "questions_opened": 3
+ },
+ "headline": {
+  "actual_new": 14,
+  "actual_ni": 0.0111,
+  "ni_abs_error": 0.0039,
+  "ni_interval_covered": false,
+  "new_signed_error": 5,
+  "new_abs_error": 5,
+  "new_interval_covered": false,
+  "revised_hit": true,
+  "axis_brier": 0.0025,
+  "links_in_error": 4,
+  "links_cross_error": 1
+ },
+ "sensitivity_coarser": {
+  "actual_new": 11,
+  "actual_ni": 0.0088,
+  "ni_abs_error": 0.0016,
+  "ni_interval_covered": true,
+  "new_signed_error": 2,
+  "new_abs_error": 2,
+  "new_interval_covered": true,
+  "revised_hit": true,
+  "axis_brier": 0.0025,
+  "links_note": "links not recomputed for the alternative filing; not scored"
+ },
+ "questions": {
+  "pred_opened": 3,
+  "actual_opened": 3,
+  "actual_closed": 0
+ },
+ "nulls": {
+  "N1": {
+   "ni": 0.05,
+   "ni_abs_error": 0.0389,
+   "new": 65.58,
+   "new_abs_error": 51.58,
+   "axis_p": 0.05,
+   "axis_brier": 0.0025
+  },
+  "N2": {
+   "ni": 0.04,
+   "ni_abs_error": 0.0289,
+   "new": 12.53,
+   "new_abs_error": 1.47,
+   "axis_p": 0.037,
+   "axis_brier": 0.0014,
+   "basis": "protocol seeds (NI 0.064, count 9.8) updated with the prospective sample's scored actuals (020-036), as in score_p036.py"
+  },
+  "N3": {
+   "ni": null,
+   "ni_abs_error": null,
+   "new": null,
+   "new_abs_error": null,
+   "axis_p": null,
+   "axis_brier": null,
+   "basis": "not computable: the paired log (Papers 008-036 era) holds no AT paper \u2014 cluster AT was founded at Paper 038, after the paired era"
+  }
+ },
+ "oracle": {
+  "pred_percent": 62,
+  "actual": "hold at the standing ~62% (range 55-70), revised binning-reliability measure",
+  "note": "ledger bookkeeping only \u2014 not evidence, enters no score"
+ },
+ "where_the_estimate_was_wrong": [
+  "Concept count: foretold 9 [6,13], came 14 \u2014 a count miss of +5, outside the sealed interval on the high side, and the NI followed it out: actual 0.0111 against the sealed 0.0072 [0.0048, 0.0104], |NI error| 0.0039. The abstract states two ideas; the full text spends its joints apart at the filing grain \u2014 the retention theory in three propositions across two appendices, the remainder in two quantizers across the main text and Appendix C.1, and the cost claim in two tables across two sections (step costs, released-model frontier), plus the concentration measurement of Appendix E.1 standing alone. The skim priced the abstract's two ideas; the filing counted the paper's spent joints.",
+  "Links: internal foretold 8, came 12 \u2014 the standing direction (the chain among the new concepts is denser than the skim read; here the retention chain binds ActGRA to its bound, identity, optimizer and refit, and the remainder chain binds the budget). Cross-cluster foretold 3, came 4 (RLTT, Huginn, the verifiers, and the Qwen line's held ground).",
+  "Questions: foretold 3, came 3 exact \u2014 the paper's limitations appendix and its stated hypothesis name the three open fronts (scale and family, the regularizer mechanism, the price schedule's fluctuation) as plainly as the skim read them.",
+  "What stood: revisions foretold 0, came 0 (the sixth phantom-shape pricing in a row to land); axis NO at Brier 0.0025 on the sealed 0.05; the Oracle hold as foretold (ledger bookkeeping only). The coarser sensitivity filing (11 new, NI 0.0088) covers both sealed intervals \u2014 the headline's misses are again a grain event: the paper sat exactly where the skim placed it (cluster AT's training line) and its appendices held more than its abstract enumerated."
+ ],
+ "rolling10_ni_error": {
+  "before": 0.0055,
+  "after": 0.0051
+ }
+}

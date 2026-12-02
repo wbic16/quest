@@ -1,0 +1,112 @@
+# Chapter 130 — Paper 114: PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 (Chung & Du)
+
+'PocketRL: Training a 7B Language Model
+with Reinforcement Learning on One RTX
+5090' — Stephen Chung and Wenyu Du
+(DualverseAI), arXiv:2611.37942v1
+[cs.LG], submitted 27 November 2026.
+Taken in 2026-12-01 on Will's posting of
+the arXiv HTML link in the MOAT chat.
+Sealed blind before any full-text access
+(thirst-quest commit 51a9d0a): predicted
+9 new concepts [6, 13], 0 revisions, NI
+0.0072 [0.0048, 0.0104], axis
+probability 0.05, links 8 internal / 3
+cross-cluster, 3 questions opened,
+against 1,246 concepts and a registry of
+2,727. Paper 114 because the blocked
+ePrint ingestion (Liu, Zhang & Ren)
+yields its reserved Chapter 130 slot at
+this filing and re-slots to Paper 115 /
+Chapter 131. FILED ON THE ENTIRE TEXT:
+the arXiv HTML of v1 held whole
+(paper.html, 326,537 bytes; paper.txt,
+1,077 lines), read entire — Sections
+1-6, Appendices A-F, 36 references.
+
+THE DELTA. Fourteen concepts
+(1.2.1247-1.2.1260), no revision, no
+foundation, three questions (Q499-Q501),
+two machines drawn as stated. Cluster AT
+extended on its training-time line: the
+paper prices RLVR's memory wall and
+removes most of it. ActGRA, the gradient
+projected on a basis fitted to the
+layer's own activations (1.2.1247); the
+retention ratio and the random-basis
+price r/k (1.2.1248); the fitted-basis
+retention bound (1.2.1249); the
+isotropic retention identity (1.2.1250);
+compressed-space Adam (1.2.1251); basis
+refitting and momentum transport
+(1.2.1252); the quantized rounding
+remainder, half a byte per weight
+(1.2.1253); its one-byte variant spent
+at 1.5B (1.2.1254); shared training and
+inference weights (1.2.1255); the memory
+budget, 113 GiB to 18 GiB (1.2.1256);
+the single-consumer-GPU RLVR regime
+(1.2.1257); the released-model cost
+frontier, a competitive 7B for $4.71
+(1.2.1258); activation concentration and
+the retention correlation (1.2.1259);
+and low-rank restriction as a
+regularizer, the paper's stated
+hypothesis (1.2.1260).
+
+THE SEAL'S REVISION LINE, AS IT FELL.
+The seal foretold no revision: the paper
+prices RLVR's memory beside the held RL-
+training machinery (RLTT Chapter 65,
+Huginn Chapter 66, the verifiers Chapter
+90, ALW Chapter 72) rather than changing
+a held claim's words or standing — the
+phantom shape of Papers
+105/107/109/111/113, priced the same way
+a sixth time. So it fell: no held
+scroll's claim changes at this filing.
+Actual revised: 0, as foretold.
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's criteria:
+(a) the paper's centre of gravity is a
+field or quantity kind with no held slot
+— NO: RLVR training is cluster AT's home
+ground and gradient compression is
+shared training machinery. (b) A held
+concept merely re-read to receive it —
+not applicable in the axis direction:
+the paper is received by shared
+machinery. (c) Its bridges are analogies
+of shape rather than shared machinery —
+NO: QR factorisation, projection and
+rounding-error feedback are the
+machinery itself. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the ActGRA update machine (fit
+or refit the basis on schedule; project
+the gradient in the backward pass; run
+the compressed moments; lift and apply;
+carry the remainder) and the rounding-
+remainder machine (keep every rounding's
+leftover as a four-bit count; add it to
+the next update before rounding;
+stochastically round the new leftover
+back). Both are drawn from the work's
+own pseudocode and equations; none is
+inferred at this filing.
+
+J WEIGHED A FIFTY-SEVENTH TIME. ActGRA
+consults a reference — the layer's input
+activations — inside the computation,
+but the reference is the judged object's
+own forward pass, not a reference
+distinct from it, and the quantity it
+delivers (a projection basis) is spent
+on the object's own update, not as a
+verdict whose evidence lies beyond the
+object. The crossing condition of
+62.2.2/68.2.2 is not met; 1.2.716
+remains J's only resident.

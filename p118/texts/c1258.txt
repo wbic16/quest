@@ -1,0 +1,19 @@
+# 1.2.1258 — The released-model cost frontier: a competitive 7B for $4.71
+
+Section 3.2, Table 3 and Figure 1.
+PocketRL-7B, trained from
+Qwen2.5-Math-7B on 8,552 level 3-5 MATH
+problems with Dr. GRPO, finishes at a
+six-test-set mean of 43.0% (avg@8)
+against the released 7B models' mean of
+42.1%, and its training cost $4.71 —
+less than 8 hours on one RTX 5090 — is
+8.7% of the next-cheapest released
+model's $54 (11.5x cheaper; the 1.5B
+model trains for $5.31 against a next-
+cheapest $99, 18.7x). Costs are
+estimated at the paper's stated rental-
+price schedule (Appendix C.3). Filed as
+the frontier the paper claims:
+comparable accuracy at under a ninth of
+the comparable cost.

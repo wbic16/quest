@@ -1,0 +1,21 @@
+# 1.2.1257 — The single-consumer-GPU RLVR regime
+
+Section 3.1, Table 2. On the same RL
+step (16 prompts, eight sampled answers
+each, up to 3,000 tokens), PocketRL
+trains the 7B model on one RTX 5090 and
+the 27B model on four, without CPU
+offloading; the five compared codebases
+(Oat, verl, OpenRLHF, LoGRA, TRL) need
+at least two RTX 5090s at 7B and run out
+of memory on eight at 27B, several only
+with CPU offloading. The cost of 100
+steps on RTX 5090s: $1.40 at 7B and
+$23.59 at 27B, 78% and 77% below the
+next cheapest configurations (Oat at
+$6.42, LoGRA at $102.82); across sizes
+PocketRL saves 47% to 88% of a step's
+cost against the average of the other
+codebases. Filed as the regime the
+budget buys: RLVR as a one-machine job
+at 7B.

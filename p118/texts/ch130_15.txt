@@ -1,0 +1,40 @@
+# 130.1.5 — Open questions, Paper 114 (Q499–Q501)
+
+Q499 — Scale and family: the evidence is
+one model family at 1.5B, 7B and 27B on
+mathematics RLVR (Appendix F). Does
+ActGRA's retention advantage, and the
+four-bit remainder's sufficiency,
+survive at larger scales, on other
+families, and on non-mathematics rewards
+— or is the activation concentration the
+method spends itself a property of this
+family and task?
+
+Q500 — The regularizer mechanism: dense
+training finishes below ActGRA at both
+scales, and the paper hypothesizes that
+the low-rank restriction reduces fitting
+to reward noise (1.2.1260). What
+experiment separates the subspace
+restriction from the compressed
+optimizer and the refit schedule that
+carry it — and if the effect is real, is
+the optimal rank set by retention or by
+the noise it excludes?
+
+Q501 — The price of the frontier: every
+dollar figure in the paper is computed
+at one rental-price schedule on one date
+(Appendix C.3), and the savings' size is
+a function of the 5090-to-datacenter
+price ratio. At what ratio does the
+single-consumer-GPU regime stop being
+the cheapest way to buy an RLVR step,
+and does the frontier claim survive the
+ratio's ordinary fluctuation?
+
+NOVELTY BY AUTHOR — Stephen Chung: True
++2, False +0, Unknown +22, Fiction +0.
+NOVELTY BY AUTHOR — Wenyu Du: True +2,
+False +0, Unknown +22, Fiction +0.

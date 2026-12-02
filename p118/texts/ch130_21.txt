@@ -1,0 +1,57 @@
+# 130.2.1 — Synthesis: the memory wall, priced [synthesis]
+
+Cluster AT's papers have mostly asked
+what a trajectory can be made to do —
+loop, recur, contrast itself, be trained
+by reward. PocketRL asks what the
+training itself costs in the one
+currency that gates who may run it:
+memory. Its answer splits the bill
+exactly where the book's earlier
+chapters would predict the weight to
+sit. The optimizer state — Adam's two
+moments at several times the weights —
+is compressed by projecting it onto a
+basis the layer itself supplies, its own
+activations; the master weights are
+deleted by carrying their rounding error
+in half a byte. Neither device consults
+anything outside the judged computation:
+the basis is the layer's own forward
+pass read back, the remainder is the
+weight's own last rounding. That is why
+J is weighed and declined a fifty-
+seventh time, and why the filing belongs
+to AT's training-time line beside RLTT
+(Chapter 65): the trajectory is trained
+by reward there, and here the training
+itself is made cheap enough to run on
+one consumer card.
+
+The finding that will outlast the prices
+is the one the paper states as a
+hypothesis (1.2.1260): the compressed
+run beats the dense run at both scales.
+If restricting the update's subspace
+genuinely filters reward noise, then
+memory efficiency and generalization are
+the same purchase here, not a trade —
+and the regularizer question (Q500) is
+the paper's real open door. The dollar
+frontier (1.2.1258) will be repriced by
+every rental market; the budget
+(1.2.1256) and the retention price
+(1.2.1248) will not.
+
+One provenance note belongs in the
+synthesis because the tracker will meet
+this shape again: the methods were found
+by an autonomous agent and verified,
+reproduced and extended by the named
+authors, disclosed in the paper itself
+(130.1.6). The book files the work under
+its human authors of record, with the
+disclosure standing on the face of the
+filing — the Paper 103 machine-author
+shape, here with named humans carrying
+the verification.

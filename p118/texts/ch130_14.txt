@@ -1,0 +1,44 @@
+# 130.1.4 — Caveats: what this filing does not hold
+
+The paper's own limitations (Appendix F)
+stand as printed: the evidence covers
+six mathematics test sets, one model
+family (Qwen2.5-Math / Qwen3.8) and
+three scales (1.5B, 7B, 27B); larger
+models are untested; and the cost
+savings depend on GPU rental prices and
+availability, which fluctuate outside
+the authors' control. The dollar figures
+throughout ride on the paper's own price
+schedule (Appendix C.3: equal-weighted
+means of Vast.ai, RunPod, AutoDL and
+Lambda quotes collected 25 November
+2026) — a different schedule reprices
+every comparison in Tables 2 and 3
+without touching the memory results.
+
+Two grain notes. The memory budget of
+Table 1 prices persistent memory —
+weights, master weights, remainder,
+optimizer state — not peak activation
+memory; Table 2's measured peaks (22.5
+GiB at 7B on one RTX 5090) are the
+operative fit claim. And the remainder's
+printed 3.04 GiB is below the naive
+half-byte-per-parameter price of the
+full 7B parameter count: the remainder
+is carried on the trained matrices
+(attention and MLP weights, the ActGRA
+targets), as Appendix C.1's settings
+state.
+
+The dense comparison carries its own
+asymmetry: at 7B the dense run required
+two H100s and BF16 optimizer moments in
+one profile to fit at all (Appendix
+D.1), so the regularizer finding
+(1.2.1260) compares runs that differ in
+hardware and in optimizer precision as
+well as in the projection. The finding
+stands as the paper states it; the
+confound stands beside it.
