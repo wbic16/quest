@@ -2007,3 +2007,63 @@
   "chapter_scrolls": "delta/formal core/caveats/open questions/author check Unknown/attributed or open as standing; house check True/verified (recomputations only) and author check True/verified as in recent filings"
  }
 }
+
+{
+ "type": "score",
+ "for": "2612.00660",
+ "paper": "Paper 116 \u2014 A six-cell counterexample to Wall's D(2) problem and its covers (Ivanov)",
+ "date": "2026-12-02",
+ "scored_against_commits": [
+  "6ef92ae"
+ ],
+ "protocol": "post-sample (sample closed 12/12 on 2026-11-24, verdict FALSE); sharpened seal form kept voluntarily",
+ "stratum": "cron \u2014 listings pick (Wednesday 2 December 2026 batch)",
+ "concepts_before_sealed": 1260,
+ "concepts_before_absorption": 1260,
+ "drift_note": "No drift: the seal was taken against registry 2750 / concepts 1260 and the absorption ran at exactly that state (before.phext sha256 ec4cfeb4\u2026 verified first-hand). Slot note: this filing spent the slots reserved for the blocked ePrint paper a fifth time (Paper 116, Chapter 132, mastery 105); the reserved Chapter 131 was inscribed as a reservation scroll at this filing (mirroring Chapter 128's), and the ePrint ingestion re-slots to Paper 117 / Chapter 133 / mastery 106.",
+ "pred_new": 11,
+ "actual_new": 14,
+ "new_error_actual_minus_pred": 3,
+ "new_interval_covered": true,
+ "new_miss_note": "Overshoot inside the band: 14 against 11 predicted, the 80% interval [7,15] covered. The direction is the standing one (the filing out-counts the skim at the grain rule \u2014 minimality, the relation gap, Proposition 5.4's blindness, Section 5's persistence and Remark 7.1's search each standing alone), but the wider interval the seal carried for a far-from-centre paper absorbed it. Sensitivity: folding minimality into the complex, the relation gap into Gamma, and the search into the construction scheme gives 11 new, NI 0.0087 \u2014 the sealed point estimate itself; scored both ways in score_p116_output.json.",
+ "pred_revised": 0,
+ "actual_revised": 0,
+ "revised_count_hit": true,
+ "revision_target": "The seal named no targets and predicted the held aspherical concept (1.2.39) would stand unrevised under the revision rule, on the Papers 105-114 phantom shape. Judged at 132.1.1: no held scroll's claim changed its words or standing; the Whitehead connection is an alternative for other groups. Seventh phantom-shape pricing in a row to land.",
+ "pred_NI": 0.0087,
+ "actual_NI": 0.011,
+ "NI_abs_error": 0.0023,
+ "NI_interval_covered": true,
+ "pred_axis_probability": 0.06,
+ "actual_axis": false,
+ "axis_brier": 0.0036,
+ "axis_judgement": "Judged in writing at 132.1.1 against protocol (a)-(c) before scoring: NO \u2014 the D(2) problem itself had no held scroll (verified by census entire on before.phext), but its field is held as cluster E (the topology annex, Papers 005 and 008) and the paper is received by that machinery; a new problem inside a held field is a large delta, not an axis. The seal's 0.06 residual priced exactly this nuance.",
+ "pred_links_internal": 7,
+ "actual_links_internal": 11,
+ "links_internal_error": 4,
+ "pred_links_cross_cluster": 4,
+ "actual_links_cross_cluster": 5,
+ "links_cross_error": 1,
+ "pred_questions_opened": 3,
+ "actual_questions_opened": 3,
+ "actual_questions_closed": 0,
+ "nulls": {
+  "N1_NI_abs_error": 0.039,
+  "N2_NI_abs_error": 0.0291,
+  "N3_NI_abs_error": 0.0582,
+  "N1_count_abs_error": 52.9,
+  "N2_count_abs_error": 1.47,
+  "N3_count_abs_error": 8.0,
+  "N1_axis_brier": 0.0025,
+  "N2_axis_brier": 0.0014,
+  "N3_axis_brier": 0.0,
+  "N3_note": "computable: same-cluster (E) past mean over the paired log, n=1 (Paper 008 only) \u2014 NI 0.0691, count 6.0, axis p 0.0"
+ },
+ "rolling10_NI_error_before": 0.0051,
+ "rolling10_NI_error_after": 0.0044,
+ "oracle": "hold at ~62% (range 55-70) \u2014 ledger bookkeeping only, not evidence, enters no score",
+ "registry_after": 2774,
+ "chapter": 132,
+ "cluster_filed": "E extended",
+ "score_script": "score_p116.py -> score_p116_output.json"
+}
