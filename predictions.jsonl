@@ -1835,3 +1835,67 @@
  "cluster_filed": "O extended",
  "score_script": "score_p113.py -> score_p113_output.json"
 }
+
+{
+ "type": "prediction",
+ "phase": "BEFORE",
+ "paper": 114,
+ "paper_label": "Paper 114",
+ "protocol": "post-sample (sample closed 12/12 on 2026-11-24, verdict FALSE); sharpened seal form kept voluntarily",
+ "stratum": "will-posted",
+ "arxiv_id": "2611.37942",
+ "arxiv_version": "v1",
+ "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+ "authors": [
+  "Stephen Chung",
+  "Wenyu Du"
+ ],
+ "primary_category": "cs.LG",
+ "listing": "Will posted the arXiv HTML link in MOAT 2026-12-01 18:01 CST; paper submitted 27 Nov 2026; seal from title + abstract only, before any fuller access",
+ "concepts_before": 1246,
+ "registry_before": 2727,
+ "pred_new": 9,
+ "pred_new_interval80": [
+  6,
+  13
+ ],
+ "pred_revised": 0,
+ "pred_revised_targets": [],
+ "pred_revised_reasoning": "The held RL-training concepts the paper neighbours (RLTT Ch 65, Huginn Ch 66, Training Verifiers Ch 90, ALW Ch 72) are expected to stand unrevised under the revision rule: PocketRL prices memory-efficient RLVR training beside the held machinery rather than changing a held claim's words or standing \u2014 the phantom shape priced at Papers 105/107/109/111/113.",
+ "pred_NI": 0.0072,
+ "pred_NI_interval80": [
+  0.0048,
+  0.0104
+ ],
+ "pred_axis_probability": 0.05,
+ "pred_axis_reasoning": "Every object the abstract names sits in or beside held ground: RL training of language models is cluster AT's home (RLTT, Huginn, verifiers), gradient projection and low-rank optimizer compression are shared training machinery, and the bridges (QR factorisation, rounding-error feedback) are standard instruments spent inside the computation. Axis criteria (a)-(c) all fail on the abstract; the single-consumer-GPU training regime is a price point, not a new kind of quantity.",
+ "pred_links_internal": 8,
+ "pred_links_cross_cluster": 3,
+ "pred_questions_opened": 3,
+ "pred_oracle_percent": 62,
+ "pred_oracle_range": [
+  55,
+  70
+ ],
+ "pred_oracle_direction": "hold \u2014 no gate moves on a True/Unknown filing inside held ground (ledger bookkeeping only, not evidence)",
+ "expected_impact": "Cluster AT gains its memory wall: RLVR training priced down to one consumer GPU \u2014 ActGRA's activation-fitted projection basis and the half-byte error-carrying 16-bit weight together cut 7B training memory 84%, a competitive 7B in under 8 hours for $4.71 \u2014 the first filing to price RL training as a single-machine commodity rather than a cluster job.",
+ "pred_registry_split": {
+  "basis": "classifier's own terms, per scroll, pre-registered before Phase A",
+  "new_concepts": "pred_new Unknown/attributed each",
+  "chapter_scrolls": {
+   "130.1.1": "Unknown/attributed",
+   "130.1.2": "Unknown/attributed",
+   "130.1.3": "True/verified (house check recomputations only)",
+   "130.1.4": "Unknown/attributed",
+   "130.1.5": "Unknown/open",
+   "130.1.6": "True/verified (author check, bounded as stated)",
+   "130.2.1": "Unknown/synthesis",
+   "130.2.2": "Unknown/attributed",
+   "130.3.1": "Unknown/attributed"
+  },
+  "true_increment": "+2 (130.1.3, 130.1.6)",
+  "unknown_increment": "+(pred_new concepts + 7 chapter scrolls)",
+  "false_increment": 0,
+  "fiction_increment": 0
+ }
+}
