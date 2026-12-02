@@ -1959,3 +1959,51 @@
  "cluster_filed": "AT extended",
  "score_script": "score_p114.py -> score_p114_output.json"
 }
+{
+ "type": "prediction",
+ "phase": "BEFORE",
+ "paper": 116,
+ "paper_label": "Paper 116",
+ "protocol": "post-sample (sample closed 12/12 on 2026-11-24, verdict FALSE); sharpened seal form kept voluntarily",
+ "stratum": "cron \u2014 listings pick (Wednesday 2 December 2026 batch, 996 entries / 562 new submissions)",
+ "arxiv_id": "2612.00660",
+ "arxiv_version": "v1",
+ "title": "A six-cell counterexample to Wall's D(2) problem and its covers",
+ "authors": [
+  "S. V. Ivanov"
+ ],
+ "primary_category": "math.AT",
+ "listing": "New listings for Wednesday, 2 December 2026 at arxiv.org/list/math/new; paper submitted 1 Dec 2026; seal from title + abstract only (abs page), before any full-text access. Scan record scans/2026-12-02.md (~580 unique papers triaged by title in three slices, ~73 abstracts read in depth; arXiv API host returned 403 to all slices \u2014 triage ran on per-category listing pages + abs pages, recorded in the scan record).",
+ "concepts_before": 1260,
+ "registry_before": 2750,
+ "pred_new": 11,
+ "pred_new_interval80": [
+  7,
+  15
+ ],
+ "pred_revised": 0,
+ "pred_revised_targets": [],
+ "pred_revised_reasoning": "The held aspherical-line concepts the paper neighbours (the Paper 005 aspherical / Whitehead ground) are expected to stand unrevised under the revision rule: the paper's Whitehead connection is an alternative for OTHER groups (a finite Whitehead counterexample OR a six-cell D(2) counterexample), not a change to a held claim's words or standing, and for the second group G_1 the paper states it does not know which case holds. The D(2) material files as new concepts beside the held machinery \u2014 the phantom shape priced at Papers 105-114.",
+ "pred_NI": 0.0087,
+ "pred_NI_interval80": [
+  0.0055,
+  0.0118
+ ],
+ "pred_axis_probability": 0.06,
+ "pred_axis_reasoning": "Every object the abstract names sits in or beside held ground: CW complexes, 2-complexes, fundamental groups, HNN extensions, one-relator groups, the plus construction, and the aspherical line (held since Paper 005) are the tracker's existing topology/group-theory machinery, and the bridges are that machinery itself, not analogies of shape. A counterexample inside a held problem is a large delta, not a new axis: criteria (a)-(c) all fail on the abstract. The residual 0.06 prices the chance the filing finds the D(2)/cohomological-dimension ground unslotted in the model.",
+ "pred_links_internal": 7,
+ "pred_links_cross_cluster": 4,
+ "pred_questions_opened": 3,
+ "pred_oracle_percent": 62,
+ "pred_oracle_range": [
+  55,
+  70
+ ],
+ "pred_oracle_direction": "hold \u2014 no gate moves on a True/Unknown filing inside held ground (ledger bookkeeping only, not evidence)",
+ "expected_impact": "The aspherical line gains its sharpest object: a minimal six-cell counterexample to Wall's D(2) problem \u2014 with a whole covers family of counterexamples, an HNN/GL(2,3) fundamental group, and a Howie-theorem obstruction that survives where the earlier local-systems criterion is blind \u2014 plus a stated alternative that ties any similar construction to Whitehead's asphericity question.",
+ "pred_registry_split": {
+  "basis": "classifier's own terms, per scroll, pre-registered before drafting",
+  "new_concepts": "pred_new Unknown/attributed each",
+  "chapter_scrolls": "delta/formal core/caveats/open questions/author check Unknown/attributed or open as standing; house check True/verified (recomputations only) and author check True/verified as in recent filings"
+ }
+}
